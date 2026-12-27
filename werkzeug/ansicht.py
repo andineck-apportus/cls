@@ -21,7 +21,7 @@ def leseplan():
     for r in d['reihen']:
         if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
         o += [f"### {r['titel']}", '']
-        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Bevor du liest'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Mach was draus:** {x['anregung']}"] + ([f"- **Zeichen:** {', '.join(x['zeichen'])}", f"- **Rate-Frage:** {x['frage']} _{x['antwort']}_ ({x['fragestelle']['text']})", f"- **Zum Mitnehmen:** {x['merkvers']['text']} ({x['merkvers']['stelle']['text']})"] + [f"- **Mehr dazu:** {m['stelle']['text']}: {m['satz']}" for m in x['mehr']] if 'frage' in x else []) + ['']
+        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Bevor du liest'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Mach was draus:** {x['anregung']}"] + ([f"- **Zeichen:** {', '.join(x['zeichen'])}", f"- **Rate-Frage:** {x['frage']} _{x['antwort']}_ ({x['fragestelle']['text']})", f"- **Zum Mitnehmen:** {x['merkvers']['text']} ({x['merkvers']['wer']}, {x['merkvers']['stelle']['text']})"] + [f"- **Mehr dazu:** {m['stelle']['text']}: {m['satz']}" for m in x['mehr']] if 'frage' in x else []) + ['']
     return o
 def atnt():
     d = lade('at-im-nt'); o = kopf(d); g = {}
@@ -67,7 +67,7 @@ def kurzpfade():
     for k in d['pfade']:
         o += [f"## {k['titel']}", '', f"*{k['kurz']}* · ab {k['ab']} Jahren · `{k['id']}`", '', k['einleitung'], ''] + ([f"> **Bevor du liest:** {k['hinweis']}", ''] if k.get('hinweis') else [])
         for n, s in enumerate(k['stationen'], 1): o += [f"{n}. **{s['titel']}** ({s['stelle']['text']}): {s['satz']} {s['frage']} _{s['antwort']}_"]
-        t = k['streit']; o += ['', f"- **Was meinst du?** {t['frage']} Einerseits: {t['a']} Andererseits: {t['b']}", f"- **Mach was draus:** {k['anregung']}", f"- **Zum Mitnehmen:** {k['merkvers']['text']} ({k['merkvers']['stelle']['text']})", '']
+        t = k['streit']; o += ['', f"- **Was meinst du?** {t['frage']} Einerseits: {t['a']} Andererseits: {t['b']}", f"- **Mach was draus:** {k['anregung']}", f"- **Zum Mitnehmen:** {k['merkvers']['text']} ({k['merkvers']['wer']}, {k['merkvers']['stelle']['text']})", '']
     return o
 ANSICHTEN = {'entdecken': entdecken, 'lesepfade': lesepfade, 'kurzpfade': kurzpfade, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'karten': karten}
 text = lambda n: '\n'.join(ANSICHTEN[n]()).rstrip() + '\n'

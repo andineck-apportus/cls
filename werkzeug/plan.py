@@ -31,7 +31,7 @@ def bauen(R, G, ALTER, stufen, o):
               titel('<a class="ort" href="../">Leseplan</a>', f'Alter {a}', '', f'<div class="alter">{stufen("../", a)}</div>', 'mit'))
         alle = [x for r in RA for x in r['abschnitte']]
         for i, x in enumerate(alle): abschnitt(x, a, alle[i - 1] if i else None, alle[i + 1] if i + 1 < len(alle) else None, o)
-def vers(mv, voll): return f'<section class="vers" id="vers"><h2>Zum Mitnehmen</h2><blockquote>{h(mv["text"])}</blockquote><cite>{h(voll(mv["stelle"]))}</cite><div class="knopfreihe nurjs" hidden><button class="kn" type="button" id="weg">Wörter verstecken</button><button class="kn leise" type="button" id="her" hidden>Alle zeigen</button></div></section>'
+def vers(mv, voll): return f'<section class="vers" id="vers"><h2>Zum Mitnehmen</h2><blockquote>{h(mv["text"])}</blockquote><cite>{h(mv["wer"][0].upper() + mv["wer"][1:])}<br><b>{h(voll(mv["stelle"]))}</b></cite><div class="knopfreihe nurjs" hidden><button class="kn" type="button" id="weg">Wörter verstecken</button><button class="kn leise" type="button" id="her" hidden>Alle zeigen</button></div></section>'
 def fach(name, inhalt, k=''): return f'<details class="fach {k}"><summary>{name}</summary><div>{inhalt}</div></details>'
 def abschnitt(x, a, vor, nach, o):
     seite, band, voll, link, ht = (o[k] for k in ('seite', 'band', 'voll', 'link', 'ht')); ihr = a < 10; r = x['reihe']

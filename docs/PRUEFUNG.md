@@ -162,6 +162,11 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 25. **Eine Frage ist ein Rätsel, kein Test.** Sie macht neugierig, ihre Antwort steht im Text, und danebenliegen ist lustig.
 26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Er ist eine eigene Übertragung aus dem Urtext.
 27. **Mehr dazu statt Belegstellen.** Jede weitere Stelle ist ein Sinnabschnitt und sagt in einem Satz, was dort steht.
+28. **Abwechslung in jeder Reihe.** Fragen, die man tippen kann, wechseln mit Zitaten («Wer sagt das?») und W-Fragen, nie dreimal nacheinander dieselbe Form. Dieselbe Art Anregung kommt höchstens zweimal vor, dasselbe Zeichen nur in jedem dritten Abschnitt. Höchstens jede dritte Anregung endet mit einer Frage.
+29. **Zuerst der Schatz im Text.** Ein Ding, ein Geräusch oder ein Satz aus den Versen wird zum Spiel, nicht eine beliebige Bastelidee.
+30. **Der Vers sagt, wer spricht.** Unter jedem Vers zum Mitnehmen steht, wer ihn zu wem sagt. Er beginnt nicht mit «Denn» oder «Und», und «er» und «du» sind ohne die Geschichte klar.
+31. **«Mehr dazu» glättet nichts.** Gott ist genannt, wo er handelt. Israel bleibt Israel. Was eine Person behauptet, bleibt ihre Behauptung. Schweres steht im Satz selbst.
+32. **Für alle machbar.** Niemand braucht Garten, Geschwister, zwei Eltern oder Geld. Ab 10 Jahren gibt es immer auch einen Weg für jemanden, der allein liest. Herd und Ofen bis 12 Jahre nur mit Erwachsenen.
 
 ## Ergebnis der ersten Prüfung
 

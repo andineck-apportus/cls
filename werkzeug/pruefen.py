@@ -111,6 +111,8 @@ def raetsel(wo, x, eigene):
 def mitnehmen(wo, m, bis):
     if not 2 <= len(m['text'].split()) <= bis: f(wo, f"Vers zum Mitnehmen: {len(m['text'].split())} Wörter, höchstens {bis}")
     if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'][-1] not in '.!?': f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
+    if re.match(r'(Denn|Und|Aber|Darum|Doch|Da) ', m['text']): f(wo, f"Vers zum Mitnehmen beginnt mit einem Bindewort: {m['text'][:40]}")
+    if not 2 <= len(m.get('wer', '').split()) <= 9: f(wo, 'Vers zum Mitnehmen: es fehlt, wer das zu wem sagt')
 def zeichen(wo, z, n):
     if len(set(z)) != n or set(z) - ZEICHEN: f(wo, f'Zeichen {z}')
 for r in D['leseplan']['reihen']:
