@@ -26,7 +26,7 @@ def regler(R):
 LUECKEN = json.loads((W / 'werkzeug/luecken.json').read_text(encoding='utf-8'))
 def seite(R, G, NAME, GRUPPEN, band):
     ps = sum(k == 'PSA' for k, _ in G['je'])
-    for l in LUECKEN:   # jede Angabe unter «Was nicht vorkommt» am Plan prüfen
+    for l in LUECKEN:   # jede Angabe unter «Zum Weiterlesen» am Plan prüfen
         for f in l['fehlt']:
             k, b = f.split('.'); a, b = map(int, b.split('-')); da = [c for c in range(a, b + 1) if (k, c) in G['je']]
             assert not da, f'{f}: Kapitel {da} kommen doch vor'
@@ -43,4 +43,4 @@ def seite(R, G, NAME, GRUPPEN, band):
 <p class="legende"><span><i></i>kommt nicht vor</span><span><i style="--p:4"></i>ein Teil der Verse</span><span><i style="--p:10"></i>ganzes Kapitel</span></p>
 <div class="buecher" id="buecher">{b}</div>
 <details class="tab"><summary>Als Tabelle</summary><div><table><thead><tr><th scope="col">Buch</th><th scope="col">Verse im Plan</th><th scope="col">Verse im Buch</th><th scope="col">Kapitel</th></tr></thead><tbody>{t}</tbody></table></div></details>
-<script type="application/json" id="abdeckung">{json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")}</script>''', 'minze') + band(f'<h2>Was nicht vorkommt</h2><p class="vor">Der Leseplan ist eine Auswahl. Diese Teile fehlen ganz oder grösstenteils.</p><div class="luecken">{luecken}</div>')
+<script type="application/json" id="abdeckung">{json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")}</script>''', 'minze') + band(f'<h2>Zum Weiterlesen</h2><p class="vor">Der Leseplan ist eine Auswahl. Diese Teile kommen darin nicht oder nur kurz vor.</p><div class="luecken">{luecken}</div>')
