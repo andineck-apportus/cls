@@ -13,10 +13,11 @@ menge = lambda X: set().union(*(verse(s['usfm']) for x in X for s in x['stellen'
 prozent = lambda n, v: ('unter 1' if 0 < n / v < .01 else f'{100 * n / v:.0f}') + ' %'
 tausend = lambda n: str(n) if n < 10000 else f'{n:,}'.replace(',', '’')
 def zehntel(n, v): return 0 if not n else 10 if n == v else min(9, max(1, round(10 * n / v)))   # voll nur, wenn wirklich jeder Vers dabei ist
+weiter = lambda X: set().union(*(verse(m['stelle']['usfm']) for x in X for m in x.get('mehr', []))) if X else set()   # Stellen unter «Mehr dazu»
 def stand(X):
-    V = menge(X); je = {}
+    V = menge(X); M = V | weiter(X); je = {}
     for k, c, _ in V: je[k, c] = je.get((k, c), 0) + 1
-    return {'v': len(V), 'prozent': prozent(len(V), ALLE), 'kapitel': len(je), 'buecher': len({k for k, _ in je}), 'je': je}
+    return {'v': len(V), 'prozent': prozent(len(V), ALLE), 'kapitel': len(je), 'buecher': len({k for k, _ in je}), 'je': je, 'mit': prozent(len(M), ALLE), 'mitk': len({(k, c) for k, c, _ in M})}
 def kaestchen(k, G): return ''.join(f'<i style="--p:{z}"></i>' if (z := zehntel(G['je'].get((k, c), 0), n)) else '<i></i>' for c, n in enumerate(BUCH[k]['verse'], 1))
 def feld(G): return f'<div class="kap" role="img" aria-label="{G["kapitel"]} von {KAPITEL} Kapiteln der Bibel kommen im Leseplan vor">{"".join(kaestchen(k, G) for k in BUCH)}</div>'
 def regler(R):
@@ -36,10 +37,10 @@ def seite(R, G, NAME, GRUPPEN, band):
     for _, name, von, bis in GRUPPEN:
         b += f'<h2>{name}</h2><ul>' + ''.join(f'<li data-b="{k}"><h3>{"Psalmen" if k == "PSA" else NAME[k]}<span>{prozent(summe(k), sum(BUCH[k]["verse"]))}</span></h3><div class="kap">{kaestchen(k, G)}</div></li>' for k in K[von:bis]) + '</ul>'
     for k in K: t += f'<tr data-b="{k}"><td>{"Psalmen" if k == "PSA" else NAME[k]}</td><td>{tausend(summe(k))}</td><td>{tausend(sum(BUCH[k]["verse"]))}</td><td>{sum(x == k for x, _ in G["je"])} von {len(BUCH[k]["verse"])}</td></tr>'
-    daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']], x['slug']] for r in R for x in r['abschnitte']]}
+    daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']], x['slug'], [m['stelle']['usfm'] for m in x.get('mehr', [])]] for r in R for x in r['abschnitte']]}
     luecken = ''.join(f'<div><h3>{h(l["titel"])}</h3><p>{h(l["text"])}</p></div>' for l in LUECKEN)
     return band(f'''<ul class="zahlen" aria-live="polite"><li><b id="z-p">{G['prozent']}</b><span id="z-v">{tausend(G['v'])} von {tausend(ALLE)} Versen</span></li><li><b id="z-k">{G['kapitel']}</b>von {tausend(KAPITEL)} Kapiteln</li><li><b id="z-b">{G['buecher']}</b>von {len(K)} Büchern</li></ul>
-<div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="plan" aria-pressed="true">Im Leseplan</button><button type="button" data-s="gelesen" aria-pressed="false">Von uns abgehakt</button></div>
+<div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="plan" aria-pressed="true">Im Leseplan</button><button type="button" data-s="mehr" aria-pressed="false">Mit «Mehr dazu»</button><button type="button" data-s="gelesen" aria-pressed="false">Von uns abgehakt</button></div>
 <p class="legende"><span><i></i>kommt nicht vor</span><span><i style="--p:4"></i>ein Teil der Verse</span><span><i style="--p:10"></i>ganzes Kapitel</span></p>
 <div class="buecher" id="buecher">{b}</div>
 <details class="tab"><summary>Als Tabelle</summary><div><table><thead><tr><th scope="col">Buch</th><th scope="col">Verse im Plan</th><th scope="col">Verse im Buch</th><th scope="col">Kapitel</th></tr></thead><tbody>{t}</tbody></table></div></details>

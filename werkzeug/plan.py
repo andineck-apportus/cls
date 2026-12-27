@@ -5,7 +5,7 @@ W = pathlib.Path(__file__).resolve().parent.parent
 ZEICHEN = json.loads((W / 'werkzeug/zeichen.json').read_text(encoding='utf-8'))
 def satz():
     """Alle Zeichen in einer Datei, die der Browser nur einmal lädt"""
-    return '<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in ZEICHEN.items()) + '</svg>'
+    return '<!-- Die meisten Zeichen: Lucide, https://lucide.dev/\n' + (W / 'werkzeug/zeichen-lizenz.txt').read_text(encoding='utf-8').replace('---', '***') + '-->\n<svg xmlns="http://www.w3.org/2000/svg">' + ''.join(f'<symbol id="{k}" viewBox="0 0 24 24">{v}</symbol>' for k, v in ZEICHEN.items()) + '</svg>'
 def bild(Z, r): return f'<span class="bild" aria-hidden="true">' + ''.join(f'<svg><use href="{r}zeichensatz.svg#{z}"/></svg>' for z in Z) + '</span>'
 def ton(a):
     """Ein Satz, der entlastet, statt anzutreiben"""
