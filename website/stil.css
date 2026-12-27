@@ -48,7 +48,8 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 .treppe{align-self:end}.treppe h2{font-size:20px;font-weight:700;letter-spacing:0}.treppe p{font-size:16px}
 .stufen{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:18px 5px;align-items:end;margin-top:16px}
 .stufen a{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;min-height:44px;text-align:center;font-weight:750;font-size:19px;line-height:1;text-decoration:none}
-.stufen a::after{content:"";height:calc(24px + var(--i)*8px);background:var(--stufe);border-radius:6px 6px 0 0;transition:background .15s}
+.stufen a::after{content:"";height:calc(24px + var(--i)*8px);background:var(--stufe);border-radius:6px 6px 0 0}
+.stufen a:hover::after{transition:background .15s}
 .stufen a:hover::after,.stufen a:focus-visible::after,.stufen [aria-current]::after{background:var(--gelb)}
 @media(min-width:900px){
   .buehne>.innen{min-height:clamp(560px,76vh,720px)}.buehne>.innen>*{grid-area:1/1}
