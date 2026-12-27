@@ -115,8 +115,10 @@ def mitnehmen(wo, m, bis):
     if re.match(r'(Denn|Und|Aber|Darum|Doch|Da) ', m['text']): f(wo, f"Vers zum Mitnehmen beginnt mit einem Bindewort: {m['text'][:40]}")
     if not 2 <= len(m.get('wer', '').split()) <= 9: f(wo, 'Vers zum Mitnehmen: es fehlt, wer das zu wem sagt')
 wortlaut = {}
+HAELFTEN = {'ZEP.3.17'}   # langer Vers: ein Abschnitt nimmt die erste Hälfte mit, ein Lesepfad die zweite
 def einheitlich(wo, m):
     '''Derselbe Vers heisst überall gleich, ein Teil davon ist erlaubt: docs/PRUEFUNG.md, Regel 34'''
+    if m['stelle']['usfm'] in HAELFTEN: return
     n = lambda t: re.sub(r'[^\w ]', '', t.lower()); t = n(m['text'])
     for wo2, t2 in wortlaut.setdefault(m['stelle']['usfm'], []):
         if t not in t2 and t2 not in t: f(wo, f"Vers zum Mitnehmen, {m['stelle']['text']}: anderer Wortlaut als in {wo2}")

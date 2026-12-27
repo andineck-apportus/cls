@@ -217,11 +217,11 @@
      "zeichen": "boot",
      "titel": "Kurz vor Morgen auf dem See",
      "satz": "Gegenwind, Wellen, und dann kommt auch noch jemand übers Wasser. Petrus will hin. Zuerst geht es gut, dann schaut er auf den Wind.",
-     "frage": "Petrus geht auf dem Wasser und beginnt zu versinken. Was macht Jesus, noch bevor er etwas sagt?",
-     "antwort": "Er streckt die Hand aus und hält ihn. Erst danach fragt er nach dem Zweifel.",
+     "frage": "Jemand geht nachts übers Wasser. «Ich bin es», ruft Jesus. Was will Petrus da sofort?",
+     "antwort": "Auch aufs Wasser. «Komm!», sagt Jesus, und Petrus steigt aus dem Boot.",
      "fragestelle": {
-      "text": "Mt 14,31",
-      "usfm": "MAT.14.31"
+      "text": "Mt 14,27–29",
+      "usfm": "MAT.14.27-MAT.14.29"
      }
     },
     {
@@ -618,11 +618,11 @@
      "zeichen": "traum",
      "titel": "Ein Wunsch ist frei",
      "satz": "Salomo ist schon König und kommt sich vor wie ein kleiner Junge, der weder aus noch ein weiss. Nachts im Traum darf er sich etwas wünschen.",
-     "frage": "König Salomo darf sich von Gott etwas wünschen. Er will weder Reichtum noch ein langes Leben. Was dann?",
-     "antwort": "Ein Herz, das zuhört, damit er Gut und Böse unterscheiden kann.",
+     "frage": "König Salomo wünscht sich von Gott ein Herz, das zuhört. Was bekommt er noch dazu, ungefragt?",
+     "antwort": "Reichtum und Ehre.",
      "fragestelle": {
-      "text": "1Kön 3,9",
-      "usfm": "1KI.3.9"
+      "text": "1Kön 3,13",
+      "usfm": "1KI.3.13"
      }
     },
     {
@@ -825,11 +825,11 @@
      "zeichen": "traube",
      "titel": "Vierzig Tage dasselbe Land",
      "satz": "Die Kundschafter haben alle dasselbe gesehen. Trotzdem kommen zwei Berichte zurück, die nicht zusammenpassen, und dann noch ein Gerücht.",
-     "frage": "Die Kundschafter bringen aus dem neuen Land eine einzige Traube mit. Wie tragen sie die nach Hause?",
-     "antwort": "Zu zweit an einer Stange.",
+     "frage": "Einige Kundschafter erzählen von Riesen im neuen Land. Wie klein kamen sie sich daneben vor?",
+     "antwort": "Wie Heuschrecken.",
      "fragestelle": {
-      "text": "4Mo 13,23",
-      "usfm": "NUM.13.23"
+      "text": "4Mo 13,33",
+      "usfm": "NUM.13.33"
      }
     },
     {
@@ -1093,11 +1093,11 @@
      "zeichen": "muenzen",
      "titel": "Teures Öl, grosser Streit",
      "satz": "Mitten beim Essen giesst Maria kostbares Öl über die Füsse von Jesus. Judas rechnet sofort vor, was man mit dem Geld hätte machen können.",
-     "frage": "Maria giesst ein Pfund kostbares Öl über die Füsse von Jesus. Wie weit riecht man es?",
-     "antwort": "Durch das ganze Haus.",
+     "frage": "Judas hat den Preis von Marias Öl sofort im Kopf. Wie viel hätte man dafür bekommen?",
+     "antwort": "Dreihundert Denare. Ein Denar war etwa der Lohn für einen Tag.",
      "fragestelle": {
-      "text": "Joh 12,3",
-      "usfm": "JHN.12.3"
+      "text": "Joh 12,5",
+      "usfm": "JHN.12.5"
      }
     },
     {
@@ -1509,8 +1509,8 @@
      "zeichen": "traene",
      "titel": "Warum weinst du?",
      "satz": "Maria aus Magdala steht am leeren Grab und weint. Sie will nur wissen, wohin man den Toten gebracht hat. Da sagt jemand ihren Namen.",
-     "frage": "Maria aus Magdala sucht am Grab nach Jesus. Dann steht er vor ihr, und sie erkennt ihn nicht. Für wen hält sie ihn?",
-     "antwort": "Für den Gärtner. Erst als er ihren Namen sagt, erkennt sie ihn.",
+     "frage": "Maria aus Magdala hält Jesus für den Gärtner. Mit welchem einzigen Wort merkt sie, wer er ist?",
+     "antwort": "Mit ihrem Namen. Er sagt: «Maria.»",
      "fragestelle": {
       "text": "Joh 20,15–16",
       "usfm": "JHN.20.15-JHN.20.16"
@@ -1731,11 +1731,11 @@
      "zeichen": "faden",
      "titel": "Die dreifache Schnur",
      "satz": "Zwei wärmen sich in der Nacht, zwei helfen sich auf, zwei können sich wehren. Daneben sieht der Prediger einen, der alles hat ausser jemandem.",
-     "frage": "Im Buch Prediger schuftet einer ohne Ende, hat aber weder Sohn noch Bruder. Was fragt er sich?",
-     "antwort": "«Für wen mühe ich mich eigentlich ab?»",
+     "frage": "Zwei sind besser dran als einer, sagt der Prediger. Was fragt er, wenn es ums Schlafen geht?",
+     "antwort": "Wie soll einer allein warm werden?",
      "fragestelle": {
-      "text": "Pred 4,8",
-      "usfm": "ECC.4.8"
+      "text": "Pred 4,11",
+      "usfm": "ECC.4.11"
      }
     },
     {
@@ -1880,11 +1880,11 @@
      "zeichen": "gespraech",
      "titel": "Marta reicht es",
      "satz": "Jesus ist zu Besuch. Marta rennt, ihre Schwester Maria sitzt da und hört zu. Irgendwann platzt Marta der Kragen.",
-     "frage": "Marta hat alle Hände voll zu tun, ihre Schwester Maria hört nur zu. Bei wem beschwert sich Marta?",
-     "antwort": "Bei Jesus, ihrem Gast. Er soll Maria zum Helfen schicken.",
+     "frage": "Marta hat alle Hände voll zu tun und beschwert sich bei Jesus. Womit fängt seine Antwort an?",
+     "antwort": "Mit ihrem Namen, gleich zweimal: Marta, Marta.",
      "fragestelle": {
-      "text": "Lk 10,40",
-      "usfm": "LUK.10.40"
+      "text": "Lk 10,41",
+      "usfm": "LUK.10.41"
      }
     },
     {
@@ -2014,11 +2014,11 @@
      "zeichen": "muenzen",
      "titel": "Die von der elften Stunde",
      "satz": "Ein Weinbergbesitzer holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger.",
-     "frage": "Einige arbeiten den ganzen Tag im Weinberg, andere nur eine Stunde. Wer bekommt seinen Lohn zuerst?",
-     "antwort": "Die Letzten. Und zwar gleich viel wie nachher die Ersten.",
+     "frage": "Alle bekommen gleich viel, auch wer nur eine Stunde im Weinberg war. Was antwortet der Besitzer denen, die sich beschweren?",
+     "antwort": "Ich tue dir kein Unrecht. Oder bist du neidisch, weil ich gütig bin?",
      "fragestelle": {
-      "text": "Mt 20,8–10",
-      "usfm": "MAT.20.8-MAT.20.10"
+      "text": "Mt 20,11–15",
+      "usfm": "MAT.20.11-MAT.20.15"
      }
     },
     {
@@ -2133,11 +2133,11 @@
      "zeichen": "menschen",
      "titel": "Drei Freunde auf dem Boden",
      "satz": "Hiob ist so krank, dass ihn seine Freunde von weitem nicht erkennen. Sie sind extra gekommen, um ihn zu trösten. Sie weinen laut und setzen sich zu ihm.",
-     "frage": "Hiob geht es elend. Seine drei Freunde sitzen sieben Tage und Nächte bei ihm. Was sagen sie in dieser Zeit?",
-     "antwort": "Kein Wort. Sie sehen, wie gross sein Schmerz ist.",
+     "frage": "Drei Freunde wollen Hiob trösten. Schon von weitem sehen sie ihn. Warum weinen sie laut?",
+     "antwort": "Sie erkennen ihn nicht mehr, so krank ist er.",
      "fragestelle": {
-      "text": "Hiob 2,13",
-      "usfm": "JOB.2.13"
+      "text": "Hiob 2,12",
+      "usfm": "JOB.2.12"
      }
     },
     {
@@ -2504,11 +2504,11 @@
      "zeichen": "zelt",
      "titel": "Gold, Holz und Geist",
      "satz": "Gott nennt Mose einen Namen: Bezalel. Er und Oholiab sollen das heilige Zelt ausstatten, vom Leuchter bis zu den Kleidern der Priester.",
-     "frage": "Gott hat den Handwerker Bezalel mit seinem Geist erfüllt. Was kann er dadurch?",
-     "antwort": "Entwürfe machen und Gold, Silber, Bronze, Steine und Holz bearbeiten.",
+     "frage": "Gott ruft Bezalel, einen Handwerker, beim Namen. Womit hat er ihn erfüllt?",
+     "antwort": "Mit seinem Geist, damit er entwerfen und bauen kann.",
      "fragestelle": {
-      "text": "2Mo 31,3–5",
-      "usfm": "EXO.31.3-EXO.31.5"
+      "text": "2Mo 31,2–5",
+      "usfm": "EXO.31.2-EXO.31.5"
      }
     },
     {
@@ -2717,7 +2717,7 @@
      "text": "Zef 3,17",
      "usfm": "ZEP.3.17"
     },
-    "text": "Er ist still in seiner Liebe, er jubelt über dich mit lauter Stimme.",
+    "text": "Er wird still sein in seiner Liebe. Mit lauter Stimme wird er über dich jubeln.",
     "wer": "der Prophet Zefanja über Gott und Jerusalem"
    },
    "hinweis": "Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht). In Psalm 137 fehlen die Racheverse am Schluss."
@@ -2742,11 +2742,11 @@
      "zeichen": "horn",
      "titel": "Sieben sind es nicht",
      "satz": "Eliab ist gross, und Samuel ist sicher: Der wird König. Gott aber schaut ins Herz. Dann kommt der Jüngste, und der Text schwärmt doch von seinen Augen.",
-     "frage": "Der Prophet Samuel sucht unter Isais Söhnen einen König. Sieben stehen da, der richtige fehlt. Wo ist er?",
-     "antwort": "Draussen, er hütet die Schafe.",
+     "frage": "Samuel sieht den grossen Eliab und ist sicher: Der wird König. Was sagt Gott zu ihm?",
+     "antwort": "Schau nicht auf sein Aussehen und auf seine Grösse.",
      "fragestelle": {
-      "text": "1Sam 16,11",
-      "usfm": "1SA.16.11"
+      "text": "1Sam 16,6–7",
+      "usfm": "1SA.16.6-1SA.16.7"
      }
     },
     {
@@ -2985,7 +2985,7 @@
      "text": "Neh 8,10",
      "usfm": "NEH.8.10"
     },
-    "text": "Die Freude am HERRN ist eure Zuflucht.",
+    "text": "Die Freude am HERRN ist eure Burg.",
     "wer": "zum Volk, das beim Vorlesen weint"
    },
    "hinweis": "Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben."
@@ -3104,7 +3104,7 @@
      "text": "Klgl 3,22–23",
      "usfm": "LAM.3.22-LAM.3.23"
     },
-    "text": "Sein Erbarmen ist nicht zu Ende, jeden Morgen ist es neu.",
+    "text": "Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu.",
     "wer": "aus einem Klagelied über Jerusalem"
    },
    "hinweis": "Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut. Erlebst du Gewalt oder magst nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
