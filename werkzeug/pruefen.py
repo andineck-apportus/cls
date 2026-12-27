@@ -109,6 +109,7 @@ def raetsel(wo, x, eigene):
     if fragen.setdefault(x['frage'], wo) != wo: f(wo, f"Rate-Frage doppelt, auch in {fragen[x['frage']]}")
     if not verse(x['fragestelle']) <= set().union(*map(verse, eigene)): f(wo, f"Antwort steht nicht im Abschnitt: {x['fragestelle']['text']}")
 def mitnehmen(wo, m, bis):
+    if m['stelle']['usfm'] == 'JHN.3.16': bis = 26  # nur ganz: ohne «ewiges Leben» wäre der Vers unvollständig (docs/ENTSCHEIDE.md, 24)
     if not 2 <= len(m['text'].split()) <= bis: f(wo, f"Vers zum Mitnehmen: {len(m['text'].split())} Wörter, höchstens {bis}")
     if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'][-1] not in '.!?': f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
     if re.match(r'(Denn|Und|Aber|Darum|Doch|Da) ', m['text']): f(wo, f"Vers zum Mitnehmen beginnt mit einem Bindewort: {m['text'][:40]}")
