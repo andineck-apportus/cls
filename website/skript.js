@@ -84,14 +84,14 @@ const T=$('#abdeckung');
 if(T){
   const {v:V,n:N,a:P}=JSON.parse(T.textContent),K=Object.keys(V),gesamt=K.reduce((s,k)=>s+V[k].reduce((a,b)=>a+b),0),tsd=n=>n<1e4?String(n):String(n).replace(/\B(?=(\d{3})+$)/g,'’');
   // je Abschnitt: Kapitel → Verse
-  for(const p of P)p[3]=p[3].map(u=>{const [a,b]=u.split('-'),[k,c,x]=a.split('.'),[,d,y]=(b||a).split('.');return [k,+c,+x,+d,+y];});
+  for(const p of P)for(const n of [3,5])p[n]=p[n].map(u=>{const [a,b]=u.split('-'),[k,c,x]=a.split('.'),[,d,y]=(b||a).split('.');return [k,+c,+x,+d,+y];});
   let da=new Set();try{da=new Set(JSON.parse(localStorage.getItem('cls-gelesen')||'[]'));}catch{}
   const pro=(n,m)=>(n&&n/m<.01?'unter 1':Math.round(100*n/m))+' %',Z=new Map($$('.buecher li').map(li=>[li.dataset.b,{li,i:$$('.kap i',li),s:$('h3 span',li)}])),R=new Map($$('.tab tbody tr').map(r=>[r.dataset.b,r.cells])),B=$$('.regler button'),S=$$('.sicht button');
   let bis=+B.at(-1).dataset.a,sicht=new URLSearchParams(location.search).get('sicht')==='gelesen'?'gelesen':'plan',wo;
   const sammle=(bis,sicht)=>{
     const w=new Map();
-    for(const [a,id,t,st,u] of P){if(a>bis||(sicht==='gelesen'&&!da.has(id)))continue;
-      for(const [k,c,x,d,y] of st)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++)e.v.add(z);e.t.set(id,[a,t,u]);}}
+    for(const [a,id,t,st,u,mz] of P){if(a>bis||(sicht==='gelesen'&&!da.has(id)))continue;
+      for(const [k,c,x,d,y] of sicht==='mehr'?[...st,...mz]:st)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++)e.v.add(z);e.t.set(id,[a,t,u]);}}
     return w;};
   const summe=w=>[...w.values()].reduce((s,e)=>s+e.v.size,0);
   const male=()=>{
