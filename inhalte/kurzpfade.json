@@ -2,5 +2,3112 @@
  "titel": "Kurze Lesepfade",
  "zweck": "Eine Frage, fünf bis sieben Bibelstellen, wenig Text. Ab 10 Jahren.",
  "stand": "2026-12-27",
- "pfade": []
+ "pfade": [
+  {
+   "id": "K-freunde",
+   "titel": "Wer hält zu mir?",
+   "kurz": "Freundschaft, Streit und wer bleibt",
+   "ab": 10,
+   "zeichen": [
+    "helfen",
+    "bogen",
+    "faden"
+   ],
+   "einleitung": "Es gibt Leute, mit denen man lacht, und Leute, die bleiben, wenn es schwierig wird. Manchmal sind es dieselben. Hier brechen vier ein Dach auf, zwei erfinden ein Geheimzeichen, und drei reden im falschen Moment zu viel.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Mk 2,1–12",
+      "usfm": "MRK.2.1-MRK.2.12"
+     },
+     "zeichen": "haus",
+     "titel": "Kein Platz mehr vor der Tür",
+     "satz": "Ein Gelähmter soll zu Jesus, aber das Haus ist voll bis vor die Tür. Die vier, die ihn tragen, haben eine andere Idee.",
+     "frage": "Vier Männer lassen einen Gelähmten durchs Dach zu Jesus hinunter. Was trägt er am Ende selber hinaus?",
+     "antwort": "Die Matte, auf der er gelegen hat.",
+     "fragestelle": {
+      "text": "Mk 2,11–12",
+      "usfm": "MRK.2.11-MRK.2.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 2,11–13",
+      "usfm": "JOB.2.11-JOB.2.13"
+     },
+     "zeichen": "trauer",
+     "titel": "Drei Freunde machen etwas ab",
+     "satz": "Hiob hat fast alles verloren. Drei Freunde wollen ihn trösten. Von weitem erkennen sie ihn nicht einmal, und dann weinen sie laut.",
+     "frage": "Drei Freunde besuchen Hiob, dem es furchtbar geht. Was sagen sie die ersten sieben Tage lang zu ihm?",
+     "antwort": "Kein Wort. Sie sitzen einfach bei ihm auf dem Boden.",
+     "fragestelle": {
+      "text": "Hiob 2,13",
+      "usfm": "JOB.2.13"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 19,13–22",
+      "usfm": "JOB.19.13-JOB.19.22"
+     },
+     "zeichen": "reden",
+     "titel": "Von allen verlassen",
+     "satz": "Inzwischen geben dieselben Freunde Hiob die Schuld. Er zählt auf, wer ihn alles im Stich gelassen hat, und meint: Dahinter steckt Gott.",
+     "frage": "Hiob zählt auf, wer nichts mehr von ihm wissen will. Wer gibt ihm keine Antwort, obwohl er ihn ruft?",
+     "antwort": "Sein eigener Diener. Hiob muss ihn sogar anflehen.",
+     "fragestelle": {
+      "text": "Hiob 19,16",
+      "usfm": "JOB.19.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Sam 20,18–42",
+      "usfm": "1SA.20.18-1SA.20.42"
+     },
+     "zeichen": "bogen",
+     "titel": "Der Junge, der die Pfeile holt",
+     "satz": "König Saul will David töten. Sein Sohn Jonatan ist Davids bester Freund. Auf dem Feld schiesst Jonatan Pfeile ab, und nur zwei verstehen, was das heisst.",
+     "frage": "Jonatan warnt seinen Freund David mit einem Geheimzeichen. Was heisst es, wenn der Pfeil weiter draussen liegt?",
+     "antwort": "Geh, denn der HERR schickt dich fort.",
+     "fragestelle": {
+      "text": "1Sam 20,22",
+      "usfm": "1SA.20.22"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 4,9–12",
+      "usfm": "ECC.4.9-ECC.4.12"
+     },
+     "zeichen": "faden",
+     "titel": "Zwei sind besser dran als einer",
+     "satz": "Der Prediger hat handfeste Gründe, nicht allein zu bleiben: hinfallen, frieren, angegriffen werden. Und am Schluss redet er plötzlich von dreien.",
+     "frage": "Zwei haben es besser als einer, findet der Prediger. Welchen Vorteil haben sie beim Schlafen?",
+     "antwort": "Sie geben einander warm.",
+     "fragestelle": {
+      "text": "Pred 4,11",
+      "usfm": "ECC.4.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Spr 27,5–10",
+      "usfm": "PRO.27.5-PRO.27.10"
+     },
+     "zeichen": "vogel",
+     "titel": "Ein Vogel weit weg vom Nest",
+     "satz": "Kurze Sätze über Freunde und Nachbarn: was wehtun darf, was so guttut wie Parfüm und wer da ist, wenn alles schiefläuft.",
+     "frage": "Was ist laut den Sprüchen besser als Liebe, die sich versteckt?",
+     "antwort": "Jemand, der dir offen die Meinung sagt.",
+     "fragestelle": {
+      "text": "Spr 27,5",
+      "usfm": "PRO.27.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 15,9–17",
+      "usfm": "JHN.15.9-JHN.15.17"
+     },
+     "zeichen": "frucht",
+     "titel": "Nicht mehr Knechte",
+     "satz": "Am letzten Abend vor seinem Tod gibt Jesus seinen Jüngern einen neuen Namen. Sie dürfen jetzt wissen, worum es geht.",
+     "frage": "Jesus erklärt den Unterschied zwischen einem Knecht und einem Freund. Was weiss der Knecht nicht?",
+     "antwort": "Was sein Herr tut. Seinen Freunden hat Jesus alles gesagt.",
+     "fragestelle": {
+      "text": "Joh 15,15",
+      "usfm": "JHN.15.15"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Eine Freundin macht einen grossen Fehler. Sagst du es ihr ins Gesicht, oder bleibst du still an ihrer Seite?",
+    "a": "Sagen: Offene Kritik ist besser als Liebe, die sich versteckt (Spr 27,5).",
+    "b": "Dableiben: Hiobs Freunde sassen sieben Tage schweigend bei ihm. Schlimm wurde es erst, als sie redeten (Hiob 2,13; 19,22)."
+   },
+   "anregung": "Schick jemandem, der zu dir gehalten hat, eine Nachricht mit einer Erinnerung, über die ihr beide lachen müsst. Oder erfindet zu zweit ein Geheimzeichen wie Jonatan und David und braucht es diese Woche vor allen Leuten.",
+   "merkvers": {
+    "stelle": {
+     "text": "Pred 4,12",
+     "usfm": "ECC.4.12"
+    },
+    "text": "Ein dreifacher Faden reisst nicht so schnell.",
+    "wer": "aus dem Buch Prediger"
+   },
+   "hinweis": "Hiob hat fast alles verloren, und viele lassen ihn allein. In 1Sam 20,33 wirft König Saul den Speer nach seinem eigenen Sohn; Jonatan kommt davon. Stationen darfst du überspringen. Fühlst du dich allein gelassen oder tut dir jemand weh, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-angst",
+   "titel": "Wohin mit der Angst?",
+   "kurz": "Herzklopfen in der Bibel",
+   "ab": 10,
+   "zeichen": [
+    "boot",
+    "traene",
+    "tuer"
+   ],
+   "einleitung": "Angst haben hier alle einmal: ein schlauer Bruder, ein König, ein Fischer auf dem See, sogar Jesus. Der eine plant, der andere sagt es laut, einer schreit. Vielleicht ist etwas dabei, das du kennst.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Mo 32,4–13",
+      "usfm": "GEN.32.3-GEN.32.12"
+     },
+     "zeichen": "kamel",
+     "titel": "Vierhundert Mann kommen",
+     "satz": "Jakob hat seinen Bruder Esau vor zwanzig Jahren betrogen. Jetzt kommt der ihm mit vierhundert Mann entgegen. Jakob rechnet, plant und betet.",
+     "frage": "Jakob hat Angst vor seinem Bruder Esau. Warum teilt er seine Leute und Tiere in zwei Lager auf?",
+     "antwort": "Wenn das eine angegriffen wird, kann das andere entkommen.",
+     "fragestelle": {
+      "text": "1Mo 32,8–9",
+      "usfm": "GEN.32.7-GEN.32.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 56",
+      "usfm": "PSA.56.1-PSA.56.13"
+     },
+     "zeichen": "traene",
+     "titel": "Am Tag, an dem ich mich fürchte",
+     "satz": "David ist in der Stadt seiner Feinde gelandet. Man lauert ihm auf und verdreht seine Worte. Er hat Angst, und er vertraut, beides im selben Satz.",
+     "frage": "In Psalm 56 hat jemand Angst und weint. Worin soll Gott seine Tränen aufbewahren?",
+     "antwort": "In einem Schlauch aus Leder, wie man ihn sonst für Wein oder Milch brauchte.",
+     "fragestelle": {
+      "text": "Ps 56,9",
+      "usfm": "PSA.56.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Chr 20,1–17",
+      "usfm": "2CH.20.1-2CH.20.17"
+     },
+     "zeichen": "krone",
+     "titel": "Der König ruft alle zusammen",
+     "satz": "Ein Heer ist im Anmarsch, und König Joschafat bekommt Angst. Er versteckt sie nicht, sondern betet laut vor dem ganzen Volk, auch vor den kleinen Kindern.",
+     "frage": "König Joschafat hat Angst und betet vor seinem ganzen Volk. Was gibt er dabei offen zu?",
+     "antwort": "Dass sie keine Kraft haben und nicht wissen, was sie tun sollen.",
+     "fragestelle": {
+      "text": "2Chr 20,12",
+      "usfm": "2CH.20.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 14,32–42",
+      "usfm": "MRK.14.32-MRK.14.42"
+     },
+     "zeichen": "kelch",
+     "titel": "Bleibt hier und wacht",
+     "satz": "Es ist Nacht, und Jesus weiss, was kommt. Ihm wird angst. Er bittet seinen Vater, es möge an ihm vorübergehen, und überlässt ihm doch die Entscheidung.",
+     "frage": "Jesus hat Angst und bittet drei Freunde, mit ihm wach zu bleiben. Wie findet er sie, als er zurückkommt?",
+     "antwort": "Sie schlafen. Ihre Augen sind ganz schwer.",
+     "fragestelle": {
+      "text": "Mk 14,37–40",
+      "usfm": "MRK.14.37-MRK.14.40"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 14,22–33",
+      "usfm": "MAT.14.22-MAT.14.33"
+     },
+     "zeichen": "boot",
+     "titel": "Kurz vor Morgen auf dem See",
+     "satz": "Gegenwind, Wellen, und dann kommt auch noch jemand übers Wasser. Petrus will hin. Zuerst geht es gut, dann schaut er auf den Wind.",
+     "frage": "Petrus geht auf dem Wasser und beginnt zu versinken. Was macht Jesus, noch bevor er etwas sagt?",
+     "antwort": "Er streckt die Hand aus und hält ihn. Erst danach fragt er nach dem Zweifel.",
+     "fragestelle": {
+      "text": "Mt 14,31",
+      "usfm": "MAT.14.31"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 20,19–23",
+      "usfm": "JHN.20.19-JHN.20.23"
+     },
+     "zeichen": "tuer",
+     "titel": "Hinter verschlossenen Türen",
+     "satz": "Nach dem Tod von Jesus schliessen sich die Jünger ein, aus Angst vor «den Juden». Dabei sind sie selber Juden. Auf einmal steht er mitten im Raum.",
+     "frage": "Die Jünger haben sich aus Angst eingeschlossen. Was sagt Jesus, als er plötzlich mitten im Raum steht?",
+     "antwort": "«Friede euch!» Er sagt es gleich zweimal.",
+     "fragestelle": {
+      "text": "Joh 20,19–21",
+      "usfm": "JHN.20.19-JHN.20.21"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Was hilft mehr gegen Angst: ein guter Plan oder loslassen?",
+    "a": "Ein Plan: Jakob teilt zuerst seine Leute in zwei Lager auf, dann betet er (1Mo 32,8–10).",
+    "b": "Loslassen: Joschafat hat keinen Plan und schaut auf Gott (2Chr 20,12)."
+   },
+   "anregung": "Stell dir eine Playlist für Momente mit Herzklopfen zusammen: drei Stücke, die dich ruhig machen, und eins, bei dem du laut mitsingst. Oder frag jemanden, den du mutig findest, wovor diese Person Angst hat.",
+   "merkvers": {
+    "stelle": {
+     "text": "Ps 56,4",
+     "usfm": "PSA.56.3"
+    },
+    "text": "Am Tag, an dem ich mich fürchte, vertraue ich auf dich.",
+    "wer": "David in einem Lied zu Gott"
+   },
+   "hinweis": "Hier geht es um Angst, auch um Jesus in der Nacht vor seinem Tod. Wenn deine Angst nicht weggeht, musst du sie nicht allein tragen: Sag es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-wert",
+   "titel": "Was bin ich wert?",
+   "kurz": "Zwischen Spatzen und Sternen",
+   "ab": 12,
+   "zeichen": [
+    "vogel",
+    "sterne",
+    "schaf"
+   ],
+   "einleitung": "Noten, Likes, Grösse, Geld: Dauernd misst jemand. Auch in der Bibel wird gezählt, aber seltsam: Spatzen, Haare, Schafe. Einer findet sogar, Gott schaue viel zu genau hin.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Sam 16,1–13",
+      "usfm": "1SA.16.1-1SA.16.13"
+     },
+     "zeichen": "horn",
+     "titel": "Sind das alle?",
+     "satz": "Samuel soll einen von Isais Söhnen zum König salben. Sieben treten vor, der erste sieht genau richtig aus. Gott hat keinen davon ausgewählt. Da fragt Samuel nach.",
+     "frage": "Samuel sucht unter Isais Söhnen einen König. Einen hat der Vater gar nicht gerufen. Was macht der gerade?",
+     "antwort": "Er hütet die Schafe. Es ist David, der Jüngste.",
+     "fragestelle": {
+      "text": "1Sam 16,11",
+      "usfm": "1SA.16.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 12,6–7",
+      "usfm": "LUK.12.6-LUK.12.7"
+     },
+     "zeichen": "vogel",
+     "titel": "Was ein Spatz kostet",
+     "satz": "Spatzen kosten fast nichts. Jesus redet davon, weil seine Leute mit Verfolgung rechnen müssen. Keinen einzigen vergisst Gott, sagt er.",
+     "frage": "Bei Matthäus bekommt man für eine kleine Münze zwei Spatzen. Wie viele sind es bei Lukas für zwei Münzen?",
+     "antwort": "Fünf. Und auch der geschenkte fünfte ist bei Gott nicht vergessen.",
+     "fragestelle": {
+      "text": "Lk 12,6",
+      "usfm": "LUK.12.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 8",
+      "usfm": "PSA.8.1-PSA.8.9"
+     },
+     "zeichen": "sterne",
+     "titel": "Mond, Sterne und ich",
+     "satz": "Jemand schaut in den Nachthimmel und fragt sich, was da ein Mensch noch zählt. Dann staunt er, was Gott diesem kleinen Wesen anvertraut.",
+     "frage": "In Psalm 8 schaut jemand zu Mond und Sternen hinauf. Womit hat Gott den Himmel gemacht, sagt er?",
+     "antwort": "Mit den Fingern.",
+     "fragestelle": {
+      "text": "Ps 8,4",
+      "usfm": "PSA.8.3"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 7,17–19",
+      "usfm": "JOB.7.17-JOB.7.19"
+     },
+     "zeichen": "auge",
+     "titel": "Schau endlich weg",
+     "satz": "Hiob geht es elend. Er fragt fast dasselbe wie Psalm 8, nur bitter: Was ist der Mensch, dass du ihn jeden Augenblick prüfst?",
+     "frage": "Hiob findet, Gott schaue ihm viel zu genau zu. Wofür reicht die Pause nicht einmal?",
+     "antwort": "Um einmal den Speichel hinunterzuschlucken.",
+     "fragestelle": {
+      "text": "Hiob 7,19",
+      "usfm": "JOB.7.19"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 15,1–7",
+      "usfm": "LUK.15.1-LUK.15.7"
+     },
+     "zeichen": "schaf",
+     "titel": "Eins von hundert",
+     "satz": "Einige murren, weil Jesus mit den falschen Leuten isst. Er antwortet mit einem Hirten, der neunundneunzig Schafe stehen lässt.",
+     "frage": "Ein Hirt findet sein verlorenes Schaf. Wie bringt er es nach Hause?",
+     "antwort": "Auf den Schultern, und zwar voller Freude.",
+     "fragestelle": {
+      "text": "Lk 15,5",
+      "usfm": "LUK.15.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Phlm 8–21",
+      "usfm": "PHM.1.8-PHM.1.21"
+     },
+     "zeichen": "brief",
+     "titel": "Schreib es auf meine Rechnung",
+     "satz": "Der Sklave Onesimus ist von seinem Herrn weg. Paulus, selber gefangen, schickt ihn mit einem Brief zurück. Darin steht eine Bitte, die alles verändern kann.",
+     "frage": "Paulus schickt den Sklaven Onesimus mit einem Brief zu seinem Herrn. Als was soll der ihn aufnehmen?",
+     "antwort": "Nicht mehr als Sklaven, sondern als geliebten Bruder.",
+     "fragestelle": {
+      "text": "Phlm 16",
+      "usfm": "PHM.1.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jes 49,13–16",
+      "usfm": "ISA.49.13-ISA.49.16"
+     },
+     "zeichen": "kind",
+     "titel": "Kann eine Mutter ihr Kind vergessen?",
+     "satz": "Die Stadt Zion klagt: Gott hat mich vergessen. Gott antwortet: Vergisst eine Mutter ihr Kind? Und selbst wenn, ich vergesse dich nicht.",
+     "frage": "Die Stadt Zion meint, Gott habe sie vergessen. Wohin hat er sie gezeichnet?",
+     "antwort": "In seine Handflächen. Ihre Mauern hat er immer vor Augen.",
+     "fragestelle": {
+      "text": "Jes 49,16",
+      "usfm": "ISA.49.16"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Wäre es schön, wenn dich jemand ganz genau kennt, bis auf jedes Haar?",
+    "a": "Ja: Dann ist man nicht vergessen, nicht einmal als fünfter Spatz (Lk 12,6–7).",
+    "b": "Nein: Hiob will, dass Gott endlich einmal wegschaut (Hiob 7,19)."
+   },
+   "anregung": "Schau heute Nacht so lange in den Himmel, bis du zehn Sterne gefunden hast. Oder schick jemandem, der oft übersehen wird, eine Nachricht: eine einzige Sache, die du an dieser Person richtig gut findest.",
+   "merkvers": {
+    "stelle": {
+     "text": "Lk 12,7",
+     "usfm": "LUK.12.7"
+    },
+    "text": "Fürchtet euch nicht! Ihr seid mehr wert als viele Spatzen.",
+    "wer": "Jesus zu seinen Jüngern"
+   },
+   "hinweis": "Hiob hat fast alles verloren und will nicht mehr leben. Station vier kannst du überspringen. Am Schluss antwortet ihm Gott, und Hiob lebt weiter (Hiob 38,1; 42,16). Wenn du selbst nicht mehr leben möchtest oder denkst, du seist nichts wert, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-geld",
+   "titel": "Zählt, was ich habe?",
+   "kurz": "Vom Haben, Fehlen und Teilen",
+   "ab": 10,
+   "zeichen": [
+    "muenzen",
+    "waage",
+    "krug"
+   ],
+   "einleitung": "Fast überall zählt, wer was hat. Auch in der Bibel geht es ständig darum: um Reiche, Arme, Betrüger und einen, der vor lauter Besitz nicht schlafen kann. Einig sind sich die Stimmen nicht. Hör sie dir der Reihe nach an.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Lk 12,13–21",
+      "usfm": "LUK.12.13-LUK.12.21"
+     },
+     "zeichen": "aehre",
+     "titel": "Der Mann mit den zu kleinen Scheunen",
+     "satz": "Zwei Brüder streiten ums Erbe, und Jesus soll entscheiden. Er erzählt lieber von einem Reichen, der für viele Jahre plant. Gott sagt ihm: Es bleibt nur diese Nacht.",
+     "frage": "Ein reicher Mann will grössere Scheunen bauen und dann nur noch geniessen. Mit wem bespricht er das?",
+     "antwort": "Nur mit sich selbst. Er redet sogar seine eigene Seele an.",
+     "fragestelle": {
+      "text": "Lk 12,17–19",
+      "usfm": "LUK.12.17-LUK.12.19"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kön 4,1–7",
+      "usfm": "2KI.4.1-2KI.4.7"
+     },
+     "zeichen": "krug",
+     "titel": "Fast nichts im Haus",
+     "satz": "Eine Witwe hat Schulden, und der Geldgeber will ihre zwei Kinder als Sklaven holen. Der Prophet Elischa fragt sie: Was hast du noch im Haus?",
+     "frage": "Eine arme Witwe hat nur noch einen Krug Öl. Was soll sie bei allen Nachbarn ausleihen?",
+     "antwort": "Leere Gefässe, und zwar nicht zu wenige.",
+     "fragestelle": {
+      "text": "2Kön 4,3",
+      "usfm": "2KI.4.3"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mi 6,9–12",
+      "usfm": "MIC.6.9-MIC.6.12"
+     },
+     "zeichen": "waage",
+     "titel": "Reich mit falscher Waage",
+     "satz": "Beim Abwägen wird gemogelt: Das Mass ist zu klein, die Waage stimmt nicht. Gott fragt durch Micha, ob er das einfach durchgehen lassen soll.",
+     "frage": "Der Prophet Micha regt sich über Betrug beim Abwägen auf. Was steckt im Beutel der Betrüger?",
+     "antwort": "Falsche Gewichtssteine. So stimmt die Waage nie.",
+     "fragestelle": {
+      "text": "Mi 6,11",
+      "usfm": "MIC.6.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 5,9–19",
+      "usfm": "ECC.5.10-ECC.5.20"
+     },
+     "zeichen": "essen",
+     "titel": "Viel Geld, viele Mitesser",
+     "satz": "Der Prediger hat Reiche beobachtet: Je mehr sie haben, desto mehr Leute essen mit. Sein Rat überrascht: essen, trinken und Freude haben an dem, was da ist.",
+     "frage": "Der Prediger vergleicht einen Arbeiter mit einem Reichen. Wer von beiden schläft besser?",
+     "antwort": "Der Arbeiter, ob er wenig oder viel isst. Den Reichen hält sein Überfluss wach.",
+     "fragestelle": {
+      "text": "Pred 5,11",
+      "usfm": "ECC.5.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 12,1–8",
+      "usfm": "JHN.12.1-JHN.12.8"
+     },
+     "zeichen": "nase",
+     "titel": "Der Duft im ganzen Haus",
+     "satz": "Maria, die Schwester von Marta, salbt Jesus die Füsse mit einem Öl, das fast einen Jahreslohn wert ist. Judas rechnet laut vor, was man damit hätte tun können.",
+     "frage": "Judas will das teure Salböl lieber für die Armen verkaufen. Warum glaubt ihm das Johannesevangelium nicht?",
+     "antwort": "Er verwaltet die Kasse und nimmt selber Geld heraus.",
+     "fragestelle": {
+      "text": "Joh 12,6",
+      "usfm": "JHN.12.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Spr 30,7–9",
+      "usfm": "PRO.30.7-PRO.30.9"
+     },
+     "zeichen": "brot",
+     "titel": "Zwei Bitten, mehr nicht",
+     "satz": "Ein ungewöhnliches Gebet: weder arm sein noch reich. Der Beter kennt sich und sagt offen, was sonst aus ihm werden könnte.",
+     "frage": "In den Sprüchen bittet jemand Gott: Mach mich weder arm noch reich. Was will er stattdessen haben?",
+     "antwort": "Einfach das Brot, das für ihn bestimmt ist.",
+     "fragestelle": {
+      "text": "Spr 30,8",
+      "usfm": "PRO.30.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 19,1–10",
+      "usfm": "LUK.19.1-LUK.19.10"
+     },
+     "zeichen": "baum",
+     "titel": "Zachäus rechnet laut",
+     "satz": "Zachäus ist Oberzöllner, reich und klein. Er klettert auf einen Baum, um Jesus zu sehen. Dann hat er plötzlich einen Gast, und alle murren.",
+     "frage": "Der reiche Zöllner Zachäus will erpresstes Geld zurückgeben. Wie viel bekommt jeder zurück?",
+     "antwort": "Das Vierfache. Und die Hälfte von allem, was er hat, bekommen die Armen.",
+     "fragestelle": {
+      "text": "Lk 19,8",
+      "usfm": "LUK.19.8"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Ist es in Ordnung, sich teure Sachen zu gönnen, wenn andere zu wenig haben?",
+    "a": "Ja: Der Prediger nennt es ein Geschenk Gottes, wenn jemand seinen Reichtum geniessen kann (Pred 5,18).",
+    "b": "Nein: Zachäus behält nicht alles für sich. Die Hälfte gibt er den Armen (Lk 19,8)."
+   },
+   "anregung": "Verbringt einen Abend, der keinen Rappen kostet und trotzdem richtig gut wird. Oder verschenk heute etwas, das dir gehört, an jemanden, der es schon lange bewundert, und sag nicht, warum.",
+   "merkvers": {
+    "stelle": {
+     "text": "Lk 12,15",
+     "usfm": "LUK.12.15"
+    },
+    "text": "Wenn jemand Überfluss hat, besteht sein Leben nicht aus dem, was er besitzt.",
+    "wer": "Jesus zu einer grossen Menge"
+   }
+  },
+  {
+   "id": "K-erwachsen",
+   "titel": "Wann bin ich erwachsen?",
+   "kurz": "Zu jung, alt genug und dazwischen",
+   "ab": 12,
+   "zeichen": [
+    "tempel",
+    "oellampe",
+    "sonne"
+   ],
+   "einleitung": "Mit zwölf? Mit achtzehn? Oder wenn dich niemand mehr fragt, wohin du gehst? In der Bibel finden sich manche zu jung und werden trotzdem gebraucht. Und einer rät, die Jugend zuerst einmal zu geniessen.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Lk 2,41–52",
+      "usfm": "LUK.2.41-LUK.2.52"
+     },
+     "zeichen": "tempel",
+     "titel": "Drei Tage verschwunden",
+     "satz": "Jesus ist zwölf und bleibt in Jerusalem, ohne dass seine Eltern es merken. Sie suchen ihn voller Angst. Er wundert sich darüber und geht dann mit nach Hause.",
+     "frage": "Auf dem Heimweg fehlt der zwölfjährige Jesus. Wo suchen ihn seine Eltern zuerst?",
+     "antwort": "In der Reisegruppe, bei Verwandten und Bekannten.",
+     "fragestelle": {
+      "text": "Lk 2,44",
+      "usfm": "LUK.2.44"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Mo 2,1–10",
+      "usfm": "EXO.2.1-EXO.2.10"
+     },
+     "zeichen": "korb",
+     "titel": "Die Schwester am Ufer",
+     "satz": "Der Pharao lässt hebräische Jungen töten, darum liegt Mose als Baby versteckt im Schilf. Seine Schwester schaut von weitem zu. Dann spricht sie die Tochter des Pharao an.",
+     "frage": "Die Tochter des Pharao findet das Baby Mose im Schilf. Seine Schwester bietet an, eine Amme zu holen. Wen holt sie?",
+     "antwort": "Ihre eigene Mutter. Die bekommt sogar Lohn dafür, dass sie ihr Kind stillt.",
+     "fragestelle": {
+      "text": "2Mo 2,7–9",
+      "usfm": "EXO.2.7-EXO.2.9"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Sam 3,1–21",
+      "usfm": "1SA.3.1-1SA.3.21"
+     },
+     "zeichen": "oellampe",
+     "titel": "Eine schwere Nachricht",
+     "satz": "In der Nacht ruft Gott den jungen Samuel und sagt ihm, dass er Elis Familie bestrafen wird. Am Morgen will der alte Eli alles wissen.",
+     "frage": "Samuel hat in der Nacht eine schwere Nachricht für den alten Eli gehört. Was macht er am Morgen zuerst?",
+     "antwort": "Er öffnet die Türen des Tempels. Zu reden traut er sich noch nicht.",
+     "fragestelle": {
+      "text": "1Sam 3,15",
+      "usfm": "1SA.3.15"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 11,7–10",
+      "usfm": "ECC.11.7-ECC.11.10"
+     },
+     "zeichen": "sonne",
+     "titel": "Geh, wohin dein Herz dich zieht",
+     "satz": "Hier drängt niemand. Der Prediger sagt: Freu dich, solange du jung bist, geh deinem Herzen und deinen Augen nach. Und wisse, dass du dafür vor Gott geradestehst.",
+     "frage": "Der Prediger rät jungen Leuten, sich zu freuen. Was sollen sie aus ihrem Herzen verscheuchen?",
+     "antwort": "Den Ärger. Denn Jungsein geht vorbei wie ein Windhauch.",
+     "fragestelle": {
+      "text": "Pred 11,10",
+      "usfm": "ECC.11.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jer 1,4–10",
+      "usfm": "JER.1.4-JER.1.10"
+     },
+     "zeichen": "hand",
+     "titel": "Ich kann nicht reden",
+     "satz": "Jeremia soll zu Völkern und Königreichen sprechen. Er sagt, er könne nicht reden und sei zu jung. Gott lässt das nicht gelten und verspricht, bei ihm zu sein.",
+     "frage": "Jeremia sagt zu Gott, er könne nicht reden. Was berührt Gott da mit seiner Hand?",
+     "antwort": "Jeremias Mund. Er legt ihm seine Worte hinein.",
+     "fragestelle": {
+      "text": "Jer 1,9",
+      "usfm": "JER.1.9"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kön 3,5–15",
+      "usfm": "1KI.3.5-1KI.3.15"
+     },
+     "zeichen": "traum",
+     "titel": "Ein Wunsch ist frei",
+     "satz": "Salomo ist schon König und kommt sich vor wie ein kleiner Junge, der weder aus noch ein weiss. Nachts im Traum darf er sich etwas wünschen.",
+     "frage": "König Salomo darf sich von Gott etwas wünschen. Er will weder Reichtum noch ein langes Leben. Was dann?",
+     "antwort": "Ein Herz, das zuhört, damit er Gut und Böse unterscheiden kann.",
+     "fragestelle": {
+      "text": "1Kön 3,9",
+      "usfm": "1KI.3.9"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kor 13,8–13",
+      "usfm": "1CO.13.8-1CO.13.13"
+     },
+     "zeichen": "auge",
+     "titel": "Als ich ein Kind war",
+     "satz": "Paulus hat das Kindliche abgelegt. Fertig ist er trotzdem nicht: Er erkennt erst Stücke und wartet auf den Tag, an dem er alles klar sieht.",
+     "frage": "Der erwachsene Paulus gibt zu, dass er vieles nur undeutlich sieht. Womit vergleicht er das?",
+     "antwort": "Mit dem Blick in einen Spiegel.",
+     "fragestelle": {
+      "text": "1Kor 13,12",
+      "usfm": "1CO.13.12"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Soll man jungen Leuten früh viel zutrauen oder ihnen mehr Zeit lassen?",
+    "a": "Früh zutrauen: Jeremia hält sich für zu jung und bekommt trotzdem eine Aufgabe, vor der auch Ältere zittern würden (Jer 1,4–10).",
+    "b": "Zeit lassen: Der Prediger sagt, die Jugend sei schnell vorbei. Wer jung ist, soll sich daran freuen (Pred 11,7–10)."
+   },
+   "anregung": "Frag jemanden über dreissig: Wann hast du gemerkt, dass du erwachsen bist, und wann tust du nur so? Oder tauscht für einen Abend die Rollen: Wer kocht, wer wählt den Film, wer sagt, wann Schluss ist?",
+   "merkvers": {
+    "stelle": {
+     "text": "Jer 1,7",
+     "usfm": "JER.1.7"
+    },
+    "text": "Sag nicht: Ich bin zu jung.",
+    "wer": "Gott zu Jeremia"
+   }
+  },
+  {
+   "id": "K-feinde",
+   "titel": "Muss ich alle mögen?",
+   "kurz": "Von Feinden, Eseln und Abstand",
+   "ab": 10,
+   "zeichen": [
+    "esel",
+    "brunnen",
+    "essen"
+   ],
+   "einleitung": "Mögen kann man nicht befehlen. Trotzdem erzählt die Bibel oft davon, was man mit Leuten macht, die einem das Leben schwer machen. Helfen, weggehen, klagen, überraschen: Alles kommt vor.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Sam 24,1–23",
+      "usfm": "1SA.23.29-1SA.24.22"
+     },
+     "zeichen": "berg",
+     "titel": "Ausgerechnet diese Höhle",
+     "satz": "König Saul jagt David mit dreitausend Mann. Dann muss er mal und geht in eine Höhle. Ganz hinten sitzen David und seine Leute. Die sagen: Jetzt.",
+     "frage": "König Saul merkt nicht, dass David in derselben Höhle sitzt. Was schneidet David ihm heimlich ab?",
+     "antwort": "Einen Zipfel vom Mantel. Danach schlägt David das Herz.",
+     "fragestelle": {
+      "text": "1Sam 24,5–6",
+      "usfm": "1SA.24.4-1SA.24.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Mo 23,1–9",
+      "usfm": "EXO.23.1-EXO.23.9"
+     },
+     "zeichen": "esel",
+     "titel": "Der Esel deines Feindes",
+     "satz": "Lauter kurze Regeln: keine Gerüchte, kein Schmiergeld, nicht der Mehrheit nachlaufen. Und dazwischen ein Tier, das nichts dafür kann.",
+     "frage": "Der Esel von jemandem, der dich hasst, liegt unter seiner Last am Boden. Was sagt das Gesetz des Mose?",
+     "antwort": "Lass ihn nicht allein damit, sondern hilf mit.",
+     "fragestelle": {
+      "text": "2Mo 23,5",
+      "usfm": "EXO.23.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 55",
+      "usfm": "PSA.55.1-PSA.55.23"
+     },
+     "zeichen": "wind",
+     "titel": "Wer gibt mir Flügel?",
+     "satz": "Da ist jemand vom engsten Freund verraten worden. Von Verzeihen redet er nicht. Er will weit weg, und seinen Feinden wünscht er sogar den Tod.",
+     "frage": "In Psalm 55 will jemand nur noch weg. Von welchem Tier hätte er gern die Flügel?",
+     "antwort": "Von der Taube. Dann würde er weit weg in die Wüste fliegen.",
+     "fragestelle": {
+      "text": "Ps 55,7–8",
+      "usfm": "PSA.55.6-PSA.55.7"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 5,43–48",
+      "usfm": "MAT.5.43-MAT.5.48"
+     },
+     "zeichen": "handschlag",
+     "titel": "Und wenn ihr nur eure Brüder grüsst?",
+     "satz": "Feinde hassen? Das steht so nirgends bei Mose. Jesus sagt sogar: Liebt sie. Daran reiben sich bis heute viele. Seine Begründung hat mit dem Wetter zu tun.",
+     "frage": "Jesus sagt: Liebt eure Feinde. Welche zwei Dinge schickt Gott den Guten und den Bösen genau gleich?",
+     "antwort": "Sonne und Regen.",
+     "fragestelle": {
+      "text": "Mt 5,45",
+      "usfm": "MAT.5.45"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 9,51–56",
+      "usfm": "LUK.9.51-LUK.9.56"
+     },
+     "zeichen": "haeuser",
+     "titel": "Kein Bett in diesem Dorf",
+     "satz": "Ein Dorf in Samarien nimmt Jesus nicht auf, weil er nach Jerusalem will. Jakobus und Johannes fragen, ob Feuer vom Himmel das Dorf verzehren soll.",
+     "frage": "Ein Dorf lässt Jesus nicht herein. Jakobus und Johannes wollen das nicht auf sich sitzen lassen. Was macht Jesus?",
+     "antwort": "Er weist die beiden zurecht und geht in ein anderes Dorf.",
+     "fragestelle": {
+      "text": "Lk 9,55–56",
+      "usfm": "LUK.9.55-LUK.9.56"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Mo 26,12–31",
+      "usfm": "GEN.26.12-GEN.26.31"
+     },
+     "zeichen": "brunnen",
+     "titel": "Streit um jeden Brunnen",
+     "satz": "Isaaks Leute graben einen Brunnen, und andere wollen ihn haben. Er kämpft nicht. Er zieht weiter und gräbt nochmals. Und nochmals.",
+     "frage": "Isaak überlässt anderen zwei Brunnen. Erst um den dritten streitet niemand mehr. Wie nennt er ihn?",
+     "antwort": "Rehobot, das heisst: weiter Raum.",
+     "fragestelle": {
+      "text": "1Mo 26,22",
+      "usfm": "GEN.26.22"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kön 6,8–23",
+      "usfm": "2KI.6.8-2KI.6.23"
+     },
+     "zeichen": "auge",
+     "titel": "In der falschen Stadt",
+     "satz": "Ein Heer soll einen einzigen Propheten fangen. Gott macht die Soldaten blind, und sie landen in der falschen Stadt. Der König fragt: Soll ich sie erschlagen?",
+     "frage": "Feinde umzingeln die Stadt, und Elischas Diener erschrickt. Was sieht er, als Gott ihm die Augen öffnet?",
+     "antwort": "Der Berg ist voll feuriger Pferde und Wagen, rings um Elischa.",
+     "fragestelle": {
+      "text": "2Kön 6,17",
+      "usfm": "2KI.6.17"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Ist es gut, zu jemandem nett zu sein, den man nicht ausstehen kann?",
+    "a": "Ja: Der Esel braucht Hilfe, egal, was du von seinem Besitzer hältst (2Mo 23,5).",
+    "b": "Abstand ist besser: Isaak zieht weiter, bis niemand mehr streitet (1Mo 26,22)."
+   },
+   "anregung": "Grüss diese Woche jemanden, mit dem du sonst nie redest, einfach so, und schau, was passiert. Oder sucht zu zweit die besten Sätze, um aus einem Streit auszusteigen, und spielt sie einander völlig übertrieben vor.",
+   "merkvers": {
+    "stelle": {
+     "text": "Mt 5,45",
+     "usfm": "MAT.5.45"
+    },
+    "text": "Er lässt seine Sonne aufgehen über Böse und Gute und lässt regnen über Gerechte und Ungerechte.",
+    "wer": "Jesus über den Vater im Himmel"
+   },
+   "hinweis": "Feinde lieben heisst nicht, Gewalt auszuhalten. David bringt sich in Sicherheit, Isaak zieht weg. In Psalm 55 wünscht jemand seinen Feinden den Tod und sagt es Gott. Wenn dich jemand schlägt, bedroht oder fertigmacht, ist das nicht deine Schuld. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-wahrheit",
+   "titel": "Wem kann ich glauben?",
+   "kurz": "Gerüchte, Mehrheiten und trockenes Brot",
+   "ab": 12,
+   "zeichen": [
+    "brot",
+    "horn",
+    "rolle"
+   ],
+   "einleitung": "Alle behaupten etwas, und manche sehen dabei sehr sicher aus. Das war schon damals so: gestellte Beweise, vierhundert Leute mit derselben Meinung, zwei Propheten, die einander widersprechen. Woran merkt man, was stimmt?",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Jos 9,3–21",
+      "usfm": "JOS.9.3-JOS.9.21"
+     },
+     "zeichen": "brot",
+     "titel": "Schuhe mit Flicken",
+     "satz": "Fremde haben gehört, was mit Jericho geschah. Sie kommen mit geflickten Schuhen und krümeligem Brot, angeblich von weit her. Israel prüft, aber niemand fragt Gott.",
+     "frage": "Fremde zeigen Josua altes Brot und geflickte Schuhe: Wir kommen von weit her. Wo wohnen sie in Wirklichkeit?",
+     "antwort": "Gleich in der Nähe. Nach drei Tagen fliegt es auf.",
+     "fragestelle": {
+      "text": "Jos 9,16",
+      "usfm": "JOS.9.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "4Mo 13,17–33",
+      "usfm": "NUM.13.17-NUM.13.33"
+     },
+     "zeichen": "traube",
+     "titel": "Vierzig Tage dasselbe Land",
+     "satz": "Die Kundschafter haben alle dasselbe gesehen. Trotzdem kommen zwei Berichte zurück, die nicht zusammenpassen, und dann noch ein Gerücht.",
+     "frage": "Die Kundschafter bringen aus dem neuen Land eine einzige Traube mit. Wie tragen sie die nach Hause?",
+     "antwort": "Zu zweit an einer Stange.",
+     "fragestelle": {
+      "text": "4Mo 13,23",
+      "usfm": "NUM.13.23"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kön 22,1–28",
+      "usfm": "1KI.22.1-1KI.22.28"
+     },
+     "zeichen": "horn",
+     "titel": "Vierhundert gegen einen",
+     "satz": "Der König will in den Krieg, und vierhundert Propheten sagen Ja. Einer hat sich sogar Hörner aus Eisen gemacht. Dann holt man noch Micha, den Sohn Jimlas.",
+     "frage": "Vierhundert Propheten sagen dem König, was er hören will. Warum hasst er den einen, der fehlt?",
+     "antwort": "Weil Micha ihm nie etwas Gutes ansagt, immer nur Schlechtes.",
+     "fragestelle": {
+      "text": "1Kön 22,8",
+      "usfm": "1KI.22.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jer 28",
+      "usfm": "JER.28.1-JER.28.17"
+     },
+     "zeichen": "tempel",
+     "titel": "So spricht der HERR, sagen beide",
+     "satz": "Zwei Propheten stehen im Tempel und widersprechen einander. Hananja verspricht baldigen Frieden. Jeremia sagt Amen dazu, aber er hat einen Einwand.",
+     "frage": "Jeremia trägt als Zeichen ein Joch auf dem Hals. Was macht der Prophet Hananja damit vor allen Leuten?",
+     "antwort": "Er nimmt es ihm vom Hals und zerbricht es.",
+     "fragestelle": {
+      "text": "Jer 28,10",
+      "usfm": "JER.28.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 18,33–38",
+      "usfm": "JHN.18.33-JHN.18.38"
+     },
+     "zeichen": "frage",
+     "titel": "Bist du ein König?",
+     "satz": "Jesus, selber Jude, steht gefangen vor dem Römer Pilatus und sagt, er sei da, um für die Wahrheit einzustehen. Pilatus hat darauf eine berühmte Frage.",
+     "frage": "Pilatus fragt Jesus: Was ist Wahrheit? Was macht er gleich danach?",
+     "antwort": "Er geht wieder hinaus. Eine Antwort steht nicht da.",
+     "fragestelle": {
+      "text": "Joh 18,38",
+      "usfm": "JHN.18.38"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Apg 17,10–12",
+      "usfm": "ACT.17.10-ACT.17.12"
+     },
+     "zeichen": "rolle",
+     "titel": "Jeden Tag nachgeschlagen",
+     "satz": "Paulus und Silas müssen nachts fort und kommen nach Beröa. In der Synagoge hört man ihnen gern zu, aber geglaubt wird nicht einfach alles.",
+     "frage": "In Beröa hören die Leute Paulus gern zu. Was machen sie trotzdem jeden Tag?",
+     "antwort": "Sie schauen in den Schriften nach, ob es stimmt.",
+     "fragestelle": {
+      "text": "Apg 17,11",
+      "usfm": "ACT.17.11"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Muss man alles nachprüfen, oder darf man auch einfach vertrauen?",
+    "a": "Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11).",
+    "b": "Vertrauen: Die Kundschafter haben alle dasselbe gesehen und streiten trotzdem. Kaleb traut sich und will losgehen (4Mo 13,30)."
+   },
+   "anregung": "Spielt zwei Wahrheiten und eine Lüge: Jede Person erzählt drei Dinge über sich, eins davon ist erfunden. Gefälschte Beweise sind erlaubt, wie bei den Leuten mit dem alten Brot. Geht auch per Nachricht.",
+   "merkvers": {
+    "stelle": {
+     "text": "1Thess 5,21",
+     "usfm": "1TH.5.21"
+    },
+    "text": "Prüft alles, das Gute haltet fest.",
+    "wer": "Paulus an die Gemeinde in Thessalonich"
+   },
+   "hinweis": "In 1Kön 22 sagt Micha, Gott habe einen Lügengeist geschickt (Verse 19–23). Das ist schwer zu verstehen, auch für Erwachsene. In Jeremia 28 stirbt am Schluss Hananja, wie Jeremia es im Namen Gottes angekündigt hat. Wer das nicht lesen will, hört bei Vers 15 auf. Beschäftigt es dich, red mit jemandem darüber."
+  },
+  {
+   "id": "K-familie",
+   "titel": "Warum ist es mit der Familie so kompliziert?",
+   "kurz": "Geschwister, Eltern und Linsensuppe",
+   "ab": 10,
+   "zeichen": [
+    "suppe",
+    "weg",
+    "fest"
+   ],
+   "einleitung": "Familie sucht man sich meistens nicht aus. In der Bibel gibt es Lieblingskinder, Betrug und einen Zwölfjährigen, der einfach nicht mitkommt. Eine perfekte Familie sucht man vergeblich. Eine Umarmung findet man trotzdem.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Mo 25,19–34",
+      "usfm": "GEN.25.19-GEN.25.34"
+     },
+     "zeichen": "suppe",
+     "titel": "Das Rote da",
+     "satz": "Zwillinge, die sich schon im Bauch stossen. Der Vater mag den einen lieber, die Mutter den anderen. Dann kommt Esau hungrig heim, und Jakob hat gekocht.",
+     "frage": "Esau kommt erschöpft vom Feld. Was gibt er seinem Zwillingsbruder Jakob für Brot und Linsensuppe her?",
+     "antwort": "Sein Recht als Erstgeborener.",
+     "fragestelle": {
+      "text": "1Mo 25,31–34",
+      "usfm": "GEN.25.31-GEN.25.34"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Mo 27,1–45",
+      "usfm": "GEN.27.1-GEN.27.45"
+     },
+     "zeichen": "ohr",
+     "titel": "Die Stimme ist Jakobs Stimme",
+     "satz": "Der Vater ist alt und sieht fast nichts mehr. Die Mutter hat einen Plan, Jakob macht mit, und Esau ist noch auf der Jagd.",
+     "frage": "Der fast blinde Isaak soll Jakob für den behaarten Esau halten. Was legt Rebekka ihrem Sohn um Hände und Hals?",
+     "antwort": "Felle von Ziegenböcklein. Dazu zieht sie ihm Esaus Kleider an.",
+     "fragestelle": {
+      "text": "1Mo 27,15–16",
+      "usfm": "GEN.27.15-GEN.27.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 2,41–52",
+      "usfm": "LUK.2.41-LUK.2.52"
+     },
+     "zeichen": "tempel",
+     "titel": "Kind, warum hast du uns das angetan?",
+     "satz": "Jesus ist zwölf. Auf dem Heimweg vom Fest merken seine Eltern lange nicht, dass er fehlt. Als sie ihn finden, verstehen sie seine Antwort nicht.",
+     "frage": "Maria und Josef suchen den zwölfjährigen Jesus überall. Was macht er, als sie ihn im Tempel finden?",
+     "antwort": "Er sitzt bei den Lehrern, hört zu und stellt Fragen.",
+     "fragestelle": {
+      "text": "Lk 2,46",
+      "usfm": "LUK.2.46"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 3,20–21; Mk 3,31–35",
+      "usfm": "MRK.3.20-MRK.3.35"
+     },
+     "zeichen": "menschen",
+     "titel": "Die Familie steht draussen",
+     "satz": "Seine Angehörigen sagen, Jesus sei von Sinnen, und wollen ihn holen. Er schaut in die Runde und sagt etwas, das wehtun konnte.",
+     "frage": "Seine Mutter und seine Brüder stehen draussen und lassen Jesus rufen. Wen nennt er seine Familie?",
+     "antwort": "Alle, die tun, was Gott will.",
+     "fragestelle": {
+      "text": "Mk 3,34–35",
+      "usfm": "MRK.3.34-MRK.3.35"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 15,11–32",
+      "usfm": "LUK.15.11-LUK.15.32"
+     },
+     "zeichen": "musik",
+     "titel": "Einer will nicht zum Fest",
+     "satz": "Ein Sohn kommt nach langer Zeit heim, und der Vater feiert. Der andere hört auf dem Heimweg vom Feld die Musik und wird wütend.",
+     "frage": "Der Vater macht ein Fest für den jüngeren Sohn. Was hat der ältere nie bekommen, wie er sagt?",
+     "antwort": "Nicht einmal ein Zicklein, um mit seinen Freunden zu feiern.",
+     "fragestelle": {
+      "text": "Lk 15,29",
+      "usfm": "LUK.15.29"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Rut 1,1–18",
+      "usfm": "RUT.1.1-RUT.1.18"
+     },
+     "zeichen": "weg",
+     "titel": "Drei Frauen auf dem Weg",
+     "satz": "Noomi hat ihren Mann und beide Söhne verloren. Sie schickt ihre Schwiegertöchter heim. Alle weinen. Eine geht, und eine lässt sich nicht wegschicken.",
+     "frage": "Noomi will ihre Schwiegertochter Rut nach Hause schicken. Was antwortet Rut?",
+     "antwort": "Wohin du gehst, dahin gehe ich.",
+     "fragestelle": {
+      "text": "Rut 1,16",
+      "usfm": "RUT.1.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Mo 33,1–17",
+      "usfm": "GEN.33.1-GEN.33.17"
+     },
+     "zeichen": "handschlag",
+     "titel": "Vierhundert Mann und ein Bruder",
+     "satz": "Zwanzig Jahre nach dem Betrug treffen sich die Zwillinge wieder. Esau kommt mit vierhundert Mann, Jakob mit Kindern, Tieren und viel Angst.",
+     "frage": "Jakob will seinem Bruder Esau ganze Herden schenken. Was sagt Esau zuerst dazu?",
+     "antwort": "Ich habe genug, mein Bruder. Behalte, was dir gehört.",
+     "fragestelle": {
+      "text": "1Mo 33,9",
+      "usfm": "GEN.33.9"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Muss man sich mit der eigenen Familie immer wieder versöhnen?",
+    "a": "Ja: Nach zwanzig Jahren fällt Esau seinem Bruder um den Hals (1Mo 33,4).",
+    "b": "Nicht um jeden Preis: Jesus zählt andere zu seiner Familie (Mk 3,33–35). Und Jakob zieht nach der Umarmung woanders hin als Esau (1Mo 33,16–17)."
+   },
+   "anregung": "Kocht zusammen eine Linsensuppe und lasst euch erzählen, worüber die Älteren sich früher mit ihren Geschwistern gestritten haben. Oder schick jemandem aus der Familie, den du magst, ein altes Foto.",
+   "merkvers": {
+    "stelle": {
+     "text": "Rut 1,16",
+     "usfm": "RUT.1.16"
+    },
+    "text": "Wohin du gehst, dahin gehe ich, und wo du übernachtest, da übernachte ich.",
+    "wer": "Rut zu ihrer Schwiegermutter Noomi"
+   },
+   "hinweis": "In diesen Familien wird betrogen und getrauert, und ein Bruder will den anderen töten (1Mo 27,41). Streiten oder trennen sich deine Eltern, ist das nicht deine Schuld. Gewalt und Drohungen musst du nie aushalten, auch nicht der Familie zuliebe. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-sinne",
+   "titel": "Wonach riecht die Bibel?",
+   "kurz": "Riechen, schmecken, hören, anfassen",
+   "ab": 10,
+   "zeichen": [
+    "nase",
+    "ohr",
+    "finger"
+   ],
+   "einleitung": "In der Bibel duftet es nach Feld und teurem Öl, ein ganzes Volk hat Heimweh nach Knoblauch, und einer will anfassen, bevor er glaubt. Bleibt die Frage: Kann man den eigenen Sinnen trauen?",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Mo 27,1–29",
+      "usfm": "GEN.27.1-GEN.27.29"
+     },
+     "zeichen": "nase",
+     "titel": "Die falschen Hände",
+     "satz": "Der blinde Isaak prüft seinen Sohn mit Händen, Zunge und Nase. Nur die Ohren melden, dass etwas nicht stimmt. Denn Mutter Rebekka hat Jakob als Esau verkleidet.",
+     "frage": "Der blinde Isaak riecht an den Kleidern seines Sohnes. Wonach duften sie für ihn?",
+     "antwort": "Nach einem Feld, das Gott gesegnet hat. Die Kleider gehören Esau.",
+     "fragestelle": {
+      "text": "1Mo 27,27",
+      "usfm": "GEN.27.27"
+     }
+    },
+    {
+     "stelle": {
+      "text": "4Mo 11,4–9",
+      "usfm": "NUM.11.4-NUM.11.9"
+     },
+     "zeichen": "topf",
+     "titel": "Heimweh nach Knoblauch",
+     "satz": "Das Volk ist frei und hat jeden Tag Manna. Trotzdem weinen sie und zählen auf, was es in Ägypten zu essen gab, von der Gurke bis zum Knoblauch.",
+     "frage": "Israel zieht durch die Wüste und träumt vom Essen in Ägypten. Was gab es dort angeblich sogar umsonst?",
+     "antwort": "Fisch. Auch Gurken, Melonen, Lauch, Zwiebeln und Knoblauch fehlen ihnen.",
+     "fragestelle": {
+      "text": "4Mo 11,5",
+      "usfm": "NUM.11.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 12,1–8",
+      "usfm": "JHN.12.1-JHN.12.8"
+     },
+     "zeichen": "muenzen",
+     "titel": "Teures Öl, grosser Streit",
+     "satz": "Mitten beim Essen giesst Maria kostbares Öl über die Füsse von Jesus. Judas rechnet sofort vor, was man mit dem Geld hätte machen können.",
+     "frage": "Maria giesst ein Pfund kostbares Öl über die Füsse von Jesus. Wie weit riecht man es?",
+     "antwort": "Durch das ganze Haus.",
+     "fragestelle": {
+      "text": "Joh 12,3",
+      "usfm": "JHN.12.3"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hld 2,8–14",
+      "usfm": "SNG.2.8-SNG.2.14"
+     },
+     "zeichen": "blume",
+     "titel": "Der Winter ist vorbei",
+     "satz": "Zwei Verliebte im Frühling: Er springt über die Hügel wie eine Gazelle und schaut durchs Gitter. Draussen blüht es, und die Reben duften.",
+     "frage": "Im Hohelied ist der Winter vorbei, und alles blüht. Welchen Vogel hört man jetzt im Land?",
+     "antwort": "Die Turteltaube.",
+     "fragestelle": {
+      "text": "Hld 2,12",
+      "usfm": "SNG.2.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Spr 25,11–14",
+      "usfm": "PRO.25.11-PRO.25.14"
+     },
+     "zeichen": "ohr",
+     "titel": "Goldene Äpfel und kühler Schnee",
+     "satz": "Sprüche zum Sehen und Spüren: Ein Wort zur rechten Zeit glänzt wie Gold. Ein treuer Bote tut gut wie kühler Schnee in der Erntezeit.",
+     "frage": "Einer gibt mit Geschenken an, die er nie macht. Womit vergleicht ihn das Buch der Sprüche?",
+     "antwort": "Mit Wolken und Wind, aus denen kein Regen kommt.",
+     "fragestelle": {
+      "text": "Spr 25,14",
+      "usfm": "PRO.25.14"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kön 19,9–13",
+      "usfm": "1KI.19.9-1KI.19.13"
+     },
+     "zeichen": "wind",
+     "titel": "Nach dem Feuer",
+     "satz": "Elija ist auf der Flucht. Am Berg zerreisst ein Sturm Felsen, die Erde bebt, Feuer brennt. Gott ist in nichts davon. Danach kommt etwas, das man kaum hört.",
+     "frage": "Nach Sturm, Erdbeben und Feuer hört der Prophet Elija etwas ganz Leises. Was macht er mit seinem Mantel?",
+     "antwort": "Er zieht ihn vors Gesicht und stellt sich an den Eingang der Höhle.",
+     "fragestelle": {
+      "text": "1Kön 19,13",
+      "usfm": "1KI.19.13"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 20,24–29",
+      "usfm": "JHN.20.24-JHN.20.29"
+     },
+     "zeichen": "finger",
+     "titel": "Thomas will es anfassen",
+     "satz": "Die anderen haben Jesus gesehen, Thomas nicht. Er will ihn berühren, sonst glaubt er es nicht. Jesus bietet es an und sagt: Glücklich, wer glaubt, ohne zu sehen.",
+     "frage": "Thomas ist mit den Freunden hinter verschlossenen Türen. Plötzlich steht Jesus da. Was sagt er als Erstes?",
+     "antwort": "«Friede euch!» Danach hält er Thomas die Hände hin.",
+     "fragestelle": {
+      "text": "Joh 20,26–27",
+      "usfm": "JHN.20.26-JHN.20.27"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Kann man den eigenen Sinnen trauen?",
+    "a": "Nein: Isaak tastet, schmeckt und riecht. Und trotzdem segnet er den Sohn, den er gar nicht gemeint hat (1Mo 27,1–29).",
+    "b": "Ja: Thomas will sehen und anfassen. Jesus lacht ihn nicht aus und hält ihm die Hände hin (Joh 20,24–29)."
+   },
+   "anregung": "Augen zu und schnuppern: Jemand hält euch Gewürze, Obst, Kaffee, ein Buch und eine getragene Socke unter die Nase. Wer errät mehr als Isaak? Dazwischen eine Minute ganz still sein: Was hört ihr alles?",
+   "merkvers": {
+    "stelle": {
+     "text": "Pred 11,7",
+     "usfm": "ECC.11.7"
+    },
+    "text": "Süss ist das Licht, und den Augen tut es gut, die Sonne zu sehen.",
+    "wer": "aus dem Buch Prediger"
+   }
+  },
+  {
+   "id": "K-beten",
+   "titel": "Hört mich jemand?",
+   "kurz": "Beten, drängen, warten",
+   "ab": 10,
+   "zeichen": [
+    "traene",
+    "tuer",
+    "gebet"
+   ],
+   "einleitung": "Reden, und niemand antwortet: Das kennt man. In der Bibel beten Leute lautlos, wütend, kurz und immer wieder dasselbe. Manche bekommen, was sie wollen, andere nicht. Und einmal glauben die Betenden selber nicht, was geschieht.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Sam 1,9–20",
+      "usfm": "1SA.1.9-1SA.1.20"
+     },
+     "zeichen": "traene",
+     "titel": "Nur ihre Lippen bewegen sich",
+     "satz": "Hanna wünscht sich ein Kind und weint im Heiligtum. Der alte Priester Eli sitzt am Türpfosten, schaut ihr auf den Mund und versteht alles falsch.",
+     "frage": "Hanna betet lautlos, nur ihre Lippen bewegen sich. Was denkt der Priester Eli über sie?",
+     "antwort": "Sie sei betrunken. Dabei hat sie weder Wein noch Bier getrunken.",
+     "fragestelle": {
+      "text": "1Sam 1,13–15",
+      "usfm": "1SA.1.13-1SA.1.15"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 6,5–13",
+      "usfm": "MAT.6.5-MAT.6.13"
+     },
+     "zeichen": "brot",
+     "titel": "Kein Publikum",
+     "satz": "Jesus hält nichts vom Beten vor Zuschauern und nichts von vielen Worten. Dann gibt er ein Gebet weiter, das keine Minute dauert.",
+     "frage": "Wohin soll man zum Beten gehen, damit es keine Vorstellung für andere wird? Jesus hat einen Vorschlag.",
+     "antwort": "In die eigene Kammer, und die Tür zu.",
+     "fragestelle": {
+      "text": "Mt 6,6",
+      "usfm": "MAT.6.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 18,1–8",
+      "usfm": "LUK.18.1-LUK.18.8"
+     },
+     "zeichen": "rufen",
+     "titel": "Die Frau, die immer wieder kommt",
+     "satz": "Eine Witwe will ihr Recht, der Richter will seine Ruhe. Also kommt sie wieder. Und wieder. Wenn schon der nachgibt, fragt Jesus, was ist dann mit Gott?",
+     "frage": "Einem Richter sind Gott und die Menschen egal. Warum hilft er der Witwe am Ende trotzdem?",
+     "antwort": "Damit sie ihn mit ihrem ständigen Kommen nicht zermürbt.",
+     "fragestelle": {
+      "text": "Lk 18,4–5",
+      "usfm": "LUK.18.4-LUK.18.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 13",
+      "usfm": "PSA.13.1-PSA.13.6"
+     },
+     "zeichen": "auge",
+     "titel": "Viermal dieselbe Frage",
+     "satz": "Höflich ist dieses Gebet nicht. Einer fragt, drängt und fürchtet das Schlimmste. Am Schluss singt er auf einmal. Was dazwischen geschehen ist, steht nicht da.",
+     "frage": "Psalm 13 beginnt weder mit Bitte noch mit Danke. Welche Frage bekommt Gott gleich viermal zu hören?",
+     "antwort": "Wie lange noch? Wie lange vergisst du mich?",
+     "fragestelle": {
+      "text": "Ps 13,2–3",
+      "usfm": "PSA.13.1-PSA.13.2"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kor 12,7–10",
+      "usfm": "2CO.12.7-2CO.12.10"
+     },
+     "zeichen": "gebet",
+     "titel": "Ein Stachel, der bleibt",
+     "satz": "Paulus leidet an etwas, das er Stachel nennt. Was es ist, verrät er nicht. Dreimal bittet er, es loszuwerden. Die Antwort ist anders als erhofft.",
+     "frage": "Paulus wird seinen «Stachel» nicht los, obwohl er dreimal darum bittet. Wann, schreibt er, ist er trotzdem stark?",
+     "antwort": "Gerade dann, wenn er schwach ist.",
+     "fragestelle": {
+      "text": "2Kor 12,10",
+      "usfm": "2CO.12.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Apg 12,5–17",
+      "usfm": "ACT.12.5-ACT.12.17"
+     },
+     "zeichen": "tuer",
+     "titel": "Es klopft mitten in der Nacht",
+     "satz": "Petrus sitzt in Ketten, und viele beten für ihn. Ein Engel holt ihn heraus. Nun klopft er draussen, und drinnen hält man das für unmöglich.",
+     "frage": "Viele beten für den gefangenen Petrus. Da klopft er an die Tür. Was macht Rhode vor lauter Freude?",
+     "antwort": "Sie rennt hinein, um es zu erzählen, und lässt ihn draussen stehen.",
+     "fragestelle": {
+      "text": "Apg 12,13–14",
+      "usfm": "ACT.12.13-ACT.12.14"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Ist es gut, Gott immer wieder um dasselbe zu bitten?",
+    "a": "Ja: Die Witwe kommt so oft, bis der Richter nachgibt (Lk 18,5).",
+    "b": "Einmal reicht: Gott weiss schon vorher, was ihr braucht, sagt Jesus (Mt 6,8)."
+   },
+   "anregung": "Such den stillsten Ort bei dir zu Hause und bleib fünf Minuten dort, ohne Handy. Was hörst du alles? Oder klopf heute unangemeldet bei jemandem, den du magst, und schau, wie lange es dauert, bis die Tür aufgeht.",
+   "merkvers": {
+    "stelle": {
+     "text": "Ps 13,6",
+     "usfm": "PSA.13.5-PSA.13.6"
+    },
+    "text": "Ich aber vertraue auf deine Treue, mein Herz soll jubeln über deine Hilfe.",
+    "wer": "aus einem Lied von David"
+   },
+   "hinweis": "Nicht jede Bitte wird hier erfüllt: Paulus behält seinen Stachel, und niemand wirft ihm vor, er habe zu wenig geglaubt. Petrus kommt frei, Jakobus wurde kurz vorher getötet (Apg 12,2). Warum, steht nicht da. Wenn du für jemanden betest, dem es schlecht geht: Red auch mit einem Menschen darüber, dem du vertraust."
+  },
+  {
+   "id": "K-wo-gott",
+   "titel": "Wo ist Gott?",
+   "kurz": "Nah, fern, überall oder gerade nicht zu finden",
+   "ab": 10,
+   "zeichen": [
+    "leiter",
+    "tempel",
+    "morgen"
+   ],
+   "einleitung": "Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen, dass Gott da war. Ein anderer ruft Tag und Nacht und hört nichts. Sieben Orte zum Suchen.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Mo 28,10–22",
+      "usfm": "GEN.28.10-GEN.28.22"
+     },
+     "zeichen": "leiter",
+     "titel": "Eine Nacht unter freiem Himmel",
+     "satz": "Jakob ist unterwegs in die Fremde und schläft draussen auf dem Boden. Im Traum sieht er eine Treppe, und Gott redet mit ihm. Er erwacht und erschrickt.",
+     "frage": "Jakob hat draussen übernachtet, mit einem Stein beim Kopf. Was macht er am Morgen mit dem Stein?",
+     "antwort": "Er stellt ihn auf und giesst Öl darüber.",
+     "fragestelle": {
+      "text": "1Mo 28,18",
+      "usfm": "GEN.28.18"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kön 8,22–30",
+      "usfm": "1KI.8.22-1KI.8.30"
+     },
+     "zeichen": "tempel",
+     "titel": "Zu klein für Gott",
+     "satz": "Der Tempel ist fertig, das ganze Volk steht da. Und König Salomo sagt vor allen, dass dieses Haus für Gott niemals reicht.",
+     "frage": "König Salomo weiht seinen neuen Tempel ein. Was ist laut ihm sogar noch zu klein für Gott?",
+     "antwort": "Der ganze Himmel, und erst recht dieses Haus.",
+     "fragestelle": {
+      "text": "1Kön 8,27",
+      "usfm": "1KI.8.27"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jer 23,23–29",
+      "usfm": "JER.23.23-JER.23.29"
+     },
+     "zeichen": "aehre",
+     "titel": "Nicht nur aus der Nähe",
+     "satz": "Einige Propheten erzählen ihre Träume und sagen, sie kämen von Gott. Gott widerspricht: Ich fülle Himmel und Erde, vor mir kann sich niemand verstecken.",
+     "frage": "Gott sagt beim Propheten Jeremia, sein Wort könne Felsen zerschlagen. Womit vergleicht er es?",
+     "antwort": "Mit einem Hammer. Und mit Feuer.",
+     "fragestelle": {
+      "text": "Jer 23,29",
+      "usfm": "JER.23.29"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 22,2–12",
+      "usfm": "PSA.22.1-PSA.22.11"
+     },
+     "zeichen": "rufen",
+     "titel": "Warum so weit weg?",
+     "satz": "Jemand ruft Tag und Nacht, und Gott antwortet nicht. Die Leute schütteln den Kopf über ihn. Er redet trotzdem weiter mit Gott.",
+     "frage": "In Psalm 22 wird jemand von allen ausgelacht. Als welches kleine Tier fühlt er sich?",
+     "antwort": "Als Wurm und nicht mehr als Mensch.",
+     "fragestelle": {
+      "text": "Ps 22,7",
+      "usfm": "PSA.22.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 139,1–12",
+      "usfm": "PSA.139.1-PSA.139.12"
+     },
+     "zeichen": "morgen",
+     "titel": "Bis ans Ende des Meeres",
+     "satz": "Hinauf in den Himmel, hinunter zu den Toten, mit dem Morgenrot übers Meer: Hier probiert jemand in Gedanken alle Verstecke aus. Gott ist schon dort.",
+     "frage": "In Psalm 139 überlegt jemand, sich im Dunkeln vor Gott zu verstecken. Warum geht das nicht?",
+     "antwort": "Für Gott ist die Nacht so hell wie der Tag.",
+     "fragestelle": {
+      "text": "Ps 139,12",
+      "usfm": "PSA.139.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 25,31–40",
+      "usfm": "MAT.25.31-MAT.25.40"
+     },
+     "zeichen": "krone",
+     "titel": "Der König, den keiner erkannte",
+     "satz": "Ein König sagt zu den Leuten: Ich war hungrig, krank und gefangen, und ihr seid gekommen. Sie sind verblüfft. Daran müssten sie sich doch erinnern.",
+     "frage": "Ein König sagt: Ihr habt mir zu essen gegeben. Die Leute wissen von nichts. Wem haben sie denn geholfen?",
+     "antwort": "Den Geringsten. Der König nennt sie seine Brüder.",
+     "fragestelle": {
+      "text": "Mt 25,40",
+      "usfm": "MAT.25.40"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Apg 17,22–28",
+      "usfm": "ACT.17.22-ACT.17.28"
+     },
+     "zeichen": "hand",
+     "titel": "Für einen Gott, den keiner kennt",
+     "satz": "In Athen steht ein Altar für einen unbekannten Gott. Paulus sagt: Er ist keinem von uns fern. Vielleicht kann man sogar nach ihm tasten.",
+     "frage": "Paulus redet in Athen über Gott und zitiert dabei keinen Propheten. Wen dann?",
+     "antwort": "Griechische Dichter. Sie sagen: Wir stammen von Gott ab.",
+     "fragestelle": {
+      "text": "Apg 17,28",
+      "usfm": "ACT.17.28"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Findet man Gott eher an besonderen Orten oder überall gleich?",
+    "a": "An besonderen Orten: Jakob nennt den Platz, wo er geschlafen hat, Haus Gottes und stellt dort einen Stein auf (1Mo 28,10–22).",
+    "b": "Überall: Kein Haus reicht für ihn, sagt Salomo, nicht einmal der Himmel. Bei Jeremia füllt er Himmel und Erde (1Kön 8,22–30; Jer 23,23–29)."
+   },
+   "anregung": "Such diese Woche deinen Ort: Waldrand, Bushaltestelle, die Küche früh am Morgen, das Treppenhaus am Abend. Bleib fünf Minuten da, ohne etwas zu tun. Mach ein Foto und schick es jemandem ohne Erklärung. Was kommt zurück?",
+   "merkvers": {
+    "stelle": {
+     "text": "1Mo 28,16",
+     "usfm": "GEN.28.16"
+    },
+    "text": "Wirklich, der HERR ist an diesem Ort, und ich habe es nicht gewusst.",
+    "wer": "Jakob, als er aufwacht"
+   },
+   "hinweis": "In Psalm 22 fühlt sich jemand von Gott verlassen und wird ausgelacht. Das Bild vom König geht nach Mt 25,40 weiter, mit einem harten Urteil über alle, die nicht geholfen haben. Darum hören wir vorher auf. Kennst du das Gefühl, dass niemand antwortet? Dann erzähl es jemandem, dem du vertraust."
+  },
+  {
+   "id": "K-tod",
+   "titel": "Was kommt nach dem Tod?",
+   "kurz": "Mehrere Stimmen, keine schnelle Antwort",
+   "ab": 12,
+   "zeichen": [
+    "baum",
+    "aehre",
+    "traene"
+   ],
+   "einleitung": "Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit den Schultern, einer beneidet einen Baum, einer sieht ein Fest. Andere reden von Gottes Gericht, die fehlen hier. Du darfst alle nebeneinander stehen lassen.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Joh 11,17–44",
+      "usfm": "JHN.11.17-JHN.11.44"
+     },
+     "zeichen": "stein",
+     "titel": "Vier Tage zu spät",
+     "satz": "Lazarus ist tot. Seine Schwestern sagen: Wärst du doch hier gewesen. Jesus antwortet: «Ich bin die Auferstehung und das Leben.» Dann lässt er den Stein wegnehmen und ruft.",
+     "frage": "Jesus steht bei zwei Schwestern, die um ihren Bruder trauern. Woran merken die Leute, wie lieb er ihn hatte?",
+     "antwort": "Er weint.",
+     "fragestelle": {
+      "text": "Joh 11,35–36",
+      "usfm": "JHN.11.35-JHN.11.36"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 3,18–22",
+      "usfm": "ECC.3.18-ECC.3.22"
+     },
+     "zeichen": "wind",
+     "titel": "Wer weiss das schon?",
+     "satz": "Menschen und Tiere haben denselben Atem und werden wieder zu Staub, sagt der Prediger. Ob es für die Menschen danach hinaufgeht, lässt er offen.",
+     "frage": "Der Prediger weiss nicht, was einmal kommt. Was hält er darum für das Beste, was ein Mensch tun kann?",
+     "antwort": "Sich an dem freuen, was er gerade macht.",
+     "fragestelle": {
+      "text": "Pred 3,22",
+      "usfm": "ECC.3.22"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 14,7–15",
+      "usfm": "JOB.14.7-JOB.14.15"
+     },
+     "zeichen": "baum",
+     "titel": "Ein Baum hat es besser",
+     "satz": "Hiob denkt an einen gefällten Baum, der wieder austreibt. Beim Menschen sieht er das nicht. Einen Moment lang stellt er sich trotzdem vor, dass Gott ihn ruft.",
+     "frage": "Von einem Baum ist nur ein alter Stumpf übrig. Was genügt laut Hiob, damit er wieder austreibt?",
+     "antwort": "Der Duft von Wasser.",
+     "fragestelle": {
+      "text": "Hiob 14,9",
+      "usfm": "JOB.14.9"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 23,39–43",
+      "usfm": "LUK.23.39-LUK.23.43"
+     },
+     "zeichen": "kreuz",
+     "titel": "Denk an mich",
+     "satz": "Neben Jesus hängen zwei Verbrecher am Kreuz. Einer spottet, der andere hat nur noch eine Bitte. In der Antwort von Jesus kommt das Wort «Heute» vor.",
+     "frage": "Ein Verbrecher neben Jesus bittet nur: Denk an mich. Was verspricht ihm Jesus für denselben Tag?",
+     "antwort": "Dass er mit ihm im Paradies sein wird.",
+     "fragestelle": {
+      "text": "Lk 23,43",
+      "usfm": "LUK.23.43"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 20,11–18",
+      "usfm": "JHN.20.11-JHN.20.18"
+     },
+     "zeichen": "traene",
+     "titel": "Warum weinst du?",
+     "satz": "Maria aus Magdala steht am leeren Grab und weint. Sie will nur wissen, wohin man den Toten gebracht hat. Da sagt jemand ihren Namen.",
+     "frage": "Maria aus Magdala sucht am Grab nach Jesus. Dann steht er vor ihr, und sie erkennt ihn nicht. Für wen hält sie ihn?",
+     "antwort": "Für den Gärtner. Erst als er ihren Namen sagt, erkennt sie ihn.",
+     "fragestelle": {
+      "text": "Joh 20,15–16",
+      "usfm": "JHN.20.15-JHN.20.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kor 15,35–49",
+      "usfm": "1CO.15.35-1CO.15.49"
+     },
+     "zeichen": "aehre",
+     "titel": "Das nackte Korn",
+     "satz": "Wie sieht ein Körper aus, wenn Tote auferstehen? Paulus nimmt ein Weizenkorn: Was aus der Erde kommt, sieht ganz anders aus als das, was hineinfällt.",
+     "frage": "Paulus schreibt über Sonne, Mond und Sterne. Was ist laut ihm sogar von Stern zu Stern verschieden?",
+     "antwort": "Der Glanz. Keiner leuchtet genau wie der andere.",
+     "fragestelle": {
+      "text": "1Kor 15,41",
+      "usfm": "1CO.15.41"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jes 25,6–9",
+      "usfm": "ISA.25.6-ISA.25.9"
+     },
+     "zeichen": "berg",
+     "titel": "Ein Essen für alle Völker",
+     "satz": "Jesaja sieht einen Berg und darauf ein Festessen mit altem Wein, für alle Völker. Gott nimmt die Decke weg, die über ihnen liegt. Und den Tod.",
+     "frage": "Jesaja beschreibt ein Fest für alle Völker. Was macht Gott dort mit den Gesichtern der Gäste?",
+     "antwort": "Er wischt ihnen die Tränen ab.",
+     "fragestelle": {
+      "text": "Jes 25,8",
+      "usfm": "ISA.25.8"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Darf man offenlassen, was nach dem Tod kommt, oder braucht es eine Hoffnung?",
+    "a": "Offenlassen: Der Prediger fragt ehrlich, wer das schon weiss, und rät, sich an dem zu freuen, was heute ist (Pred 3,18–22).",
+    "b": "Hoffen: Jesaja sieht ein Fest, an dem der Tod verschwindet. Die Leute dort sagen: Auf diesen Gott haben wir gewartet (Jes 25,6–9)."
+   },
+   "anregung": "Erzählt euch bei etwas Süssem von jemandem, den ihr vermisst: Worüber hat dieser Mensch gelacht, was hat er gekocht, gesungen, geschimpft? Oder geht irgendwann diese Woche hinaus und sucht einen Baumstumpf, der wieder austreibt.",
+   "merkvers": {
+    "stelle": {
+     "text": "Jes 25,8",
+     "usfm": "ISA.25.8"
+    },
+    "text": "Er verschlingt den Tod für immer, und Gott, der HERR, wird die Tränen von jedem Gesicht abwischen.",
+    "wer": "Jesaja über das Fest für alle Völker"
+   },
+   "hinweis": "Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut. Denkst du selber ans Sterben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-gross",
+   "titel": "Wer ist der Grösste?",
+   "kurz": "Könige, Dornen und der letzte Platz",
+   "ab": 10,
+   "zeichen": [
+    "baum",
+    "krone",
+    "wasser"
+   ],
+   "einleitung": "Erster sein fühlt sich gut an. In der Bibel wollen es viele: Könige, Minister, sogar zwei Freunde von Jesus. Wie das ausgeht, ist manchmal komisch und manchmal peinlich. Aber Verstecken ist auch keine Lösung.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Ri 9,7–15",
+      "usfm": "JDG.9.7-JDG.9.15"
+     },
+     "zeichen": "baum",
+     "titel": "Die Bäume suchen einen König",
+     "satz": "Jotam ruft der Stadt vom Berg eine Fabel zu, weil sie einen Mörder zum König gemacht hat. Ölbaum, Feigenbaum und Weinstock haben Besseres zu tun, als zu regieren.",
+     "frage": "In einer Fabel suchen die Bäume einen König. Ölbaum, Feigenbaum und Weinstock wollen nicht. Wer ist bereit?",
+     "antwort": "Der Dornbusch. Er lädt die anderen sogar in seinen Schatten ein.",
+     "fragestelle": {
+      "text": "Ri 9,14–15",
+      "usfm": "JDG.9.14-JDG.9.15"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Est 6,1–11",
+      "usfm": "EST.6.1-EST.6.11"
+     },
+     "zeichen": "krone",
+     "titel": "Der König kann nicht schlafen",
+     "satz": "Haman will den Juden Mordechai umbringen lassen. Da fragt ihn der König, wie man einen Mann ganz besonders ehren könnte. Haman hat sofort jemanden im Kopf.",
+     "frage": "Haman darf vorschlagen, wie der König jemanden ehren soll. Für wen ist die Ehre wohl, denkt er?",
+     "antwort": "Für ihn selbst. Gemeint ist aber Mordechai, den er nicht ausstehen kann.",
+     "fragestelle": {
+      "text": "Est 6,6–10",
+      "usfm": "EST.6.6-EST.6.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Dan 4,25–34",
+      "usfm": "DAN.4.28-DAN.4.37"
+     },
+     "zeichen": "schloss",
+     "titel": "Mitten im Satz",
+     "satz": "König Nebukadnezzar spaziert auf seinem Palast herum und lobt sich selbst für die grosse Stadt. Er redet noch, da kommt eine Stimme vom Himmel.",
+     "frage": "Der stolze König Nebukadnezzar lebt eine Zeit lang draussen bei den Tieren. Was isst er dort?",
+     "antwort": "Gras, wie die Rinder. Und seine Nägel werden lang wie Vogelkrallen.",
+     "fragestelle": {
+      "text": "Dan 4,30",
+      "usfm": "DAN.4.33"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 10,35–45",
+      "usfm": "MRK.10.35-MRK.10.45"
+     },
+     "zeichen": "kelch",
+     "titel": "Links und rechts von ihm",
+     "satz": "Jakobus und Johannes hätten gern die zwei besten Plätze, gleich neben Jesus. Die anderen zehn bekommen das mit.",
+     "frage": "Jakobus und Johannes haben einen Wunsch an Jesus. Was verlangen sie, bevor sie sagen, worum es geht?",
+     "antwort": "Dass er ihnen tut, was immer sie wollen.",
+     "fragestelle": {
+      "text": "Mk 10,35",
+      "usfm": "MRK.10.35"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 5,13–16",
+      "usfm": "MAT.5.13-MAT.5.16"
+     },
+     "zeichen": "oellampe",
+     "titel": "Eine Stadt auf dem Berg",
+     "satz": "Hier klingt Jesus ganz anders. Vom Kleinmachen keine Rede: Er traut seinen Leuten zu, dass man sie von weitem sieht.",
+     "frage": "Wo stellt niemand eine brennende Lampe hin, sagt Jesus?",
+     "antwort": "Unter den Scheffel, ein Gefäss zum Abmessen von Getreide.",
+     "fragestelle": {
+      "text": "Mt 5,15",
+      "usfm": "MAT.5.15"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 14,7–11",
+      "usfm": "LUK.14.7-LUK.14.11"
+     },
+     "zeichen": "fest",
+     "titel": "Mach diesem Platz",
+     "satz": "Jesus ist zum Essen eingeladen und schaut zu, wie sich die Gäste die besten Plätze aussuchen. Dann hat er einen Tipp fürs nächste Hochzeitsfest.",
+     "frage": "Welchen Platz soll man sich an einer Hochzeit aussuchen, rät Jesus?",
+     "antwort": "Den letzten. Dann kann einen der Gastgeber weiter nach vorn holen.",
+     "fragestelle": {
+      "text": "Lk 14,10",
+      "usfm": "LUK.14.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 13,1–17",
+      "usfm": "JHN.13.1-JHN.13.17"
+     },
+     "zeichen": "wasser",
+     "titel": "Petrus will das nicht",
+     "satz": "Mitten im Essen steht Jesus auf, bindet sich ein Tuch um und wäscht seinen Jüngern die Füsse. Petrus wehrt sich.",
+     "frage": "Petrus will sich von Jesus auf keinen Fall die Füsse waschen lassen. Und was will er gleich danach?",
+     "antwort": "Dass Jesus ihm auch noch die Hände und den Kopf wäscht.",
+     "fragestelle": {
+      "text": "Joh 13,8–9",
+      "usfm": "JHN.13.8-JHN.13.9"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Sich melden, wenn man etwas gut kann, oder warten, bis man gefragt wird?",
+    "a": "Melden: Ölbaum, Feigenbaum und Weinstock wollen nicht, und am Ende fragt man den Dornbusch (Ri 9,14).",
+    "b": "Warten: Wer sich auf den letzten Platz setzt, wird vielleicht nach vorn geholt (Lk 14,10)."
+   },
+   "anregung": "Ein Abendessen mit vertauschten Rollen: Die Jüngsten sitzen oben am Tisch und bestimmen, die Ältesten schöpfen und bedienen. Beim Dessert wird gewechselt. Oder mach heimlich das Ämtli von jemand anderem und verrate es niemandem.",
+   "merkvers": {
+    "stelle": {
+     "text": "Mk 10,43",
+     "usfm": "MRK.10.43"
+    },
+    "text": "Wer unter euch gross werden will, der soll euer Diener sein.",
+    "wer": "Jesus zu seinen Jüngern"
+   }
+  },
+  {
+   "id": "K-zusammen",
+   "titel": "Brauche ich die anderen?",
+   "kurz": "Zu zweit, allein und alle miteinander",
+   "ab": 11,
+   "zeichen": [
+    "hand",
+    "faden",
+    "brief"
+   ],
+   "einleitung": "An manchen Tagen sind andere Menschen das Beste, an anderen das Anstrengendste. In der Bibel gibt es beides: Arme, die jemand stützt, und einen Morgen, an dem einer lieber verschwindet.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "2Mo 17,8–13",
+      "usfm": "EXO.17.8-EXO.17.13"
+     },
+     "zeichen": "hand",
+     "titel": "Schwere Arme",
+     "satz": "Unten wird gekämpft, oben hält Mose die Hand hoch. Sinkt sie, verlieren seine Leute. Es dauert bis zum Abend, und seine Arme werden immer schwerer.",
+     "frage": "Mose muss auf dem Hügel die Hände hochhalten, bis er nicht mehr kann. Wer stützt sie links und rechts?",
+     "antwort": "Aaron und Hur, bis die Sonne untergeht.",
+     "fragestelle": {
+      "text": "2Mo 17,12",
+      "usfm": "EXO.17.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 4,7–12",
+      "usfm": "ECC.4.7-ECC.4.12"
+     },
+     "zeichen": "faden",
+     "titel": "Die dreifache Schnur",
+     "satz": "Zwei wärmen sich in der Nacht, zwei helfen sich auf, zwei können sich wehren. Daneben sieht der Prediger einen, der alles hat ausser jemandem.",
+     "frage": "Im Buch Prediger schuftet einer ohne Ende, hat aber weder Sohn noch Bruder. Was fragt er sich?",
+     "antwort": "«Für wen mühe ich mich eigentlich ab?»",
+     "fragestelle": {
+      "text": "Pred 4,8",
+      "usfm": "ECC.4.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 1,35–38",
+      "usfm": "MRK.1.35-MRK.1.38"
+     },
+     "zeichen": "morgen",
+     "titel": "«Alle suchen dich!»",
+     "satz": "Es ist noch dunkel, da steht Jesus auf und geht weg, dorthin, wo niemand ist. Seine Freunde jagen ihm nach.",
+     "frage": "Frühmorgens ist Jesus weg, und alle suchen ihn. Was macht er, ganz allein an einem einsamen Ort?",
+     "antwort": "Er betet.",
+     "fragestelle": {
+      "text": "Mk 1,35",
+      "usfm": "MRK.1.35"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kor 12,12–26",
+      "usfm": "1CO.12.12-1CO.12.26"
+     },
+     "zeichen": "auge",
+     "titel": "Wenn der Fuss beleidigt ist",
+     "satz": "Der Fuss meint, er gehöre nicht dazu, weil er keine Hand ist. Paulus lässt Körperteile reden und meint damit eine ganze Gemeinde.",
+     "frage": "Paulus stellt sich vor, der ganze Körper wäre ein einziges Auge. Was würde dann fehlen?",
+     "antwort": "Das Gehör.",
+     "fragestelle": {
+      "text": "1Kor 12,17",
+      "usfm": "1CO.12.17"
+     }
+    },
+    {
+     "stelle": {
+      "text": "4Mo 11,10–17",
+      "usfm": "NUM.11.10-NUM.11.17"
+     },
+     "zeichen": "gewicht",
+     "titel": "Mose kann nicht mehr",
+     "satz": "Alle weinen vor ihren Zelten, und Mose sagt Gott ins Gesicht: Ich schaffe das nicht allein, es ist mir zu schwer. Gott hört zu und schlägt etwas vor.",
+     "frage": "Mose kann das ganze Volk nicht mehr allein tragen. Wie viele Leute sollen ihm dabei helfen?",
+     "antwort": "Siebzig. Sie tragen die Last mit ihm.",
+     "fragestelle": {
+      "text": "4Mo 11,16–17",
+      "usfm": "NUM.11.16-NUM.11.17"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Röm 16,1–16",
+      "usfm": "ROM.16.1-ROM.16.16"
+     },
+     "zeichen": "brief",
+     "titel": "Über zwanzig Grüsse",
+     "satz": "Paulus grüsst über zwanzig Leute mit Namen, Frauen und Männer. Zu vielen weiss er etwas: Die hat hart gearbeitet, die zwei waren mit mir im Gefängnis.",
+     "frage": "Paulus grüsst in einem Brief Rufus und dessen Mutter. Was ist diese Frau auch für Paulus?",
+     "antwort": "Eine Mutter.",
+     "fragestelle": {
+      "text": "Röm 16,13",
+      "usfm": "ROM.16.13"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Ist Alleinsein ein Geschenk oder ein Problem?",
+    "a": "Ein Geschenk: Jesus geht weg, obwohl ihn alle suchen. Er nimmt sich Zeit zum Beten (Mk 1,35–38).",
+    "b": "Ein Problem: Wer allein hinfällt, dem hilft keiner auf, sagt der Prediger. Und wer allein schläft, friert (Pred 4,7–12)."
+   },
+   "anregung": "Wer kann die Arme am längsten waagrecht halten? Zuerst allein, dann mit zwei Leuten, die stützen. Und danach ein Gruss wie von Paulus: Schick jemandem eine Nachricht mit Namen und einem Satz, wofür du danke sagst.",
+   "merkvers": {
+    "stelle": {
+     "text": "Pred 4,10",
+     "usfm": "ECC.4.10"
+    },
+    "text": "Wenn sie fallen, hilft der eine dem anderen auf.",
+    "wer": "der Prediger über zwei, die zusammenhalten"
+   },
+   "hinweis": "In 4Mo 11,15 bittet Mose Gott, ihn zu töten, weil ihm alles zu schwer ist. Er sagt es laut, und er bekommt Hilfe. Kennst du solche Gedanken, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht). In 2Mo 17 kommt ein Kampf vor."
+  },
+  {
+   "id": "K-ruhe",
+   "titel": "Darf ich einfach nichts tun?",
+   "kurz": "Schlafen, sitzen, Sabbat",
+   "ab": 10,
+   "zeichen": [
+    "brot",
+    "aehre",
+    "boot"
+   ],
+   "einleitung": "Nichts tun klingt faul. In der Bibel ist es einmal ein Geschenk, einmal ein Gebot und einmal wirklich nur Faulheit. Ein Engel bringt Essen statt guter Ratschläge, und eine Schwester hat genug.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "2Mo 16,13–30",
+      "usfm": "EXO.16.13-EXO.16.30"
+     },
+     "zeichen": "morgen",
+     "titel": "Was ist das?",
+     "satz": "In der Wüste gibt Gott jeden Morgen etwas Feines zu essen, sechs Tage lang. Am siebten gehen ein paar trotzdem hinaus und suchen.",
+     "frage": "In der Wüste sammelt Israel jeden Morgen Manna. Was passiert, wenn man etwas für den nächsten Tag aufhebt?",
+     "antwort": "Es wird voller Würmer und stinkt. Nur für den Sabbat hält es.",
+     "fragestelle": {
+      "text": "2Mo 16,20–24",
+      "usfm": "EXO.16.20-EXO.16.24"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Kön 19,1–8",
+      "usfm": "1KI.19.1-1KI.19.8"
+     },
+     "zeichen": "baum",
+     "titel": "Unter dem Ginster",
+     "satz": "Elija ist am Ende seiner Kraft und will nicht mehr leben. Er schläft ein. Zweimal weckt ihn ein Engel, und beide Male sagt er: Steh auf und iss.",
+     "frage": "Elija kann nicht mehr und schläft unter einem Strauch ein. Was liegt neben seinem Kopf, als er geweckt wird?",
+     "antwort": "Frisches Fladenbrot und ein Krug Wasser. Danach schläft er gleich weiter.",
+     "fragestelle": {
+      "text": "1Kön 19,6",
+      "usfm": "1KI.19.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Spr 24,30–34",
+      "usfm": "PRO.24.30-PRO.24.34"
+     },
+     "zeichen": "mauer",
+     "titel": "Nur noch ein bisschen schlafen",
+     "satz": "Jemand kommt an einem Weinberg vorbei, um den sich niemand kümmert. Er bleibt stehen, schaut und denkt sich seinen Teil.",
+     "frage": "In den Sprüchen schaut sich jemand den Weinberg eines Faulen an. Was wächst dort?",
+     "antwort": "Überall Nesseln. Und die Steinmauer ist eingestürzt.",
+     "fragestelle": {
+      "text": "Spr 24,31",
+      "usfm": "PRO.24.31"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 10,38–42",
+      "usfm": "LUK.10.38-LUK.10.42"
+     },
+     "zeichen": "gespraech",
+     "titel": "Marta reicht es",
+     "satz": "Jesus ist zu Besuch. Marta rennt, ihre Schwester Maria sitzt da und hört zu. Irgendwann platzt Marta der Kragen.",
+     "frage": "Marta hat alle Hände voll zu tun, ihre Schwester Maria hört nur zu. Bei wem beschwert sich Marta?",
+     "antwort": "Bei Jesus, ihrem Gast. Er soll Maria zum Helfen schicken.",
+     "fragestelle": {
+      "text": "Lk 10,40",
+      "usfm": "LUK.10.40"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 2,23–28",
+      "usfm": "MRK.2.23-MRK.2.28"
+     },
+     "zeichen": "aehre",
+     "titel": "Durch die Kornfelder",
+     "satz": "Jesus geht mit seinen Jüngern am Ruhetag durch die Felder, und sie zupfen Ähren ab. Darf man das? Zwei jüdische Meinungen treffen aufeinander.",
+     "frage": "Darf man das am Sabbat? Jesus dreht die Frage um. Wer ist seiner Meinung nach für wen da?",
+     "antwort": "Der Sabbat für den Menschen, nicht der Mensch für den Sabbat.",
+     "fragestelle": {
+      "text": "Mk 2,27",
+      "usfm": "MRK.2.27"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 6,30–34",
+      "usfm": "MRK.6.30-MRK.6.34"
+     },
+     "zeichen": "boot",
+     "titel": "Nicht einmal Zeit zu essen",
+     "satz": "Die Jünger kommen zurück und haben viel zu erzählen. Jesus will mit ihnen weg, nur sie, an einen einsamen Ort. Das geht nicht lange gut.",
+     "frage": "Jesus fährt mit seinen Jüngern im Boot weg, damit sie ausruhen können. Wer ist vor ihnen dort?",
+     "antwort": "Eine grosse Menge. Die Leute sind zu Fuss vorausgelaufen.",
+     "fragestelle": {
+      "text": "Mk 6,33–34",
+      "usfm": "MRK.6.33-MRK.6.34"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 127",
+      "usfm": "PSA.127.1-PSA.127.5"
+     },
+     "zeichen": "bett",
+     "titel": "Früh auf und spät zur Ruhe",
+     "satz": "Ein altes Lied über Häuser, Wachen und Leute, die dauernd schuften. Und Gott? Er gibt Schlaf, oder er gibt es im Schlaf. Beides kann dastehen.",
+     "frage": "Häuser bauen, Wache halten, von früh bis spät schuften: Welches Wort sagt Psalm 127 gleich dreimal dazu?",
+     "antwort": "Umsonst. Nämlich dann, wenn der HERR nicht selbst baut und wacht.",
+     "fragestelle": {
+      "text": "Ps 127,1–2",
+      "usfm": "PSA.127.1-PSA.127.2"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Darf man sitzen bleiben, während andere arbeiten?",
+    "a": "Ja: Maria bleibt sitzen und hört zu, und Jesus nimmt sie in Schutz (Lk 10,42).",
+    "b": "Nein: Wer immer nur noch ein bisschen schläft, hat am Ende Nesseln im Weinberg (Spr 24,31–34)."
+   },
+   "anregung": "Mach eine halbe Stunde nichts, allein oder mit anderen: keine Geräte, keine Ämtli, kein schlechtes Gewissen. Liegen, schauen, dösen. Wer zuerst etwas Nützliches tut, muss sich sofort wieder hinlegen.",
+   "merkvers": {
+    "stelle": {
+     "text": "Mk 2,27",
+     "usfm": "MRK.2.27"
+    },
+    "text": "Der Sabbat wurde für den Menschen geschaffen, und nicht der Mensch für den Sabbat.",
+    "wer": "Jesus zu einigen Pharisäern"
+   },
+   "hinweis": "Elija hat Propheten des Baal getötet. Jetzt droht ihm Königin Isebel mit dem Tod, und er will nicht mehr leben. Ein Engel bringt ihm Essen und lässt ihn schlafen. Diese Station kannst du überspringen. Hast du selbst solche Gedanken, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-arbeit",
+   "titel": "Wofür strenge ich mich an?",
+   "kurz": "Arbeit, Lohn und Feierabend",
+   "ab": 10,
+   "zeichen": [
+    "hammer",
+    "aehre",
+    "muenzen"
+   ],
+   "einleitung": "Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel schuften Leute unter Zwang, aus Neid, für ihre Familie oder weil sie es richtig gern machen. Und einige bekommen für eine Stunde den ganzen Tageslohn.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "2Mo 5,6–19",
+      "usfm": "EXO.5.6-EXO.5.19"
+     },
+     "zeichen": "gewicht",
+     "titel": "Faul seid ihr, sagt der Pharao",
+     "satz": "Israel muss in Ägypten Ziegel machen und bittet um freie Tage für Gott. Da macht der Pharao alles schwerer, und es gibt Schläge.",
+     "frage": "Der Pharao verlangt von den Israeliten gleich viele Ziegel wie immer. Was müssen sie sich jetzt selber zusammensuchen?",
+     "antwort": "Das Stroh. Bisher hat man es ihnen gebracht.",
+     "fragestelle": {
+      "text": "2Mo 5,7–8",
+      "usfm": "EXO.5.7-EXO.5.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 4,4–8",
+      "usfm": "ECC.4.4-ECC.4.8"
+     },
+     "zeichen": "hand",
+     "titel": "Eine Hand voll Ruhe",
+     "satz": "Der Prediger schaut den Leuten beim Arbeiten zu und entdeckt vor allem Neid. Und einen, der ganz allein ist und trotzdem nie aufhört.",
+     "frage": "Im Buch Prediger schuftet einer ohne Ende und hat weder Kind noch Bruder. Welche Frage stellt sich da?",
+     "antwort": "Für wen mühe ich mich ab und gönne mir nichts Gutes?",
+     "fragestelle": {
+      "text": "Pred 4,8",
+      "usfm": "ECC.4.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Rut 2,1–23",
+      "usfm": "RUT.2.1-RUT.2.23"
+     },
+     "zeichen": "aehre",
+     "titel": "Hinter den Schnittern her",
+     "satz": "Rut ist fremd und arm. Seit dem Morgen sammelt sie auf, was bei der Ernte liegen bleibt. Da kommt Boas, dem das Feld gehört.",
+     "frage": "Rut sammelt auf dem Feld liegen gebliebene Ähren. Was sollen die Arbeiter für sie tun, sagt Boas?",
+     "antwort": "Extra Halme aus den Bündeln ziehen und liegen lassen.",
+     "fragestelle": {
+      "text": "Rut 2,16",
+      "usfm": "RUT.2.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 20,1–16",
+      "usfm": "MAT.20.1-MAT.20.16"
+     },
+     "zeichen": "muenzen",
+     "titel": "Die von der elften Stunde",
+     "satz": "Ein Weinbergbesitzer holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger.",
+     "frage": "Einige arbeiten den ganzen Tag im Weinberg, andere nur eine Stunde. Wer bekommt seinen Lohn zuerst?",
+     "antwort": "Die Letzten. Und zwar gleich viel wie nachher die Ersten.",
+     "fragestelle": {
+      "text": "Mt 20,8–10",
+      "usfm": "MAT.20.8-MAT.20.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Thess 3,6–13",
+      "usfm": "2TH.3.6-2TH.3.13"
+     },
+     "zeichen": "brot",
+     "titel": "Tag und Nacht gearbeitet",
+     "satz": "In Thessalonich lassen einige die anderen arbeiten. Paulus wird deutlich. Er redet von denen, die nicht wollen, nicht von denen, die nicht können.",
+     "frage": "Paulus schreibt über Leute, die nicht arbeiten wollen. Womit sind sie stattdessen beschäftigt?",
+     "antwort": "Mit Dingen, die sie nichts angehen.",
+     "fragestelle": {
+      "text": "2Thess 3,11",
+      "usfm": "2TH.3.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Neh 3,1–12",
+      "usfm": "NEH.3.1-NEH.3.12"
+     },
+     "zeichen": "mauer",
+     "titel": "Der Goldschmied an der Mauer",
+     "satz": "Die Mauer von Jerusalem ist kaputt. Nun bauen alle nebeneinander: Priester, Goldschmiede, Salbenmischer, ein Vater mit seinen Töchtern. Fast alle.",
+     "frage": "Fast alle helfen, die Mauer von Jerusalem zu flicken, sogar Priester und Goldschmiede. Wer ist sich zu fein dafür?",
+     "antwort": "Die Vornehmen aus Tekoa. Die anderen Leute von dort bauen mit.",
+     "fragestelle": {
+      "text": "Neh 3,5",
+      "usfm": "NEH.3.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Mo 35,30–36,7",
+      "usfm": "EXO.35.30-EXO.36.7"
+     },
+     "zeichen": "faden",
+     "titel": "Bezalel und die geschickten Hände",
+     "satz": "Für Gottes Zelt braucht es Leute, die schnitzen, weben und Gold verarbeiten. Das Können hat ihnen Gott gegeben. Und jeden Morgen bringt das Volk freiwillig noch mehr.",
+     "frage": "Für Gottes Zelt bringen alle freiwillig Gold, Stoff und Holz. Was lässt Mose am Ende ausrufen?",
+     "antwort": "Niemand soll mehr etwas bringen. Es ist schon mehr als genug.",
+     "fragestelle": {
+      "text": "2Mo 36,6–7",
+      "usfm": "EXO.36.6-EXO.36.7"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Ist es gerecht, wenn alle gleich viel bekommen, egal, wie lange sie gearbeitet haben?",
+    "a": "Ja: Der Weinbergbesitzer gibt auch den Letzten einen ganzen Tageslohn, weil er gütig ist (Mt 20,14–15).",
+    "b": "Nein: Die Ersten haben die Hitze des ganzen Tages ausgehalten (Mt 20,12). Und Paulus will nicht, dass einige auf Kosten der anderen leben (2Thess 3,10–12)."
+   },
+   "anregung": "Frag am Tisch alle, welche Arbeit sie sogar gratis machen würden und welche für kein Geld der Welt. Oder tauscht für einen Tag eure Ämtli und schaut, wer zuerst zurücktauschen will.",
+   "merkvers": {
+    "stelle": {
+     "text": "Pred 4,6",
+     "usfm": "ECC.4.6"
+    },
+    "text": "Besser eine Hand voll Ruhe als beide Hände voll Mühe und Jagd nach Wind.",
+    "wer": "aus dem Buch Prediger"
+   },
+   "hinweis": "In 2Mo 5,14 werden Menschen zur Arbeit gezwungen und geschlagen. Später holt Gott Israel dort heraus (2Mo 14,30). Wenn dich jemand schlägt oder zu etwas zwingt, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-krank",
+   "titel": "Krank, und jetzt?",
+   "kurz": "Was Jesus macht und was Freunde machen",
+   "ab": 11,
+   "zeichen": [
+    "hand",
+    "menschen",
+    "ohr"
+   ],
+   "einleitung": "Einige werden bei Jesus gesund. Paulus bittet dreimal, und seine Plage bleibt. In keiner dieser Geschichten heisst es, jemand sei krank, weil er zu wenig glaubt. Es geht um beides: Heilung und Aushalten.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Mk 1,40–45",
+      "usfm": "MRK.1.40-MRK.1.45"
+     },
+     "zeichen": "hand",
+     "titel": "Wenn du willst",
+     "satz": "Ein Mann mit Aussatz, einer Hautkrankheit, kniet vor Jesus. Jesus berührt ihn, noch bevor er gesund ist: voll Mitleid, heisst es in vielen Bibeln, in einigen: zornig.",
+     "frage": "Jesus heilt einen Mann mit Aussatz und schärft ihm ein, niemandem etwas zu sagen. Was macht der Mann?",
+     "antwort": "Er erzählt es überall. Jesus kann kaum noch in eine Stadt gehen.",
+     "fragestelle": {
+      "text": "Mk 1,45",
+      "usfm": "MRK.1.45"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 9,1–12",
+      "usfm": "JHN.9.1-JHN.9.12"
+     },
+     "zeichen": "auge",
+     "titel": "Wer ist schuld?",
+     "satz": "Ein Mann ist blind geboren. Wer ist schuld, fragen die Jünger, er oder seine Eltern? Weder noch, sagt Jesus. An ihm soll sichtbar werden, was Gott tut.",
+     "frage": "Jesus trifft einen Mann, der noch nie sehen konnte. Was streicht er ihm auf die Augen?",
+     "antwort": "Einen Brei aus Erde und Spucke.",
+     "fragestelle": {
+      "text": "Joh 9,6",
+      "usfm": "JHN.9.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 2,11–13",
+      "usfm": "JOB.2.11-JOB.2.13"
+     },
+     "zeichen": "menschen",
+     "titel": "Drei Freunde auf dem Boden",
+     "satz": "Hiob ist so krank, dass ihn seine Freunde von weitem nicht erkennen. Sie sind extra gekommen, um ihn zu trösten. Sie weinen laut und setzen sich zu ihm.",
+     "frage": "Hiob geht es elend. Seine drei Freunde sitzen sieben Tage und Nächte bei ihm. Was sagen sie in dieser Zeit?",
+     "antwort": "Kein Wort. Sie sehen, wie gross sein Schmerz ist.",
+     "fragestelle": {
+      "text": "Hiob 2,13",
+      "usfm": "JOB.2.13"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 7,31–37",
+      "usfm": "MRK.7.31-MRK.7.37"
+     },
+     "zeichen": "ohr",
+     "titel": "Weg von der Menge",
+     "satz": "Jesus nimmt einen gehörlosen Mann zur Seite, legt ihm die Finger in die Ohren und berührt seine Zunge. Er schaut zum Himmel, seufzt und sagt ein einziges Wort.",
+     "frage": "Jesus sagt zu einem gehörlosen Mann nur ein Wort in seiner Sprache: «Effata!» Was heisst das?",
+     "antwort": "«Öffne dich!»",
+     "fragestelle": {
+      "text": "Mk 7,34",
+      "usfm": "MRK.7.34"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kor 12,7–10",
+      "usfm": "2CO.12.7-2CO.12.10"
+     },
+     "zeichen": "gebet",
+     "titel": "Dreimal gebeten",
+     "satz": "Etwas plagt Paulus. Er glaubt, es solle ihn am Abheben hindern, und bittet trotzdem dreimal, dass es weggeht. Es bleibt, aber er bekommt eine Antwort.",
+     "frage": "Paulus hat etwas, das ihn dauernd quält. Wie nennt er es in seinem Brief?",
+     "antwort": "Einen Dorn im Fleisch. Was es genau war, verrät er nicht.",
+     "fragestelle": {
+      "text": "2Kor 12,7",
+      "usfm": "2CO.12.7"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Phil 2,25–30",
+      "usfm": "PHP.2.25-PHP.2.30"
+     },
+     "zeichen": "freude",
+     "titel": "Der Mann mit dem Heimweh",
+     "satz": "Epaphroditus wurde weit weg von daheim so krank, dass er fast starb. Gott hatte Erbarmen mit ihm. Nun schickt Paulus ihn zurück, damit sich alle wieder freuen.",
+     "frage": "Epaphroditus war bei Paulus schwer krank. Warum ist er nachher voller Unruhe?",
+     "antwort": "Weil seine Leute daheim von der Krankheit gehört haben.",
+     "fragestelle": {
+      "text": "Phil 2,26",
+      "usfm": "PHP.2.26"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Was hilft einem kranken Menschen mehr: etwas tun oder einfach da sein?",
+    "a": "Etwas tun: Jesus rührt einen Brei an, streicht ihn dem Mann auf die Augen und schickt ihn zum Waschen (Joh 9,1–12).",
+    "b": "Einfach da sein: Hiobs Freunde sitzen eine Woche lang stumm bei ihm auf dem Boden (Hiob 2,11–13). Zur Last fallen sie ihm erst, als sie reden (Hiob 16,2)."
+   },
+   "anregung": "Wer liegt gerade mit Grippe oder Gips herum? Schick eine Sprachnachricht mit drei Geräuschen zum Erraten, ein Lied oder den dümmsten Witz, den du kennst. Oder frag einfach, ob du vorbeikommen und nichts sagen sollst.",
+   "merkvers": {
+    "stelle": {
+     "text": "2Kor 12,10",
+     "usfm": "2CO.12.10"
+    },
+    "text": "Wenn ich schwach bin, dann bin ich stark.",
+    "wer": "Paulus an die Gemeinde in Korinth"
+   },
+   "hinweis": "Bist du selber krank oder jemand, den du gern hast: Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein heisst nicht, zu wenig zu glauben. Ärztinnen und Medikamente dürfen helfen. Wird es dir zu viel, wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-krieg",
+   "titel": "Warum hört der Krieg nicht auf?",
+   "kurz": "Schwerter, Pflüge und offene Fragen",
+   "ab": 12,
+   "zeichen": [
+    "schwert",
+    "brot",
+    "traube"
+   ],
+   "einleitung": "Krieg war zu biblischen Zeiten nie weit weg. Manchmal befiehlt ihn sogar Gott. Eine fertige Antwort gibt die Bibel nicht. Aber sie erzählt von Leuten, die ihn aufhalten, und sie hat zwei ganz verschiedene Sätze über Schwerter und Pflüge.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Sam 25,14–35",
+      "usfm": "1SA.25.14-1SA.25.35"
+     },
+     "zeichen": "esel",
+     "titel": "Abigajil hat es eilig",
+     "satz": "David ist beleidigt worden und will dafür alle Männer in Nabals Haus töten. Nabals Frau Abigajil belädt in aller Eile die Esel und sagt ihrem Mann kein Wort.",
+     "frage": "David will sich mit seinen Männern rächen. Abigajil reitet ihm entgegen. Was hat sie auf ihre Esel geladen?",
+     "antwort": "Essen für alle: Brote, Wein, Schafe, Korn, Rosinen und zweihundert Feigenkuchen.",
+     "fragestelle": {
+      "text": "1Sam 25,18",
+      "usfm": "1SA.25.18"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jak 4,1–3",
+      "usfm": "JAS.4.1-JAS.4.3"
+     },
+     "zeichen": "frage",
+     "titel": "Woher kommen die Kämpfe?",
+     "satz": "Jakobus stellt die Frage ganz direkt und schiebt die Antwort nicht auf andere ab. Drei harte Verse an die eigenen Leute.",
+     "frage": "Woher kommen Streit und Kampf, fragt Jakobus. Wo fängt es seiner Meinung nach an?",
+     "antwort": "In den Menschen selbst: Sie wollen unbedingt haben, was sie nicht haben.",
+     "fragestelle": {
+      "text": "Jak 4,1–2",
+      "usfm": "JAS.4.1-JAS.4.2"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joel 4,9–16",
+      "usfm": "JOL.3.9-JOL.3.16"
+     },
+     "zeichen": "hammer",
+     "titel": "Im Tal der Entscheidung",
+     "satz": "Einen Satz darin kennt man sonst andersherum. Gott lässt alle Völker zum Krieg rufen, sogar die Schwachen, und sitzt dann über sie zu Gericht.",
+     "frage": "Der Prophet Joel lässt Werkzeuge umschmieden. Was wird bei ihm aus den Pflügen?",
+     "antwort": "Schwerter. Bei Micha ist es genau umgekehrt.",
+     "fragestelle": {
+      "text": "Joel 4,10",
+      "usfm": "JOL.3.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Chr 28,8–15",
+      "usfm": "2CH.28.8-2CH.28.15"
+     },
+     "zeichen": "palme",
+     "titel": "Der Prophet Oded steht im Weg",
+     "satz": "Soldaten aus Israel haben viele getötet und führen zweihunderttausend Frauen und Kinder aus dem Brudervolk Juda ab. Ein Prophet stellt sich ihnen in Gottes Namen in den Weg.",
+     "frage": "Soldaten aus Israel lassen ihre Gefangenen frei. Was bekommen die, bevor man sie zurückbringt?",
+     "antwort": "Kleider, Schuhe, Essen und Trinken. Wer nicht mehr kann, darf auf einem Esel reiten.",
+     "fragestelle": {
+      "text": "2Chr 28,15",
+      "usfm": "2CH.28.15"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 26,47–56",
+      "usfm": "MAT.26.47-MAT.26.56"
+     },
+     "zeichen": "schwert",
+     "titel": "Steck dein Schwert zurück",
+     "satz": "Jesus wird in der Nacht verhaftet. Einer von seinen Leuten zieht das Schwert und haut einem Knecht das Ohr ab. Da greift Jesus ein.",
+     "frage": "Jemand will Jesus bei der Verhaftung mit dem Schwert verteidigen. Wen könnte Jesus rufen, wenn er wollte?",
+     "antwort": "Mehr als zwölf Legionen Engel. Er tut es nicht.",
+     "fragestelle": {
+      "text": "Mt 26,53",
+      "usfm": "MAT.26.53"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mi 4,1–5",
+      "usfm": "MIC.4.1-MIC.4.5"
+     },
+     "zeichen": "traube",
+     "titel": "Jeder unter seinem Feigenbaum",
+     "satz": "Micha sieht etwas, das noch nicht da ist: Völker machen sich auf den Weg, Gott schlichtet ihren Streit, und niemand lernt mehr Krieg führen.",
+     "frage": "Der Prophet Micha sieht eine Zeit ohne Krieg. Aus Schwertern werden Pflüge. Was wird aus den Speeren?",
+     "antwort": "Winzermesser, um die Reben zu schneiden.",
+     "fragestelle": {
+      "text": "Mi 4,3",
+      "usfm": "MIC.4.3"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Braucht es manchmal Waffen, um andere zu schützen?",
+    "a": "Ja: Davids Männer waren für die Hirten wie eine Mauer, Tag und Nacht (1Sam 25,16).",
+    "b": "Nein: Wer zum Schwert greift, wird durch das Schwert umkommen, sagt Jesus (Mt 26,52)."
+   },
+   "anregung": "Abigajil kommt mit Essen statt mit Vorwürfen. Bring diese Woche jemandem, mit dem es gerade harzt, etwas Feines mit. Oder mach aus etwas Kaputtem etwas, das man wieder brauchen kann, wie bei Micha aus Schwertern Pflüge werden.",
+   "merkvers": {
+    "stelle": {
+     "text": "Mi 4,3",
+     "usfm": "MIC.4.3"
+    },
+    "text": "Kein Volk wird gegen ein anderes das Schwert erheben, und sie werden den Krieg nicht mehr lernen.",
+    "wer": "der Prophet Micha"
+   },
+   "hinweis": "David droht hier mit Töten, es gibt viele Tote und Gefangene, und Jesus wird verhaftet. Lies nicht alles aufs Mal, und gern zu zweit. Abigajil und Oded halten Schlimmes auf. Wenn du selbst Krieg erlebt hast oder dich Bilder nicht loslassen, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-fragen",
+   "titel": "Warum fragt Jesus so viel?",
+   "kurz": "Sieben echte Fragen von ihm",
+   "ab": 10,
+   "zeichen": [
+    "vogel",
+    "frage",
+    "fisch"
+   ],
+   "einleitung": "Von Jesus erwarten viele Antworten. Er stellt aber dauernd Fragen: freundliche, kurze, unbequeme. Auf eine antwortet niemand. Sieben davon stehen hier, darum kommen alle Geschichten aus den Evangelien. Du darfst so tun, als wärst du gemeint.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Mk 9,33–37",
+      "usfm": "MRK.9.33-MRK.9.37"
+     },
+     "zeichen": "kind",
+     "titel": "«Worüber habt ihr unterwegs gesprochen?»",
+     "satz": "Die Jünger kommen in Kafarnaum an, und Jesus stellt eine harmlose Frage. Auf einmal sind alle sehr still.",
+     "frage": "Jesus fragt seine Jünger, worüber sie unterwegs geredet haben. Warum sagt keiner etwas?",
+     "antwort": "Sie haben darüber geredet, wer von ihnen der Grösste ist.",
+     "fragestelle": {
+      "text": "Mk 9,34",
+      "usfm": "MRK.9.34"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 10,46–52",
+      "usfm": "MRK.10.46-MRK.10.52"
+     },
+     "zeichen": "rufen",
+     "titel": "«Was willst du, dass ich dir tue?»",
+     "satz": "Bartimäus ist blind und bettelt am Weg. Jesus könnte sich denken, was er will. Er fragt ihn trotzdem und wartet auf die Antwort.",
+     "frage": "Der blinde Bartimäus ruft nach Jesus. Viele fahren ihn an, er solle still sein. Was macht er?",
+     "antwort": "Er schreit noch viel mehr. Und Jesus bleibt stehen.",
+     "fragestelle": {
+      "text": "Mk 10,48–49",
+      "usfm": "MRK.10.48-MRK.10.49"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mt 6,25–34",
+      "usfm": "MAT.6.25-MAT.6.34"
+     },
+     "zeichen": "vogel",
+     "titel": "«Warum sorgt ihr euch um Kleidung?»",
+     "satz": "Was ziehe ich an? Jesus schickt seine Zuhörer in Gedanken auf die Wiese, zu Vögeln, Lilien und Gras. Dort stellt er gleich mehrere Fragen.",
+     "frage": "Jesus sagt: Schaut die Vögel an. Welche drei Arbeiten machen sie nicht und haben trotzdem zu essen?",
+     "antwort": "Säen, ernten und Vorräte in Scheunen sammeln.",
+     "fragestelle": {
+      "text": "Mt 6,26",
+      "usfm": "MAT.6.26"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 5,24–34",
+      "usfm": "MRK.5.24-MRK.5.34"
+     },
+     "zeichen": "mantel",
+     "titel": "«Wer hat meine Kleider berührt?»",
+     "satz": "Eine Frau ist seit zwölf Jahren krank. Heimlich berührt sie im Gedränge den Mantel von Jesus und wird gesund. Er merkt es und fragt nach.",
+     "frage": "Alle drängen sich um Jesus, da fragt er: «Wer hat meine Kleider berührt?» Wer findet diese Frage ziemlich seltsam?",
+     "antwort": "Seine Jünger. Du siehst doch das Gedränge, sagen sie.",
+     "fragestelle": {
+      "text": "Mk 5,30–31",
+      "usfm": "MRK.5.30-MRK.5.31"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Mk 8,27–30",
+      "usfm": "MRK.8.27-MRK.8.30"
+     },
+     "zeichen": "frage",
+     "titel": "«Ihr aber, wer, sagt ihr, sei ich?»",
+     "satz": "Zuerst fragt Jesus, was die Leute über ihn reden. Das ist leicht. Dann will er von seinen Freunden wissen, was sie selber meinen.",
+     "frage": "Die Leute rätseln, wer Jesus ist. Für welchen berühmten Propheten von früher halten ihn einige?",
+     "antwort": "Für Elija. Andere tippen auf Johannes den Täufer.",
+     "fragestelle": {
+      "text": "Mk 8,28",
+      "usfm": "MRK.8.28"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 24,13–35",
+      "usfm": "LUK.24.13-LUK.24.35"
+     },
+     "zeichen": "weg",
+     "titel": "«Was denn?»",
+     "satz": "Zwei Freunde sind traurig, weil Jesus tot ist. Ein Fremder geht mit und fragt nur: Was denn? Dabei weiss es niemand besser als er.",
+     "frage": "Zwei Freunde gehen mit einem Fremden nach Emmaus. Woran erkennen sie am Abend, dass es Jesus ist?",
+     "antwort": "Daran, wie er das Brot bricht.",
+     "fragestelle": {
+      "text": "Lk 24,30–31; Lk 24,35",
+      "usfm": "LUK.24.30-LUK.24.35"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 21,1–14",
+      "usfm": "JHN.21.1-JHN.21.14"
+     },
+     "zeichen": "fisch",
+     "titel": "«Kinder, habt ihr etwa etwas zu essen?»",
+     "satz": "Die ganze Nacht gefischt und nichts gefangen. Am Morgen ruft einer vom Ufer herüber und fragt ausgerechnet nach dem Frühstück.",
+     "frage": "Jesus fragt seine Freunde vom Ufer aus, ob sie etwas zu essen haben. Was liegt dort schon bereit?",
+     "antwort": "Ein Kohlenfeuer mit Fisch darauf, und Brot.",
+     "fragestelle": {
+      "text": "Joh 21,9",
+      "usfm": "JHN.21.9"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Was bringt dich weiter: eine gute Frage oder eine klare Antwort?",
+    "a": "Die Frage: Bartimäus wird nicht einfach behandelt. Er darf selber sagen, was er will (Mk 10,46–52).",
+    "b": "Die Antwort: Auf dem Weg nach Emmaus brennt den beiden das Herz, als Jesus ihnen alles erklärt (Lk 24,13–35)."
+   },
+   "anregung": "Redet zehn Minuten lang nur in Fragen. Wer eine Aussage macht, ist draussen. Oder frag heute jemanden, den du gut kennst, wie Jesus in Jericho: Was soll ich für dich tun? Ob du es machst, entscheidest du selber.",
+   "merkvers": {
+    "stelle": {
+     "text": "Mk 10,51",
+     "usfm": "MRK.10.51"
+    },
+    "text": "Was willst du, dass ich dir tue?",
+    "wer": "Jesus zum blinden Bartimäus"
+   }
+  },
+  {
+   "id": "K-geist",
+   "titel": "Was ist der Heilige Geist?",
+   "kurz": "Wind, Atem, Feuer und ein Seufzen",
+   "ab": 12,
+   "zeichen": [
+    "feuer",
+    "knochen",
+    "wind"
+   ],
+   "einleitung": "Auf Hebräisch und Griechisch heisst das Wort für Geist auch Wind und Atem. Man sieht ihn nicht, aber etwas bewegt sich. Kirchen verstehen ihn bis heute verschieden. Hier liest du, was dasteht, und machst dir selber ein Bild.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Apg 2,1–13",
+      "usfm": "ACT.2.1-ACT.2.13"
+     },
+     "zeichen": "feuer",
+     "titel": "Ein Rauschen wie Sturm",
+     "satz": "Plötzlich rauscht es im ganzen Haus, auf jedem sitzt etwas wie eine Flamme, und alle sind vom Geist erfüllt. Juden aus vielen Ländern hören ihre eigene Sprache.",
+     "frage": "An Pfingsten reden die Freunde von Jesus auf einmal in vielen Sprachen. Was vermuten einige Spötter?",
+     "antwort": "Dass sie zu viel süssen Wein getrunken haben.",
+     "fragestelle": {
+      "text": "Apg 2,13",
+      "usfm": "ACT.2.13"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Mo 1,1–5",
+      "usfm": "GEN.1.1-GEN.1.5"
+     },
+     "zeichen": "wasser",
+     "titel": "Bevor es hell wird",
+     "satz": "Noch gibt es kein Licht, nur Dunkel und tiefes Wasser. Und schon da ist etwas in Bewegung, bevor Gott das erste Wort sagt.",
+     "frage": "Ganz am Anfang ist alles dunkel und voll Wasser. Was bewegt sich schon darüber?",
+     "antwort": "Gottes Geist. Das hebräische Wort kann auch Wind heissen.",
+     "fragestelle": {
+      "text": "1Mo 1,2",
+      "usfm": "GEN.1.2"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Mo 31,1–11",
+      "usfm": "EXO.31.1-EXO.31.11"
+     },
+     "zeichen": "zelt",
+     "titel": "Gold, Holz und Geist",
+     "satz": "Gott nennt Mose einen Namen: Bezalel. Er und Oholiab sollen das heilige Zelt ausstatten, vom Leuchter bis zu den Kleidern der Priester.",
+     "frage": "Gott hat den Handwerker Bezalel mit seinem Geist erfüllt. Was kann er dadurch?",
+     "antwort": "Entwürfe machen und Gold, Silber, Bronze, Steine und Holz bearbeiten.",
+     "fragestelle": {
+      "text": "2Mo 31,3–5",
+      "usfm": "EXO.31.3-EXO.31.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "4Mo 11,24–30",
+      "usfm": "NUM.11.24-NUM.11.30"
+     },
+     "zeichen": "wolke",
+     "titel": "Eldad und Medad fehlen",
+     "satz": "Siebzig Älteste stehen um das Zelt, wie abgemacht. Zwei sind im Lager geblieben. Der Geist kommt trotzdem auf sie, und sie reden wie Propheten.",
+     "frage": "Eldad und Medad reden im Lager wie Propheten. Josua will, dass Mose es verbietet. Was wünscht sich Mose?",
+     "antwort": "Dass alle im Volk Propheten wären und Gottes Geist hätten.",
+     "fragestelle": {
+      "text": "4Mo 11,29",
+      "usfm": "NUM.11.29"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hes 37,1–14",
+      "usfm": "EZK.37.1-EZK.37.14"
+     },
+     "zeichen": "knochen",
+     "titel": "Ein Tal voller Knochen",
+     "satz": "Hesekiel steht in einer Vision zwischen trockenen Knochen. Es klappert, sie rücken zusammen, Sehnen und Haut wachsen. Nur der Atem fehlt noch.",
+     "frage": "Hesekiel sieht, wie trockene Knochen wieder zusammenrücken. Woher soll der Atem kommen, der sie lebendig macht?",
+     "antwort": "Aus den vier Winden, also aus allen Richtungen.",
+     "fragestelle": {
+      "text": "Hes 37,9",
+      "usfm": "EZK.37.9"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 3,1–8",
+      "usfm": "JHN.3.1-JHN.3.8"
+     },
+     "zeichen": "mond",
+     "titel": "Besuch in der Nacht",
+     "satz": "Nikodemus ist ein angesehener Mann und kommt im Dunkeln mit seinen Fragen. Jesus redet davon, von oben geboren zu werden. Nikodemus versteht nur Bahnhof.",
+     "frage": "Nikodemus besucht Jesus in der Nacht. Womit vergleicht Jesus Menschen, die aus dem Geist geboren sind?",
+     "antwort": "Mit dem Wind: Man hört ihn und weiss nicht, woher er kommt.",
+     "fragestelle": {
+      "text": "Joh 3,8",
+      "usfm": "JHN.3.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Röm 8,22–27",
+      "usfm": "ROM.8.22-ROM.8.27"
+     },
+     "zeichen": "gebet",
+     "titel": "Wenn die Worte fehlen",
+     "satz": "Paulus gibt zu: Wir wissen nicht, was wir beten sollen. Dann springt der Geist ein, mit Seufzern statt mit Sätzen.",
+     "frage": "Paulus schreibt, die ganze Schöpfung gebe bis heute einen Laut von sich. Welchen?",
+     "antwort": "Sie seufzt, wie bei einer Geburt.",
+     "fragestelle": {
+      "text": "Röm 8,22",
+      "usfm": "ROM.8.22"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Woran merkt man Gottes Geist eher: wenn es laut und stürmisch wird oder wenn es ganz still ist?",
+    "a": "Laut: An Pfingsten rauscht es wie ein Sturm, alle reden in fremden Sprachen, und eine Menge läuft zusammen (Apg 2,1–13).",
+    "b": "Still: Paulus entdeckt ihn dort, wo jemandem die Worte fehlen. Da tritt der Geist für uns ein, ohne einen einzigen Satz (Röm 8,22–27)."
+   },
+   "anregung": "Macht den Wind hörbar: Blast über Flaschenhälse, Grashalme, Schlüssel oder Papier. Wer schafft einen Sturm, wer nur ein Seufzen? Nehmt alles zusammen auf und schickt es jemandem zum Raten.",
+   "merkvers": {
+    "stelle": {
+     "text": "Joh 3,8",
+     "usfm": "JHN.3.8"
+    },
+    "text": "Der Wind weht, wo er will, und du hörst sein Rauschen, aber du weisst nicht, woher er kommt und wohin er geht.",
+    "wer": "Jesus zu Nikodemus"
+   },
+   "hinweis": "Bei Hesekiel liegen Knochen von Erschlagenen in einem Tal. Es ist eine Vision, ein Bild für das Volk Israel, das keine Hoffnung mehr hat, und es endet mit Leben. Ist dir das zu unheimlich, lass diese Station weg und lies bei Nikodemus weiter."
+  },
+  {
+   "id": "K-musik",
+   "titel": "Wie klingt die Bibel?",
+   "kurz": "Laut und leise: Musik, Tanz und Schweigen",
+   "ab": 10,
+   "zeichen": [
+    "trommel",
+    "harfe",
+    "schloss"
+   ],
+   "einleitung": "In der Bibel wird getrommelt, getanzt und um Mitternacht gesungen. Es gibt aber auch Leute, die ihre Instrumente in die Bäume hängen, und Lieder, die Gott nicht mehr hören mag. Was kann Musik, und was nicht?",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "2Mo 15,19–21",
+      "usfm": "EXO.15.19-EXO.15.21"
+     },
+     "zeichen": "trommel",
+     "titel": "Mirjam fängt an",
+     "satz": "Gott hat das Meer über Pharaos Streitwagen zusammenschlagen lassen. Israel steht gerettet am anderen Ufer, und die Prophetin Mirjam greift zur Handtrommel.",
+     "frage": "Israel ist durchs Meer entkommen, und Mirjam nimmt ihre Handtrommel. Wer zieht trommelnd und tanzend hinter ihr her?",
+     "antwort": "Alle Frauen. Und Mirjam singt ihnen vor.",
+     "fragestelle": {
+      "text": "2Mo 15,20–21",
+      "usfm": "EXO.15.20-EXO.15.21"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Sam 6,12–23",
+      "usfm": "2SA.6.12-2SA.6.23"
+     },
+     "zeichen": "horn",
+     "titel": "Zu wild für Michal",
+     "satz": "David tanzt mit aller Kraft vor der Bundeslade, der heiligen Truhe Israels. Seine Frau Michal schaut aus dem Fenster und verachtet ihn dafür. Zu Hause gibt es Streit.",
+     "frage": "König David bringt die Bundeslade nach Jerusalem und tanzt. Was bekommen am Ende alle mit nach Hause?",
+     "antwort": "Etwas zu essen: Brot und Kuchen, auch einen aus Rosinen.",
+     "fragestelle": {
+      "text": "2Sam 6,19",
+      "usfm": "2SA.6.19"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Sam 16,14–23",
+      "usfm": "1SA.16.14-1SA.16.23"
+     },
+     "zeichen": "harfe",
+     "titel": "Leier gegen das Dunkle",
+     "satz": "Ein böser Geist quält König Saul, und der Text sagt: Er kommt von Gott. Seine Leute suchen jemanden, der gut Leier spielt. So kommt David an den Hof.",
+     "frage": "Den König Saul quält etwas Dunkles, und David spielt ihm auf der Leier vor. Was geschieht dann?",
+     "antwort": "Saul kann aufatmen, und es geht ihm besser.",
+     "fragestelle": {
+      "text": "1Sam 16,23",
+      "usfm": "1SA.16.23"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 137,1–6",
+      "usfm": "PSA.137.1-PSA.137.6"
+     },
+     "zeichen": "traene",
+     "titel": "Kein Lied auf Befehl",
+     "satz": "Leute aus Jerusalem sind nach Babylon verschleppt worden und sitzen weinend am Fluss. Die Sieger wollen ein fröhliches Lied hören. Aber wie soll das gehen?",
+     "frage": "Verschleppte aus Jerusalem sitzen an den Flüssen von Babylon. Wo sind ihre Leiern?",
+     "antwort": "Sie haben sie in die Bäume gehängt.",
+     "fragestelle": {
+      "text": "Ps 137,2",
+      "usfm": "PSA.137.2"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Am 5,21–24",
+      "usfm": "AMO.5.21-AMO.5.24"
+     },
+     "zeichen": "wasser",
+     "titel": "Weg mit dem Lärm eurer Lieder",
+     "satz": "Feste, Opfer, Leierspiel: Gott mag es nicht mehr hören. Durch Amos sagt er, was ihm fehlt. Es soll strömen wie Wasser.",
+     "frage": "Beim Propheten Amos soll etwas strömen wie ein Bach, der nie austrocknet. Was?",
+     "antwort": "Recht und Gerechtigkeit.",
+     "fragestelle": {
+      "text": "Am 5,24",
+      "usfm": "AMO.5.24"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Apg 16,23–34",
+      "usfm": "ACT.16.23-ACT.16.34"
+     },
+     "zeichen": "schloss",
+     "titel": "Konzert um Mitternacht",
+     "satz": "Paulus und Silas sind geschlagen und eingesperrt worden, die Füsse stecken im Block. Sie singen. Dann bebt die Erde, und alle Türen springen auf.",
+     "frage": "Paulus und Silas sitzen im Gefängnis und singen um Mitternacht. Wer hört ihnen zu?",
+     "antwort": "Die anderen Gefangenen.",
+     "fragestelle": {
+      "text": "Apg 16,25",
+      "usfm": "ACT.16.25"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Zef 3,14–17",
+      "usfm": "ZEP.3.14-ZEP.3.17"
+     },
+     "zeichen": "freude",
+     "titel": "Still und laut zugleich",
+     "satz": "Zuerst soll die Stadt Jerusalem jubeln. Dann dreht es sich um: Ein anderer ist still vor Liebe und gleich darauf laut vor Freude.",
+     "frage": "Beim Propheten Zefanja freut sich jemand laut jubelnd über die Stadt Jerusalem. Wer?",
+     "antwort": "Gott selber.",
+     "fragestelle": {
+      "text": "Zef 3,17",
+      "usfm": "ZEP.3.17"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Soll man singen, wenn einem gar nicht danach ist?",
+    "a": "Ja: Paulus und Silas singen mitten in der Nacht im Gefängnis, und die anderen hören zu (Apg 16,23–34).",
+    "b": "Nein: Am Fluss in Babylon bleiben die Leiern in den Bäumen. Ein fröhliches Lied bringen sie nicht über die Lippen (Ps 137,1–6)."
+   },
+   "anregung": "Baut eine Playlist mit sieben Liedern, eines für jede Station: eines zum Tanzen wie David, eines für dunkle Tage, eines für Mitternacht. Dann aufdrehen. Beim letzten Lied geht das Licht aus, und danach sagt eine Minute niemand etwas.",
+   "merkvers": {
+    "stelle": {
+     "text": "Zef 3,17",
+     "usfm": "ZEP.3.17"
+    },
+    "text": "Er ist still in seiner Liebe, er jubelt über dich mit lauter Stimme.",
+    "wer": "der Prophet Zefanja über Gott und Jerusalem"
+   },
+   "hinweis": "Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht). In Psalm 137 fehlen die Racheverse am Schluss."
+  },
+  {
+   "id": "K-koerper",
+   "titel": "Ist mein Körper gut, wie er ist?",
+   "kurz": "Gross, klein, angestarrt, bestaunt",
+   "ab": 11,
+   "zeichen": [
+    "auge",
+    "faden",
+    "krug"
+   ],
+   "einleitung": "Auch in der Bibel werden Leute angestarrt, falsch eingeschätzt und in Sachen gesteckt, die ihnen nicht passen. Einige wehren sich. Andere staunen über sich selbst. Und einer wird an den Tisch geholt.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "1Sam 16,1–13",
+      "usfm": "1SA.16.1-1SA.16.13"
+     },
+     "zeichen": "horn",
+     "titel": "Sieben sind es nicht",
+     "satz": "Eliab ist gross, und Samuel ist sicher: Der wird König. Gott aber schaut ins Herz. Dann kommt der Jüngste, und der Text schwärmt doch von seinen Augen.",
+     "frage": "Der Prophet Samuel sucht unter Isais Söhnen einen König. Sieben stehen da, der richtige fehlt. Wo ist er?",
+     "antwort": "Draussen, er hütet die Schafe.",
+     "fragestelle": {
+      "text": "1Sam 16,11",
+      "usfm": "1SA.16.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "1Sam 17,38–40",
+      "usfm": "1SA.17.38-1SA.17.40"
+     },
+     "zeichen": "schwert",
+     "titel": "In fremden Kleidern",
+     "satz": "König Saul zieht David seine eigenen Sachen an: Helm, Panzer, Schwert. David versucht damit ein paar Schritte. Am Ende nimmt er, was er kennt.",
+     "frage": "David soll in der Rüstung von König Saul kämpfen. Was merkt er bei den ersten Schritten?",
+     "antwort": "Dass er darin nicht gehen kann. Er zieht alles wieder aus.",
+     "fragestelle": {
+      "text": "1Sam 17,39",
+      "usfm": "1SA.17.39"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hld 1,5–6",
+      "usfm": "SNG.1.5-SNG.1.6"
+     },
+     "zeichen": "sonne",
+     "titel": "Schaut mich nicht so an",
+     "satz": "Eine junge Frau wird angestarrt. Sie sagt den anderen ins Gesicht, was sie von sich hält: Schwarz bin ich und schön.",
+     "frage": "Im Hohelied hütet eine junge Frau Weinberge. Wer hat sie dabei so lange angeschaut, bis ihre Haut dunkel war?",
+     "antwort": "Die Sonne. Und die Frau sagt: Ich bin schön.",
+     "fragestelle": {
+      "text": "Hld 1,5–6",
+      "usfm": "SNG.1.5-SNG.1.6"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Ps 139,13–16",
+      "usfm": "PSA.139.13-PSA.139.16"
+     },
+     "zeichen": "faden",
+     "titel": "Bevor dich jemand sah",
+     "satz": "Jemand staunt über sich selbst und dankt Gott dafür, wie er gemacht ist. Gesehen worden ist er schon, als er noch keine Form hatte.",
+     "frage": "In Psalm 139 dankt jemand Gott für seinen Körper. Welche Handarbeit fällt ihm dazu ein?",
+     "antwort": "Das Weben. Gott hat ihn im Bauch der Mutter gewoben.",
+     "fragestelle": {
+      "text": "Ps 139,13",
+      "usfm": "PSA.139.13"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hiob 10,8–12",
+      "usfm": "JOB.10.8-JOB.10.12"
+     },
+     "zeichen": "milch",
+     "titel": "Hiob schimpft und staunt",
+     "satz": "Hiob ist krank, alles tut ihm weh. Er hält Gott vor: So sorgfältig hast du mich gemacht, mit Haut, Knochen und Sehnen, und jetzt zerstörst du mich?",
+     "frage": "Hiob beschreibt, wie Gott ihn gemacht hat. Mit welchem Essen aus Milch vergleicht er sich?",
+     "antwort": "Mit Käse, der langsam fest wird.",
+     "fragestelle": {
+      "text": "Hiob 10,10",
+      "usfm": "JOB.10.10"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kor 4,7–10",
+      "usfm": "2CO.4.7-2CO.4.10"
+     },
+     "zeichen": "krug",
+     "titel": "Umgeworfen und nicht zerbrochen",
+     "satz": "Paulus ist bedrängt, verfolgt und umgeworfen worden, und doch gibt es ihn noch. Er redet von einem Schatz an einem ziemlich gewöhnlichen Ort.",
+     "frage": "Paulus schreibt von einem Schatz, den Menschen wie er in sich tragen. Worin steckt dieser Schatz?",
+     "antwort": "In Gefässen aus Ton. Damit meint er sich und die anderen.",
+     "fragestelle": {
+      "text": "2Kor 4,7",
+      "usfm": "2CO.4.7"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Sam 9,1–13",
+      "usfm": "2SA.9.1-2SA.9.13"
+     },
+     "zeichen": "essen",
+     "titel": "Ein Platz am Tisch",
+     "satz": "Mefi-Boschet nennt sich selbst einen toten Hund. König David war der Freund seines Vaters und holt ihn zu sich. Seine Füsse bleiben gelähmt, und er gehört dazu.",
+     "frage": "Mefi-Boschet ist an beiden Füssen gelähmt und hat Angst vor König David. Was bietet David ihm an?",
+     "antwort": "Immer an seinem Tisch zu essen, wie ein Sohn des Königs.",
+     "fragestelle": {
+      "text": "2Sam 9,7; 2Sam 9,11",
+      "usfm": "2SA.9.7-2SA.9.11"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Soll man seinen Körper schön finden, oder reicht es, wenn er einfach da sein darf?",
+    "a": "Schön finden: Die Frau im Hohelied wartet nicht auf Komplimente. Sie sagt selber, dass sie schön ist (Hld 1,5–6).",
+    "b": "Einfach da sein: Paulus nennt sich ein Gefäss aus Ton. Wichtig ist ihm, was darin steckt (2Kor 4,7–10)."
+   },
+   "anregung": "Licht aus, Musik an, ein Lied lang tanzen: Niemand sieht, wie es aussieht. Oder haltet eure Hände nebeneinander und erzählt, was sie heute schon alles gemacht haben. Wer kommt auf die längste Geschichte?",
+   "merkvers": {
+    "stelle": {
+     "text": "Ps 139,14",
+     "usfm": "PSA.139.14"
+    },
+    "text": "Ich danke dir, denn ich bin erstaunlich und wunderbar gemacht.",
+    "wer": "aus einem Lied von David an Gott"
+   },
+   "hinweis": "Hiob ist krank und verzweifelt, und Mefi-Boschet redet schlecht von sich. Kennst du das, wegen deines Aussehens, wegen des Essens oder weil andere lachen? Oder fasst dich jemand an, obwohl du nicht willst? Bleib damit nicht allein. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "K-bibel",
+   "titel": "Wie kam die Bibel zu uns?",
+   "kurz": "Gefunden, verbrannt, abgeschrieben, weitergereicht",
+   "ab": 11,
+   "zeichen": [
+    "rolle",
+    "feuer",
+    "brief"
+   ],
+   "einleitung": "Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vorgelesen und weitergereicht, und einer hat ein Stück davon verheizt. Ein paar dieser Szenen stehen in der Bibel selbst.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Jer 36,20–28; Jer 36,32",
+      "usfm": "JER.36.20-JER.36.32"
+     },
+     "zeichen": "feuer",
+     "titel": "Ein König mit Messer und Feuer",
+     "satz": "Es ist Winter, vor König Jojakim brennt ein Kohlenbecken. Jedes Stück der Rolle, das man ihm vorgelesen hat, schneidet er ab und wirft es hinein.",
+     "frage": "König Jojakim verbrennt die Schriftrolle des Propheten Jeremia. Was ist an der zweiten Rolle anders?",
+     "antwort": "Es steht noch mehr darin als in der ersten.",
+     "fragestelle": {
+      "text": "Jer 36,32",
+      "usfm": "JER.36.32"
+     }
+    },
+    {
+     "stelle": {
+      "text": "2Kön 22,8–14",
+      "usfm": "2KI.22.8-2KI.22.14"
+     },
+     "zeichen": "rolle",
+     "titel": "Fund auf der Baustelle",
+     "satz": "Jahre vorher wird der Tempel repariert, und der Priester Hilkija findet das Buch der Weisung. König Joschija, Jojakims Vater, hört es. Seine Leute gehen damit zur Prophetin Hulda.",
+     "frage": "Im Tempel ist das Buch der Weisung aufgetaucht. Was macht König Joschija, als er hört, was darin steht?",
+     "antwort": "Er zerreisst seine Kleider, so sehr trifft es ihn.",
+     "fragestelle": {
+      "text": "2Kön 22,11",
+      "usfm": "2KI.22.11"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Neh 8,1–12",
+      "usfm": "NEH.8.1-NEH.8.12"
+     },
+     "zeichen": "ohr",
+     "titel": "Vorlesen bis zum Mittag",
+     "satz": "Esra steht auf einem Podest aus Holz und liest, andere erklären. Zuerst weinen die Leute. Dann feiern sie, weil sie es verstanden haben.",
+     "frage": "Der Priester Esra öffnet vor dem ganzen Volk das Buch. Was machen die Leute in diesem Moment?",
+     "antwort": "Sie stehen alle auf.",
+     "fragestelle": {
+      "text": "Neh 8,5",
+      "usfm": "NEH.8.5"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Pred 12,9–12",
+      "usfm": "ECC.12.9-ECC.12.12"
+     },
+     "zeichen": "reden",
+     "titel": "Worte wie Nägel",
+     "satz": "Der Prediger hat Sprüche geprüft, gesucht und geordnet. Kluge Worte sitzen wie Nägel, heisst es hier. Dann kommt eine Warnung, die viele sofort unterschreiben.",
+     "frage": "Am Schluss des Buches Prediger steht eine Warnung für alle, die viel lernen. Welche?",
+     "antwort": "Bücher gibt es ohne Ende, und vieles Studieren macht müde.",
+     "fragestelle": {
+      "text": "Pred 12,12",
+      "usfm": "ECC.12.12"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Lk 1,1–4",
+      "usfm": "LUK.1.1-LUK.1.4"
+     },
+     "zeichen": "schreiben",
+     "titel": "Lukas geht der Sache nach",
+     "satz": "Viele haben schon über Jesus geschrieben. Lukas will noch einmal von vorn anfangen, der Reihe nach, für einen Mann namens Theophilus.",
+     "frage": "Lukas war selber nicht von Anfang an dabei. Von wem stammt, was er über Jesus aufschreibt?",
+     "antwort": "Von Augenzeugen. Und er ist allem genau nachgegangen.",
+     "fragestelle": {
+      "text": "Lk 1,2–3",
+      "usfm": "LUK.1.2-LUK.1.3"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Kol 4,7–18",
+      "usfm": "COL.4.7-COL.4.18"
+     },
+     "zeichen": "brief",
+     "titel": "Bitte weiterreichen",
+     "satz": "Am Ende dieses Briefs grüssen viele, auch der Arzt Lukas. Ein zweiter Brief wird erwähnt, und von dem fehlt bis heute jede sichere Spur.",
+     "frage": "Die Gemeinde in Kolossä bekommt einen Brief. Was soll sie machen, wenn sie ihn gelesen hat?",
+     "antwort": "Ihn auch in Laodizea vorlesen lassen und den Brief von dort lesen.",
+     "fragestelle": {
+      "text": "Kol 4,16",
+      "usfm": "COL.4.16"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 20,30–31; Joh 21,24–25",
+      "usfm": "JHN.20.30-JHN.21.25"
+     },
+     "zeichen": "buch",
+     "titel": "Was nicht drinsteht",
+     "satz": "Am Schluss sagt das Johannesevangelium offen: Das ist nur eine Auswahl. Jesus hat noch viel mehr getan. Und es sagt auch, wozu sie da ist.",
+     "frage": "Im Johannesevangelium steht längst nicht alles über Jesus. Wo hätten die Bücher mit dem Rest keinen Platz?",
+     "antwort": "Nicht einmal in der ganzen Welt, meint der Schreiber.",
+     "fragestelle": {
+      "text": "Joh 21,25",
+      "usfm": "JHN.21.25"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Wem verdanken wir die Bibel mehr: den Menschen, die geschrieben haben, oder Gott?",
+    "a": "Den Menschen: Lukas fragt nach, geht allem auf den Grund und schreibt es der Reihe nach auf (Lk 1,1–4).",
+    "b": "Gott: Die Rolle ist verbrannt, die Sache scheint erledigt. Da schickt Gott Jeremia noch einmal an die Arbeit (Jer 36,20–28)."
+   },
+   "anregung": "Flüstert einen langen, verrückten Satz im Kreis herum und schaut, was hinten ankommt. Dann dasselbe mit Zetteln zum Abschreiben: Was hält besser, Ohr oder Papier? Oder sucht das älteste Buch im Haus: Wem hat es gehört, und wonach riecht es?",
+   "merkvers": {
+    "stelle": {
+     "text": "Neh 8,10",
+     "usfm": "NEH.8.10"
+    },
+    "text": "Die Freude am HERRN ist eure Zuflucht.",
+    "wer": "zum Volk, das beim Vorlesen weint"
+   },
+   "hinweis": "Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben."
+  },
+  {
+   "id": "K-neu",
+   "titel": "Kann ich neu anfangen?",
+   "kurz": "Zweite Versuche, die nicht alle gut finden",
+   "ab": 11,
+   "zeichen": [
+    "baum",
+    "herz",
+    "morgen"
+   ],
+   "einleitung": "Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hier bekommen ihn Leute, denen ihn kaum jemand gönnt. Einen macht das so wütend, dass er mit Gott streitet.",
+   "stationen": [
+    {
+     "stelle": {
+      "text": "Lk 19,1–10",
+      "usfm": "LUK.19.1-LUK.19.10"
+     },
+     "zeichen": "baum",
+     "titel": "Ein Reicher auf dem Baum",
+     "satz": "Zachäus hat viel Geld und keinen guten Ruf. Er klettert auf einen Baum, um Jesus zu sehen. Und ausgerechnet zu ihm will Jesus heute nach Hause.",
+     "frage": "Der reiche Zöllner Zachäus will anders werden. Was verspricht er denen, die er betrogen hat?",
+     "antwort": "Er gibt ihnen viermal so viel zurück.",
+     "fragestelle": {
+      "text": "Lk 19,8",
+      "usfm": "LUK.19.8"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Apg 9,1–19",
+      "usfm": "ACT.9.1-ACT.9.19"
+     },
+     "zeichen": "auge",
+     "titel": "Drei Tage im Dunkeln",
+     "satz": "Saul will die Leute von Jesus verhaften. Dann stürzt er: Jesus redet ihn an. Drei Tage sieht er nichts. Ausgerechnet Hananias, der Schlimmes von ihm weiss, soll hingehen.",
+     "frage": "Saul hat die Freunde von Jesus verfolgt. Einer von ihnen besucht ihn trotzdem. Wie spricht er ihn an?",
+     "antwort": "«Bruder Saul.» Dabei legt er ihm die Hände auf.",
+     "fragestelle": {
+      "text": "Apg 9,17",
+      "usfm": "ACT.9.17"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Jona 3,1–4,2",
+      "usfm": "JON.3.1-JON.4.2"
+     },
+     "zeichen": "haeuser",
+     "titel": "Zum zweiten Mal",
+     "satz": "Jona ist geflohen und bekommt seinen Auftrag noch einmal. Diesmal geht er. Eine ganze Stadt, vom König bis zu den Tieren, kehrt um, und Gott verschont sie.",
+     "frage": "Die Stadt Ninive darf neu anfangen. Wer ist darüber richtig wütend?",
+     "antwort": "Der Prophet Jona. Er hat geahnt, dass Gott gnädig ist.",
+     "fragestelle": {
+      "text": "Jona 4,1–2",
+      "usfm": "JON.4.1-JON.4.2"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Hes 36,24–28",
+      "usfm": "EZK.36.24-EZK.36.28"
+     },
+     "zeichen": "herz",
+     "titel": "Etwas wird ausgewechselt",
+     "satz": "Das Volk Israel ist in viele Länder verstreut. Gott verspricht, es heimzuholen. Dazu schenkt er ihm klares Wasser, einen neuen Geist und noch etwas.",
+     "frage": "Gott verspricht seinem Volk durch Hesekiel ein neues Herz. Woraus ist das alte?",
+     "antwort": "Aus Stein. Das neue ist aus Fleisch.",
+     "fragestelle": {
+      "text": "Hes 36,26",
+      "usfm": "EZK.36.26"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Joh 21,15–17",
+      "usfm": "JHN.21.15-JHN.21.17"
+     },
+     "zeichen": "schaf",
+     "titel": "Dreimal dieselbe Frage",
+     "satz": "Petrus hat dreimal gesagt, er gehöre nicht zu Jesus. Nun sitzen sie nach dem Frühstück am See. Jesus redet nicht davon. Er fragt nur, und zwar dreimal.",
+     "frage": "Petrus hat Jesus im Stich gelassen. Später fragt ihn Jesus dreimal dasselbe. Was will er wissen?",
+     "antwort": "Ob Petrus ihn liebt. Und jedes Mal gibt er ihm eine Aufgabe.",
+     "fragestelle": {
+      "text": "Joh 21,15–17",
+      "usfm": "JHN.21.15-JHN.21.17"
+     }
+    },
+    {
+     "stelle": {
+      "text": "Klgl 3,17–26",
+      "usfm": "LAM.3.17-LAM.3.26"
+     },
+     "zeichen": "morgen",
+     "titel": "Und dann fällt ihm etwas ein",
+     "satz": "Jerusalem ist zerstört, und hier sagt einer: Meine Hoffnung ist weg. Kurz darauf hofft er wieder, weil ihm etwas in den Sinn kommt.",
+     "frage": "Jemand trauert um das zerstörte Jerusalem und hofft trotzdem wieder. Was ist für ihn jeden Morgen neu?",
+     "antwort": "Gottes Erbarmen. Es hört nicht auf.",
+     "fragestelle": {
+      "text": "Klgl 3,22–23",
+      "usfm": "LAM.3.22-LAM.3.23"
+     }
+    }
+   ],
+   "streit": {
+    "frage": "Muss man etwas wiedergutmachen, bevor man neu anfangen darf?",
+    "a": "Ja: Zachäus gibt vierfach zurück. Danach sagt Jesus, dass heute Rettung in dieses Haus gekommen ist (Lk 19,1–10).",
+    "b": "Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17)."
+   },
+   "anregung": "Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Und dann schauen, was passiert.",
+   "merkvers": {
+    "stelle": {
+     "text": "Klgl 3,22–23",
+     "usfm": "LAM.3.22-LAM.3.23"
+    },
+    "text": "Sein Erbarmen ist nicht zu Ende, jeden Morgen ist es neu.",
+    "wer": "aus einem Klagelied über Jerusalem"
+   },
+   "hinweis": "Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut. Erlebst du Gewalt oder magst nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
+  }
+ ]
 }

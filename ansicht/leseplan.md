@@ -2003,6 +2003,12 @@ Der Engel Gabriel kündigt dem alten Priester Zacharias einen Sohn an. Zacharias
 - **Damals:** Die Priester wechselten sich im Tempel in Gruppen ab. Wer das Räucheropfer bringen durfte, wurde ausgelost (Lk 1,9). Kinderlose Frauen wurden damals oft verachtet; Elisabet spricht von ihrer «Schmach» (Lk 1,25).
 - **Heute:** Gute Nachrichten erzählt man oft zuerst jemandem, der einem nahesteht. Viele schreiben oder rufen an. Maria machte sich selbst auf den Weg ins Bergland.
 - **Mach was draus:** Zacharias kann nicht mehr sprechen und gibt den Leuten Zeichen. Erzählt einander etwas ohne Worte, nur mit Händen und Gesicht. Was versteht ihr sofort, was gar nicht?
+- **Zeichen:** tempel, berg, kind
+- **Rate-Frage:** Maria besucht Elisabet und grüsst sie. Da hüpft jemand vor Freude. Wer? _Das Kind in Elisabets Bauch. Später heisst es Johannes._ (Lk 1,13.44)
+- **Zum Mitnehmen:** Bei Gott ist nichts unmöglich. (Der Engel Gabriel zu Maria, Lk 1,37)
+- **Mehr dazu:** Lk 1,57–66: Die Nachbarn wollen das Kind Zacharias nennen. Da verlangt der stumme Vater ein Täfelchen und schreibt.
+- **Mehr dazu:** Lk 1,46–55: Maria jubelt, weil Gott Mächtige vom Thron holt und Hungrige satt macht.
+- **Mehr dazu:** Mk 1,1–8: Elisabets Sohn ist erwachsen. Er trägt Kamelhaar und isst Heuschrecken und wilden Honig.
 
 #### Fünf Gerstenbrote
 
@@ -2010,9 +2016,15 @@ Joh 6,1–15 · `L-2KI3-02`
 
 Etwa fünftausend Männer lagern im Gras. Ein Junge hat fünf Gerstenbrote und zwei Fische. Jesus dankt und teilt aus. Alle werden satt, und zwölf Körbe mit Resten bleiben übrig.
 
-- **Damals:** Gerste war billiger als Weizen; Gerstenbrot assen vor allem ärmere Leute. Der Junge kommt nur bei Johannes vor, die anderen Evangelien erwähnen ihn nicht.
+- **Damals:** Gerste war billiger als Weizen; Gerstenbrot assen vor allem ärmere Leute. Philippus rechnet: Nicht einmal Brot für zweihundert Denare würde reichen (Joh 6,7). So viel verdiente man an zweihundert Arbeitstagen (Mt 20,2). Der Junge kommt nur bei Johannes vor, die anderen Evangelien erwähnen ihn nicht.
 - **Heute:** Beim Picknick legen alle etwas auf die Decke, und am Schluss ist oft noch etwas übrig. Fünftausend Leute mit fünf Broten satt zu bekommen, ist aber etwas anderes.
-- **Mach was draus:** Zerteilt ein Brötchen in so viele Stücke wie möglich und zählt sie. Für wie viele Leute reicht es? Sammelt danach alle Krümel ein, wie die Jünger die Reste (Joh 6,12).
+- **Mach was draus:** Macht ein Picknick am Boden, im Gras oder auf dem Teppich. Alle legen etwas in die Mitte, dann wird geteilt. Und wer findet am Schluss den allerletzten Krümel?
+- **Zeichen:** brot, fisch, korb
+- **Rate-Frage:** Jesus will Tausenden zu essen geben, und da sind nur fünf Brote und zwei Fische. Wem gehören sie? _Einem Jungen. Andreas hat ihn entdeckt._ (Joh 6,8–9)
+- **Zum Mitnehmen:** Gott gibt uns alles reichlich, damit wir es geniessen. (Paulus an Timotheus, 1Tim 6,17)
+- **Mehr dazu:** 2Kön 4,42–44: Zwanzig Gerstenbrote für hundert Leute? Wie soll das gehen, fragt Elischas Diener. Am Schluss bleibt etwas übrig.
+- **Mehr dazu:** Mk 6,30–44: Bei Markus sitzen alle in Gruppen im grünen Gras, zu hundert und zu fünfzig.
+- **Mehr dazu:** Joh 21,1–14: Am Ufer brennt ein Feuer mit Fisch und Brot. Jesus ruft: Kommt, esst.
 
 #### Der barmherzige Samaritaner
 
@@ -2022,7 +2034,13 @@ Jemand fragt Jesus: «Wer ist mein Nächster?» Er erzählt: Räuber schlagen ei
 
 - **Damals:** Juden und Samaritaner mieden einander (Joh 4,9). Dass in der Geschichte gerade ein Samaritaner hilft, kam für die Zuhörenden wohl unerwartet. Öl und Wein brauchte man, um Wunden zu pflegen.
 - **Heute:** Bei einem Unfall rufen Leute die Ambulanz, holen ein Pflaster oder bleiben einfach da. Oft ist es jemand, den man vorher noch nie gesehen hat.
-- **Mach was draus:** Verbindet einem Stofftier ein Bein mit einem Taschentuch. Spielt dann den ganzen Weg nach, vom Strassenrand bis zur Herberge. Was tut der Samaritaner alles? Zählt es an den Fingern ab.
+- **Mach was draus:** Wer ist heute verletzt, ein Kind oder ein Stofftier? Wickelt ein Bein ein, mit Schal oder WC-Papier. Wer spielt das Reittier, auf allen vieren? Dann ab in die Herberge auf dem Sofa, mit Decke und etwas zu trinken.
+- **Zeichen:** weg, helfen, haus
+- **Rate-Frage:** Wasser, Milch oder Öl und Wein: Was giesst der barmherzige Samaritaner dem Verletzten auf die Wunden? _Öl und Wein. Dann setzt er ihn auf sein eigenes Reittier._ (Lk 10,34)
+- **Zum Mitnehmen:** Du sollst deinen Nächsten lieben wie dich selbst. (Gott zu Israel, und Jesus sagt es weiter, 3Mo 19,18)
+- **Mehr dazu:** 3Mo 19,33–34: Liebe auch den Fremden wie dich selbst, steht da, denn ihr wart selber einmal fremd.
+- **Mehr dazu:** Lk 17,11–19: Zehn Kranke werden gesund. Einer kehrt um und sagt Danke, und wieder ist es ein Samaritaner.
+- **Mehr dazu:** Joh 4,4–14: Jesus ist müde vom Wandern und bittet am Brunnen eine Frau aus Samarien um Wasser.
 
 #### Der Vater und der jüngere Sohn
 
@@ -2032,7 +2050,13 @@ Ein Sohn lässt sich sein Erbe geben, zieht weit fort und gibt alles aus. Hungri
 
 - **Damals:** Schweine galten im jüdischen Volk als unrein und wurden nicht gegessen (3Mo 11,7). Mit Gewand, Ring und Sandalen empfängt der Vater ihn als Sohn, nicht als Tagelöhner (Lk 15,22–24).
 - **Heute:** Nach einem Streit oder langer Zeit wieder heimzukommen, ist manchmal schwierig. Was sagt man zuerst? Manche legen sich den Satz unterwegs zurecht, so wie der Sohn.
-- **Mach was draus:** Stellt euch weit auseinander. Eine Person kommt langsam näher, die andere läuft ihr entgegen, wie der Vater in Lk 15,20. Tauscht danach. Wie ist es, wenn jemand so auf einen zuläuft?
+- **Mach was draus:** Eine Person kommt müde von weit her. Die andere sieht sie und rennt los. Dann schnell, wie beim Vater: etwas Schönes zum Anziehen, ein Ring, Schuhe an die Füsse und ein kleines Fest mit Musik. Danach tauscht ihr.
+- **Zeichen:** muenzen, weg, fest
+- **Rate-Frage:** Ein Sohn hat alles Geld ausgegeben und hütet jetzt Schweine. Was würde er vor Hunger am liebsten essen? _Die Schoten, die die Schweine fressen. Aber niemand gibt ihm davon._ (Lk 15,16)
+- **Zum Mitnehmen:** Er war verloren und ist gefunden worden. (Der Vater in der Geschichte über seinen Sohn, Lk 15,24)
+- **Mehr dazu:** Lk 15,25–28: Der grosse Bruder findet das Fest unfair und bleibt draussen. Da kommt der Vater auch zu ihm.
+- **Mehr dazu:** 1Mo 33,1–11: Jakob hat Angst vor seinem Bruder. Esau rennt ihm entgegen, umarmt ihn, und beide weinen.
+- **Mehr dazu:** Lk 19,1–10: Zachäus ist zu klein und klettert auf einen Baum. Ausgerechnet bei ihm will Jesus zu Gast sein.
 
 #### Die verlorene Münze
 
@@ -2042,7 +2066,13 @@ Eine Frau verliert eine von zehn Silbermünzen. Sie zündet eine Lampe an, fegt 
 
 - **Damals:** Eine Drachme war etwa so viel wert, wie jemand an einem Tag verdiente. Einfache Häuser hatten kleine Fenster, darum brauchte man auch tagsüber Licht zum Suchen.
 - **Heute:** Schlüssel, Brillen, Lieblingstiere: Irgendetwas fehlt immer. Und wenn es wieder auftaucht, erzählt man es gern gleich den anderen.
-- **Mach was draus:** Versteckt zehn Münzen oder Knöpfe in einem dunklen Zimmer und sucht sie mit der Taschenlampe, bis alle zehn da sind. Wie war es, als nur noch eine fehlte?
+- **Mach was draus:** Versteckt einen glänzenden Löffel und macht das Licht aus. Sucht mit der Taschenlampe, bis etwas aufblitzt. Wer ihn findet, ruft wie die Frau: Freut euch mit mir. Dann jubeln alle, so laut es die Nachbarn aushalten.
+- **Zeichen:** muenzen, oellampe, freude
+- **Rate-Frage:** Eine Frau hat zu Hause eine Silbermünze verloren. Wie macht sie sich auf die Suche? _Sie zündet eine Lampe an und fegt das Haus, bis die Münze da ist._ (Lk 15,8)
+- **Zum Mitnehmen:** Freut euch mit denen, die sich freuen. Weint mit denen, die weinen. (Paulus an die Gemeinde in Rom, Röm 12,15)
+- **Mehr dazu:** Lk 15,3–7: Eines von hundert Schafen fehlt. Der Hirt geht los und trägt es auf den Schultern heim.
+- **Mehr dazu:** Mt 13,44–46: Jemand findet einen Schatz im Feld und verkauft vor Freude alles, was er hat.
+- **Mehr dazu:** Ps 126,1–6: Ein Lied vom Heimkommen: Es ist wie im Traum, und der Mund ist voll Lachen.
 
 #### Haus auf Fels, Haus auf Sand
 
@@ -2052,7 +2082,13 @@ Zwei Männer bauen je ein Haus. Regen, Hochwasser und Wind kommen. Das Haus auf 
 
 - **Damals:** In Israel regnet es im Sommer kaum, und viele Bachbetten sind trocken. Im Winter können sie sich plötzlich mit Wasser füllen. Erst dann merkt man, ob ein Haus gut steht. Bei Lukas gräbt der erste Mann darum tief, bis auf den Fels (Lk 6,48).
 - **Heute:** Auf einer Baustelle sieht man zuerst ein grosses Loch und noch lange kein Haus. Was das Haus trägt, liegt später unter der Erde.
-- **Mach was draus:** Baut im Sandkasten oder in einer Wanne zwei Häuschen: eines auf einem flachen Stein, eines auf Sand. Giesst langsam Wasser daneben. Was passiert mit dem Boden?
+- **Mach was draus:** Baut zwei Türme aus Klötzen oder Bechern, einen auf dem Boden, einen auf einem weichen Kissen. Dann kommt das Unwetter: trommeln, pusten, stampfen, heulen. Welcher steht noch? Oder probiert es draussen im Sand, mit einer Giesskanne als Regen.
+- **Zeichen:** haus, stein, regen
+- **Rate-Frage:** Ein Mann baut ein Haus, das sogar bei Hochwasser stehen bleibt. Was macht er zuallererst? _Er gräbt tief, bis er auf Fels stösst._ (Lk 6,48)
+- **Zum Mitnehmen:** Es stürzte nicht ein; denn es war auf den Felsen gegründet. (Jesus über das Haus des Klugen, Mt 7,25)
+- **Mehr dazu:** Jak 1,22–25: Wer nur zuhört, ist wie jemand, der in den Spiegel schaut und vergisst, wie er aussieht.
+- **Mehr dazu:** Ps 18,2–4: David hat für Gott gleich mehrere Namen, zum Beispiel Fels, Burg und Schild.
+- **Mehr dazu:** Spr 24,3–4: Noch ein Hausbau: Weisheit stellt es auf, und Wissen füllt die Zimmer mit Schönem.
 
 #### Das Vaterunser
 
@@ -2060,9 +2096,15 @@ Mt 6,5–13 · `L-2KI3-07`
 
 In einer Kammer, bei geschlossener Tür und ohne viele Worte: So sollen seine Jünger beten, sagt Jesus. Dann gibt er ihnen ein kurzes Gebet. Es beginnt mit «Unser Vater».
 
-- **Damals:** Viele Leute arbeiteten als Tagelöhner. Sie bekamen ihren Lohn am Abend (Mt 20,8) und kauften davon ihr Essen. Die Bitte um das Brot für heute passte genau zu ihrem Alltag.
+- **Damals:** Das griechische Wort für «Kammer» meint auch die Vorratskammer, zum Beispiel in Lk 12,24. Viele Leute arbeiteten als Tagelöhner. Sie bekamen ihren Lohn am Abend (Mt 20,8) und kauften davon ihr Essen. Die Bitte um das Brot für heute passte genau zu ihrem Alltag.
 - **Heute:** Dieses Gebet sprechen Menschen auf der ganzen Welt, in Kirchen, an Betten, auf Friedhöfen. Es klingt in jeder Sprache anders, und manche Fassungen haben am Schluss einen Satz mehr.
-- **Mach was draus:** Sucht im Gebet die Bitten und erfindet zu jeder eine Handbewegung, zum Beispiel für Brot oder Himmel. Welche Bitte versteht ihr gut, welche ist schwierig?
+- **Mach was draus:** Baut eine Kammer: eine Decke über den Tisch, alle hinein, Tür zu. Macht die Taschenlampe aus und seid zusammen still. Was hört ihr? Wer mag, sagt dort drin etwas zu Gott, laut oder leise.
+- **Zeichen:** tuer, gebet, brot
+- **Rate-Frage:** Geh in deine Kammer, sagt Jesus über das Beten. Was macht man dort zu: die Augen, den Mund oder die Tür? _Die Tür. Gott sieht auch ins Verborgene, sagt Jesus._ (Mt 6,6)
+- **Zum Mitnehmen:** Euer Vater weiss, was ihr braucht, bevor ihr ihn bittet. (Jesus zu seinen Jüngern, Mt 6,8)
+- **Mehr dazu:** Lk 11,1–13: Ein Jünger fragt: Wie geht Beten? Jesus erzählt von einem, der nachts um Brot klopft.
+- **Mehr dazu:** 1Kön 19,11–13: Elija wartet auf Gott. Sturm, Erdbeben, Feuer, und dann etwas ganz Leises.
+- **Mehr dazu:** Mk 1,35–39: Jesus steht auf, als es noch dunkel ist, und betet allein. Bald suchen ihn alle.
 
 #### Passa und letztes Mahl
 
@@ -2074,7 +2116,13 @@ In Ägypten sollen die Israeliten vor dem Aufbruch ein Lamm und ungesäuertes Br
 
 - **Damals:** Zum Passa kamen viele jüdische Menschen nach Jerusalem, auch Jesus. Bei einem festlichen Essen lag man auf Polstern um den Tisch, so wie Jesus und die Zwölf (Mt 26,20).
 - **Heute:** Manche Mahlzeiten erinnern an etwas, ein Geburtstagsessen zum Beispiel. Juden denken beim Passa an den Auszug aus Ägypten, Christen beim Abendmahl an dieses Essen mit Jesus.
-- **Mach was draus:** Deckt den Tisch besonders schön und teilt ein einziges Brot, sodass alle ein Stück bekommen. Welches Essen ist bei euch mit einer Erinnerung verbunden?
+- **Mach was draus:** Esst heute einmal wie kurz vor dem Aufbruch: Schuhe an, Jacke zu, Rucksack auf dem Rücken. Wohin würdet ihr am liebsten gleich losziehen? Das Dessert gibt es danach ganz gemütlich, auf Kissen am Boden.
+- **Zeichen:** schaf, brot, kelch
+- **Rate-Frage:** Beim ersten Passa sollen die Israeliten in Eile essen. Was gehört dabei an die Füsse und in die Hand? _Sandalen an die Füsse, der Stock in die Hand. Gleich geht es los._ (2Mo 12,11)
+- **Zum Mitnehmen:** Das tut zur Erinnerung an mich. (Jesus am letzten Abend zu seinen Jüngern, 1Kor 11,24)
+- **Mehr dazu:** Joh 13,1–17: Beim letzten Essen holt Jesus Wasser und wäscht seinen Freunden die Füsse. Petrus wehrt sich.
+- **Mehr dazu:** Lk 22,7–13: Folgt dem Mann mit dem Wasserkrug: So finden Petrus und Johannes den Raum fürs Essen.
+- **Mehr dazu:** 2Mo 13,20–22: Tagsüber in einer Wolke und nachts im Feuer geht Gott den Israeliten nach dem Aufbruch voraus.
 
 #### Jesus wird verhaftet
 
@@ -2086,7 +2134,13 @@ Judas, einer der Zwölf, führt bewaffnete Männer zu Jesus und küsst ihn als Z
 
 - **Damals:** Ein Kuss war ein üblicher Gruss. Judas hatte ihn abgemacht, damit die Männer den Richtigen festnehmen (Mt 26,48). Nur Lukas erzählt, dass Jesus das verletzte Ohr heilt (Lk 22,51).
 - **Heute:** Zur Begrüssung geben sich Leute die Hand, umarmen oder küssen sich. Meistens ist das freundlich gemeint. Hier passt das Zeichen nicht zu dem, was geschieht.
-- **Mach was draus:** Sammelt Begrüssungen, die ihr kennt, und probiert sie aus: winken, nicken, Hand geben, Faust an Faust. Lest dann, was Jesus zu Judas sagt (Lk 22,48).
+- **Mach was draus:** Erfindet eine geheime Begrüssung, die nur ihr kennt: mit Händen, Füssen und einem Geräusch. Macht sie einmal mit einem Gesicht, das gar nicht dazu passt. Komisch, oder? Und dann nochmals richtig.
+- **Zeichen:** menschen, schwert, ohr
+- **Rate-Frage:** Als Jesus verhaftet wird, wehrt er sich nicht. Wen könnte er sofort um Hilfe bitten? _Seinen Vater. Der würde ihm Engel schicken, mehr als zwölf Legionen, also Zehntausende._ (Mt 26,53)
+- **Zum Mitnehmen:** Steck dein Schwert zurück an seinen Platz! (Jesus zu einem, der ihn verteidigen will, Mt 26,52)
+- **Mehr dazu:** Joh 18,1–9: Bei Johannes fragt Jesus: Wen sucht ihr? Als er sagt «Ich bin es», fallen sie um.
+- **Mehr dazu:** Mt 5,43–48: Gott lässt seine Sonne über Bösen und Guten aufgehen, sagt Jesus. Liebt auch eure Feinde.
+- **Mehr dazu:** Joh 21,15–17: Auch Petrus ist davongelaufen. Später fragt Jesus ihn dreimal: Hast du mich lieb?
 
 #### Das leere Grab
 
@@ -2098,7 +2152,13 @@ Jesus ist am Kreuz gestorben. Josef aus Arimatäa legt ihn in ein Grab. Am dritt
 
 - **Damals:** Josef gehörte zum jüdischen Rat. Als der Rat gegen Jesus entschied, hatte er nicht zugestimmt (Lk 23,50–51). Das Grab war in den Fels gehauen, davor lag ein Stein. Am Sabbat ruhten die Frauen, wie es das Gebot sagt (Lk 23,56).
 - **Heute:** An Ostern feiern Christen, dass Jesus lebt. Viele Kinder suchen dann Eier. Manche Leute stehen ganz früh auf und gehen im Dunkeln in die Kirche oder zu einem Feuer. Auch die Frauen waren früh unterwegs.
-- **Mach was draus:** Baut aus einer Schachtel oder einem Tuch eine Höhle und legt einen Stein davor. Rollt ihn weg und schaut hinein. Was sehen die Frauen, was sieht Petrus (Lk 24,3–4.12)? Lauft dann zu jemandem in der Wohnung und erzählt es.
+- **Mach was draus:** Rennt los und erzählt jemandem ausser Atem etwas, das kaum zu glauben ist, aber stimmt. Glaubt man euch, oder geht jemand nachschauen wie Petrus? Oder steht diese Woche einmal so früh auf wie die Frauen und schaut zu, wie es hell wird.
+- **Zeichen:** stein, morgen, spuren
+- **Rate-Frage:** Am Ostermorgen erzählen die Frauen, dass das Grab leer ist. Was halten die Apostel zuerst davon? _Leeres Gerede, finden sie. Aber Petrus läuft hin und schaut nach._ (Lk 24,9–12)
+- **Zum Mitnehmen:** Er ist nicht hier, sondern er ist auferweckt worden. (Zwei Männer am leeren Grab zu den Frauen, Lk 24,6)
+- **Mehr dazu:** Joh 20,11–18: Maria meint, der Gärtner stehe vor ihr. Da sagt er ihren Namen.
+- **Mehr dazu:** Lk 24,13–35: Zwei wandern traurig nach Emmaus. Ein Fremder geht mit. Erst beim Essen merken sie, wer es ist.
+- **Mehr dazu:** Lk 24,36–43: Ist das ein Gespenst? Jesus fragt, ob sie etwas zu essen haben, und isst gebratenen Fisch.
 
 #### Jesus verspricht den Beistand
 
@@ -2108,7 +2168,13 @@ Jesus nimmt Abschied und sagt, der Vater werde einen Beistand senden, den Heilig
 
 - **Damals:** Ein Beistand ist jemand, der einem zur Seite steht, damals zum Beispiel vor Gericht. Die Jünger sollen in Jerusalem bleiben (Apg 1,4). Was dort geschieht, erzählt Apg 2,1–4.
 - **Heute:** Wenn jemand Wichtiges weggeht, hilft manchen etwas zum Festhalten: ein Foto, ein Brief, eine Nummer zum Anrufen.
-- **Mach was draus:** Jesus sagt, der Geist werde die Jünger an seine Worte erinnern. Spielt ein Erinnerungsspiel: Legt acht Dinge hin, deckt sie zu und zählt auf, was ihr noch wisst.
+- **Mach was draus:** Wer von allen, die ihr kennt, wohnt am weitesten weg? Schickt eine Sprachnachricht mit einer Geschichte von Jesus, die euch gefällt, und macht alle Geräusche dazu. Oder erzählt sie einem Stofftier, das noch keine einzige kennt.
+- **Zeichen:** helfen, haus, wolke
+- **Rate-Frage:** Bis wohin werden seine Freunde von ihm erzählen, sagt Jesus zum Abschied: bis ins nächste Dorf, bis ans Meer oder noch weiter? _Noch weiter, bis ans Ende der Erde. In Jerusalem geht es los._ (Apg 1,8)
+- **Zum Mitnehmen:** Frieden hinterlasse ich euch, meinen Frieden gebe ich euch. (Jesus zu seinen Jüngern, Joh 14,27)
+- **Mehr dazu:** Apg 2,1–13: Es braust wie ein Sturm, und plötzlich hört jeder die Jünger in seiner eigenen Sprache.
+- **Mehr dazu:** Ps 139,7–12: Ganz oben im Himmel oder am Ende des Meeres: Überall ist Gott schon da.
+- **Mehr dazu:** Mt 28,16–20: Auf einem Berg sagt Jesus seinen Freunden: Ich bin bei euch, alle Tage.
 
 #### Himmelfahrt und neue Stadt
 
@@ -2118,7 +2184,13 @@ Jesus wird in den Himmel aufgenommen, eine Wolke verbirgt ihn. Zwei Männer in W
 
 - **Damals:** Das letzte Buch der Bibel erzählt, was ein Mann namens Johannes auf der Insel Patmos sah (Offb 1,9). Er redet in Bildern: Die Stadt ist geschmückt wie eine Braut (Offb 21,2).
 - **Heute:** Wenn wir etwas beschreiben, das andere nicht gesehen haben, sagen wir: Es war so gross wie dies, es sah aus wie das. Johannes macht es ebenso.
-- **Mach was draus:** Baut aus Klötzen und Tüchern eine Stadt, in der das Kind gern wohnen würde. Lest dann Offb 21,4: Was gibt es in der Stadt des Johannes nicht mehr?
+- **Mach was draus:** Baut aus Klötzen, Kissen und Tüchern eine Stadt, so gross, dass ihr selber hineinpasst. Was gibt es dort alles, und was muss draussen bleiben? Esst dann etwas Feines mitten in eurer Stadt.
+- **Zeichen:** wolke, haeuser, traene
+- **Rate-Frage:** Am Ende der Bibel kommt eine neue Stadt vom Himmel herab. Was macht Gott dort mit den Tränen der Menschen? _Er wischt sie ab, jede einzelne._ (Offb 21,2–4)
+- **Zum Mitnehmen:** Im Haus meines Vaters gibt es viele Wohnungen. (Jesus zu seinen Jüngern, Joh 14,2)
+- **Mehr dazu:** Offb 21,10–21: Zwölf Tore aus Perlen und eine Strasse aus Gold, klar wie Glas: Johannes schaut genauer hin.
+- **Mehr dazu:** Jes 11,6–9: Der Wolf wohnt beim Lamm, Kuh und Bärin weiden zusammen, und ein kleines Kind führt die Tiere.
+- **Mehr dazu:** Lk 24,50–53: Lukas erzählt den Abschied so: Jesus segnet seine Freunde, und sie gehen voller Freude zurück.
 
 ### Feste, Freunde, Begegnungen
 
@@ -4096,7 +4168,14 @@ Nabal schickt Davids Boten mit Beleidigungen weg. David zieht mit vierhundert Be
 
 - **Damals:** Bei der Schafschur wurde gefeiert und reichlich gegessen (1Sam 25,36). Davids Leute hatten Nabals Hirten in der Wüste geschützt (1Sam 25,15–16). Der Name Nabal klingt wie das hebräische Wort für «Narr».
 - **Heute:** Wenn zwei Seiten schon auf dem Weg zum Kampf sind, braucht es manchmal jemand Drittes, der sich dazwischenstellt. An manchen Schulen gibt es dafür ausgebildete Streitschlichterinnen und Streitschlichter.
-- **Mach was draus:** Lies Abigajils Rede in 1Sam 25,24–31 und schreib heraus, mit welchen Gründen sie David umstimmen will. Welcher überzeugt dich am meisten, welcher gar nicht?
+- **Mach was draus:** Eine Person spielt den wütenden David. Die andere hat eine Minute Zeit und drei Dinge aus der Küche, um ihn umzustimmen. Danach tauscht ihr. Was wirkt am besten: das Essen, ein Witz oder ein guter Grund? Allein? Dann spielt dein Spiegelbild den David.
+- **Zeichen:** wut, brot, esel
+- **Rate-Frage:** Vierhundert Bewaffnete sind im Anmarsch, an der Spitze der wütende David. Womit reitet ihnen Abigajil entgegen? _Mit Eseln voller Essen. Allein zweihundert Feigenkuchen sind dabei._ (1Sam 25,13.18–20)
+- **Zum Mitnehmen:** Mit Geduld lässt sich ein Mächtiger umstimmen, und eine sanfte Zunge zerbricht Knochen. (ein Spruch von Salomo, Spr 25,15)
+- **Mehr dazu:** 1Sam 24,1–8: Saul muss mal und geht in eine Höhle. Ganz hinten sitzt David mit seinen Männern.
+- **Mehr dazu:** Est 5,1–8: Königin Ester geht ungerufen zum König und lädt ihn zum Essen ein, gleich zweimal.
+- **Mehr dazu:** Spr 25,11–14: Goldene Äpfel, Schnee zur Erntezeit, Wolken ohne Regen: Sprüche darüber, was Worte können.
+- **Mehr dazu:** Jak 3,13–18: Woran erkennt man echte Klugheit? Daran, dass sie friedlich ist und mit sich reden lässt, meint Jakobus.
 
 #### Saul in En-Dor
 
@@ -4108,7 +4187,13 @@ Saul fürchtet die Philister und bekommt von Gott keine Antwort. Verkleidet geht
 
 - **Damals:** Tote zu befragen war in Israel verboten (5Mo 18,10–11). Saul selbst hatte die Totenbeschwörer vertrieben (1Sam 28,3). Ob hier wirklich Samuel erscheint, darüber gehen die Meinungen seit der Antike auseinander.
 - **Heute:** Horoskope, Pendel, angebliche Nachrichten von Verstorbenen: Angebote für Menschen, die unbedingt wissen wollen, was kommt, gibt es viele. Gefragt sind sie oft dann, wenn jemand Angst hat.
-- **Mach was draus:** Achte auf die Frau in 1Sam 28,21–25. Was riskiert sie, und was tut sie für Saul? Schreib die Szene in fünf Sätzen aus ihrer Sicht.
+- **Mach was draus:** Die Frau bäckt mitten in der Nacht Brot ohne Hefe. Das geht schnell: Mehl, Wasser, Salz, flach drücken, in die heisse Pfanne. Hol jemand Erwachsenes an den Herd und backt eines mehr, für jemanden, der heute müde ist.
+- **Zeichen:** frage, mond, brot
+- **Rate-Frage:** Die Frau von En-Dor hat Angst vor König Saul. Was macht sie trotzdem, als er kraftlos am Boden liegt? _Sie tischt ihm Fleisch und frisch gebackenes Brot auf._ (1Sam 28,20–25)
+- **Zum Mitnehmen:** Du zündest meine Lampe an. Der HERR, mein Gott, bringt Licht in mein Dunkel. (David in einem Lied zu Gott, Ps 18,29)
+- **Mehr dazu:** Ps 13,1–6: Wie lange noch, HERR? Ein Lied für alle, die keine Antwort hören. Es endet mit Singen.
+- **Mehr dazu:** 1Sam 10,20–27: Am Tag, an dem Saul König werden soll, versteckt er sich beim Gepäck.
+- **Mehr dazu:** 1Sam 3,1–10: Mitten in der Nacht ruft jemand den jungen Samuel beim Namen. Dreimal läuft er zum Falschen.
 
 #### David und Abner
 
@@ -4120,7 +4205,14 @@ Juda macht David zum König. Abner, der Heerführer Sauls, setzt dessen Sohn Isc
 
 - **Damals:** Zwischen den beiden Abschnitten herrscht Krieg. Dabei hat Abner Joabs Bruder Asaël getötet, das nennt 2Sam 3,30 als Grund für Joabs Tat. Wer jemanden getötet hatte, musste mit der Blutrache der Familie rechnen. Zum Schutz nennt das Gesetz Zufluchtsstädte (4Mo 35,11–12). Hebron, wo Abner stirbt, ist eine davon (Jos 20,7).
 - **Heute:** Zwei schliessen Frieden, und ein Dritter hat noch eine Rechnung offen: Das gibt es in Kriegen, aber auch nach einem Streit in der Klasse. Dann ist der Frieden schnell wieder in Gefahr.
-- **Mach was draus:** Erzähl, zeichne oder schreib, was in 2Sam 3,21–26 passiert, einmal aus der Sicht von David, einmal aus der Sicht von Joab. Was weiss der eine, was der andere nicht weiss?
+- **Mach was draus:** Baut ein Kartenhaus, so hoch es geht. Eine Person darf es zum Einsturz bringen, wann sie will. Wie baut es sich, wenn man das weiss? So wacklig ist der Frieden mit Abner. Dann nochmals, ohne Störer. Allein? Dann stört der Wecker: Klingelt er, pustest du.
+- **Zeichen:** krone, handschlag, trauer
+- **Rate-Frage:** Abner war lange Davids Gegner. Jetzt taucht er mit zwanzig Männern bei ihm auf. Was macht David? _Er gibt ein Festessen und lässt sie in Frieden gehen._ (2Sam 3,20–21)
+- **Zum Mitnehmen:** Zahlt niemandem Böses mit Bösem heim. Habt vor allen Menschen das Gute im Sinn. (Paulus an die Gemeinde in Rom, Röm 12,17)
+- **Mehr dazu:** 1Sam 24,9–20: David ruft Saul nach und hält einen Zipfel von dessen Mantel hoch. Da weint der König.
+- **Mehr dazu:** 1Mo 13,5–12: Die Hirten von Abram und Lot streiten. Abram lässt seinen Neffen zuerst wählen, wohin er will.
+- **Mehr dazu:** Ps 133,1–3: Geschwister, die gut zusammenleben, sind wie Öl, das in den Bart läuft. Steht wirklich da.
+- **Mehr dazu:** 2Sam 1,17–27: Saul und Jonatan sind im Krieg gefallen. David singt ein Klagelied, und ganz Juda soll es lernen.
 
 #### David nimmt Jerusalem ein
 
@@ -4132,7 +4224,14 @@ Alle Stämme machen David zum König. Er erobert Jerusalem, wohnt in der Burg un
 
 - **Damals:** In Jerusalem wohnten bis dahin die Jebusiter (Jos 15,63). Die Stadt lag an der Grenze zwischen Juda im Süden und den Stämmen im Norden. Vorher hatte David siebeneinhalb Jahre in Hebron regiert (2Sam 5,5).
 - **Heute:** Jerusalem ist für Juden, Christen und Muslime eine heilige Stadt. Bis in die Gegenwart wird darüber gestritten, wem sie gehört und wer dort bestimmen darf.
-- **Mach was draus:** Such Hebron, Jerusalem und Tyrus auf einer Karte. Welchen Weg könnten die Zedernstämme genommen haben, übers Land oder übers Meer? In 2Chr 2,15 findest du einen Hinweis aus späterer Zeit.
+- **Mach was draus:** Stell dich bei leichtem Wind unter einen Baum, mach die Augen zu und hör eine Minute lang nach oben. Klingt es nach Meer, nach Schritten, nach Applaus? Nimm es auf und lass andere raten, was das ist.
+- **Zeichen:** krone, burg, baum
+- **Rate-Frage:** David soll erst losziehen, wenn er in den Baumwipfeln etwas hört: Flügel, Donner oder Schritte? _Schritte. Das Zeichen dafür, dass Gott selbst vorausgeht._ (2Sam 5,24)
+- **Zum Mitnehmen:** Bittet um Frieden für Jerusalem! (aus einem Lied für den Weg nach Jerusalem, Ps 122,6)
+- **Mehr dazu:** 2Sam 23,13–17: Drei Helden holen David Wasser aus Betlehem, quer durchs feindliche Lager. Er trinkt es nicht.
+- **Mehr dazu:** Ps 122,1–9: Endlich da: Pilger stehen in den Toren von Jerusalem und wünschen der Stadt Frieden.
+- **Mehr dazu:** Ps 87,1–7: Wer gehört zu Jerusalem? Dieses Lied zählt sogar Babylon und die Philister dazu.
+- **Mehr dazu:** Sach 8,3–8: Alte Leute mit Stock auf den Plätzen, dazwischen spielende Kinder: So soll Jerusalem wieder werden.
 
 #### Die Lade kommt nach Jerusalem
 
@@ -4144,7 +4243,14 @@ Usa greift nach der Lade, um sie zu halten. Gott wird zornig und lässt ihn ster
 
 - **Damals:** Die Lade war ein Kasten mit den Tafeln der Gebote. Sie sollte getragen und nicht berührt werden (4Mo 4,15). Beim ersten Mal fuhr sie auf einem Wagen (1Chr 13,7).
 - **Heute:** Viele Menschen finden Usas Tod schwer zu verstehen. Auch David ist aufgebracht und fürchtet sich (1Chr 13,11–12). Nicht jede Geschichte der Bibel lässt sich schnell erklären.
-- **Mach was draus:** Erzähle den Umzug aus zwei Blickwinkeln, je drei Sätze: David auf der Strasse und Michal am Fenster. Lies vorher 2Sam 6,20–22. Wen verstehst du besser?
+- **Mach was draus:** Such das Lied, bei dem du nicht still sitzen kannst, dreh auf und tanz, wie es gerade kommt. Allein hinter geschlossener Tür oder alle zusammen in der Küche. Peinlich ist heute erlaubt.
+- **Zeichen:** harfe, horn, fenster
+- **Rate-Frage:** Michal findet es peinlich, wie König David auf offener Strasse tanzt. Was sagt er dazu? _Vor Gott habe er getanzt, und er werde sich noch kleiner machen._ (2Sam 6,20–22)
+- **Zum Mitnehmen:** Du hast mir Wege des Lebens gezeigt. In deiner Nähe wirst du mich mit Freude erfüllen. (aus einem Lied von David an Gott, Apg 2,28)
+- **Mehr dazu:** Ps 150,1–6: Horn, Harfe, Trommel, Tanz, Flöte und zweierlei Becken: ein Lied wie eine ganze Band.
+- **Mehr dazu:** Ps 24,7–10: Ein Lied wie ein Wechselruf am Tor: Öffnet euch, der König kommt. Wer ist dieser König?
+- **Mehr dazu:** 1Chr 15,16–24: Die Chronik nennt alle beim Namen, die Becken schlagen, Harfe spielen und singen.
+- **Mehr dazu:** 2Mo 25,10–22: Hier steht der Bauplan der Lade, mit Holz, Gold, Tragstangen und zwei Figuren mit ausgebreiteten Flügeln.
 
 #### David und Mefi-Boschet
 
@@ -4154,7 +4260,14 @@ Mefi-Boschet ist Jonatans Sohn. Seit einem Sturz als Fünfjähriger kann er nich
 
 - **Damals:** David hatte Jonatan versprochen, seiner Familie Gutes zu tun (1Sam 20,14–17). Neue Könige liessen die Familie ihres Vorgängers manchmal töten (1Kön 15,29). Das könnte erklären, warum David sagt: «Hab keine Angst.»
 - **Heute:** Ob jemand mit einer Behinderung dabei sein kann, liegt oft an der Umgebung: an Treppen und Liften und daran, ob am Tisch ein Platz frei gehalten wird.
-- **Mach was draus:** Geh deinen Weg zur Schule oder zum Bahnhof durch, in Gedanken oder zu Fuss. An welchen drei Stellen käme jemand im Rollstuhl nicht weiter? Was müsste man dort ändern?
+- **Mach was draus:** Deck beim Essen einen Platz mehr, mit Glas und allem. Wer könnte da sitzen? Frag daheim kurz nach, dann lad die Person ein, für heute oder irgendwann diese Woche. Kochen darf jemand anders.
+- **Zeichen:** kind, aehre, essen
+- **Rate-Frage:** König David lässt Mefi-Boschet holen, den Enkel seines Vorgängers. Der hat Angst. Was erwartet ihn? _Das Land seiner Familie und für immer ein Platz am Königstisch._ (2Sam 9,5–7)
+- **Zum Mitnehmen:** Seid barmherzig, wie euer Vater barmherzig ist. (Jesus zu seinen Jüngern, Lk 6,36)
+- **Mehr dazu:** 1Sam 18,1–4: Am Anfang ihrer Freundschaft schenkt Jonatan David seinen Mantel, sein Schwert und seinen Bogen.
+- **Mehr dazu:** 1Sam 20,35–41: Ein Pfeil als Geheimzeichen: David muss fliehen, und die beiden Freunde nehmen weinend Abschied.
+- **Mehr dazu:** 2Sam 19,25–31: Jahre später steht Mefi-Boschet mit ungewaschenen Kleidern vor David und klagt, sein Diener habe ihn verleumdet.
+- **Mehr dazu:** Lk 14,16–24: Alle Eingeladenen haben Ausreden. Also holt der Gastgeber die von der Strasse, bis das Haus voll ist.
 
 #### Gottes Zusage an David
 
@@ -4164,7 +4277,14 @@ David möchte für die Lade Gottes ein Haus bauen. Durch Natan lässt Gott ihm s
 
 - **Damals:** Das hebräische Wort für «Haus» kann ein Gebäude meinen oder eine Familie, aus der Könige kommen. Das Kapitel spielt mit beiden Bedeutungen. Den Tempel baute später Davids Sohn Salomo (1Kön 6,1).
 - **Heute:** Auf eine gute Idee kann trotzdem ein Nein kommen. Hier muss sogar der Prophet seine erste Antwort über Nacht zurücknehmen (2Sam 7,3–5).
-- **Mach was draus:** Lies 2Sam 7,12–16 und danach Lk 1,32–33. Welche Wörter kehren wieder? Überleg, was David bei diesen Worten verstanden haben könnte und worauf Lukas sie bezieht.
+- **Mach was draus:** Gott sagt, er sei immer mit dem Zelt unterwegs gewesen. Bau dir eines aus Decken und Stühlen und bleib darin: zum Essen, zum Lesen oder gleich die ganze Nacht. Was ist besser als in deinem Zimmer?
+- **Zeichen:** zelt, haus, krone
+- **Rate-Frage:** David will Gott ein Haus bauen. Wo hat Gott gewohnt, seit Israel aus Ägypten ausgezogen ist? _In einem Zelt, immer unterwegs. Um ein Haus hat er nie gebeten._ (2Sam 7,5–7)
+- **Zum Mitnehmen:** Wer bin ich, HERR, mein Herr, und was ist mein Haus, dass du mich bis hierher hast kommen lassen? (David zu Gott, 2Sam 7,18)
+- **Mehr dazu:** 1Kön 8,22–30: Salomo hat das Haus gebaut und sagt zu Gott: Nicht einmal der ganze Himmel fasst dich.
+- **Mehr dazu:** Ps 84,2–5: Sogar die Schwalbe hat ihr Nest im Haus Gottes, singt dieses Lied.
+- **Mehr dazu:** 1Chr 22,6–11: David erzählt seinem Sohn Salomo, warum er selbst nicht bauen durfte. Jetzt ist Salomo dran.
+- **Mehr dazu:** Lk 1,26–38: Rund tausend Jahre später sagt ein Engel zu Maria: Dein Sohn bekommt den Thron Davids.
 
 ### Erste Reise des Paulus
 
@@ -5940,7 +6060,14 @@ Das Volk hat das Manna satt und weint nach Fleisch, Fisch, Gurken und Melonen. M
 
 - **Damals:** Die Leute sagen, den Fisch hätten sie in Ägypten umsonst gegessen (4Mo 11,5). Dass sie dort Zwangsarbeit leisten mussten, erwähnen sie nicht (2Mo 1,13–14).
 - **Heute:** In der Erinnerung wird manches schöner, als es war. Und wie Mose können Menschen so überlastet sein, dass sie nicht mehr weiterwissen. Mose sagt es laut: Allein kann er das nicht tragen (4Mo 11,14).
-- **Mach was draus:** Moses Klage besteht fast nur aus Fragen (4Mo 11,11–13). Schreib sie heraus: Welche ist ein Vorwurf, welche eine Bitte? Lies danach in 4Mo 11,16–17, was Gott antwortet.
+- **Mach was draus:** Frag jemanden aus deiner Familie nach einem Gericht von früher und kocht es irgendwann diese Woche zusammen. War es wirklich so gut, oder hat die Erinnerung nachgewürzt? Zwiebeln und Knoblauch sind willkommen.
+- **Zeichen:** fisch, zelt, gewicht
+- **Rate-Frage:** «Bin etwa ich mit diesem ganzen Volk schwanger gewesen?» Wer beschwert sich da bei Gott? _Mose. Er soll die Israeliten tragen wie einen Säugling, und das wird ihm zu schwer._ (4Mo 11,11–14)
+- **Zum Mitnehmen:** Sie werden die Last des Volkes mit dir tragen, und du wirst sie nicht allein tragen. (Gott zu Mose über die siebzig Ältesten, 4Mo 11,17)
+- **Mehr dazu:** 4Mo 11,24–29: Siebzig sollen mittragen. Zwei fehlen beim Treffen, und der Geist kommt trotzdem auf sie.
+- **Mehr dazu:** 1Kön 19,3–8: Auch Elija mag nicht mehr leben. Zweimal weckt ihn ein Engel und sagt: Steh auf, iss.
+- **Mehr dazu:** 2Mo 16,13–21: Am Morgen liegt etwas Feines wie Reif am Boden. Alle fragen einander: Was ist das?
+- **Mehr dazu:** 2Mo 18,13–23: Moses Schwiegervater schaut ihm einen Tag lang zu und sagt: So machst du dich kaputt.
 
 #### Mose schlägt den Felsen, die Schlange aus Bronze
 
@@ -5952,7 +6079,14 @@ Mose soll zum Felsen reden und schlägt ihn. Wasser kommt, aber Gott lässt ihn 
 
 - **Damals:** Worin Moses Fehler liegt, sagt Gott nur knapp: Er und Aaron hätten ihm nicht vertraut (4Mo 20,12). Manche denken an das Schlagen, andere an das Wort «wir» (4Mo 20,10). Die Bronzeschlange zerschlug später König Hiskija, weil man ihr opferte (2Kön 18,4). Übersprungen ist 4Mo 21,1–3, ein Krieg, in dem Israel Städte vernichtet.
 - **Heute:** Einmal die Nerven verlieren, nach langer Geduld: Das kennen Geschwister, Eltern und Lehrpersonen. Bei Mose hat es Folgen, die viele zu hart finden. Er bittet Gott später, sie zurückzunehmen, und bekommt ein Nein (5Mo 3,23–27).
-- **Mach was draus:** In Joh 3,14–15 vergleicht Jesus sich mit der Schlange aus Bronze. Was ist in beiden Texten gleich, was ist anders? Und was würdest du an Moses Stelle auf 4Mo 20,12 antworten?
+- **Mach was draus:** Ist es fair, dass Mose nicht ins Land darf? Wirf die Frage beim Abendessen in die Runde oder schick sie ein paar Leuten. Tipp vorher für dich, wer was sagen wird. Wer dich am meisten überrascht, bekommt das letzte Wort.
+- **Zeichen:** stab, stein, schlange
+- **Rate-Frage:** In Kadesch schlägt Mose auf einen Felsen, und viel Wasser strömt heraus. Was hätte er diesmal eigentlich tun sollen? _Mit dem Felsen reden. Zugeschlagen hat er sogar zweimal._ (4Mo 20,8–11)
+- **Zum Mitnehmen:** Gott hat den Sohn nicht in die Welt gesandt, damit er die Welt richtet, sondern damit die Welt durch ihn gerettet wird. (aus dem Johannesevangelium, Joh 3,17)
+- **Mehr dazu:** 2Mo 17,1–7: Schon früher gab es Durst, Streit und einen Felsen. Damals sollte Mose tatsächlich auf ihn schlagen.
+- **Mehr dazu:** Joh 3,1–17: Nikodemus kommt nachts mit seinen Fragen. Jesus antwortet unter anderem mit der Schlange in der Wüste.
+- **Mehr dazu:** 2Kön 18,1–6: König Hiskija zerschlägt die Bronzeschlange. Bis dahin haben die Leute ihr Räucheropfer gebracht.
+- **Mehr dazu:** 5Mo 34,1–8: Vom Berg Nebo aus sieht Mose das ganze Land. Betreten wird er es nicht.
 
 #### Vierzig Jahre Wüste
 
@@ -5962,7 +6096,14 @@ Mose erinnert Israel an vierzig Jahre Weg: Hunger, Manna, Kleider, die nicht zer
 
 - **Damals:** Das Volk steht vor dem Jordan, Mose wird nicht mit hinübergehen (5Mo 3,27). Er zählt auf, was im Land wächst: Weizen, Gerste, Reben, Feigen, Granatäpfel, Oliven (5Mo 8,8).
 - **Heute:** Der Satz «Meine Kraft hat mir diesen Reichtum verschafft» (5Mo 8,17) könnte auch aus einem Interview von gestern stammen. Erfolg wird oft so erzählt, als hätte niemand geholfen.
-- **Mach was draus:** Jesus zitiert aus diesem Kapitel, als er Hunger hat. Vergleiche 5Mo 8,3 mit Mt 4,1–4. Und schreib auf: Woran möchtest du dich in zehn Jahren noch erinnern?
+- **Mach was draus:** Scroll in deinen Fotos ganz weit zurück oder blättere in einem Album. Such einen Tag unterwegs, an dem etwas schiefging und über den du heute lachen kannst. Schick das Bild jemandem, der dabei war: Weisst du noch?
+- **Zeichen:** spuren, kleid, traube
+- **Rate-Frage:** Vierzig Jahre lang ziehen die Israeliten durch die Wüste. Was geht dabei erstaunlicherweise nicht kaputt? _Ihre Kleider. Und die Füsse schwellen auch nicht an._ (5Mo 8,4)
+- **Zum Mitnehmen:** Der Mensch lebt nicht vom Brot allein, sondern von allem, was aus dem Mund des HERRN kommt. (Mose zu Israel, 5Mo 8,3)
+- **Mehr dazu:** Mt 4,1–11: Jesus hat vierzig Tage nichts gegessen. Er antwortet dem Versucher mit einem Satz aus diesem Kapitel.
+- **Mehr dazu:** Jos 5,10–12: Das Manna hört auf, und zum ersten Mal essen sie, was im Land wächst.
+- **Mehr dazu:** Spr 30,7–9: Mach mich nicht arm und nicht reich, bittet Agur. Er erklärt auch, warum.
+- **Mehr dazu:** Neh 9,19–21: Viele Generationen später zählt ein Gebet alles auf: Wolke, Feuer, Manna, Wasser, heile Kleider.
 
 #### Leben oder Tod, Segen oder Fluch
 
@@ -5972,7 +6113,14 @@ Mose spricht von Zerstreuung und Rückkehr. Das Gebot sei nicht im Himmel und ni
 
 - **Damals:** So endet eine Bundesrede: Himmel und Erde werden als Zeugen aufgerufen (5Mo 30,19). Auch Verträge zwischen Königen nannten im alten Orient Zeugen, dazu Segen und Fluch.
 - **Heute:** Paulus nimmt die Sätze vom nahen Wort auf und bezieht sie auf Christus (Röm 10,6–8). In der jüdischen Tradition stehen sie dafür, dass die Tora auf der Erde ausgelegt wird, von Menschen.
-- **Mach was draus:** Die Rede sagt mehrmals «heute». Zähle nach, wie oft es in 5Mo 30,15–20 vorkommt. An wen richtet sich dieses «Heute» im Text? Und wie wirkt es auf dich, wenn du es jetzt liest?
+- **Mach was draus:** Mach eine Playlist aus fünf Liedern, die nach Leben klingen. Es muss nicht gute Laune sein. Tausch sie mit jemandem, der sonst ganz andere Musik hört, und hört beide einmal ganz durch.
+- **Zeichen:** wolke, wasser, herz
+- **Rate-Frage:** Nicht im Himmel und nicht jenseits des Meeres, sagt Mose über Gottes Gebot. Wo dann? _Ganz nah: in deinem Mund und in deinem Herzen._ (5Mo 30,11–14)
+- **Zum Mitnehmen:** Wähle das Leben, damit du lebst, du und deine Nachkommen. (Mose zu Israel, 5Mo 30,19)
+- **Mehr dazu:** Neh 1,1–11: Nehemia lebt in der Fremde und erinnert Gott an ebendieses Versprechen: Ich bringe euch zurück.
+- **Mehr dazu:** Jos 24,14–18: Auch Josua stellt alle vor die Wahl und sagt gleich, wofür er sich selbst entscheidet.
+- **Mehr dazu:** Jer 31,31–34: Gott kündigt Israel und Juda einen neuen Bund an und schreibt ihnen seine Weisung ins Herz.
+- **Mehr dazu:** Röm 10,6–13: Paulus greift Moses Sätze auf. Niemand muss in den Himmel steigen oder in die Tiefe.
 
 ### Jeremia und der Fall Jerusalems
 
@@ -6260,7 +6408,14 @@ Jesus soll einen Erbstreit schlichten und lehnt ab. Stattdessen erzählt er von 
 
 - **Damals:** Das Gesetz regelte, wie Söhne erbten (5Mo 21,17), darum fragte man bei Streit einen Lehrer. Vorräte waren lebenswichtig: Auf eine schlechte Ernte konnte Hunger folgen.
 - **Heute:** Sparen, Vorsorge und Rücklagen gelten als vernünftig. Zugleich fragen sich viele, ab wann genug genug ist und wem das Übrige nützt.
-- **Mach was draus:** Zähle in Lk 12,17–19, wie oft «ich» und «mein» vorkommen. Schreibe die Überlegung des Mannes so um, dass noch jemand anderes darin auftaucht. Was verändert sich?
+- **Mach was draus:** Ein Abendessen lang darf niemand «ich», «mein» oder «mir» sagen. Wer es doch tut, räumt ab. Der Bauer käme keinen Satz weit. Oder öffne die Schublade, die kaum noch zugeht, und verschenk drei gute Dinge an Leute, zu denen sie passen.
+- **Zeichen:** aehre, hammer, mond
+- **Rate-Frage:** Ein reicher Bauer weiss nicht mehr, wohin mit der Ernte. Mit wem bespricht er seinen grossen Plan? _Nur mit sich selbst. Sogar seiner Seele hält er eine kleine Rede._ (Lk 12,17–19)
+- **Zum Mitnehmen:** Seid zufrieden mit dem, was da ist. Denn er selbst hat gesagt: Ich lasse dich niemals los und verlasse dich nie. (aus dem Brief an die Hebräer, Hebr 13,5)
+- **Mehr dazu:** Lk 12,22–34: Gleich danach redet Jesus von den Raben. Sie haben keine Scheune, und Gott ernährt sie trotzdem.
+- **Mehr dazu:** Pred 2,4–11: Einer hat alles gebaut, gesammelt und genossen, was man sich wünschen kann. Sein Fazit: Windhauch.
+- **Mehr dazu:** Mk 10,17–27: Jesus gewinnt einen reichen Mann lieb und sagt ihm, was ihm fehlt. Der geht traurig weg.
+- **Mehr dazu:** Spr 23,4–5: Kaum schaust du hin, hat das Geld schon Flügel und fliegt davon wie ein Adler.
 
 #### Die Sammlung für Jerusalem
 
@@ -6270,7 +6425,14 @@ Die Gemeinden in Makedonien waren arm und gaben mehr, als man erwarten konnte. D
 
 - **Damals:** Das Geld war für arme Christen in Jerusalem bestimmt (Röm 15,26). Paulus hatte dort zugesagt, an die Armen zu denken (Gal 2,10). So half eine Gemeinde in Griechenland Menschen, die sie nie gesehen hatte.
 - **Heute:** Spendenaufrufe arbeiten oft mit Fotos und festen Beträgen. Paulus nennt keine Summe. Er spricht von Ausgleich: Was die einen zu viel haben, soll decken, was den anderen fehlt (2Kor 8,14).
-- **Mach was draus:** In 2Kor 8,15 zitiert Paulus die Geschichte vom Manna. Lies sie in 2Mo 16,16–21 nach. Was hat sie mit einer Geldsammlung zu tun, und wo hinkt der Vergleich?
+- **Mach was draus:** Überrasch diese Woche jemanden, ohne dass herauskommt, wer es war: ein Stück Kuchen vor der Tür, eine Karte in der Jackentasche, ein frisch gepumptes Velo. Wie lange hältst du dicht?
+- **Zeichen:** teilen, same, freude
+- **Rate-Frage:** Paulus sammelt Geld für arme Christen in Jerusalem. Wer bittet ihn dringend, mitmachen zu dürfen? _Die Gemeinden in Makedonien. Dabei sind sie selber bitterarm._ (2Kor 8,1–4)
+- **Zum Mitnehmen:** Jeder gebe, wie er es sich im Herzen vorgenommen hat, nicht ungern und nicht aus Zwang. Denn Gott liebt den, der fröhlich gibt. (Paulus an die Gemeinde in Korinth, 2Kor 9,7)
+- **Mehr dazu:** 2Mo 36,3–7: Eine Sammlung läuft zu gut: Mose lässt ausrufen, dass niemand mehr etwas bringen soll.
+- **Mehr dazu:** Mk 12,41–44: Viele Reiche werfen viel in den Kasten. Jesus achtet auf die zwei kleinen Münzen einer Witwe.
+- **Mehr dazu:** Phil 4,10–20: Paulus bedankt sich: Die Gemeinde in Philippi, auch in Makedonien, hat ihm mehrmals etwas geschickt.
+- **Mehr dazu:** Rut 2,14–18: Boas lässt absichtlich Ähren liegen, damit Rut genug findet und sich nicht schämen muss.
 
 #### Sieben Helfer, Älteste in den Gemeinden
 
@@ -6280,7 +6442,14 @@ In Jerusalem fühlt sich ein Teil der Gemeinde bei der Versorgung der Witwen ben
 
 - **Damals:** Alle sieben Namen sind griechisch (Apg 6,5), und geklagt hatten gerade die griechischsprachigen Juden. Das Amt der Ältesten war nicht neu: Es gab sie längst in den Städten Israels (5Mo 19,12).
 - **Heute:** Kirchen ordnen Leitung sehr unterschiedlich: mit Bischöfen, gewählten Räten, Ältesten oder Teams. Ob Frauen diese Ämter haben, beantworten sie verschieden. Viele berufen sich dabei auf Texte wie diese.
-- **Mach was draus:** Vergleiche Apg 6,3–6 mit Apg 14,23: Wer wählt aus, wer setzt ein, was wird dabei getan? Frag dann jemanden aus einer Gemeinde oder einem Verein, wie man dort zu einem Amt kommt.
+- **Mach was draus:** Wer erledigt bei euch daheim oder im Verein die Arbeit, die niemand sieht? Schick der Person eine Nachricht: Ich habe es gemerkt. Oder tauscht für einen Tag die Aufgaben und schaut, was schiefgeht.
+- **Zeichen:** essen, hand, tuer
+- **Rate-Frage:** Schon in der allerersten Gemeinde in Jerusalem wird gemurrt. Worüber? _Beim täglichen Verteilen gehen die griechischsprachigen Witwen vergessen._ (Apg 6,1)
+- **Zum Mitnehmen:** Dient einander, jeder mit der Gabe, die er bekommen hat, als gute Verwalter der bunten Gnade Gottes. (Petrus an verstreute Gemeinden, 1Petr 4,10)
+- **Mehr dazu:** Apg 8,26–40: Philippus, einer der Sieben, rennt neben einem Reisewagen her und hört jemanden Jesaja lesen.
+- **Mehr dazu:** Mk 10,35–45: Zwei Jünger wollen neben Jesus die besten Plätze. Er stellt ihre Rangordnung auf den Kopf.
+- **Mehr dazu:** 1Kor 12,14–26: Ein Körper, der nur aus einem Auge besteht? Paulus malt aus, warum es alle braucht.
+- **Mehr dazu:** Apg 20,17–38: Paulus verabschiedet sich von den Ältesten aus Ephesus. Alle weinen und bringen ihn zum Schiff.
 
 #### Israel will einen König, Micha klagt Führer an
 
@@ -6290,7 +6459,14 @@ Samuel warnt die Ältesten vor einem König, der Söhne, Felder und Ernten beans
 
 - **Damals:** Zwischen Samuel und Micha liegen rund dreihundert Jahre. Micha trat im 8. Jahrhundert vor Christus in Juda auf (Mi 1,1). Dass die Führer dem Volk die Haut abziehen (Mi 3,2–3), ist ein Bild für Ausbeutung. Michas Wort gegen Jerusalem kannte man noch zur Zeit Jeremias (Jer 26,18).
 - **Heute:** Gerichte, Parlamente und Medien sollen verhindern, dass Mächtige nur für sich selber sorgen. Wo Urteile oder gute Worte käuflich sind, spricht man von Korruption.
-- **Mach was draus:** In Mi 3,5 hängt die Botschaft der Propheten davon ab, ob man ihnen etwas zu essen gibt. Such in den Nachrichten einen Fall, in dem Geld eine Aussage beeinflusst haben könnte. Woran merkt man das?
+- **Mach was draus:** Macht eine Person für zehn Minuten zum König oder zur Königin: Sie bestimmt Musik, Sitzplätze und wer Wasser holt. Dann wechselt die Krone. Wer nimmt, wer gibt, und wer wird sofort gestürzt? Allein? Wem würdest du die Krone geben, und wem sicher nicht?
+- **Zeichen:** krone, waage, muenzen
+- **Rate-Frage:** Israel will unbedingt einen König. Samuel warnt davor und braucht dabei immer wieder dasselbe Wort: kämpfen, nehmen oder befehlen? _Nehmen: eure Söhne, eure Töchter, eure Felder, eure Esel._ (1Sam 8,11–17)
+- **Zum Mitnehmen:** Was verlangt der HERR anderes von dir, als Recht zu tun, Güte zu lieben und bescheiden mit deinem Gott zu gehen? (Der Prophet Micha, Mi 6,8)
+- **Mehr dazu:** Ri 9,7–15: Die Bäume suchen einen König. Ölbaum, Feigenbaum und Weinstock haben Besseres zu tun, der Dornbusch nicht.
+- **Mehr dazu:** 1Kön 21,1–19: Der König will einen Weinberg, die Königin lässt den Besitzer umbringen. Da schickt Gott den Propheten Elija.
+- **Mehr dazu:** Jer 26,7–19: Jeremia ist angeklagt. Da erinnern sich ein paar Alte an Michas Satz, rund hundert Jahre alt.
+- **Mehr dazu:** Mi 4,1–5: Ein Kapitel weiter malt Micha das Gegenbild: Aus Schwertern werden Pflugscharen, und niemand hat mehr Angst.
 
 ### Hebräer, Petrus, Judas
 
