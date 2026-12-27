@@ -19,7 +19,7 @@ Der Pfad folgt der Bibel von vorn nach hinten. Zuerst hört Israel, dass Gott es
 - **Beobachten:** Vers 7 schliesst einen Grund aus: Israel ist nicht grösser als andere Völker, es ist das kleinste.
 - **Beobachten:** Vers 8 nennt zwei Gründe: Gott liebt Israel, und er hält den Eid, den er den Vätern geschworen hat.
 - **Beobachten:** Vers 9 sagt, wem Gott Bund und Güte bewahrt: denen, die ihn lieben und seine Gebote halten.
-- **Beobachten:** Im selben Kapitel stehen auch harte Sätze: der Befehl, die Völker des Landes zu vernichten (7,1–5), und dass Gott denen vergilt, die ihn hassen (7,10). Wer weiterliest, trifft darauf; darum steht es hier.
+- **Beobachten:** Im selben Kapitel stehen auch harte Sätze: der Befehl, die Völker des Landes zu vernichten (7,1–5), und dass Gott denen vergilt, die ihn hassen (7,10). Wie das zur Liebe in Vers 8 passt, erklärt das Kapitel nicht. Viele Lesende macht das ratlos.
 - **Entdecken:** Woraus hat Gott Israel nach Vers 8 befreit? _Aus der Sklaverei in Ägypten._
 - **Weiterdenken:** Als Grund nennt der Text die Liebe selbst und ein altes Versprechen. Was fällt dir an dieser Begründung auf?
 
@@ -27,7 +27,7 @@ Der Pfad folgt der Bibel von vorn nach hinten. Zuerst hört Israel, dass Gott es
 
 Jer 31,1–3 · `LP-J13-T4-L11-2`
 
-- **Beobachten:** Vers 2 nennt Israel ein Volk, das dem Schwert entkommen ist und in der Wüste Gnade gefunden hat. Ob an die Wüstenzeit nach dem Auszug aus Ägypten gedacht ist oder an die Heimkehr aus dem Exil, wird verschieden verstanden. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
+- **Beobachten:** Vers 2 nennt Israel ein Volk, das dem Schwert entkommen ist und in der Wüste Gnade gefunden hat. Das kann an die Zeit nach dem Auszug aus Ägypten erinnern oder an die Heimkehr aus dem Exil. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
 - **Beobachten:** Der Schluss von Vers 3 lässt sich verschieden übersetzen: Gott hat Israel aus Güte zu sich gezogen, oder er hat ihm seine Güte bewahrt. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
 - **Weiterdenken:** Wie klingt Vers 3 wohl für Menschen, die dem Schwert entkommen sind?
 
@@ -37,6 +37,7 @@ Mt 5,43–48 · `LP-J13-T4-L11-3`
 
 > «Liebt eure Feinde und betet für die, die euch verfolgen» (Mt 5,44)
 
+- **Hinweis:** Der Text verlangt nicht, Gewalt auszuhalten oder zu verschweigen. Wer geplagt, bedroht oder geschlagen wird, darf Hilfe holen: bei jemandem, dem du vertraust, oder in der Schweiz Tag und Nacht unter der Nummer 147.
 - **Beobachten:** Jesus nennt ein Ziel, Söhne des Vaters im Himmel zu werden, und verweist darauf, wie Gott mit allen umgeht (5,45).
 - **Beobachten:** Am Schluss steht ein hoher Anspruch: vollkommen sein, wie der Vater im Himmel vollkommen ist (5,48).
 - **Damals:** Dass man den Nächsten lieben soll, steht in 3Mo 19,18. Ein Gebot, den Feind zu hassen, gibt es im Alten Testament nicht, und Jesus sagt nicht, von wem der Satz stammt. In 2Mo 23,4–5 heisst es, man solle sogar dem Feind helfen, wenn sein Tier sich verläuft oder unter der Last liegt. Einzelne Psalmen sprechen aber von Hass auf die Feinde Gottes (Ps 139,21–22).
@@ -77,13 +78,13 @@ Röm 5,6–8 · `LP-J13-T4-L11-5`
 
 ### Zum Schluss
 
-Schreib dir aus allen sechs Stellen heraus, von wem die Rede ist: Wer wird geliebt, und wer soll lieben?
+Welcher Satz aus den sechs Stellen bleibt dir, und bei welchem sträubt sich etwas in dir?
 
 ### Verschieden verstanden
 
-- **Ist Gottes Liebe bedingungslos?** Das Wort steht in keiner der Stellen. Die einen betonen, dass Gott Menschen ohne jede Vorleistung annimmt. Andere unterscheiden, wie die Bibel von Gottes Liebe redet: Sie gilt der ganzen Schöpfung, sie erwählt, und als väterliche Liebe zu seinem Volk ist sie an manchen Stellen auch an den Gehorsam geknüpft. 5Mo 7,7–8 nennt keine Leistung Israels, 7,9 spricht vom Lieben und vom Halten der Gebote. [9](https://www.elk-wue.de/fileadmin/Downloads/Wir/Synode/2017/02_Sommertagung/Berichte_und_Reden/TOP_15_-_Schwerpunkttag_-_Christoph_Schwoebel.pdf) [10](https://solamedia.org/articles/the-difficult-doctrine-of-the-love-of-god-by-d-a-carson/)
-- **Wie Jesu Tod rettet:** In 1Joh 4,10 steht das griechische Wort hilasmós (Sühne). Die NET Bible erklärt dazu, dass dieses Opfer die Sünden wegnimmt und Gottes Zorn abwendet. Ein Grundlagentext der Evangelischen Kirche in Deutschland setzt den Schwerpunkt anders: Sühne sei bei Jesu Tod nicht als Strafe oder Ausgleich zu verstehen, sondern als Vergebung und Versöhnung. [6](https://biblia.com/bible/gs-netbible/1%20John%204.10) [11](https://www.evangelisch.de/inhalte/120735/03-04-2015/kreuzigung-jesus-christus-fuer-uns-gestorben-grundlagentext-der-ekd)
-- **Israel und die Kirche:** Lange sah sich die Kirche mehrheitlich als Ersatz für Israel. Die Leuenberger Kirchengemeinschaft, ein Zusammenschluss evangelischer Kirchen in Europa, nennt das heute falsch. Das Zweite Vatikanische Konzil nennt die Kirche das neue Volk Gottes und sagt zugleich, dass die Juden weiterhin von Gott geliebt sind. Beide stützen sich auf Röm 11. Dort schreibt Paulus, dass Israel geliebt ist um der Väter willen und dass Gottes Gaben und seine Berufung unwiderruflich sind (11,28–29). In Vers 28 nennt er dieselben Menschen im Blick auf das Evangelium auch Feinde. [12](https://www.jcrelations.net/fr/article/church-and-israel-a-contribution-from-the-reformation-churches-in-europe-to-the-relationship-between-christians-and-jews.pdf) [13](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_ge.html)
+- **Ist Gottes Liebe bedingungslos?** Das Wort steht in keiner der Stellen. Die einen betonen, dass Gott Menschen ohne jede Vorleistung annimmt: Nach Röm 5,8 starb Christus für sie, als sie noch Sünder waren. Andere unterscheiden, wie die Bibel von Gottes Liebe redet: Sie gilt der ganzen Schöpfung, sie erwählt, und als väterliche Liebe zu seinem Volk ist sie an manchen Stellen auch an den Gehorsam geknüpft. 5Mo 7,7–8 nennt keine Leistung Israels, 7,9 spricht vom Lieben und vom Halten der Gebote. [9](https://www.elk-wue.de/fileadmin/Downloads/Wir/Synode/2017/02_Sommertagung/Berichte_und_Reden/TOP_15_-_Schwerpunkttag_-_Christoph_Schwoebel.pdf) [10](https://solamedia.org/articles/the-difficult-doctrine-of-the-love-of-god-by-d-a-carson/)
+- **Wie Jesu Tod rettet:** In 1Joh 4,10 steht das griechische Wort hilasmós, meist mit Sühne übersetzt: Etwas steht zwischen Gott und den Menschen, und Gott selbst räumt es aus. Wie das geschieht, wird verschieden verstanden. Die einen sagen: Jesu Opfer nimmt die Sünden weg und wendet Gottes Zorn ab. Andere sagen: Gemeint ist nicht Strafe oder Ausgleich, sondern Vergebung und Versöhnung. [6](https://biblia.com/bible/gs-netbible/1%20John%204.10) [11](https://www.evangelisch.de/inhalte/120735/03-04-2015/kreuzigung-jesus-christus-fuer-uns-gestorben-grundlagentext-der-ekd)
+- **Israel und die Kirche:** Lange sah sich die Kirche mehrheitlich als Ersatz für Israel. Viele evangelische Kirchen in Europa nennen das heute gemeinsam falsch. Die katholische Kirche nennt sich das neue Volk Gottes und sagt zugleich, dass die Juden weiterhin von Gott geliebt sind. Beide stützen sich auf Röm 11. Dort nennt Paulus dieselben Menschen aus Israel im Blick auf das Evangelium Feinde und im Blick auf die Erwählung Geliebte. Gottes Gaben und seine Berufung, schreibt er, sind unwiderruflich (11,28–29). [12](https://www.jcrelations.net/fr/article/church-and-israel-a-contribution-from-the-reformation-churches-in-europe-to-the-relationship-between-christians-and-jews.pdf) [13](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_ge.html)
 
 ## Womit Jesus das Himmelreich vergleicht
 
@@ -98,7 +99,7 @@ Mt 13,24–30 · `LP-J13-T4-L09-1`
 > «Lasst beides miteinander wachsen bis zur Ernte» (Mt 13,30)
 
 - **Beobachten:** Dieses Bild erklärt Jesus später selbst (13,36–43): Das Feld ist die Welt, die Ernte das Ende der Weltzeit.
-- **Beobachten:** In dieser Erklärung redet er von Trennung und vom Feuerofen und davon, dass die Gerechten leuchten werden. Das gehört zum Text.
+- **Beobachten:** In dieser Erklärung redet er vom Feuerofen und davon, dass die Gerechten leuchten werden. Das ist ein hartes Bild. Getrennt wird erst am Ende, und es tun die Engel, nicht die Menschen (13,39–43).
 - **Entdecken:** Warum sollen die Knechte das Unkraut nicht einsammeln? _Damit sie nicht den Weizen mit ausreissen (13,29)._
 - **Weiterdenken:** Die Knechte wollen gleich handeln. Was hättest du an ihrer Stelle getan?
 
@@ -107,7 +108,7 @@ Mt 13,24–30 · `LP-J13-T4-L09-1`
 Mt 13,31–33 · `LP-J13-T4-L09-2`
 
 - **Beobachten:** An manchen anderen Stellen steht Sauerteig für etwas, vor dem gewarnt wird (Mt 16,6; 1Kor 5,6–8). Hier vergleicht Jesus das Reich der Himmel damit.
-- **Damals:** Drei Mass Mehl soll auch Sara für die Gäste nehmen (1Mo 18,6). Das ist sehr viel: Zwei Nachschlagewerke rechnen mit 36 bis 40 Litern, es gibt auch kleinere Schätzungen. Vögel, die in den Zweigen wohnen, kommen schon in älteren Bildern von grossen Bäumen vor (Dan 4,9; Hes 17,23; 31,6). [5](https://biblia.com/bible/gs-netbible/Matt%2013.33) [8](https://biblehub.com/greek/4568.htm)
+- **Damals:** Drei Mass Mehl soll auch Sara für die Gäste nehmen (1Mo 18,6). Das ist sehr viel, wohl 36 bis 40 Liter, vielleicht etwas weniger. Vögel, die in den Zweigen wohnen, kommen schon in älteren Bildern von grossen Bäumen vor (Dan 4,9; Hes 17,23; 31,6). [5](https://biblia.com/bible/gs-netbible/Matt%2013.33) [8](https://biblehub.com/greek/4568.htm)
 - **Entdecken:** Wer handelt im ersten Bild, wer im zweiten? _Ein Mensch, der ein Senfkorn sät, und eine Frau, die Sauerteig im Mehl verbirgt._
 - **Weiterdenken:** Was haben die beiden Bilder gemeinsam, und was zeigt nur eines von ihnen?
 
@@ -156,10 +157,11 @@ Welches dieser Bilder passt zu dem, was du dir unter dem Himmelreich vorgestellt
 ### Verschieden verstanden
 
 - **Weizen und Unkraut:** Jesus nennt das Feld die Welt (Mt 13,38). Der Reformator Calvin bezieht das Bild besonders auf die Kirche: Solange sie in dieser Welt unterwegs ist, leben in ihr Böse und Heuchler neben den Aufrichtigen. Das Wort Welt meint nach ihm hier vor allem diesen Teil. [14](https://biblehub.com/commentaries/calvin/matthew/13.htm)
-- **Sauerteig:** Viele denken an das Wachsen des Reichs, das klein beginnt und alles durchdringt. Der Bibelausleger Scofield hört eine Warnung vor falscher Lehre, weil Sauerteig sonst für Schlechtes stehe. [5](https://biblia.com/bible/gs-netbible/Matt%2013.33) [15](https://sermonindex.net/commentary/scofield/MAT/13)
+- **Der Feuerofen:** Wie sind solche Bilder vom Gericht gemeint? Die katholische Kirche versteht die Hölle als ewige Trennung von Gott und sagt zugleich, dass Gott niemanden dafür bestimmt. Unter Evangelikalen denken die meisten an eine Strafe ohne Ende, eine Minderheit an ein endgültiges Vergehen. Andere hoffen, dass Gott sich am Ende mit allen versöhnt. Alle berufen sich auf die Bibel. [38](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iv_hell.html) [39](https://www.eauk.org/church/resources/theological-articles/upload/The-Nature-of-Hell-2.pdf) [40](https://fragen.evangelisch.de/frage/3506/gibt-es-eine-holle)
+- **Sauerteig:** Viele denken an das Wachsen des Reichs, das klein beginnt und alles durchdringt. Andere hören eine Warnung vor falscher Lehre, weil Sauerteig in der Bibel sonst oft für Schlechtes steht. [5](https://biblia.com/bible/gs-netbible/Matt%2013.33) [15](https://sermonindex.net/commentary/scofield/MAT/13)
 - **Schatz und Perle:** Meist denkt man an Menschen, die alles für das Reich hergeben. Andere sehen im Käufer Christus, der sich selbst hingibt. Jesus erklärt diese Bilder nicht. [16](https://media.ctsfw.edu/Item/GetFullText/189) [15](https://sermonindex.net/commentary/scofield/MAT/13)
-- **Erste und Letzte im Weinberg:** Die Kirchenväter Irenäus und Origenes dachten an Zeiten der Geschichte, Chrysostomus an Menschen, die früh oder spät im Leben dazukommen. Andere deuteten die Ersten auf Israel und die Letzten auf die Völker. Der Text nennt keine Gruppe. [17](https://sermonindex.net/books/trench-richard-notes-on-the-parables-of-our-lord/10)
-- **Lohn und Gnade:** Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. Eine gemeinsame Erklärung von 1999 handelt nicht von diesem Gleichnis, aber von dieser Frage. Katholiken sprechen von verdienstlichen guten Werken und meinen damit, dass ihnen ein Lohn verheissen ist. Lutheraner reden von Früchten statt von Verdiensten und nennen das ewige Leben einen unverdienten Lohn. Beide sagen: Dass Gott einen Menschen gerecht spricht, ist Geschenk. [18](https://www.unifr.ch/iso/de/assets/public/files/Lehre/Referenztexte/Westkirche/GE_1999.pdf)
+- **Erste und Letzte im Weinberg:** Schon in der alten Kirche dachten die einen an Zeiten der Geschichte, andere an Menschen, die früh oder spät im Leben dazukommen. Wieder andere deuteten die Ersten auf Israel und die Letzten auf die Völker. Der Text nennt keine Gruppe, und auch die Ersten bekommen den ganzen abgemachten Lohn (20,13). [17](https://sermonindex.net/books/trench-richard-notes-on-the-parables-of-our-lord/10)
+- **Lohn und Gnade:** Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. Katholiken sagen, guten Werken sei ein Lohn verheissen. Lutheraner reden lieber von Früchten als von Verdiensten. In einer gemeinsamen Erklärung von 1999, die nicht von diesem Gleichnis handelt, sagen beide: Dass Gott einen Menschen gerecht spricht, ist Geschenk. [18](https://www.unifr.ch/iso/de/assets/public/files/Lehre/Referenztexte/Westkirche/GE_1999.pdf)
 
 ## Jesus und die Kinder
 
@@ -167,7 +169,7 @@ Welches dieser Bilder passt zu dem, was du dir unter dem Himmelreich vorgestellt
 
 Die Szene ist kurz und braucht wenig Erklärung. Spannend wird sie, wenn man die drei Fassungen nebeneinanderlegt: Jede erzählt etwas, das die anderen nicht haben.
 
-### 1. Die Jünger schimpfen, und Jesus wird unwillig.
+### 1. Die Jünger schimpfen, und Jesus wird ärgerlich.
 
 Mk 10,13–16 · `LP-J02-T3-L07-1`
 
@@ -175,10 +177,10 @@ Mk 10,13–16 · `LP-J02-T3-L07-1`
 
 - **Beobachten:** Wer die Kinder bringt und warum die Jünger schimpfen, sagt der Text nicht. Ob sie die Kinder anfahren oder die Leute, die sie bringen, lässt das Griechische offen.
 - **Beobachten:** Vers 15 ist streng: Wer das Reich Gottes nicht annimmt wie ein Kind, kommt nicht hinein.
-- **Beobachten:** Dass Jesus unwillig wird und die Kinder in die Arme schliesst, erzählt nur Markus.
+- **Beobachten:** Dass Jesus ärgerlich wird und die Kinder in die Arme schliesst, erzählt nur Markus.
 - **Entdecken:** Was tut Jesus am Schluss mit den Kindern? _Er schliesst sie in die Arme, legt ihnen die Hände auf und segnet sie (10,16)._
 - **Weiterdenken:** Jesus sagt: «Denn solchen gehört das Reich Gottes.» Wen meint er wohl mit «solchen»?
-- **Weiterdenken:** Warum wird Jesus wohl unwillig?
+- **Weiterdenken:** Wo hören Kinder heute: Jetzt nicht, das ist nichts für euch? Wann findest du das richtig, und wann nicht?
 
 ### 2. Er legt ihnen die Hände auf und zieht weiter.
 
@@ -212,17 +214,17 @@ Mk 9,33–37 · `LP-J02-T3-L07-4`
 |---|---|---|---|
 | Wer wird gebracht? | Kinder | Kinder | die kleinen Kinder (bréphē) |
 | Wozu? | damit er sie anrührt | damit er die Hände auflegt und betet | damit er sie berührt |
-| Was tut Jesus zuerst? | Er wird unwillig | Er redet gleich | Er ruft die Kinder zu sich |
+| Was tut Jesus zuerst? | Er wird ärgerlich | Er redet gleich | Er ruft die Kinder zu sich |
 | Das Reich annehmen wie ein Kind | ja, sonst kommt man nicht hinein (10,15) | nicht hier; ähnlich in 18,3 | ja, sonst kommt man nicht hinein (18,17) |
 | Wie endet es? | Umarmung, Hände, Segen | Hände, dann zieht er weiter | mit Jesu Wort |
 
 ### Für kleine Kinder erzählt
 
-_Nach Mk 10,13–16, ohne Zusätze. Vers 15 ist weggelassen._
+_Nach Mk 10,13–16, ohne Zusätze. Vers 15 ist weggelassen. Der Rest der Seite ist für grössere Kinder und Erwachsene._
 
-Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber die Jünger schimpfen. Jesus sieht das und wird ärgerlich. Er sagt: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Solchen wie ihnen gehört das Reich Gottes. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.
+Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber seine Freunde schimpfen. Jesus sieht das und wird ärgerlich über seine Freunde. Er sagt zu ihnen: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Kindern wie ihnen gehört Gottes Reich. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.
 
-Frage dazu: Was macht Jesus mit den Kindern?
+Frage dazu: Wie nimmt Jesus die Kinder in die Arme? Zeig es.
 
 ### Zum Schluss
 
@@ -248,7 +250,7 @@ Am Anfang steht der Baum des Lebens in einem Garten, am Schluss in einer Stadt. 
 - **Beobachten:** Der Mensch soll den Garten bebauen und bewahren (2,15).
 - **Beobachten:** Vom Baum der Erkenntnis soll er nicht essen, sonst muss er sterben, sagt Gott (2,17). Den Baum des Lebens erwähnt das Verbot nicht.
 - **Entdecken:** In wie viele Arme teilt sich der Strom? _In vier (2,10)._
-- **Weiterdenken:** Was hat der Mensch in diesem Garten, und was ist ihm aufgetragen?
+- **Weiterdenken:** Von allen Bäumen darf der Mensch essen, nur von einem nicht. Wie wirkt diese eine Grenze auf dich?
 
 ### 2. Der Weg zum Baum ist versperrt.
 
@@ -266,9 +268,9 @@ Jes 65,17–25 · `LP-J15-T4-L11-3`
 
 - **Beobachten:** Gott kündigt einen neuen Himmel und eine neue Erde an (65,17). In Jerusalem hört man kein Weinen und kein Klagen mehr (65,19).
 - **Beobachten:** Menschen bauen und wohnen, pflanzen und essen davon (65,21–22).
-- **Beobachten:** Gestorben wird hier noch: Wer mit hundert Jahren stirbt, gilt als jung (65,20). Derselbe Vers nennt jemanden verflucht. Ob damit ein Sünder gemeint ist oder wer die hundert Jahre nicht erreicht, wird verschieden übersetzt. [2](https://biblia.com/bible/gs-netbible/Isa%2065.20)
+- **Beobachten:** Gestorben wird hier noch, aber kein Kind mehr nach wenigen Tagen, und wer mit hundert Jahren stirbt, gilt als jung (65,20). Derselbe Vers nennt jemanden verflucht. Wer damit gemeint ist, wird verschieden übersetzt. [2](https://biblia.com/bible/gs-netbible/Isa%2065.20)
 - **Entdecken:** Welche zwei Tiere weiden in Vers 25 zusammen? _Wolf und Lamm._
-- **Weiterdenken:** Woran merkt man in diesem Text, dass etwas neu ist?
+- **Weiterdenken:** Ein Haus bauen und selbst darin wohnen, einen Weinberg pflanzen und selbst davon essen: Für wen wäre das heute etwas Neues?
 
 ### 4. Ein Rinnsal unter der Schwelle wird zum Fluss.
 
@@ -287,9 +289,9 @@ Offb 21,1–8 · `LP-J15-T4-L11-5`
 
 - **Beobachten:** Die Stadt heisst das neue Jerusalem (21,2).
 - **Beobachten:** Gott macht alles neu (21,5) und gibt den Durstigen umsonst vom Wasser des Lebens (21,6).
-- **Beobachten:** Vers 8 zählt Menschen auf, deren Anteil der brennende See ist, und nennt das den zweiten Tod. Auch das gehört zum Text.
+- **Beobachten:** Vers 8 zählt Menschen auf, deren Anteil der brennende See ist, und nennt das den zweiten Tod. Das ist hart zu lesen. Kurz vorher steht, dass Gott den Durstigen umsonst vom Wasser des Lebens gibt (21,6).
 - **Entdecken:** Welche vier Dinge gibt es nach Vers 4 nicht mehr? _Tod, Trauer, Geschrei und Schmerz._
-- **Weiterdenken:** Hier kommt die Stadt zu den Menschen herab. In Joh 14,2–3 geht Jesus voraus und holt die Seinen zu sich. Wie liest du beide Bilder nebeneinander?
+- **Weiterdenken:** Hier kommt die Stadt zu den Menschen herab. In Joh 14,2–3 geht Jesus voraus und holt die Seinen zu sich. Welches der beiden Bilder spricht dich eher an, und warum?
 
 ### 6. Der Baum des Lebens steht wieder da, und die Tore bleiben offen.
 
@@ -318,10 +320,11 @@ Such dir eine Zeile der Tabelle aus und lies ihre Stellen hintereinander. Was is
 
 ### Verschieden verstanden
 
-- **Bild oder Beschreibung:** Der katholische Katechismus sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Die evangelikale Chicago-Erklärung sagt, 1Mo 1 bis 11 berichte Tatsachen. Ein Text der Evangelischen Kirche in Deutschland liest in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 lesen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk. [22](https://www.vatican.va/archive/ENG0015/__P1C.HTM) [23](https://library.dts.edu/Pages/TL/Special/ICBI_2.pdf) [24](https://www.ekd.de/ekd_de/ds_doc/ekd_texte_94.pdf) [25](https://www.affcrit.com/pdfs/1998/03/98_03_br.pdf)
+- **Bild oder Beschreibung:** Die katholische Kirche sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Viele Evangelikale lesen 1Mo 1 bis 11 als Bericht von Tatsachen. Andere evangelische Christen lesen in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 verstehen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk. [22](https://www.vatican.va/archive/ENG0015/__P1C.HTM) [23](https://library.dts.edu/Pages/TL/Special/ICBI_2.pdf) [24](https://www.ekd.de/ekd_de/ds_doc/ekd_texte_94.pdf) [25](https://www.affcrit.com/pdfs/1998/03/98_03_br.pdf)
 - **Neu oder erneuert:** Offb 21,1 sagt, der erste Himmel und die erste Erde seien vergangen. Manche verstehen das so, dass sie aufhören und Gott ganz neu schafft. Andere denken an die jetzige Erde, die verwandelt und erneuert wird. [7](https://biblia.com/bible/gs-netbible/Rev%2021.1) [26](https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_40_40-1_40-1-pp037-056_JETS.pdf)
-- **Noch Tod oder kein Tod:** In Jes 65,20 wird noch gestorben, in Offb 21,4 nicht mehr. Manche denken bei Jesaja an eine begrenzte Friedenszeit (die tausend Jahre in Offb 20), nach der erst die neue Schöpfung ohne Tod kommt. Andere lesen den Vers als Bild für ein Leben, das gar nicht mehr endet. [27](https://etsjets.org/wp-content/uploads/2018/09/files_JETS-PDFs_61_61-3_JETS_61.3_461-492_Beale.pdf)
-- **Für wen:** Jesaja und Hesekiel reden zu Israel. Bei Jes 65,18–19 denkt Scofield an die Wiederherstellung Israels, der Ausleger Albert Barnes an die Kirche. Matthew Henry versteht das Wasser in Hes 47 als das Evangelium, das von Jerusalem ausgeht. [15](https://sermonindex.net/commentary/scofield/MAT/13) [28](https://biblehub.com/commentaries/isaiah/65-18.htm) [29](https://biblehub.com/commentaries/ezekiel/47-1.htm)
+- **Noch Tod oder kein Tod:** In Jes 65,20 wird noch gestorben, in Offb 21,4 nicht mehr. Für sich gelesen, spricht Jesaja von einem sehr langen Leben auf der Erde. Wer beide Texte verbindet, tut es verschieden: Manche denken bei Jesaja an eine begrenzte Friedenszeit (die tausend Jahre in Offb 20), nach der erst die neue Schöpfung ohne Tod kommt. Andere lesen den Vers als Bild für ein Leben, das gar nicht mehr endet. [27](https://etsjets.org/wp-content/uploads/2018/09/files_JETS-PDFs_61_61-3_JETS_61.3_461-492_Beale.pdf) [36](https://www.sefaria.org/Radak_on_Isaiah.65.20)
+- **Für wen:** Jesaja und Hesekiel reden zu Israel. Der jüdische Gelehrte David Kimchi versteht Jes 65,20 um das Jahr 1200 so: In Jerusalem und im ganzen Land werden Menschen wieder mehrere hundert Jahre alt, wie am Anfang der Welt. Das Wasser aus Hes 47 macht nach alter jüdischer Auslegung salziges Wasser süss, bis ins Tote Meer und ins grosse Meer. Unter Christen denken die einen an die Wiederherstellung Israels, andere an die Kirche oder an das Evangelium, das von Jerusalem ausgeht. [36](https://www.sefaria.org/Radak_on_Isaiah.65.20) [37](https://www.sefaria.org/Rashi_on_Ezekiel.47.8) [15](https://sermonindex.net/commentary/scofield/MAT/13) [28](https://biblehub.com/commentaries/isaiah/65-18.htm) [29](https://biblehub.com/commentaries/ezekiel/47-1.htm)
+- **Der brennende See:** Wer Offb 21,8 liest, fragt vielleicht: Was geschieht mit denen, die draussen sind? Nach katholischer Lehre ist die Hölle die ewige Trennung von Gott, und Gott bestimmt niemanden dazu. Die meisten Evangelikalen denken an eine Strafe, die nicht aufhört, einige an ein Ende für immer. Andere Christen hoffen auf Versöhnung für alle. Der Vers selbst spricht vom zweiten Tod und erklärt ihn nicht weiter. [38](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iv_hell.html) [39](https://www.eauk.org/church/resources/theological-articles/upload/The-Nature-of-Hell-2.pdf) [40](https://fragen.evangelisch.de/frage/3506/gibt-es-eine-holle)
 
 **Hinweis:** Die ausgewählten Abschnitte nennen keinen Zeitpunkt. Der Pfad ist kein Ablaufplan für die Endzeit.
 
@@ -349,7 +352,7 @@ Lk 5,15–16 · `LP-J13-T4-L02-2`
 
 - **Beobachten:** Die Menschen wollen Jesus hören und geheilt werden (5,15).
 - **Beobachten:** Was er betet, sagt Lukas nicht.
-- **Weiterdenken:** Wie liest du Vers 15 und Vers 16 nebeneinander?
+- **Weiterdenken:** Viele brauchen ihn, und er zieht sich zurück, immer wieder. Wohin gehst du, wenn dir alles zu viel wird?
 
 ### 3. Eine ganze Nacht auf dem Berg.
 
@@ -379,7 +382,7 @@ Apg 16,13–15 · `LP-J13-T4-L02-5`
 
 - **Beobachten:** Paulus und seine Begleiter setzen sich und reden mit den Frauen, die zusammengekommen sind. Dass dabei gebetet wird, erzählt der Text nicht.
 - **Beobachten:** Lydia handelt mit Purpur und verehrt Gott. Lukas schreibt, der Herr habe ihr das Herz geöffnet. Sie und ihr Haus werden getauft (16,14–15).
-- **Damals:** Das griechische Wort proseuché heisst Gebet und auch Gebetsstätte. Ob am Fluss ein Haus stand oder man im Freien betete, ist offen. Auch die Handschriften gehen auseinander: Entweder vermuteten Paulus und seine Begleiter dort eine Gebetsstätte, oder man pflegte dort zu beten. Auch in einem Beschluss der Stadt Halikarnass, den der jüdische Geschichtsschreiber Josephus überliefert, geht es um das Beten der Juden am Meer (Jüdische Altertümer 14,258). [30](https://biblehub.com/commentaries/acts/16-13.htm) [31](https://lexundria.com/j_aj/14.258/wst)
+- **Damals:** Das griechische Wort proseuché heisst Gebet und auch Gebetsstätte. Ob am Fluss ein Haus stand oder man im Freien betete, ist offen. Dass Juden am Wasser beteten, kommt auch anderswo vor: Der jüdische Geschichtsschreiber Josephus überliefert einen Beschluss der Stadt Halikarnass über das Beten der Juden am Meer (Jüdische Altertümer 14,258). [30](https://biblehub.com/commentaries/acts/16-13.htm) [31](https://lexundria.com/j_aj/14.258/wst)
 - **Entdecken:** Aus welcher Stadt kommt Lydia? _Aus Thyatira (16,14)._
 - **Weiterdenken:** Was könnte einen Ort zu einem Ort zum Beten machen?
 
@@ -389,7 +392,7 @@ Apg 16,22–26 · `LP-J13-T4-L02-6`
 
 - **Beobachten:** Paulus und Silas sind geschlagen worden, ihre Füsse stecken im Block (16,22–24).
 - **Beobachten:** Sie beten und singen Gott Loblieder. Worum sie bitten, steht nicht da.
-- **Beobachten:** Danach bebt die Erde, und die Türen gehen auf (16,26).
+- **Beobachten:** Danach bebt die Erde, und die Türen gehen auf (16,26). Gleich darauf will sich der Wärter töten, weil er die Gefangenen für geflohen hält. Paulus ruft ihm zu, er solle sich nichts antun, sie seien alle da (16,27–28).
 - **Entdecken:** Wer hört ihnen zu? _Die anderen Gefangenen (16,25)._
 - **Weiterdenken:** Wie klingt dieses Singen wohl für die, die zuhören?
 
@@ -399,7 +402,7 @@ Ps 62,9 · `LP-J13-T4-L02-7`
 
 - **Beobachten:** Der Psalm ruft das Volk auf, Gott zu jeder Zeit zu vertrauen und ihm das Herz auszuschütten.
 - **Beobachten:** Vorher redet er davon, vor Gott still zu sein (62,2.6).
-- **Weiterdenken:** Still sein oder das Herz ausschütten: Der Psalm kennt beides. Wie liest du das nebeneinander?
+- **Weiterdenken:** Still sein oder das Herz ausschütten: Der Psalm kennt beides. Was liegt dir näher, und wann?
 
 ### Zum Schluss
 
@@ -449,3 +452,8 @@ Welcher dieser Orte ist dir vertraut, welcher fremd?
 33. [Westminster-Bekenntnis, Kapitel 21, Abschnitt 6 (englisch)](https://opc.org/wcf.html)
 34. [Katechismus der Katholischen Kirche, Nr. 2738–2741 (englische Fassung)](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html)
 35. [Karen Wright Marsh über das Beten bei Søren Kierkegaard, in: America, 2020 (englisch)](https://www.americamagazine.org/faith/2020/02/28/startling-prayer-life-soren-kierkegaard/)
+36. [David Kimchi (Radak), Kommentar zu Jes 65,20, bei Sefaria (hebräisch)](https://www.sefaria.org/Radak_on_Isaiah.65.20)
+37. [Raschi, Kommentar zu Hes 47,8, mit einem Zitat aus der Tosefta, bei Sefaria (hebräisch und englisch)](https://www.sefaria.org/Rashi_on_Ezekiel.47.8)
+38. [Katechismus der Katholischen Kirche, Nr. 1033–1037 (englische Fassung)](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iv_hell.html)
+39. [Evangelical Alliance (Grossbritannien), The Nature of Hell, Schlussfolgerungen 9, 10, 18 und 19, 2000 (englisch)](https://www.eauk.org/church/resources/theological-articles/upload/The-Nature-of-Hell-2.pdf)
+40. [fragen.evangelisch.de, Gibt es eine Hölle?](https://fragen.evangelisch.de/frage/3506/gibt-es-eine-holle)

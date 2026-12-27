@@ -10,7 +10,7 @@ NAME = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobach
 def entdecken():
     d = lade('entdecken'); o = kopf(d)
     for e in d['eintraege']:
-        o += [f"## {e['titel']}", '', f"{st(e['stellen'])} · `{e['id']}`", '']
+        o += [f"## {e['titel']}", '', f"{st(e['stellen'])} · `{e['id']}`{' · ab 12 Jahren' if 'ab' in e else ''}", '']
         for t in e['teile']:
             zu = f" zu {t['zu']}" if 'zu' in t else ''
             o.append(f"- **{NAME[t['art']]}{zu}:** " + (f"{t['frage']} _{t['antwort']}_" if t['art'] == 'entdecken' else t['text']))
@@ -21,7 +21,7 @@ def leseplan():
     for r in d['reihen']:
         if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
         o += [f"### {r['titel']}", '']
-        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], '', f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Anregung:** {x['anregung']}", '']
+        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Bevor du liest'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Anregung:** {x['anregung']}", '']
     return o
 def atnt():
     d = lade('at-im-nt'); o = kopf(d); g = {}

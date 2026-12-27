@@ -18,7 +18,8 @@ START = ['E-J02-T2-L01', 'E-J01-T1-L06', 'E-J13-T4-L05', 'E-J00-T2-L09', 'E-J02-
 # Startseite: je Teil der Bibel eine Frage aus einem Impuls (Titel, Frage)
 FELDER = [('Müde Arme', 'Worauf sitzt Mose, als ihm die Arme schwer werden?'), ('Ein Haus für Gott', 'Was hört man laut 1Kön 6,7 auf der Baustelle nicht?'), ('Alles hat seine Zeit', 'Wie viele Gegensatzpaare zählt Pred 3,2–8?'),
           ('Jeremia in der Zisterne', 'Womit schützt Ebed-Melech Jeremias Arme vor den Seilen?'), ('Bartimäus', 'Was wirft Bartimäus weg, als Jesus ihn ruft?'), ('Zeltmacher in Korinth', 'Wer musste Rom verlassen und wohnt jetzt in Korinth?')]
-def ht(t): return re.sub(r'\b(?:\d?[A-ZÄÖÜ][a-zäöü]+ )?\d+,\d+(?:[–.]\d+)*(?:,\d+)?', lambda m: f'<span class="nb">{m[0]}</span>' if ' ' in m[0] or '–' in m[0] else m[0], h(t))   # Stellenangaben im Text nicht umbrechen
+def ht(t): return re.sub(r'Nummer 147\b', '<a href="tel:147">Nummer 147</a>', nb(t))   # Hilfe für Kinder und Jugendliche (Schweiz): am Smartphone direkt anrufen
+def nb(t): return re.sub(r'\b(?:\d?[A-ZÄÖÜ][a-zäöü]+ )?\d+,\d+(?:[–.]\d+)*(?:,\d+)?', lambda m: f'<span class="nb">{m[0]}</span>' if ' ' in m[0] or '–' in m[0] else m[0], h(t))   # Stellenangaben im Text nicht umbrechen
 TEIL = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobachten', 'damals': 'Damals', 'weiterdenken': 'Weiterdenken', 'hinweis': 'Gut zu wissen'}
 ZEICHEN = re.sub(r' (role|aria-label|fill)="[^"]*"', '', (Q / 'schriftzug.svg').read_text(encoding='utf-8').strip()).replace('<svg', '<svg aria-hidden="true"')
 def slug(t):
@@ -68,7 +69,7 @@ def bauen():
     # Ein Impuls gehört zu einem Abschnitt im Leseplan, wenn seine erste Stelle mindestens zur Hälfte darin liegt
     for r in R:
         for a in r['abschnitte']:
-            v = set().union(*map(verse, a['stellen'])); a['impulse'] = [e for e in E if len(e['haupt'] & v) * 2 >= len(e['haupt'])]
+            v = set().union(*map(verse, a['stellen'])); a['impulse'] = [e for e in E if len(e['haupt'] & v) * 2 >= len(e['haupt']) and r['alter'] >= e.get('ab', 0)]
             for e in a['impulse']: e['plan'].append(r) if r not in e['plan'] else None
     # Ein Abschnitt im Leseplan und eine Station gehören zusammen, wenn die Stelle der Station mindestens zur Hälfte darin liegt
     for x in PF['pfade']:
@@ -108,8 +109,9 @@ def bauen():
     seite('', 'CLS · Impulse und Lesepläne zur Bibel', inhalt, kopf=kopf)
 
     # Entdecken: Übersicht
+    ab = lambda e: f' · ab {e["ab"]} Jahren' if 'ab' in e else ''
     text = lambda e: ' '.join([e['titel'], *(s['text'] + ' ' + voll(s) for s in e['stellen']), *(t.get('text') or t['frage'] for t in e['teile'])])
-    liste = ''.join(f'<section class="gruppe" id="{g[0]}"><h2>{g[1]}</h2><ul class="impulse">' + ''.join(f'<li data-t="{h(text(e))}"><a href="{e["slug"]}/"><b>{h(e["titel"])}</b><span>{h(voll(e["stellen"][0]))}</span></a></li>' for e in gruppe(g)) + '</ul></section>' for g in GRUPPEN)
+    liste = ''.join(f'<section class="gruppe" id="{g[0]}"><h2>{g[1]}</h2><ul class="impulse">' + ''.join(f'<li data-t="{h(text(e))}"><a href="{e["slug"]}/"><b>{h(e["titel"])}</b><span>{h(voll(e["stellen"][0]))}{ab(e)}</span></a></li>' for e in gruppe(g)) + '</ul></section>' for g in GRUPPEN)
     wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{g[0]}" aria-pressed="false">{g[1]}</button>' for g in GRUPPEN)
     seite('entdecken/', 'Entdecken · CLS', band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Ort oder Bibelbuch" aria-label="Impulse durchsuchen"><div class="wahl" role="group" aria-label="Teil der Bibel">{wahl}</div></div><p class="stand" id="stand" aria-live="polite">{len(E)} Impulse</p>{liste}'), 'entdecken',
           kopf=titel('', 'Entdecken', f'{len(E)} Impulse in der Reihenfolge der Bibel. Lies zuerst den Abschnitt, dann den Impuls.'))
@@ -118,14 +120,14 @@ def bauen():
         def teil(t):
             zu = f' <span>{h(t["zu"])}</span>' if 'zu' in t else ''; k = f'<h2>{TEIL[t["art"]]}{zu}</h2>'
             if t['art'] == 'entdecken': return f'<section class="teil entdecken">{k}<details><summary>{h(t["frage"])}<span class="zeig"></span></summary><p class="loesung">{h(t["antwort"])}</p></details></section>'
-            return f'<section class="teil {t["art"]}">{k}<p>{h(t["text"])}</p></section>'
+            return f'<section class="teil {t["art"]}">{k}<p>{ht(t["text"]) if t["art"] == "hinweis" else h(t["text"])}</p></section>'
         teile = sorted(e['teile'], key=lambda t: {'hinweis': 0, 'einstieg': 1, 'weiterdenken': 3}.get(t['art'], 2))
         lies = '<aside class="seit"><div class="lies"><h2>Zuerst lesen</h2><ul>' + ''.join('<li><a href="{}">{}<small>{}</small></a></li>'.format(h(link(s)[0]), h(voll(s)), link(s)[1]) for s in e['stellen']) + '</ul></div>'
         if e['plan']: lies += '<div class="lies plan"><h2>Im Leseplan</h2><ul>' + ''.join(f'<li><a href="../../leseplan/{r["alter"]}/#{r["id"]}">{h(r["titel"])}<small>Alter {r["alter"]}</small></a></li>' for r in e['plan'][:4]) + '</ul></div>'
         vor, nach = E[i - 1] if i else None, E[i + 1] if i + 1 < len(E) else None
         weiter = '<nav class="weiter" aria-label="Weitere Impulse">' + (f'<a href="../{vor["slug"]}/"><small>Vorheriger Impuls</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Nächster Impuls</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
         seite(f'entdecken/{e["slug"]}/', f'{e["titel"]} · CLS', band(f'<div class="impuls"><div class="teile">{"".join(map(teil, teile))}</div>{lies}</aside></div>{weiter}'), 'entdecken', f'Impuls zu {voll(e["stellen"][0])}',
-              titel('<a class="ort" href="../">Entdecken</a>', h(e['titel']), h(voll(e['stellen'][0]))))
+              titel('<a class="ort" href="../">Entdecken</a>', h(e['titel']), h(voll(e['stellen'][0]) + ab(e))))
 
     # Leseplan: Übersicht
     zahl = sum(len(r['abschnitte']) for r in R)
@@ -142,6 +144,7 @@ def bauen():
                 im = ''.join(f'<a href="../../entdecken/{e["slug"]}/">Impuls: {h(e["titel"])}</a>' for e in x['impulse'][:3]) + ''.join(f'<a href="../../lesepfade/{q["slug"]}/#s{i}">Lesepfad: {h(q["titel"])}</a>' for q, i in x['pfade'][:2])
                 k = f'<details class="mehr"{" open" if erste else ""}><summary>Damals, heute, Anregung</summary><div class="kontext"><div><h3>Damals</h3><p>{ht(x["damals"])}</p></div><div><h3>Heute</h3><p>{ht(x["heute"])}</p></div><div class="an"><h3>Anregung</h3><p>{ht(x["anregung"])}</p></div>{f"<div class=im>{im}</div>" if im else ""}</div></details>'if 'damals' in x else ''; erste = False
                 worum = '<p class="in">' + h(x.get('inhalt', '')) + '</p>'
+                if 'hinweis' in x: worum += f'<div class="vorher"><h3>{"Vor dem Vorlesen" if a < 10 else "Bevor du liest"}</h3><p>{ht(x["hinweis"])}</p></div>'   # sichtbar, bevor jemand die Stelle öffnet: docs/PRUEFUNG.md
                 li += f'<li id="{x["id"]}"><label><input type="checkbox" value="{x["id"]}" aria-label="{h(x["titel"])} gelesen"></label><div><b>{h(x["titel"])}</b>{worum}<div class="st">{st}</div>{k}</div></li>'
             t += f'<section class="reihe" id="{r["id"]}"><div class="rk"><h2>{h(r["titel"])}</h2><p class="zahl">{len(r["abschnitte"])} Abschnitte</p></div><ul>{li}</ul></section>'
         wer = 'Hake ab, was ihr gelesen habt. «Anregung» ist für euch gemeinsam gedacht.' if a < 10 else 'Hake ab, was du gelesen hast. «Anregung» kannst du allein oder mit anderen ausprobieren.'

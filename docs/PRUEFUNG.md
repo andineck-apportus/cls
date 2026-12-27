@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.0, 27.12.2026. Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.1, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -77,9 +77,46 @@ Widersprechen sich zwei Rollen, gilt die letzte Spalte der Tabelle. Bis 9 Jahre 
 | 10–12 | denken in Gründen und fragen nach Gerechtigkeit | die harte Frage zulassen, nicht wegerklären |
 | 13–15 | sind auf der Suche nach sich selbst und verletzlich | ernst nehmen, nicht belehren. Bei Todeswunsch, Gewalt oder Sexualität ein Hinweis, mit wem man reden kann |
 
-## Hinweis für Erwachsene
+## Der Hinweis
 
-Schwere Abschnitte bis 9 Jahre bekommen unter «Damals» oder «Anregung» einen Satz für die Erwachsenen, der drei Dinge tut: Er sagt, was kommt. Er sagt, was man vorher selbst lesen oder weglassen kann. Er lässt Raum für «Das verstehe ich auch nicht ganz».
+Steht im Leseabschnitt etwas Schweres, bekommt der Eintrag ein eigenes Feld `hinweis`. Die Website zeigt es vor dem Lesen: bis 9 Jahre als «Vor dem Vorlesen» für die Erwachsenen, ab 10 Jahren als «Bevor du liest» für die Jugendlichen selbst, bei Impulsen als «Gut zu wissen».
+
+Ein Hinweis hat drei Teile:
+
+1. **Was kommt,** mit Vers. «Warnt scharf» genügt nicht, «In Vers 25 werden auch Familien getötet» schon.
+2. **Was man tun kann:** auslassen, vorher selbst lesen, miteinander lesen, bei welchem Vers aufhören.
+3. **Woran man sich halten kann:** ein Trost, der im Text selbst steht, wie die Geschichte weitergeht, oder mit wem man reden kann. Auch «Das verstehen wir nicht ganz» ist ein Halt.
+
+## Regeln aus der ersten Prüfung
+
+Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gilt seither als Regel.
+
+**Was im Abschnitt steht**
+
+1. **Der ganze Leseabschnitt zählt, nicht nur unser Text.** Was in den Versen schwer ist und im Eintrag fehlt, trifft das Kind allein. Es wird im Hinweis genannt, oder der Abschnitt wird enger gefasst.
+2. **Gott als Handelnden nennen.** Wo der Text sagt, dass Gott rettet, sendet, straft oder tötet, steht nicht bloss «es geschieht». Bis 9 Jahre darf Schweres vom Inhalt in den Hinweis wandern, dort aber mit Klarnamen. Ab 10 Jahren steht es im Inhalt.
+3. **Hartes nicht abschwächen, nichts verhüllen.** «Geblendet» heisst «blind gemacht».
+4. **Auslassungen offenlegen.** Springt eine Auswahl über schwere Verse oder hört sie kurz davor auf, sagt es der Hinweis oder «Damals».
+5. **Jeder Verweis wird nachgelesen.** Er darf ein Kind nicht allein in ein schlimmes Kapitel schicken.
+6. **Jesus als Jude,** in jeder Altersstufe mindestens einmal. Steht im Abschnitt «die Juden» als Gegner oder «ihr habt ihn getötet», braucht es einen Satz dazu. Zustimmung wird ebenso genannt. Tora heisst Weisung.
+
+**Was beim Kind ankommt**
+
+7. **Halt im selben Eintrag.** Bis 6 Jahre endet kein Abschnitt in Angst oder Trennung, wenn der Text selbst einen Trost hat.
+8. **Das Kind denkt an sich.** Wird ein Kind weggegeben, krank oder stirbt es, nimmt der Hinweis die Frage auf: «Kann mir das auch passieren?»
+9. **«Heute» weicht nicht aus und holt keine Gefahr ins Kinderzimmer.** Kein Nebenthema neben einem toten Kind, aber auch keine Überschwemmung vor dem Einschlafen.
+10. **Todeswunsch, Gewalt, Übergriff, Zwang:** ab 8 Jahren immer ein Satz, mit wem man reden kann, ab 10 Jahren mit der Nummer 147 (Schweiz, Tag und Nacht, kostenlos). Wo ein Text Ertragen oder Vergeben verlangt, steht dabei, dass niemand Gewalt aushalten muss.
+11. **Keine Reihe endet am Kreuz.** Kommt der Tod Jesu vor, kommt in derselben Reihe auch Ostern.
+
+**Wie wir reden**
+
+12. **Fragen setzen keine Wirkung voraus.** Nicht «Was tröstet dich daran?». Hat eine Frage nur eine Antwort, gehört sie unter «Entdecken».
+13. **Einladung statt Hausaufgabe.** «Erzähl, zeichne oder schreib» zur Wahl. Tabellen und Listen sind die Ausnahme.
+14. **Schwierige Wörter im selben Satz erklären.** Fremdwörter aus dem Urtext nur, wenn sie etwas zeigen.
+15. **«Heute» beginnt bei Pausenplatz, Geschwistern und Klasse,** nicht bei Steuern und Verträgen. Handy und Internet kommen nicht nur als Gefahr vor.
+16. **Länge als Richtwert:** bis 5 Jahre etwa 15 Verse, bis 9 Jahre etwa 30, bis 12 Jahre etwa 40. Ist ein Abschnitt länger, nennt der Hinweis einen Kern für heute Abend.
+17. **Impulse,** die erst Jugendlichen etwas sagen, tragen «ab 12 Jahren» (`ab`).
+18. **Lesarten in einfacher Sprache.** Die Namen der Quellen stehen unter dem Text. Bei Texten an Israel kommt auch eine jüdische Stimme vor.
 
 ## Ablauf
 
@@ -102,7 +139,7 @@ Gelesen am 27.12.2026:
 - Gesprächskreis «Juden und Christen» beim ZdK, [Kinderbibeln im Licht des jüdisch-christlichen Dialogs](https://www.theologie.uni-wuerzburg.de/fileadmin/01010100/Kinderbibelflyer_als_Heft.pdf): T3 bis T6
 - Lena Sonnenburg, RPI Loccum, [Empfehlenswerte Kinderbibeln](https://www.rpi-loccum.de/material/pelikan/pel4_22/4_22_Sonnenburg) (2022): T1, T2, T8, T9
 - Kirchlicher Bezirk Thun, [Kinderbibeln](https://www.kirchlicher-bezirk-thun.ch/angebote/ehe-partnerschaft-und-familie/kinderbibeln): nicht moralisieren, nicht Angst machen (T9, M2)
-- FeG Kinder, [Toolbox «Geschichten, die prägen»](https://kinder.feg.de/wp-content/uploads/TOOLBOX-Geschichten-die-praegen.pdf): «wann und wie» statt «darf man», offen zugeben, was man nicht versteht (Regel 8, Hinweis für Erwachsene)
+- FeG Kinder, [Toolbox «Geschichten, die prägen»](https://kinder.feg.de/wp-content/uploads/TOOLBOX-Geschichten-die-praegen.pdf): «wann und wie» statt «darf man», offen zugeben, was man nicht versteht (Regel 8, Hinweis)
 - FSK, [Alterseinstufungen](https://www.medienschutz.schule-des-hoerens-und-sehens.de/fileadmin/user_upload/medienschutz/docs_pdfs/II._woher_kommt_die_sicherheit_was_gut_ist/vorlagen_pdf/Vorlage_Die_Alterseinstufungen_der_FSK.pdf): Wirkung, jüngste und gefährdete Kinder, Alterstabelle (Regeln 4 und 5)
 - FLIMMO, [Was Kindern Angst macht](https://www.flimmo.de/redtext/101244/was-kindern-angst-macht---und-was-sie-dann-brauchen) und [Das überfordert die Jüngsten](https://flimmo.de/redtext/101243/kleine-kinder-und-medien-das-ueberfordert-die-juengsten): Trennung, Trost, Alterstabelle (M2, M3)
 

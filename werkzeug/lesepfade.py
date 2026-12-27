@@ -30,13 +30,14 @@ def bauen(D, W):
             stellen = ''.join(f'<a href="{h(link(x)[0])}">{h(voll(x))} <small>{link(x)[1]}</small></a>' for x in s['stellen'])
             st += f'<li id="s{i}"><h2>{h(satz(s["titel"]))}</h2><p class="st">{stellen}</p>{zitat}{teile(s["teile"])}{f"<p class=im>{plan}</p>" if plan else ""}</li>'
         gut = f'<p class="gut">{ht(p["hinweis"])}</p>' if 'hinweis' in p else ''
+        if 'fuer_kleine_kinder' in p: gut += '<p class="gut"><a href="#vorlesen">Zum Vorlesen für die Kleinen</a></p>'
         o = f'<div class="pfad"><p class="einl">{ht(p["einleitung"])}</p>{gut}<ol class="stationen">{st}</ol></div>'
         mehr = ''
         if 'vergleich' in p:
             v = p['vergleich']; k = v['kopf']
             mehr += band(f'<h2>{h(v["titel"])}</h2><table class="vergleich"><thead><tr>' + ''.join(f'<th scope="col">{h(x)}</th>' for x in k) + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row">{h(z[0])}</th>' + ''.join(f'<td data-k="{h(k[i])}">{ht(x)}</td>' for i, x in enumerate(z[1:], 1)) + '</tr>' for z in v['zeilen']) + '</tbody></table>', 'zart')
         if 'fuer_kleine_kinder' in p:
-            v = p['fuer_kleine_kinder']; mehr += band(f'<div class="klein"><h2>Zum Vorlesen für die Kleinen</h2><p class="lese">{h(v["text"])}</p><p class="lese"><b>{h(v["frage"])}</b></p><p>{ht(v["hinweis"])}</p></div>', 'minze')
+            v = p['fuer_kleine_kinder']; mehr += band(f'<div class="klein" id="vorlesen"><h2>Zum Vorlesen für die Kleinen</h2><p class="lese">{h(v["text"])}</p><p class="lese"><b>{h(v["frage"])}</b></p><p>{ht(v["hinweis"])}</p></div>', 'minze')
         les = ''.join(f'<li><h3>{h(x["titel"])}</h3><p>{ht(x["text"])}</p><p class="q">Quelle{"n" if len(x["quellen"]) > 1 else ""}: ' + '; '.join(f'<a href="{h(Q[q]["link"])}">{h(Q[q]["angabe"])}</a>' if Q[q].get('link') else h(Q[q]['angabe']) for q in x['quellen']) + '</p></li>' for x in p['lesarten'])
         nach = P[(n + 1) % len(P)]
         mehr += band(f'<h2>Verschieden verstanden</h2><p class="vor">Kirchen und Ausleger lesen diese Stellen nicht gleich. Hier stehen ihre Sichtweisen nebeneinander.</p><ul class="lesarten">{les}</ul>') + \

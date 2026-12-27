@@ -6,8 +6,9 @@ import ansicht
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT = set(list(BUCH)[39:]); fehler = []; ids = set(); zahl = 0
 def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
+ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
-FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
+FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
           'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
@@ -47,6 +48,7 @@ D = {n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8')) fo
 for n, d in D.items():
     gang({k: v for k, v in d.items() if k not in ('stand',)}, n, n)
 for e in D['entdecken']['eintraege']:
+    if e.get('ab', 12) != 12: f(e['id'], f"ab {e['ab']}: vorgesehen ist nur 12")
     if not e['stellen'] or not e['teile']: f(e['id'], 'ohne Stelle oder ohne Teil')
     for t in e['teile']:
         if t['art'] not in TEIL: f(e['id'], f"Art {t['art']}")
@@ -75,7 +77,7 @@ saetze = {}
 for r in D['leseplan']['reihen']:
     for a in r['abschnitte']:
         if a.get('herkunft', 'ergaenzung') != 'ergaenzung': f(a['id'], f"Herkunft {a['herkunft']}")
-        for k, (von, bis) in KONTEXT.items():
+        for k, (von, bis) in {**KONTEXT, **(ZUSATZ if 'hinweis' in a else {})}.items():
             t = a.get(k, ''); n = len(t.split())
             if not von <= n <= bis: f(a['id'], f'{k}: {n} Wörter')
             if REGEL.search(t): f(a['id'], f'{k}: Appell oder Regel («{REGEL.search(t).group()}»)')
