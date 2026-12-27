@@ -1,6 +1,6 @@
 # Massstab
 
-Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprüft, es legt ihm nichts bei, und es hilft beim Lesen.
+Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprüft, es legt ihm nichts bei, und es hilft beim Lesen. Wer wie prüft, steht in [PRUEFUNG.md](PRUEFUNG.md).
 
 ## Was hineinkommt
 
@@ -32,6 +32,13 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - **Lesepfade:** ausführliche Fassung einzelner Themen aus «Entdecken». Jede Lesart unter «Verschieden verstanden» hat mindestens eine Quelle, die nachgelesen ist. Streitfragen werden dargestellt, nicht entschieden.
 - **Altes Testament im Neuen:** nur Zitate, Anspielungen und ausdrücklich genannte Personen oder Ereignisse. Die Erklärung sagt, was die Schreibenden des Neuen Testaments mit dem Text tun.
 - **Karten:** Jeder Ort hat eine Bibelstelle. Unsichere Lagen sind bezeichnet.
+
+## Ton
+
+- **Achtung vor der Arbeit anderer.** Die Website spricht mit Wertschätzung von dem, worauf sie aufbaut. Wer früher Lektionen geschrieben oder unterrichtet hat, soll die Seite gern lesen.
+- **Internes bleibt intern.** Was nicht übernommen ist, warum, und Zahlen dazu stehen in `docs/`, nie auf der Website. `werkzeug/website.py` prüft die eigenen Seitentexte auf solche Wendungen.
+- **Einladen statt belehren.** Die Website sagt, was es gibt, nicht, was andere falsch machen.
+- **Ehrlich bleiben.** Freundlich heisst nicht ungenau: Was noch nicht geprüft ist, steht da.
 
 ## Stellenangaben
 

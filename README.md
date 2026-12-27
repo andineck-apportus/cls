@@ -2,9 +2,9 @@
 
 Dieses Repository enthält die Inhalte für die neue Website des Vereins CLS. Sie löst `cls4all.ch` ab und kommt auf `clslife.org`.
 
-Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl, [QUELLEN.md](QUELLEN.md) die Herkunft.
+Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl und den Ton, [PRUEFUNG.md](docs/PRUEFUNG.md) die Rollen und Regeln der Prüfung, [QUELLEN.md](QUELLEN.md) die Herkunft. Wie der Leseplan entstanden ist, steht als interne Notiz in [ENTSTEHUNG.md](docs/ENTSTEHUNG.md).
 
-**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken, Leseplan und Abdeckung der Bibel. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
+**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken, Leseplan, Lesepfaden und Abdeckung der Bibel. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
 
 ## Inhalte
 
@@ -60,6 +60,8 @@ npx --yes wrangler@4 deploy
 - **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht (wie das Gerät, mit Sonne/Mond umschaltbar), Links direkt auf die Bibelstelle.
 - **Klar CLS:** Magenta, dazu Minze als Gegenfarbe und Tannengrün statt Schwarz. Hell stehen die drei Farben als grosse Flächen, dunkel liegt alles auf neutralem Grau, und Magenta und Minze setzen Akzente. Dazu der eigene Schriftzug, Überschriften in Figtree und die Treppe der Alter von 0 bis 15.
 - **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen, gefüllt nach dem Anteil der Verse, umschaltbar nach Alter und nach den eigenen Häkchen. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
+- **Lesepfade** (`lesepfade/`): jeder Pfad eine Linie mit Stationen, dazu Vergleich, «Verschieden verstanden» mit Quellen und Verweise zum Leseplan. Gebaut in `werkzeug/lesepfade.py`.
+- **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
 - **Vor dem Aufschalten nötig:** Kontakt und Impressum, die Sperre für Suchmaschinen (`noindex`) entfernen.
 
