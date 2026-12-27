@@ -4,7 +4,7 @@ Dieses Repository enthält die Inhalte für die neue Website des Vereins CLS. Si
 
 Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl, [QUELLEN.md](QUELLEN.md) die Herkunft.
 
-**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken und Leseplan. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
+**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken, Leseplan und Abdeckung der Bibel. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
 
 ## Inhalte
 
@@ -12,7 +12,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 |---|---|---|---|
 | Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
 | Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
-| Leseplan | 468 Abschnitte in 56 Reihen, von 0 bis 15 Jahren | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
+| Leseplan | 627 Abschnitte in 80 Reihen, von 0 bis 15 Jahren, jeder mit Damals, Heute und Anregung | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 217 Bezüge, jeder kurz erklärt | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 14 Feste und besondere Zeiten | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |
 | Ämter und Herrscher | 145 Einträge zu Ämtern, 47 Herrscher anderer Völker | [Ansicht](ansicht/aemter.md) | [JSON](inhalte/aemter.json) |
@@ -20,8 +20,9 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 ## Was geprüft ist und was nicht
 
-- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
+- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
 - **Nicht geprüft:** Eine theologische oder pädagogische Fachperson hat die Inhalte noch nicht durchgesehen.
+- **Ohne Einzelbeleg:** Angaben unter «Damals» im Leseplan stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen. Eine Quelle zu jeder Angabe gibt es noch nicht.
 - **Offen:** Für Cäsarea Philippi, den Ölberg und Rhegion fehlen die Koordinaten.
 
 ## Ändern
@@ -57,7 +58,8 @@ npx --yes wrangler@4 deploy
 ```
 
 - **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht (wie das Gerät, mit Sonne/Mond umschaltbar), Links direkt auf die Bibelstelle.
-- **Klar CLS:** Magenta, hell als grosse Fläche, dunkel als Treppe auf neutralem Grau ohne Farbstich; eigener Schriftzug, Überschriften in Figtree, die Treppe der Alter von 0 bis 15.
+- **Klar CLS:** Magenta, dazu Minze als Gegenfarbe und Tannengrün statt Schwarz. Hell stehen die drei Farben als grosse Flächen, dunkel liegt alles auf neutralem Grau, und Magenta und Minze setzen Akzente. Dazu der eigene Schriftzug, Überschriften in Figtree und die Treppe der Alter von 0 bis 15.
+- **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen, gefüllt nach dem Anteil der Verse, umschaltbar nach Alter und nach den eigenen Häkchen. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
 - **Vor dem Aufschalten nötig:** Kontakt und Impressum, die Sperre für Suchmaschinen (`noindex`) entfernen.
 
