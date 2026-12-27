@@ -167,6 +167,8 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 30. **Der Vers sagt, wer spricht.** Unter jedem Vers zum Mitnehmen steht, wer ihn zu wem sagt. Er beginnt nicht mit «Denn» oder «Und», und «er» und «du» sind ohne die Geschichte klar.
 31. **«Mehr dazu» glättet nichts.** Gott ist genannt, wo er handelt. Israel bleibt Israel. Was eine Person behauptet, bleibt ihre Behauptung. Schweres steht im Satz selbst.
 32. **Für alle machbar.** Niemand braucht Garten, Geschwister, zwei Eltern oder Geld. Ab 10 Jahren gibt es immer auch einen Weg für jemanden, der allein liest. Herd und Ofen bis 12 Jahre nur mit Erwachsenen.
+33. **Das Rätsel bleibt ein Rätsel.** Titel und Zeichen stehen über der Frage. Ab 6 Jahren verraten sie die Antwort nicht. Bis 5 Jahre dürfen die Zeichen sie zeigen: Wer noch nicht liest, findet sie im Bild.
+34. **Ein Vers, ein Wortlaut.** Derselbe Vers zum Mitnehmen heisst ab 6 Jahren überall gleich, auch in den Lesepfaden. Ein Teil davon ist erlaubt. Für Kleinere darf er einfacher sein.
 
 ## Ergebnis der ersten Prüfung
 

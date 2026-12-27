@@ -113,6 +113,13 @@ def mitnehmen(wo, m, bis):
     if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'][-1] not in '.!?': f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
     if re.match(r'(Denn|Und|Aber|Darum|Doch|Da) ', m['text']): f(wo, f"Vers zum Mitnehmen beginnt mit einem Bindewort: {m['text'][:40]}")
     if not 2 <= len(m.get('wer', '').split()) <= 9: f(wo, 'Vers zum Mitnehmen: es fehlt, wer das zu wem sagt')
+wortlaut = {}
+def einheitlich(wo, m):
+    '''Derselbe Vers heisst überall gleich, ein Teil davon ist erlaubt: docs/PRUEFUNG.md, Regel 34'''
+    n = lambda t: re.sub(r'[^\w ]', '', t.lower()); t = n(m['text'])
+    for wo2, t2 in wortlaut.setdefault(m['stelle']['usfm'], []):
+        if t not in t2 and t2 not in t: f(wo, f"Vers zum Mitnehmen, {m['stelle']['text']}: anderer Wortlaut als in {wo2}")
+    wortlaut[m['stelle']['usfm']].append((wo, t))
 def zeichen(wo, z, n):
     if len(set(z)) != n or set(z) - ZEICHEN: f(wo, f'Zeichen {z}')
 for r in D['leseplan']['reihen']:
@@ -120,6 +127,7 @@ for r in D['leseplan']['reihen']:
     for a in r['abschnitte']:
         if set(FORM) - set(a): f(a['id'], f'es fehlt {sorted(set(FORM) - set(a))}'); continue
         zeichen(a['id'], a['zeichen'], 3); raetsel(a['id'], a, a['stellen']); mitnehmen(a['id'], a['merkvers'], 9 if al < 6 else 16 if al < 10 else 24)
+        if al > 5: einheitlich(a['id'], a['merkvers'])
         if not 1 <= len(a['mehr']) <= 4: f(a['id'], f"Mehr dazu: {len(a['mehr'])} Stellen")
         eigen = set().union(*map(verse, a['stellen']))
         for m in a['mehr']:
@@ -127,7 +135,7 @@ for r in D['leseplan']['reihen']:
             if len(m['satz'].split()) > 20 or REGEL.search(m['satz']): f(a['id'], f"Mehr dazu, Satz: {m['satz'][:50]}")
         if SCHULE.search(a['anregung']): f(a['id'], f"Anregung riecht nach Schule: «{SCHULE.search(a['anregung']).group()}»")
 for k in D['kurzpfade']['pfade']:
-    zeichen(k['id'], k['zeichen'], 3); mitnehmen(k['id'], k['merkvers'], 24)
+    zeichen(k['id'], k['zeichen'], 3); mitnehmen(k['id'], k['merkvers'], 24); einheitlich(k['id'], k['merkvers'])
     if not 5 <= len(k['stationen']) <= 7 or len(k['einleitung'].split()) > 42: f(k['id'], 'fünf bis sieben Stationen, Einleitung höchstens 42 Wörter')
     if not k['streit']['frage'].endswith('?') or SCHULE.search(k['anregung']): f(k['id'], 'Streitfrage oder Anregung')
     for s in k['stationen']:
