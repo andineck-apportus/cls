@@ -5,7 +5,9 @@ W = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(W / '
 import ansicht
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT = set(list(BUCH)[39:]); fehler = []; ids = set(); zahl = 0
 def f(wo, was): fehler.append(f'{wo}: {was}')
-FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
+KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
+REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
+FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
           'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
@@ -67,10 +69,18 @@ for p in LP['pfade']:
     for x in p['lesarten'] + [t for s in p['stationen'] for t in s['teile']]: belegt |= set(x.get('quellen', []))
     if 'vergleich' in p and any(len(z) != len(p['vergleich']['kopf']) for z in p['vergleich']['zeilen']): f(p['id'], 'Tabelle mit ungleichen Zeilen')
 if belegt != quellen: f('lesepfade', f'Quellen fehlen oder sind unbenutzt: {belegt ^ quellen}')
+saetze = {}
 for r in D['leseplan']['reihen']:
     for a in r['abschnitte']:
+        if a.get('herkunft', 'ergaenzung') != 'ergaenzung': f(a['id'], f"Herkunft {a['herkunft']}")
+        for k, (von, bis) in KONTEXT.items():
+            t = a.get(k, ''); n = len(t.split())
+            if not von <= n <= bis: f(a['id'], f'{k}: {n} Wörter')
+            if REGEL.search(t): f(a['id'], f'{k}: Appell oder Regel («{REGEL.search(t).group()}»)')
+            for s in re.split(r'(?<=[.?]) ', t):
+                if len(s.split()) > 3 and saetze.setdefault(s, a['id']) != a['id']: f(a['id'], f'{k}: gleicher Satz wie in {saetze[s]}: {s[:60]}')
         if not a['stellen']: f(a['id'], 'ohne Stelle')
-        if APPELL.search(a['titel']) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
+        if APPELL.search(re.sub('«[^»]*»', '', a['titel'])) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
 for e in D['at-im-nt']['eintraege']:
     if e['art'] not in ('Zitat', 'Anspielung', 'im Neuen Testament genannt'): f(e['id'], f"Art {e['art']}")
     if not e['nt'] or not e['at']: f(e['id'], 'braucht Stellen aus beiden Testamenten')

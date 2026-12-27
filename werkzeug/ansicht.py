@@ -20,7 +20,8 @@ def leseplan():
     d = lade('leseplan'); o = kopf(d); a = None
     for r in d['reihen']:
         if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
-        o += [f"### {r['titel']}", ''] + tabelle(['Abschnitt', 'Stellen'], [(x['titel'], st(x['stellen'])) for x in r['abschnitte']])
+        o += [f"### {r['titel']}", '']
+        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], '', f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Anregung:** {x['anregung']}", '']
     return o
 def atnt():
     d = lade('at-im-nt'); o = kopf(d); g = {}
