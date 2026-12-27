@@ -1,0 +1,130 @@
+"""Baut aus inhalte/*.json und website/ die fertige Website nach dist/. Aufruf: python3 werkzeug/website.py"""
+import json, pathlib, re, shutil, unicodedata, urllib.parse
+from html import escape as h
+W = pathlib.Path(__file__).resolve().parent.parent; Q = W / 'website'; Z = W / 'dist'
+lade = lambda n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8'))
+BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); CODE = list(BUCH)
+NAME = dict(zip(CODE, '1. Mose|2. Mose|3. Mose|4. Mose|5. Mose|Josua|Richter|Rut|1. Samuel|2. Samuel|1. Könige|2. Könige|1. Chronik|2. Chronik|Esra|Nehemia|Ester|Hiob|Psalm|Sprüche|Prediger|Hoheslied|Jesaja|Jeremia|Klagelieder|Hesekiel|Daniel|Hosea|Joel|Amos|Obadja|Jona|Micha|Nahum|Habakuk|Zefanja|Haggai|Sacharja|Maleachi|Matthäus|Markus|Lukas|Johannes|Apostelgeschichte|Römer|1. Korinther|2. Korinther|Galater|Epheser|Philipper|Kolosser|1. Thessalonicher|2. Thessalonicher|1. Timotheus|2. Timotheus|Titus|Philemon|Hebräer|Jakobus|1. Petrus|2. Petrus|1. Johannes|2. Johannes|3. Johannes|Judas|Offenbarung'.split('|')))
+# Bücher, die in Level Bible schon übersetzt sind; alle anderen öffnen sich in der Lutherbibel auf bibleserver.com
+LEVEL = {'MAT', 'MRK', 'LUK', 'JHN', 'PHP', 'RUT', 'JON', 'TIT', '1JN', '2JN', '3JN', 'OBA'}
+GRUPPEN = [('mose', '1. bis 5. Mose', 0, 5, ['Das Licht vor der Sonne', 'Dreimal Lachen', 'Das Körbchen und die Arche', 'Mose will Gott sehen']),
+           ('geschichte', 'Josua bis Ester', 5, 17, ['Gideon fragt zurück', 'Rut geht mit', 'Eine Wolke, klein wie eine Hand', 'Der König kann nicht schlafen']),
+           ('weisheit', 'Hiob, Psalmen und Weisheit', 17, 22, ['Hiob klagt', 'Wer nachts wach ist', 'Wohin fliehen?', 'Alles ist Hauch']),
+           ('propheten', 'Die Propheten', 22, 39, ['Von wem redet der Prophet?', 'Der Töpfer und der Krug', 'Jona flieht', 'Habakuk fragt Gott']),
+           ('evangelien', 'Die Evangelien', 39, 43, ['Krippe und Herberge', 'Sturm auf dem See', 'Wer ist mein Nächster?', 'Eine Münze fehlt']),
+           ('briefe', 'Apostelgeschichte, Briefe, Offenbarung', 43, 66, ['Eutychus im Fenster', 'Der unbekannte Gott', 'Fuss, Ohr, Auge und Kopf', 'Abba'])]
+START = ['E-J02-T2-L01', 'E-J01-T1-L06', 'E-J13-T4-L05', 'E-J00-T2-L09', 'E-J02-T2-L08', 'E-J02-T2-L05', 'E-J06-T2-L11', 'E-J01-T2-L20', 'E-J15-T2-L01', 'E-J12-T1-L08']
+TEIL = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobachten', 'damals': 'Damals', 'weiterdenken': 'Weiterdenken', 'hinweis': 'Gut zu wissen'}
+ZEICHEN = re.sub(r' (role|aria-label|fill)="[^"]*"', '', (Q / 'schriftzug.svg').read_text(encoding='utf-8').strip()).replace('<svg', '<svg aria-hidden="true"')
+def slug(t):
+    t = t.lower().replace('ä', 'ae').replace('ö', 'oe').replace('ü', 'ue')
+    return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode()).strip('-')
+buch = lambda s: s['usfm'][:3]
+voll = lambda s: NAME[buch(s)] + ' ' + s['text'].split(' ', 1)[1]
+def link(s):
+    if buch(s) in LEVEL:
+        b, c, v = s['usfm'].split('-')[0].split('.'); return f"https://levelbible.pages.dev/#/{b}/{c}{',' + v if int(v) > 1 else ''}", 'in Level Bible'
+    t = s['text'].split(' ', 1)[1]; t = t if ',' in t else '1,' + t
+    return 'https://www.bibleserver.com/LUT/' + urllib.parse.quote(NAME[buch(s)].replace('. ', '.') + t.replace('–', '-')), 'Lutherbibel, bibleserver.com'
+def verse(s):
+    a, _, b = s['usfm'].partition('-'); (k, c, v), (_, d, w) = a.split('.'), (b or a).split('.'); c, v, d, w = int(c), int(v), int(d), int(w); o = set()
+    while (c, v) <= (d, w):
+        o.add((k, c, v)); v += 1
+        if v > BUCH[k]['verse'][c - 1]: c, v = c + 1, 1
+    return o
+def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
+    """kopf = Inhalt im Magenta-Feld unter der Navigation"""
+    r = '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('entdecken', 'Entdecken'), ('leseplan', 'Leseplan'), ('ueber', 'Über')))
+    t = f'''<!doctype html>
+<html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(titel)}</title>
+<meta name="description" content="{h(beschreibung or 'Impulse und Lesepläne zur Bibel von der Christlichen Lebensschulung CLS.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067">
+<link rel="icon" href="{r}zeichen.svg" type="image/svg+xml"><link rel="stylesheet" href="{r}stil.css"></head><body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<div class="feld"><header class="kopf"><div class="innen"><a class="marke" href="{r or './'}" aria-label="CLS, zur Startseite">{ZEICHEN}<span>Christliche<br>Lebensschulung</span></a><nav aria-label="Hauptmenü">{nav}</nav></div></header>
+{kopf}</div>
+<main id="inhalt">{inhalt}</main>
+<footer class="fuss tief"><div class="innen"><div>{ZEICHEN}<p>Christliche Lebensschulung</p></div><div><p>Entwurf vom Dezember 2026. Die Inhalte sind am Bibeltext geprüft, aber noch nicht von einer Fachperson durchgesehen.</p><a href="{r}ueber/">Wie wir auswählen</a><a href="https://levelbible.pages.dev/">Level Bible</a></div></div></footer>
+<script src="{r}skript.js"></script></body></html>
+'''
+    p = Z / pfad / 'index.html' if pfad else Z / 'index.html'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t, encoding='utf-8')
+def titel(ueber, h1, vor='', mehr='', klasse=''): return f'<div class="titel {klasse}"><div class="innen">{ueber}<h1>{h1}</h1>{f"<p class=vor>{vor}</p>" if vor else ""}{mehr}</div></div>'
+band = lambda x, k='': f'<section class="band {k}"><div class="innen">{x}</div></section>'
+
+def bauen():
+    if Z.exists(): shutil.rmtree(Z)
+    Z.mkdir(); shutil.copytree(Q / 'schriften', Z / 'schriften')
+    for n in ('stil.css', 'skript.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
+    E = lade('entdecken')['eintraege']; R = lade('leseplan')['reihen']; ALTER = sorted({r['alter'] for r in R})
+    for e in E: e['slug'] = slug(e['titel']); e['v'] = set().union(*map(verse, e['stellen'])); e['haupt'] = verse(e['stellen'][0]); e['plan'] = []
+    assert len({e['slug'] for e in E}) == len(E), 'Titel doppelt'
+    NACH = {e['titel']: e for e in E}; ID = {e['id']: e for e in E}
+    # Ein Impuls gehört zu einem Abschnitt im Leseplan, wenn seine erste Stelle mindestens zur Hälfte darin liegt
+    for r in R:
+        for a in r['abschnitte']:
+            v = set().union(*map(verse, a['stellen'])); a['impulse'] = [e for e in E if len(e['haupt'] & v) * 2 >= len(e['haupt'])]
+            for e in a['impulse']: e['plan'].append(r) if r not in e['plan'] else None
+    gruppe = lambda g: [e for e in E if g[2] <= CODE.index(buch(e['stellen'][0])) < g[3]]
+    def stufen(p, jetzt=None): return '<div class="stufen">' + ''.join(f'<a href="{p}{i}/" aria-label="Leseplan für Alter {i}" style="--i:{i};--h:{(i / 15) ** 1.6:.3f}"{" aria-current=page" if i == jetzt else ""}>{i}</a>' for i in ALTER) + '</div>'
+
+    # Startseite
+    fr = []
+    for i in START:
+        e = ID[i]; t = next(t for t in e['teile'] if t['art'] == 'entdecken')
+        s = next((s for s in e['stellen'] if s['text'] == t.get('zu')), e['stellen'][0]); fr.append({'f': t['frage'], 'a': t['antwort'].rstrip('.'), 's': 'Eine Frage zu ' + voll(s), 't': e['titel'], 'u': f"entdecken/{e['slug']}/"})
+    q = fr[0]
+    kopf = f'''<div class="buehne"><div class="innen"><div class="frage"><h1 id="aus">{h(q['s'])}</h1><p class="gross" id="frage">{h(q['f'])}</p>
+<div class="knoepfe"><button class="kn nurjs" id="zeig" aria-expanded="false" aria-controls="antwort" hidden>Antwort zeigen</button><button class="kn leise nurjs" id="naechste" hidden>Andere Frage</button></div>
+<div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">Zum Impuls: {h(q['t'])}</a></div></div></div>
+<div class="treppe"><div class="txt"><h2>Leseplan nach Alter</h2><p>Von 0 bis 15 Jahren. Tippe auf eine Zahl.</p></div>{stufen('leseplan/')}</div></div></div>'''
+    zeilen = ''.join(f'<div class="zeile"><div><h3><a href="entdecken/?teil={g[0]}">{g[1]}</a></h3><p>{len(gruppe(g))} Impulse</p></div><ul>' + ''.join(f'<li><a href="entdecken/{NACH[t]["slug"]}/">{h(t)}</a></li>' for t in g[4]) + '</ul></div>' for g in GRUPPEN)
+    n = {k: lade(k) for k in ('at-im-nt', 'feste', 'aemter', 'karten')}
+    inhalt = band(f'<h2>{len(E)} Impulse zum Entdecken</h2><p class="vor">Jeder Impuls gehört zu einem Bibelabschnitt: ein Einstieg, etwas zum Beobachten und Fragen, die offen bleiben dürfen.</p>{zeilen}') + \
+        band('''<h2>Was dasteht, und was offen bleibt</h2><p class="vor">Diese Regeln gelten für alles auf dieser Website.</p><div class="drei"><div><h3>Beim Text bleiben</h3><p>Die Antworten stehen im Bibeltext. Was der Text nicht sagt, sagen wir auch nicht.</p></div><div><h3>Offen fragen</h3><p>«Weiterdenken» hat keine Lösung. Du darfst anders denken als die Person neben dir.</p></div><div><h3>Schwieriges zeigen</h3><p>Gericht, Gewalt und Wunder kommen vor. Lesen Kirchen einen Text verschieden, steht das ohne Wertung da.</p></div></div>''', 'tief') + \
+        band(f'''<h2>Was noch kommt</h2><p class="vor">Diese Sammlungen sind zusammengestellt und folgen später.</p><ul class="kommt"><li><b>Altes Testament im Neuen</b>{len(n['at-im-nt']['eintraege'])} Bezüge, jeder kurz erklärt</li><li><b>Feste</b>{len(n['feste']['eintraege'])} Feste und besondere Zeiten</li><li><b>Ämter und Herrscher</b>Wer war Priester, Prophetin, König?</li><li><b>Karten</b>{len(n['karten']['wege'])} Wege, von Kadesch bis zu Philippus</li></ul>''', 'zart') + \
+        f'<script type="application/json" id="fragen">{json.dumps(fr, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>'
+    seite('', 'CLS · Impulse und Lesepläne zur Bibel', inhalt, kopf=kopf)
+
+    # Entdecken: Übersicht
+    text = lambda e: ' '.join([e['titel'], *(s['text'] + ' ' + voll(s) for s in e['stellen']), *(t.get('text') or t['frage'] for t in e['teile'])])
+    liste = ''.join(f'<section class="gruppe" id="{g[0]}"><h2>{g[1]}</h2><ul class="impulse">' + ''.join(f'<li data-t="{h(text(e))}"><a href="{e["slug"]}/"><b>{h(e["titel"])}</b><span>{h(voll(e["stellen"][0]))}</span></a></li>' for e in gruppe(g)) + '</ul></section>' for g in GRUPPEN)
+    wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{g[0]}" aria-pressed="false">{g[1]}</button>' for g in GRUPPEN)
+    seite('entdecken/', 'Entdecken · CLS', band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Ort oder Bibelbuch" aria-label="Impulse durchsuchen"><div class="wahl" role="group" aria-label="Teil der Bibel">{wahl}</div></div><p class="stand" id="stand" aria-live="polite">{len(E)} Impulse</p>{liste}'), 'entdecken',
+          kopf=titel('', 'Entdecken', f'{len(E)} Impulse in der Reihenfolge der Bibel. Lies zuerst den Abschnitt, dann den Impuls.'))
+    # Entdecken: jeder Impuls
+    for i, e in enumerate(E):
+        def teil(t):
+            zu = f' <span>{h(t["zu"])}</span>' if 'zu' in t else ''; k = f'<h2>{TEIL[t["art"]]}{zu}</h2>'
+            if t['art'] == 'entdecken': return f'<section class="teil entdecken">{k}<details><summary>{h(t["frage"])}<span class="zeig"></span></summary><p class="loesung">{h(t["antwort"])}</p></details></section>'
+            return f'<section class="teil {t["art"]}">{k}<p>{h(t["text"])}</p></section>'
+        teile = sorted(e['teile'], key=lambda t: {'hinweis': 0, 'einstieg': 1, 'weiterdenken': 3}.get(t['art'], 2))
+        lies = '<aside class="seit"><div class="lies"><h2>Zuerst lesen</h2><ul>' + ''.join('<li><a href="{}">{}<small>{}</small></a></li>'.format(h(link(s)[0]), h(voll(s)), link(s)[1]) for s in e['stellen']) + '</ul></div>'
+        if e['plan']: lies += '<div class="lies plan"><h2>Im Leseplan</h2><ul>' + ''.join(f'<li><a href="../../leseplan/{r["alter"]}/#{r["id"]}">{h(r["titel"])}<small>Alter {r["alter"]}</small></a></li>' for r in e['plan'][:4]) + '</ul></div>'
+        vor, nach = E[i - 1] if i else None, E[i + 1] if i + 1 < len(E) else None
+        weiter = '<nav class="weiter" aria-label="Weitere Impulse">' + (f'<a href="../{vor["slug"]}/"><small>Vorheriger Impuls</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Nächster Impuls</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
+        seite(f'entdecken/{e["slug"]}/', f'{e["titel"]} · CLS', band(f'<div class="impuls"><div class="teile">{"".join(map(teil, teile))}</div>{lies}</aside></div>{weiter}'), 'entdecken', f'Impuls zu {voll(e["stellen"][0])}',
+              titel('<a class="ort" href="../">Entdecken</a>', h(e['titel']), h(voll(e['stellen'][0]))))
+
+    # Leseplan
+    zahl = sum(len(r['abschnitte']) for r in R)
+    ueb = ''.join(f'<div class="zeile"><div><h3><a href="{a}/">{"Alter " + str(a)}</a></h3><p>{sum(len(r["abschnitte"]) for r in R if r["alter"] == a)} Abschnitte</p></div><ul>' + ''.join(f'<li><a href="{a}/#{r["id"]}">{h(r["titel"])}</a></li>' for r in R if r['alter'] == a) + '</ul></div>' for a in ALTER)
+    seite('leseplan/', 'Leseplan · CLS', band(ueb), 'leseplan', kopf=titel('', 'Leseplan', f'{zahl} Bibelabschnitte in {len(R)} Reihen. Das Alter ist ein Vorschlag aus dem CLS-Lehrplan.', f'<div class="alter">{stufen("")}</div>', 'mit'))
+    for a in ALTER:
+        t = ''
+        for r in [r for r in R if r['alter'] == a]:
+            li = ''
+            for x in r['abschnitte']:
+                st = ''.join(f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in x['stellen']) + ''.join(f'<a class="im" href="../../entdecken/{e["slug"]}/">Impuls: {h(e["titel"])}</a>' for e in x['impulse'][:3])
+                li += f'<li><label><input type="checkbox" value="{x["id"]}" aria-label="{h(x["titel"])} gelesen"></label><div><b>{h(x["titel"])}</b><div class="st">{st}</div></div></li>'
+            t += f'<section class="reihe" id="{r["id"]}"><div class="rk"><h2>{h(r["titel"])}</h2><p class="zahl">{len(r["abschnitte"])} Abschnitte</p></div><ul>{li}</ul></section>'
+        seite(f'leseplan/{a}/', f'Leseplan, Alter {a} · CLS', band(f'<p class="vor">Hake ab, was ihr gelesen habt. Die Häkchen bleiben auf diesem Gerät. Die Impulse sind nicht nach Alter geordnet: Lies sie für jüngere Kinder zuerst selbst.</p>{t}'), 'leseplan', f'Bibelabschnitte für Alter {a}',
+              titel('<a class="ort" href="../">Leseplan</a>', f'Alter {a}', '', f'<div class="alter">{stufen("../", a)}</div>', 'mit'))
+
+    # Über
+    seite('ueber/', 'Über diese Website · CLS', band('''<div class="text"><h2>Was hier steht</h2><p>In der Christlichen Lebensschulung CLS ist über viele Jahre Unterrichtsmaterial zur Bibel entstanden. Für diese Website haben wir Themen, Bibelstellen und Reihenfolgen daraus geprüft und die Texte neu geschrieben.</p>
+<h2>Was hineinkommt</h2><ul><li>Was im Bibeltext steht, mit Stellenangabe</li><li>Offene Fragen, die auf keine bestimmte Antwort hinlenken</li><li>Auch Schwieriges: Gericht, Gewalt und Wunder werden weder weggelassen noch ausgemalt</li><li>Verschiedene Lesarten der Kirchen, ohne Wertung</li></ul>
+<h2>Was draussen bleibt</h2><ul><li>Regeln für heute, die aus einer Erzählung gemacht werden</li><li>Versprechen, die der Text so nicht gibt</li><li>Druck, sich zu entscheiden</li><li>Einzelne Verse, gesammelt als Beweis für eine Lehre</li></ul>
+<h2>Was geprüft ist</h2><p>Alle Stellenangaben existieren, und die Antworten sind einzeln mit den Versen verglichen. Eine theologische oder pädagogische Fachperson hat die Inhalte noch nicht durchgesehen.</p>
+<h2>Wo du den Bibeltext liest</h2><p>Die Stellen öffnen sich in <a href="https://levelbible.pages.dev/">Level Bible</a>, wenn das Buch dort schon übersetzt ist. Alle anderen öffnen sich in der Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>. Gezählt wird wie in der Lutherbibel.</p>
+<h2>Kontakt und Impressum</h2><p>Folgen, bevor die Website online geht.</p></div>'''), 'ueber', kopf=titel('', 'Über diese Website'))
+    print(f'{len(list(Z.rglob("*.html")))} Seiten in dist/, {sum(bool(e["plan"]) for e in E)} Impulse mit dem Leseplan verknüpft')
+if __name__ == '__main__': bauen()

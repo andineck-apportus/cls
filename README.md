@@ -4,7 +4,7 @@ Dieses Repository enthält die Inhalte für die neue Website des Vereins CLS. Si
 
 Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl, [QUELLEN.md](QUELLEN.md) die Herkunft.
 
-**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Die Website selbst (Gestaltung, Technik) gibt es noch nicht.
+**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken und Leseplan. Online ist er noch nicht.
 
 ## Inhalte
 
@@ -25,7 +25,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 ## Ändern
 
-Die Dateien in `inhalte/` sind die Quelle. Die Ansichten werden daraus erzeugt. Beide Werkzeuge brauchen nur Python 3.
+Die Dateien in `inhalte/` sind die Quelle. Die Ansichten werden daraus erzeugt. Alle Werkzeuge brauchen nur Python 3.
 
 ```bash
 python3 werkzeug/ansicht.py
@@ -35,4 +35,25 @@ python3 werkzeug/ansicht.py
 python3 werkzeug/pruefen.py
 ```
 
-Die Prüfung kontrolliert Stellenangaben, Kennungen, Felder, Schreibweise der Namen und Titel. Ob ein Satz dem Bibeltext entspricht, muss ein Mensch lesen.
+## Website
+
+Die Gestaltung liegt in `website/`, das Bauwerkzeug ist `werkzeug/website.py`. Es schreibt fertige Seiten nach `dist/` (nicht im Git).
+
+```bash
+python3 werkzeug/website.py
+```
+
+```bash
+python3 -m http.server 8791 --bind 127.0.0.1 --directory dist
+```
+
+Danach ist der Entwurf unter `http://localhost:8791` zu sehen.
+
+- **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht, Links direkt auf die Bibelstelle.
+- **Klar CLS:** Magenta als Fläche, eigener Schriftzug, Überschriften in Figtree, die Treppe der Alter von 0 bis 15.
+- **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
+- **Vor dem Aufschalten nötig:** Kontakt und Impressum, die Sperre für Suchmaschinen (`noindex`) entfernen.
+
+## Was die Prüfung leistet
+
+`werkzeug/pruefen.py` kontrolliert Stellenangaben, Kennungen, Felder, Schreibweise der Namen und Titel. Ob ein Satz dem Bibeltext entspricht, muss ein Mensch lesen.
