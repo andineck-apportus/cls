@@ -14,7 +14,7 @@ GRUPPEN = [('mose', '1. bis 5. Mose', 0, 5),
            ('propheten', 'Die Propheten', 22, 39),
            ('evangelien', 'Die Evangelien', 39, 43),
            ('briefe', 'Apostelgeschichte, Briefe, Offenbarung', 43, 66)]
-START = ['E-J02-T2-L01', 'E-J01-T1-L06', 'E-J13-T4-L05', 'E-J00-T2-L09', 'E-J02-T2-L08', 'E-J02-T2-L05', 'E-J06-T2-L11', 'E-J01-T2-L20', 'E-J15-T2-L01', 'E-J12-T1-L08']
+START = 'F-001'   # Frage, die ohne Skript auf der Startseite steht; sonst zieht website/skript.js zufällig aus allen (fragen.json)
 # Startseite: je Teil der Bibel eine Frage aus einem Impuls (Titel, Frage)
 FELDER = [('Müde Arme', 'Worauf sitzt Mose, als ihm die Arme schwer werden?'), ('Ein Haus für Gott', 'Was hört man laut 1Kön 6,7 auf der Baustelle nicht?'), ('Alles hat seine Zeit', 'Wie viele Gegensatzpaare zählt Pred 3,2–8?'),
           ('Jeremia in der Zisterne', 'Womit schützt Ebed-Melech Jeremias Arme vor den Seilen?'), ('Bartimäus', 'Was wirft Bartimäus weg, als Jesus ihn ruft?'), ('Zeltmacher in Korinth', 'Wer musste Rom verlassen und wohnt jetzt in Korinth?')]
@@ -85,14 +85,11 @@ def bauen():
     def stufen(p, jetzt=None): return '<div class="stufen">' + ''.join(f'<a href="{p}{i}/" aria-label="Leseplan für Alter {i}" style="--i:{i};--h:{(i / 15) ** 1.6:.3f}"{" aria-current=page" if i == jetzt else ""}>{i}</a>' for i in ALTER) + '</div>'
 
     # Startseite
-    fr = []
-    for i in START:
-        e = ID[i]; t = next(t for t in e['teile'] if t['art'] == 'entdecken')
-        s = next((s for s in e['stellen'] if s['text'] == t.get('zu')), e['stellen'][0]); fr.append({'f': t['frage'], 'a': t['antwort'].rstrip('.'), 's': 'Eine Frage zu ' + voll(s), 't': e['titel'], 'u': f"entdecken/{e['slug']}/"})
-    q = fr[0]
-    kopf = f'''<div class="buehne"><div class="innen"><div class="frage"><h1 id="aus">{h(q['s'])}</h1><p class="gross" id="frage">{h(q['f'])}</p>
+    fr = [{'i': x['id'], 'f': x['frage'], 'a': x['antwort'], 's': '; '.join(s['text'] for s in x['stellen']), 't': ID[x['impuls']]['titel'], 'u': f"entdecken/{ID[x['impuls']]['slug']}/"} for x in lade('fragen')['eintraege']]
+    q = next(x for x in fr if x['i'] == START); (Z / 'fragen.json').write_text(json.dumps(fr, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    kopf = f'''<div class="buehne"><div class="innen"><div class="frage" id="fragen"><h1>Rate mal</h1><p class="gross" id="frage">{h(q['f'])}</p>
 <div class="knoepfe"><button class="kn nurjs" id="zeig" aria-expanded="false" aria-controls="antwort" hidden>Antwort zeigen</button><button class="kn leise nurjs" id="naechste" hidden>Andere Frage</button></div>
-<div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">Zum Impuls: {h(q['t'])}</a></div></div></div>
+<div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">{h(q['s'])} · {h(q['t'])}</a></div></div></div>
 <div class="treppe"><div class="txt"><h2>Leseplan nach Alter</h2><p>Von 0 bis 15 Jahren. Tippe auf eine Zahl.</p></div>{stufen('leseplan/')}</div></div></div>'''
     felder = ''
     for (g, (t, frage), f) in zip(GRUPPEN, FELDER, (1, 2, 3, 4, 1, 2)):
@@ -104,8 +101,7 @@ def bauen():
         band(f'<h2>{len(E)} Impulse zum Entdecken</h2><p class="vor" style="margin-bottom:0">Jeder Impuls gehört zu einem Bibelabschnitt: ein Einstieg, etwas zum Beobachten und Fragen, die offen bleiben dürfen.</p>') + f'<ul class="felder">{felder}</ul>' + \
         band(f'<h2>{LP.zahl(len(PF["pfade"]))} Lesepfade</h2><p class="vor">Ein Lesepfad folgt einem Thema durch die Bibel. Er hat vier bis sieben Stationen und passt in eine Woche.</p>{LP.liste(PF, "lesepfade/")}') + \
         band('''<h2>Was dasteht, und was offen bleibt</h2><p class="vor">Diese Regeln gelten für alles auf dieser Website.</p><div class="drei"><div><h3>Beim Text bleiben</h3><p>Die Antworten stehen im Bibeltext. Was der Text nicht sagt, sagen wir auch nicht.</p></div><div><h3>Offen fragen</h3><p>«Weiterdenken» hat keine Lösung. Du darfst anders denken als die Person neben dir.</p></div><div><h3>Schwieriges zeigen</h3><p>Gericht, Gewalt und Wunder kommen vor. Lesen Kirchen einen Text verschieden, steht das ohne Wertung da.</p></div></div>''', 'zart') + \
-        band(f'''<h2>Was noch kommt</h2><p class="vor">Diese Sammlungen sind zusammengestellt und folgen später.</p><ul class="kommt"><li><b>Altes Testament im Neuen</b>{len(n['at-im-nt']['eintraege'])} Bezüge, jeder kurz erklärt</li><li><b>Feste</b>{len(n['feste']['eintraege'])} Feste und besondere Zeiten</li><li><b>Ämter und Herrscher</b>Wer war Priester, Prophetin, König?</li><li><b>Karten</b>{len(n['karten']['wege'])} Wege, von Kadesch bis zu Philippus</li></ul>''') + \
-        f'<script type="application/json" id="fragen">{json.dumps(fr, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>'
+        band(f'''<h2>Was noch kommt</h2><p class="vor">Diese Sammlungen sind zusammengestellt und folgen später.</p><ul class="kommt"><li><b>Altes Testament im Neuen</b>{len(n['at-im-nt']['eintraege'])} Bezüge, jeder kurz erklärt</li><li><b>Feste</b>{len(n['feste']['eintraege'])} Feste und besondere Zeiten</li><li><b>Ämter und Herrscher</b>Wer war Priester, Prophetin, König?</li><li><b>Karten</b>{len(n['karten']['wege'])} Wege, von Kadesch bis zu Philippus</li></ul>''')
     seite('', 'CLS · Impulse und Lesepläne zur Bibel', inhalt, kopf=kopf)
 
     # Entdecken: Übersicht

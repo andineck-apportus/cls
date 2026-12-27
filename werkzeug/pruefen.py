@@ -8,7 +8,7 @@ def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
 ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
-FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
+FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
           'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
@@ -56,6 +56,13 @@ for e in D['entdecken']['eintraege']:
         if (t['art'] == 'entdecken') != ('frage' in t and 'antwort' in t): f(e['id'], 'Entdecken braucht Frage und Antwort')
         if t['art'] == 'weiterdenken' and '?' not in t['text']: f(e['id'], 'Weiterdenken ohne Frage')
     if APPELL.search(e['titel']) and '?' not in e['titel'] and 'dir möglich' not in e['titel']: f(e['id'], f"Titel mit Anrede: {e['titel']}")
+impulse = {e['id'] for e in D['entdecken']['eintraege']}; gleich = set()
+for q in D['fragen']['eintraege']:
+    if q['impuls'] not in impulse: f(q['id'], f"Impuls {q['impuls']} gibt es nicht")
+    if not q['frage'].rstrip('.»').endswith('?') and '?' not in q['frage'] and 'Dinge' not in q['frage']: f(q['id'], 'ohne Fragezeichen')
+    if not q['stellen'] or len(q['frage'].split()) > 26 or len(q['antwort'].split()) > 18: f(q['id'], 'ohne Stelle oder zu lang')
+    if q['frage'] in gleich: f(q['id'], 'Frage doppelt')
+    gleich.add(q['frage'])
 LP = D['lesepfade']; belegt = set(); quellen = {q['id'] for q in LP['quellen']}
 for q in LP['quellen']:
     if not q['link'].startswith('https://'): f(q['id'], 'Link ohne https')

@@ -8,14 +8,19 @@ if(A){
   A.onclick=()=>window.clsAnsicht(document.documentElement.dataset.ansicht==='dunkel'?'hell':'dunkel');
   document.addEventListener('cls-ansicht',nenne);nenne();
 }
-// Startseite: Antwort und nächste Frage
+// Startseite: zufällige Frage aus dem ganzen Fundus. Das Gerät merkt sich, welche schon dran waren; sind alle durch, beginnt es neu gemischt.
 const F=$('#fragen');
 if(F){
-  const L=JSON.parse(F.textContent),zeig=$('#zeig'),a=$('#antwort');let n=0;
-  const setze=()=>{const q=L[n];$('#frage').textContent=q.f;$('#aus').textContent=q.s;$('#loesung').textContent=q.a;$('#mehr').href=q.u;$('#mehr').textContent='Zum Impuls: '+q.t;zu(true);};
+  const zeig=$('#zeig'),a=$('#antwort'),lies=()=>{try{return JSON.parse(localStorage.getItem('cls-fragen')||'[]');}catch{return [];}};
+  let war=lies();if(!Array.isArray(war))war=[];
   const zu=x=>{a.hidden=x;zeig.setAttribute('aria-expanded',!x);zeig.textContent=x?'Antwort zeigen':'Antwort verbergen';};
-  $$('.nurjs').forEach(e=>e.hidden=false);zu(true);
-  zeig.onclick=()=>zu(!a.hidden);$('#naechste').onclick=()=>{n=(n+1)%L.length;setze();};
+  const zieh=L=>{
+    let neu=L.filter(q=>!war.includes(q.i));if(!neu.length){war=war.slice(-Math.min(20,L.length>>1));neu=L.filter(q=>!war.includes(q.i));}
+    const q=neu[Math.floor(Math.random()*neu.length)];war.push(q.i);try{localStorage.setItem('cls-fragen',JSON.stringify(war));}catch{}return q;};
+  const setze=q=>{$('#frage').textContent=q.f;$('#loesung').textContent=q.a;$('#mehr').href=q.u;$('#mehr').textContent=q.s+' · '+q.t;zu(true);};
+  const da=()=>F.classList.add('da');
+  $$('.nurjs').forEach(e=>e.hidden=false);zu(true);zeig.onclick=()=>zu(!a.hidden);
+  fetch('fragen.json').then(r=>r.json()).then(L=>{setze(zieh(L));$('#naechste').onclick=()=>setze(zieh(L));}).catch(()=>$('#naechste').hidden=true).finally(da);
 }
 // Entdecken: suchen und nach Teil der Bibel filtern
 const S=$('#suche');
