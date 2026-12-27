@@ -11,4 +11,6 @@
 
 Wer die Karten zeigt, nennt OpenBible.info als Quelle der Koordinaten.
 
-Bibeltext ist nicht enthalten, nur Stellenangaben und eigene Umschreibungen.
+Bibeltext ist nicht enthalten, nur Stellenangaben und eigene Umschreibungen. Ausnahme sind kurze Zitate in den Lesepfaden. Sie stammen aus der eigenen Übersetzung von Level Bible (CC0).
+
+Für die Lesarten und einzelne Angaben zum Hintergrund in den Lesepfaden stehen die Quellen mit Link in `inhalte/lesepfade.json`. Sie sind nur zusammengefasst, nicht übernommen.

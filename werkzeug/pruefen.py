@@ -7,7 +7,8 @@ BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT =
 def f(wo, was): fehler.append(f'{wo}: {was}')
 FELDER = {'entdecken': {'id', 'titel', 'stellen', 'teile'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
-          'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'}}
+          'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
+          'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
 SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bPessach': 'Passa', r'\bNoemi\b': 'Noomi', r'\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
 APPELL = re.compile(r'\b(ich|du|dich|dir|dein\w*|wir|uns|unser\w*|euch|euer|sollst|sollen|musst|müssen|darfst|immer|jeder|alle Menschen)\b', re.I)
@@ -33,7 +34,7 @@ def gang(o, wo, art):
             ids.add(wo)
             if set(o) - FELDER[art]: f(wo, f'unbekannte Felder {set(o) - FELDER[art]}')
         for k, x in o.items():
-            if k not in ('id', 'openbible_id'): gang(x, wo, art)
+            if k not in ('id', 'openbible_id', 'link'): gang(x, wo, art)
     elif isinstance(o, list):
         for x in o: gang(x, wo, art)
     elif isinstance(o, str):
@@ -51,6 +52,21 @@ for e in D['entdecken']['eintraege']:
         if (t['art'] == 'entdecken') != ('frage' in t and 'antwort' in t): f(e['id'], 'Entdecken braucht Frage und Antwort')
         if t['art'] == 'weiterdenken' and '?' not in t['text']: f(e['id'], 'Weiterdenken ohne Frage')
     if APPELL.search(e['titel']) and '?' not in e['titel'] and 'dir möglich' not in e['titel']: f(e['id'], f"Titel mit Anrede: {e['titel']}")
+LP = D['lesepfade']; belegt = set(); quellen = {q['id'] for q in LP['quellen']}
+for q in LP['quellen']:
+    if not q['link'].startswith('https://'): f(q['id'], 'Link ohne https')
+for p in LP['pfade']:
+    for l in p['lesarten']:
+        if not l.get('quellen'): f(p['id'], f"Lesart ohne Quelle: {l['titel']}")
+    for s in p['stationen']:
+        if not s['stellen'] or not any(t['art'] == 'weiterdenken' for t in s['teile']): f(s['id'], 'braucht Stelle und Weiterdenken')
+        for t in s['teile']:
+            if t['art'] not in TEIL or set(t) - {'art', 'text', 'frage', 'antwort', 'quellen'}: f(s['id'], f'Teil {set(t)}')
+            if (t['art'] == 'entdecken') != ('frage' in t and 'antwort' in t): f(s['id'], 'Entdecken braucht Frage und Antwort')
+            if t['art'] == 'weiterdenken' and not t['text'].endswith('?'): f(s['id'], 'Weiterdenken endet nicht mit Frage')
+    for x in p['lesarten'] + [t for s in p['stationen'] for t in s['teile']]: belegt |= set(x.get('quellen', []))
+    if 'vergleich' in p and any(len(z) != len(p['vergleich']['kopf']) for z in p['vergleich']['zeilen']): f(p['id'], 'Tabelle mit ungleichen Zeilen')
+if belegt != quellen: f('lesepfade', f'Quellen fehlen oder sind unbenutzt: {belegt ^ quellen}')
 for r in D['leseplan']['reihen']:
     for a in r['abschnitte']:
         if not a['stellen']: f(a['id'], 'ohne Stelle')

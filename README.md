@@ -11,6 +11,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 | Paket | Umfang | Lesen | Daten |
 |---|---|---|---|
 | Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
+| Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
 | Leseplan | 468 Abschnitte in 56 Reihen, von 0 bis 15 Jahren | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 217 Bezüge, jeder kurz erklärt | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 14 Feste und besondere Zeiten | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |

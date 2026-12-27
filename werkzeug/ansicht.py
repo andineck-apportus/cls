@@ -48,7 +48,20 @@ def karten():
     for e in d['ortsebenen']: o += [f"### {e['titel']}", '', e['hinweis'], ''] + tabelle(['Ort', 'Wer', 'Stelle', 'Bemerkung', 'Lage'], [(s['ort'], s.get('wer', ''), s['stelle']['text'], s['text'], lage(s)) for s in e['orte']])
     o += ['## Stationen zu weiteren Wegen', ''] + tabelle(['Weg', 'Ort', 'Stelle', 'Was geschieht', 'Lage'], [(w['weg'], s['ort'], s['stelle']['text'], s['text'], lage(s)) for w in d['weitere_stationen'] for s in w['stationen']])
     return o + ['## Entfernungen ab Jerusalem (Luftlinie)', ''] + tabelle(['Ort', 'Kilometer', 'Stelle'], [(e['ort'], e['luftlinie_km'], e['stelle']['text']) for e in d['entfernungen_ab_jerusalem']])
-ANSICHTEN = {'entdecken': entdecken, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'karten': karten}
+def lesepfade():
+    d = lade('lesepfade'); o = kopf(d) + [d['zitate'], '']; q = {x['id']: i for i, x in enumerate(d['quellen'], 1)}
+    ref = lambda x: ''.join(f" [{q[i]}]({next(y['link'] for y in d['quellen'] if y['id'] == i)})" for i in x.get('quellen', []))
+    for p in d['pfade']:
+        o += [f"## {p['titel']}", '', f"*{p['untertitel']}* · `{p['id']}`", '', p['einleitung'], '']
+        for n, s in enumerate(p['stationen'], 1):
+            o += [f"### {n}. {s['titel']}", '', f"{st(s['stellen'])} · `{s['id']}`", ''] + ([f"> «{s['zitat']['text']}» ({s['zitat']['stelle']['text']})", ''] if 'zitat' in s else [])
+            o += [f"- **{NAME[t['art']]}:** " + (f"{t['frage']} _{t['antwort']}_" if t['art'] == 'entdecken' else t['text']) + ref(t) for t in s['teile']] + ['']
+        if 'vergleich' in p: o += [f"### {p['vergleich']['titel']}", ''] + tabelle(p['vergleich']['kopf'], p['vergleich']['zeilen'])
+        if 'fuer_kleine_kinder' in p: k = p['fuer_kleine_kinder']; o += ['### Für kleine Kinder erzählt', '', f"_{k['hinweis']}_", '', k['text'], '', f"Frage dazu: {k['frage']}", '']
+        o += ['### Zum Schluss', '', p['schluss'], '', '### Verschieden verstanden', ''] + [f"- **{l['titel']}{'' if l['titel'].endswith('?') else ':'}** {l['text']}{ref(l)}" for l in p['lesarten']] + ['']
+        if 'hinweis' in p: o += [f"**Hinweis:** {p['hinweis']}", '']
+    return o + ['## Quellen', ''] + [f"{i}. [{x['angabe']}]({x['link']})" for i, x in enumerate(d['quellen'], 1)]
+ANSICHTEN = {'entdecken': entdecken, 'lesepfade': lesepfade, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'karten': karten}
 text = lambda n: '\n'.join(ANSICHTEN[n]()).rstrip() + '\n'
 if __name__ == '__main__':
     for n in ANSICHTEN: (W / 'ansicht' / f'{n}.md').write_text(text(n), encoding='utf-8'); print(f'ansicht/{n}.md')

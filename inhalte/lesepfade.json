@@ -1,0 +1,1439 @@
+{
+ "titel": "Lesepfade",
+ "zweck": "Fünf Wege durch die Bibel, je vier bis sieben Stationen zu einem Thema. Zu jeder Station steht, was dasteht, was man entdecken kann und was offen bleibt. Wo Kirchen oder Ausleger einen Text verschieden verstehen, stehen die Lesarten mit Quelle nebeneinander.",
+ "stand": "2026-12-27",
+ "zitate": "Zitate in «…» stammen aus der eigenen Übersetzung von Level Bible (CC0). Aus Büchern ohne eigene Übersetzung ist nur umschrieben.",
+ "pfade": [
+  {
+   "id": "LP-J13-T4-L11",
+   "titel": "Die Liebe Gottes",
+   "untertitel": "Sechs Stellen über Gottes Liebe und das Lieben untereinander.",
+   "einleitung": "Der Pfad folgt der Bibel von vorn nach hinten. Zuerst hört Israel, dass Gott es liebt. Dann nimmt Jesus Gottes Umgang mit allen Menschen als Beispiel, und am Schluss steht das Wort «einander».",
+   "stationen": [
+    {
+     "id": "LP-J13-T4-L11-1",
+     "titel": "Ein kleines Volk hört, warum Gott es gewählt hat.",
+     "stellen": [
+      {
+       "text": "5Mo 7,7–9",
+       "usfm": "DEU.7.7-DEU.7.9"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Vers 7 schliesst einen Grund aus: Israel ist nicht grösser als andere Völker, es ist das kleinste."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vers 8 nennt zwei Gründe: Gott liebt Israel, und er hält den Eid, den er den Vätern geschworen hat."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vers 9 sagt, wem Gott Bund und Güte bewahrt: denen, die ihn lieben und seine Gebote halten."
+      },
+      {
+       "art": "beobachten",
+       "text": "Im selben Kapitel stehen auch harte Sätze: der Befehl, die Völker des Landes zu vernichten (7,1–5), und dass Gott denen vergilt, die ihn hassen (7,10). Wer weiterliest, trifft darauf; darum steht es hier."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Woraus hat Gott Israel nach Vers 8 befreit?",
+       "antwort": "Aus der Sklaverei in Ägypten."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Als Grund nennt der Text die Liebe selbst und ein altes Versprechen. Was fällt dir an dieser Begründung auf?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L11-2",
+     "titel": "Menschen, die dem Schwert entkommen sind, hören von ewiger Liebe.",
+     "stellen": [
+      {
+       "text": "Jer 31,1–3",
+       "usfm": "JER.31.1-JER.31.3"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Vers 2 nennt Israel ein Volk, das dem Schwert entkommen ist und in der Wüste Gnade gefunden hat. Ob an die Wüstenzeit nach dem Auszug aus Ägypten gedacht ist oder an die Heimkehr aus dem Exil, wird verschieden verstanden.",
+       "quellen": [
+        "Q-net-jer31"
+       ]
+      },
+      {
+       "art": "beobachten",
+       "text": "Der Schluss von Vers 3 lässt sich verschieden übersetzen: Gott hat Israel aus Güte zu sich gezogen, oder er hat ihm seine Güte bewahrt.",
+       "quellen": [
+        "Q-net-jer31"
+       ]
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Wie klingt Vers 3 wohl für Menschen, die dem Schwert entkommen sind?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L11-3",
+     "titel": "Die Sonne geht über Bösen und Guten auf.",
+     "stellen": [
+      {
+       "text": "Mt 5,43–48",
+       "usfm": "MAT.5.43-MAT.5.48"
+      }
+     ],
+     "zitat": {
+      "text": "Liebt eure Feinde und betet für die, die euch verfolgen",
+      "stelle": {
+       "text": "Mt 5,44",
+       "usfm": "MAT.5.44"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Jesus nennt ein Ziel, Söhne des Vaters im Himmel zu werden, und verweist darauf, wie Gott mit allen umgeht (5,45)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Am Schluss steht ein hoher Anspruch: vollkommen sein, wie der Vater im Himmel vollkommen ist (5,48)."
+      },
+      {
+       "art": "damals",
+       "text": "Dass man den Nächsten lieben soll, steht in 3Mo 19,18. Ein Gebot, den Feind zu hassen, gibt es im Alten Testament nicht, und Jesus sagt nicht, von wem der Satz stammt. In 2Mo 23,4–5 heisst es, man solle sogar dem Feind helfen, wenn sein Tier sich verläuft oder unter der Last liegt. Einzelne Psalmen sprechen aber von Hass auf die Feinde Gottes (Ps 139,21–22)."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Welche zwei Dinge bekommen nach Vers 45 alle?",
+       "antwort": "Sonne und Regen."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Warum nimmt Jesus wohl gerade Sonne und Regen als Beispiel?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L11-4",
+     "titel": "Am letzten Abend bekommen die Jünger ein neues Gebot.",
+     "stellen": [
+      {
+       "text": "Joh 13,31–38",
+       "usfm": "JHN.13.31-JHN.13.38"
+      }
+     ],
+     "zitat": {
+      "text": "Wie ich euch geliebt habe, so sollt auch ihr einander lieben.",
+      "stelle": {
+       "text": "Joh 13,34",
+       "usfm": "JHN.13.34"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Kurz vorher ist Judas hinausgegangen (13,30). Gleich danach sagt Jesus, dass Petrus ihn verleugnen wird (13,38)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Angesprochen sind die Jünger. Es geht hier um die Liebe untereinander."
+      },
+      {
+       "art": "beobachten",
+       "text": "Das Gebot, den Nächsten zu lieben, ist alt (3Mo 19,18). Als Mass nennt Jesus hier, wie er selbst die Jünger geliebt hat."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Das Gebot steht zwischen Judas und Petrus. Wie liest es sich an dieser Stelle?"
+      },
+      {
+       "art": "weiterdenken",
+       "text": "In Mt 5 geht es um Feinde, hier um die Jünger untereinander. Was scheint dir schwerer?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L11-5",
+     "titel": "Paulus sagt, wann Christus starb: als wir noch Sünder waren.",
+     "stellen": [
+      {
+       "text": "Röm 5,6–8",
+       "usfm": "ROM.5.6-ROM.5.8"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Paulus überlegt, für wen ein Mensch vielleicht sterben würde (5,7), und stellt daneben, was Gott getan hat (5,8)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Gott zeigt seine Liebe nach Vers 8 darin, dass Christus für uns starb. In 5,10 kommt noch ein Wort für diese Menschen dazu: Feinde."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Mit welchen drei Wörtern beschreibt Paulus in 5,6–8 die Menschen, für die Christus starb?",
+       "antwort": "Schwach, gottlos und Sünder."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was verändert Vers 8 an der Überlegung in Vers 7?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L11-6",
+     "titel": "Der Brief sagt, wo die Liebe anfängt.",
+     "stellen": [
+      {
+       "text": "1Joh 4,7–12",
+       "usfm": "1JN.4.7-1JN.4.12"
+      }
+     ],
+     "zitat": {
+      "text": "nicht dass wir Gott geliebt haben, sondern dass er uns geliebt hat",
+      "stelle": {
+       "text": "1Joh 4,10",
+       "usfm": "1JN.4.10"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Der Brief sagt: «Gott ist Liebe» (4,8). Er macht das daran fest, dass Gott seinen Sohn gesandt hat, «als Sühne für unsere Sünden» (4,9–10)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Daraus folgt ein Auftrag: Weil Gott uns geliebt hat, sollen wir einander lieben (4,11)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Der Abschnitt enthält auch einen harten Satz: «Wer nicht liebt, hat Gott nicht erkannt» (4,8)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Vers 10 sagt zuerst, worin die Liebe nicht besteht. Warum wohl?"
+      }
+     ]
+    }
+   ],
+   "schluss": "Schreib dir aus allen sechs Stellen heraus, von wem die Rede ist: Wer wird geliebt, und wer soll lieben?",
+   "lesarten": [
+    {
+     "titel": "Ist Gottes Liebe bedingungslos?",
+     "text": "Das Wort steht in keiner der Stellen. Die einen betonen, dass Gott Menschen ohne jede Vorleistung annimmt. Andere unterscheiden, wie die Bibel von Gottes Liebe redet: Sie gilt der ganzen Schöpfung, sie erwählt, und als väterliche Liebe zu seinem Volk ist sie an manchen Stellen auch an den Gehorsam geknüpft. 5Mo 7,7–8 nennt keine Leistung Israels, 7,9 spricht vom Lieben und vom Halten der Gebote.",
+     "quellen": [
+      "Q-schwoebel",
+      "Q-carson"
+     ]
+    },
+    {
+     "titel": "Wie Jesu Tod rettet",
+     "text": "In 1Joh 4,10 steht das griechische Wort hilasmós (Sühne). Die NET Bible erklärt dazu, dass dieses Opfer die Sünden wegnimmt und Gottes Zorn abwendet. Ein Grundlagentext der Evangelischen Kirche in Deutschland setzt den Schwerpunkt anders: Sühne sei bei Jesu Tod nicht als Strafe oder Ausgleich zu verstehen, sondern als Vergebung und Versöhnung.",
+     "quellen": [
+      "Q-net-1joh4",
+      "Q-ekd-kreuz"
+     ]
+    },
+    {
+     "titel": "Israel und die Kirche",
+     "text": "Lange sah sich die Kirche mehrheitlich als Ersatz für Israel. Die Leuenberger Kirchengemeinschaft, ein Zusammenschluss evangelischer Kirchen in Europa, nennt das heute falsch. Das Zweite Vatikanische Konzil nennt die Kirche das neue Volk Gottes und sagt zugleich, dass die Juden weiterhin von Gott geliebt sind. Beide stützen sich auf Röm 11. Dort schreibt Paulus, dass Israel geliebt ist um der Väter willen und dass Gottes Gaben und seine Berufung unwiderruflich sind (11,28–29). In Vers 28 nennt er dieselben Menschen im Blick auf das Evangelium auch Feinde.",
+     "quellen": [
+      "Q-leuenberg",
+      "Q-nostra-aetate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP-J13-T4-L09",
+   "titel": "Womit Jesus das Himmelreich vergleicht",
+   "untertitel": "Weizen, Senfkorn, Teig, ein Schatz und ein ungewöhnlicher Arbeitstag.",
+   "einleitung": "Jesus erklärt das Reich der Himmel hier nicht mit einer Definition, er erzählt in Bildern. Der Pfad stellt sie nebeneinander und macht daraus keine Lehre. Matthäus sagt «Reich der Himmel», wo Markus beim selben Bild «Reich Gottes» hat (Mt 13,31; Mk 4,30–31).",
+   "stationen": [
+    {
+     "id": "LP-J13-T4-L09-1",
+     "titel": "Zwischen dem Weizen wächst Unkraut, und der Hausherr lässt es stehen.",
+     "stellen": [
+      {
+       "text": "Mt 13,24–30",
+       "usfm": "MAT.13.24-MAT.13.30"
+      }
+     ],
+     "zitat": {
+      "text": "Lasst beides miteinander wachsen bis zur Ernte",
+      "stelle": {
+       "text": "Mt 13,30",
+       "usfm": "MAT.13.30"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Dieses Bild erklärt Jesus später selbst (13,36–43): Das Feld ist die Welt, die Ernte das Ende der Weltzeit."
+      },
+      {
+       "art": "beobachten",
+       "text": "In dieser Erklärung redet er von Trennung und vom Feuerofen und davon, dass die Gerechten leuchten werden. Das gehört zum Text."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Warum sollen die Knechte das Unkraut nicht einsammeln?",
+       "antwort": "Damit sie nicht den Weizen mit ausreissen (13,29)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Die Knechte wollen gleich handeln. Was hättest du an ihrer Stelle getan?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L09-2",
+     "titel": "Etwas Kleines auf dem Feld, etwas Verborgenes im Mehl.",
+     "stellen": [
+      {
+       "text": "Mt 13,31–33",
+       "usfm": "MAT.13.31-MAT.13.33"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "An manchen anderen Stellen steht Sauerteig für etwas, vor dem gewarnt wird (Mt 16,6; 1Kor 5,6–8). Hier vergleicht Jesus das Reich der Himmel damit."
+      },
+      {
+       "art": "damals",
+       "text": "Drei Mass Mehl soll auch Sara für die Gäste nehmen (1Mo 18,6). Das ist sehr viel: Zwei Nachschlagewerke rechnen mit 36 bis 40 Litern, es gibt auch kleinere Schätzungen. Vögel, die in den Zweigen wohnen, kommen schon in älteren Bildern von grossen Bäumen vor (Dan 4,9; Hes 17,23; 31,6).",
+       "quellen": [
+        "Q-net-mt13",
+        "Q-louw-nida"
+       ]
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wer handelt im ersten Bild, wer im zweiten?",
+       "antwort": "Ein Mensch, der ein Senfkorn sät, und eine Frau, die Sauerteig im Mehl verbirgt."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was haben die beiden Bilder gemeinsam, und was zeigt nur eines von ihnen?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L09-3",
+     "titel": "Einer findet einen Schatz im Feld, ein anderer sucht Perlen.",
+     "stellen": [
+      {
+       "text": "Mt 13,44–46",
+       "usfm": "MAT.13.44-MAT.13.46"
+      }
+     ],
+     "zitat": {
+      "text": "in seiner Freude geht er hin und verkauft alles, was er hat",
+      "stelle": {
+       "text": "Mt 13,44",
+       "usfm": "MAT.13.44"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Im ersten Bild gleicht das Reich einem Schatz, im zweiten nicht der Perle, sondern dem Kaufmann, der sucht."
+      },
+      {
+       "art": "beobachten",
+       "text": "Von Freude redet nur das erste Bild. Dort versteckt der Finder den Schatz auch wieder, bevor er das Feld kauft; der Text beurteilt das nicht (13,44)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Gleich danach vergleicht Jesus das Reich mit einem Netz voller Fische (13,47–50). Auch dort wird am Ende getrennt."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Was tun beide?",
+       "antwort": "Sie verkaufen alles, was sie haben. Der eine kauft das Feld mit dem Schatz, der andere die Perle."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was ist bei beiden gleich, was anders?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L09-4",
+     "titel": "Die Jünger fragen nach dem Grössten, und Jesus ruft ein Kind.",
+     "stellen": [
+      {
+       "text": "Mt 18,1–5",
+       "usfm": "MAT.18.1-MAT.18.5"
+      }
+     ],
+     "zitat": {
+      "text": "Wer ist denn der Grösste im Reich der Himmel?",
+      "stelle": {
+       "text": "Mt 18,1",
+       "usfm": "MAT.18.1"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Das ist kein Gleichnis: Jesus stellt ein wirkliches Kind in die Mitte."
+      },
+      {
+       "art": "beobachten",
+       "text": "Er sagt auch, was er an dem Kind zeigen will: sich klein machen (18,4). Und wer ein solches Kind aufnimmt, nimmt ihn auf (18,5)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vers 3 ist streng: Wer sich nicht umwendet und wie die Kinder wird, kommt nicht hinein."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Die Jünger fragen: Wer ist der Grösste? Was macht Jesus aus dieser Frage?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L09-5",
+     "titel": "Eine Stunde gearbeitet, gleich viel Lohn.",
+     "stellen": [
+      {
+       "text": "Mt 20,1–16",
+       "usfm": "MAT.20.1-MAT.20.16"
+      }
+     ],
+     "zitat": {
+      "text": "Oder ist dein Auge böse, weil ich gütig bin?",
+      "stelle": {
+       "text": "Mt 20,15",
+       "usfm": "MAT.20.15"
+      }
+     },
+     "teile": [
+      {
+       "art": "hinweis",
+       "text": "Ein böses Auge steht hier für Neid (20,15).",
+       "quellen": [
+        "Q-trench"
+       ]
+      },
+      {
+       "art": "beobachten",
+       "text": "Petrus hat kurz vorher gefragt, was die Jünger bekommen werden (19,27)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Das Gleichnis steht zwischen zwei ähnlichen Sätzen über Erste und Letzte (19,30; 20,16)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Die Ersten murren, weil die Letzten ihnen gleichgestellt sind (20,11–12). Sie bekommen, was abgemacht war (20,13). Wofür der Denar steht, erklärt Jesus nicht."
+      },
+      {
+       "art": "damals",
+       "text": "Taglöhner sollten ihren Lohn noch am selben Tag bekommen (3Mo 19,13; 5Mo 24,14–15). Ein Denar ist hier der vereinbarte Lohn für einen Tag (20,2)."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wie oft geht der Hausherr hinaus, um Arbeiter zu holen?",
+       "antwort": "Fünfmal (20,1–6)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Warum werden wohl die Letzten zuerst ausbezahlt?"
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Welche der Arbeiter verstehst du am besten?"
+      }
+     ]
+    }
+   ],
+   "schluss": "Welches dieser Bilder passt zu dem, was du dir unter dem Himmelreich vorgestellt hast, und welches nicht?",
+   "lesarten": [
+    {
+     "titel": "Weizen und Unkraut",
+     "text": "Jesus nennt das Feld die Welt (Mt 13,38). Der Reformator Calvin bezieht das Bild besonders auf die Kirche: Solange sie in dieser Welt unterwegs ist, leben in ihr Böse und Heuchler neben den Aufrichtigen. Das Wort Welt meint nach ihm hier vor allem diesen Teil.",
+     "quellen": [
+      "Q-calvin"
+     ]
+    },
+    {
+     "titel": "Sauerteig",
+     "text": "Viele denken an das Wachsen des Reichs, das klein beginnt und alles durchdringt. Der Bibelausleger Scofield hört eine Warnung vor falscher Lehre, weil Sauerteig sonst für Schlechtes stehe.",
+     "quellen": [
+      "Q-net-mt13",
+      "Q-scofield"
+     ]
+    },
+    {
+     "titel": "Schatz und Perle",
+     "text": "Meist denkt man an Menschen, die alles für das Reich hergeben. Andere sehen im Käufer Christus, der sich selbst hingibt. Jesus erklärt diese Bilder nicht.",
+     "quellen": [
+      "Q-gibbs",
+      "Q-scofield"
+     ]
+    },
+    {
+     "titel": "Erste und Letzte im Weinberg",
+     "text": "Die Kirchenväter Irenäus und Origenes dachten an Zeiten der Geschichte, Chrysostomus an Menschen, die früh oder spät im Leben dazukommen. Andere deuteten die Ersten auf Israel und die Letzten auf die Völker. Der Text nennt keine Gruppe.",
+     "quellen": [
+      "Q-trench"
+     ]
+    },
+    {
+     "titel": "Lohn und Gnade",
+     "text": "Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. Eine gemeinsame Erklärung von 1999 handelt nicht von diesem Gleichnis, aber von dieser Frage. Katholiken sprechen von verdienstlichen guten Werken und meinen damit, dass ihnen ein Lohn verheissen ist. Lutheraner reden von Früchten statt von Verdiensten und nennen das ewige Leben einen unverdienten Lohn. Beide sagen: Dass Gott einen Menschen gerecht spricht, ist Geschenk.",
+     "quellen": [
+      "Q-rechtfertigung"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP-J02-T3-L07",
+   "titel": "Jesus und die Kinder",
+   "untertitel": "Eine kurze Szene, die drei Evangelien erzählen.",
+   "einleitung": "Die Szene ist kurz und braucht wenig Erklärung. Spannend wird sie, wenn man die drei Fassungen nebeneinanderlegt: Jede erzählt etwas, das die anderen nicht haben.",
+   "stationen": [
+    {
+     "id": "LP-J02-T3-L07-1",
+     "titel": "Die Jünger schimpfen, und Jesus wird unwillig.",
+     "stellen": [
+      {
+       "text": "Mk 10,13–16",
+       "usfm": "MRK.10.13-MRK.10.16"
+      }
+     ],
+     "zitat": {
+      "text": "Lasst die Kinder zu mir kommen; hindert sie nicht!",
+      "stelle": {
+       "text": "Mk 10,14",
+       "usfm": "MRK.10.14"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Wer die Kinder bringt und warum die Jünger schimpfen, sagt der Text nicht. Ob sie die Kinder anfahren oder die Leute, die sie bringen, lässt das Griechische offen."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vers 15 ist streng: Wer das Reich Gottes nicht annimmt wie ein Kind, kommt nicht hinein."
+      },
+      {
+       "art": "beobachten",
+       "text": "Dass Jesus unwillig wird und die Kinder in die Arme schliesst, erzählt nur Markus."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Was tut Jesus am Schluss mit den Kindern?",
+       "antwort": "Er schliesst sie in die Arme, legt ihnen die Hände auf und segnet sie (10,16)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Jesus sagt: «Denn solchen gehört das Reich Gottes.» Wen meint er wohl mit «solchen»?"
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Warum wird Jesus wohl unwillig?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J02-T3-L07-2",
+     "titel": "Er legt ihnen die Hände auf und zieht weiter.",
+     "stellen": [
+      {
+       "text": "Mt 19,13–15",
+       "usfm": "MAT.19.13-MAT.19.15"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Bei Matthäus soll Jesus den Kindern die Hände auflegen und beten (19,13). Erzählt wird dann nur, dass er ihnen die Hände auflegt (19,15)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Der Satz vom Werden wie die Kinder steht bei Matthäus schon früher (18,3)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Matthäus erzählt am kürzesten. Was fällt dir auf, wenn du seine Fassung neben die von Markus legst?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J02-T3-L07-3",
+     "titel": "Auch die ganz Kleinen werden gebracht.",
+     "stellen": [
+      {
+       "text": "Lk 18,15–17",
+       "usfm": "LUK.18.15-LUK.18.17"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Lukas verwendet hier das Wort bréphos. So nennt er auch das neugeborene Kind in der Krippe (2,12)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Seine Fassung hört mit Jesu Wort auf. Ob Jesus die Kinder berührt, steht nicht mehr da."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Bei Lukas endet die Szene mit dem, was Jesus sagt. Wie wirkt sie dadurch auf dich?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J02-T3-L07-4",
+     "titel": "Schon vorher stellt Jesus ein Kind in die Mitte.",
+     "stellen": [
+      {
+       "text": "Mk 9,33–37",
+       "usfm": "MRK.9.33-MRK.9.37"
+      }
+     ],
+     "zitat": {
+      "text": "Wer eines von solchen Kindern aufnimmt in meinem Namen, nimmt mich auf",
+      "stelle": {
+       "text": "Mk 9,37",
+       "usfm": "MRK.9.37"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Die Jünger haben unterwegs besprochen, wer der Grösste sei (9,34). Jesus antwortet: Wer der Erste sein will, soll der Letzte von allen sein und der Diener aller (9,35)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Dann schliesst er ein Kind in die Arme (9,36), wie später die Kinder in Mk 10,16."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Lies Mk 9,36–37 und Mk 10,13–16 nebeneinander. Was kehrt wieder, was ist anders?"
+      }
+     ]
+    }
+   ],
+   "vergleich": {
+    "titel": "Die drei Fassungen im Vergleich",
+    "kopf": [
+     "Worum es geht",
+     "Mk 10,13–16",
+     "Mt 19,13–15",
+     "Lk 18,15–17"
+    ],
+    "zeilen": [
+     [
+      "Wer wird gebracht?",
+      "Kinder",
+      "Kinder",
+      "die kleinen Kinder (bréphē)"
+     ],
+     [
+      "Wozu?",
+      "damit er sie anrührt",
+      "damit er die Hände auflegt und betet",
+      "damit er sie berührt"
+     ],
+     [
+      "Was tut Jesus zuerst?",
+      "Er wird unwillig",
+      "Er redet gleich",
+      "Er ruft die Kinder zu sich"
+     ],
+     [
+      "Das Reich annehmen wie ein Kind",
+      "ja, sonst kommt man nicht hinein (10,15)",
+      "nicht hier; ähnlich in 18,3",
+      "ja, sonst kommt man nicht hinein (18,17)"
+     ],
+     [
+      "Wie endet es?",
+      "Umarmung, Hände, Segen",
+      "Hände, dann zieht er weiter",
+      "mit Jesu Wort"
+     ]
+    ]
+   },
+   "fuer_kleine_kinder": {
+    "hinweis": "Nach Mk 10,13–16, ohne Zusätze. Vers 15 ist weggelassen.",
+    "text": "Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber die Jünger schimpfen. Jesus sieht das und wird ärgerlich. Er sagt: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Solchen wie ihnen gehört das Reich Gottes. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.",
+    "frage": "Was macht Jesus mit den Kindern?"
+   },
+   "schluss": "Lies die drei Fassungen hintereinander. Welche Einzelheit möchtest du behalten?",
+   "lesarten": [
+    {
+     "titel": "«Denn solchen gehört das Reich Gottes» (Mk 10,14)",
+     "text": "Die einen denken an die kleinen Kinder selbst, die anderen nicht nur an Kinder, sondern an alle, die ihnen in ihrer Art gleichen.",
+     "quellen": [
+      "Q-kommentare-mk10"
+     ]
+    },
+    {
+     "titel": "Wie ein Kind (Mk 10,15)",
+     "text": "Der Satz lässt zwei Möglichkeiten offen: das Reich annehmen, wie ein Kind etwas annimmt, oder so, wie man ein Kind annimmt. Zur ersten passt Mt 18,3–4 (werden wie die Kinder), zur zweiten Mk 9,37 (Kinder aufnehmen).",
+     "quellen": [
+      "Q-schwier"
+     ]
+    },
+    {
+     "titel": "Taufe",
+     "text": "Der Text erzählt von einem Segen und nennt die Taufe nicht. In manchen Kirchen wird er bei der Taufe von Kindern gelesen. Andere Kirchen taufen nur Menschen, die den Glauben selbst bekennen; einige von ihnen segnen die Kinder in einer eigenen Feier.",
+     "quellen": [
+      "Q-schwier",
+      "Q-lima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "LP-J15-T4-L11",
+   "titel": "Vom Garten zur Stadt",
+   "untertitel": "Der Baum des Lebens und das Wasser, vom Anfang der Bibel bis zum letzten Kapitel.",
+   "einleitung": "Am Anfang steht der Baum des Lebens in einem Garten, am Schluss in einer Stadt. Dazwischen sehen zwei Propheten etwas Neues kommen. Der Pfad zeigt, was wiederkehrt und was sich verändert.",
+   "stationen": [
+    {
+     "id": "LP-J15-T4-L11-1",
+     "titel": "Ein Garten, ein Strom und zwei Bäume mit Namen.",
+     "stellen": [
+      {
+       "text": "1Mo 2,8–17",
+       "usfm": "GEN.2.8-GEN.2.17"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Viele Bäume wachsen im Garten, zwei haben einen Namen: der Baum des Lebens und der Baum der Erkenntnis von Gut und Böse (2,9)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Der Mensch soll den Garten bebauen und bewahren (2,15)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vom Baum der Erkenntnis soll er nicht essen, sonst muss er sterben, sagt Gott (2,17). Den Baum des Lebens erwähnt das Verbot nicht."
+      },
+      {
+       "art": "entdecken",
+       "frage": "In wie viele Arme teilt sich der Strom?",
+       "antwort": "In vier (2,10)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was hat der Mensch in diesem Garten, und was ist ihm aufgetragen?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J15-T4-L11-2",
+     "titel": "Der Weg zum Baum ist versperrt.",
+     "stellen": [
+      {
+       "text": "1Mo 3,22–24",
+       "usfm": "GEN.3.22-GEN.3.24"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Dazwischen haben die Frau und der Mann vom verbotenen Baum gegessen (3,6)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Gott sagt: Der Mensch ist geworden wie einer von uns und erkennt Gut und Böse. Er soll nicht auch noch vom Baum des Lebens essen und ewig leben (3,22)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Bewacht wird der Weg zum Baum (3,24). Was mit dem Baum selbst geschieht, sagt der Text nicht."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wer bewacht den Weg?",
+       "antwort": "Die Kerubim, das sind himmlische Wesen, und das flammende Schwert (3,24)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Wie verstehst du die Sperre: als Strafe, als Schutz oder anders?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J15-T4-L11-3",
+     "titel": "Wer ein Haus baut, wohnt auch darin.",
+     "stellen": [
+      {
+       "text": "Jes 65,17–25",
+       "usfm": "ISA.65.17-ISA.65.25"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Gott kündigt einen neuen Himmel und eine neue Erde an (65,17). In Jerusalem hört man kein Weinen und kein Klagen mehr (65,19)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Menschen bauen und wohnen, pflanzen und essen davon (65,21–22)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Gestorben wird hier noch: Wer mit hundert Jahren stirbt, gilt als jung (65,20). Derselbe Vers nennt jemanden verflucht. Ob damit ein Sünder gemeint ist oder wer die hundert Jahre nicht erreicht, wird verschieden übersetzt.",
+       "quellen": [
+        "Q-net-jes65"
+       ]
+      },
+      {
+       "art": "entdecken",
+       "frage": "Welche zwei Tiere weiden in Vers 25 zusammen?",
+       "antwort": "Wolf und Lamm."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Woran merkt man in diesem Text, dass etwas neu ist?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J15-T4-L11-4",
+     "titel": "Ein Rinnsal unter der Schwelle wird zum Fluss.",
+     "stellen": [
+      {
+       "text": "Hes 47,1–12",
+       "usfm": "EZK.47.1-EZK.47.12"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Das Wasser kommt aus dem Tempel. Es reicht zuerst bis zu den Knöcheln, dann bis zu den Knien und zu den Hüften, dann kann man nur noch schwimmen (47,3–5)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Wo es ins Meer fliesst, wird das Wasser dort gesund (47,8). Die Sümpfe aber bleiben salzig (47,11)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Am Ufer stehen Bäume, die jeden Monat Frucht tragen, und ihre Blätter dienen zur Heilung (47,12)."
+      },
+      {
+       "art": "damals",
+       "text": "Gemeint ist das Tote Meer: Vers 8 nennt die Araba, die Senke, in der es liegt, Vers 10 den Ort En-Gedi an seinem Ufer. Schon der jüdische Geschichtsschreiber Josephus schreibt, dass dieses salzige Wasser keine Fische ernährt.",
+       "quellen": [
+        "Q-net-hes47",
+        "Q-kommentare-hes47"
+       ]
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wie oft misst der Mann tausend Ellen ab?",
+       "antwort": "Viermal (47,3–5)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Je weiter das Wasser vom Tempel wegfliesst, desto tiefer wird es. Was fällt dir an diesem Bild auf?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J15-T4-L11-5",
+     "titel": "Die Stadt kommt herab, und Gott wohnt bei den Menschen.",
+     "stellen": [
+      {
+       "text": "Offb 21,1–8",
+       "usfm": "REV.21.1-REV.21.8"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Die Stadt heisst das neue Jerusalem (21,2)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Gott macht alles neu (21,5) und gibt den Durstigen umsonst vom Wasser des Lebens (21,6)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vers 8 zählt Menschen auf, deren Anteil der brennende See ist, und nennt das den zweiten Tod. Auch das gehört zum Text."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Welche vier Dinge gibt es nach Vers 4 nicht mehr?",
+       "antwort": "Tod, Trauer, Geschrei und Schmerz."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Hier kommt die Stadt zu den Menschen herab. In Joh 14,2–3 geht Jesus voraus und holt die Seinen zu sich. Wie liest du beide Bilder nebeneinander?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J15-T4-L11-6",
+     "titel": "Der Baum des Lebens steht wieder da, und die Tore bleiben offen.",
+     "stellen": [
+      {
+       "text": "Offb 21,22–22,5",
+       "usfm": "REV.21.22-REV.22.5"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Der Strom kommt vom Thron Gottes und des Lammes (22,1). Einen Tempel sieht Johannes nicht: Gott selbst und das Lamm sind ihr Tempel (21,22)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Am Strom steht der Baum des Lebens, und seine Blätter dienen zur Heilung der Völker (22,2)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Die Tore werden nicht geschlossen (21,25). Doch nichts Unreines kommt hinein, nur wer im Lebensbuch des Lammes steht (21,27)."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wie oft trägt der Baum Frucht?",
+       "antwort": "Jeden Monat (22,2), wie die Bäume in Hes 47,12."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "In 1Mo 3,24 wird der Weg bewacht, in Offb 21,25 stehen die Tore offen. Was liegt für dich zwischen diesen beiden Bildern?"
+      }
+     ]
+    }
+   ],
+   "vergleich": {
+    "titel": "Was wiederkehrt und was sich verändert",
+    "kopf": [
+     "Worum es geht",
+     "Im Garten",
+     "Bei den Propheten",
+     "In der Stadt"
+    ],
+    "zeilen": [
+     [
+      "Baum",
+      "Baum des Lebens (1Mo 2,9)",
+      "viele Bäume, heilende Blätter (Hes 47,12)",
+      "Baum des Lebens, heilende Blätter (Offb 22,2)"
+     ],
+     [
+      "Wasser",
+      "ein Strom, vier Arme (1Mo 2,10)",
+      "aus dem Tempel (Hes 47,1)",
+      "vom Thron Gottes und des Lammes (Offb 22,1)"
+     ],
+     [
+      "Tod und Trauer",
+      "zurück zum Staub (1Mo 3,19)",
+      "kein Weinen, aber noch Sterben (Jes 65,19–20); Gott verschlingt den Tod und wischt die Tränen ab (Jes 25,8)",
+      "kein Tod, keine Trauer (Offb 21,4)"
+     ],
+     [
+      "Fluch",
+      "der Boden ist verflucht (1Mo 3,17)",
+      "jemand gilt noch als verflucht (Jes 65,20); kein Bann mehr (Sach 14,11)",
+      "nichts Verfluchtes mehr (Offb 22,3)"
+     ],
+     [
+      "Gottes Nähe",
+      "Gott geht im Garten umher (1Mo 3,8)",
+      "Gott wohnt bei Israel (Hes 37,27)",
+      "Gott wohnt bei den Menschen (Offb 21,3)"
+     ],
+     [
+      "Zugang",
+      "der Weg ist bewacht (1Mo 3,24)",
+      "Jerusalems Tore stehen immer offen (Jes 60,11)",
+      "die Tore sind offen, mit einer Grenze (Offb 21,25.27)"
+     ]
+    ]
+   },
+   "schluss": "Such dir eine Zeile der Tabelle aus und lies ihre Stellen hintereinander. Was ist gleich geblieben, was ist neu?",
+   "lesarten": [
+    {
+     "titel": "Bild oder Beschreibung",
+     "text": "Der katholische Katechismus sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Die evangelikale Chicago-Erklärung sagt, 1Mo 1 bis 11 berichte Tatsachen. Ein Text der Evangelischen Kirche in Deutschland liest in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 lesen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk.",
+     "quellen": [
+      "Q-katechismus-390",
+      "Q-chicago",
+      "Q-ekd-schoepfung",
+      "Q-jerusalem"
+     ]
+    },
+    {
+     "titel": "Neu oder erneuert",
+     "text": "Offb 21,1 sagt, der erste Himmel und die erste Erde seien vergangen. Manche verstehen das so, dass sie aufhören und Gott ganz neu schafft. Andere denken an die jetzige Erde, die verwandelt und erneuert wird.",
+     "quellen": [
+      "Q-net-offb21",
+      "Q-heide"
+     ]
+    },
+    {
+     "titel": "Noch Tod oder kein Tod",
+     "text": "In Jes 65,20 wird noch gestorben, in Offb 21,4 nicht mehr. Manche denken bei Jesaja an eine begrenzte Friedenszeit (die tausend Jahre in Offb 20), nach der erst die neue Schöpfung ohne Tod kommt. Andere lesen den Vers als Bild für ein Leben, das gar nicht mehr endet.",
+     "quellen": [
+      "Q-beale"
+     ]
+    },
+    {
+     "titel": "Für wen",
+     "text": "Jesaja und Hesekiel reden zu Israel. Bei Jes 65,18–19 denkt Scofield an die Wiederherstellung Israels, der Ausleger Albert Barnes an die Kirche. Matthew Henry versteht das Wasser in Hes 47 als das Evangelium, das von Jerusalem ausgeht.",
+     "quellen": [
+      "Q-scofield",
+      "Q-barnes",
+      "Q-henry"
+     ]
+    }
+   ],
+   "hinweis": "Die ausgewählten Abschnitte nennen keinen Zeitpunkt. Der Pfad ist kein Ablaufplan für die Endzeit."
+  },
+  {
+   "id": "LP-J13-T4-L02",
+   "titel": "Orte zum Beten",
+   "untertitel": "Am Fenster, in der Einsamkeit, auf dem Berg, im Tempel, am Fluss, im Gefängnis.",
+   "einleitung": "Der Pfad erklärt nicht, wie man richtig betet. Er zeigt sechs Orte, die mit Beten zu tun haben, und am Schluss einen Psalm, der gar keinen Ort nennt.",
+   "stationen": [
+    {
+     "id": "LP-J13-T4-L02-1",
+     "titel": "Dreissig Tage lang ist es verboten, und Daniel betet wie vorher.",
+     "stellen": [
+      {
+       "text": "Dan 6,11",
+       "usfm": "DAN.6.10"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Daniel weiss vom Verbot. Er geht in sein Haus, kniet dreimal am Tag nieder, betet und dankt."
+      },
+      {
+       "art": "beobachten",
+       "text": "Der Vers sagt ausdrücklich, dass er es schon vorher so gemacht hat."
+      },
+      {
+       "art": "damals",
+       "text": "Wer in diesen dreissig Tagen etwas von einem Gott oder Menschen erbittet ausser vom König, soll in die Löwengrube (6,8). Daniel gehört zu den Weggeführten aus Juda (6,14). Dass Menschen in der Fremde zu ihrem Land, zur Stadt und zum Tempel hin beten, steht schon in 1Kön 8,48."
+      },
+      {
+       "art": "entdecken",
+       "frage": "In welche Richtung sind die Fenster offen?",
+       "antwort": "Nach Jerusalem."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Daniel macht weiter wie vorher. Was siehst du darin: Mut, Gewohnheit oder etwas anderes?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-2",
+     "titel": "Viele kommen, und er zieht sich zurück.",
+     "stellen": [
+      {
+       "text": "Lk 5,15–16",
+       "usfm": "LUK.5.15-LUK.5.16"
+      }
+     ],
+     "zitat": {
+      "text": "zog sich immer wieder in die einsamen Gegenden zurück und betete",
+      "stelle": {
+       "text": "Lk 5,16",
+       "usfm": "LUK.5.16"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Die Menschen wollen Jesus hören und geheilt werden (5,15)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Was er betet, sagt Lukas nicht."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Wie liest du Vers 15 und Vers 16 nebeneinander?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-3",
+     "titel": "Eine ganze Nacht auf dem Berg.",
+     "stellen": [
+      {
+       "text": "Lk 6,12–13",
+       "usfm": "LUK.6.12-LUK.6.13"
+      }
+     ],
+     "zitat": {
+      "text": "er verbrachte die ganze Nacht im Gebet zu Gott",
+      "stelle": {
+       "text": "Lk 6,12",
+       "usfm": "LUK.6.12"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Dass Jesus wegen der Wahl am Morgen betet, legt die Reihenfolge nahe. Ausdrücklich sagt Lukas es nicht."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Was tut Jesus, als es Tag wird?",
+       "antwort": "Er ruft seine Jünger und wählt zwölf aus (6,13)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Wofür würdest du eine Nacht lang wach bleiben?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-4",
+     "titel": "Im Tempel wird verkauft, und Jesus stösst die Tische um.",
+     "stellen": [
+      {
+       "text": "Mk 11,15–17",
+       "usfm": "MRK.11.15-MRK.11.17"
+      }
+     ],
+     "zitat": {
+      "text": "Mein Haus soll ein Haus des Gebets heissen für alle Völker",
+      "stelle": {
+       "text": "Mk 11,17",
+       "usfm": "MRK.11.17"
+      }
+     },
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Jesus treibt Verkäufer und Käufer hinaus und lässt nicht zu, dass jemand ein Gerät durch den Tempel trägt (11,15–16)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Er begründet das mit dem, was dieser Ort sein soll (11,17)."
+      },
+      {
+       "art": "damals",
+       "text": "Jesus verbindet zwei Prophetenworte: vom Haus des Gebets für alle Völker (Jes 56,7) und von der Räuberhöhle (Jer 7,11). In Jesaja 56 gehören zum Haus des Gebets auch Opfer."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Für wen soll das Haus des Gebets da sein?",
+       "antwort": "Für alle Völker (11,17)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was passt für Jesus wohl nicht zu einem Haus des Gebets?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-5",
+     "titel": "Am Sabbat, vor dem Stadttor, am Fluss.",
+     "stellen": [
+      {
+       "text": "Apg 16,13–15",
+       "usfm": "ACT.16.13-ACT.16.15"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Paulus und seine Begleiter setzen sich und reden mit den Frauen, die zusammengekommen sind. Dass dabei gebetet wird, erzählt der Text nicht."
+      },
+      {
+       "art": "beobachten",
+       "text": "Lydia handelt mit Purpur und verehrt Gott. Lukas schreibt, der Herr habe ihr das Herz geöffnet. Sie und ihr Haus werden getauft (16,14–15)."
+      },
+      {
+       "art": "damals",
+       "text": "Das griechische Wort proseuché heisst Gebet und auch Gebetsstätte. Ob am Fluss ein Haus stand oder man im Freien betete, ist offen. Auch die Handschriften gehen auseinander: Entweder vermuteten Paulus und seine Begleiter dort eine Gebetsstätte, oder man pflegte dort zu beten. Auch in einem Beschluss der Stadt Halikarnass, den der jüdische Geschichtsschreiber Josephus überliefert, geht es um das Beten der Juden am Meer (Jüdische Altertümer 14,258).",
+       "quellen": [
+        "Q-kommentare-apg16",
+        "Q-josephus"
+       ]
+      },
+      {
+       "art": "entdecken",
+       "frage": "Aus welcher Stadt kommt Lydia?",
+       "antwort": "Aus Thyatira (16,14)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Was könnte einen Ort zu einem Ort zum Beten machen?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-6",
+     "titel": "Mitternacht im Gefängnis, und zwei singen.",
+     "stellen": [
+      {
+       "text": "Apg 16,22–26",
+       "usfm": "ACT.16.22-ACT.16.26"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Paulus und Silas sind geschlagen worden, ihre Füsse stecken im Block (16,22–24)."
+      },
+      {
+       "art": "beobachten",
+       "text": "Sie beten und singen Gott Loblieder. Worum sie bitten, steht nicht da."
+      },
+      {
+       "art": "beobachten",
+       "text": "Danach bebt die Erde, und die Türen gehen auf (16,26)."
+      },
+      {
+       "art": "entdecken",
+       "frage": "Wer hört ihnen zu?",
+       "antwort": "Die anderen Gefangenen (16,25)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Wie klingt dieses Singen wohl für die, die zuhören?"
+      }
+     ]
+    },
+    {
+     "id": "LP-J13-T4-L02-7",
+     "titel": "Kein Ort, dafür jede Zeit.",
+     "stellen": [
+      {
+       "text": "Ps 62,9",
+       "usfm": "PSA.62.8"
+      }
+     ],
+     "teile": [
+      {
+       "art": "beobachten",
+       "text": "Der Psalm ruft das Volk auf, Gott zu jeder Zeit zu vertrauen und ihm das Herz auszuschütten."
+      },
+      {
+       "art": "beobachten",
+       "text": "Vorher redet er davon, vor Gott still zu sein (62,2.6)."
+      },
+      {
+       "art": "weiterdenken",
+       "text": "Still sein oder das Herz ausschütten: Der Psalm kennt beides. Wie liest du das nebeneinander?"
+      }
+     ]
+    }
+   ],
+   "schluss": "Welcher dieser Orte ist dir vertraut, welcher fremd?",
+   "lesarten": [
+    {
+     "titel": "Besondere Orte",
+     "text": "Für die katholische Kirche ist das Gotteshaus der eigentliche Ort für das liturgische Gebet der Pfarrgemeinde. Für das persönliche Gebet nennt sie auch eine Gebetsecke zu Hause; die Wahl des Ortes sei nicht gleichgültig. Das reformierte Westminster-Bekenntnis sagt, seit dem Evangelium mache kein Ort und keine Richtung das Gebet annehmbarer. Gott sei überall anzubeten, in Geist und Wahrheit (vgl. Joh 4,21–24): zu Hause, allein und in der Versammlung der Gemeinde.",
+     "quellen": [
+      "Q-katechismus-2691",
+      "Q-westminster"
+     ]
+    },
+    {
+     "titel": "Was Beten bewirkt",
+     "text": "Der katholische Katechismus nennt das Beten ein Mitwirken mit Gottes Vorsehung. Die erste Antwort auf die Bitte sei, dass sich das betende Herz verwandelt. Wer mit Jesus verbunden betet, erhalte aber auch, worum er in seinem Namen bittet, vor allem den Heiligen Geist. Dem Philosophen Søren Kierkegaard wird der Satz zugeschrieben, das Gebet solle nicht Gott beeinflussen, sondern den Menschen verändern, der betet. Die Erzählungen selbst versprechen nicht, dass Beten aus jeder Not rettet: Daniel überlebt (Dan 6,23–24), Stephanus betet und stirbt (Apg 7,59–60).",
+     "quellen": [
+      "Q-katechismus-2738",
+      "Q-kierkegaard"
+     ]
+    }
+   ],
+   "hinweis": "Die Stellen zeigen Verschiedenes: Daniel kniet und betet dreimal am Tag, Paulus und Silas singen, der Psalm kennt Stille und Ausschütten. Keine Stelle macht eine Form zur Regel."
+  }
+ ],
+ "quellen": [
+  {
+   "id": "Q-net-jer31",
+   "angabe": "NET Bible, Anmerkungen zu Jer 31,2–3 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/Jer%2031.3"
+  },
+  {
+   "id": "Q-net-jes65",
+   "angabe": "NET Bible, Anmerkung zu Jes 65,20 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/Isa%2065.20"
+  },
+  {
+   "id": "Q-net-hes47",
+   "angabe": "NET Bible, Anmerkung zu Hes 47,8 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/Eze%2047.8"
+  },
+  {
+   "id": "Q-kommentare-hes47",
+   "angabe": "Kommentare zu Hes 47,8 mit Hinweis auf Josephus, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/commentaries/ezekiel/47-8.htm"
+  },
+  {
+   "id": "Q-net-mt13",
+   "angabe": "NET Bible, Anmerkung zu Mt 13,33 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/Matt%2013.33"
+  },
+  {
+   "id": "Q-net-1joh4",
+   "angabe": "NET Bible, Anmerkung zu 1Joh 4,10 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/1%20John%204.10"
+  },
+  {
+   "id": "Q-net-offb21",
+   "angabe": "NET Bible, Anmerkung zu Offb 21,1 (englisch)",
+   "link": "https://biblia.com/bible/gs-netbible/Rev%2021.1"
+  },
+  {
+   "id": "Q-louw-nida",
+   "angabe": "Louw und Nida zum Mass saton, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/greek/4568.htm"
+  },
+  {
+   "id": "Q-schwoebel",
+   "angabe": "Christoph Schwöbel, Vortrag zur Rechtfertigungslehre vor der Württembergischen Landessynode, 2017",
+   "link": "https://www.elk-wue.de/fileadmin/Downloads/Wir/Synode/2017/02_Sommertagung/Berichte_und_Reden/TOP_15_-_Schwerpunkttag_-_Christoph_Schwoebel.pdf"
+  },
+  {
+   "id": "Q-carson",
+   "angabe": "Besprechung von D. A. Carson, The Difficult Doctrine of the Love of God, in: Modern Reformation (englisch)",
+   "link": "https://solamedia.org/articles/the-difficult-doctrine-of-the-love-of-god-by-d-a-carson/"
+  },
+  {
+   "id": "Q-ekd-kreuz",
+   "angabe": "evangelisch.de, Bericht über den EKD-Grundlagentext «Für uns gestorben», 2015",
+   "link": "https://www.evangelisch.de/inhalte/120735/03-04-2015/kreuzigung-jesus-christus-fuer-uns-gestorben-grundlagentext-der-ekd"
+  },
+  {
+   "id": "Q-leuenberg",
+   "angabe": "Leuenberger Kirchengemeinschaft, Kirche und Israel, 2001 (englische Fassung)",
+   "link": "https://www.jcrelations.net/fr/article/church-and-israel-a-contribution-from-the-reformation-churches-in-europe-to-the-relationship-between-christians-and-jews.pdf"
+  },
+  {
+   "id": "Q-nostra-aetate",
+   "angabe": "Zweites Vatikanisches Konzil, Nostra aetate, Nr. 4, 1965",
+   "link": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_ge.html"
+  },
+  {
+   "id": "Q-calvin",
+   "angabe": "Johannes Calvin, Auslegung zu Mt 13,24–43 (englische Übersetzung bei Bible Hub)",
+   "link": "https://biblehub.com/commentaries/calvin/matthew/13.htm"
+  },
+  {
+   "id": "Q-scofield",
+   "angabe": "Scofield Reference Notes zu Mt 13, zu Jes 65 in der Anmerkung zu Mt 13,44 (englisch)",
+   "link": "https://sermonindex.net/commentary/scofield/MAT/13"
+  },
+  {
+   "id": "Q-gibbs",
+   "angabe": "Jeffrey Gibbs, Parables of Atonement and Assurance: Matthew 13:44–46, in: Concordia Theological Quarterly 51, 1987 (englisch)",
+   "link": "https://media.ctsfw.edu/Item/GetFullText/189"
+  },
+  {
+   "id": "Q-trench",
+   "angabe": "Richard C. Trench, Notes on the Parables of our Lord, Kapitel zu den Arbeitern im Weinberg (englisch)",
+   "link": "https://sermonindex.net/books/trench-richard-notes-on-the-parables-of-our-lord/10"
+  },
+  {
+   "id": "Q-rechtfertigung",
+   "angabe": "Lutherischer Weltbund und katholische Kirche, Gemeinsame Erklärung zur Rechtfertigungslehre, Nr. 15 und 37–39, 1999",
+   "link": "https://www.unifr.ch/iso/de/assets/public/files/Lehre/Referenztexte/Westkirche/GE_1999.pdf"
+  },
+  {
+   "id": "Q-kommentare-mk10",
+   "angabe": "Cambridge Bible und Pulpit Commentary zu Mk 10,14, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/commentaries/mark/10-14.htm"
+  },
+  {
+   "id": "Q-schwier",
+   "angabe": "Helmut Schwier, Predigt zu Mk 10,13–16, Universität Heidelberg, 2015",
+   "link": "https://backend.theologie.uni-heidelberg.de/de/dokumente/18102015-prof-dr-helmut-schwier-ueber-mk-1013-16/download"
+  },
+  {
+   "id": "Q-lima",
+   "angabe": "Ökumenischer Rat der Kirchen, Taufe, Eucharistie und Amt (Lima-Text), Taufe Nr. 11, 1982 (englisch)",
+   "link": "https://www.oikoumene.org/sites/default/files/Document/FO1982_111_en.pdf"
+  },
+  {
+   "id": "Q-katechismus-390",
+   "angabe": "Katechismus der Katholischen Kirche, Nr. 390 (englische Fassung)",
+   "link": "https://www.vatican.va/archive/ENG0015/__P1C.HTM"
+  },
+  {
+   "id": "Q-chicago",
+   "angabe": "Chicago-Erklärung zur biblischen Hermeneutik, Artikel XXII, 1982 (englisch)",
+   "link": "https://library.dts.edu/Pages/TL/Special/ICBI_2.pdf"
+  },
+  {
+   "id": "Q-ekd-schoepfung",
+   "angabe": "EKD-Texte 94, Weltentstehung, Evolutionstheorie und Schöpfungsglaube in der Schule, Abschnitt 2.1, 2008",
+   "link": "https://www.ekd.de/ekd_de/ds_doc/ekd_texte_94.pdf"
+  },
+  {
+   "id": "Q-jerusalem",
+   "angabe": "Besprechung von David L. Turner und Robert H. Gundry zum neuen Jerusalem, in: Affirmation & Critique, 1998 (englisch)",
+   "link": "https://www.affcrit.com/pdfs/1998/03/98_03_br.pdf"
+  },
+  {
+   "id": "Q-heide",
+   "angabe": "Gale Z. Heide, What is New about the New Heaven and the New Earth?, in: JETS 40, 1997 (englisch)",
+   "link": "https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_40_40-1_40-1-pp037-056_JETS.pdf"
+  },
+  {
+   "id": "Q-beale",
+   "angabe": "G. K. Beale, An Amillennial Response to a Premillennial View of Isaiah 65:20, in: JETS 61, 2018 (englisch)",
+   "link": "https://etsjets.org/wp-content/uploads/2018/09/files_JETS-PDFs_61_61-3_JETS_61.3_461-492_Beale.pdf"
+  },
+  {
+   "id": "Q-barnes",
+   "angabe": "Albert Barnes zu Jes 65,18, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/commentaries/isaiah/65-18.htm"
+  },
+  {
+   "id": "Q-henry",
+   "angabe": "Matthew Henry zu Hes 47, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/commentaries/ezekiel/47-1.htm"
+  },
+  {
+   "id": "Q-kommentare-apg16",
+   "angabe": "Expositor’s Greek Testament und Cambridge Bible zu Apg 16,13, wiedergegeben bei Bible Hub (englisch)",
+   "link": "https://biblehub.com/commentaries/acts/16-13.htm"
+  },
+  {
+   "id": "Q-josephus",
+   "angabe": "Josephus, Jüdische Altertümer 14,258 (englische Übersetzung von Whiston)",
+   "link": "https://lexundria.com/j_aj/14.258/wst"
+  },
+  {
+   "id": "Q-katechismus-2691",
+   "angabe": "Katechismus der Katholischen Kirche, Nr. 2691 (englische Fassung)",
+   "link": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_3/guides_for_prayer.html"
+  },
+  {
+   "id": "Q-westminster",
+   "angabe": "Westminster-Bekenntnis, Kapitel 21, Abschnitt 6 (englisch)",
+   "link": "https://opc.org/wcf.html"
+  },
+  {
+   "id": "Q-katechismus-2738",
+   "angabe": "Katechismus der Katholischen Kirche, Nr. 2738–2741 (englische Fassung)",
+   "link": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html"
+  },
+  {
+   "id": "Q-kierkegaard",
+   "angabe": "Karen Wright Marsh über das Beten bei Søren Kierkegaard, in: America, 2020 (englisch)",
+   "link": "https://www.americamagazine.org/faith/2020/02/28/startling-prayer-life-soren-kierkegaard/"
+  }
+ ]
+}
