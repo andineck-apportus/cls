@@ -34,7 +34,7 @@
       },
       {
        "art": "beobachten",
-       "text": "Im selben Kapitel stehen auch harte Sätze: der Befehl, die Völker des Landes zu vernichten (7,1–5), und dass Gott denen vergilt, die ihn hassen (7,10). Wie das zur Liebe in Vers 8 passt, erklärt das Kapitel nicht. Viele Lesende macht das ratlos."
+       "text": "Im selben Kapitel stehen auch harte Sätze: Israel soll die Völker des Landes vernichten (7,1–2). Als Grund steht da, dass Israel sonst anderen Göttern dienen würde (7,4). Und Gott vergilt denen, die ihn hassen, und lässt sie umkommen (7,10). Wie das zur Liebe in Vers 8 passt, sagt das Kapitel nicht. Das kann ratlos machen."
       },
       {
        "art": "entdecken",
@@ -96,7 +96,7 @@
      "teile": [
       {
        "art": "hinweis",
-       "text": "Der Text verlangt nicht, Gewalt auszuhalten oder zu verschweigen. Wer geplagt, bedroht oder geschlagen wird, darf Hilfe holen: bei jemandem, dem du vertraust, oder in der Schweiz Tag und Nacht unter der Nummer 147."
+       "text": "In diesen Versen steht nicht, dass du Gewalt aushalten oder verschweigen musst. Wenn du geplagt, bedroht oder geschlagen wirst, darfst du Hilfe holen: bei jemandem, dem du vertraust, oder in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand)."
       },
       {
        "art": "beobachten",
@@ -225,7 +225,7 @@
      ]
     }
    ],
-   "schluss": "Welcher Satz aus den sechs Stellen bleibt dir, und bei welchem sträubt sich etwas in dir?",
+   "schluss": "Welcher Satz aus den sechs Stellen bleibt dir? Gibt es einen, bei dem sich etwas in dir sträubt?",
    "lesarten": [
     {
      "titel": "Ist Gottes Liebe bedingungslos?",
@@ -236,8 +236,15 @@
      ]
     },
     {
+     "titel": "Das kleinste Volk",
+     "text": "Nach 5Mo 7,7 hat Gott Israel nicht gewählt, weil es gross ist. Der jüdische Ausleger Raschi (11. Jahrhundert) kennt zwei Arten, das zu lesen. Wörtlich geht es um die Zahl der Menschen. Nach einer alten jüdischen Auslegung geht es um die Haltung: Israel macht sich nicht gross, wenn Gott ihm Gutes tut, so wie Abraham sich Staub und Asche nannte (1Mo 18,27).",
+     "quellen": [
+      "Q-raschi-5mo7"
+     ]
+    },
+    {
      "titel": "Wie Jesu Tod rettet",
-     "text": "In 1Joh 4,10 steht das griechische Wort hilasmós, meist mit Sühne übersetzt: Etwas steht zwischen Gott und den Menschen, und Gott selbst räumt es aus. Wie das geschieht, wird verschieden verstanden. Die einen sagen: Jesu Opfer nimmt die Sünden weg und wendet Gottes Zorn ab. Andere sagen: Gemeint ist nicht Strafe oder Ausgleich, sondern Vergebung und Versöhnung.",
+     "text": "In 1Joh 4,10 steht das griechische Wort hilasmós, oft mit Sühne oder Versöhnung übersetzt: Sünden stehen zwischen Gott und den Menschen, und Gott selbst räumt aus dem Weg, was trennt. Wie das geschieht, wird verschieden verstanden. Die einen sagen: Jesu Opfer nimmt die Sünden weg und wendet Gottes Zorn ab. Andere sagen: Gottes Zorn muss nicht besänftigt werden. Sühne meint nicht Strafe oder Ausgleich, sondern Vergebung und Versöhnung. Dass Gott aus Liebe handelt, steht im Vers selbst.",
      "quellen": [
       "Q-net-1joh4",
       "Q-ekd-kreuz"
@@ -282,7 +289,7 @@
       },
       {
        "art": "beobachten",
-       "text": "In dieser Erklärung redet er vom Feuerofen und davon, dass die Gerechten leuchten werden. Das ist ein hartes Bild. Getrennt wird erst am Ende, und es tun die Engel, nicht die Menschen (13,39–43)."
+       "text": "In dieser Erklärung werfen Engel die, die Unrecht tun, in den Feuerofen, und die Gerechten leuchten wie die Sonne (13,41–43). Der Satz vom Feuerofen ist hart. Getrennt wird erst am Ende, und zwar von den Engeln, die der Menschensohn schickt (13,39–41). Die Knechte sollen es nicht selbst tun (13,28–30)."
       },
       {
        "art": "entdecken",
@@ -470,7 +477,7 @@
     },
     {
      "titel": "Der Feuerofen",
-     "text": "Wie sind solche Bilder vom Gericht gemeint? Die katholische Kirche versteht die Hölle als ewige Trennung von Gott und sagt zugleich, dass Gott niemanden dafür bestimmt. Unter Evangelikalen denken die meisten an eine Strafe ohne Ende, eine Minderheit an ein endgültiges Vergehen. Andere hoffen, dass Gott sich am Ende mit allen versöhnt. Alle berufen sich auf die Bibel.",
+     "text": "Was meint Jesus mit dem Feuerofen? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass die Strafe nie aufhört. Die katholische Kirche lehrt das bis heute; am schwersten wiegt für sie die ewige Trennung von Gott. Sie sagt auch: Gott bestimmt niemanden dafür, der Mensch wendet sich selbst ab. Unter Evangelikalen denken die meisten ebenfalls an eine Strafe ohne Ende, eine beachtliche Minderheit an ein endgültiges Vergehen. Andere hoffen, dass Gott sich am Ende mit allen versöhnt. Alle berufen sich auf die Bibel.",
      "quellen": [
       "Q-katechismus-1033",
       "Q-ea-hoelle",
@@ -479,7 +486,7 @@
     },
     {
      "titel": "Sauerteig",
-     "text": "Viele denken an das Wachsen des Reichs, das klein beginnt und alles durchdringt. Andere hören eine Warnung vor falscher Lehre, weil Sauerteig in der Bibel sonst oft für Schlechtes steht.",
+     "text": "Viele denken an das Wachsen des Reichs, das klein beginnt und alles durchdringt. Andere hören eine Warnung vor falscher Lehre, weil Sauerteig an anderen Stellen für etwas Schlechtes steht (Mt 16,6; 1Kor 5,6–8).",
      "quellen": [
       "Q-net-mt13",
       "Q-scofield"
@@ -502,7 +509,7 @@
     },
     {
      "titel": "Lohn und Gnade",
-     "text": "Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. Katholiken sagen, guten Werken sei ein Lohn verheissen. Lutheraner reden lieber von Früchten als von Verdiensten. In einer gemeinsamen Erklärung von 1999, die nicht von diesem Gleichnis handelt, sagen beide: Dass Gott einen Menschen gerecht spricht, ist Geschenk.",
+     "text": "Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. 1999 haben Lutheraner und Katholiken gemeinsam erklärt: Gott nimmt Menschen aus Gnade an, nicht weil sie es verdient haben. Verschieden reden sie weiterhin von guten Werken. Katholiken nennen sie verdienstlich und meinen damit, dass ihnen in der Bibel ein Lohn versprochen ist. Lutheraner sprechen nicht von eigenen Verdiensten und nennen das ewige Leben einen unverdienten Lohn. Von diesem Gleichnis handelt die Erklärung nicht.",
      "quellen": [
       "Q-rechtfertigung"
      ]
@@ -681,8 +688,8 @@
     ]
    },
    "fuer_kleine_kinder": {
-    "hinweis": "Nach Mk 10,13–16, ohne Zusätze. Vers 15 ist weggelassen. Der Rest der Seite ist für grössere Kinder und Erwachsene.",
-    "text": "Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber seine Freunde schimpfen. Jesus sieht das und wird ärgerlich über seine Freunde. Er sagt zu ihnen: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Kindern wie ihnen gehört Gottes Reich. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.",
+    "hinweis": "Nach Mk 10,13–16. Die Jünger heissen hier Freunde, und wir sagen dazu, dass Jesus sich über sie ärgert, nicht über die Kinder. Vers 15 ist weggelassen. Der Rest der Seite ist für grössere Kinder und Erwachsene.",
+    "text": "Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber seine Freunde schimpfen. Jesus sieht das und wird ärgerlich über seine Freunde. Er sagt zu ihnen: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Solchen wie ihnen gehört Gottes Reich. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.",
     "frage": "Wie nimmt Jesus die Kinder in die Arme? Zeig es."
    },
    "schluss": "Lies die drei Fassungen hintereinander. Welche Einzelheit möchtest du behalten?",
@@ -880,7 +887,7 @@
       },
       {
        "art": "beobachten",
-       "text": "Vers 8 zählt Menschen auf, deren Anteil der brennende See ist, und nennt das den zweiten Tod. Das ist hart zu lesen. Kurz vorher steht, dass Gott den Durstigen umsonst vom Wasser des Lebens gibt (21,6)."
+       "text": "Vers 8 zählt Menschen auf, unter ihnen Mörder, Götzendiener und alle Lügner. Ihr Anteil ist der brennende See, und der heisst der zweite Tod. Das ist hart zu lesen. Wie Christen es verstehen, steht unten bei «Der brennende See»."
       },
       {
        "art": "entdecken",
@@ -978,7 +985,7 @@
    "lesarten": [
     {
      "titel": "Bild oder Beschreibung",
-     "text": "Die katholische Kirche sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Viele Evangelikale lesen 1Mo 1 bis 11 als Bericht von Tatsachen. Andere evangelische Christen lesen in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 verstehen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk.",
+     "text": "Die katholische Kirche sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Eine Konferenz von Evangelikalen hat 1982 erklärt, 1Mo 1 bis 11 berichte Tatsachen. Andere evangelische Christen lesen in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 verstehen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk.",
      "quellen": [
       "Q-katechismus-390",
       "Q-chicago",
@@ -996,7 +1003,7 @@
     },
     {
      "titel": "Noch Tod oder kein Tod",
-     "text": "In Jes 65,20 wird noch gestorben, in Offb 21,4 nicht mehr. Für sich gelesen, spricht Jesaja von einem sehr langen Leben auf der Erde. Wer beide Texte verbindet, tut es verschieden: Manche denken bei Jesaja an eine begrenzte Friedenszeit (die tausend Jahre in Offb 20), nach der erst die neue Schöpfung ohne Tod kommt. Andere lesen den Vers als Bild für ein Leben, das gar nicht mehr endet.",
+     "text": "In Jes 65,20 wird noch gestorben, in Offb 21,4 nicht mehr. Der jüdische Gelehrte David Kimchi liest Jesaja für sich: Die Menschen leben mehrere hundert Jahre, aber nicht ohne Ende. Christen, die beide Texte verbinden, tun es verschieden: Manche denken bei Jesaja an eine begrenzte Friedenszeit (die tausend Jahre in Offb 20), nach der erst die neue Schöpfung ohne Tod kommt. Andere lesen den Vers als Bild für ein Leben, das gar nicht mehr endet.",
      "quellen": [
       "Q-beale",
       "Q-kimchi"
@@ -1004,7 +1011,7 @@
     },
     {
      "titel": "Für wen",
-     "text": "Jesaja und Hesekiel reden zu Israel. Der jüdische Gelehrte David Kimchi versteht Jes 65,20 um das Jahr 1200 so: In Jerusalem und im ganzen Land werden Menschen wieder mehrere hundert Jahre alt, wie am Anfang der Welt. Das Wasser aus Hes 47 macht nach alter jüdischer Auslegung salziges Wasser süss, bis ins Tote Meer und ins grosse Meer. Unter Christen denken die einen an die Wiederherstellung Israels, andere an die Kirche oder an das Evangelium, das von Jerusalem ausgeht.",
+     "text": "Jesaja und Hesekiel reden zu Israel. Der jüdische Gelehrte David Kimchi versteht Jes 65,20 um das Jahr 1200 so: In Jerusalem und im ganzen Land werden die Menschen aus Israel wieder mehrere hundert Jahre alt, wie am Anfang der Welt. Vom Wasser aus Hes 47 sagt eine alte jüdische Auslegung, dass es bis ins Tote Meer und in das grosse Meer fliesst, das die Erde umgibt, und das salzige Wasser süss macht. Unter Christen denken die einen an die Wiederherstellung Israels, andere an die Kirche oder an das Evangelium, das von Jerusalem ausgeht.",
      "quellen": [
       "Q-kimchi",
       "Q-raschi",
@@ -1015,7 +1022,7 @@
     },
     {
      "titel": "Der brennende See",
-     "text": "Wer Offb 21,8 liest, fragt vielleicht: Was geschieht mit denen, die draussen sind? Nach katholischer Lehre ist die Hölle die ewige Trennung von Gott, und Gott bestimmt niemanden dazu. Die meisten Evangelikalen denken an eine Strafe, die nicht aufhört, einige an ein Ende für immer. Andere Christen hoffen auf Versöhnung für alle. Der Vers selbst spricht vom zweiten Tod und erklärt ihn nicht weiter.",
+     "text": "Was geschieht mit denen, die Offb 21,8 aufzählt? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass ihre Strafe nie aufhört. So lehrt es auch die katholische Kirche; am schwersten wiegt für sie die ewige Trennung von Gott, und Gott bestimmt niemanden dafür. Die meisten Evangelikalen sehen es ebenfalls so, eine beachtliche Minderheit denkt an ein Ende für immer. Andere Christen hoffen auf Versöhnung für alle. Der Vers selbst nennt den See den zweiten Tod und erklärt das nicht weiter.",
      "quellen": [
       "Q-katechismus-1033",
       "Q-ea-hoelle",
@@ -1091,7 +1098,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Viele brauchen ihn, und er zieht sich zurück, immer wieder. Wohin gehst du, wenn dir alles zu viel wird?"
+       "text": "Viele wollen zu ihm, und er zieht sich zurück und betet, immer wieder. Wohin gehst du, wenn du Ruhe brauchst?"
       }
      ]
     },
@@ -1214,6 +1221,10 @@
       }
      ],
      "teile": [
+      {
+       "art": "hinweis",
+       "text": "Paulus und Silas werden geschlagen (16,22–23). Gleich nach dem Abschnitt will sich der Wärter töten (16,27). Paulus hält ihn davon ab, und am Schluss deckt der Wärter ihnen den Tisch (16,34). Wenn du selbst manchmal nicht mehr leben willst, rede mit jemandem, dem du vertraust, oder ruf an: in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand)."
+      },
       {
        "art": "beobachten",
        "text": "Paulus und Silas sind geschlagen worden, ihre Füsse stecken im Block (16,22–24)."
@@ -1484,6 +1495,11 @@
    "id": "Q-fragen-hoelle",
    "angabe": "fragen.evangelisch.de, Gibt es eine Hölle?",
    "link": "https://fragen.evangelisch.de/frage/3506/gibt-es-eine-holle"
+  },
+  {
+   "id": "Q-raschi-5mo7",
+   "angabe": "Raschi, Kommentar zu 5Mo 7,7, bei Sefaria (hebräisch und englisch)",
+   "link": "https://www.sefaria.org/Rashi_on_Deuteronomy.7.7"
   }
  ]
 }
