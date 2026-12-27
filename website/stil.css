@@ -2,12 +2,15 @@
 @font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(schriften/literata-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
 @font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(schriften/literata-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
 @font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(schriften/figtree.ttf) format("truetype")}
+/* Hell: Magenta ist die Fläche, die Treppe weiss. Dunkel: neutrale Grautöne ohne Farbstich, Magenta nur noch als Figur (Treppe, Knopf, Karte). */
 :root{color-scheme:light dark;
-  --feld:#cd0067;--tief:light-dark(#430a28,#2d0a1c);--gelb:#ffd84a;
-  --grund:light-dark(#fff,#160a11);--zart:light-dark(#fdf0f6,#25111c);--ink:light-dark(#210d18,#f9eff4);--ink2:light-dark(#6b5460,#c6b0bb);
-  --linie:light-dark(#efdce5,#43283a);--link:light-dark(#b8005c,#ff86bb);
+  --marke:#cd0067;--feld:light-dark(#cd0067,#1f1f1f);--stufe:light-dark(#fff,#cd0067);--kn:light-dark(#fff,#cd0067);--knt:light-dark(#a30052,#fff);
+  --tief:light-dark(#430a28,#1f1f1f);--gelb:#ffd84a;
+  --grund:light-dark(#fff,#141414);--zart:light-dark(#fdf0f6,#242424);--ink:light-dark(#210d18,#f2f2f2);--ink2:light-dark(#6b5460,#b8b8b8);
+  --linie:light-dark(#efdce5,#3a3a3a);--link:light-dark(#b8005c,#ff8cb0);
   --lese:Literata,"Iowan Old Style",Palatino,Georgia,serif;--ui:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --rand:max(20px,5vw)}
+:root[data-ansicht=hell]{color-scheme:light}:root[data-ansicht=dunkel]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
 body{margin:0;background:var(--grund);color:var(--ink);font:17px/1.55 var(--ui);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -29,6 +32,8 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 .kopf nav{display:flex;gap:4px;margin-inline:-12px}
 .kopf nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;font-weight:600;text-decoration:none}
 .kopf nav a:hover,.kopf nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+.ansicht{display:none;place-items:center;width:44px;height:44px;margin:0 -10px 0 -22px;border-radius:50%}[data-ansicht] .ansicht{display:grid}.ansicht:hover{background:#ffffff26}
+.ansicht svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}[data-ansicht=hell] .sonne,[data-ansicht=dunkel] .mond{display:none}
 
 /* Startfeld: links die Frage, rechts wächst die Treppe der Alter */
 .buehne{display:grid;padding:0 var(--rand)}.buehne>.innen{width:100%;display:grid}
@@ -37,13 +42,13 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 .frage .gross{margin:clamp(16px,3vh,30px) 0 0;font:500 clamp(32px,4.5vw,56px)/1.12 var(--lese);letter-spacing:-.015em;text-wrap:balance}
 .knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .kn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:650;text-decoration:none}
-.feld .kn{background:#fff;color:#a30052}.feld .kn.leise{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffffa6}
+.feld .kn{background:var(--kn);color:var(--knt)}.feld .kn.leise{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffffa6}
 .kn:hover{text-decoration:underline;text-underline-offset:4px}
 .antwort{margin-top:20px;min-height:58px;font:500 20px/1.45 var(--lese)}.antwort a{display:inline-block;padding:4px 0;font:600 16px/1.5 var(--ui)}
 .treppe{align-self:end}.treppe h2{font-size:20px;font-weight:700;letter-spacing:0}.treppe p{font-size:16px}
 .stufen{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:18px 5px;align-items:end;margin-top:16px}
 .stufen a{display:flex;flex-direction:column;justify-content:flex-end;gap:5px;min-height:44px;text-align:center;font-weight:750;font-size:19px;line-height:1;text-decoration:none}
-.stufen a::after{content:"";height:calc(24px + var(--i)*8px);background:#fff;border-radius:6px 6px 0 0;transition:background .15s}
+.stufen a::after{content:"";height:calc(24px + var(--i)*8px);background:var(--stufe);border-radius:6px 6px 0 0;transition:background .15s}
 .stufen a:hover::after,.stufen a:focus-visible::after,.stufen [aria-current]::after{background:var(--gelb)}
 @media(min-width:900px){
   .buehne>.innen{min-height:clamp(560px,76vh,720px)}.buehne>.innen>*{grid-area:1/1}
@@ -73,7 +78,7 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 .suche{display:grid;gap:14px;margin-bottom:12px}
 .suche input{width:100%;max-width:30rem;height:52px;padding:0 20px;border:2px solid var(--ink2);border-radius:26px;background:var(--grund)}.suche input::placeholder{color:var(--ink2);opacity:1}
 .wahl{display:flex;flex-wrap:wrap;gap:8px}.wahl button{min-height:44px;padding:0 17px;border-radius:22px;background:var(--zart);font-weight:600;font-size:16px}
-.wahl button[aria-pressed=true]{background:var(--feld);color:#fff}
+.wahl button[aria-pressed=true]{background:var(--marke);color:#fff}
 .stand{color:var(--ink2);min-height:1.6em}.gruppe{padding-top:38px}.gruppe h2{font-size:27px;margin-bottom:10px}
 .impulse li{border-top:1px solid var(--linie)}.impulse a{align-items:baseline;justify-content:space-between;gap:4px 20px;padding:12px 0;color:var(--ink)}.impulse b{font-weight:500}.impulse span{flex:none;max-width:45%;font:15px/1.4 var(--ui);color:var(--ink2);text-align:right}
 @media(min-width:860px){.impulse{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}
@@ -87,7 +92,7 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 .teil h2 span{font-weight:400;color:var(--ink2)}.teil h2 span::before{content:"· "}.teil p,.teil summary{margin-top:6px;font:20px/1.6 var(--lese);text-wrap:pretty}
 .teil.einstieg p{font-size:clamp(23px,2.5vw,29px);line-height:1.38;font-weight:500}
 .teil.hinweis{padding:18px 22px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--linie)}.teil.hinweis p{font:17px/1.55 var(--ui)}
-.teil.weiterdenken+.weiterdenken{margin-top:-20px}.teil.weiterdenken{padding:clamp(24px,3vw,36px);border-radius:18px;background:var(--feld);color:#fff}.teil.weiterdenken h2 span{color:#fff}.teil.weiterdenken p{font-size:clamp(21px,2.1vw,25px);line-height:1.42;font-weight:500}
+.teil.weiterdenken+.weiterdenken{margin-top:-20px}.teil.weiterdenken{padding:clamp(24px,3vw,36px);border-radius:18px;background:var(--marke);color:#fff}.teil.weiterdenken h2 span{color:#fff}.teil.weiterdenken p{font-size:clamp(21px,2.1vw,25px);line-height:1.42;font-weight:500}
 details summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
 summary .zeig{display:flex;width:fit-content;align-items:center;min-height:44px;margin-top:10px;padding:0 20px;border-radius:22px;background:var(--zart);color:var(--link);font:650 16px/1 var(--ui)}
 summary .zeig::after{content:"Antwort zeigen"}[open] summary .zeig::after{content:"Antwort verbergen"}
@@ -100,12 +105,15 @@ summary .zeig::after{content:"Antwort zeigen"}[open] summary .zeig::after{conten
 .reihe+.reihe{margin-top:clamp(40px,5vw,64px)}.reihe .rk{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:12px}.reihe .rk p{color:var(--ink2)}
 .reihe li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 10px;padding:12px 0;border-top:1px solid var(--linie)}
 .reihe label{display:grid;place-items:start center;height:100%;padding-top:2px;cursor:pointer}.reihe input{appearance:none;width:28px;height:28px;margin:0;border:2px solid var(--ink2);border-radius:8px;display:grid;place-items:center;cursor:pointer}
-.reihe input:checked{background:var(--feld);border-color:var(--feld)}.reihe input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.reihe input:checked{background:var(--marke);border-color:var(--marke)}.reihe input:checked::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
 .reihe b{font:500 20px/1.4 var(--lese)}.reihe .st{display:flex;flex-wrap:wrap;gap:0 18px;font-size:16px}.reihe .st a{padding:5px 0;color:var(--link);text-underline-offset:4px}.reihe .st a.im{color:var(--ink);font-weight:600}
 
-.text{max-width:42rem}.text h2{font-size:26px;margin:40px 0 10px}.text h2:first-child{margin-top:0}.text p+p{margin-top:12px}.text li{padding:5px 0 5px 22px;position:relative}.text li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--feld)}.text a{color:var(--link);text-underline-offset:4px}
+.text{max-width:42rem}.text h2{font-size:26px;margin:40px 0 10px}.text h2:first-child{margin-top:0}.text p+p{margin-top:12px}.text li{padding:5px 0 5px 22px;position:relative}.text li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--marke)}.text a{color:var(--link);text-underline-offset:4px}
 
 .fuss{padding:38px var(--rand) 48px;font-size:16px}.fuss .innen{display:flex;flex-wrap:wrap;gap:20px 56px}.fuss svg{width:120px;height:43px;display:block;margin-bottom:12px}.fuss path{fill:#fff}.fuss .innen>div{flex:1 1 280px}.fuss a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px;font-weight:600}
-@media(max-width:560px){.marke span{display:none}.kopf .innen{gap:2px 12px}.kopf nav{margin-inline:-8px}.kopf nav a{padding:0 8px;font-size:16px}.marke svg{width:78px;height:28px}.impulse a{flex-direction:column}.impulse span{max-width:none;text-align:left}}
+@media(max-width:560px){.marke span{display:none}.kopf .innen{gap:2px 12px}.kopf nav{margin-inline:-8px}.kopf nav a{padding:0 8px;font-size:16px}.marke svg{width:78px;height:28px}.ansicht{margin:0 -10px 0 -4px}.impulse a{flex-direction:column}.impulse span{max-width:none;text-align:left}}
+@media(max-width:640px){.marke span{display:none}}
+@media(max-width:430px){.kopf .innen{gap:0 4px}.marke svg{width:70px;height:25px}.kopf nav{margin-inline:-6px 0}.kopf nav a{padding:0 6px;font-size:15.5px}.ansicht{width:40px;margin:0 -8px 0 -4px}}
+@media(max-width:369px){.kopf nav{order:1;width:100%}.ansicht{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.kopf nav,.fuss,.weiter,.zeig{display:none!important}.feld,.tief{background:none;color:#000}.marke path{fill:#cd0067}}
+@media print{:root,:root[data-ansicht]{color-scheme:light}.ansicht,.kopf nav,.fuss,.weiter,.zeig{display:none!important}.feld,.tief{background:none;color:#000}.marke path{fill:#cd0067}}

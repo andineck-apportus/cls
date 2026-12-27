@@ -56,8 +56,8 @@ Vorschau aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx 
 npx --yes wrangler@4 deploy
 ```
 
-- **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht, Links direkt auf die Bibelstelle.
-- **Klar CLS:** Magenta als Fläche, eigener Schriftzug, Überschriften in Figtree, die Treppe der Alter von 0 bis 15.
+- **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht (wie das Gerät, mit Sonne/Mond umschaltbar), Links direkt auf die Bibelstelle.
+- **Klar CLS:** Magenta, hell als grosse Fläche, dunkel als Treppe auf neutralem Grau ohne Farbstich; eigener Schriftzug, Überschriften in Figtree, die Treppe der Alter von 0 bis 15.
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
 - **Vor dem Aufschalten nötig:** Kontakt und Impressum, die Sperre für Suchmaschinen (`noindex`) entfernen.
 

@@ -32,15 +32,17 @@ def verse(s):
         o.add((k, c, v)); v += 1
         if v > BUCH[k]['verse'][c - 1]: c, v = c + 1, 1
     return o
+ANSICHT = (Q / 'ansicht.js').read_text(encoding='utf-8').split('\n', 1)[1].strip()  # ohne Kommentarzeile, steht direkt im Seitenkopf
+KNOPF = '<button class="ansicht" type="button" aria-label="Ansicht wechseln"><svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button>'
 def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
     """kopf = Inhalt im Magenta-Feld unter der Navigation"""
     r = '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('entdecken', 'Entdecken'), ('leseplan', 'Leseplan'), ('ueber', 'Über')))
     t = f'''<!doctype html>
 <html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(titel)}</title>
-<meta name="description" content="{h(beschreibung or 'Impulse und Lesepläne zur Bibel von der Christlichen Lebensschulung CLS.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067">
+<meta name="description" content="{h(beschreibung or 'Impulse und Lesepläne zur Bibel von der Christlichen Lebensschulung CLS.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067"><script>{ANSICHT}</script>
 <link rel="icon" href="{r}zeichen.svg" type="image/svg+xml"><link rel="stylesheet" href="{r}stil.css"></head><body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
-<div class="feld"><header class="kopf"><div class="innen"><a class="marke" href="{r or './'}" aria-label="CLS, zur Startseite">{ZEICHEN}<span>Christliche<br>Lebensschulung</span></a><nav aria-label="Hauptmenü">{nav}</nav></div></header>
+<div class="feld"><header class="kopf"><div class="innen"><a class="marke" href="{r or './'}" aria-label="CLS, zur Startseite">{ZEICHEN}<span>Christliche<br>Lebensschulung</span></a><nav aria-label="Hauptmenü">{nav}</nav>{KNOPF}</div></header>
 {kopf}</div>
 <main id="inhalt">{inhalt}</main>
 <footer class="fuss tief"><div class="innen"><div>{ZEICHEN}<p>Christliche Lebensschulung</p></div><div><p>Entwurf vom Dezember 2026. Die Inhalte sind am Bibeltext geprüft, aber noch nicht von einer Fachperson durchgesehen.</p><a href="{r}ueber/">Wie wir auswählen</a><a href="https://levelbible.pages.dev/">Level Bible</a></div></div></footer>

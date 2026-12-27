@@ -1,6 +1,13 @@
-// Alles funktioniert auch ohne Skript; es ergänzt Suche, Fragenwechsel und Häkchen.
+// Alles funktioniert auch ohne Skript; es ergänzt Ansicht, Suche, Fragenwechsel und Häkchen.
 {
 const $=(s,w=document)=>w.querySelector(s),$$=(s,w=document)=>[...w.querySelectorAll(s)];
+// Hell oder dunkel: Ohne Wahl gilt die Einstellung des Geräts (setzt website/ansicht.js im Seitenkopf)
+const A=$('.ansicht');
+if(A){
+  const nenne=()=>{const t=document.documentElement.dataset.ansicht==='dunkel'?'Helle Ansicht':'Dunkle Ansicht';A.setAttribute('aria-label',t);A.title=t;};
+  A.onclick=()=>window.clsAnsicht(document.documentElement.dataset.ansicht==='dunkel'?'hell':'dunkel');
+  document.addEventListener('cls-ansicht',nenne);nenne();
+}
 // Startseite: Antwort und nächste Frage
 const F=$('#fragen');
 if(F){
