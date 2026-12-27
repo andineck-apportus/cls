@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.1, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.2, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -105,7 +105,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 7. **Halt im selben Eintrag.** Bis 6 Jahre endet kein Abschnitt in Angst oder Trennung, wenn der Text selbst einen Trost hat.
 8. **Das Kind denkt an sich.** Wird ein Kind weggegeben, krank oder stirbt es, nimmt der Hinweis die Frage auf: «Kann mir das auch passieren?»
 9. **«Heute» weicht nicht aus und holt keine Gefahr ins Kinderzimmer.** Kein Nebenthema neben einem toten Kind, aber auch keine Überschwemmung vor dem Einschlafen.
-10. **Todeswunsch, Gewalt, Übergriff, Zwang:** ab 8 Jahren immer ein Satz, mit wem man reden kann, ab 10 Jahren mit der Nummer 147 (Schweiz, Tag und Nacht, kostenlos). Wo ein Text Ertragen oder Vergeben verlangt, steht dabei, dass niemand Gewalt aushalten muss.
+10. **Todeswunsch, Gewalt, Übergriff, Zwang:** ab 8 Jahren immer ein Satz, mit wem man reden kann, ab 10 Jahren mit der Nummer 147, immer in derselben Form: «die Nummer 147 (Schweiz, Tag und Nacht)». Bis 9 Jahre richtet sich der Satz an die Erwachsenen. Wo ein Text Ertragen oder Vergeben verlangt, steht dabei, dass niemand Gewalt aushalten muss.
 11. **Keine Reihe endet am Kreuz.** Kommt der Tod Jesu vor, kommt in derselben Reihe auch Ostern.
 
 **Wie wir reden**
@@ -116,7 +116,25 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 15. **«Heute» beginnt bei Pausenplatz, Geschwistern und Klasse,** nicht bei Steuern und Verträgen. Handy und Internet kommen nicht nur als Gefahr vor.
 16. **Länge als Richtwert:** bis 5 Jahre etwa 15 Verse, bis 9 Jahre etwa 30, bis 12 Jahre etwa 40. Ist ein Abschnitt länger, nennt der Hinweis einen Kern für heute Abend.
 17. **Impulse,** die erst Jugendlichen etwas sagen, tragen «ab 12 Jahren» (`ab`).
-18. **Lesarten in einfacher Sprache.** Die Namen der Quellen stehen unter dem Text. Bei Texten an Israel kommt auch eine jüdische Stimme vor.
+18. **Lesarten in einfacher Sprache.** Die Namen der Quellen stehen unter dem Text. Bei Texten an Israel kommt auch eine jüdische Stimme vor. Die Quellen werden nicht verkürzt: Keine Kirche bekommt eine Meinung zugeschrieben, die ihre Quelle nicht vertritt.
+
+**Aus dem Gegenlesen**
+
+19. **Hinweise sparsam.** Kündigt ein Hinweis nur die Länge an oder nichts, was erschreckt, fällt er weg; der Kern für heute Abend steht dann in der Anregung. Steht vor jedem Text eine Warnung, liest sie niemand mehr.
+20. **Der Hinweis passt zur Anregung.** Empfiehlt er, bei einem Vers aufzuhören, darf die Anregung nichts aus den Versen danach verlangen. Der empfohlene Teil enthält den schweren Vers nicht.
+21. **Der Hinweis erklärt nicht mehr, als dasteht.** Auch ein Trost braucht einen Vers. «Es wird alles gut» verspricht der Text meistens nicht.
+
+## Ergebnis der ersten Prüfung
+
+Gelesen wurden 871 Einträge: 627 Abschnitte im Leseplan, 211 Impulse, 33 Einträge der Lesepfade (5 Pfade, 28 Stationen). Die drei Rollen hat eine KI in zehn getrennten Durchgängen übernommen.
+
+| Rolle | Urteil |
+|---|---|
+| Theologie | 751 gut, 40 kann, 79 soll, 1 muss |
+| Pädagogik | 700 gut, 68 kann, 100 soll, 3 muss |
+| Mutter | 596 ja, 229 ja mit Vorbereitung, 46 nein |
+
+Daraus wurden 588 Befunde zu 370 Einträgen. Danach stehen 195 Hinweise im Leseplan und 59 bei den Impulsen, 9 Impulse gelten erst ab 12 Jahren. Die geänderten Texte hat eine andere Instanz nochmals am Bibeltext gelesen und in rund 200 Einträgen etwas berichtigt. Das Alte Testament und Teile des Neuen lagen dabei nur lateinisch vor.
 
 ## Ablauf
 

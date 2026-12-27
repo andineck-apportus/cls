@@ -12,7 +12,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 |---|---|---|---|
 | Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
 | Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
-| Leseplan | 627 Abschnitte in 80 Reihen, von 0 bis 15 Jahren, jeder mit Damals, Heute und Anregung | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
+| Leseplan | 636 Abschnitte in 80 Reihen, von 0 bis 15 Jahren, jeder mit Damals, Heute und Anregung, vor schweren Texten mit einem Hinweis | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 217 Bezüge, jeder kurz erklärt | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 14 Feste und besondere Zeiten | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |
 | Ämter und Herrscher | 145 Einträge zu Ämtern, 47 Herrscher anderer Völker | [Ansicht](ansicht/aemter.md) | [JSON](inhalte/aemter.json) |
@@ -20,8 +20,8 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 ## Was geprüft ist und was nicht
 
-- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
-- **Nicht geprüft:** Eine theologische oder pädagogische Fachperson hat die Inhalte noch nicht durchgesehen.
+- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Entdecken, Leseplan und Lesepfade sind zusätzlich in den Rollen Theologie, Pädagogik und Mutter gelesen und überarbeitet ([PRUEFUNG.md](docs/PRUEFUNG.md)). Diese Rollen hat eine KI übernommen, keine Personen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
+- **Nicht geprüft:** Eine theologische oder pädagogische Fachperson hat die Inhalte noch nicht durchgesehen, und keine Familie hat sie ausprobiert.
 - **Ohne Einzelbeleg:** Angaben unter «Damals» im Leseplan stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen. Eine Quelle zu jeder Angabe gibt es noch nicht.
 - **Offen:** Für Cäsarea Philippi, den Ölberg und Rhegion fehlen die Koordinaten.
 
