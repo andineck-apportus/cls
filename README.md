@@ -4,7 +4,7 @@ Dieses Repository enthält die Inhalte für die neue Website des Vereins CLS. Si
 
 Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl, [QUELLEN.md](QUELLEN.md) die Herkunft.
 
-**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken und Leseplan. Online ist er noch nicht.
+**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken und Leseplan. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
 
 ## Inhalte
 
@@ -49,6 +49,12 @@ python3 -m http.server 8791 --bind 127.0.0.1 --directory dist
 ```
 
 Danach ist der Entwurf unter `http://localhost:8791` zu sehen.
+
+Vorschau aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx wrangler@4 login`; Einstellungen in `wrangler.jsonc`):
+
+```bash
+npx --yes wrangler@4 deploy
+```
 
 - **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht, Links direkt auf die Bibelstelle.
 - **Klar CLS:** Magenta als Fläche, eigener Schriftzug, Überschriften in Figtree, die Treppe der Alter von 0 bis 15.
