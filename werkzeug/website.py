@@ -18,7 +18,7 @@ START = ['E-J02-T2-L01', 'E-J01-T1-L06', 'E-J13-T4-L05', 'E-J00-T2-L09', 'E-J02-
 # Startseite: je Teil der Bibel eine Frage aus einem Impuls (Titel, Frage)
 FELDER = [('Müde Arme', 'Worauf sitzt Mose, als ihm die Arme schwer werden?'), ('Ein Haus für Gott', 'Was hört man laut 1Kön 6,7 auf der Baustelle nicht?'), ('Alles hat seine Zeit', 'Wie viele Gegensatzpaare zählt Pred 3,2–8?'),
           ('Jeremia in der Zisterne', 'Womit schützt Ebed-Melech Jeremias Arme vor den Seilen?'), ('Bartimäus', 'Was wirft Bartimäus weg, als Jesus ihn ruft?'), ('Zeltmacher in Korinth', 'Wer musste Rom verlassen und wohnt jetzt in Korinth?')]
-def ht(t): return re.sub(r'Nummer 147\b', '<a href="tel:147">Nummer 147</a>', nb(t))   # Hilfe für Kinder und Jugendliche (Schweiz): am Smartphone direkt anrufen
+def ht(t): return re.sub(r'(?<!Ps )(?<!Psalm )(?<![\d,–])((?:Nummer )?(14[37]))\b(?!,\d|–)', r'<a href="tel:\2">\1</a>', nb(t))   # Hilfe für Kinder und Jugendliche (Schweiz): am Smartphone direkt anrufen
 def nb(t): return re.sub(r'\b(?:\d?[A-ZÄÖÜ][a-zäöü]+ )?\d+,\d+(?:[–.]\d+)*(?:,\d+)?', lambda m: f'<span class="nb">{m[0]}</span>' if ' ' in m[0] or '–' in m[0] else m[0], h(t))   # Stellenangaben im Text nicht umbrechen
 TEIL = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobachten', 'damals': 'Damals', 'weiterdenken': 'Weiterdenken', 'hinweis': 'Gut zu wissen'}
 ZEICHEN = re.sub(r' (role|aria-label|fill)="[^"]*"', '', (Q / 'schriftzug.svg').read_text(encoding='utf-8').strip()).replace('<svg', '<svg aria-hidden="true"')

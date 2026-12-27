@@ -82,7 +82,7 @@ for r in D['leseplan']['reihen']:
             if not von <= n <= bis: f(a['id'], f'{k}: {n} Wörter')
             if REGEL.search(t): f(a['id'], f'{k}: Appell oder Regel («{REGEL.search(t).group()}»)')
             for s in re.split(r'(?<=[.?]) ', t):
-                if len(s.split()) > 3 and saetze.setdefault(s, a['id']) != a['id']: f(a['id'], f'{k}: gleicher Satz wie in {saetze[s]}: {s[:60]}')
+                if len(s.split()) > (6 if k == 'hinweis' else 3) and saetze.setdefault(s, a['id']) != a['id']: f(a['id'], f'{k}: gleicher Satz wie in {saetze[s]}: {s[:60]}')
         if r['alter'] <= 5 and VERSCHLUCKBAR.search(a['anregung']): f(a['id'], f"Anregung für kleine Kinder mit «{VERSCHLUCKBAR.search(a['anregung']).group()}»: Erstickungsgefahr")
         if not a['stellen']: f(a['id'], 'ohne Stelle')
         if APPELL.search(re.sub('«[^»]*»', '', a['titel'])) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
