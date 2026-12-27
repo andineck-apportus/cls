@@ -1093,7 +1093,7 @@
      "zeichen": "muenzen",
      "titel": "Teures Öl, grosser Streit",
      "satz": "Mitten beim Essen giesst Maria kostbares Öl über die Füsse von Jesus. Judas rechnet sofort vor, was man mit dem Geld hätte machen können.",
-     "frage": "Judas hat den Preis von Marias Öl sofort im Kopf. Wie viel hätte man dafür bekommen?",
+     "frage": "Maria salbt Jesus die Füsse mit kostbarem Öl. Judas hat den Preis sofort im Kopf. Wie viel hätte man dafür bekommen?",
      "antwort": "Dreihundert Denare. Ein Denar war etwa der Lohn für einen Tag.",
      "fragestelle": {
       "text": "Joh 12,5",
@@ -1509,8 +1509,8 @@
      "zeichen": "traene",
      "titel": "Warum weinst du?",
      "satz": "Maria aus Magdala steht am leeren Grab und weint. Sie will nur wissen, wohin man den Toten gebracht hat. Da sagt jemand ihren Namen.",
-     "frage": "Maria aus Magdala hält Jesus für den Gärtner. Mit welchem einzigen Wort merkt sie, wer er ist?",
-     "antwort": "Mit ihrem Namen. Er sagt: «Maria.»",
+     "frage": "Maria aus Magdala hält Jesus für den Gärtner. An welchem einzigen Wort merkt sie, wer er ist?",
+     "antwort": "An ihrem Namen. Er sagt: «Maria.»",
      "fragestelle": {
       "text": "Joh 20,15–16",
       "usfm": "JHN.20.15-JHN.20.16"

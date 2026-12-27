@@ -4,7 +4,7 @@ Dieses Repository enthält die Inhalte für die neue Website des Vereins CLS. Si
 
 Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert bietet. Der [Massstab](docs/MASSSTAB.md) beschreibt die Auswahl und den Ton, [PRUEFUNG.md](docs/PRUEFUNG.md) die Rollen und Regeln der Prüfung, [QUELLEN.md](QUELLEN.md) die Herkunft. Wie der Leseplan entstanden ist, steht als interne Notiz in [ENTSTEHUNG.md](docs/ENTSTEHUNG.md).
 
-**Stand 27.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Entdecken, Leseplan, Lesepfaden und Abdeckung der Bibel. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht.
+**Stand 28.12.2026:** Die Inhalte sind bereit zur Durchsicht. Von der Website gibt es einen ersten Entwurf mit Startseite, Leseplan, Lesepfaden, Entdecken, Raten und Abdeckung der Bibel. Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht. Was bei der Überarbeitung vom Dezember 2026 entschieden wurde und warum, steht in [ENTSCHEIDE.md](docs/ENTSCHEIDE.md), was Kinder je Alter brauchen, in [KINDER.md](docs/KINDER.md).
 
 ## Inhalte
 
@@ -12,7 +12,8 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 |---|---|---|---|
 | Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
 | Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
-| Leseplan | 636 Abschnitte in 80 Reihen, von 0 bis 15 Jahren, jeder mit Damals, Heute und Anregung, vor schweren Texten mit einem Hinweis | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
+| Kurze Lesepfade | 24 Fragen von Jugendlichen und Kindern, je mit mehreren Stationen quer durch die Bibel | [Ansicht](ansicht/kurzpfade.md) | [JSON](inhalte/kurzpfade.json) |
+| Leseplan | 636 Abschnitte in 80 Reihen, von 0 bis 15 Jahren. Jeder mit Rate-Frage, drei Zeichen, Vers zum Mitnehmen, Damals, Heute, Anregung und «Mehr dazu» (1865 weiterführende Stellen). 236 haben einen Hinweis vor schweren Texten | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 217 Bezüge, jeder kurz erklärt | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 14 Feste und besondere Zeiten | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |
 | Ämter und Herrscher | 145 Einträge zu Ämtern, 47 Herrscher anderer Völker | [Ansicht](ansicht/aemter.md) | [JSON](inhalte/aemter.json) |
@@ -20,7 +21,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 ## Was geprüft ist und was nicht
 
-- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Entdecken, Leseplan und Lesepfade sind zusätzlich in den Rollen Theologie, Pädagogik und Mutter gelesen und überarbeitet ([PRUEFUNG.md](docs/PRUEFUNG.md)). Diese Rollen hat eine KI übernommen, keine Personen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
+- **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Entdecken, Leseplan und Lesepfade sind zusätzlich in den Rollen Theologie, Pädagogik und Mutter gelesen und überarbeitet, der Leseplan und die kurzen Lesepfade danach auch in den Rollen Kind und Erzählerin ([PRUEFUNG.md](docs/PRUEFUNG.md)). Diese Rollen hat eine KI übernommen, keine Personen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
 - **Nicht geprüft:** Eine theologische oder pädagogische Fachperson hat die Inhalte noch nicht durchgesehen, und keine Familie hat sie ausprobiert.
 - **Ohne Einzelbeleg:** Angaben unter «Damals» im Leseplan stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen. Eine Quelle zu jeder Angabe gibt es noch nicht.
 - **Offen:** Für Cäsarea Philippi, den Ölberg und Rhegion fehlen die Koordinaten.
@@ -59,7 +60,8 @@ npx --yes wrangler@4 deploy
 
 - **Verwandt mit Level Bible:** Leseschrift Literata, viel Ruhe, helle und dunkle Ansicht (wie das Gerät, mit Sonne/Mond umschaltbar), Links direkt auf die Bibelstelle.
 - **Klar CLS:** Magenta, dazu Minze als Gegenfarbe und Tannengrün statt Schwarz. Hell stehen die drei Farben als grosse Flächen, dunkel liegt alles auf neutralem Grau, und Magenta und Minze setzen Akzente. Dazu der eigene Schriftzug, Überschriften in Figtree und die Treppe der Alter von 0 bis 15.
-- **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen, gefüllt nach dem Anteil der Verse, umschaltbar nach Alter und nach den eigenen Häkchen. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
+- **Fragen:** Die Startseite zieht zufällig aus allen 899 Fragen (`dist/fragen.json`, beim Bauen erzeugt) und merkt sich auf dem Gerät, was schon dran war. Dazu kommen 325 Rätsel, bei denen man eine Geschichte an drei Zeichen erkennt. `raten/` mischt beides zur Rätselrunde für den Familientisch.
+- **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen, gefüllt nach dem Anteil der Verse, umschaltbar nach Alter, mit «Mehr dazu» und nach den eigenen Häkchen. Im Leseplan 38 Prozent der Verse aus 598 Kapiteln, mit «Mehr dazu» 44 Prozent aus 746 Kapiteln. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
 - **Lesepfade** (`lesepfade/`): jeder Pfad eine Linie mit Stationen, dazu Vergleich, «Verschieden verstanden» mit Quellen und Verweise zum Leseplan. Gebaut in `werkzeug/lesepfade.py`.
 - **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
@@ -67,4 +69,4 @@ npx --yes wrangler@4 deploy
 
 ## Was die Prüfung leistet
 
-`werkzeug/pruefen.py` kontrolliert Stellenangaben, Kennungen, Felder, Schreibweise der Namen und Titel. Ob ein Satz dem Bibeltext entspricht, muss ein Mensch lesen.
+`werkzeug/pruefen.py` kontrolliert Stellenangaben, Kennungen, Felder, Schreibweise der Namen und Titel, die Länge von Fragen und Versen und ob derselbe Vers überall gleich lautet. Ob ein Satz dem Bibeltext entspricht, muss ein Mensch lesen.

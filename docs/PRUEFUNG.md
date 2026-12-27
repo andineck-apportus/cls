@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.3, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.4, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -181,6 +181,22 @@ Gelesen wurden 871 Einträge: 627 Abschnitte im Leseplan, 211 Impulse, 33 Eintr�
 | Mutter | 596 ja, 229 ja mit Vorbereitung, 46 nein |
 
 Daraus wurden 588 Befunde zu 370 Einträgen. Danach stehen 195 Hinweise im Leseplan und 59 bei den Impulsen, 9 Impulse gelten erst ab 12 Jahren. Die geänderten Texte hat eine andere Instanz nochmals am Bibeltext gelesen und in rund 200 Einträgen etwas berichtigt. Das Alte Testament und Teile des Neuen lagen dabei nur lateinisch vor.
+
+## Ergebnis der zweiten Prüfung
+
+Alle 636 Abschnitte des Leseplans bekamen eine Rate-Frage, drei Zeichen, einen Vers zum Mitnehmen und weiterführende Stellen, dazu kamen 24 kurze Lesepfade. Geschrieben und gegengelesen wurde in 19 Teilen plus den Lesepfaden, jeder Teil von zwei verschiedenen KI-Instanzen. Die zweite las zuerst als Kind, Erzählerin und Mutter die ganze Reihe am Stück, dann jede Zeile am hebräischen und griechischen Text oder an der eigenen Übersetzung.
+
+Daraus wurden 959 Befunde zu 504 Einträgen: 454 Theologie, 245 Kind und Jugendliche, 124 Mutter, 97 Erzählerin, 39 aus dem Probelauf ohne Angabe der Rolle. Am häufigsten:
+
+- **Das Rätsel war keines.** Titel oder Zeichen verrieten die Antwort, oder man konnte sie nur wissen statt raten. Daraus wurde Regel 33.
+- **«Mehr dazu» war ungenau.** Gott fehlte, wo er handelt, oder ein Satz ergänzte etwas, das nicht dasteht.
+- **Verse kippten beim Kürzen** oder hiessen an zwei Orten verschieden. Daraus wurde Regel 34.
+- **Schweres stand ohne Vorwarnung da.** 41 Abschnitte haben darum neu einen Hinweis, im Leseplan sind es jetzt 236.
+- **Zu brav.** Anregungen rochen nach Schule, und Überraschendes im Text lag unbenutzt da.
+
+Die 41 Hinweise und 32 Ersatzfragen, die erst beim Zusammenbauen entstanden, hat danach nochmals eine andere Instanz gelesen und 34 davon berichtigt. Meist fehlte, wer handelt, oder ein vorgeschlagener Sprung ging nicht auf.
+
+Was diese Prüfung nicht ersetzt, steht im nächsten Abschnitt unter Schritt 6.
 
 ## Ablauf
 

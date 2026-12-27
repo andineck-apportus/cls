@@ -785,7 +785,7 @@
      "damals": "Es war Erntezeit. Auf dem Feld standen Krüge mit Wasser für die Arbeiter. Rut durfte daraus trinken (Rut 2,9).",
      "heute": "Kleine Kinder gehen gern an der Hand. Jemand geht mit: zum Spielplatz, in den Laden, nach Hause.",
      "anregung": "Das Kind geht oder krabbelt voraus. Wohin es geht, dahin geht ihr auch, sogar unter den Tisch. Sagt dazu Ruts Satz: Wohin du gehst, dahin gehe ich.",
-     "hinweis": "Rut spricht in Vers 17 auch vom Sterben: Wo Noomi begraben wird, will auch sie begraben sein. Sie meint damit, dass sie für immer bei ihr bleibt. Für ein kleines Kind genügt Vers 16."
+     "hinweis": "Rut sagt in Vers 17 auch: Wo Noomi stirbt, will sie sterben und begraben werden. Nur der Tod soll die beiden trennen. Für ein kleines Kind genügt Vers 16."
     },
     {
      "id": "L-1DC1-05",
@@ -836,7 +836,7 @@
      "damals": "Namen hatten oft eine Bedeutung. Hanna erklärt, warum ihr Kind Samuel heisst: «Vom Herrn habe ich ihn erbeten» (1Sam 1,20).",
      "heute": "Kleine Kinder weinen, lange bevor sie Worte haben. Sie merken auch, wenn jemand anders traurig ist, und schauen dann oft ganz genau hin.",
      "anregung": "Nehmt das Kind auf den Schoss und erzählt ihm etwas, aber nur mit den Lippen, ganz ohne Ton, so wie Hanna. Dann kommt die Stimme zurück: erst flüstern, dann reden, dann singen.",
-     "hinweis": "Hanna verspricht Gott, ihm ihr Kind zu geben (1Sam 1,11). Samuel wächst später beim Heiligtum auf. Fragt ein grösseres Kind danach, erzählt ihm auch: Hanna besucht ihn jedes Jahr und bringt ihm einen kleinen Mantel (1Sam 2,19)."
+     "hinweis": "Hanna verspricht Gott, ihm ihr Kind zu geben (1Sam 1,11). Samuel wächst später beim Heiligtum auf. Fragt ein grösseres Kind, ob ihm das auch passieren kann, sagt Nein: Das war Hannas eigenes Versprechen. Sie besucht Samuel jedes Jahr und bringt ihm einen kleinen Mantel (1Sam 2,19)."
     },
     {
      "id": "L-1DC1-06",
@@ -5890,7 +5890,7 @@
      "damals": "Jericho liegt in einer heissen, trockenen Gegend. Ohne Quelle kann dort kaum etwas wachsen. Eine Quelle bei Jericho heisst bis heute Elischaquelle.",
      "heute": "Sauberes Wasser brauchen alle: zum Trinken, Kochen, Zähneputzen und für die Blumen. An manchen Orten der Welt holen Familien es von weit her.",
      "anregung": "Jemand Grosses rührt in eines von zwei Gläsern ein wenig Salz. Augen zu, Finger hinein, abschlecken: Welches ist welches? Danach gibt es frisches Wasser für alle. Und warum hat Elischa wohl ausgerechnet Salz genommen?",
-     "hinweis": "Das schlechte Wasser bringt in Jericho Tod und Fehlgeburten (2Kön 2,19.21). Habt ihr so etwas selbst erlebt, lest die Verse zuerst allein. Beim Erzählen genügt: Das Wasser war schlecht, und Gott hat es gesund gemacht."
+     "hinweis": "Das schlechte Wasser bringt in Jericho Tod und Fehlgeburten (2Kön 2,19.21). Habt ihr so etwas selbst erlebt, lest die Verse zuerst allein. Beim Erzählen genügt: Das Wasser war schlecht, und Gott hat es gesund gemacht. Hört bei Vers 22 auf: Gleich danach zerreissen Bären zweiundvierzig Kinder (2Kön 2,23–25)."
     },
     {
      "id": "L-2PS4-07",
@@ -10656,7 +10656,7 @@
      "damals": "Gefeiert wurde im Herbst, nach der Ernte. Die Hütten erinnern daran, dass Israel nach dem Auszug aus Ägypten in Hütten wohnte (3Mo 23,39.43). Auch Jesus und seine Brüder waren Juden und gingen hin (Joh 7,10). Wo Johannes von «den Juden» als Gegnern schreibt, sind nicht alle gemeint (Joh 7,1.13).",
      "heute": "Jüdische Familien feiern das Fest jeden Herbst. Es heisst Sukkot. Manche bauen ihre Hütte im Garten, andere auf dem Balkon, und essen darin.",
      "anregung": "Baut eine Hütte, draussen aus Ästen oder drinnen aus Tüchern und Stühlen, und esst darin Früchte. Beim Laubhüttenfest ist Freude vorgeschrieben, sieben Tage lang. Versucht einmal, in der Hütte so richtig mürrisch zu schauen, und zwar alle gleichzeitig.",
-     "hinweis": "Am Anfang des dritten Textes steht, dass einige Jesus töten wollen (Joh 7,1). Er geht trotzdem an das Fest und redet dort offen, und niemand legt Hand an ihn (Joh 7,30). Mit jüngeren Kindern könnt ihr bei Vers 2 anfangen."
+     "hinweis": "Am Anfang des dritten Textes wollen Gegner Jesus töten (Joh 7,1). Im Text heissen sie «die Juden». Gemeint sind nicht alle, auch Jesus ist Jude. Er geht trotzdem an das Fest und lehrt im Tempel, und niemand legt Hand an ihn (Joh 7,14.30). Mit jüngeren Kindern könnt ihr bei Vers 2 anfangen."
     },
     {
      "id": "L-2KI4-07",
@@ -11985,13 +11985,13 @@
       }
      ],
      "zeichen": [
-      "edelstein",
-      "faden",
-      "zelt"
+      "zelt",
+      "geschenk",
+      "helfen"
      ],
-     "raten": true,
-     "frage": "Gott erfüllt Bezalel mit seinem Geist. Was kann der darum besonders gut?",
-     "antwort": "Kunstvolles bauen, aus Gold, Holz und edlen Steinen.",
+     "raten": false,
+     "frage": "Gott erfüllt Bezalel mit seinem Geist, damit er am heiligen Zelt arbeiten kann. Was ist Bezalel: Priester, Soldat oder Handwerker?",
+     "antwort": "Handwerker. Er arbeitet mit Gold, Silber, Holz und edlen Steinen.",
      "fragestelle": {
       "text": "2Mo 31,2–5",
       "usfm": "EXO.31.2-EXO.31.5"
@@ -13828,7 +13828,7 @@
      ],
      "raten": true,
      "frage": "Jesus steigt auf einen Berg und bleibt die ganze Nacht wach. Am Morgen wählt er zwölf Leute aus. Was hat er nachts gemacht?",
-     "antwort": "Er hat gebetet. Danach ruft er die Zwölf und nennt sie Apostel.",
+     "antwort": "Er hat gebetet. Die Zwölf nennt er danach Apostel.",
      "fragestelle": {
       "text": "Lk 6,12–13",
       "usfm": "LUK.6.12-LUK.6.13"
@@ -14497,7 +14497,7 @@
       "hand"
      ],
      "raten": true,
-     "frage": "Alle haben Durst, und weit und breit ist nur Fels. Womit schlägt Mose darauf, bis Wasser kommt?",
+     "frage": "Israel hat in der Wüste Durst, und nirgends ist Wasser. Womit schlägt Mose an den Felsen, damit welches herauskommt?",
      "antwort": "Mit seinem Stab. Mit dem hat er schon auf den Nil geschlagen.",
      "fragestelle": {
       "text": "2Mo 17,5–6",
@@ -15635,7 +15635,7 @@
      "damals": "Damaskus hatte eine Mauer, und Gegner bewachten die Tore. Jünger liessen Saulus nachts in einem Korb an der Mauer hinunter (Apg 9,25). Er erwähnt das später in einem Brief (2Kor 11,32–33).",
      "heute": "Ein Ruf klebt an einem: die Schüchterne, der Lauteste, der Neue. Hat sich jemand verändert, merken es die anderen manchmal erst nach langer Zeit.",
      "anregung": "Licht aus. Eine Person ist die Wache am Stadttor und hat die Augen zu. Die anderen lassen eine Figur im Körbchen an einer Schnur vom Tisch hinunter. Hört die Wache etwas, geht es von vorn los.",
-     "hinweis": "Saulus lässt Menschen verhaften, und später wollen Gegner ihn selbst umbringen (Apg 9,1–2.23–24.29). Es geht gut aus: Freunde helfen ihm beide Male, rechtzeitig wegzukommen (Apg 9,25.30)."
+     "hinweis": "Saulus lässt Menschen verhaften, und später wollen Gegner ihn selbst umbringen (Apg 9,1–2.23–24.29). Mit «den Juden» in Vers 23 sind nur diese Gegner gemeint, Saulus ist selbst Jude. Es geht gut aus: Freunde helfen ihm beide Male, rechtzeitig wegzukommen (Apg 9,25.30)."
     },
     {
      "id": "L-2PR3-03",
@@ -15867,7 +15867,7 @@
      "damals": "Priszilla und Aquila mussten Italien verlassen, weil Kaiser Claudius die Juden aus Rom auswies (Apg 18,2). Zelte machte man aus Leder oder grobem Stoff. Alle drei hatten dieses Handwerk gelernt (Apg 18,3).",
      "heute": "Beim gemeinsamen Arbeiten kommt man leicht ins Reden: beim Abwaschen, im Garten, in der Werkstatt. Manche Freundschaft hat so angefangen.",
      "anregung": "Baut aus Decken und Stühlen ein Zelt. Die Regel: Jede Person darf nur eine Hand brauchen, die andere bleibt auf dem Rücken. Steht es, zieht ihr mit Kissen und Essen ein und bleibt drin, solange ihr wollt.",
-     "hinweis": "Vor dem Gericht in Korinth packen die Leute Sosthenes, den Vorsteher der Synagoge, und schlagen ihn (Apg 18,17). Der Statthalter schaut zu und tut nichts. Ihr könnt nach Vers 11 aufhören und bei Vers 18 weiterlesen."
+     "hinweis": "Vor dem Gericht in Korinth wird Sosthenes, der Vorsteher der Synagoge, geschlagen, und der Statthalter kümmert sich nicht darum (Apg 18,17). Diesen Vers könnt ihr auslassen. Mit «den Juden» in Vers 12 sind einige Ankläger gemeint, auch Paulus und Aquila sind Juden. Kurz vorher sagt der Herr zu Paulus: Ich bin bei dir (Apg 18,9–10)."
     },
     {
      "id": "L-2PR3-07",
@@ -16368,7 +16368,7 @@
       "schaf"
      ],
      "raten": true,
-     "frage": "«Hast du von dem Baum gegessen?», fragt Gott. Auf wen zeigt Adam mit dem Finger?",
+     "frage": "«Hast du von dem Baum gegessen?», fragt Gott. Auf wen schiebt Adam die Schuld?",
      "antwort": "Auf die Frau. Und auf Gott: Du hast sie mir ja gegeben.",
      "fragestelle": {
       "text": "1Mo 3,11–12",
@@ -17033,7 +17033,7 @@
       "berg",
       "spuren"
      ],
-     "frage": "Mose ist hundertzwanzig und übergibt an Josua. Was sagt er ihm vor dem ganzen Volk: Sei brav, sei mutig oder sei schnell?",
+     "frage": "Mose ist hundertzwanzig. Jetzt soll Josua das Volk führen. Was sagt Mose vor allen zu ihm: Sei brav, sei mutig oder sei schnell?",
      "antwort": "Sei stark und mutig. Gott geht vor dir her.",
      "fragestelle": {
       "text": "5Mo 31,7–8",
@@ -18095,7 +18095,7 @@
      "damals": "Gamaliel war Pharisäer und ein angesehener Lehrer des Gesetzes, Paulus war sein Schüler (Apg 22,3). Er erinnert an zwei Bewegungen, die nach dem Tod ihrer Anführer zerfielen (Apg 5,36–37). Auch die Apostel sind Juden. Den Tod Jesu werfen sie diesem Rat vor (Apg 5,30), nicht allen Juden.",
      "heute": "Abwarten statt sofort eingreifen: Das raten Erwachsene manchmal auch bei einem Streit unter Kindern. Oft löst er sich so, manchmal braucht es trotzdem jemanden, der dazwischengeht.",
      "anregung": "Eine Person erfährt etwas richtig Gutes, zum Beispiel, was es zum Dessert gibt. Bis zum Essen darf sie nichts verraten. Die anderen dürfen raten, betteln und Grimassen schneiden. Die Apostel hätten das keine fünf Minuten ausgehalten.",
-     "hinweis": "Einige im Rat wollen die Apostel töten, und am Schluss werden sie geschlagen (Apg 5,33.40). Der angesehene Lehrer Gamaliel sorgt dafür, dass sie freikommen. Sie gehen mit Freude weg und reden jeden Tag weiter von Jesus (Apg 5,41–42)."
+     "hinweis": "Im Hohen Rat werden sie so wütend, dass sie die Apostel töten wollen (Apg 5,33). Gamaliel, ein angesehener Lehrer, überzeugt die anderen, es nicht zu tun (Apg 5,34–39). Die Apostel werden aber geschlagen (Apg 5,40). Sie gehen mit Freude weg und reden jeden Tag weiter von Jesus (Apg 5,41–42)."
     },
     {
      "id": "L-1MI3-09",
@@ -18810,7 +18810,7 @@
      "damals": "Der Priester Abjatar brachte einen Efod mit (1Sam 23,6). Dieses Priestergewand wurde gebraucht, wenn man Gott um eine Antwort bat. Wie das genau vor sich ging, wissen wir nicht.",
      "heute": "Jemand hilft, und der Dank bleibt aus. Das ist bitter. Die Leute von Keïla sassen allerdings zwischen zwei Mächtigen fest, und Saul hatte eben erst die Priester von Nob töten lassen.",
      "anregung": "Der Esstisch ist der Berg. Saul und David schleichen aussen herum, David immer auf der anderen Seite, und niemand darf rennen. Irgendwann ruft jemand oder klingelt ein Wecker: Die Philister kommen. Dann muss Saul auf der Stelle umkehren.",
-     "hinweis": "David kämpft gegen die Philister, und viele sterben (1Sam 23,5). Danach sucht ihn Saul jeden Tag, um ihn zu töten (1Sam 23,14–15). Er findet ihn nicht. Sein Freund Jonatan kommt und sagt: Hab keine Angst (1Sam 23,17)."
+     "hinweis": "David kämpft gegen die Philister, und viele sterben (1Sam 23,5). Danach sucht ihn Saul jeden Tag, um ihn zu töten (1Sam 23,14–15). Sein Freund Jonatan kommt und sagt: Hab keine Angst (1Sam 23,17). Einmal holt Saul ihn fast ein, doch dann muss er umkehren (1Sam 23,26–28)."
     },
     {
      "id": "L-1MI4-11",
@@ -19567,7 +19567,7 @@
      "damals": "Das Salböl hätte dreihundert Denare gebracht, sagt Judas (Joh 12,5). Das war fast ein Jahreslohn (Mt 20,2). Beim Propheten Sacharja kommt ein König auf einem Esel, und Gott schafft die Streitwagen ab (Sach 9,9–10). Palmzweige erwähnt Lukas nicht, bei ihm liegen Mäntel auf dem Weg.",
      "heute": "Wenn eine Mannschaft gewinnt oder ein Staatsgast kommt, stehen Leute am Strassenrand und jubeln. Dass die gefeierte Person dabei aus Kummer weint, sieht man selten.",
      "anregung": "Augen zu, Nase auf. Lass dir Dinge aus Küche, Bad und Schuhschrank unter die Nase halten und rate. Allein? Dann such den Geruch, der dich sofort an einen bestimmten Menschen erinnert, und erzähl es ihm.",
-     "hinweis": "Am Schluss sagt Jesus, was Jerusalem bevorsteht: Feinde zerstören die Stadt, auch Kinder kommen um (Lk 19,43–44). Er droht nicht, er weint darüber. Wenn dir das zu viel ist, hör nach Vers 40 auf."
+     "hinweis": "Am Schluss sagt Jesus, was Jerusalem bevorsteht: Feinde schliessen die Stadt ein und zerstören sie mitsamt den Menschen darin (Lk 19,43–44). Mit «deine Kinder» sind alle gemeint, die dort wohnen. Jesus sagt das unter Tränen (Lk 19,41). Wenn dir das zu viel ist, hör nach Vers 40 auf."
     },
     {
      "id": "L-2MI1-08",
@@ -20800,7 +20800,7 @@
      "damals": "Mose spricht vor dem Einzug ins Land. Er warnt davor, dort in vollen Häusern zu sitzen und zu vergessen, wer das Volk aus der Sklaverei geführt hat (5Mo 6,10–12).",
      "heute": "Viele Juden sprechen das «Höre, Israel» morgens und abends. An ihren Türpfosten hängt oft eine Mesusa, eine Hülse mit diesen Worten. Jesus nennt sie das wichtigste Gebot (Mk 12,29–30).",
      "anregung": "Kleb einen Satz, der dir guttut, an einen Türpfosten oder an einen Ort, wo ihn niemand erwartet: in den Kühlschrank, in den Schuhkasten, an die Zimmerdecke. Verrat nichts und warte, wer ihn zuerst entdeckt.",
-     "hinweis": "In Vers 15 warnt Mose, Gott könne zornig werden und Israel aus dem Land vertilgen. Das klingt hart. Vorher und nachher geht es darum, dass Gott dieses Volk aus der Sklaverei geholt hat und will, dass es ihm gut geht (5Mo 6,21–24)."
+     "hinweis": "In Vers 15 warnt Mose: Läuft Israel anderen Göttern nach, könnte Gott zornig werden und es vom Erdboden vertilgen. Das klingt hart. Vorher und nachher geht es darum, dass Gott dieses Volk aus der Sklaverei geholt hat und dass es ihm gut gehen soll (5Mo 6,12.21–24)."
     }
    ]
   },
@@ -21661,7 +21661,7 @@
      "damals": "In Mt 4,6 zitiert der Teufel die Verse über die Engel und fordert Jesus auf, sich vom Tempel zu stürzen. Jesus antwortet mit einem anderen Bibelwort und tut es nicht (Mt 4,7).",
      "heute": "Der Psalm rechnet mit schweren Zeiten: Gott sagt dort, dass er in der Not dabei ist (Ps 91,15). Auch Menschen, die ihn beten, werden krank oder verunglücken. Wie seine Zusagen zu verstehen sind, beantworten Glaubende verschieden.",
      "anregung": "Warte, bis es dunkel ist. Eine grosse Decke wird zum Flügel, darunter haben alle Platz, auch der Hund oder das alte Stofftier. Lies den Psalm dort mit der Taschenlampe, laut oder für dich. Dann Licht aus und noch eine Weile bleiben.",
-     "hinweis": "In Vers 7 fallen tausend neben einem um, und einer bleibt stehen. So redet ein Lied voller Vertrauen. Es heisst nicht, dass Menschen, denen Schlimmes passiert, zu wenig glauben. Andere Psalmen klagen, weil Gott gerade nicht zu helfen scheint (Ps 22,2–3)."
+     "hinweis": "In Vers 7 fallen tausend neben einem um, und einer bleibt stehen. So redet ein Lied voller Vertrauen. Es heisst nicht, dass Menschen, denen Schlimmes passiert, böse sind oder zu wenig glauben. Andere Psalmen klagen, weil Gott gerade nicht zu helfen scheint (Ps 22,2–3)."
     },
     {
      "id": "L-E10C-03",
@@ -21844,7 +21844,7 @@
      "damals": "Baruch schrieb mit Tinte auf eine Rolle, was Jeremia ihm vorsprach (Jer 36,18). Eine Buchrolle von Hand zu schreiben, brauchte viel Zeit. Es war Winter, darum stand vor dem König ein Feuer (Jer 36,22).",
      "heute": "Bücher sind in der Geschichte immer wieder verbrannt oder verboten worden. Digitale Texte lassen sich leicht kopieren, aber auch leicht löschen oder verändern.",
      "anregung": "Stell dir vor, dein Lieblingsbuch ist weg, überall verbrannt. Rette es aus dem Gedächtnis: Erzähl es laut nach, reihum am Tisch oder allein als Aufnahme. Und wie bei Jeremia darf am Schluss noch etwas dazukommen.",
-     "hinweis": "Beide Texte kündigen Jerusalem ein schlimmes Ende an, und König Jojakim soll nicht einmal begraben werden (2Chr 34,24–25; Jer 36,29–31). Wenn dir das zu viel ist, spring von Vers 28 zu Vers 32: Da schreiben Jeremia und Baruch einfach alles noch einmal."
+     "hinweis": "Beide Texte kündigen Jerusalem ein schlimmes Ende an, und König Jojakim soll nicht einmal begraben werden (2Chr 34,24–25; Jer 36,29–31). Wenn dir das zu viel ist, spring in Jeremia 36 von Vers 28 zu Vers 32: Da schreiben Jeremia und Baruch einfach alles noch einmal."
     },
     {
      "id": "L-2MI4-07",
@@ -22896,7 +22896,7 @@
      "damals": "Mit Purpur gefärbte Stoffe waren teuer. Lydia handelte damit und stammte aus Thyatira in Kleinasien (Apg 16,14). In Philippi hatte sie ein Haus, in dem sie Gäste aufnahm (Apg 16,15).",
      "heute": "Mit dieser Überfahrt kommt Paulus in das Gebiet, das wir Europa nennen. Der Text hebt das nicht hervor. Er spricht von Mazedonien, und Philippi liegt im heutigen Griechenland.",
      "anregung": "Zweimal kommt Paulus nicht dorthin, wo er will, dann geht es ganz woandershin. Geh spazieren und lass an jeder Ecke den Würfel entscheiden, links oder rechts. Sag vorher daheim Bescheid. Bei Regen oder Dunkelheit führt die Reise durch die Wohnung.",
-     "hinweis": "Bevor sie losziehen, lässt Paulus Timotheus beschneiden (Apg 16,3). Dabei wird die Vorhaut am Penis entfernt. In jüdischen Familien ist das ein Zeichen für den Bund mit Gott (1Mo 17,10–11). Timotheus hatte eine jüdische Mutter und einen griechischen Vater (Apg 16,1)."
+     "hinweis": "Bevor Timotheus mitreist, lässt Paulus ihn beschneiden (Apg 16,3). Dabei wird die Vorhaut am Penis entfernt. In jüdischen Familien ist das ein Zeichen für den Bund mit Gott (1Mo 17,10–11). Timotheus hatte eine jüdische Mutter und einen griechischen Vater (Apg 16,1)."
     },
     {
      "id": "L-1PT3-09",
@@ -25124,7 +25124,7 @@
      "damals": "Ephesus war bekannt für Zaubersprüche, und aus dem Altertum sind viele solche Texte erhalten. Die verbrannten Bücher waren fünfzigtausend Silberstücke wert (Apg 19,19). Ein Silberstück war etwa ein Tageslohn.",
      "heute": "Glücksbringer, Horoskope, feste Rituale vor dem Match: Vieles soll auf unsichtbare Weise helfen. Die einen nehmen es als Spass, die anderen ernst.",
      "anregung": "Glückssocken, ein Stein in der Tasche, immer zuerst der linke Schuh: Frag herum, wer vor einem Match oder einer Prüfung welches Ritual hat. Lass dein eigenes einen Tag lang weg und schau, was passiert.",
-     "hinweis": "In Apg 19,13–16 versuchen sieben Brüder, einen bösen Geist zu vertreiben. Der Besessene schlägt sie, und sie fliehen verletzt und ohne Kleider. Das ist unheimlich und auch ein wenig komisch. Du kannst nach Vers 12 zu Vers 17 springen."
+     "hinweis": "In Apg 19,13–16 versuchen sieben Brüder, einen bösen Geist zu vertreiben. Der Besessene schlägt sie, und sie fliehen verletzt und ohne Kleider. Das ist unheimlich und auch ein wenig komisch. Du kannst von Vers 12 zu Vers 18 springen."
     },
     {
      "id": "L-2PT1-07",
@@ -25439,7 +25439,7 @@
      "damals": "Mit dem Offizier spricht Paulus Griechisch, mit dem Volk Hebräisch (Apg 21,37–40). Gemeint ist vermutlich Aramäisch, die Alltagssprache im Land. «Ich bin Jude», sagt er gleich zuerst (Apg 22,3). Die Kaserne, die Burg Antonia, stand direkt am Tempelplatz.",
      "heute": "Viele wechseln am Tag mehrmals die Sprache: zuhause eine, in der Schule eine andere, Mundart mit Freunden. In einer vertrauten Sprache hören Menschen oft anders zu, so wie in Apg 22,2.",
      "anregung": "Paulus wechselt die Sprache, und auf einmal sind alle still. Lass dir von jemandem oder vom Handy einen Satz in einer Sprache beibringen, die du nicht kannst: «Schön, dass du da bist.» Dann überrasch damit jemanden, der sie daheim spricht.",
-     "hinweis": "Eine aufgebrachte Menge schlägt Paulus und will ihn töten, Soldaten holen ihn heraus (Apg 21,30–36). Danach erzählt er, dass er früher selbst Menschen verfolgt hat und beim Tod des Stephanus dabei war (Apg 22,4.20)."
+     "hinweis": "Eine aufgebrachte Menge schlägt Paulus und will ihn töten, Soldaten holen ihn heraus (Apg 21,30–36). Danach erzählt er, dass er früher selbst Menschen bis in den Tod verfolgt hat und einverstanden war, als Stephanus getötet wurde (Apg 22,4.20). Er verschweigt es nicht."
     }
    ]
   },
@@ -25853,7 +25853,7 @@
      "damals": "Stiere galten im Vorderen Orient als Bilder göttlicher Kraft. Jerobeams Satz von den Göttern, die Israel aus Ägypten führten (1Kön 12,28), klingt wie der Ruf beim goldenen Kalb am Sinai (2Mo 32,4).",
      "heute": "Jerobeam fürchtet, dass Reisen zum Tempel in Jerusalem ihn die Macht kosten (1Kön 12,26–27). Religion und Politik greifen an vielen Orten ineinander, etwa wenn ein Staat über Feiertage oder Gotteshäuser entscheidet.",
      "anregung": "Zerreiss eine alte Zeitung in zwölf Stücke wie Ahija den Mantel. Zehn gehen an Jerobeam, eines bleibt für Davids Familie. Moment, und das zwölfte? Hier verrät es der Text nicht. Leg danach alles wieder zusammen, als wäre nichts gewesen.",
-     "hinweis": "In 1Kön 13,2 kündigt ein Gottesmann an, dass auf diesem Altar einmal Priester getötet und Menschenknochen verbrannt werden. Den Vers kannst du überspringen. Kurz darauf bittet derselbe Mann für den König, und dessen Hand wird wieder gesund (1Kön 13,6)."
+     "hinweis": "In 1Kön 13,2 kündigt ein Gottesmann an, dass auf diesem Altar einmal Priester getötet und Menschenknochen verbrannt werden. Den Vers kannst du überspringen. Danach wird dem König plötzlich die Hand steif. Derselbe Mann bittet Gott für ihn, und die Hand wird wieder gesund (1Kön 13,4–6)."
     },
     {
      "id": "L-2PT2-07",
@@ -28073,7 +28073,7 @@
      "damals": "Es war eine Zeit des Wohlstands im Nordreich. Im Hebräischen klingen kajiz, Sommerobst, und kez, Ende, fast gleich. Am Sabbat ruhte der Handel, und die Händler in Am 8,5 warten ungeduldig.",
      "heute": "Weniger Inhalt in der gleichen Packung, Wichtiges in winziger Schrift: Tricks beim Verkaufen sind nicht verschwunden. Darum werden Waagen in Läden heute amtlich geprüft.",
      "anregung": "Mach aus Früchten, die nicht mehr lange halten, einen Smoothie oder einen Fruchtsalat. Geteilt wird so: Eine Person schöpft, die andere wählt zuerst. Niemand schöpft genauer. Allein? Dann stell jemandem ein Glas in den Kühlschrank, mit Namen drauf.",
-     "hinweis": "Amos kündigt viele Tote und grosse Trauer an (Am 8,3.10). So hart redet er, weil Arme wie Ware verkauft werden (Am 8,6). Wird es dir zu düster, spring zu Am 9,11: Dort wird alles wieder aufgebaut."
+     "hinweis": "Gott lässt Amos viele Tote und grosse Trauer ankündigen (Am 8,3.10). So hart redet er, weil Arme wie Ware gekauft werden (Am 8,6). Wird es dir zu düster, spring zu Am 9,11: Dort verspricht Gott, Davids zerfallene Hütte wieder aufzubauen."
     },
     {
      "id": "L-1YT1-02",
@@ -28552,7 +28552,7 @@
      "damals": "Der Zusammenhang ist das Exil in Babylonien. «Knecht des Herrn» war ein Ehrentitel, etwa für Mose (5Mo 34,5). In Jes 49,3 wird der Knecht Israel genannt, in den anderen Abschnitten hier hat er keinen Namen.",
      "heute": "Das Neue Testament bezieht Jes 53 auf Jesus (Apg 8,32–35). Die jüdische Auslegung sieht im Knecht meist das Volk Israel, das unter den Völkern leidet. Auch der Prophet selbst wurde vorgeschlagen.",
      "anregung": "Geknickt, aber nicht weggeworfen: Such etwas, das du gern hast und das kaputt ist, und flick es mit Faden, Leim oder Klebeband. Man darf ruhig sehen, wo der Riss war. Vielleicht hat auch jemand bei euch daheim so ein Stück.",
-     "hinweis": "Der vierte Text ist schwer: Ein Mensch wird entstellt, verachtet, durchbohrt und getötet (Jes 52,14; Jes 53,3–9). Du kannst nach Jes 49,6 aufhören. Liest du weiter, dann lies bis zum Schluss, dort wird er nach aller Mühe satt und geehrt (Jes 53,11–12)."
+     "hinweis": "Ab Jes 52,13 wird es hart: Ein Mensch wird entstellt, verachtet, durchbohrt und getötet (Jes 52,14; Jes 53,3–9). In Jes 53,10 heisst es sogar, Gott habe es so gewollt. Das ist schwer zu verstehen. Du kannst nach Jes 49,6 aufhören. Liest du weiter, dann bis zum Schluss: Dort ehrt Gott ihn nach aller Mühe (Jes 53,11–12)."
     },
     {
      "id": "L-E13C-03",
@@ -28819,7 +28819,7 @@
      "damals": "Sanheribs Feldzug fand um 701 v. Chr. statt. In seinen eigenen Inschriften steht, er habe Hiskija wie einen Vogel im Käfig eingeschlossen. Dass er Jerusalem erobert habe, behauptet er nicht.",
      "heute": "Sanheribs Boten wollen die Leute auf der Mauer mit Worten zermürben (2Chr 32,18). Einschüchterung, Gerüchte und Spott gehören immer noch zu Konflikten, auch im Netz.",
      "anregung": "Vor der Mauer brüllt einer herum, damit alle Angst bekommen. Welche drei Lieder würdest du von oben zurückspielen? Stell sie zusammen, dreh auf und sing mit, auch falsch. Für den nächsten Tag, an dem jemand laut wird, hast du sie dann schon.",
-     "hinweis": "In Vers 21 vernichtet ein Engel das assyrische Heerlager. Der Text freut sich über die Rettung und sagt nichts zu den toten Soldaten. Dass dich das beschäftigt, ist in Ordnung. Jerusalem war eingeschlossen, und für die Menschen dort war es das Ende der Angst."
+     "hinweis": "In Vers 21 schickt der HERR einen Engel, der die assyrischen Krieger tötet. Danach bringen Sanheribs eigene Söhne ihren Vater um. Über die toten Soldaten sagt der Text nichts weiter. Dass dich das beschäftigt, ist in Ordnung. Für die Menschen in Jerusalem war es die Rettung vor einem grossen Heer (2Chr 32,7.22)."
     },
     {
      "id": "L-E13E-01",
@@ -29447,7 +29447,7 @@
      "damals": "Matthäus schreibt meist «Reich der Himmel», wo Markus «Reich Gottes» sagt (vgl. Mt 13,31 und Mk 4,30–31). Gemeint ist weniger ein Ort über den Wolken als die Herrschaft Gottes.",
      "heute": "Bilder lassen sich nicht so leicht abhaken wie eine Definition. Ein Liedtext bleibt oft länger hängen als ein Lexikoneintrag, und nicht alle verstehen darunter dasselbe.",
      "anregung": "Einen Abend lang beantwortest du jede Frage nur mit einem Vergleich. Wie war dein Tag? Wie eine Socke im Regen. Mal sehen, wie lange es die anderen aushalten. Allein geht es per Chat, und am lustigsten wird es ohne Vorwarnung.",
-     "hinweis": "Zweimal ist von einem Feuerofen die Rede, in dem Menschen weinen (Mt 13,42.50). Das ist ein Bild für Gottes Gericht. Jesus erklärt es den Jüngern, damit das Böse nicht das letzte Wort behält. Was genau damit gemeint ist, verstehen Christen verschieden."
+     "hinweis": "Zweimal ist von einem Feuerofen die Rede, in dem Menschen weinen (Mt 13,42.50). So redet Jesus vom Gericht am Ende der Zeit. Was genau damit gemeint ist, verstehen Christen verschieden. Dazwischen steht ein helles Bild: Die Gerechten leuchten wie die Sonne (Mt 13,43). Macht dir der Text Angst, rede mit jemandem darüber, dem du vertraust."
     },
     {
      "id": "L-1YT2-06",
@@ -30259,7 +30259,7 @@
      "damals": "Die Kleider zu zerreissen war ein Zeichen von Trauer oder Entsetzen (4Mo 14,6). Die Anakiter galten als besonders gross. Nach 5Mo 9,2 sagte man, niemand könne gegen sie bestehen.",
      "heute": "Zehn gegen zwei: In einer Gruppe setzt sich oft die Mehrheit durch, und Angst steckt an. Ob die Mehrheit recht hat, ist damit noch nicht entschieden.",
      "anregung": "Geh auf Kundschaft: ein Weg, ein Quartier, eine Haltestelle, wo du noch nie warst. Bring etwas mit und erzähl davon zweimal, einmal als Paradies, einmal als Albtraum. Beide Male nur Dinge, die stimmen. Allein sprichst du beides ins Handy.",
-     "hinweis": "Das Volk ist so verzweifelt, dass es lieber tot wäre (4Mo 14,2), und will Josua und Kaleb steinigen (4Mo 14,10). Dazu kommt es nicht. Geht es dir selbst manchmal so, dann bleib nicht allein damit: Die Nummer 147 ist Tag und Nacht da (Schweiz)."
+     "hinweis": "Das Volk ist so verzweifelt, dass es lieber tot wäre (4Mo 14,2), und will Josua und Kaleb steinigen (4Mo 14,10). Dazu kommt es nicht. Bist du selbst manchmal so verzweifelt, dann bleib nicht allein damit: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht)."
     },
     {
      "id": "L-E13E-02",
@@ -30318,7 +30318,7 @@
      "damals": "Träume galten im alten Orient als Botschaften, und es gab Fachleute mit Traumbüchern. Benannt wird nur das erste Reich: Der Kopf aus Gold ist Nebukadnezzar (Dan 2,38). Welche Reiche Silber, Bronze und Eisen meinen, wird verschieden gedeutet.",
      "heute": "Von diesem Traum kommt die Redensart, etwas stehe auf tönernen Füssen. Man sagt es von Firmen, Plänen oder Ausreden, die stark aussehen und unten eine schwache Stelle haben.",
      "anregung": "Erzähl beim Zmorge einen Traum, und die anderen deuten ihn, so feierlich und so falsch wie möglich. Oder lass sie zuerst raten, was du geträumt hast, wie der König. Allein? Dann sprich ihn gleich nach dem Aufwachen ins Handy und hör ihn am Abend.",
-     "hinweis": "Der König droht, seine Ratgeber in Stücke hauen zu lassen, und schickt schon Leute los (Dan 2,5.12–13). Auch Daniel und seine Freunde sind in Gefahr. Am Ende stirbt niemand: Daniel bittet um Zeit und rettet alle (Dan 2,16.24)."
+     "hinweis": "Der König droht, seine Ratgeber in Stücke hauen zu lassen, und schickt schon Leute los (Dan 2,5.12–14). Auch Daniel und seine Freunde sind in Gefahr. Daniel bittet um Zeit, und Gott zeigt ihm den Traum (Dan 2,16.19). Danach setzt er sich auch für die anderen Weisen ein (Dan 2,24)."
     },
     {
      "id": "L-1YT4-02",
@@ -30411,7 +30411,7 @@
       "menschen"
      ],
      "frage": "Hiob hat sieben Söhne und drei Töchter. Was machen die Söhne reihum: kochen, streiten oder ein Fest geben?",
-     "antwort": "Ein Fest geben, jeder an seinem Tag. Die Schwestern laden sie dazu ein.",
+     "antwort": "Ein Fest geben, jeder an seinem Tag. Ihre drei Schwestern sind auch eingeladen.",
      "fragestelle": {
       "text": "Hiob 1,4",
       "usfm": "JOB.1.4"
@@ -32763,7 +32763,7 @@
      "damals": "Die Lieder beklagen die Zerstörung Jerusalems durch Babylon. In Kapitel 1 beginnt jeder Vers mit dem nächsten Buchstaben des hebräischen Alphabets, in Kapitel 3 sind es je drei Verse.",
      "heute": "Jüdische Gemeinden lesen das Buch jedes Jahr am neunten Aw, dem Trauertag für den Tempel. Ganze Städte trauern auch in unserer Zeit, nach einem Krieg, einem Anschlag oder einem Erdbeben.",
      "anregung": "Steh einmal diese Woche so früh auf, dass der Morgen dir allein gehört. Fenster auf, etwas Warmes in der Hand, hören, was schon wach ist. Kein Plan, kein Handy. Wer das nicht schafft, macht dasselbe am Samstag um elf.",
-     "hinweis": "In Klgl 3,10–16 klagt ein Mann, Gott sei zu ihm wie ein Bär und wie ein Bogenschütze. So verzweifelt darf man in der Bibel reden. In Vers 30 hält einer die Wange hin. Eine Regel ist das nicht: Niemand muss sich schlagen lassen. Tut dir jemand weh, hol Hilfe, auch unter der Nummer 147 (Schweiz, Tag und Nacht)."
+     "hinweis": "In Klgl 3,10–16 klagt ein Mann, Gott sei zu ihm wie ein Bär und wie ein Bogenschütze. So verzweifelt darf man in der Bibel reden. Vers 30 rät, die Wange hinzuhalten, wenn einer schlägt. Trotzdem gilt: Niemand muss Schläge aushalten. Tut dir jemand weh, hol Hilfe, auch unter der Nummer 147 (Schweiz, Tag und Nacht)."
     }
    ]
   },
@@ -34359,7 +34359,7 @@
      "damals": "Die Beispiele kommen aus den Schriften Israels. Bei den Löwen in Hebr 11,33 denkt man an Daniel (Dan 6,23). Von Verfolgungen in späterer Zeit erzählen die Makkabäerbücher, die nicht in allen Bibeln stehen.",
      "heute": "Ruhmeshallen zeigen meist Siegerinnen und Sieger. In dieser Aufzählung stehen auch Leute, die fliehen mussten, in Höhlen lebten oder umgebracht wurden, viele davon ohne Namen.",
      "anregung": "Such ein Foto von jemandem aus deiner Familie oder Nachbarschaft, der etwas Mutiges getan hat, wovon kaum jemand weiss. Lass dir die Geschichte erzählen, oder geh sie für dich nochmals durch. Dann bekommt das Bild für eine Woche einen guten Platz.",
-     "hinweis": "In Hebr 11,35–38 werden Menschen gefoltert, gesteinigt und zersägt. Du kannst von Vers 34 zu Vers 39 springen. Über diese Leute steht dort ein starker Satz: Die Welt war ihrer nicht wert (Hebr 11,38)."
+     "hinweis": "In Hebr 11,35–38 werden Menschen gefoltert, gesteinigt und zersägt. Du kannst von Vers 34 zu Vers 39 springen. Ein starker Satz über diese Leute steht in Vers 38: Die Welt war ihrer nicht wert."
     },
     {
      "id": "L-E14A-05",
@@ -35541,7 +35541,7 @@
      "damals": "Samaria fiel um 722 v. Chr. Besiegte Völker umzusiedeln, gehörte zur assyrischen Politik, auch Inschriften der assyrischen Könige berichten davon. So wurde Widerstand schwieriger.",
      "heute": "Das Kapitel deutet eine Katastrophe im Rückblick. Geschichtsbücher erklären dieselben Ereignisse mit Bündnissen, Abgaben und Machtpolitik. Was geschah und was es bedeutet, sind zwei verschiedene Fragen.",
      "anregung": "In Samaria wohnen auf einmal Leute aus fünf Städten nebeneinander. Hör ein Lied in einer Sprache, von der du kein Wort verstehst, und tippe, worum es geht. Dann such die Übersetzung und lach über deinen Tipp.",
-     "hinweis": "In 2Kön 17,17 und 17,31 verbrennen Menschen ihre Kinder als Opfer, in 17,25 töten Löwen, die Gott schickt. Diese Verse kannst du überspringen. Bei Jeremia sagt Gott, solche Opfer habe er nie befohlen (Jer 7,31)."
+     "hinweis": "In 2Kön 17,17 und 17,31 verbrennen Menschen ihre Kinder als Opfer. Diese beiden Verse kannst du überspringen. Bei Jeremia sagt Gott, solche Opfer habe er nie befohlen (Jer 7,31). In 17,25–26 töten Löwen, die Gott schickt, einige der neuen Bewohner. Auch das ist schwer zu verstehen."
     },
     {
      "id": "L-3YT3-01",
@@ -36437,7 +36437,7 @@
      "damals": "«Gesalbter» heisst auf Hebräisch Maschiach, auf Griechisch Christos. Könige in Israel wurden mit Öl gesalbt (1Sam 16,13). Das Neue Testament zitiert beide Psalmen für Jesus (Hebr 1,5.13; Mk 12,35–37).",
      "heute": "Beide Lieder reden auch von zerschlagenen Völkern und Königen. Solche Sätze wurden schon für Kriege benutzt. Im Judentum und in den Kirchen werden sie verschieden gelesen.",
      "anregung": "Such in den Nachrichten eine Karikatur über Mächtige, die du gelungen findest, und zeig sie jemandem. In Psalm 2 lacht sogar Gott über die Könige der Erde. Trifft die Zeichnung genau, oder geht sie zu weit?",
-     "hinweis": "In Ps 2,9 werden Völker zerschlagen, in Ps 110,6 liegen Leichen. Du kannst Psalm 110 nach Vers 4 beenden. Psalm 2 schliesst mit Glück für alle, die bei Gott Schutz suchen."
+     "hinweis": "In Ps 2,9 soll der König die Völker zerschlagen, in Ps 110,5–6 zerschlägt Gott Könige, und Leichen liegen da. Du kannst Psalm 110 nach Vers 4 beenden. Psalm 2 schliesst mit Glück für alle, die bei Gott Schutz suchen (Ps 2,12)."
     }
    ]
   },
