@@ -1,0 +1,3416 @@
+{
+ "titel": "Ämter und Herrscher",
+ "zweck": "Wer in der Bibel ein Amt hatte: Propheten, Priester, Richter, Könige und weitere, dazu Herrscher anderer Völker.",
+ "stand": "2026-12-27",
+ "personen": [
+  {
+   "id": "P-001",
+   "name": "Henoch",
+   "amt": "Prophet",
+   "zeit": "Urzeit",
+   "text": "Er lebt mit Gott. Der Judasbrief nennt ihn einen Propheten.",
+   "stellen": [
+    {
+     "text": "1Mo 5,21–24",
+     "usfm": "GEN.5.21-GEN.5.24"
+    },
+    {
+     "text": "Jud 14–15",
+     "usfm": "JUD.1.14-JUD.1.15"
+    }
+   ],
+   "hinweis": "Der Judasbrief zitiert hier das Buch Henoch."
+  },
+  {
+   "id": "P-002",
+   "name": "Noah",
+   "amt": "opfert",
+   "zeit": "Urzeit",
+   "text": "Nach der Flut baut er einen Altar.",
+   "stellen": [
+    {
+     "text": "1Mo 8,20",
+     "usfm": "GEN.8.20"
+    }
+   ]
+  },
+  {
+   "id": "P-003",
+   "name": "Melchisedek",
+   "amt": "Priester und König",
+   "zeit": "Väter",
+   "text": "König von Salem und Priester. Er segnet Abram.",
+   "stellen": [
+    {
+     "text": "1Mo 14,18–20",
+     "usfm": "GEN.14.18-GEN.14.20"
+    },
+    {
+     "text": "Ps 110,4",
+     "usfm": "PSA.110.4"
+    },
+    {
+     "text": "Hebr 7,1–3",
+     "usfm": "HEB.7.1-HEB.7.3"
+    }
+   ]
+  },
+  {
+   "id": "P-004",
+   "name": "Abraham",
+   "amt": "Prophet",
+   "zeit": "Väter",
+   "text": "Gott ruft ihn. Er baut Altäre und wird einmal Prophet genannt.",
+   "stellen": [
+    {
+     "text": "1Mo 12,1–8",
+     "usfm": "GEN.12.1-GEN.12.8"
+    },
+    {
+     "text": "1Mo 13,18",
+     "usfm": "GEN.13.18"
+    },
+    {
+     "text": "1Mo 20,7",
+     "usfm": "GEN.20.7"
+    },
+    {
+     "text": "1Mo 22,9–13",
+     "usfm": "GEN.22.9-GEN.22.13"
+    }
+   ]
+  },
+  {
+   "id": "P-005",
+   "name": "Isaak",
+   "amt": "baut Altar",
+   "zeit": "Väter",
+   "text": "Gott erscheint ihm in Beerscheba.",
+   "stellen": [
+    {
+     "text": "1Mo 26,2–5",
+     "usfm": "GEN.26.2-GEN.26.5"
+    },
+    {
+     "text": "1Mo 26,24–25",
+     "usfm": "GEN.26.24-GEN.26.25"
+    }
+   ]
+  },
+  {
+   "id": "P-006",
+   "name": "Jakob",
+   "amt": "baut Altar",
+   "zeit": "Väter",
+   "text": "Er träumt von der Treppe zum Himmel und segnet am Ende seine Söhne.",
+   "stellen": [
+    {
+     "text": "1Mo 28,12–15",
+     "usfm": "GEN.28.12-GEN.28.15"
+    },
+    {
+     "text": "1Mo 33,20",
+     "usfm": "GEN.33.20"
+    },
+    {
+     "text": "1Mo 35,1–7",
+     "usfm": "GEN.35.1-GEN.35.7"
+    },
+    {
+     "text": "1Mo 49,1–28",
+     "usfm": "GEN.49.1-GEN.49.28"
+    }
+   ]
+  },
+  {
+   "id": "P-007",
+   "name": "Josef",
+   "amt": "Verwalter Ägyptens",
+   "zeit": "Väter",
+   "text": "Er deutet Träume und verwaltet Ägypten.",
+   "stellen": [
+    {
+     "text": "1Mo 37,5–11",
+     "usfm": "GEN.37.5-GEN.37.11"
+    },
+    {
+     "text": "1Mo 40,8–22",
+     "usfm": "GEN.40.8-GEN.40.22"
+    },
+    {
+     "text": "1Mo 41,15–46",
+     "usfm": "GEN.41.15-GEN.41.46"
+    }
+   ]
+  },
+  {
+   "id": "P-008",
+   "name": "Potifera",
+   "amt": "Priester (Ägypten)",
+   "zeit": "Väter",
+   "text": "Priester in On, Schwiegervater Josefs.",
+   "stellen": [
+    {
+     "text": "1Mo 41,45",
+     "usfm": "GEN.41.45"
+    }
+   ]
+  },
+  {
+   "id": "P-009",
+   "name": "Mose",
+   "amt": "Prophet, Anführer",
+   "zeit": "Auszug",
+   "text": "Er führt Israel aus Ägypten. Kein Prophet war wie er.",
+   "stellen": [
+    {
+     "text": "2Mo 3,1–12",
+     "usfm": "EXO.3.1-EXO.3.12"
+    },
+    {
+     "text": "2Mo 17,15",
+     "usfm": "EXO.17.15"
+    },
+    {
+     "text": "2Mo 24,4–8",
+     "usfm": "EXO.24.4-EXO.24.8"
+    },
+    {
+     "text": "4Mo 12,6–8",
+     "usfm": "NUM.12.6-NUM.12.8"
+    },
+    {
+     "text": "5Mo 18,15",
+     "usfm": "DEU.18.15"
+    },
+    {
+     "text": "5Mo 34,10–12",
+     "usfm": "DEU.34.10-DEU.34.12"
+    }
+   ]
+  },
+  {
+   "id": "P-010",
+   "name": "Aaron",
+   "amt": "Hohepriester",
+   "zeit": "Auszug",
+   "text": "Bruder Moses. Er spricht für ihn und wird der erste Hohepriester.",
+   "stellen": [
+    {
+     "text": "2Mo 4,14–16",
+     "usfm": "EXO.4.14-EXO.4.16"
+    },
+    {
+     "text": "2Mo 7,1",
+     "usfm": "EXO.7.1"
+    },
+    {
+     "text": "2Mo 28,1",
+     "usfm": "EXO.28.1"
+    },
+    {
+     "text": "2Mo 29,1–9",
+     "usfm": "EXO.29.1-EXO.29.9"
+    },
+    {
+     "text": "3Mo 8,1–12",
+     "usfm": "LEV.8.1-LEV.8.12"
+    }
+   ]
+  },
+  {
+   "id": "P-011",
+   "name": "Mirjam",
+   "amt": "Prophetin",
+   "zeit": "Auszug",
+   "text": "Sie singt nach der Rettung am Meer. Micha nennt sie neben Mose und Aaron.",
+   "stellen": [
+    {
+     "text": "2Mo 15,20–21",
+     "usfm": "EXO.15.20-EXO.15.21"
+    },
+    {
+     "text": "4Mo 12,1–15",
+     "usfm": "NUM.12.1-NUM.12.15"
+    },
+    {
+     "text": "Mi 6,4",
+     "usfm": "MIC.6.4"
+    }
+   ]
+  },
+  {
+   "id": "P-012",
+   "name": "Jitro (Reguël)",
+   "amt": "Priester (Midian)",
+   "zeit": "Auszug",
+   "text": "Schwiegervater Moses. Er rät ihm, Aufgaben zu verteilen.",
+   "stellen": [
+    {
+     "text": "2Mo 2,16–21",
+     "usfm": "EXO.2.16-EXO.2.21"
+    },
+    {
+     "text": "2Mo 3,1",
+     "usfm": "EXO.3.1"
+    },
+    {
+     "text": "2Mo 18,1–27",
+     "usfm": "EXO.18.1-EXO.18.27"
+    }
+   ]
+  },
+  {
+   "id": "P-013",
+   "name": "Bezalel und Oholiab",
+   "amt": "Handwerker",
+   "zeit": "Auszug",
+   "text": "Gott gibt ihnen Können für den Bau des Zelts.",
+   "stellen": [
+    {
+     "text": "2Mo 31,1–11",
+     "usfm": "EXO.31.1-EXO.31.11"
+    },
+    {
+     "text": "2Mo 35,30–36,2",
+     "usfm": "EXO.35.30-EXO.36.2"
+    }
+   ]
+  },
+  {
+   "id": "P-014",
+   "name": "Eldad und Medad",
+   "amt": "Älteste",
+   "zeit": "Auszug",
+   "text": "Der Geist kommt auch auf sie, obwohl sie im Lager bleiben.",
+   "stellen": [
+    {
+     "text": "4Mo 11,24–29",
+     "usfm": "NUM.11.24-NUM.11.29"
+    }
+   ]
+  },
+  {
+   "id": "P-015",
+   "name": "Bileam",
+   "amt": "Seher",
+   "zeit": "Auszug",
+   "text": "Er soll Israel verfluchen und segnet es.",
+   "stellen": [
+    {
+     "text": "4Mo 22,1–24,25",
+     "usfm": "NUM.22.1-NUM.24.25"
+    },
+    {
+     "text": "4Mo 31,8",
+     "usfm": "NUM.31.8"
+    },
+    {
+     "text": "4Mo 31,16",
+     "usfm": "NUM.31.16"
+    },
+    {
+     "text": "2Petr 2,15–16",
+     "usfm": "2PE.2.15-2PE.2.16"
+    }
+   ]
+  },
+  {
+   "id": "P-016",
+   "name": "Eleasar",
+   "amt": "Hohepriester",
+   "zeit": "Auszug",
+   "text": "Sohn Aarons. Er verteilt mit Josua das Land.",
+   "stellen": [
+    {
+     "text": "4Mo 20,25–28",
+     "usfm": "NUM.20.25-NUM.20.28"
+    },
+    {
+     "text": "Jos 14,1",
+     "usfm": "JOS.14.1"
+    },
+    {
+     "text": "Jos 19,51",
+     "usfm": "JOS.19.51"
+    }
+   ]
+  },
+  {
+   "id": "P-017",
+   "name": "Pinhas",
+   "amt": "Hohepriester",
+   "zeit": "Landnahme",
+   "text": "Sohn Eleasars. Er klärt einen Streit mit den Stämmen im Osten.",
+   "stellen": [
+    {
+     "text": "4Mo 25,10–13",
+     "usfm": "NUM.25.10-NUM.25.13"
+    },
+    {
+     "text": "Jos 22,13–34",
+     "usfm": "JOS.22.13-JOS.22.34"
+    },
+    {
+     "text": "Ri 20,27–28",
+     "usfm": "JDG.20.27-JDG.20.28"
+    }
+   ]
+  },
+  {
+   "id": "P-018",
+   "name": "Josua",
+   "amt": "Anführer",
+   "zeit": "Landnahme",
+   "text": "Nachfolger Moses.",
+   "stellen": [
+    {
+     "text": "2Mo 17,9–13",
+     "usfm": "EXO.17.9-EXO.17.13"
+    },
+    {
+     "text": "2Mo 24,13",
+     "usfm": "EXO.24.13"
+    },
+    {
+     "text": "4Mo 27,18–23",
+     "usfm": "NUM.27.18-NUM.27.23"
+    },
+    {
+     "text": "Jos 1,1–9",
+     "usfm": "JOS.1.1-JOS.1.9"
+    }
+   ]
+  },
+  {
+   "id": "P-019",
+   "name": "Otniël",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Der erste Richter, aus Juda.",
+   "stellen": [
+    {
+     "text": "Ri 3,7–11",
+     "usfm": "JDG.3.7-JDG.3.11"
+    }
+   ]
+  },
+  {
+   "id": "P-020",
+   "name": "Ehud",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Linkshänder aus Benjamin.",
+   "stellen": [
+    {
+     "text": "Ri 3,12–30",
+     "usfm": "JDG.3.12-JDG.3.30"
+    }
+   ]
+  },
+  {
+   "id": "P-021",
+   "name": "Schamgar",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Nur ein Vers erzählt von ihm.",
+   "stellen": [
+    {
+     "text": "Ri 3,31",
+     "usfm": "JDG.3.31"
+    },
+    {
+     "text": "Ri 5,6",
+     "usfm": "JDG.5.6"
+    }
+   ]
+  },
+  {
+   "id": "P-022",
+   "name": "Debora",
+   "amt": "Prophetin, Richterin",
+   "zeit": "Richterzeit",
+   "text": "Sie spricht Recht und ruft Barak.",
+   "stellen": [
+    {
+     "text": "Ri 4,4–9",
+     "usfm": "JDG.4.4-JDG.4.9"
+    },
+    {
+     "text": "Ri 5,1–31",
+     "usfm": "JDG.5.1-JDG.5.31"
+    }
+   ]
+  },
+  {
+   "id": "P-023",
+   "name": "Barak",
+   "amt": "Heerführer",
+   "zeit": "Richterzeit",
+   "text": "Er zieht nur mit Debora in den Kampf.",
+   "stellen": [
+    {
+     "text": "Ri 4,6–16",
+     "usfm": "JDG.4.6-JDG.4.16"
+    }
+   ]
+  },
+  {
+   "id": "P-024",
+   "name": "Gideon",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Gott gibt ihm mit 300 Leuten den Sieg.",
+   "stellen": [
+    {
+     "text": "Ri 6,11–8,35",
+     "usfm": "JDG.6.11-JDG.8.35"
+    }
+   ]
+  },
+  {
+   "id": "P-025",
+   "name": "Tola",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Richter aus Issachar.",
+   "stellen": [
+    {
+     "text": "Ri 10,1–2",
+     "usfm": "JDG.10.1-JDG.10.2"
+    }
+   ]
+  },
+  {
+   "id": "P-026",
+   "name": "Jaïr",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Richter aus Gilead.",
+   "stellen": [
+    {
+     "text": "Ri 10,3–5",
+     "usfm": "JDG.10.3-JDG.10.5"
+    }
+   ]
+  },
+  {
+   "id": "P-027",
+   "name": "Jiftach",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Von den Brüdern vertrieben, später zurückgeholt.",
+   "stellen": [
+    {
+     "text": "Ri 11,1–12,7",
+     "usfm": "JDG.11.1-JDG.12.7"
+    }
+   ]
+  },
+  {
+   "id": "P-028",
+   "name": "Ibzan",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Richter aus Betlehem.",
+   "stellen": [
+    {
+     "text": "Ri 12,8–10",
+     "usfm": "JDG.12.8-JDG.12.10"
+    }
+   ]
+  },
+  {
+   "id": "P-029",
+   "name": "Elon",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Richter aus Sebulon.",
+   "stellen": [
+    {
+     "text": "Ri 12,11–12",
+     "usfm": "JDG.12.11-JDG.12.12"
+    }
+   ]
+  },
+  {
+   "id": "P-030",
+   "name": "Abdon",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Richter aus Efraim.",
+   "stellen": [
+    {
+     "text": "Ri 12,13–15",
+     "usfm": "JDG.12.13-JDG.12.15"
+    }
+   ]
+  },
+  {
+   "id": "P-031",
+   "name": "Jonatan, Sohn Gerschoms",
+   "amt": "Priester (Dan)",
+   "zeit": "Richterzeit",
+   "text": "Ein Levit dient vor einem Götterbild.",
+   "stellen": [
+    {
+     "text": "Ri 17,7–13",
+     "usfm": "JDG.17.7-JDG.17.13"
+    },
+    {
+     "text": "Ri 18,30",
+     "usfm": "JDG.18.30"
+    }
+   ],
+   "hinweis": "Als Grossvater nennen die Handschriften Mose oder Manasse."
+  },
+  {
+   "id": "P-032",
+   "name": "Simson",
+   "amt": "Richter",
+   "zeit": "Richterzeit",
+   "text": "Der Geist gibt ihm Kraft gegen die Philister.",
+   "stellen": [
+    {
+     "text": "Ri 13,1–16,31",
+     "usfm": "JDG.13.1-JDG.16.31"
+    }
+   ]
+  },
+  {
+   "id": "P-033",
+   "name": "Eli",
+   "amt": "Priester, Richter",
+   "zeit": "Richterzeit",
+   "text": "Er erzieht Samuel im Heiligtum von Schilo.",
+   "stellen": [
+    {
+     "text": "1Sam 1,9",
+     "usfm": "1SA.1.9"
+    },
+    {
+     "text": "1Sam 2,27–36",
+     "usfm": "1SA.2.27-1SA.2.36"
+    },
+    {
+     "text": "1Sam 4,12–18",
+     "usfm": "1SA.4.12-1SA.4.18"
+    }
+   ]
+  },
+  {
+   "id": "P-034",
+   "name": "Hofni und Pinhas",
+   "amt": "Priester",
+   "zeit": "Richterzeit",
+   "text": "Söhne Elis. Sie missbrauchen ihr Amt.",
+   "stellen": [
+    {
+     "text": "1Sam 1,3",
+     "usfm": "1SA.1.3"
+    },
+    {
+     "text": "1Sam 2,12–17",
+     "usfm": "1SA.2.12-1SA.2.17"
+    },
+    {
+     "text": "1Sam 4,11",
+     "usfm": "1SA.4.11"
+    }
+   ]
+  },
+  {
+   "id": "P-035",
+   "name": "Samuel",
+   "amt": "Prophet, Richter",
+   "zeit": "Samuel und Saul",
+   "text": "Der letzte Richter. Er salbt Saul und David.",
+   "stellen": [
+    {
+     "text": "1Sam 3,19–21",
+     "usfm": "1SA.3.19-1SA.3.21"
+    },
+    {
+     "text": "1Sam 7,6–17",
+     "usfm": "1SA.7.6-1SA.7.17"
+    },
+    {
+     "text": "1Sam 9,9",
+     "usfm": "1SA.9.9"
+    },
+    {
+     "text": "1Sam 9,19",
+     "usfm": "1SA.9.19"
+    },
+    {
+     "text": "1Sam 10,1",
+     "usfm": "1SA.10.1"
+    },
+    {
+     "text": "1Sam 16,1–13",
+     "usfm": "1SA.16.1-1SA.16.13"
+    }
+   ],
+   "hinweis": "1Sam 1,1 nennt ihn einen Efraimiter, 1Chr 6 führt ihn unter den Leviten."
+  },
+  {
+   "id": "P-036",
+   "name": "Joel und Abija",
+   "amt": "Richter",
+   "zeit": "Samuel und Saul",
+   "text": "Söhne Samuels. Sie nehmen Geschenke an.",
+   "stellen": [
+    {
+     "text": "1Sam 8,1–5",
+     "usfm": "1SA.8.1-1SA.8.5"
+    }
+   ]
+  },
+  {
+   "id": "P-037",
+   "name": "Saul",
+   "amt": "König (Israel)",
+   "zeit": "Samuel und Saul",
+   "text": "Der erste König.",
+   "stellen": [
+    {
+     "text": "1Sam 9,1–10,1",
+     "usfm": "1SA.9.1-1SA.10.1"
+    },
+    {
+     "text": "1Sam 10,17–24",
+     "usfm": "1SA.10.17-1SA.10.24"
+    },
+    {
+     "text": "1Sam 13,1",
+     "usfm": "1SA.13.1"
+    },
+    {
+     "text": "1Sam 31,1–6",
+     "usfm": "1SA.31.1-1SA.31.6"
+    }
+   ]
+  },
+  {
+   "id": "P-038",
+   "name": "Ahija, Sohn Ahitubs",
+   "amt": "Priester",
+   "zeit": "Samuel und Saul",
+   "text": "Priester bei Saul, aus Elis Familie.",
+   "stellen": [
+    {
+     "text": "1Sam 14,3",
+     "usfm": "1SA.14.3"
+    },
+    {
+     "text": "1Sam 14,18–19",
+     "usfm": "1SA.14.18-1SA.14.19"
+    },
+    {
+     "text": "1Sam 14,36–37",
+     "usfm": "1SA.14.36-1SA.14.37"
+    }
+   ]
+  },
+  {
+   "id": "P-039",
+   "name": "Ahimelech",
+   "amt": "Priester",
+   "zeit": "Samuel und Saul",
+   "text": "Er hilft David. Saul lässt ihn töten.",
+   "stellen": [
+    {
+     "text": "1Sam 21,2–10",
+     "usfm": "1SA.21.1-1SA.21.9"
+    },
+    {
+     "text": "1Sam 22,9–19",
+     "usfm": "1SA.22.9-1SA.22.19"
+    }
+   ]
+  },
+  {
+   "id": "P-040",
+   "name": "Abjatar",
+   "amt": "Priester",
+   "zeit": "David",
+   "text": "Er flieht zu David. Salomo setzt ihn später ab.",
+   "stellen": [
+    {
+     "text": "1Sam 22,20–23",
+     "usfm": "1SA.22.20-1SA.22.23"
+    },
+    {
+     "text": "1Sam 23,6–12",
+     "usfm": "1SA.23.6-1SA.23.12"
+    },
+    {
+     "text": "2Sam 15,24–36",
+     "usfm": "2SA.15.24-2SA.15.36"
+    },
+    {
+     "text": "1Kön 2,26–27",
+     "usfm": "1KI.2.26-1KI.2.27"
+    }
+   ]
+  },
+  {
+   "id": "P-041",
+   "name": "Isch-Boschet",
+   "amt": "König (Israel)",
+   "zeit": "David",
+   "text": "Sohn Sauls, König im Norden.",
+   "stellen": [
+    {
+     "text": "2Sam 2,8–10",
+     "usfm": "2SA.2.8-2SA.2.10"
+    },
+    {
+     "text": "2Sam 4,1–8",
+     "usfm": "2SA.4.1-2SA.4.8"
+    }
+   ]
+  },
+  {
+   "id": "P-042",
+   "name": "David",
+   "amt": "König",
+   "zeit": "David",
+   "text": "Zuerst König über Juda, dann über ganz Israel.",
+   "stellen": [
+    {
+     "text": "1Sam 16,1–13",
+     "usfm": "1SA.16.1-1SA.16.13"
+    },
+    {
+     "text": "2Sam 2,4",
+     "usfm": "2SA.2.4"
+    },
+    {
+     "text": "2Sam 5,1–5",
+     "usfm": "2SA.5.1-2SA.5.5"
+    },
+    {
+     "text": "1Chr 12,39",
+     "usfm": "1CH.12.38"
+    }
+   ]
+  },
+  {
+   "id": "P-043",
+   "name": "Gad",
+   "amt": "Prophet",
+   "zeit": "David",
+   "text": "«Davids Seher».",
+   "stellen": [
+    {
+     "text": "1Sam 22,5",
+     "usfm": "1SA.22.5"
+    },
+    {
+     "text": "2Sam 24,11–19",
+     "usfm": "2SA.24.11-2SA.24.19"
+    },
+    {
+     "text": "1Chr 21,9–19",
+     "usfm": "1CH.21.9-1CH.21.19"
+    },
+    {
+     "text": "1Chr 29,29",
+     "usfm": "1CH.29.29"
+    }
+   ]
+  },
+  {
+   "id": "P-044",
+   "name": "Natan",
+   "amt": "Prophet",
+   "zeit": "David",
+   "text": "Er stellt David wegen Batseba und Urija zur Rede.",
+   "stellen": [
+    {
+     "text": "2Sam 7,1–17",
+     "usfm": "2SA.7.1-2SA.7.17"
+    },
+    {
+     "text": "2Sam 12,1–15",
+     "usfm": "2SA.12.1-2SA.12.15"
+    },
+    {
+     "text": "1Kön 1,11–40",
+     "usfm": "1KI.1.11-1KI.1.40"
+    }
+   ]
+  },
+  {
+   "id": "P-045",
+   "name": "Zadok",
+   "amt": "Priester",
+   "zeit": "David",
+   "text": "Er bleibt David treu und salbt Salomo.",
+   "stellen": [
+    {
+     "text": "2Sam 8,17",
+     "usfm": "2SA.8.17"
+    },
+    {
+     "text": "2Sam 15,24–29",
+     "usfm": "2SA.15.24-2SA.15.29"
+    },
+    {
+     "text": "1Kön 1,32–45",
+     "usfm": "1KI.1.32-1KI.1.45"
+    },
+    {
+     "text": "1Kön 2,35",
+     "usfm": "1KI.2.35"
+    },
+    {
+     "text": "1Chr 29,22",
+     "usfm": "1CH.29.22"
+    }
+   ]
+  },
+  {
+   "id": "P-046",
+   "name": "Asaf, Heman und Jedutun",
+   "amt": "Musiker, Seher",
+   "zeit": "David",
+   "text": "Sie leiten die Musik am Heiligtum.",
+   "stellen": [
+    {
+     "text": "1Chr 15,16–19",
+     "usfm": "1CH.15.16-1CH.15.19"
+    },
+    {
+     "text": "1Chr 16,4–7",
+     "usfm": "1CH.16.4-1CH.16.7"
+    },
+    {
+     "text": "1Chr 16,37–42",
+     "usfm": "1CH.16.37-1CH.16.42"
+    },
+    {
+     "text": "1Chr 25,1–7",
+     "usfm": "1CH.25.1-1CH.25.7"
+    },
+    {
+     "text": "2Chr 29,30",
+     "usfm": "2CH.29.30"
+    },
+    {
+     "text": "2Chr 35,15",
+     "usfm": "2CH.35.15"
+    }
+   ]
+  },
+  {
+   "id": "P-047",
+   "name": "Kenanja",
+   "amt": "Levit",
+   "zeit": "David",
+   "text": "Er leitet den Gesang beim Einzug der Lade.",
+   "stellen": [
+    {
+     "text": "1Chr 15,22",
+     "usfm": "1CH.15.22"
+    },
+    {
+     "text": "1Chr 15,27",
+     "usfm": "1CH.15.27"
+    }
+   ]
+  },
+  {
+   "id": "P-048",
+   "name": "Absalom",
+   "amt": "erhebt sich zum König",
+   "zeit": "David",
+   "text": "Sohn Davids. Er nimmt dem Vater die Macht.",
+   "stellen": [
+    {
+     "text": "2Sam 15,1–12",
+     "usfm": "2SA.15.1-2SA.15.12"
+    },
+    {
+     "text": "2Sam 18,9–15",
+     "usfm": "2SA.18.9-2SA.18.15"
+    }
+   ]
+  },
+  {
+   "id": "P-049",
+   "name": "Adonija",
+   "amt": "erhebt sich zum König",
+   "zeit": "David",
+   "text": "Sohn Davids. Er will vor Salomo König werden.",
+   "stellen": [
+    {
+     "text": "1Kön 1,5–10",
+     "usfm": "1KI.1.5-1KI.1.10"
+    },
+    {
+     "text": "1Kön 2,13–25",
+     "usfm": "1KI.2.13-1KI.2.25"
+    }
+   ]
+  },
+  {
+   "id": "P-050",
+   "name": "Salomo",
+   "amt": "König",
+   "zeit": "Salomo",
+   "text": "Er bittet um Weisheit und baut den Tempel.",
+   "stellen": [
+    {
+     "text": "1Kön 1,38–40",
+     "usfm": "1KI.1.38-1KI.1.40"
+    },
+    {
+     "text": "1Kön 3,5–14",
+     "usfm": "1KI.3.5-1KI.3.14"
+    },
+    {
+     "text": "1Chr 29,22–25",
+     "usfm": "1CH.29.22-1CH.29.25"
+    },
+    {
+     "text": "2Chr 1,7–12",
+     "usfm": "2CH.1.7-2CH.1.12"
+    }
+   ]
+  },
+  {
+   "id": "P-051",
+   "name": "Asarja, Sohn Zadoks",
+   "amt": "Priester",
+   "zeit": "Salomo",
+   "text": "Priester unter Salomo.",
+   "stellen": [
+    {
+     "text": "1Kön 4,2",
+     "usfm": "1KI.4.2"
+    },
+    {
+     "text": "1Chr 5,34–36",
+     "usfm": "1CH.6.8-1CH.6.10"
+    }
+   ],
+   "hinweis": "1Kön 4,2 nennt ihn Sohn, 1Chr 5 Enkel Zadoks."
+  },
+  {
+   "id": "P-052",
+   "name": "Ahija von Schilo",
+   "amt": "Prophet",
+   "zeit": "Salomo",
+   "text": "Er zerreisst seinen Mantel in zwölf Stücke.",
+   "stellen": [
+    {
+     "text": "1Kön 11,29–39",
+     "usfm": "1KI.11.29-1KI.11.39"
+    },
+    {
+     "text": "1Kön 14,1–18",
+     "usfm": "1KI.14.1-1KI.14.18"
+    },
+    {
+     "text": "2Chr 9,29",
+     "usfm": "2CH.9.29"
+    }
+   ]
+  },
+  {
+   "id": "P-053",
+   "name": "Jedo (Iddo)",
+   "amt": "Seher",
+   "zeit": "Salomo",
+   "text": "Er schreibt über Könige.",
+   "stellen": [
+    {
+     "text": "2Chr 9,29",
+     "usfm": "2CH.9.29"
+    },
+    {
+     "text": "2Chr 12,15",
+     "usfm": "2CH.12.15"
+    },
+    {
+     "text": "2Chr 13,22",
+     "usfm": "2CH.13.22"
+    }
+   ]
+  },
+  {
+   "id": "P-054",
+   "name": "Rehabeam",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Salomos. Das Reich zerbricht.",
+   "stellen": [
+    {
+     "text": "1Kön 12,1–19",
+     "usfm": "1KI.12.1-1KI.12.19"
+    },
+    {
+     "text": "1Kön 14,21–31",
+     "usfm": "1KI.14.21-1KI.14.31"
+    },
+    {
+     "text": "2Chr 10,1–12,16",
+     "usfm": "2CH.10.1-2CH.12.16"
+    }
+   ]
+  },
+  {
+   "id": "P-055",
+   "name": "Jerobeam I.",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er stellt goldene Kälber in Bet-El und Dan auf.",
+   "stellen": [
+    {
+     "text": "1Kön 11,26–40",
+     "usfm": "1KI.11.26-1KI.11.40"
+    },
+    {
+     "text": "1Kön 12,20–33",
+     "usfm": "1KI.12.20-1KI.12.33"
+    },
+    {
+     "text": "1Kön 14,20",
+     "usfm": "1KI.14.20"
+    }
+   ]
+  },
+  {
+   "id": "P-056",
+   "name": "Schemaja",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er verhindert einen Krieg unter Brüdern.",
+   "stellen": [
+    {
+     "text": "1Kön 12,21–24",
+     "usfm": "1KI.12.21-1KI.12.24"
+    },
+    {
+     "text": "2Chr 11,2–4",
+     "usfm": "2CH.11.2-2CH.11.4"
+    },
+    {
+     "text": "2Chr 12,5–15",
+     "usfm": "2CH.12.5-2CH.12.15"
+    }
+   ]
+  },
+  {
+   "id": "P-057",
+   "name": "Mann Gottes aus Juda",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er spricht gegen den Altar in Bet-El.",
+   "stellen": [
+    {
+     "text": "1Kön 13,1–32",
+     "usfm": "1KI.13.1-1KI.13.32"
+    },
+    {
+     "text": "2Kön 23,15–18",
+     "usfm": "2KI.23.15-2KI.23.18"
+    }
+   ]
+  },
+  {
+   "id": "P-058",
+   "name": "Abija (Abijam)",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Rehabeams.",
+   "stellen": [
+    {
+     "text": "1Kön 15,1–8",
+     "usfm": "1KI.15.1-1KI.15.8"
+    },
+    {
+     "text": "2Chr 13,1–23",
+     "usfm": "2CH.13.1-2CH.14.1"
+    }
+   ]
+  },
+  {
+   "id": "P-059",
+   "name": "Asa",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er entfernt Götterbilder.",
+   "stellen": [
+    {
+     "text": "1Kön 15,9–24",
+     "usfm": "1KI.15.9-1KI.15.24"
+    },
+    {
+     "text": "2Chr 14,1–16,14",
+     "usfm": "2CH.14.2-2CH.16.14"
+    }
+   ]
+  },
+  {
+   "id": "P-060",
+   "name": "Asarja, Sohn Odeds",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er macht Asa Mut.",
+   "stellen": [
+    {
+     "text": "2Chr 15,1–8",
+     "usfm": "2CH.15.1-2CH.15.8"
+    }
+   ]
+  },
+  {
+   "id": "P-061",
+   "name": "Hanani",
+   "amt": "Seher",
+   "zeit": "Geteiltes Reich",
+   "text": "Er kritisiert Asa und kommt ins Gefängnis.",
+   "stellen": [
+    {
+     "text": "2Chr 16,7–10",
+     "usfm": "2CH.16.7-2CH.16.10"
+    }
+   ]
+  },
+  {
+   "id": "P-062",
+   "name": "Nadab",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Jerobeams.",
+   "stellen": [
+    {
+     "text": "1Kön 15,25–31",
+     "usfm": "1KI.15.25-1KI.15.31"
+    }
+   ]
+  },
+  {
+   "id": "P-063",
+   "name": "Bascha",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er stürzt Nadab.",
+   "stellen": [
+    {
+     "text": "1Kön 15,27–16,7",
+     "usfm": "1KI.15.27-1KI.16.7"
+    }
+   ]
+  },
+  {
+   "id": "P-064",
+   "name": "Jehu, Sohn Hananis",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er spricht zu Bascha und Joschafat.",
+   "stellen": [
+    {
+     "text": "1Kön 16,1–7",
+     "usfm": "1KI.16.1-1KI.16.7"
+    },
+    {
+     "text": "1Kön 16,12",
+     "usfm": "1KI.16.12"
+    },
+    {
+     "text": "2Chr 19,1–3",
+     "usfm": "2CH.19.1-2CH.19.3"
+    },
+    {
+     "text": "2Chr 20,34",
+     "usfm": "2CH.20.34"
+    }
+   ]
+  },
+  {
+   "id": "P-065",
+   "name": "Ela",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Baschas.",
+   "stellen": [
+    {
+     "text": "1Kön 16,8–14",
+     "usfm": "1KI.16.8-1KI.16.14"
+    }
+   ]
+  },
+  {
+   "id": "P-066",
+   "name": "Simri",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er regiert sieben Tage.",
+   "stellen": [
+    {
+     "text": "1Kön 16,9–20",
+     "usfm": "1KI.16.9-1KI.16.20"
+    }
+   ]
+  },
+  {
+   "id": "P-067",
+   "name": "Omri",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er gründet die Hauptstadt Samaria.",
+   "stellen": [
+    {
+     "text": "1Kön 16,16–28",
+     "usfm": "1KI.16.16-1KI.16.28"
+    }
+   ]
+  },
+  {
+   "id": "P-068",
+   "name": "Ahab",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Mit seiner Frau Isebel verehrt er Baal.",
+   "stellen": [
+    {
+     "text": "1Kön 16,29–33",
+     "usfm": "1KI.16.29-1KI.16.33"
+    },
+    {
+     "text": "1Kön 18,1–22,40",
+     "usfm": "1KI.18.1-1KI.22.40"
+    }
+   ]
+  },
+  {
+   "id": "P-069",
+   "name": "Elija",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er fordert auf dem Karmel die Baalspropheten heraus.",
+   "stellen": [
+    {
+     "text": "1Kön 17,1–19,21",
+     "usfm": "1KI.17.1-1KI.19.21"
+    },
+    {
+     "text": "1Kön 21,17–29",
+     "usfm": "1KI.21.17-1KI.21.29"
+    },
+    {
+     "text": "2Kön 1,1–2,12",
+     "usfm": "2KI.1.1-2KI.2.12"
+    }
+   ]
+  },
+  {
+   "id": "P-070",
+   "name": "Elischa",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Nachfolger Elijas. Er heilt Naaman.",
+   "stellen": [
+    {
+     "text": "1Kön 19,19–21",
+     "usfm": "1KI.19.19-1KI.19.21"
+    },
+    {
+     "text": "2Kön 2,1–9,3",
+     "usfm": "2KI.2.1-2KI.9.3"
+    },
+    {
+     "text": "2Kön 13,14–21",
+     "usfm": "2KI.13.14-2KI.13.21"
+    }
+   ]
+  },
+  {
+   "id": "P-071",
+   "name": "Micha, Sohn Jimlas",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er widerspricht 400 Hofpropheten.",
+   "stellen": [
+    {
+     "text": "1Kön 22,7–28",
+     "usfm": "1KI.22.7-1KI.22.28"
+    },
+    {
+     "text": "2Chr 18,6–27",
+     "usfm": "2CH.18.6-2CH.18.27"
+    }
+   ],
+   "hinweis": "Nicht der Micha, nach dem ein Buch heisst."
+  },
+  {
+   "id": "P-072",
+   "name": "Joschafat",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er schickt Lehrer durchs Land.",
+   "stellen": [
+    {
+     "text": "1Kön 22,41–51",
+     "usfm": "1KI.22.41-1KI.22.50"
+    },
+    {
+     "text": "2Chr 17,1–20,37",
+     "usfm": "2CH.17.1-2CH.20.37"
+    }
+   ]
+  },
+  {
+   "id": "P-073",
+   "name": "Amarja",
+   "amt": "Hohepriester",
+   "zeit": "Geteiltes Reich",
+   "text": "Unter Joschafat für die Sache Gottes zuständig.",
+   "stellen": [
+    {
+     "text": "2Chr 19,11",
+     "usfm": "2CH.19.11"
+    }
+   ]
+  },
+  {
+   "id": "P-074",
+   "name": "Jahasiël",
+   "amt": "Levit",
+   "zeit": "Geteiltes Reich",
+   "text": "Der Geist kommt auf ihn. Er sagt: Fürchtet euch nicht.",
+   "stellen": [
+    {
+     "text": "2Chr 20,14–17",
+     "usfm": "2CH.20.14-2CH.20.17"
+    }
+   ]
+  },
+  {
+   "id": "P-075",
+   "name": "Eliëser, Sohn Dodawas",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er spricht gegen Joschafats Schiffe.",
+   "stellen": [
+    {
+     "text": "2Chr 20,37",
+     "usfm": "2CH.20.37"
+    }
+   ]
+  },
+  {
+   "id": "P-076",
+   "name": "Ahasja, Sohn Ahabs",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er fragt einen fremden Gott um Rat.",
+   "stellen": [
+    {
+     "text": "1Kön 22,52–54",
+     "usfm": "1KI.22.51-1KI.22.53"
+    },
+    {
+     "text": "2Kön 1,2–18",
+     "usfm": "2KI.1.2-2KI.1.18"
+    }
+   ]
+  },
+  {
+   "id": "P-077",
+   "name": "Joram, Sohn Ahabs",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Bruder und Nachfolger Ahasjas.",
+   "stellen": [
+    {
+     "text": "2Kön 3,1–27",
+     "usfm": "2KI.3.1-2KI.3.27"
+    },
+    {
+     "text": "2Kön 9,14–26",
+     "usfm": "2KI.9.14-2KI.9.26"
+    }
+   ]
+  },
+  {
+   "id": "P-078",
+   "name": "Joram, Sohn Joschafats",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er lässt seine Brüder töten.",
+   "stellen": [
+    {
+     "text": "2Kön 8,16–24",
+     "usfm": "2KI.8.16-2KI.8.24"
+    },
+    {
+     "text": "2Chr 21,1–20",
+     "usfm": "2CH.21.1-2CH.21.20"
+    }
+   ]
+  },
+  {
+   "id": "P-079",
+   "name": "Ahasja, Sohn Jorams",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er regiert ein Jahr.",
+   "stellen": [
+    {
+     "text": "2Kön 8,25–29",
+     "usfm": "2KI.8.25-2KI.8.29"
+    },
+    {
+     "text": "2Kön 9,27–29",
+     "usfm": "2KI.9.27-2KI.9.29"
+    },
+    {
+     "text": "2Chr 22,1–9",
+     "usfm": "2CH.22.1-2CH.22.9"
+    }
+   ]
+  },
+  {
+   "id": "P-080",
+   "name": "Jehu, Sohn Joschafats",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er stürzt das Haus Ahabs.",
+   "stellen": [
+    {
+     "text": "2Kön 9,1–10,36",
+     "usfm": "2KI.9.1-2KI.10.36"
+    }
+   ],
+   "hinweis": "Sein Vater ist nicht der König Joschafat von Juda."
+  },
+  {
+   "id": "P-081",
+   "name": "Atalja",
+   "amt": "Königin (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sie regiert sechs Jahre.",
+   "stellen": [
+    {
+     "text": "2Kön 11,1–20",
+     "usfm": "2KI.11.1-2KI.11.20"
+    },
+    {
+     "text": "2Chr 22,10–23,21",
+     "usfm": "2CH.22.10-2CH.23.21"
+    }
+   ]
+  },
+  {
+   "id": "P-082",
+   "name": "Jojada",
+   "amt": "Priester",
+   "zeit": "Geteiltes Reich",
+   "text": "Er und Joscheba verstecken den kleinen Joasch.",
+   "stellen": [
+    {
+     "text": "2Kön 11,4–12,10",
+     "usfm": "2KI.11.4-2KI.12.9"
+    },
+    {
+     "text": "2Chr 22,11–24,16",
+     "usfm": "2CH.22.11-2CH.24.16"
+    }
+   ]
+  },
+  {
+   "id": "P-083",
+   "name": "Joasch, Sohn Ahasjas",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Mit sieben Jahren wird er König.",
+   "stellen": [
+    {
+     "text": "2Kön 12,1–22",
+     "usfm": "2KI.11.21-2KI.12.21"
+    },
+    {
+     "text": "2Chr 24,1–27",
+     "usfm": "2CH.24.1-2CH.24.27"
+    }
+   ]
+  },
+  {
+   "id": "P-084",
+   "name": "Secharja, Sohn Jojadas",
+   "amt": "Priester, Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er wird im Tempelhof getötet.",
+   "stellen": [
+    {
+     "text": "2Chr 24,20–22",
+     "usfm": "2CH.24.20-2CH.24.22"
+    },
+    {
+     "text": "Mt 23,35",
+     "usfm": "MAT.23.35"
+    }
+   ]
+  },
+  {
+   "id": "P-085",
+   "name": "Joahas, Sohn Jehus",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Unter ihm wird Israel klein.",
+   "stellen": [
+    {
+     "text": "2Kön 13,1–9",
+     "usfm": "2KI.13.1-2KI.13.9"
+    }
+   ]
+  },
+  {
+   "id": "P-086",
+   "name": "Joasch, Sohn des Joahas",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er weint am Bett des sterbenden Elischa.",
+   "stellen": [
+    {
+     "text": "2Kön 13,10–25",
+     "usfm": "2KI.13.10-2KI.13.25"
+    },
+    {
+     "text": "2Kön 14,8–16",
+     "usfm": "2KI.14.8-2KI.14.16"
+    }
+   ]
+  },
+  {
+   "id": "P-087",
+   "name": "Amazja",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Zwei Propheten reden ihm ins Gewissen.",
+   "stellen": [
+    {
+     "text": "2Kön 14,1–20",
+     "usfm": "2KI.14.1-2KI.14.20"
+    },
+    {
+     "text": "2Chr 25,1–28",
+     "usfm": "2CH.25.1-2CH.25.28"
+    }
+   ]
+  },
+  {
+   "id": "P-088",
+   "name": "Jerobeam II.",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Unter ihm geht es den Reichen gut, sagt Amos, den Armen nicht.",
+   "stellen": [
+    {
+     "text": "2Kön 14,23–29",
+     "usfm": "2KI.14.23-2KI.14.29"
+    },
+    {
+     "text": "Am 7,9–11",
+     "usfm": "AMO.7.9-AMO.7.11"
+    }
+   ]
+  },
+  {
+   "id": "P-089",
+   "name": "Jona",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Prophet unter Jerobeam II.",
+   "stellen": [
+    {
+     "text": "2Kön 14,25",
+     "usfm": "2KI.14.25"
+    },
+    {
+     "text": "Jona 1,1–4,11",
+     "usfm": "JON.1.1-JON.4.11"
+    }
+   ]
+  },
+  {
+   "id": "P-090",
+   "name": "Amos",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Hirte aus Tekoa. Er klagt Unrecht an.",
+   "stellen": [
+    {
+     "text": "Am 1,1",
+     "usfm": "AMO.1.1"
+    },
+    {
+     "text": "Am 7,10–17",
+     "usfm": "AMO.7.10-AMO.7.17"
+    }
+   ]
+  },
+  {
+   "id": "P-091",
+   "name": "Amazja von Bet-El",
+   "amt": "Priester (Bet-El)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er will Amos wegschicken.",
+   "stellen": [
+    {
+     "text": "Am 7,10–17",
+     "usfm": "AMO.7.10-AMO.7.17"
+    }
+   ]
+  },
+  {
+   "id": "P-092",
+   "name": "Hosea",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Seine Ehe wird zum Bild für Gott und Israel.",
+   "stellen": [
+    {
+     "text": "Hos 1,1–9",
+     "usfm": "HOS.1.1-HOS.1.9"
+    },
+    {
+     "text": "Hos 4,1–3",
+     "usfm": "HOS.4.1-HOS.4.3"
+    },
+    {
+     "text": "Hos 6,1–6",
+     "usfm": "HOS.6.1-HOS.6.6"
+    }
+   ]
+  },
+  {
+   "id": "P-093",
+   "name": "Usija (Asarja)",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Lange Regierung, am Ende krank.",
+   "stellen": [
+    {
+     "text": "2Kön 15,1–7",
+     "usfm": "2KI.15.1-2KI.15.7"
+    },
+    {
+     "text": "2Chr 26,1–23",
+     "usfm": "2CH.26.1-2CH.26.23"
+    },
+    {
+     "text": "Jes 6,1",
+     "usfm": "ISA.6.1"
+    }
+   ]
+  },
+  {
+   "id": "P-094",
+   "name": "Secharja, Berater Usijas",
+   "amt": "Berater",
+   "zeit": "Geteiltes Reich",
+   "text": "Er unterweist Usija.",
+   "stellen": [
+    {
+     "text": "2Chr 26,5",
+     "usfm": "2CH.26.5"
+    }
+   ]
+  },
+  {
+   "id": "P-095",
+   "name": "Asarja",
+   "amt": "Priester",
+   "zeit": "Geteiltes Reich",
+   "text": "Er stellt sich Usija im Tempel entgegen.",
+   "stellen": [
+    {
+     "text": "2Chr 26,16–20",
+     "usfm": "2CH.26.16-2CH.26.20"
+    }
+   ]
+  },
+  {
+   "id": "P-096",
+   "name": "Secharja",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Der letzte König aus Jehus Familie.",
+   "stellen": [
+    {
+     "text": "2Kön 15,8–12",
+     "usfm": "2KI.15.8-2KI.15.12"
+    }
+   ]
+  },
+  {
+   "id": "P-097",
+   "name": "Schallum",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er regiert einen Monat.",
+   "stellen": [
+    {
+     "text": "2Kön 15,13–15",
+     "usfm": "2KI.15.13-2KI.15.15"
+    }
+   ]
+  },
+  {
+   "id": "P-098",
+   "name": "Menahem",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er zahlt Silber an Assyrien.",
+   "stellen": [
+    {
+     "text": "2Kön 15,16–22",
+     "usfm": "2KI.15.16-2KI.15.22"
+    }
+   ]
+  },
+  {
+   "id": "P-099",
+   "name": "Pekachja",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Menahems.",
+   "stellen": [
+    {
+     "text": "2Kön 15,23–26",
+     "usfm": "2KI.15.23-2KI.15.26"
+    }
+   ]
+  },
+  {
+   "id": "P-100",
+   "name": "Pekach",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er zieht mit Aram gegen Jerusalem.",
+   "stellen": [
+    {
+     "text": "2Kön 15,27–31",
+     "usfm": "2KI.15.27-2KI.15.31"
+    },
+    {
+     "text": "Jes 7,1",
+     "usfm": "ISA.7.1"
+    }
+   ]
+  },
+  {
+   "id": "P-101",
+   "name": "Jotam",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Sohn Usijas.",
+   "stellen": [
+    {
+     "text": "2Kön 15,32–38",
+     "usfm": "2KI.15.32-2KI.15.38"
+    },
+    {
+     "text": "2Chr 27,1–9",
+     "usfm": "2CH.27.1-2CH.27.9"
+    }
+   ]
+  },
+  {
+   "id": "P-102",
+   "name": "Ahas",
+   "amt": "König (Juda)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er sucht Hilfe bei Assyrien.",
+   "stellen": [
+    {
+     "text": "2Kön 16,1–20",
+     "usfm": "2KI.16.1-2KI.16.20"
+    },
+    {
+     "text": "2Chr 28,1–27",
+     "usfm": "2CH.28.1-2CH.28.27"
+    },
+    {
+     "text": "Jes 7,1–17",
+     "usfm": "ISA.7.1-ISA.7.17"
+    }
+   ]
+  },
+  {
+   "id": "P-103",
+   "name": "Oded",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er erreicht, dass Gefangene freikommen.",
+   "stellen": [
+    {
+     "text": "2Chr 28,8–15",
+     "usfm": "2CH.28.8-2CH.28.15"
+    }
+   ]
+  },
+  {
+   "id": "P-104",
+   "name": "Urija",
+   "amt": "Priester",
+   "zeit": "Geteiltes Reich",
+   "text": "Er baut für Ahas einen fremden Altar nach.",
+   "stellen": [
+    {
+     "text": "2Kön 16,10–16",
+     "usfm": "2KI.16.10-2KI.16.16"
+    },
+    {
+     "text": "Jes 8,2",
+     "usfm": "ISA.8.2"
+    }
+   ]
+  },
+  {
+   "id": "P-105",
+   "name": "Micha",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er fordert Recht und Güte.",
+   "stellen": [
+    {
+     "text": "Mi 1,1",
+     "usfm": "MIC.1.1"
+    },
+    {
+     "text": "Mi 3,9–12",
+     "usfm": "MIC.3.9-MIC.3.12"
+    },
+    {
+     "text": "Mi 6,8",
+     "usfm": "MIC.6.8"
+    },
+    {
+     "text": "Jer 26,18–19",
+     "usfm": "JER.26.18-JER.26.19"
+    }
+   ]
+  },
+  {
+   "id": "P-106",
+   "name": "Jesaja",
+   "amt": "Prophet",
+   "zeit": "Geteiltes Reich",
+   "text": "Er begleitet mehrere Könige in Jerusalem.",
+   "stellen": [
+    {
+     "text": "Jes 1,1",
+     "usfm": "ISA.1.1"
+    },
+    {
+     "text": "Jes 6,1–8",
+     "usfm": "ISA.6.1-ISA.6.8"
+    },
+    {
+     "text": "Jes 7,1–17",
+     "usfm": "ISA.7.1-ISA.7.17"
+    },
+    {
+     "text": "2Kön 19,1–7",
+     "usfm": "2KI.19.1-2KI.19.7"
+    },
+    {
+     "text": "2Kön 19,20–34",
+     "usfm": "2KI.19.20-2KI.19.34"
+    },
+    {
+     "text": "2Kön 20,1–19",
+     "usfm": "2KI.20.1-2KI.20.19"
+    }
+   ]
+  },
+  {
+   "id": "P-107",
+   "name": "Hoschea",
+   "amt": "König (Israel)",
+   "zeit": "Geteiltes Reich",
+   "text": "Der letzte König Israels. Assyrien erobert Samaria.",
+   "stellen": [
+    {
+     "text": "2Kön 17,1–6",
+     "usfm": "2KI.17.1-2KI.17.6"
+    }
+   ]
+  },
+  {
+   "id": "P-108",
+   "name": "Hiskija",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Er öffnet den Tempel wieder.",
+   "stellen": [
+    {
+     "text": "2Kön 18,1–20,21",
+     "usfm": "2KI.18.1-2KI.20.21"
+    },
+    {
+     "text": "2Chr 29,1–32,33",
+     "usfm": "2CH.29.1-2CH.32.33"
+    },
+    {
+     "text": "Jes 36,1–39,8",
+     "usfm": "ISA.36.1-ISA.39.8"
+    }
+   ]
+  },
+  {
+   "id": "P-109",
+   "name": "Asarja, aus dem Haus Zadok",
+   "amt": "Hohepriester",
+   "zeit": "Juda allein",
+   "text": "Er leitet unter Hiskija den Tempel.",
+   "stellen": [
+    {
+     "text": "2Chr 31,10–13",
+     "usfm": "2CH.31.10-2CH.31.13"
+    }
+   ]
+  },
+  {
+   "id": "P-110",
+   "name": "Manasse",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Er regiert 55 Jahre.",
+   "stellen": [
+    {
+     "text": "2Kön 21,1–18",
+     "usfm": "2KI.21.1-2KI.21.18"
+    },
+    {
+     "text": "2Chr 33,1–20",
+     "usfm": "2CH.33.1-2CH.33.20"
+    }
+   ],
+   "hinweis": "2. Chronik erzählt von einer Umkehr, 2. Könige nicht."
+  },
+  {
+   "id": "P-111",
+   "name": "Amon",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Er wird nach zwei Jahren ermordet.",
+   "stellen": [
+    {
+     "text": "2Kön 21,19–26",
+     "usfm": "2KI.21.19-2KI.21.26"
+    },
+    {
+     "text": "2Chr 33,21–25",
+     "usfm": "2CH.33.21-2CH.33.25"
+    }
+   ]
+  },
+  {
+   "id": "P-112",
+   "name": "Nahum",
+   "amt": "Prophet",
+   "zeit": "Juda allein",
+   "text": "Er kündigt den Fall Ninives an.",
+   "stellen": [
+    {
+     "text": "Nah 1,1",
+     "usfm": "NAM.1.1"
+    },
+    {
+     "text": "Nah 3,8–10",
+     "usfm": "NAM.3.8-NAM.3.10"
+    }
+   ],
+   "hinweis": "Das Buch nennt kein Datum. Die Zeit ist erschlossen."
+  },
+  {
+   "id": "P-113",
+   "name": "Joschija",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Im Tempel wird ein Gesetzbuch gefunden.",
+   "stellen": [
+    {
+     "text": "2Kön 22,1–23,30",
+     "usfm": "2KI.22.1-2KI.23.30"
+    },
+    {
+     "text": "2Chr 34,1–35,27",
+     "usfm": "2CH.34.1-2CH.35.27"
+    }
+   ]
+  },
+  {
+   "id": "P-114",
+   "name": "Hilkija",
+   "amt": "Hohepriester",
+   "zeit": "Juda allein",
+   "text": "Er findet das Buch.",
+   "stellen": [
+    {
+     "text": "2Kön 22,4–14",
+     "usfm": "2KI.22.4-2KI.22.14"
+    },
+    {
+     "text": "2Kön 23,4",
+     "usfm": "2KI.23.4"
+    },
+    {
+     "text": "2Chr 34,9–22",
+     "usfm": "2CH.34.9-2CH.34.22"
+    }
+   ]
+  },
+  {
+   "id": "P-115",
+   "name": "Hulda",
+   "amt": "Prophetin",
+   "zeit": "Juda allein",
+   "text": "Sie prüft das gefundene Buch.",
+   "stellen": [
+    {
+     "text": "2Kön 22,14–20",
+     "usfm": "2KI.22.14-2KI.22.20"
+    },
+    {
+     "text": "2Chr 34,22–28",
+     "usfm": "2CH.34.22-2CH.34.28"
+    }
+   ]
+  },
+  {
+   "id": "P-116",
+   "name": "Zefanja",
+   "amt": "Prophet",
+   "zeit": "Juda allein",
+   "text": "Er spricht zur Zeit Joschijas.",
+   "stellen": [
+    {
+     "text": "Zef 1,1–18",
+     "usfm": "ZEP.1.1-ZEP.1.18"
+    },
+    {
+     "text": "Zef 2,1–3",
+     "usfm": "ZEP.2.1-ZEP.2.3"
+    }
+   ]
+  },
+  {
+   "id": "P-117",
+   "name": "Joahas (Schallum)",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Nach drei Monaten nach Ägypten gebracht.",
+   "stellen": [
+    {
+     "text": "2Kön 23,30–34",
+     "usfm": "2KI.23.30-2KI.23.34"
+    },
+    {
+     "text": "2Chr 36,1–4",
+     "usfm": "2CH.36.1-2CH.36.4"
+    },
+    {
+     "text": "Jer 22,11–12",
+     "usfm": "JER.22.11-JER.22.12"
+    }
+   ]
+  },
+  {
+   "id": "P-118",
+   "name": "Jojakim (Eljakim)",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Er verbrennt die Buchrolle Jeremias.",
+   "stellen": [
+    {
+     "text": "2Kön 23,34–24,6",
+     "usfm": "2KI.23.34-2KI.24.6"
+    },
+    {
+     "text": "2Chr 36,5–8",
+     "usfm": "2CH.36.5-2CH.36.8"
+    },
+    {
+     "text": "Jer 36,1–32",
+     "usfm": "JER.36.1-JER.36.32"
+    }
+   ]
+  },
+  {
+   "id": "P-119",
+   "name": "Urija, Sohn Schemajas",
+   "amt": "Prophet",
+   "zeit": "Juda allein",
+   "text": "Jojakim lässt ihn töten.",
+   "stellen": [
+    {
+     "text": "Jer 26,20–23",
+     "usfm": "JER.26.20-JER.26.23"
+    }
+   ]
+  },
+  {
+   "id": "P-120",
+   "name": "Habakuk",
+   "amt": "Prophet",
+   "zeit": "Juda allein",
+   "text": "Er fragt Gott: Wie lange?",
+   "stellen": [
+    {
+     "text": "Hab 1,2–11",
+     "usfm": "HAB.1.2-HAB.1.11"
+    },
+    {
+     "text": "Hab 2,1–4",
+     "usfm": "HAB.2.1-HAB.2.4"
+    }
+   ],
+   "hinweis": "Das Buch nennt keinen König. Die Zeit ist erschlossen."
+  },
+  {
+   "id": "P-121",
+   "name": "Jeremia",
+   "amt": "Prophet",
+   "zeit": "Juda allein",
+   "text": "Er warnt Jerusalem und leidet darunter.",
+   "stellen": [
+    {
+     "text": "Jer 1,1–10",
+     "usfm": "JER.1.1-JER.1.10"
+    },
+    {
+     "text": "Jer 25,1–11",
+     "usfm": "JER.25.1-JER.25.11"
+    },
+    {
+     "text": "Jer 29,1–14",
+     "usfm": "JER.29.1-JER.29.14"
+    },
+    {
+     "text": "Jer 38,1–13",
+     "usfm": "JER.38.1-JER.38.13"
+    }
+   ]
+  },
+  {
+   "id": "P-122",
+   "name": "Paschhur",
+   "amt": "Priester",
+   "zeit": "Juda allein",
+   "text": "Er lässt Jeremia schlagen.",
+   "stellen": [
+    {
+     "text": "Jer 20,1–6",
+     "usfm": "JER.20.1-JER.20.6"
+    }
+   ]
+  },
+  {
+   "id": "P-123",
+   "name": "Jojachin",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Er wird nach Babel gebracht und später begnadigt.",
+   "stellen": [
+    {
+     "text": "2Kön 24,8–17",
+     "usfm": "2KI.24.8-2KI.24.17"
+    },
+    {
+     "text": "2Kön 25,27–30",
+     "usfm": "2KI.25.27-2KI.25.30"
+    },
+    {
+     "text": "Jer 22,24–30",
+     "usfm": "JER.22.24-JER.22.30"
+    }
+   ]
+  },
+  {
+   "id": "P-124",
+   "name": "Zidkija (Mattanja)",
+   "amt": "König (Juda)",
+   "zeit": "Juda allein",
+   "text": "Der letzte König Judas.",
+   "stellen": [
+    {
+     "text": "2Kön 24,17–25,7",
+     "usfm": "2KI.24.17-2KI.25.7"
+    },
+    {
+     "text": "Jer 37,1–39,7",
+     "usfm": "JER.37.1-JER.39.7"
+    }
+   ]
+  },
+  {
+   "id": "P-125",
+   "name": "Hananja",
+   "amt": "Prophet (widerlegt)",
+   "zeit": "Juda allein",
+   "text": "Er verspricht ein schnelles Ende der Not.",
+   "stellen": [
+    {
+     "text": "Jer 28,1–17",
+     "usfm": "JER.28.1-JER.28.17"
+    }
+   ]
+  },
+  {
+   "id": "P-126",
+   "name": "Zefanja, Sohn Maasejas",
+   "amt": "Priester",
+   "zeit": "Juda allein",
+   "text": "Er überbringt Fragen an Jeremia.",
+   "stellen": [
+    {
+     "text": "2Kön 25,18",
+     "usfm": "2KI.25.18"
+    },
+    {
+     "text": "Jer 21,1",
+     "usfm": "JER.21.1"
+    },
+    {
+     "text": "Jer 29,24–29",
+     "usfm": "JER.29.24-JER.29.29"
+    },
+    {
+     "text": "Jer 37,3",
+     "usfm": "JER.37.3"
+    }
+   ]
+  },
+  {
+   "id": "P-127",
+   "name": "Seraja",
+   "amt": "Hohepriester",
+   "zeit": "Juda allein",
+   "text": "Der letzte oberste Priester vor dem Exil.",
+   "stellen": [
+    {
+     "text": "2Kön 25,18–21",
+     "usfm": "2KI.25.18-2KI.25.21"
+    },
+    {
+     "text": "Jer 52,24–27",
+     "usfm": "JER.52.24-JER.52.27"
+    }
+   ]
+  },
+  {
+   "id": "P-128",
+   "name": "Ebed-Melech",
+   "amt": "Hofbeamter",
+   "zeit": "Juda allein",
+   "text": "Er stammt aus Kusch und rettet Jeremia aus der Zisterne.",
+   "stellen": [
+    {
+     "text": "Jer 38,7–13",
+     "usfm": "JER.38.7-JER.38.13"
+    },
+    {
+     "text": "Jer 39,15–18",
+     "usfm": "JER.39.15-JER.39.18"
+    }
+   ]
+  },
+  {
+   "id": "P-129",
+   "name": "Gedalja",
+   "amt": "Statthalter",
+   "zeit": "Exil",
+   "text": "Babel setzt ihn über die Zurückgebliebenen.",
+   "stellen": [
+    {
+     "text": "2Kön 25,22–26",
+     "usfm": "2KI.25.22-2KI.25.26"
+    },
+    {
+     "text": "Jer 40,5–41,3",
+     "usfm": "JER.40.5-JER.41.3"
+    }
+   ]
+  },
+  {
+   "id": "P-130",
+   "name": "Obadja",
+   "amt": "Prophet",
+   "zeit": "Exil",
+   "text": "Er klagt Edom an.",
+   "stellen": [
+    {
+     "text": "Obd 1–4",
+     "usfm": "OBA.1.1-OBA.1.4"
+    },
+    {
+     "text": "Obd 10–15",
+     "usfm": "OBA.1.10-OBA.1.15"
+    }
+   ],
+   "hinweis": "Das Buch nennt kein Datum. Die Zeit ist erschlossen."
+  },
+  {
+   "id": "P-131",
+   "name": "Hesekiel",
+   "amt": "Prophet, Priester",
+   "zeit": "Exil",
+   "text": "Er wird in Babel Prophet.",
+   "stellen": [
+    {
+     "text": "Hes 1,1–3",
+     "usfm": "EZK.1.1-EZK.1.3"
+    },
+    {
+     "text": "Hes 3,16–21",
+     "usfm": "EZK.3.16-EZK.3.21"
+    },
+    {
+     "text": "Hes 37,1–14",
+     "usfm": "EZK.37.1-EZK.37.14"
+    }
+   ]
+  },
+  {
+   "id": "P-132",
+   "name": "Daniel",
+   "amt": "am Hof in Babel",
+   "zeit": "Exil",
+   "text": "Er deutet Träume und bleibt seinem Glauben treu.",
+   "stellen": [
+    {
+     "text": "Dan 1,1–7",
+     "usfm": "DAN.1.1-DAN.1.7"
+    },
+    {
+     "text": "Dan 2,46–49",
+     "usfm": "DAN.2.46-DAN.2.49"
+    },
+    {
+     "text": "Dan 5,13–29",
+     "usfm": "DAN.5.13-DAN.5.29"
+    },
+    {
+     "text": "Dan 6,1–29",
+     "usfm": "DAN.5.31-DAN.6.28"
+    }
+   ]
+  },
+  {
+   "id": "P-133",
+   "name": "Scheschbazzar",
+   "amt": "Statthalter",
+   "zeit": "Rückkehr",
+   "text": "Er bringt die Tempelgeräte zurück.",
+   "stellen": [
+    {
+     "text": "Esra 1,7–11",
+     "usfm": "EZR.1.7-EZR.1.11"
+    },
+    {
+     "text": "Esra 5,14–16",
+     "usfm": "EZR.5.14-EZR.5.16"
+    }
+   ]
+  },
+  {
+   "id": "P-134",
+   "name": "Serubbabel",
+   "amt": "Statthalter",
+   "zeit": "Rückkehr",
+   "text": "Er beginnt den neuen Tempel.",
+   "stellen": [
+    {
+     "text": "Esra 3,2–13",
+     "usfm": "EZR.3.2-EZR.3.13"
+    },
+    {
+     "text": "Esra 5,1–2",
+     "usfm": "EZR.5.1-EZR.5.2"
+    },
+    {
+     "text": "Hag 1,1–14",
+     "usfm": "HAG.1.1-HAG.1.14"
+    },
+    {
+     "text": "Sach 4,6–10",
+     "usfm": "ZEC.4.6-ZEC.4.10"
+    }
+   ]
+  },
+  {
+   "id": "P-135",
+   "name": "Jeschua (Joschua)",
+   "amt": "Hohepriester",
+   "zeit": "Rückkehr",
+   "text": "Er baut mit Serubbabel den Tempel.",
+   "stellen": [
+    {
+     "text": "Esra 3,2",
+     "usfm": "EZR.3.2"
+    },
+    {
+     "text": "Esra 5,2",
+     "usfm": "EZR.5.2"
+    },
+    {
+     "text": "Hag 1,1",
+     "usfm": "HAG.1.1"
+    },
+    {
+     "text": "Sach 3,1–10",
+     "usfm": "ZEC.3.1-ZEC.3.10"
+    },
+    {
+     "text": "Sach 6,11",
+     "usfm": "ZEC.6.11"
+    }
+   ]
+  },
+  {
+   "id": "P-136",
+   "name": "Haggai",
+   "amt": "Prophet",
+   "zeit": "Rückkehr",
+   "text": "Er drängt zum Bau des Tempels.",
+   "stellen": [
+    {
+     "text": "Hag 1,1–15",
+     "usfm": "HAG.1.1-HAG.1.15"
+    },
+    {
+     "text": "Hag 2,1–9",
+     "usfm": "HAG.2.1-HAG.2.9"
+    },
+    {
+     "text": "Esra 5,1",
+     "usfm": "EZR.5.1"
+    },
+    {
+     "text": "Esra 6,14",
+     "usfm": "EZR.6.14"
+    }
+   ]
+  },
+  {
+   "id": "P-137",
+   "name": "Sacharja",
+   "amt": "Prophet",
+   "zeit": "Rückkehr",
+   "text": "Er macht mit Bildern Mut.",
+   "stellen": [
+    {
+     "text": "Sach 1,1–6",
+     "usfm": "ZEC.1.1-ZEC.1.6"
+    },
+    {
+     "text": "Sach 4,6–10",
+     "usfm": "ZEC.4.6-ZEC.4.10"
+    },
+    {
+     "text": "Esra 5,1",
+     "usfm": "EZR.5.1"
+    },
+    {
+     "text": "Esra 6,14",
+     "usfm": "EZR.6.14"
+    }
+   ]
+  },
+  {
+   "id": "P-138",
+   "name": "Ester",
+   "amt": "Königin (Persien)",
+   "zeit": "Rückkehr",
+   "text": "Sie setzt sich für ihr Volk ein.",
+   "stellen": [
+    {
+     "text": "Est 2,16–17",
+     "usfm": "EST.2.16-EST.2.17"
+    },
+    {
+     "text": "Est 4,13–17",
+     "usfm": "EST.4.13-EST.4.17"
+    },
+    {
+     "text": "Est 7,1–6",
+     "usfm": "EST.7.1-EST.7.6"
+    }
+   ]
+  },
+  {
+   "id": "P-139",
+   "name": "Mordechai",
+   "amt": "Berater",
+   "zeit": "Rückkehr",
+   "text": "Er zieht Ester auf und wird der Zweite nach dem König.",
+   "stellen": [
+    {
+     "text": "Est 2,5–7",
+     "usfm": "EST.2.5-EST.2.7"
+    },
+    {
+     "text": "Est 2,19–23",
+     "usfm": "EST.2.19-EST.2.23"
+    },
+    {
+     "text": "Est 10,1–3",
+     "usfm": "EST.10.1-EST.10.3"
+    }
+   ]
+  },
+  {
+   "id": "P-140",
+   "name": "Esra",
+   "amt": "Priester, Schriftgelehrter",
+   "zeit": "Rückkehr",
+   "text": "Er liest dem Volk das Gesetz vor.",
+   "stellen": [
+    {
+     "text": "Esra 7,1–10",
+     "usfm": "EZR.7.1-EZR.7.10"
+    },
+    {
+     "text": "Neh 8,1–12",
+     "usfm": "NEH.8.1-NEH.8.12"
+    }
+   ]
+  },
+  {
+   "id": "P-141",
+   "name": "Nehemia",
+   "amt": "Statthalter",
+   "zeit": "Rückkehr",
+   "text": "Er baut die Mauer Jerusalems wieder auf.",
+   "stellen": [
+    {
+     "text": "Neh 1,1–2,8",
+     "usfm": "NEH.1.1-NEH.2.8"
+    },
+    {
+     "text": "Neh 5,14–19",
+     "usfm": "NEH.5.14-NEH.5.19"
+    }
+   ]
+  },
+  {
+   "id": "P-142",
+   "name": "Eljaschib",
+   "amt": "Hohepriester",
+   "zeit": "Rückkehr",
+   "text": "Er baut am Schaftor mit.",
+   "stellen": [
+    {
+     "text": "Neh 3,1",
+     "usfm": "NEH.3.1"
+    },
+    {
+     "text": "Neh 13,4–9",
+     "usfm": "NEH.13.4-NEH.13.9"
+    }
+   ]
+  },
+  {
+   "id": "P-143",
+   "name": "Noadja",
+   "amt": "Prophetin (Gegnerin)",
+   "zeit": "Rückkehr",
+   "text": "Sie will Nehemia Angst machen.",
+   "stellen": [
+    {
+     "text": "Neh 6,14",
+     "usfm": "NEH.6.14"
+    }
+   ]
+  },
+  {
+   "id": "P-144",
+   "name": "Maleachi",
+   "amt": "Prophet",
+   "zeit": "Rückkehr",
+   "text": "Er fragt nach Treue im Alltag.",
+   "stellen": [
+    {
+     "text": "Mal 1,1",
+     "usfm": "MAL.1.1"
+    },
+    {
+     "text": "Mal 2,10",
+     "usfm": "MAL.2.10"
+    },
+    {
+     "text": "Mal 3,1–5",
+     "usfm": "MAL.3.1-MAL.3.5"
+    }
+   ],
+   "hinweis": "Der Name heisst «mein Bote». Ob es ein Eigenname ist, ist offen."
+  },
+  {
+   "id": "P-145",
+   "name": "Joel",
+   "amt": "Prophet",
+   "zeit": "Zeit offen",
+   "text": "Er ruft zur Umkehr und verspricht den Geist für alle.",
+   "stellen": [
+    {
+     "text": "Joel 1,1–14",
+     "usfm": "JOL.1.1-JOL.1.14"
+    },
+    {
+     "text": "Joel 2,12–13",
+     "usfm": "JOL.2.12-JOL.2.13"
+    },
+    {
+     "text": "Joel 3,1–5",
+     "usfm": "JOL.2.28-JOL.2.32"
+    }
+   ],
+   "hinweis": "Das Buch nennt keinen König. Die Zeit ist offen."
+  }
+ ],
+ "herrscher": [
+  {
+   "id": "H-001",
+   "name": "Nimrod",
+   "volk": "Schinar",
+   "zeit": "Urzeit",
+   "stellen": [
+    {
+     "text": "1Mo 10,8–12",
+     "usfm": "GEN.10.8-GEN.10.12"
+    }
+   ]
+  },
+  {
+   "id": "H-002",
+   "name": "Kedor-Laomer und drei Verbündete",
+   "volk": "Elam, Schinar, Ellasar, Gojim",
+   "zeit": "Väter",
+   "stellen": [
+    {
+     "text": "1Mo 14,1–9",
+     "usfm": "GEN.14.1-GEN.14.9"
+    }
+   ]
+  },
+  {
+   "id": "H-003",
+   "name": "Abimelech",
+   "volk": "Gerar",
+   "zeit": "Väter",
+   "stellen": [
+    {
+     "text": "1Mo 20,2–18",
+     "usfm": "GEN.20.2-GEN.20.18"
+    },
+    {
+     "text": "1Mo 26,1–31",
+     "usfm": "GEN.26.1-GEN.26.31"
+    }
+   ]
+  },
+  {
+   "id": "H-004",
+   "name": "Pharao des Josef",
+   "volk": "Ägypten",
+   "zeit": "Väter",
+   "stellen": [
+    {
+     "text": "1Mo 41,1–46",
+     "usfm": "GEN.41.1-GEN.41.46"
+    }
+   ],
+   "hinweis": "Die Bibel nennt keinen Namen."
+  },
+  {
+   "id": "H-005",
+   "name": "Pharao des Auszugs",
+   "volk": "Ägypten",
+   "zeit": "Auszug",
+   "stellen": [
+    {
+     "text": "2Mo 1,8–22",
+     "usfm": "EXO.1.8-EXO.1.22"
+    },
+    {
+     "text": "2Mo 5,1–9",
+     "usfm": "EXO.5.1-EXO.5.9"
+    }
+   ],
+   "hinweis": "Die Bibel nennt keinen Namen."
+  },
+  {
+   "id": "H-006",
+   "name": "Sihon",
+   "volk": "Amoriter (Heschbon)",
+   "zeit": "Auszug",
+   "stellen": [
+    {
+     "text": "4Mo 21,21–30",
+     "usfm": "NUM.21.21-NUM.21.30"
+    }
+   ]
+  },
+  {
+   "id": "H-007",
+   "name": "Og",
+   "volk": "Baschan",
+   "zeit": "Auszug",
+   "stellen": [
+    {
+     "text": "4Mo 21,33–35",
+     "usfm": "NUM.21.33-NUM.21.35"
+    }
+   ]
+  },
+  {
+   "id": "H-008",
+   "name": "Balak",
+   "volk": "Moab",
+   "zeit": "Auszug",
+   "stellen": [
+    {
+     "text": "4Mo 22,2–7",
+     "usfm": "NUM.22.2-NUM.22.7"
+    }
+   ]
+  },
+  {
+   "id": "H-009",
+   "name": "Adoni-Zedek und vier Verbündete",
+   "volk": "Jerusalem, Hebron, Jarmut, Lachisch, Eglon",
+   "zeit": "Landnahme",
+   "stellen": [
+    {
+     "text": "Jos 10,1–27",
+     "usfm": "JOS.10.1-JOS.10.27"
+    }
+   ]
+  },
+  {
+   "id": "H-010",
+   "name": "Jabin",
+   "volk": "Hazor",
+   "zeit": "Landnahme",
+   "stellen": [
+    {
+     "text": "Jos 11,1–11",
+     "usfm": "JOS.11.1-JOS.11.11"
+    },
+    {
+     "text": "Ri 4,2",
+     "usfm": "JDG.4.2"
+    }
+   ],
+   "hinweis": "In Jos 11 und Ri 4 trägt der König von Hazor denselben Namen."
+  },
+  {
+   "id": "H-011",
+   "name": "Kuschan-Rischatajim",
+   "volk": "Aram",
+   "zeit": "Richterzeit",
+   "stellen": [
+    {
+     "text": "Ri 3,8–10",
+     "usfm": "JDG.3.8-JDG.3.10"
+    }
+   ]
+  },
+  {
+   "id": "H-012",
+   "name": "Eglon",
+   "volk": "Moab",
+   "zeit": "Richterzeit",
+   "stellen": [
+    {
+     "text": "Ri 3,12–25",
+     "usfm": "JDG.3.12-JDG.3.25"
+    }
+   ]
+  },
+  {
+   "id": "H-013",
+   "name": "Nahasch",
+   "volk": "Ammon",
+   "zeit": "Samuel und Saul",
+   "stellen": [
+    {
+     "text": "1Sam 11,1–11",
+     "usfm": "1SA.11.1-1SA.11.11"
+    },
+    {
+     "text": "1Sam 12,12",
+     "usfm": "1SA.12.12"
+    }
+   ]
+  },
+  {
+   "id": "H-014",
+   "name": "Agag",
+   "volk": "Amalek",
+   "zeit": "Samuel und Saul",
+   "stellen": [
+    {
+     "text": "1Sam 15,8–9",
+     "usfm": "1SA.15.8-1SA.15.9"
+    },
+    {
+     "text": "1Sam 15,32–33",
+     "usfm": "1SA.15.32-1SA.15.33"
+    }
+   ]
+  },
+  {
+   "id": "H-015",
+   "name": "Achisch",
+   "volk": "Gat (Philister)",
+   "zeit": "David",
+   "stellen": [
+    {
+     "text": "1Sam 21,11–16",
+     "usfm": "1SA.21.10-1SA.21.15"
+    },
+    {
+     "text": "1Sam 27,1–12",
+     "usfm": "1SA.27.1-1SA.27.12"
+    }
+   ]
+  },
+  {
+   "id": "H-016",
+   "name": "Hiram",
+   "volk": "Tyrus",
+   "zeit": "David",
+   "stellen": [
+    {
+     "text": "2Sam 5,11",
+     "usfm": "2SA.5.11"
+    },
+    {
+     "text": "1Kön 5,15–26",
+     "usfm": "1KI.5.1-1KI.5.12"
+    }
+   ]
+  },
+  {
+   "id": "H-017",
+   "name": "Hadad-Eser",
+   "volk": "Zoba (Aram)",
+   "zeit": "David",
+   "stellen": [
+    {
+     "text": "2Sam 8,3–12",
+     "usfm": "2SA.8.3-2SA.8.12"
+    }
+   ]
+  },
+  {
+   "id": "H-018",
+   "name": "Hanun",
+   "volk": "Ammon",
+   "zeit": "David",
+   "stellen": [
+    {
+     "text": "2Sam 10,1–5",
+     "usfm": "2SA.10.1-2SA.10.5"
+    }
+   ]
+  },
+  {
+   "id": "H-019",
+   "name": "Talmai",
+   "volk": "Geschur",
+   "zeit": "David",
+   "stellen": [
+    {
+     "text": "2Sam 3,3",
+     "usfm": "2SA.3.3"
+    },
+    {
+     "text": "2Sam 13,37",
+     "usfm": "2SA.13.37"
+    }
+   ]
+  },
+  {
+   "id": "H-020",
+   "name": "Königin von Saba",
+   "volk": "Saba",
+   "zeit": "Salomo",
+   "stellen": [
+    {
+     "text": "1Kön 10,1–13",
+     "usfm": "1KI.10.1-1KI.10.13"
+    },
+    {
+     "text": "2Chr 9,1–12",
+     "usfm": "2CH.9.1-2CH.9.12"
+    }
+   ]
+  },
+  {
+   "id": "H-021",
+   "name": "Hadad",
+   "volk": "Edom",
+   "zeit": "Salomo",
+   "stellen": [
+    {
+     "text": "1Kön 11,14–22",
+     "usfm": "1KI.11.14-1KI.11.22"
+    }
+   ]
+  },
+  {
+   "id": "H-022",
+   "name": "Reson",
+   "volk": "Damaskus",
+   "zeit": "Salomo",
+   "stellen": [
+    {
+     "text": "1Kön 11,23–25",
+     "usfm": "1KI.11.23-1KI.11.25"
+    }
+   ]
+  },
+  {
+   "id": "H-023",
+   "name": "Schischak",
+   "volk": "Ägypten",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "1Kön 11,40",
+     "usfm": "1KI.11.40"
+    },
+    {
+     "text": "1Kön 14,25–26",
+     "usfm": "1KI.14.25-1KI.14.26"
+    },
+    {
+     "text": "2Chr 12,2–9",
+     "usfm": "2CH.12.2-2CH.12.9"
+    }
+   ]
+  },
+  {
+   "id": "H-024",
+   "name": "Serach",
+   "volk": "Kusch",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Chr 14,8–14",
+     "usfm": "2CH.14.9-2CH.14.15"
+    }
+   ]
+  },
+  {
+   "id": "H-025",
+   "name": "Ben-Hadad",
+   "volk": "Aram",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "1Kön 15,18–20",
+     "usfm": "1KI.15.18-1KI.15.20"
+    },
+    {
+     "text": "1Kön 20,1–34",
+     "usfm": "1KI.20.1-1KI.20.34"
+    },
+    {
+     "text": "2Kön 6,24",
+     "usfm": "2KI.6.24"
+    },
+    {
+     "text": "2Kön 8,7–15",
+     "usfm": "2KI.8.7-2KI.8.15"
+    }
+   ],
+   "hinweis": "Der Name steht für mehrere Könige."
+  },
+  {
+   "id": "H-026",
+   "name": "Mescha",
+   "volk": "Moab",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Kön 3,4–27",
+     "usfm": "2KI.3.4-2KI.3.27"
+    }
+   ],
+   "hinweis": "Von ihm gibt es eine eigene Inschrift, die Mescha-Stele."
+  },
+  {
+   "id": "H-027",
+   "name": "Hasaël",
+   "volk": "Aram",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "1Kön 19,15",
+     "usfm": "1KI.19.15"
+    },
+    {
+     "text": "2Kön 8,7–15",
+     "usfm": "2KI.8.7-2KI.8.15"
+    },
+    {
+     "text": "2Kön 12,18–19",
+     "usfm": "2KI.12.17-2KI.12.18"
+    },
+    {
+     "text": "2Kön 13,22–25",
+     "usfm": "2KI.13.22-2KI.13.25"
+    }
+   ]
+  },
+  {
+   "id": "H-028",
+   "name": "Rezin",
+   "volk": "Aram",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Kön 15,37",
+     "usfm": "2KI.15.37"
+    },
+    {
+     "text": "2Kön 16,5–9",
+     "usfm": "2KI.16.5-2KI.16.9"
+    },
+    {
+     "text": "Jes 7,1–8",
+     "usfm": "ISA.7.1-ISA.7.8"
+    }
+   ]
+  },
+  {
+   "id": "H-029",
+   "name": "Tiglat-Pileser (Pul)",
+   "volk": "Assyrien",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Kön 15,19",
+     "usfm": "2KI.15.19"
+    },
+    {
+     "text": "2Kön 15,29",
+     "usfm": "2KI.15.29"
+    },
+    {
+     "text": "2Kön 16,7–10",
+     "usfm": "2KI.16.7-2KI.16.10"
+    },
+    {
+     "text": "1Chr 5,26",
+     "usfm": "1CH.5.26"
+    }
+   ]
+  },
+  {
+   "id": "H-030",
+   "name": "Salmanassar",
+   "volk": "Assyrien",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Kön 17,3–6",
+     "usfm": "2KI.17.3-2KI.17.6"
+    },
+    {
+     "text": "2Kön 18,9–11",
+     "usfm": "2KI.18.9-2KI.18.11"
+    }
+   ]
+  },
+  {
+   "id": "H-031",
+   "name": "Sargon",
+   "volk": "Assyrien",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "Jes 20,1",
+     "usfm": "ISA.20.1"
+    }
+   ]
+  },
+  {
+   "id": "H-032",
+   "name": "So",
+   "volk": "Ägypten",
+   "zeit": "Geteiltes Reich",
+   "stellen": [
+    {
+     "text": "2Kön 17,4",
+     "usfm": "2KI.17.4"
+    }
+   ]
+  },
+  {
+   "id": "H-033",
+   "name": "Sanherib",
+   "volk": "Assyrien",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 18,13–19,37",
+     "usfm": "2KI.18.13-2KI.19.37"
+    },
+    {
+     "text": "Jes 36,1–37,38",
+     "usfm": "ISA.36.1-ISA.37.38"
+    }
+   ]
+  },
+  {
+   "id": "H-034",
+   "name": "Tirhaka",
+   "volk": "Kusch",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 19,9",
+     "usfm": "2KI.19.9"
+    }
+   ]
+  },
+  {
+   "id": "H-035",
+   "name": "Asarhaddon",
+   "volk": "Assyrien",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 19,37",
+     "usfm": "2KI.19.37"
+    },
+    {
+     "text": "Esra 4,2",
+     "usfm": "EZR.4.2"
+    }
+   ]
+  },
+  {
+   "id": "H-036",
+   "name": "Merodach-Baladan",
+   "volk": "Babel",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 20,12",
+     "usfm": "2KI.20.12"
+    },
+    {
+     "text": "Jes 39,1",
+     "usfm": "ISA.39.1"
+    }
+   ]
+  },
+  {
+   "id": "H-037",
+   "name": "Necho",
+   "volk": "Ägypten",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 23,29–35",
+     "usfm": "2KI.23.29-2KI.23.35"
+    },
+    {
+     "text": "2Chr 35,20–24",
+     "usfm": "2CH.35.20-2CH.35.24"
+    },
+    {
+     "text": "Jer 46,2",
+     "usfm": "JER.46.2"
+    }
+   ]
+  },
+  {
+   "id": "H-038",
+   "name": "Hofra",
+   "volk": "Ägypten",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "Jer 44,30",
+     "usfm": "JER.44.30"
+    }
+   ]
+  },
+  {
+   "id": "H-039",
+   "name": "Nebukadnezar",
+   "volk": "Babel",
+   "zeit": "Juda allein",
+   "stellen": [
+    {
+     "text": "2Kön 24,1–25,22",
+     "usfm": "2KI.24.1-2KI.25.22"
+    },
+    {
+     "text": "Jer 39,1–7",
+     "usfm": "JER.39.1-JER.39.7"
+    },
+    {
+     "text": "Dan 1,1–4,34",
+     "usfm": "DAN.1.1-DAN.4.37"
+    }
+   ]
+  },
+  {
+   "id": "H-040",
+   "name": "Baalis",
+   "volk": "Ammon",
+   "zeit": "Exil",
+   "stellen": [
+    {
+     "text": "Jer 40,14",
+     "usfm": "JER.40.14"
+    }
+   ]
+  },
+  {
+   "id": "H-041",
+   "name": "Ewil-Merodach",
+   "volk": "Babel",
+   "zeit": "Exil",
+   "stellen": [
+    {
+     "text": "2Kön 25,27–30",
+     "usfm": "2KI.25.27-2KI.25.30"
+    },
+    {
+     "text": "Jer 52,31–34",
+     "usfm": "JER.52.31-JER.52.34"
+    }
+   ]
+  },
+  {
+   "id": "H-042",
+   "name": "Belsazar",
+   "volk": "Babel",
+   "zeit": "Exil",
+   "stellen": [
+    {
+     "text": "Dan 5,1–30",
+     "usfm": "DAN.5.1-DAN.5.30"
+    }
+   ]
+  },
+  {
+   "id": "H-043",
+   "name": "Darius der Meder",
+   "volk": "Babel",
+   "zeit": "Exil",
+   "stellen": [
+    {
+     "text": "Dan 6,1–29",
+     "usfm": "DAN.5.31-DAN.6.28"
+    },
+    {
+     "text": "Dan 9,1",
+     "usfm": "DAN.9.1"
+    }
+   ],
+   "hinweis": "Ausserhalb der Bibel ist er nicht bekannt."
+  },
+  {
+   "id": "H-044",
+   "name": "Kyrus",
+   "volk": "Persien",
+   "zeit": "Rückkehr",
+   "stellen": [
+    {
+     "text": "Esra 1,1–8",
+     "usfm": "EZR.1.1-EZR.1.8"
+    },
+    {
+     "text": "2Chr 36,22–23",
+     "usfm": "2CH.36.22-2CH.36.23"
+    },
+    {
+     "text": "Jes 44,28",
+     "usfm": "ISA.44.28"
+    },
+    {
+     "text": "Jes 45,1–4",
+     "usfm": "ISA.45.1-ISA.45.4"
+    }
+   ]
+  },
+  {
+   "id": "H-045",
+   "name": "Darius I.",
+   "volk": "Persien",
+   "zeit": "Rückkehr",
+   "stellen": [
+    {
+     "text": "Esra 4,24",
+     "usfm": "EZR.4.24"
+    },
+    {
+     "text": "Esra 6,1–15",
+     "usfm": "EZR.6.1-EZR.6.15"
+    },
+    {
+     "text": "Hag 1,1",
+     "usfm": "HAG.1.1"
+    }
+   ]
+  },
+  {
+   "id": "H-046",
+   "name": "Ahasveros (Xerxes)",
+   "volk": "Persien",
+   "zeit": "Rückkehr",
+   "stellen": [
+    {
+     "text": "Est 1,1–3",
+     "usfm": "EST.1.1-EST.1.3"
+    },
+    {
+     "text": "Esra 4,6",
+     "usfm": "EZR.4.6"
+    }
+   ]
+  },
+  {
+   "id": "H-047",
+   "name": "Artahsasta (Artaxerxes)",
+   "volk": "Persien",
+   "zeit": "Rückkehr",
+   "stellen": [
+    {
+     "text": "Esra 4,7",
+     "usfm": "EZR.4.7"
+    },
+    {
+     "text": "Esra 7,1–26",
+     "usfm": "EZR.7.1-EZR.7.26"
+    },
+    {
+     "text": "Neh 2,1–8",
+     "usfm": "NEH.2.1-NEH.2.8"
+    },
+    {
+     "text": "Neh 5,14",
+     "usfm": "NEH.5.14"
+    }
+   ]
+  }
+ ]
+}

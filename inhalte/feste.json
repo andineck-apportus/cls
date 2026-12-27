@@ -1,0 +1,867 @@
+{
+ "titel": "Feste",
+ "zweck": "Feste und besondere Zeiten im Alten Testament und wo das Neue sie erwähnt.",
+ "stand": "2026-12-27",
+ "eintraege": [
+  {
+   "id": "F-01",
+   "name": "Sabbat",
+   "wann": {
+    "text": "Der siebte Tag jeder Woche",
+    "stellen": [
+     {
+      "text": "1Mo 2,2–3",
+      "usfm": "GEN.2.2-GEN.2.3"
+     },
+     {
+      "text": "2Mo 20,9–10",
+      "usfm": "EXO.20.9-EXO.20.10"
+     },
+     {
+      "text": "5Mo 5,13–14",
+      "usfm": "DEU.5.13-DEU.5.14"
+     }
+    ]
+   },
+   "was": {
+    "text": "Niemand arbeitet, auch Angestellte, Fremde und Tiere nicht.",
+    "stellen": [
+     {
+      "text": "2Mo 20,8–11",
+      "usfm": "EXO.20.8-EXO.20.11"
+     },
+     {
+      "text": "2Mo 23,12",
+      "usfm": "EXO.23.12"
+     },
+     {
+      "text": "2Mo 34,21",
+      "usfm": "EXO.34.21"
+     },
+     {
+      "text": "5Mo 5,12–15",
+      "usfm": "DEU.5.12-DEU.5.15"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Ruhe für alle. 2. Mose erinnert an die Schöpfung, 5. Mose an die Befreiung aus Ägypten. Der Sabbat ist ein Zeichen zwischen Gott und seinem Volk.",
+    "stellen": [
+     {
+      "text": "2Mo 20,11",
+      "usfm": "EXO.20.11"
+     },
+     {
+      "text": "2Mo 31,13–17",
+      "usfm": "EXO.31.13-EXO.31.17"
+     },
+     {
+      "text": "5Mo 5,15",
+      "usfm": "DEU.5.15"
+     },
+     {
+      "text": "Jes 56,4",
+      "usfm": "ISA.56.4"
+     },
+     {
+      "text": "Jes 58,13–14",
+      "usfm": "ISA.58.13-ISA.58.14"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Jesus heilt am Sabbat und sagt: Der Sabbat ist für den Menschen da.",
+    "stellen": [
+     {
+      "text": "Mk 2,23–28",
+      "usfm": "MRK.2.23-MRK.2.28"
+     },
+     {
+      "text": "Mk 3,1–6",
+      "usfm": "MRK.3.1-MRK.3.6"
+     },
+     {
+      "text": "Mt 12,1–14",
+      "usfm": "MAT.12.1-MAT.12.14"
+     },
+     {
+      "text": "Lk 6,1–11",
+      "usfm": "LUK.6.1-LUK.6.11"
+     },
+     {
+      "text": "Lk 13,10–17",
+      "usfm": "LUK.13.10-LUK.13.17"
+     },
+     {
+      "text": "Joh 5,16–17",
+      "usfm": "JHN.5.16-JHN.5.17"
+     },
+     {
+      "text": "Joh 7,21–24",
+      "usfm": "JHN.7.21-JHN.7.24"
+     },
+     {
+      "text": "Kol 2,16",
+      "usfm": "COL.2.16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-02",
+   "name": "Sabbatjahr",
+   "wann": {
+    "text": "Jedes siebte Jahr",
+    "stellen": [
+     {
+      "text": "2Mo 23,10–11",
+      "usfm": "EXO.23.10-EXO.23.11"
+     },
+     {
+      "text": "3Mo 25,1–7",
+      "usfm": "LEV.25.1-LEV.25.7"
+     }
+    ]
+   },
+   "was": {
+    "text": "Die Felder bleiben unbestellt. Schulden werden erlassen. Das Gesetz wird allen vorgelesen.",
+    "stellen": [
+     {
+      "text": "3Mo 25,1–7",
+      "usfm": "LEV.25.1-LEV.25.7"
+     },
+     {
+      "text": "3Mo 25,18–22",
+      "usfm": "LEV.25.18-LEV.25.22"
+     },
+     {
+      "text": "5Mo 15,1–11",
+      "usfm": "DEU.15.1-DEU.15.11"
+     },
+     {
+      "text": "5Mo 31,10–13",
+      "usfm": "DEU.31.10-DEU.31.13"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Das Land ruht, und die Armen haben zu essen.",
+    "stellen": [
+     {
+      "text": "2Mo 23,10–11",
+      "usfm": "EXO.23.10-EXO.23.11"
+     },
+     {
+      "text": "3Mo 25,3–7",
+      "usfm": "LEV.25.3-LEV.25.7"
+     },
+     {
+      "text": "5Mo 15,7–11",
+      "usfm": "DEU.15.7-DEU.15.11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-03",
+   "name": "Erlassjahr (Jobeljahr)",
+   "wann": {
+    "text": "Jedes fünfzigste Jahr. Am Versöhnungstag wird das Horn geblasen.",
+    "stellen": [
+     {
+      "text": "3Mo 25,8–11",
+      "usfm": "LEV.25.8-LEV.25.11"
+     }
+    ]
+   },
+   "was": {
+    "text": "Verkauftes Land geht an die Familie zurück. Israeliten, die sich verkaufen mussten, werden frei.",
+    "stellen": [
+     {
+      "text": "3Mo 25,10–17",
+      "usfm": "LEV.25.10-LEV.25.17"
+     },
+     {
+      "text": "3Mo 25,23–28",
+      "usfm": "LEV.25.23-LEV.25.28"
+     },
+     {
+      "text": "3Mo 25,39–42",
+      "usfm": "LEV.25.39-LEV.25.42"
+     },
+     {
+      "text": "3Mo 25,47–55",
+      "usfm": "LEV.25.47-LEV.25.55"
+     },
+     {
+      "text": "3Mo 27,17–25",
+      "usfm": "LEV.27.17-LEV.27.25"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Keine Familie soll ihr Land für immer verlieren.",
+    "stellen": [
+     {
+      "text": "3Mo 25,10",
+      "usfm": "LEV.25.10"
+     },
+     {
+      "text": "3Mo 25,23–28",
+      "usfm": "LEV.25.23-LEV.25.28"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Jesus liest in Nazaret vom Gnadenjahr des Herrn.",
+    "stellen": [
+     {
+      "text": "Lk 4,16–21",
+      "usfm": "LUK.4.16-LUK.4.21"
+     },
+     {
+      "text": "Jes 61,1–2",
+      "usfm": "ISA.61.1-ISA.61.2"
+     }
+    ]
+   },
+   "hinweis": "Die Freilassung galt Israeliten, nicht fremden Sklaven (3Mo 25,44–46)."
+  },
+  {
+   "id": "F-04",
+   "name": "Passa",
+   "wann": {
+    "text": "Am Abend des 14. Tags im ersten Monat (März/April)",
+    "stellen": [
+     {
+      "text": "2Mo 12,6",
+      "usfm": "EXO.12.6"
+     },
+     {
+      "text": "3Mo 23,5",
+      "usfm": "LEV.23.5"
+     },
+     {
+      "text": "4Mo 9,2–3",
+      "usfm": "NUM.9.2-NUM.9.3"
+     },
+     {
+      "text": "4Mo 28,16",
+      "usfm": "NUM.28.16"
+     }
+    ]
+   },
+   "was": {
+    "text": "Jede Familie isst ein Lamm mit bitteren Kräutern und Brot ohne Hefe. Kein Knochen wird gebrochen.",
+    "stellen": [
+     {
+      "text": "2Mo 12,1–13",
+      "usfm": "EXO.12.1-EXO.12.13"
+     },
+     {
+      "text": "2Mo 12,43–49",
+      "usfm": "EXO.12.43-EXO.12.49"
+     },
+     {
+      "text": "4Mo 9,11–12",
+      "usfm": "NUM.9.11-NUM.9.12"
+     },
+     {
+      "text": "5Mo 16,1–7",
+      "usfm": "DEU.16.1-DEU.16.7"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Israel erinnert sich an die Nacht der Befreiung aus Ägypten.",
+    "stellen": [
+     {
+      "text": "2Mo 12,14",
+      "usfm": "EXO.12.14"
+     },
+     {
+      "text": "2Mo 12,25–27",
+      "usfm": "EXO.12.25-EXO.12.27"
+     },
+     {
+      "text": "5Mo 16,1–3",
+      "usfm": "DEU.16.1-DEU.16.3"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Jesus feiert Passa mit seinen Jüngern. Paulus nennt Christus unser Passalamm.",
+    "stellen": [
+     {
+      "text": "Mk 14,12–25",
+      "usfm": "MRK.14.12-MRK.14.25"
+     },
+     {
+      "text": "Mt 26,17–29",
+      "usfm": "MAT.26.17-MAT.26.29"
+     },
+     {
+      "text": "Lk 22,7–20",
+      "usfm": "LUK.22.7-LUK.22.20"
+     },
+     {
+      "text": "Joh 19,31–36",
+      "usfm": "JHN.19.31-JHN.19.36"
+     },
+     {
+      "text": "1Kor 5,7",
+      "usfm": "1CO.5.7"
+     }
+    ]
+   },
+   "hinweis": "Nach Markus feiert Jesus vor seinem Tod das Passamahl, nach Johannes stirbt er am Rüsttag."
+  },
+  {
+   "id": "F-05",
+   "name": "Fest der ungesäuerten Brote",
+   "wann": {
+    "text": "Sieben Tage ab dem 15. Tag im ersten Monat, direkt nach Passa",
+    "stellen": [
+     {
+      "text": "2Mo 12,18",
+      "usfm": "EXO.12.18"
+     },
+     {
+      "text": "3Mo 23,6–8",
+      "usfm": "LEV.23.6-LEV.23.8"
+     },
+     {
+      "text": "4Mo 28,17–25",
+      "usfm": "NUM.28.17-NUM.28.25"
+     }
+    ]
+   },
+   "was": {
+    "text": "Eine Woche lang gibt es nur Brot ohne Hefe. Eines der drei Feste, zu denen man zum Heiligtum zieht.",
+    "stellen": [
+     {
+      "text": "2Mo 12,15–20",
+      "usfm": "EXO.12.15-EXO.12.20"
+     },
+     {
+      "text": "2Mo 23,14–15",
+      "usfm": "EXO.23.14-EXO.23.15"
+     },
+     {
+      "text": "2Mo 34,18",
+      "usfm": "EXO.34.18"
+     },
+     {
+      "text": "5Mo 16,3–4",
+      "usfm": "DEU.16.3-DEU.16.4"
+     },
+     {
+      "text": "5Mo 16,16",
+      "usfm": "DEU.16.16"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Beim Aufbruch aus Ägypten blieb keine Zeit, den Teig gehen zu lassen.",
+    "stellen": [
+     {
+      "text": "2Mo 12,34",
+      "usfm": "EXO.12.34"
+     },
+     {
+      "text": "2Mo 12,39",
+      "usfm": "EXO.12.39"
+     },
+     {
+      "text": "5Mo 16,3",
+      "usfm": "DEU.16.3"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Jesus warnt vor dem «Sauerteig» der Pharisäer. Paulus nimmt das Bild auf: ein neuer Teig sein.",
+    "stellen": [
+     {
+      "text": "Mt 16,6",
+      "usfm": "MAT.16.6"
+     },
+     {
+      "text": "Mt 16,12",
+      "usfm": "MAT.16.12"
+     },
+     {
+      "text": "Mk 8,15",
+      "usfm": "MRK.8.15"
+     },
+     {
+      "text": "Lk 12,1",
+      "usfm": "LUK.12.1"
+     },
+     {
+      "text": "1Kor 5,6–8",
+      "usfm": "1CO.5.6-1CO.5.8"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-06",
+   "name": "Erstlingsgarbe",
+   "wann": {
+    "text": "Während der Festwoche, am Tag nach dem Sabbat",
+    "stellen": [
+     {
+      "text": "3Mo 23,10–11",
+      "usfm": "LEV.23.10-LEV.23.11"
+     }
+    ]
+   },
+   "was": {
+    "text": "Die erste Garbe der neuen Ernte wird Gott gebracht. Vorher isst niemand vom neuen Korn.",
+    "stellen": [
+     {
+      "text": "3Mo 23,10–14",
+      "usfm": "LEV.23.10-LEV.23.14"
+     },
+     {
+      "text": "2Mo 34,26",
+      "usfm": "EXO.34.26"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Dank für das Land und seine Ernte",
+    "stellen": [
+     {
+      "text": "5Mo 26,1–11",
+      "usfm": "DEU.26.1-DEU.26.11"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Paulus nennt den auferstandenen Jesus den Ersten der Ernte.",
+    "stellen": [
+     {
+      "text": "1Kor 15,20–23",
+      "usfm": "1CO.15.20-1CO.15.23"
+     },
+     {
+      "text": "Röm 8,23",
+      "usfm": "ROM.8.23"
+     }
+    ]
+   },
+   "hinweis": "Ob mit dem Sabbat der Festtag oder der Wochensabbat gemeint ist, war schon in der Antike umstritten."
+  },
+  {
+   "id": "F-07",
+   "name": "Wochenfest (Pfingsten)",
+   "wann": {
+    "text": "Fünfzig Tage nach der Erstlingsgarbe (Mai/Juni)",
+    "stellen": [
+     {
+      "text": "3Mo 23,15–16",
+      "usfm": "LEV.23.15-LEV.23.16"
+     },
+     {
+      "text": "5Mo 16,9–10",
+      "usfm": "DEU.16.9-DEU.16.10"
+     }
+    ]
+   },
+   "was": {
+    "text": "Zwei Brote aus dem neuen Weizen werden dargebracht. Man zieht zum Heiligtum.",
+    "stellen": [
+     {
+      "text": "2Mo 23,16",
+      "usfm": "EXO.23.16"
+     },
+     {
+      "text": "2Mo 34,22",
+      "usfm": "EXO.34.22"
+     },
+     {
+      "text": "3Mo 23,16–21",
+      "usfm": "LEV.23.16-LEV.23.21"
+     },
+     {
+      "text": "4Mo 28,26–31",
+      "usfm": "NUM.28.26-NUM.28.31"
+     },
+     {
+      "text": "5Mo 16,16",
+      "usfm": "DEU.16.16"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Dank für die Ernte. Alle feiern mit, auch Fremde, Waisen und Witwen.",
+    "stellen": [
+     {
+      "text": "5Mo 16,10–12",
+      "usfm": "DEU.16.10-DEU.16.12"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "An diesem Fest kommt der Heilige Geist auf die Jünger.",
+    "stellen": [
+     {
+      "text": "Apg 2,1–4",
+      "usfm": "ACT.2.1-ACT.2.4"
+     },
+     {
+      "text": "Apg 20,16",
+      "usfm": "ACT.20.16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-08",
+   "name": "Tag des Hörnerschalls",
+   "wann": {
+    "text": "Der erste Tag im siebten Monat (September/Oktober)",
+    "stellen": [
+     {
+      "text": "3Mo 23,24",
+      "usfm": "LEV.23.24"
+     },
+     {
+      "text": "4Mo 29,1",
+      "usfm": "NUM.29.1"
+     }
+    ]
+   },
+   "was": {
+    "text": "Ein Ruhetag mit Hörnerschall und Opfern",
+    "stellen": [
+     {
+      "text": "3Mo 23,24–25",
+      "usfm": "LEV.23.24-LEV.23.25"
+     },
+     {
+      "text": "4Mo 29,1–6",
+      "usfm": "NUM.29.1-NUM.29.6"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Der Text nennt keinen Grund, nur «Gedenken mit Hörnerschall».",
+    "stellen": [
+     {
+      "text": "3Mo 23,24",
+      "usfm": "LEV.23.24"
+     }
+    ]
+   },
+   "hinweis": "Neujahr (Rosch Haschana) heisst der Tag erst später."
+  },
+  {
+   "id": "F-09",
+   "name": "Versöhnungstag (Jom Kippur)",
+   "wann": {
+    "text": "Der zehnte Tag im siebten Monat",
+    "stellen": [
+     {
+      "text": "3Mo 16,29",
+      "usfm": "LEV.16.29"
+     },
+     {
+      "text": "3Mo 23,27",
+      "usfm": "LEV.23.27"
+     }
+    ]
+   },
+   "was": {
+    "text": "Der Hohepriester geht einmal im Jahr ins Allerheiligste. Ein Bock trägt die Schuld in die Wüste. Das Volk fastet und ruht.",
+    "stellen": [
+     {
+      "text": "3Mo 16,2–34",
+      "usfm": "LEV.16.2-LEV.16.34"
+     },
+     {
+      "text": "3Mo 23,26–32",
+      "usfm": "LEV.23.26-LEV.23.32"
+     },
+     {
+      "text": "4Mo 29,7–11",
+      "usfm": "NUM.29.7-NUM.29.11"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Priester, Volk und Heiligtum werden von Schuld gereinigt.",
+    "stellen": [
+     {
+      "text": "3Mo 16,16",
+      "usfm": "LEV.16.16"
+     },
+     {
+      "text": "3Mo 16,30–34",
+      "usfm": "LEV.16.30-LEV.16.34"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Der Hebräerbrief vergleicht: Jesus geht ein für alle Mal zu Gott hinein.",
+    "stellen": [
+     {
+      "text": "Hebr 9,6–14",
+      "usfm": "HEB.9.6-HEB.9.14"
+     },
+     {
+      "text": "Hebr 9,23–28",
+      "usfm": "HEB.9.23-HEB.9.28"
+     },
+     {
+      "text": "Hebr 10,1–4",
+      "usfm": "HEB.10.1-HEB.10.4"
+     },
+     {
+      "text": "Hebr 10,19–22",
+      "usfm": "HEB.10.19-HEB.10.22"
+     },
+     {
+      "text": "Röm 3,25",
+      "usfm": "ROM.3.25"
+     },
+     {
+      "text": "Apg 27,9",
+      "usfm": "ACT.27.9"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-10",
+   "name": "Laubhüttenfest",
+   "wann": {
+    "text": "Sieben Tage ab dem 15. Tag im siebten Monat, nach der Ernte",
+    "stellen": [
+     {
+      "text": "3Mo 23,34",
+      "usfm": "LEV.23.34"
+     },
+     {
+      "text": "3Mo 23,39",
+      "usfm": "LEV.23.39"
+     },
+     {
+      "text": "4Mo 29,12",
+      "usfm": "NUM.29.12"
+     },
+     {
+      "text": "5Mo 16,13",
+      "usfm": "DEU.16.13"
+     }
+    ]
+   },
+   "was": {
+    "text": "Eine Woche lang wohnen alle in Hütten aus Zweigen und feiern.",
+    "stellen": [
+     {
+      "text": "3Mo 23,35–36",
+      "usfm": "LEV.23.35-LEV.23.36"
+     },
+     {
+      "text": "3Mo 23,39–42",
+      "usfm": "LEV.23.39-LEV.23.42"
+     },
+     {
+      "text": "4Mo 29,12–34",
+      "usfm": "NUM.29.12-NUM.29.34"
+     },
+     {
+      "text": "Neh 8,14–18",
+      "usfm": "NEH.8.14-NEH.8.18"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Dank für die Ernte und Erinnerung an die Zeit in der Wüste",
+    "stellen": [
+     {
+      "text": "3Mo 23,42–43",
+      "usfm": "LEV.23.42-LEV.23.43"
+     },
+     {
+      "text": "5Mo 16,13–15",
+      "usfm": "DEU.16.13-DEU.16.15"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Jesus geht zu diesem Fest nach Jerusalem und lehrt im Tempel.",
+    "stellen": [
+     {
+      "text": "Joh 7,2–14",
+      "usfm": "JHN.7.2-JHN.7.14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-11",
+   "name": "Schlussversammlung",
+   "wann": {
+    "text": "Der achte Tag, nach dem Laubhüttenfest",
+    "stellen": [
+     {
+      "text": "3Mo 23,36",
+      "usfm": "LEV.23.36"
+     },
+     {
+      "text": "3Mo 23,39",
+      "usfm": "LEV.23.39"
+     },
+     {
+      "text": "4Mo 29,35",
+      "usfm": "NUM.29.35"
+     }
+    ]
+   },
+   "was": {
+    "text": "Ein Ruhetag mit Versammlung und Opfern",
+    "stellen": [
+     {
+      "text": "4Mo 29,35–38",
+      "usfm": "NUM.29.35-NUM.29.38"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Abschluss der Festzeit im Herbst",
+    "stellen": [
+     {
+      "text": "3Mo 23,36",
+      "usfm": "LEV.23.36"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Am letzten Tag des Festes ruft Jesus: Wer Durst hat, komme zu mir.",
+    "stellen": [
+     {
+      "text": "Joh 7,37–39",
+      "usfm": "JHN.7.37-JHN.7.39"
+     }
+    ]
+   },
+   "hinweis": "Ob Johannes mit dem letzten Tag den siebten oder den achten meint, ist offen."
+  },
+  {
+   "id": "F-12",
+   "name": "Purim",
+   "wann": {
+    "text": "Am 14. und 15. Tag im zwölften Monat (Februar/März)",
+    "stellen": [
+     {
+      "text": "Est 9,18–21",
+      "usfm": "EST.9.18-EST.9.21"
+     }
+    ]
+   },
+   "was": {
+    "text": "Freude, Festessen, Geschenke füreinander und für die Armen",
+    "stellen": [
+     {
+      "text": "Est 9,19",
+      "usfm": "EST.9.19"
+     },
+     {
+      "text": "Est 9,22",
+      "usfm": "EST.9.22"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Erinnerung an die Rettung der Juden zur Zeit Esters. Der Name kommt vom Los, «Pur».",
+    "stellen": [
+     {
+      "text": "Est 9,20–28",
+      "usfm": "EST.9.20-EST.9.28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-13",
+   "name": "Neumond",
+   "wann": {
+    "text": "Der erste Tag jedes Monats",
+    "stellen": [
+     {
+      "text": "4Mo 28,11",
+      "usfm": "NUM.28.11"
+     }
+    ]
+   },
+   "was": {
+    "text": "Trompeten, Opfer und ein Festessen",
+    "stellen": [
+     {
+      "text": "4Mo 10,10",
+      "usfm": "NUM.10.10"
+     },
+     {
+      "text": "4Mo 28,11–15",
+      "usfm": "NUM.28.11-NUM.28.15"
+     },
+     {
+      "text": "1Sam 20,5",
+      "usfm": "1SA.20.5"
+     },
+     {
+      "text": "Ps 81,4",
+      "usfm": "PSA.81.3"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Die Trompeten sollen das Volk bei Gott in Erinnerung rufen.",
+    "stellen": [
+     {
+      "text": "4Mo 10,10",
+      "usfm": "NUM.10.10"
+     }
+    ]
+   },
+   "im_neuen_testament": {
+    "text": "Paulus schreibt: Niemand soll euch wegen solcher Feste verurteilen.",
+    "stellen": [
+     {
+      "text": "Kol 2,16",
+      "usfm": "COL.2.16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "F-14",
+   "name": "Tempelweihe (Chanukka)",
+   "wann": {
+    "text": "Ab dem 25. Tag im neunten Monat (November/Dezember), acht Tage lang",
+    "stellen": []
+   },
+   "was": {
+    "text": "Der gereinigte Tempel wird neu geweiht, mit Liedern und Lichtern.",
+    "stellen": []
+   },
+   "wozu": {
+    "text": "Erinnerung an die Neuweihe unter Judas dem Makkabäer, 164 v. Chr.",
+    "stellen": []
+   },
+   "im_neuen_testament": {
+    "text": "Im Winter ist Jesus zu diesem Fest im Tempel.",
+    "stellen": [
+     {
+      "text": "Joh 10,22–23",
+      "usfm": "JHN.10.22-JHN.10.23"
+     }
+    ]
+   },
+   "hinweis": "Das Fest steht nicht im hebräischen Alten Testament. Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8."
+  }
+ ]
+}

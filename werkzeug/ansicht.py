@@ -1,0 +1,54 @@
+"""Erzeugt aus inhalte/*.json die lesbaren Ansichten in ansicht/*.md. Aufruf: python3 werkzeug/ansicht.py"""
+import json, pathlib
+W = pathlib.Path(__file__).resolve().parent.parent
+lade = lambda n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8'))
+st = lambda l: '; '.join(s['text'] for s in l)
+z = lambda t: str(t).replace('|', '\\|')
+def tabelle(kopf, zeilen): return ['| ' + ' | '.join(kopf) + ' |', '|' + '---|' * len(kopf)] + ['| ' + ' | '.join(z(c) for c in r) + ' |' for r in zeilen] + ['']
+def kopf(d): return [f"# {d['titel']}", '', d['zweck'], '', '_Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._', '']
+NAME = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobachten', 'damals': 'Damals', 'weiterdenken': 'Weiterdenken', 'hinweis': 'Hinweis'}
+def entdecken():
+    d = lade('entdecken'); o = kopf(d)
+    for e in d['eintraege']:
+        o += [f"## {e['titel']}", '', f"{st(e['stellen'])} · `{e['id']}`", '']
+        for t in e['teile']:
+            zu = f" zu {t['zu']}" if 'zu' in t else ''
+            o.append(f"- **{NAME[t['art']]}{zu}:** " + (f"{t['frage']} _{t['antwort']}_" if t['art'] == 'entdecken' else t['text']))
+        o.append('')
+    return o
+def leseplan():
+    d = lade('leseplan'); o = kopf(d); a = None
+    for r in d['reihen']:
+        if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
+        o += [f"### {r['titel']}", ''] + tabelle(['Abschnitt', 'Stellen'], [(x['titel'], st(x['stellen'])) for x in r['abschnitte']])
+    return o
+def atnt():
+    d = lade('at-im-nt'); o = kopf(d); g = {}
+    for e in d['eintraege']: g.setdefault(e['gruppe'], []).append(e)
+    for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Stichwort', 'Art', 'Worin der Bezug besteht', 'Neues Testament', 'Altes Testament'], [(e['titel'], e['art'], e['erklaerung'] + (f" _{e['hinweis']}_" if 'hinweis' in e else ''), st(e['nt']), st(e['at'])) for e in l])
+    return o
+def feste():
+    d = lade('feste'); o = kopf(d)
+    for f in d['eintraege']:
+        o += [f"## {f['name']}", ''] + [f"- **{n}:** {f[k]['text']} ({st(f[k]['stellen'])})" if f[k]['stellen'] else f"- **{n}:** {f[k]['text']}" for k, n in (('wann', 'Wann'), ('was', 'Was'), ('wozu', 'Wozu'), ('im_neuen_testament', 'Im Neuen Testament')) if k in f]
+        if 'hinweis' in f: o.append(f"- **Hinweis:** {f['hinweis']}")
+        o.append('')
+    return o
+def aemter():
+    d = lade('aemter'); o = kopf(d); g = {}
+    for p in d['personen']: g.setdefault(p['zeit'], []).append(p)
+    for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Name', 'Amt', 'Wer', 'Stellen'], [(p['name'], p['amt'], p['text'] + (f" _{p['hinweis']}_" if 'hinweis' in p else ''), st(p['stellen'])) for p in l])
+    return o + ['## Herrscher anderer Völker', ''] + tabelle(['Name', 'Volk oder Ort', 'Zeit', 'Stellen', 'Hinweis'], [(h['name'], h['volk'], h['zeit'], st(h['stellen']), h.get('hinweis', '')) for h in d['herrscher']])
+def karten():
+    d = lade('karten'); o = kopf(d) + [f"Koordinaten: {d['koordinaten']}", '']
+    lage = lambda s: f"{s['breite']}, {s['laenge']} ({s['lage']})" if 'breite' in s else s['lage']
+    o += ['## Wege', '']
+    for w in d['wege']: o += [f"### {w['titel']}", '', w['worum'], '', f"_Unsicher: {w['unsicher']}_", ''] + tabelle(['Ort', 'Stelle', 'Was geschieht', 'Lage'], [(s['ort'], s['stelle']['text'], s['text'], lage(s)) for s in w['stationen']])
+    o += ['## Orte ohne Weg', '']
+    for e in d['ortsebenen']: o += [f"### {e['titel']}", '', e['hinweis'], ''] + tabelle(['Ort', 'Wer', 'Stelle', 'Bemerkung', 'Lage'], [(s['ort'], s.get('wer', ''), s['stelle']['text'], s['text'], lage(s)) for s in e['orte']])
+    o += ['## Stationen zu weiteren Wegen', ''] + tabelle(['Weg', 'Ort', 'Stelle', 'Was geschieht', 'Lage'], [(w['weg'], s['ort'], s['stelle']['text'], s['text'], lage(s)) for w in d['weitere_stationen'] for s in w['stationen']])
+    return o + ['## Entfernungen ab Jerusalem (Luftlinie)', ''] + tabelle(['Ort', 'Kilometer', 'Stelle'], [(e['ort'], e['luftlinie_km'], e['stelle']['text']) for e in d['entfernungen_ab_jerusalem']])
+ANSICHTEN = {'entdecken': entdecken, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'karten': karten}
+text = lambda n: '\n'.join(ANSICHTEN[n]()).rstrip() + '\n'
+if __name__ == '__main__':
+    for n in ANSICHTEN: (W / 'ansicht' / f'{n}.md').write_text(text(n), encoding='utf-8'); print(f'ansicht/{n}.md')

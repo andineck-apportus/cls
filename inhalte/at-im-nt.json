@@ -1,0 +1,5723 @@
+{
+ "titel": "Altes Testament im Neuen",
+ "zweck": "Wo das Neue Testament das Alte zitiert, aufnimmt oder nennt, und worin der Bezug besteht.",
+ "stand": "2026-12-27",
+ "eintraege": [
+  {
+   "id": "A-001",
+   "gruppe": "Gott",
+   "titel": "Trost",
+   "art": "Anspielung",
+   "erklaerung": "Paulus nennt Gott den Gott allen Trostes. Jesaja lässt Gott sagen: Ich tröste euch.",
+   "nt": [
+    {
+     "text": "2Kor 1,3–4",
+     "usfm": "2CO.1.3-2CO.1.4"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 40,1",
+     "usfm": "ISA.40.1"
+    },
+    {
+     "text": "Jes 49,13",
+     "usfm": "ISA.49.13"
+    },
+    {
+     "text": "Jes 51,12",
+     "usfm": "ISA.51.12"
+    }
+   ]
+  },
+  {
+   "id": "A-002",
+   "gruppe": "Gott",
+   "titel": "Gott bleibt treu",
+   "art": "Zitat",
+   "erklaerung": "Paulus führt Psalm 51 an: Gott behält recht, auch wenn Menschen untreu sind.",
+   "nt": [
+    {
+     "text": "Röm 3,3–4",
+     "usfm": "ROM.3.3-ROM.3.4"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 51,6",
+     "usfm": "PSA.51.4"
+    }
+   ]
+  },
+  {
+   "id": "A-003",
+   "gruppe": "Gott",
+   "titel": "Salomos Pracht",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus vergleicht die Lilien mit Salomos Reichtum: Gott kleidet sie noch schöner.",
+   "nt": [
+    {
+     "text": "Mt 6,28–30",
+     "usfm": "MAT.6.28-MAT.6.30"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 10,14–24",
+     "usfm": "1KI.10.14-1KI.10.24"
+    }
+   ]
+  },
+  {
+   "id": "A-005",
+   "gruppe": "Gott",
+   "titel": "Gottes Glanz",
+   "art": "Anspielung",
+   "erklaerung": "Das helle Licht bei den Hirten und in der Stadt der Offenbarung erinnert an Hesekiels Bild: Das Land leuchtet von Gottes Glanz.",
+   "nt": [
+    {
+     "text": "Lk 2,9",
+     "usfm": "LUK.2.9"
+    },
+    {
+     "text": "Offb 21,11",
+     "usfm": "REV.21.11"
+    },
+    {
+     "text": "Offb 21,23",
+     "usfm": "REV.21.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 10,4",
+     "usfm": "EZK.10.4"
+    },
+    {
+     "text": "Hes 43,2",
+     "usfm": "EZK.43.2"
+    }
+   ]
+  },
+  {
+   "id": "A-008",
+   "gruppe": "Gott",
+   "titel": "Gottes Thron",
+   "art": "Anspielung",
+   "erklaerung": "Johannes sieht einen Thron und sechsflüglige Wesen, die dreimal heilig rufen, wie Jesaja.",
+   "nt": [
+    {
+     "text": "Offb 4,2–8",
+     "usfm": "REV.4.2-REV.4.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 6,1–3",
+     "usfm": "ISA.6.1-ISA.6.3"
+    }
+   ]
+  },
+  {
+   "id": "A-010",
+   "gruppe": "Gott",
+   "titel": "Gott schafft Recht",
+   "art": "Zitat",
+   "erklaerung": "Paulus führt das Moselied an: Vergeltung ist Gottes Sache, nicht unsere.",
+   "nt": [
+    {
+     "text": "Röm 12,19",
+     "usfm": "ROM.12.19"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 32,35",
+     "usfm": "DEU.32.35"
+    }
+   ]
+  },
+  {
+   "id": "A-011",
+   "gruppe": "Gott",
+   "titel": "Nach den Taten",
+   "art": "Anspielung",
+   "erklaerung": "Gott gibt jedem nach dem, was er getan hat. So steht es auch bei Hiob und im Buch Prediger.",
+   "nt": [
+    {
+     "text": "Mt 16,27",
+     "usfm": "MAT.16.27"
+    },
+    {
+     "text": "Röm 2,6–11",
+     "usfm": "ROM.2.6-ROM.2.11"
+    },
+    {
+     "text": "Röm 2,16",
+     "usfm": "ROM.2.16"
+    },
+    {
+     "text": "2Kor 5,10",
+     "usfm": "2CO.5.10"
+    },
+    {
+     "text": "Offb 20,12–13",
+     "usfm": "REV.20.12-REV.20.13"
+    },
+    {
+     "text": "Offb 22,12",
+     "usfm": "REV.22.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hiob 34,11",
+     "usfm": "JOB.34.11"
+    },
+    {
+     "text": "Pred 3,17",
+     "usfm": "ECC.3.17"
+    },
+    {
+     "text": "Pred 11,9",
+     "usfm": "ECC.11.9"
+    },
+    {
+     "text": "Pred 12,14",
+     "usfm": "ECC.12.14"
+    }
+   ]
+  },
+  {
+   "id": "A-012",
+   "gruppe": "Gott",
+   "titel": "Gericht beginnt bei Gottes Volk",
+   "art": "Anspielung",
+   "erklaerung": "Der Petrusbrief sagt, das Gericht fange bei Gottes Haus an. Bei Hesekiel beginnt es am Heiligtum.",
+   "nt": [
+    {
+     "text": "1Petr 4,17",
+     "usfm": "1PE.4.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 9,6",
+     "usfm": "EZK.9.6"
+    }
+   ]
+  },
+  {
+   "id": "A-013",
+   "gruppe": "Gott",
+   "titel": "Gottes Geduld",
+   "art": "Anspielung",
+   "erklaerung": "Der Petrusbrief nennt Gott geduldig. Dahinter steht die alte Formel: langsam zum Zorn.",
+   "nt": [
+    {
+     "text": "2Petr 3,9",
+     "usfm": "2PE.3.9"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 34,6",
+     "usfm": "EXO.34.6"
+    },
+    {
+     "text": "4Mo 14,18",
+     "usfm": "NUM.14.18"
+    },
+    {
+     "text": "Neh 9,17",
+     "usfm": "NEH.9.17"
+    },
+    {
+     "text": "Ps 86,15",
+     "usfm": "PSA.86.15"
+    },
+    {
+     "text": "Ps 103,8",
+     "usfm": "PSA.103.8"
+    },
+    {
+     "text": "Ps 145,8",
+     "usfm": "PSA.145.8"
+    },
+    {
+     "text": "Joel 2,13",
+     "usfm": "JOL.2.13"
+    },
+    {
+     "text": "Jona 4,2",
+     "usfm": "JON.4.2"
+    },
+    {
+     "text": "Nah 1,3",
+     "usfm": "NAM.1.3"
+    }
+   ]
+  },
+  {
+   "id": "A-015",
+   "gruppe": "Gott",
+   "titel": "Stimme wie grosse Wasser",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung beschreibt die Stimme des Menschensohns mit Hesekiels Bild für Gottes Stimme.",
+   "nt": [
+    {
+     "text": "Offb 1,15",
+     "usfm": "REV.1.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 1,24",
+     "usfm": "EZK.1.24"
+    },
+    {
+     "text": "Hes 43,2",
+     "usfm": "EZK.43.2"
+    }
+   ]
+  },
+  {
+   "id": "A-016",
+   "gruppe": "Gott",
+   "titel": "Töpfer und Ton",
+   "art": "Zitat",
+   "erklaerung": "Paulus nimmt Jesajas Frage auf: Darf der Ton den Töpfer kritisieren? Dazu zitiert er Jesajas Wort vom Überrest.",
+   "nt": [
+    {
+     "text": "Röm 9,19–24",
+     "usfm": "ROM.9.19-ROM.9.24"
+    },
+    {
+     "text": "Röm 9,29",
+     "usfm": "ROM.9.29"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 29,16",
+     "usfm": "ISA.29.16"
+    },
+    {
+     "text": "Jes 45,9",
+     "usfm": "ISA.45.9"
+    },
+    {
+     "text": "Jes 1,9",
+     "usfm": "ISA.1.9"
+    }
+   ]
+  },
+  {
+   "id": "A-017",
+   "gruppe": "Gott",
+   "titel": "Gottes Herrschaft",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung verkündet ein Reich ohne Ende. Daniel sagt dasselbe über Gottes Reich.",
+   "nt": [
+    {
+     "text": "Offb 11,15",
+     "usfm": "REV.11.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 2,44",
+     "usfm": "DAN.2.44"
+    },
+    {
+     "text": "Dan 7,27",
+     "usfm": "DAN.7.27"
+    }
+   ]
+  },
+  {
+   "id": "A-018",
+   "gruppe": "Gott",
+   "titel": "Lebendiges Wasser",
+   "art": "Anspielung",
+   "erklaerung": "Jesus bietet lebendiges Wasser an. Jeremia nennt Gott die Quelle lebendigen Wassers.",
+   "nt": [
+    {
+     "text": "Joh 4,10",
+     "usfm": "JHN.4.10"
+    },
+    {
+     "text": "Joh 4,14",
+     "usfm": "JHN.4.14"
+    },
+    {
+     "text": "Joh 7,37–39",
+     "usfm": "JHN.7.37-JHN.7.39"
+    },
+    {
+     "text": "Offb 21,6",
+     "usfm": "REV.21.6"
+    },
+    {
+     "text": "Offb 22,1",
+     "usfm": "REV.22.1"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 2,13",
+     "usfm": "JER.2.13"
+    },
+    {
+     "text": "Jer 17,13",
+     "usfm": "JER.17.13"
+    },
+    {
+     "text": "Sach 14,8",
+     "usfm": "ZEC.14.8"
+    }
+   ]
+  },
+  {
+   "id": "A-019",
+   "gruppe": "Gott",
+   "titel": "Wasser aus dem Heiligtum",
+   "art": "Anspielung",
+   "erklaerung": "In der Offenbarung fliesst der Strom vom Thron. Hesekiel und Joel sehen Wasser aus dem Tempel fliessen.",
+   "nt": [
+    {
+     "text": "Offb 22,1–2",
+     "usfm": "REV.22.1-REV.22.2"
+    },
+    {
+     "text": "Offb 22,17",
+     "usfm": "REV.22.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 47,1–2",
+     "usfm": "EZK.47.1-EZK.47.2"
+    },
+    {
+     "text": "Hes 47,12",
+     "usfm": "EZK.47.12"
+    },
+    {
+     "text": "Joel 4,18",
+     "usfm": "JOL.3.18"
+    }
+   ]
+  },
+  {
+   "id": "A-020",
+   "gruppe": "Gott",
+   "titel": "Wer kennt Gottes Gedanken?",
+   "art": "Zitat",
+   "erklaerung": "Paulus staunt mit einer Frage aus Jesaja über Gottes Weisheit.",
+   "nt": [
+    {
+     "text": "Röm 11,33–34",
+     "usfm": "ROM.11.33-ROM.11.34"
+    },
+    {
+     "text": "1Kor 2,16",
+     "usfm": "1CO.2.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 40,13",
+     "usfm": "ISA.40.13"
+    }
+   ]
+  },
+  {
+   "id": "A-021",
+   "gruppe": "Gott",
+   "titel": "Weisheit der Welt",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja: Gott lässt die Weisheit der Weisen vergehen.",
+   "nt": [
+    {
+     "text": "1Kor 1,18–25",
+     "usfm": "1CO.1.18-1CO.1.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 29,14",
+     "usfm": "ISA.29.14"
+    }
+   ]
+  },
+  {
+   "id": "A-022",
+   "gruppe": "Gott",
+   "titel": "Die Klugen fangen sich selbst",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Hiob und einen Psalm über Menschen, die sich für klug halten.",
+   "nt": [
+    {
+     "text": "1Kor 3,19–20",
+     "usfm": "1CO.3.19-1CO.3.20"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hiob 5,13",
+     "usfm": "JOB.5.13"
+    },
+    {
+     "text": "Ps 94,11",
+     "usfm": "PSA.94.11"
+    }
+   ]
+  },
+  {
+   "id": "A-023",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Gesalbte",
+   "art": "Zitat",
+   "erklaerung": "Die Gemeinde betet mit Psalm 2 und deutet den «Gesalbten» auf Jesus.",
+   "nt": [
+    {
+     "text": "Joh 1,41",
+     "usfm": "JHN.1.41"
+    },
+    {
+     "text": "Apg 4,26–27",
+     "usfm": "ACT.4.26-ACT.4.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 2,2",
+     "usfm": "PSA.2.2"
+    }
+   ]
+  },
+  {
+   "id": "A-024",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Spross aus Isais Wurzel",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja: Aus Isais Wurzel kommt einer, auf den die Völker hoffen.",
+   "nt": [
+    {
+     "text": "Röm 15,12",
+     "usfm": "ROM.15.12"
+    },
+    {
+     "text": "Offb 5,5",
+     "usfm": "REV.5.5"
+    },
+    {
+     "text": "Offb 22,16",
+     "usfm": "REV.22.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 11,1",
+     "usfm": "ISA.11.1"
+    },
+    {
+     "text": "Jes 11,10",
+     "usfm": "ISA.11.10"
+    }
+   ]
+  },
+  {
+   "id": "A-025",
+   "gruppe": "Wer Jesus ist",
+   "titel": "König aus Davids Haus",
+   "art": "Anspielung",
+   "erklaerung": "Matthäus und die Offenbarung nennen Jesus König. Jeremia kündigt einen gerechten Spross Davids an.",
+   "nt": [
+    {
+     "text": "Mt 2,2",
+     "usfm": "MAT.2.2"
+    },
+    {
+     "text": "Offb 17,14",
+     "usfm": "REV.17.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 23,5–6",
+     "usfm": "JER.23.5-JER.23.6"
+    },
+    {
+     "text": "Jer 33,15–16",
+     "usfm": "JER.33.15-JER.33.16"
+    }
+   ]
+  },
+  {
+   "id": "A-029",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Brot vom Himmel",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus knüpft an das Manna in der Wüste an und nennt sich selbst das Brot des Lebens.",
+   "nt": [
+    {
+     "text": "Joh 6,30–58",
+     "usfm": "JHN.6.30-JHN.6.58"
+    },
+    {
+     "text": "1Kor 10,3",
+     "usfm": "1CO.10.3"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 16,4",
+     "usfm": "EXO.16.4"
+    },
+    {
+     "text": "2Mo 16,11–15",
+     "usfm": "EXO.16.11-EXO.16.15"
+    },
+    {
+     "text": "2Mo 16,31",
+     "usfm": "EXO.16.31"
+    },
+    {
+     "text": "4Mo 11,7–9",
+     "usfm": "NUM.11.7-NUM.11.9"
+    },
+    {
+     "text": "5Mo 8,3",
+     "usfm": "DEU.8.3"
+    },
+    {
+     "text": "Neh 9,15",
+     "usfm": "NEH.9.15"
+    },
+    {
+     "text": "Ps 105,40",
+     "usfm": "PSA.105.40"
+    }
+   ]
+  },
+  {
+   "id": "A-030",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Stein, über den man stolpert",
+   "art": "Zitat",
+   "erklaerung": "Der erste Petrusbrief und Paulus zitieren Jesajas Worte vom Stein: Den einen gibt er Halt, andere stolpern.",
+   "nt": [
+    {
+     "text": "Röm 9,32–33",
+     "usfm": "ROM.9.32-ROM.9.33"
+    },
+    {
+     "text": "1Petr 2,4–8",
+     "usfm": "1PE.2.4-1PE.2.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 8,14–15",
+     "usfm": "ISA.8.14-ISA.8.15"
+    },
+    {
+     "text": "Jes 28,16",
+     "usfm": "ISA.28.16"
+    }
+   ]
+  },
+  {
+   "id": "A-031",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der verworfene Stein",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Psalm 118: Der verworfene Stein wird zum Eckstein.",
+   "nt": [
+    {
+     "text": "Mt 21,42–45",
+     "usfm": "MAT.21.42-MAT.21.45"
+    },
+    {
+     "text": "Mk 12,10–12",
+     "usfm": "MRK.12.10-MRK.12.12"
+    },
+    {
+     "text": "Lk 20,17–19",
+     "usfm": "LUK.20.17-LUK.20.19"
+    },
+    {
+     "text": "Apg 4,10–12",
+     "usfm": "ACT.4.10-ACT.4.12"
+    },
+    {
+     "text": "1Petr 2,4–7",
+     "usfm": "1PE.2.4-1PE.2.7"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 118,22–23",
+     "usfm": "PSA.118.22-PSA.118.23"
+    }
+   ]
+  },
+  {
+   "id": "A-033",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Du bleibst derselbe",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief überträgt Worte aus Psalm 102 über Gott auf Jesus.",
+   "nt": [
+    {
+     "text": "Hebr 1,10–12",
+     "usfm": "HEB.1.10-HEB.1.12"
+    },
+    {
+     "text": "Hebr 13,8",
+     "usfm": "HEB.13.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 102,26–28",
+     "usfm": "PSA.102.25-PSA.102.27"
+    }
+   ]
+  },
+  {
+   "id": "A-034",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Erste und der Letzte",
+   "art": "Anspielung",
+   "erklaerung": "Bei Jesaja nennt Gott sich so. In der Offenbarung sagt es Jesus von sich.",
+   "nt": [
+    {
+     "text": "Offb 1,17",
+     "usfm": "REV.1.17"
+    },
+    {
+     "text": "Offb 2,8",
+     "usfm": "REV.2.8"
+    },
+    {
+     "text": "Offb 22,13",
+     "usfm": "REV.22.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 41,4",
+     "usfm": "ISA.41.4"
+    },
+    {
+     "text": "Jes 44,6",
+     "usfm": "ISA.44.6"
+    },
+    {
+     "text": "Jes 48,12",
+     "usfm": "ISA.48.12"
+    }
+   ]
+  },
+  {
+   "id": "A-035",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der gute Hirte",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiel klagt schlechte Hirten an und verspricht einen Hirten wie David. Jesus sagt: Ich bin der gute Hirte.",
+   "nt": [
+    {
+     "text": "Mt 18,12–14",
+     "usfm": "MAT.18.12-MAT.18.14"
+    },
+    {
+     "text": "Lk 15,4",
+     "usfm": "LUK.15.4"
+    },
+    {
+     "text": "Joh 10,10–16",
+     "usfm": "JHN.10.10-JHN.10.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 34,1–4",
+     "usfm": "EZK.34.1-EZK.34.4"
+    },
+    {
+     "text": "Hes 34,23",
+     "usfm": "EZK.34.23"
+    }
+   ]
+  },
+  {
+   "id": "A-037",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Nicht im Grab gelassen",
+   "art": "Zitat",
+   "erklaerung": "Petrus und Paulus zitieren Psalm 16 und deuten ihn auf die Auferstehung Jesu.",
+   "nt": [
+    {
+     "text": "Apg 2,25–32",
+     "usfm": "ACT.2.25-ACT.2.32"
+    },
+    {
+     "text": "Apg 13,34–37",
+     "usfm": "ACT.13.34-ACT.13.37"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 16,8–11",
+     "usfm": "PSA.16.8-PSA.16.11"
+    }
+   ]
+  },
+  {
+   "id": "A-039",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Immanuel",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Jesaja 7: Das Kind heisst Immanuel, Gott mit uns.",
+   "nt": [
+    {
+     "text": "Mt 1,22–23",
+     "usfm": "MAT.1.22-MAT.1.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 7,14",
+     "usfm": "ISA.7.14"
+    }
+   ],
+   "hinweis": "Im hebräischen Text steht «junge Frau», in der griechischen Übersetzung «Jungfrau». Jesaja redet dort mit König Ahas."
+  },
+  {
+   "id": "A-042",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Feuer, das reinigt",
+   "art": "Anspielung",
+   "erklaerung": "Johannes der Täufer kündigt Feuer an. Maleachi vergleicht den Kommenden mit dem Feuer des Schmelzers.",
+   "nt": [
+    {
+     "text": "Mt 3,11–12",
+     "usfm": "MAT.3.11-MAT.3.12"
+    },
+    {
+     "text": "Lk 3,16–17",
+     "usfm": "LUK.3.16-LUK.3.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Mal 3,2–3",
+     "usfm": "MAL.3.2-MAL.3.3"
+    },
+    {
+     "text": "Mal 3,19",
+     "usfm": "MAL.4.1"
+    }
+   ]
+  },
+  {
+   "id": "A-043",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Schwert aus dem Mund",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung malt mit Jesajas Bild: Worte wie ein scharfes Schwert.",
+   "nt": [
+    {
+     "text": "2Thess 2,8",
+     "usfm": "2TH.2.8"
+    },
+    {
+     "text": "Offb 1,16",
+     "usfm": "REV.1.16"
+    },
+    {
+     "text": "Offb 2,12",
+     "usfm": "REV.2.12"
+    },
+    {
+     "text": "Offb 2,16",
+     "usfm": "REV.2.16"
+    },
+    {
+     "text": "Offb 19,14–16",
+     "usfm": "REV.19.14-REV.19.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 11,4",
+     "usfm": "ISA.11.4"
+    },
+    {
+     "text": "Jes 49,2",
+     "usfm": "ISA.49.2"
+    }
+   ]
+  },
+  {
+   "id": "A-044",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Lohn nach dem Tun",
+   "art": "Anspielung",
+   "erklaerung": "Jesus sagt, er werde jedem nach seinem Tun geben. Dieselben Worte stehen in Psalm 62.",
+   "nt": [
+    {
+     "text": "Mt 16,27",
+     "usfm": "MAT.16.27"
+    },
+    {
+     "text": "1Kor 3,8",
+     "usfm": "1CO.3.8"
+    },
+    {
+     "text": "2Kor 5,10",
+     "usfm": "2CO.5.10"
+    },
+    {
+     "text": "Offb 22,12",
+     "usfm": "REV.22.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 62,13",
+     "usfm": "PSA.62.12"
+    },
+    {
+     "text": "Obd 15–16",
+     "usfm": "OBA.1.15-OBA.1.16"
+    }
+   ]
+  },
+  {
+   "id": "A-045",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Melchisedek",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Der Hebräerbrief erklärt Jesus mit Melchisedek, der bei Abraham König und Priester zugleich ist.",
+   "nt": [
+    {
+     "text": "Hebr 7,1–3",
+     "usfm": "HEB.7.1-HEB.7.3"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 14,18",
+     "usfm": "GEN.14.18"
+    }
+   ]
+  },
+  {
+   "id": "A-046",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Davids Thron",
+   "art": "Anspielung",
+   "erklaerung": "Gabriel verspricht Maria: Ihr Kind bekommt Davids Thron. Jeremia und Hesekiel erwarten einen solchen König.",
+   "nt": [
+    {
+     "text": "Lk 1,31–33",
+     "usfm": "LUK.1.31-LUK.1.33"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 33,17",
+     "usfm": "JER.33.17"
+    },
+    {
+     "text": "Hes 37,24–25",
+     "usfm": "EZK.37.24-EZK.37.25"
+    }
+   ]
+  },
+  {
+   "id": "A-047",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Schlüssel Davids",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung überträgt ein Wort Jesajas über den Verwalter Eljakim auf Jesus.",
+   "nt": [
+    {
+     "text": "Offb 3,7",
+     "usfm": "REV.3.7"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 22,22",
+     "usfm": "ISA.22.22"
+    }
+   ]
+  },
+  {
+   "id": "A-048",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der König auf dem Esel",
+   "art": "Zitat",
+   "erklaerung": "Matthäus und Johannes zitieren Sacharja, als Jesus nach Jerusalem reitet.",
+   "nt": [
+    {
+     "text": "Mt 21,4–9",
+     "usfm": "MAT.21.4-MAT.21.9"
+    },
+    {
+     "text": "Joh 12,12–16",
+     "usfm": "JHN.12.12-JHN.12.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 9,9",
+     "usfm": "ZEC.9.9"
+    }
+   ]
+  },
+  {
+   "id": "A-049",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Priester für immer",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert Psalm 110 und deutet ihn auf Jesus.",
+   "nt": [
+    {
+     "text": "Hebr 5,6–10",
+     "usfm": "HEB.5.6-HEB.5.10"
+    },
+    {
+     "text": "Hebr 7,15–21",
+     "usfm": "HEB.7.15-HEB.7.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 110,4",
+     "usfm": "PSA.110.4"
+    }
+   ]
+  },
+  {
+   "id": "A-051",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Licht im Dunkeln",
+   "art": "Anspielung",
+   "erklaerung": "Johannes beginnt mit dem Licht, das im Dunkeln leuchtet. Jesaja sieht ein Volk im Dunkeln, das ein grosses Licht sieht.",
+   "nt": [
+    {
+     "text": "Joh 1,4–5",
+     "usfm": "JHN.1.4-JHN.1.5"
+    },
+    {
+     "text": "Joh 12,35–36",
+     "usfm": "JHN.12.35-JHN.12.36"
+    },
+    {
+     "text": "Joh 12,46",
+     "usfm": "JHN.12.46"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 9,1",
+     "usfm": "ISA.9.2"
+    }
+   ]
+  },
+  {
+   "id": "A-053",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Löwe aus Juda",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung nennt Jesus so. Das Bild stammt aus dem Segen Jakobs für Juda.",
+   "nt": [
+    {
+     "text": "Offb 5,5",
+     "usfm": "REV.5.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 49,9–10",
+     "usfm": "GEN.49.9-GEN.49.10"
+    }
+   ]
+  },
+  {
+   "id": "A-054",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Setz dich zu meiner Rechten",
+   "art": "Zitat",
+   "erklaerung": "Jesus und Petrus zitieren Psalm 110.",
+   "nt": [
+    {
+     "text": "Mt 22,41–46",
+     "usfm": "MAT.22.41-MAT.22.46"
+    },
+    {
+     "text": "Mt 26,64",
+     "usfm": "MAT.26.64"
+    },
+    {
+     "text": "Mk 12,35–37",
+     "usfm": "MRK.12.35-MRK.12.37"
+    },
+    {
+     "text": "Mk 16,19",
+     "usfm": "MRK.16.19"
+    },
+    {
+     "text": "Lk 20,41–44",
+     "usfm": "LUK.20.41-LUK.20.44"
+    },
+    {
+     "text": "Apg 2,32–36",
+     "usfm": "ACT.2.32-ACT.2.36"
+    },
+    {
+     "text": "Apg 7,55–56",
+     "usfm": "ACT.7.55-ACT.7.56"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 110,1",
+     "usfm": "PSA.110.1"
+    }
+   ]
+  },
+  {
+   "id": "A-055",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Mittler des Bundes",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Der Hebräerbrief stellt Jesus und Mose nebeneinander: Beide vermitteln einen Bund.",
+   "nt": [
+    {
+     "text": "Joh 1,17",
+     "usfm": "JHN.1.17"
+    },
+    {
+     "text": "Gal 3,19–20",
+     "usfm": "GAL.3.19-GAL.3.20"
+    },
+    {
+     "text": "Hebr 9,14–15",
+     "usfm": "HEB.9.14-HEB.9.15"
+    },
+    {
+     "text": "Hebr 12,24",
+     "usfm": "HEB.12.24"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 19,3–8",
+     "usfm": "EXO.19.3-EXO.19.8"
+    },
+    {
+     "text": "2Mo 34,27",
+     "usfm": "EXO.34.27"
+    }
+   ]
+  },
+  {
+   "id": "A-057",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Stern und Zepter",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung nennt Jesus Morgenstern. Bileam sieht einen Stern aus Jakob und ein Zepter aus Israel.",
+   "nt": [
+    {
+     "text": "Offb 22,16",
+     "usfm": "REV.22.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 24,17",
+     "usfm": "NUM.24.17"
+    }
+   ]
+  },
+  {
+   "id": "A-058",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Mehr als Salomo",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus erinnert an die Königin von Saba: Sie reiste weit, um Salomo zu hören.",
+   "nt": [
+    {
+     "text": "Mt 12,42",
+     "usfm": "MAT.12.42"
+    },
+    {
+     "text": "Lk 11,31",
+     "usfm": "LUK.11.31"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 10,1",
+     "usfm": "1KI.10.1"
+    },
+    {
+     "text": "1Kön 10,24",
+     "usfm": "1KI.10.24"
+    }
+   ]
+  },
+  {
+   "id": "A-060",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Das Passalamm",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Paulus nennt Christus unser Passalamm und erinnert so an die Nacht des Auszugs.",
+   "nt": [
+    {
+     "text": "1Kor 5,7",
+     "usfm": "1CO.5.7"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 12,21–28",
+     "usfm": "EXO.12.21-EXO.12.28"
+    },
+    {
+     "text": "2Mo 12,46",
+     "usfm": "EXO.12.46"
+    }
+   ]
+  },
+  {
+   "id": "A-062",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Kein Knochen gebrochen",
+   "art": "Zitat",
+   "erklaerung": "Johannes sieht hier die Vorschrift für das Passalamm und ein Psalmwort erfüllt.",
+   "nt": [
+    {
+     "text": "Joh 19,32–36",
+     "usfm": "JHN.19.32-JHN.19.36"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 9,12",
+     "usfm": "NUM.9.12"
+    },
+    {
+     "text": "2Mo 12,46",
+     "usfm": "EXO.12.46"
+    },
+    {
+     "text": "Ps 34,21",
+     "usfm": "PSA.34.20"
+    }
+   ]
+  },
+  {
+   "id": "A-063",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Ein Prophet wie Mose",
+   "art": "Zitat",
+   "erklaerung": "Petrus zitiert Mose: Gott wird einen Propheten wie mich schicken.",
+   "nt": [
+    {
+     "text": "Joh 1,21",
+     "usfm": "JHN.1.21"
+    },
+    {
+     "text": "Joh 1,25",
+     "usfm": "JHN.1.25"
+    },
+    {
+     "text": "Joh 1,45",
+     "usfm": "JHN.1.45"
+    },
+    {
+     "text": "Joh 6,14",
+     "usfm": "JHN.6.14"
+    },
+    {
+     "text": "Apg 3,22–26",
+     "usfm": "ACT.3.22-ACT.3.26"
+    },
+    {
+     "text": "Apg 7,37",
+     "usfm": "ACT.7.37"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 18,15–19",
+     "usfm": "DEU.18.15-DEU.18.19"
+    }
+   ]
+  },
+  {
+   "id": "A-065",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Wasser aus dem Felsen",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Paulus erzählt den Zug durch die Wüste nach und deutet den Felsen auf Christus.",
+   "nt": [
+    {
+     "text": "Joh 4,14",
+     "usfm": "JHN.4.14"
+    },
+    {
+     "text": "Joh 7,37–39",
+     "usfm": "JHN.7.37-JHN.7.39"
+    },
+    {
+     "text": "1Kor 10,4",
+     "usfm": "1CO.10.4"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 17,5–7",
+     "usfm": "EXO.17.5-EXO.17.7"
+    },
+    {
+     "text": "4Mo 20,8–11",
+     "usfm": "NUM.20.8-NUM.20.11"
+    }
+   ]
+  },
+  {
+   "id": "A-066",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Eisernes Zepter",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung überträgt Worte über den König aus Psalm 2 auf Jesus.",
+   "nt": [
+    {
+     "text": "Offb 2,26–27",
+     "usfm": "REV.2.26-REV.2.27"
+    },
+    {
+     "text": "Offb 12,5",
+     "usfm": "REV.12.5"
+    },
+    {
+     "text": "Offb 19,15",
+     "usfm": "REV.19.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 2,7",
+     "usfm": "PSA.2.7"
+    },
+    {
+     "text": "Ps 2,9",
+     "usfm": "PSA.2.9"
+    }
+   ]
+  },
+  {
+   "id": "A-067",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Aus Betlehem",
+   "art": "Zitat",
+   "erklaerung": "Die Schriftgelehrten antworten Herodes mit Micha: Der Herrscher kommt aus Betlehem.",
+   "nt": [
+    {
+     "text": "Mt 2,1–6",
+     "usfm": "MAT.2.1-MAT.2.6"
+    }
+   ],
+   "at": [
+    {
+     "text": "Mi 5,1",
+     "usfm": "MIC.5.2"
+    }
+   ]
+  },
+  {
+   "id": "A-071",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Kopf der Schlange",
+   "art": "Anspielung",
+   "erklaerung": "Paulus schreibt, Gott werde den Satan unter den Füssen zertreten. Das erinnert an das Wort zur Schlange in 1. Mose 3.",
+   "nt": [
+    {
+     "text": "Röm 16,20",
+     "usfm": "ROM.16.20"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 3,15",
+     "usfm": "GEN.3.15"
+    }
+   ]
+  },
+  {
+   "id": "A-072",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Segen für alle Völker",
+   "art": "Zitat",
+   "erklaerung": "Paulus deutet die Zusage an Abraham: In Jesus kommt der Segen zu allen Völkern.",
+   "nt": [
+    {
+     "text": "Apg 3,25–26",
+     "usfm": "ACT.3.25-ACT.3.26"
+    },
+    {
+     "text": "Gal 3,6–9",
+     "usfm": "GAL.3.6-GAL.3.9"
+    },
+    {
+     "text": "Gal 3,14",
+     "usfm": "GAL.3.14"
+    },
+    {
+     "text": "Gal 3,16",
+     "usfm": "GAL.3.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 12,3",
+     "usfm": "GEN.12.3"
+    },
+    {
+     "text": "1Mo 22,18",
+     "usfm": "GEN.22.18"
+    }
+   ]
+  },
+  {
+   "id": "A-073",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Knecht, der nicht schreit",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Jesaja 42, als Jesus im Stillen heilt.",
+   "nt": [
+    {
+     "text": "Mt 12,15–21",
+     "usfm": "MAT.12.15-MAT.12.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 42,1–4",
+     "usfm": "ISA.42.1-ISA.42.4"
+    }
+   ]
+  },
+  {
+   "id": "A-074",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Licht für die Völker",
+   "art": "Zitat",
+   "erklaerung": "Simeon und Paulus nehmen Jesajas Wort vom Licht für die Völker auf.",
+   "nt": [
+    {
+     "text": "Lk 2,30–32",
+     "usfm": "LUK.2.30-LUK.2.32"
+    },
+    {
+     "text": "Apg 13,46–49",
+     "usfm": "ACT.13.46-ACT.13.49"
+    },
+    {
+     "text": "Apg 26,23",
+     "usfm": "ACT.26.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 42,6",
+     "usfm": "ISA.42.6"
+    },
+    {
+     "text": "Jes 49,6",
+     "usfm": "ISA.49.6"
+    }
+   ]
+  },
+  {
+   "id": "A-075",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Blinde sehen, Lahme gehen",
+   "art": "Anspielung",
+   "erklaerung": "Jesus antwortet dem Täufer mit Bildern aus Jesaja 35 und 61.",
+   "nt": [
+    {
+     "text": "Mt 11,4–5",
+     "usfm": "MAT.11.4-MAT.11.5"
+    },
+    {
+     "text": "Lk 7,22",
+     "usfm": "LUK.7.22"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 29,18–19",
+     "usfm": "ISA.29.18-ISA.29.19"
+    },
+    {
+     "text": "Jes 35,5–6",
+     "usfm": "ISA.35.5-ISA.35.6"
+    },
+    {
+     "text": "Jes 61,1",
+     "usfm": "ISA.61.1"
+    }
+   ]
+  },
+  {
+   "id": "A-076",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Du bist mein Sohn",
+   "art": "Zitat",
+   "erklaerung": "Paulus und der Hebräerbrief zitieren Psalm 2. Bei der Taufe Jesu klingt er an.",
+   "nt": [
+    {
+     "text": "Mt 3,17",
+     "usfm": "MAT.3.17"
+    },
+    {
+     "text": "Mk 1,11",
+     "usfm": "MRK.1.11"
+    },
+    {
+     "text": "Lk 3,22",
+     "usfm": "LUK.3.22"
+    },
+    {
+     "text": "Apg 13,32–33",
+     "usfm": "ACT.13.32-ACT.13.33"
+    },
+    {
+     "text": "Hebr 1,5",
+     "usfm": "HEB.1.5"
+    },
+    {
+     "text": "Hebr 5,5",
+     "usfm": "HEB.5.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 2,7",
+     "usfm": "PSA.2.7"
+    }
+   ]
+  },
+  {
+   "id": "A-077",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Menschensohn",
+   "art": "Anspielung",
+   "erklaerung": "Jesus nennt sich Menschensohn und spricht vom Kommen mit den Wolken. Das Bild stammt aus Daniel 7: Einer wie ein Mensch bekommt ein Reich ohne Ende.",
+   "nt": [
+    {
+     "text": "Mt 24,30",
+     "usfm": "MAT.24.30"
+    },
+    {
+     "text": "Mk 14,62",
+     "usfm": "MRK.14.62"
+    },
+    {
+     "text": "Lk 21,27",
+     "usfm": "LUK.21.27"
+    },
+    {
+     "text": "Offb 1,7",
+     "usfm": "REV.1.7"
+    },
+    {
+     "text": "Offb 1,13",
+     "usfm": "REV.1.13"
+    },
+    {
+     "text": "Offb 14,14",
+     "usfm": "REV.14.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 7,13–14",
+     "usfm": "DAN.7.13-DAN.7.14"
+    }
+   ],
+   "hinweis": "In Daniel 7,18.27 empfangen «die Heiligen» das Reich."
+  },
+  {
+   "id": "A-082",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Wie Johannes ihn sieht",
+   "art": "Anspielung",
+   "erklaerung": "Goldener Gürtel, Augen wie Feuer, Füsse wie Metall: Johannes beschreibt den Menschensohn mit Daniels Bild vom Mann im Leinenkleid.",
+   "nt": [
+    {
+     "text": "Offb 1,13–16",
+     "usfm": "REV.1.13-REV.1.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 10,5–6",
+     "usfm": "DAN.10.5-DAN.10.6"
+    }
+   ]
+  },
+  {
+   "id": "A-086",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Sonne der Gerechtigkeit",
+   "art": "Anspielung",
+   "erklaerung": "Zacharias spricht vom Licht aus der Höhe. Maleachi erwartet die Sonne der Gerechtigkeit, die Heilung bringt.",
+   "nt": [
+    {
+     "text": "Lk 1,76–79",
+     "usfm": "LUK.1.76-LUK.1.79"
+    }
+   ],
+   "at": [
+    {
+     "text": "Mal 3,20",
+     "usfm": "MAL.4.2"
+    }
+   ]
+  },
+  {
+   "id": "A-088",
+   "gruppe": "Wer Jesus ist",
+   "titel": "Der Stammbaum Jesu",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Matthäus führt den Stammbaum bis Abraham, Lukas bis Adam. Viele Namen stehen auch in 1. Mose, Rut und 1. Chronik.",
+   "nt": [
+    {
+     "text": "Mt 1,1–17",
+     "usfm": "MAT.1.1-MAT.1.17"
+    },
+    {
+     "text": "Lk 3,23–38",
+     "usfm": "LUK.3.23-LUK.3.38"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 5,1–32",
+     "usfm": "GEN.5.1-GEN.5.32"
+    },
+    {
+     "text": "1Mo 11,10–32",
+     "usfm": "GEN.11.10-GEN.11.32"
+    },
+    {
+     "text": "Rut 4,18–22",
+     "usfm": "RUT.4.18-RUT.4.22"
+    },
+    {
+     "text": "1Chr 1,1–4",
+     "usfm": "1CH.1.1-1CH.1.4"
+    },
+    {
+     "text": "1Chr 1,24–28",
+     "usfm": "1CH.1.24-1CH.1.28"
+    },
+    {
+     "text": "1Chr 1,34",
+     "usfm": "1CH.1.34"
+    },
+    {
+     "text": "1Chr 2,1–15",
+     "usfm": "1CH.2.1-1CH.2.15"
+    },
+    {
+     "text": "1Chr 3,1–24",
+     "usfm": "1CH.3.1-1CH.3.24"
+    }
+   ],
+   "hinweis": "Ab David nennen Matthäus und Lukas verschiedene Namen."
+  },
+  {
+   "id": "A-095",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Adam und Christus",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Paulus stellt sie gegenüber: Durch einen kam der Tod, durch einen kommt das Leben.",
+   "nt": [
+    {
+     "text": "Röm 5,12–19",
+     "usfm": "ROM.5.12-ROM.5.19"
+    },
+    {
+     "text": "1Kor 15,21–22",
+     "usfm": "1CO.15.21-1CO.15.22"
+    },
+    {
+     "text": "1Kor 15,45",
+     "usfm": "1CO.15.45"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 3,1–19",
+     "usfm": "GEN.3.1-GEN.3.19"
+    }
+   ]
+  },
+  {
+   "id": "A-097",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "David und Jesus",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Beide kommen aus Betlehem, beide werden Hirte und König genannt. Paulus zieht die Linie von David zu Jesus.",
+   "nt": [
+    {
+     "text": "Mt 2,1",
+     "usfm": "MAT.2.1"
+    },
+    {
+     "text": "Lk 1,32–33",
+     "usfm": "LUK.1.32-LUK.1.33"
+    },
+    {
+     "text": "Lk 2,4–11",
+     "usfm": "LUK.2.4-LUK.2.11"
+    },
+    {
+     "text": "Joh 10,11–18",
+     "usfm": "JHN.10.11-JHN.10.18"
+    },
+    {
+     "text": "Apg 13,22–23",
+     "usfm": "ACT.13.22-ACT.13.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Sam 16,1",
+     "usfm": "1SA.16.1"
+    },
+    {
+     "text": "1Sam 16,11–13",
+     "usfm": "1SA.16.11-1SA.16.13"
+    },
+    {
+     "text": "Hes 34,23–24",
+     "usfm": "EZK.34.23-EZK.34.24"
+    }
+   ]
+  },
+  {
+   "id": "A-098",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Vater und Sohn",
+   "art": "Zitat",
+   "erklaerung": "Gott verspricht David für dessen Sohn: Ich will sein Vater sein. Der Hebräerbrief zitiert es für Jesus.",
+   "nt": [
+    {
+     "text": "Hebr 1,5",
+     "usfm": "HEB.1.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Sam 7,14",
+     "usfm": "2SA.7.14"
+    },
+    {
+     "text": "1Chr 17,13",
+     "usfm": "1CH.17.13"
+    }
+   ]
+  },
+  {
+   "id": "A-099",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Der Bund mit David",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja: Gott hält, was er David zugesagt hat.",
+   "nt": [
+    {
+     "text": "Apg 13,34",
+     "usfm": "ACT.13.34"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 55,3",
+     "usfm": "ISA.55.3"
+    }
+   ]
+  },
+  {
+   "id": "A-100",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Rahab",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Hebräer- und Jakobusbrief nennen sie als Vorbild. Matthäus führt sie im Stammbaum Jesu.",
+   "nt": [
+    {
+     "text": "Mt 1,5–6",
+     "usfm": "MAT.1.5-MAT.1.6"
+    },
+    {
+     "text": "Hebr 11,31",
+     "usfm": "HEB.11.31"
+    },
+    {
+     "text": "Jak 2,25",
+     "usfm": "JAS.2.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jos 2,1",
+     "usfm": "JOS.2.1"
+    },
+    {
+     "text": "Jos 2,8–11",
+     "usfm": "JOS.2.8-JOS.2.11"
+    }
+   ]
+  },
+  {
+   "id": "A-101",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Rut",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Eine Frau aus Moab wird Urgrossmutter Davids. Matthäus nennt sie im Stammbaum Jesu.",
+   "nt": [
+    {
+     "text": "Mt 1,5",
+     "usfm": "MAT.1.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "Rut 1,4",
+     "usfm": "RUT.1.4"
+    },
+    {
+     "text": "Rut 1,16–17",
+     "usfm": "RUT.1.16-RUT.1.17"
+    }
+   ]
+  },
+  {
+   "id": "A-102",
+   "gruppe": "Vorfahren Jesu",
+   "titel": "Serubbabel",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Er führt Heimkehrende nach Jerusalem und beginnt den Tempelbau. Er steht in beiden Stammbäumen Jesu.",
+   "nt": [
+    {
+     "text": "Mt 1,12–13",
+     "usfm": "MAT.1.12-MAT.1.13"
+    },
+    {
+     "text": "Lk 3,27",
+     "usfm": "LUK.3.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Chr 3,19",
+     "usfm": "1CH.3.19"
+    },
+    {
+     "text": "Esra 2,2",
+     "usfm": "EZR.2.2"
+    },
+    {
+     "text": "Esra 5,2",
+     "usfm": "EZR.5.2"
+    },
+    {
+     "text": "Hag 2,23",
+     "usfm": "HAG.2.23"
+    }
+   ]
+  },
+  {
+   "id": "A-103",
+   "gruppe": "Johannes der Täufer",
+   "titel": "Stimme in der Wüste",
+   "art": "Zitat",
+   "erklaerung": "Alle Evangelien beschreiben Johannes den Täufer mit Jesajas Ruf: Bereitet den Weg!",
+   "nt": [
+    {
+     "text": "Mt 3,1–3",
+     "usfm": "MAT.3.1-MAT.3.3"
+    },
+    {
+     "text": "Mk 1,1–3",
+     "usfm": "MRK.1.1-MRK.1.3"
+    },
+    {
+     "text": "Lk 3,4–6",
+     "usfm": "LUK.3.4-LUK.3.6"
+    },
+    {
+     "text": "Joh 1,23",
+     "usfm": "JHN.1.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 40,3–4",
+     "usfm": "ISA.40.3-ISA.40.4"
+    }
+   ]
+  },
+  {
+   "id": "A-104",
+   "gruppe": "Johannes der Täufer",
+   "titel": "Der Bote voraus",
+   "art": "Zitat",
+   "erklaerung": "Jesus sagt mit Maleachis Worten, wer Johannes ist: der Bote, der den Weg bereitet.",
+   "nt": [
+    {
+     "text": "Mt 11,10",
+     "usfm": "MAT.11.10"
+    },
+    {
+     "text": "Mk 1,2–4",
+     "usfm": "MRK.1.2-MRK.1.4"
+    },
+    {
+     "text": "Lk 1,76",
+     "usfm": "LUK.1.76"
+    },
+    {
+     "text": "Lk 7,27",
+     "usfm": "LUK.7.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Mal 3,1",
+     "usfm": "MAL.3.1"
+    }
+   ]
+  },
+  {
+   "id": "A-105",
+   "gruppe": "Johannes der Täufer",
+   "titel": "Wie Elija",
+   "art": "Anspielung",
+   "erklaerung": "Der Engel sagt, Johannes komme in Geist und Kraft des Elija, wie Maleachi es erwartet.",
+   "nt": [
+    {
+     "text": "Mt 11,7–14",
+     "usfm": "MAT.11.7-MAT.11.14"
+    },
+    {
+     "text": "Mt 17,11–13",
+     "usfm": "MAT.17.11-MAT.17.13"
+    },
+    {
+     "text": "Lk 1,16–17",
+     "usfm": "LUK.1.16-LUK.1.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Mal 3,23–24",
+     "usfm": "MAL.4.5-MAL.4.6"
+    }
+   ]
+  },
+  {
+   "id": "A-106",
+   "gruppe": "Johannes der Täufer",
+   "titel": "Fell und Ledergürtel",
+   "art": "Anspielung",
+   "erklaerung": "Johannes ist gekleidet wie Elija.",
+   "nt": [
+    {
+     "text": "Mt 3,4",
+     "usfm": "MAT.3.4"
+    },
+    {
+     "text": "Mk 1,6",
+     "usfm": "MRK.1.6"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Kön 1,8",
+     "usfm": "2KI.1.8"
+    }
+   ]
+  },
+  {
+   "id": "A-107",
+   "gruppe": "Johannes der Täufer",
+   "titel": "Die Abteilung Abija",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Der Vater des Täufers gehört zu dieser Gruppe von Priestern. David hatte die Priester in 24 Gruppen eingeteilt.",
+   "nt": [
+    {
+     "text": "Lk 1,5",
+     "usfm": "LUK.1.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Chr 24,10",
+     "usfm": "1CH.24.10"
+    },
+    {
+     "text": "Neh 12,17",
+     "usfm": "NEH.12.17"
+    }
+   ]
+  },
+  {
+   "id": "A-108",
+   "gruppe": "Geburt Jesu",
+   "titel": "Ein Kind ist geboren",
+   "art": "Anspielung",
+   "erklaerung": "Gabriel spricht von Davids Thron und einem Reich ohne Ende. So klingt auch Jesajas Lied über das Kind.",
+   "nt": [
+    {
+     "text": "Lk 1,31–33",
+     "usfm": "LUK.1.31-LUK.1.33"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 9,5–6",
+     "usfm": "ISA.9.6-ISA.9.7"
+    }
+   ]
+  },
+  {
+   "id": "A-109",
+   "gruppe": "Geburt Jesu",
+   "titel": "Was ist der Mensch?",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert Psalm 8 und deutet ihn auf Jesus, der Mensch wird.",
+   "nt": [
+    {
+     "text": "Hebr 2,6–18",
+     "usfm": "HEB.2.6-HEB.2.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 8,5–7",
+     "usfm": "PSA.8.4-PSA.8.6"
+    }
+   ]
+  },
+  {
+   "id": "A-110",
+   "gruppe": "Geburt Jesu",
+   "titel": "Aus Ägypten gerufen",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Hosea, als er von der Flucht nach Ägypten erzählt.",
+   "nt": [
+    {
+     "text": "Mt 2,13–15",
+     "usfm": "MAT.2.13-MAT.2.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hos 11,1",
+     "usfm": "HOS.11.1"
+    }
+   ],
+   "hinweis": "Bei Hosea ist der «Sohn» das Volk Israel, das aus Ägypten kommt."
+  },
+  {
+   "id": "A-111",
+   "gruppe": "Geburt Jesu",
+   "titel": "Rahel weint",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Jeremia, als in Betlehem Kinder getötet werden.",
+   "nt": [
+    {
+     "text": "Mt 2,16–18",
+     "usfm": "MAT.2.16-MAT.2.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 35,19–20",
+     "usfm": "GEN.35.19-GEN.35.20"
+    },
+    {
+     "text": "Jer 31,15",
+     "usfm": "JER.31.15"
+    }
+   ],
+   "hinweis": "Bei Jeremia weint Rahel um die Verschleppten, und Gott tröstet sie (31,16–17)."
+  },
+  {
+   "id": "A-112",
+   "gruppe": "Versuchung",
+   "titel": "Nicht vom Brot allein",
+   "art": "Zitat",
+   "erklaerung": "Jesus antwortet dem Versucher mit einem Satz aus 5. Mose.",
+   "nt": [
+    {
+     "text": "Mt 4,2–4",
+     "usfm": "MAT.4.2-MAT.4.4"
+    },
+    {
+     "text": "Lk 4,3–4",
+     "usfm": "LUK.4.3-LUK.4.4"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 8,3",
+     "usfm": "DEU.8.3"
+    }
+   ]
+  },
+  {
+   "id": "A-113",
+   "gruppe": "Versuchung",
+   "titel": "Gott nicht auf die Probe stellen",
+   "art": "Zitat",
+   "erklaerung": "Jesus antwortet mit 5. Mose, das an Massa erinnert.",
+   "nt": [
+    {
+     "text": "Mt 4,5–7",
+     "usfm": "MAT.4.5-MAT.4.7"
+    },
+    {
+     "text": "Lk 4,9–12",
+     "usfm": "LUK.4.9-LUK.4.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 6,16",
+     "usfm": "DEU.6.16"
+    }
+   ]
+  },
+  {
+   "id": "A-114",
+   "gruppe": "Versuchung",
+   "titel": "Engel beschützen dich",
+   "art": "Zitat",
+   "erklaerung": "In der Versuchung zitiert der Teufel Psalm 91.",
+   "nt": [
+    {
+     "text": "Mt 4,6",
+     "usfm": "MAT.4.6"
+    },
+    {
+     "text": "Lk 4,10–11",
+     "usfm": "LUK.4.10-LUK.4.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 91,11–12",
+     "usfm": "PSA.91.11-PSA.91.12"
+    }
+   ]
+  },
+  {
+   "id": "A-115",
+   "gruppe": "Versuchung",
+   "titel": "Gott allein dienen",
+   "art": "Zitat",
+   "erklaerung": "Jesus weist Macht über alle Reiche ab, mit einem Satz aus 5. Mose.",
+   "nt": [
+    {
+     "text": "Mt 4,8–10",
+     "usfm": "MAT.4.8-MAT.4.10"
+    },
+    {
+     "text": "Lk 4,5–8",
+     "usfm": "LUK.4.5-LUK.4.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 6,13",
+     "usfm": "DEU.6.13"
+    }
+   ]
+  },
+  {
+   "id": "A-116",
+   "gruppe": "Wirken Jesu",
+   "titel": "Der Geist ist auf mir",
+   "art": "Zitat",
+   "erklaerung": "Jesus liest in Nazaret aus Jesaja 61 und sagt: Heute ist das erfüllt.",
+   "nt": [
+    {
+     "text": "Lk 4,16–21",
+     "usfm": "LUK.4.16-LUK.4.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 61,1–2",
+     "usfm": "ISA.61.1-ISA.61.2"
+    },
+    {
+     "text": "Jes 58,6",
+     "usfm": "ISA.58.6"
+    }
+   ]
+  },
+  {
+   "id": "A-117",
+   "gruppe": "Wirken Jesu",
+   "titel": "Schafe ohne Hirten",
+   "art": "Anspielung",
+   "erklaerung": "Jesus sieht die Menschen so, wie der Prophet Micha ben Jimla Israel unter Ahab sah.",
+   "nt": [
+    {
+     "text": "Mt 9,35–36",
+     "usfm": "MAT.9.35-MAT.9.36"
+    },
+    {
+     "text": "Mk 6,34",
+     "usfm": "MRK.6.34"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 22,17",
+     "usfm": "1KI.22.17"
+    }
+   ]
+  },
+  {
+   "id": "A-119",
+   "gruppe": "Wirken Jesu",
+   "titel": "Deinen Willen tun",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief legt Jesus Psalm 40 in den Mund.",
+   "nt": [
+    {
+     "text": "Hebr 10,5–10",
+     "usfm": "HEB.10.5-HEB.10.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 40,7–9",
+     "usfm": "PSA.40.6-PSA.40.8"
+    }
+   ],
+   "hinweis": "Der Hebräerbrief folgt der griechischen Fassung: «einen Leib hast du mir bereitet». Im Hebräischen steht: «Ohren hast du mir gegraben»."
+  },
+  {
+   "id": "A-121",
+   "gruppe": "Wirken Jesu",
+   "titel": "Ohne Grund gehasst",
+   "art": "Zitat",
+   "erklaerung": "Jesus deutet die Ablehnung mit einem Psalmwort.",
+   "nt": [
+    {
+     "text": "Joh 15,22–25",
+     "usfm": "JHN.15.22-JHN.15.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 35,19",
+     "usfm": "PSA.35.19"
+    },
+    {
+     "text": "Ps 69,5",
+     "usfm": "PSA.69.4"
+    }
+   ]
+  },
+  {
+   "id": "A-122",
+   "gruppe": "Wirken Jesu",
+   "titel": "Er trug unsere Krankheiten",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Jesaja 53, als Jesus Kranke heilt.",
+   "nt": [
+    {
+     "text": "Mt 8,16–17",
+     "usfm": "MAT.8.16-MAT.8.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 53,4",
+     "usfm": "ISA.53.4"
+    }
+   ]
+  },
+  {
+   "id": "A-123",
+   "gruppe": "Wirken Jesu",
+   "titel": "Licht für Galiläa",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Jesaja, als Jesus in Galiläa beginnt.",
+   "nt": [
+    {
+     "text": "Mt 4,12–17",
+     "usfm": "MAT.4.12-MAT.4.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 8,23–9,1",
+     "usfm": "ISA.9.1-ISA.9.2"
+    }
+   ]
+  },
+  {
+   "id": "A-125",
+   "gruppe": "Wirken Jesu",
+   "titel": "Lob aus dem Mund der Kinder",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Psalm 8, als Kinder ihm im Tempel zurufen.",
+   "nt": [
+    {
+     "text": "Mt 21,15–16",
+     "usfm": "MAT.21.15-MAT.21.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 8,3",
+     "usfm": "PSA.8.2"
+    }
+   ]
+  },
+  {
+   "id": "A-127",
+   "gruppe": "Wirken Jesu",
+   "titel": "Witwe und Naaman",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus erinnert in Nazaret daran, dass Elija und Elischa Fremden halfen.",
+   "nt": [
+    {
+     "text": "Lk 4,22–27",
+     "usfm": "LUK.4.22-LUK.4.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 17,9–16",
+     "usfm": "1KI.17.9-1KI.17.16"
+    },
+    {
+     "text": "2Kön 5,1–19",
+     "usfm": "2KI.5.1-2KI.5.19"
+    }
+   ]
+  },
+  {
+   "id": "A-128",
+   "gruppe": "Wirken Jesu",
+   "titel": "Ninive kehrt um",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus stellt die Leute von Ninive als Vorbild hin.",
+   "nt": [
+    {
+     "text": "Mt 12,41",
+     "usfm": "MAT.12.41"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jona 3,5–9",
+     "usfm": "JON.3.5-JON.3.9"
+    }
+   ]
+  },
+  {
+   "id": "A-129",
+   "gruppe": "Wirken Jesu",
+   "titel": "Reden in Gleichnissen",
+   "art": "Zitat",
+   "erklaerung": "Matthäus zitiert Psalm 78.",
+   "nt": [
+    {
+     "text": "Mt 13,34–35",
+     "usfm": "MAT.13.34-MAT.13.35"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 78,2",
+     "usfm": "PSA.78.2"
+    }
+   ]
+  },
+  {
+   "id": "A-130",
+   "gruppe": "Wirken Jesu",
+   "titel": "Hören und nicht verstehen",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Jesajas Berufung, als er über Gleichnisse spricht.",
+   "nt": [
+    {
+     "text": "Mt 13,10–15",
+     "usfm": "MAT.13.10-MAT.13.15"
+    },
+    {
+     "text": "Mk 4,10–12",
+     "usfm": "MRK.4.10-MRK.4.12"
+    },
+    {
+     "text": "Lk 8,10",
+     "usfm": "LUK.8.10"
+    },
+    {
+     "text": "Joh 12,37–41",
+     "usfm": "JHN.12.37-JHN.12.41"
+    },
+    {
+     "text": "Apg 28,27",
+     "usfm": "ACT.28.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 6,9–10",
+     "usfm": "ISA.6.9-ISA.6.10"
+    }
+   ]
+  },
+  {
+   "id": "A-131",
+   "gruppe": "Verrat und Verhaftung",
+   "titel": "Verraten von einem Freund",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Psalm 41 über den, der sein Brot isst.",
+   "nt": [
+    {
+     "text": "Lk 22,21",
+     "usfm": "LUK.22.21"
+    },
+    {
+     "text": "Joh 13,18",
+     "usfm": "JHN.13.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 41,10",
+     "usfm": "PSA.41.9"
+    }
+   ]
+  },
+  {
+   "id": "A-132",
+   "gruppe": "Verrat und Verhaftung",
+   "titel": "Dreissig Silberstücke",
+   "art": "Zitat",
+   "erklaerung": "Matthäus verbindet den Lohn des Judas mit dem Lohn des Hirten bei Sacharja.",
+   "nt": [
+    {
+     "text": "Mt 26,14–17",
+     "usfm": "MAT.26.14-MAT.26.17"
+    },
+    {
+     "text": "Mt 27,3–10",
+     "usfm": "MAT.27.3-MAT.27.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 11,12–13",
+     "usfm": "ZEC.11.12-ZEC.11.13"
+    },
+    {
+     "text": "Jer 19,1–13",
+     "usfm": "JER.19.1-JER.19.13"
+    }
+   ],
+   "hinweis": "Matthäus nennt Jeremia; der Wortlaut steht vor allem bei Sacharja."
+  },
+  {
+   "id": "A-133",
+   "gruppe": "Verrat und Verhaftung",
+   "titel": "Der Hirte wird geschlagen",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Sacharja und sagt voraus, dass die Jünger fliehen.",
+   "nt": [
+    {
+     "text": "Mt 26,31",
+     "usfm": "MAT.26.31"
+    },
+    {
+     "text": "Mt 26,55–56",
+     "usfm": "MAT.26.55-MAT.26.56"
+    },
+    {
+     "text": "Mk 14,27",
+     "usfm": "MRK.14.27"
+    },
+    {
+     "text": "Mk 14,49–50",
+     "usfm": "MRK.14.49-MRK.14.50"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 13,7",
+     "usfm": "ZEC.13.7"
+    }
+   ]
+  },
+  {
+   "id": "A-135",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Die erhöhte Schlange",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus vergleicht seine Kreuzigung mit der Schlange, die Mose aufrichtet.",
+   "nt": [
+    {
+     "text": "Joh 3,14–15",
+     "usfm": "JHN.3.14-JHN.3.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 21,7–9",
+     "usfm": "NUM.21.7-NUM.21.9"
+    }
+   ]
+  },
+  {
+   "id": "A-136",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Er trug unsere Schuld",
+   "art": "Anspielung",
+   "erklaerung": "Der erste Petrusbrief beschreibt Jesu Tod mit Worten aus Jesaja 53.",
+   "nt": [
+    {
+     "text": "Röm 4,25",
+     "usfm": "ROM.4.25"
+    },
+    {
+     "text": "1Petr 2,24–25",
+     "usfm": "1PE.2.24-1PE.2.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 53,4–12",
+     "usfm": "ISA.53.4-ISA.53.12"
+    }
+   ]
+  },
+  {
+   "id": "A-137",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Das Zeichen des Jona",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus vergleicht seine Zeit im Grab mit Jonas drei Tagen im Fisch.",
+   "nt": [
+    {
+     "text": "Mt 12,39–40",
+     "usfm": "MAT.12.39-MAT.12.40"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jona 2,1",
+     "usfm": "JON.1.17"
+    }
+   ]
+  },
+  {
+   "id": "A-138",
+   "gruppe": "Kreuz und Tod",
+   "titel": "In deine Hände",
+   "art": "Zitat",
+   "erklaerung": "Jesus stirbt mit einem Vers aus Psalm 31, einem Gebet voller Vertrauen.",
+   "nt": [
+    {
+     "text": "Lk 23,46",
+     "usfm": "LUK.23.46"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 31,6",
+     "usfm": "PSA.31.5"
+    }
+   ]
+  },
+  {
+   "id": "A-140",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Warum hast du mich verlassen?",
+   "art": "Zitat",
+   "erklaerung": "Jesus betet am Kreuz den Anfang von Psalm 22.",
+   "nt": [
+    {
+     "text": "Mt 27,45–46",
+     "usfm": "MAT.27.45-MAT.27.46"
+    },
+    {
+     "text": "Mk 15,34",
+     "usfm": "MRK.15.34"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 22,2",
+     "usfm": "PSA.22.1"
+    }
+   ]
+  },
+  {
+   "id": "A-141",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Essig zu trinken",
+   "art": "Anspielung",
+   "erklaerung": "Alle vier Evangelien erzählen davon. Dahinter steht Psalm 69.",
+   "nt": [
+    {
+     "text": "Mt 27,34",
+     "usfm": "MAT.27.34"
+    },
+    {
+     "text": "Mt 27,48",
+     "usfm": "MAT.27.48"
+    },
+    {
+     "text": "Mk 15,36",
+     "usfm": "MRK.15.36"
+    },
+    {
+     "text": "Lk 23,36",
+     "usfm": "LUK.23.36"
+    },
+    {
+     "text": "Joh 19,28–30",
+     "usfm": "JHN.19.28-JHN.19.30"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 69,22",
+     "usfm": "PSA.69.21"
+    }
+   ]
+  },
+  {
+   "id": "A-143",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Der Fluch",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 5. Mose: Jesus nimmt den Fluch auf sich.",
+   "nt": [
+    {
+     "text": "Gal 3,13",
+     "usfm": "GAL.3.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 21,23",
+     "usfm": "DEU.21.23"
+    }
+   ]
+  },
+  {
+   "id": "A-144",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Verspottet",
+   "art": "Anspielung",
+   "erklaerung": "Die Leute schütteln den Kopf und spotten wie in Psalm 22.",
+   "nt": [
+    {
+     "text": "Mt 27,39–44",
+     "usfm": "MAT.27.39-MAT.27.44"
+    },
+    {
+     "text": "Mk 15,29",
+     "usfm": "MRK.15.29"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 22,8–9",
+     "usfm": "PSA.22.7-PSA.22.8"
+    }
+   ]
+  },
+  {
+   "id": "A-145",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Der Spott trifft mich",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Psalm 69 als Beispiel dafür, nicht für sich selbst zu leben.",
+   "nt": [
+    {
+     "text": "Röm 15,3",
+     "usfm": "ROM.15.3"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 69,10",
+     "usfm": "PSA.69.9"
+    }
+   ]
+  },
+  {
+   "id": "A-146",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Los um die Kleider",
+   "art": "Zitat",
+   "erklaerung": "Johannes zitiert Psalm 22, als die Soldaten um das Gewand losen.",
+   "nt": [
+    {
+     "text": "Mt 27,35",
+     "usfm": "MAT.27.35"
+    },
+    {
+     "text": "Mk 15,24",
+     "usfm": "MRK.15.24"
+    },
+    {
+     "text": "Lk 23,34",
+     "usfm": "LUK.23.34"
+    },
+    {
+     "text": "Joh 19,23–24",
+     "usfm": "JHN.19.23-JHN.19.24"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 22,19",
+     "usfm": "PSA.22.18"
+    }
+   ]
+  },
+  {
+   "id": "A-147",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Zu den Verbrechern gezählt",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Jesaja 53 vor seiner Verhaftung.",
+   "nt": [
+    {
+     "text": "Mk 15,27–28",
+     "usfm": "MRK.15.27-MRK.15.28"
+    },
+    {
+     "text": "Lk 22,37",
+     "usfm": "LUK.22.37"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 53,12",
+     "usfm": "ISA.53.12"
+    }
+   ],
+   "hinweis": "Mk 15,28 fehlt in den ältesten Handschriften."
+  },
+  {
+   "id": "A-148",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Den sie durchbohrt haben",
+   "art": "Zitat",
+   "erklaerung": "Johannes zitiert Sacharja, als ein Soldat Jesus in die Seite sticht.",
+   "nt": [
+    {
+     "text": "Joh 19,34",
+     "usfm": "JHN.19.34"
+    },
+    {
+     "text": "Joh 19,36–37",
+     "usfm": "JHN.19.36-JHN.19.37"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 12,10",
+     "usfm": "ZEC.12.10"
+    }
+   ]
+  },
+  {
+   "id": "A-153",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Er schwieg",
+   "art": "Zitat",
+   "erklaerung": "Jesus schweigt vor Pilatus. In der Apostelgeschichte liest ein Mann aus Äthiopien Jesajas Lied vom stummen Schaf, und Philippus erzählt ihm von Jesus.",
+   "nt": [
+    {
+     "text": "Mt 27,12–14",
+     "usfm": "MAT.27.12-MAT.27.14"
+    },
+    {
+     "text": "Apg 8,32–33",
+     "usfm": "ACT.8.32-ACT.8.33"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 53,7",
+     "usfm": "ISA.53.7"
+    }
+   ]
+  },
+  {
+   "id": "A-154",
+   "gruppe": "Kreuz und Tod",
+   "titel": "Geschlagen und angespuckt",
+   "art": "Anspielung",
+   "erklaerung": "Jesus wird geschlagen und angespuckt. So erzählt es Jesaja vom Knecht.",
+   "nt": [
+    {
+     "text": "Mt 26,67",
+     "usfm": "MAT.26.67"
+    },
+    {
+     "text": "Mt 27,30",
+     "usfm": "MAT.27.30"
+    },
+    {
+     "text": "Mk 15,19",
+     "usfm": "MRK.15.19"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 50,6",
+     "usfm": "ISA.50.6"
+    }
+   ]
+  },
+  {
+   "id": "A-155",
+   "gruppe": "Opfer und Bund",
+   "titel": "Asche und Wasser",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Der Hebräerbrief vergleicht das Reinigungsritual mit der roten Kuh und das Blut Christi.",
+   "nt": [
+    {
+     "text": "Hebr 9,13–14",
+     "usfm": "HEB.9.13-HEB.9.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 19,2–4",
+     "usfm": "NUM.19.2-NUM.19.4"
+    },
+    {
+     "text": "4Mo 19,9",
+     "usfm": "NUM.19.9"
+    }
+   ]
+  },
+  {
+   "id": "A-156",
+   "gruppe": "Opfer und Bund",
+   "titel": "Leben im Blut",
+   "art": "Anspielung",
+   "erklaerung": "Nach 3. Mose schafft Blut Sühne. Der Hebräerbrief sagt: Jesus hat das ein für alle Mal getan.",
+   "nt": [
+    {
+     "text": "Hebr 9,22–26",
+     "usfm": "HEB.9.22-HEB.9.26"
+    }
+   ],
+   "at": [
+    {
+     "text": "3Mo 17,11",
+     "usfm": "LEV.17.11"
+    }
+   ]
+  },
+  {
+   "id": "A-157",
+   "gruppe": "Opfer und Bund",
+   "titel": "Der neue Bund",
+   "art": "Zitat",
+   "erklaerung": "Beim letzten Mahl spricht Jesus vom Bund. Der Hebräerbrief zitiert dazu Jeremia 31 ganz.",
+   "nt": [
+    {
+     "text": "Mt 26,28",
+     "usfm": "MAT.26.28"
+    },
+    {
+     "text": "Lk 22,20",
+     "usfm": "LUK.22.20"
+    },
+    {
+     "text": "1Kor 11,25",
+     "usfm": "1CO.11.25"
+    },
+    {
+     "text": "Hebr 8,8–13",
+     "usfm": "HEB.8.8-HEB.8.13"
+    },
+    {
+     "text": "Hebr 9,14–15",
+     "usfm": "HEB.9.14-HEB.9.15"
+    },
+    {
+     "text": "Hebr 10,15–20",
+     "usfm": "HEB.10.15-HEB.10.20"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 31,31–34",
+     "usfm": "JER.31.31-JER.31.34"
+    }
+   ],
+   "hinweis": "Bei Jeremia gilt der neue Bund dem Haus Israel und dem Haus Juda."
+  },
+  {
+   "id": "A-159",
+   "gruppe": "Opfer und Bund",
+   "titel": "Ohne Fehler",
+   "art": "Anspielung",
+   "erklaerung": "Opfertiere mussten gesund sein. Der erste Petrusbrief nennt Jesus ein Lamm ohne Fehler.",
+   "nt": [
+    {
+     "text": "1Petr 1,18–19",
+     "usfm": "1PE.1.18-1PE.1.19"
+    }
+   ],
+   "at": [
+    {
+     "text": "3Mo 22,18–20",
+     "usfm": "LEV.22.18-LEV.22.20"
+    }
+   ]
+  },
+  {
+   "id": "A-161",
+   "gruppe": "Auferstehung",
+   "titel": "Erhöht",
+   "art": "Anspielung",
+   "erklaerung": "Der Philipperbrief sagt, Gott habe Jesus erhöht. Jesaja sagt es vom Knecht.",
+   "nt": [
+    {
+     "text": "Phil 2,9–11",
+     "usfm": "PHP.2.9-PHP.2.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 52,13",
+     "usfm": "ISA.52.13"
+    }
+   ]
+  },
+  {
+   "id": "A-162",
+   "gruppe": "Auferstehung",
+   "titel": "Aufgestiegen und Gaben gebracht",
+   "art": "Zitat",
+   "erklaerung": "Der Epheserbrief zitiert Psalm 68.",
+   "nt": [
+    {
+     "text": "Eph 4,7–13",
+     "usfm": "EPH.4.7-EPH.4.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 68,19",
+     "usfm": "PSA.68.18"
+    }
+   ],
+   "hinweis": "Im Psalm empfängt Gott Gaben, im Epheserbrief gibt Christus sie."
+  },
+  {
+   "id": "A-163",
+   "gruppe": "Wiederkunft",
+   "titel": "Wie in den Tagen Noahs",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus vergleicht sein Kommen mit der Flut: Niemand rechnete damit.",
+   "nt": [
+    {
+     "text": "Mt 24,37–41",
+     "usfm": "MAT.24.37-MAT.24.41"
+    },
+    {
+     "text": "Lk 17,26–27",
+     "usfm": "LUK.17.26-LUK.17.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 6,5",
+     "usfm": "GEN.6.5"
+    },
+    {
+     "text": "1Mo 7,6–23",
+     "usfm": "GEN.7.6-GEN.7.23"
+    }
+   ]
+  },
+  {
+   "id": "A-164",
+   "gruppe": "Wiederkunft",
+   "titel": "Mit seinen Heiligen",
+   "art": "Anspielung",
+   "erklaerung": "Paulus erwartet, dass Jesus mit seinen Heiligen kommt. Sacharja sagt es von Gott.",
+   "nt": [
+    {
+     "text": "1Thess 3,13",
+     "usfm": "1TH.3.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 14,5",
+     "usfm": "ZEC.14.5"
+    }
+   ]
+  },
+  {
+   "id": "A-165",
+   "gruppe": "Wiederkunft",
+   "titel": "Jedes Knie",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 45. Im Philipperbrief gilt der Satz Jesus.",
+   "nt": [
+    {
+     "text": "Röm 14,9–11",
+     "usfm": "ROM.14.9-ROM.14.11"
+    },
+    {
+     "text": "Phil 2,9–11",
+     "usfm": "PHP.2.9-PHP.2.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 45,23",
+     "usfm": "ISA.45.23"
+    }
+   ]
+  },
+  {
+   "id": "A-166",
+   "gruppe": "Reich ohne Ende",
+   "titel": "Ein Haus für David",
+   "art": "Anspielung",
+   "erklaerung": "Gott verspricht David ein Königshaus für immer. Gabriel nimmt das auf.",
+   "nt": [
+    {
+     "text": "Lk 1,31–33",
+     "usfm": "LUK.1.31-LUK.1.33"
+    },
+    {
+     "text": "Apg 2,30–36",
+     "usfm": "ACT.2.30-ACT.2.36"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Sam 7,11–16",
+     "usfm": "2SA.7.11-2SA.7.16"
+    },
+    {
+     "text": "1Chr 17,11–14",
+     "usfm": "1CH.17.11-1CH.17.14"
+    }
+   ]
+  },
+  {
+   "id": "A-167",
+   "gruppe": "Reich ohne Ende",
+   "titel": "Dein Thron bleibt",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert ein Hochzeitslied für den König und deutet es auf Jesus.",
+   "nt": [
+    {
+     "text": "Hebr 1,8–9",
+     "usfm": "HEB.1.8-HEB.1.9"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 45,7–8",
+     "usfm": "PSA.45.6-PSA.45.7"
+    }
+   ]
+  },
+  {
+   "id": "A-170",
+   "gruppe": "Reich ohne Ende",
+   "titel": "Davids verfallene Hütte",
+   "art": "Zitat",
+   "erklaerung": "Jakobus zitiert Amos, um die Aufnahme der Nichtjuden zu begründen.",
+   "nt": [
+    {
+     "text": "Apg 15,14–18",
+     "usfm": "ACT.15.14-ACT.15.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "Am 9,11–12",
+     "usfm": "AMO.9.11-AMO.9.12"
+    }
+   ],
+   "hinweis": "Jakobus folgt der griechischen Fassung: «die übrigen Menschen». Im Hebräischen steht: «der Rest Edoms»."
+  },
+  {
+   "id": "A-171",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Ruhe im Land",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Josua führt das Volk zur Ruhe. Der Hebräerbrief spricht von einer Ruhe, die noch kommt.",
+   "nt": [
+    {
+     "text": "Hebr 4,1–13",
+     "usfm": "HEB.4.1-HEB.4.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jos 1,6",
+     "usfm": "JOS.1.6"
+    },
+    {
+     "text": "Jos 21,43–44",
+     "usfm": "JOS.21.43-JOS.21.44"
+    }
+   ]
+  },
+  {
+   "id": "A-172",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Josua und Jesus",
+   "art": "Anspielung",
+   "erklaerung": "Beide tragen denselben Namen. Er bedeutet: Der HERR ist Rettung.",
+   "nt": [
+    {
+     "text": "Mt 1,21",
+     "usfm": "MAT.1.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 13,16",
+     "usfm": "NUM.13.16"
+    }
+   ]
+  },
+  {
+   "id": "A-175",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Glücklich, wem vergeben ist",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Psalm 32: Glücklich, wem Gott die Schuld nicht anrechnet.",
+   "nt": [
+    {
+     "text": "Röm 4,6–8",
+     "usfm": "ROM.4.6-ROM.4.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 32,1–2",
+     "usfm": "PSA.32.1-PSA.32.2"
+    }
+   ]
+  },
+  {
+   "id": "A-177",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Die Kinderlose jubelt",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 54, wenn er von Sara und Hagar spricht.",
+   "nt": [
+    {
+     "text": "Gal 4,21–31",
+     "usfm": "GAL.4.21-GAL.4.31"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 54,1",
+     "usfm": "ISA.54.1"
+    }
+   ]
+  },
+  {
+   "id": "A-180",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Tod, wo ist dein Sieg?",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja und Hosea.",
+   "nt": [
+    {
+     "text": "1Kor 15,54–57",
+     "usfm": "1CO.15.54-1CO.15.57"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 25,8",
+     "usfm": "ISA.25.8"
+    },
+    {
+     "text": "Hos 13,14",
+     "usfm": "HOS.13.14"
+    }
+   ]
+  },
+  {
+   "id": "A-182",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Wer den Namen anruft",
+   "art": "Zitat",
+   "erklaerung": "Petrus und Paulus zitieren Joel.",
+   "nt": [
+    {
+     "text": "Apg 2,21",
+     "usfm": "ACT.2.21"
+    },
+    {
+     "text": "Röm 10,9–13",
+     "usfm": "ROM.10.9-ROM.10.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Joel 3,5",
+     "usfm": "JOL.2.32"
+    }
+   ]
+  },
+  {
+   "id": "A-183",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Jetzt ist die Zeit",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 49 und sagt: Jetzt.",
+   "nt": [
+    {
+     "text": "2Kor 6,1–2",
+     "usfm": "2CO.6.1-2CO.6.2"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 49,8",
+     "usfm": "ISA.49.8"
+    }
+   ]
+  },
+  {
+   "id": "A-184",
+   "gruppe": "Was Jesus bringt",
+   "titel": "Wasser aus den Quellen",
+   "art": "Anspielung",
+   "erklaerung": "Jesaja spricht vom Wasser aus den Quellen der Rettung. Jesus verspricht Wasser, das nie versiegt.",
+   "nt": [
+    {
+     "text": "Joh 4,10",
+     "usfm": "JHN.4.10"
+    },
+    {
+     "text": "Joh 4,14",
+     "usfm": "JHN.4.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 12,3",
+     "usfm": "ISA.12.3"
+    },
+    {
+     "text": "Jer 2,13",
+     "usfm": "JER.2.13"
+    }
+   ]
+  },
+  {
+   "id": "A-188",
+   "gruppe": "Heiliger Geist",
+   "titel": "Geist für alle",
+   "art": "Zitat",
+   "erklaerung": "Petrus zitiert an Pfingsten Joel.",
+   "nt": [
+    {
+     "text": "Apg 2,16–18",
+     "usfm": "ACT.2.16-ACT.2.18"
+    },
+    {
+     "text": "Apg 2,33",
+     "usfm": "ACT.2.33"
+    }
+   ],
+   "at": [
+    {
+     "text": "Joel 3,1–2",
+     "usfm": "JOL.2.28-JOL.2.29"
+    }
+   ]
+  },
+  {
+   "id": "A-189",
+   "gruppe": "Heiliger Geist",
+   "titel": "Was kein Auge gesehen hat",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert frei nach Jesaja 64.",
+   "nt": [
+    {
+     "text": "1Kor 2,6–10",
+     "usfm": "1CO.2.6-1CO.2.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 64,3",
+     "usfm": "ISA.64.4"
+    }
+   ]
+  },
+  {
+   "id": "A-190",
+   "gruppe": "Gottes Wort",
+   "titel": "Gottes Wort bleibt",
+   "art": "Zitat",
+   "erklaerung": "Der erste Petrusbrief zitiert Jesaja 40: Gras verdorrt, Gottes Wort bleibt.",
+   "nt": [
+    {
+     "text": "1Petr 1,23–25",
+     "usfm": "1PE.1.23-1PE.1.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 40,6–8",
+     "usfm": "ISA.40.6-ISA.40.8"
+    }
+   ]
+  },
+  {
+   "id": "A-195",
+   "gruppe": "Gottes Wort",
+   "titel": "Heute auf ihn hören",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief legt Psalm 95 aus.",
+   "nt": [
+    {
+     "text": "Hebr 3,7–19",
+     "usfm": "HEB.3.7-HEB.3.19"
+    },
+    {
+     "text": "Hebr 4,1–11",
+     "usfm": "HEB.4.1-HEB.4.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 95,7–11",
+     "usfm": "PSA.95.7-PSA.95.11"
+    }
+   ]
+  },
+  {
+   "id": "A-196",
+   "gruppe": "Gottes Wort",
+   "titel": "Nichts dazutun",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung schliesst mit derselben Warnung wie 5. Mose.",
+   "nt": [
+    {
+     "text": "Offb 22,18–19",
+     "usfm": "REV.22.18-REV.22.19"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 4,2",
+     "usfm": "DEU.4.2"
+    },
+    {
+     "text": "Spr 30,5–6",
+     "usfm": "PRO.30.5-PRO.30.6"
+    }
+   ]
+  },
+  {
+   "id": "A-197",
+   "gruppe": "Gottes Wort",
+   "titel": "Ihr seid Götter",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Psalm 82, als man ihm Gotteslästerung vorwirft.",
+   "nt": [
+    {
+     "text": "Joh 10,33–36",
+     "usfm": "JHN.10.33-JHN.10.36"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 82,6",
+     "usfm": "PSA.82.6"
+    }
+   ]
+  },
+  {
+   "id": "A-200",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Er gibt den Armen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Psalm 112, als er für Jerusalem sammelt.",
+   "nt": [
+    {
+     "text": "2Kor 9,8–11",
+     "usfm": "2CO.9.8-2CO.9.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 112,9",
+     "usfm": "PSA.112.9"
+    }
+   ]
+  },
+  {
+   "id": "A-201",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Alle Völker loben Gott",
+   "art": "Zitat",
+   "erklaerung": "Paulus reiht vier Zitate aneinander: Juden und Nichtjuden loben Gott gemeinsam.",
+   "nt": [
+    {
+     "text": "Röm 15,7–12",
+     "usfm": "ROM.15.7-ROM.15.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Sam 22,50",
+     "usfm": "2SA.22.50"
+    },
+    {
+     "text": "Ps 18,50",
+     "usfm": "PSA.18.49"
+    },
+    {
+     "text": "5Mo 32,43",
+     "usfm": "DEU.32.43"
+    },
+    {
+     "text": "Ps 117,1",
+     "usfm": "PSA.117.1"
+    },
+    {
+     "text": "Jes 11,10",
+     "usfm": "ISA.11.10"
+    }
+   ]
+  },
+  {
+   "id": "A-202",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Zornig, ohne zu sündigen",
+   "art": "Zitat",
+   "erklaerung": "Der Epheserbrief zitiert Psalm 4.",
+   "nt": [
+    {
+     "text": "Eph 4,26–27",
+     "usfm": "EPH.4.26-EPH.4.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 4,5",
+     "usfm": "PSA.4.4"
+    }
+   ],
+   "hinweis": "Der Epheserbrief folgt der griechischen Fassung. Im Hebräischen steht: «Bebt und sündigt nicht»."
+  },
+  {
+   "id": "A-203",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Worauf man stolz sein darf",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jeremia: Wer sich rühmt, rühme sich des Herrn.",
+   "nt": [
+    {
+     "text": "1Kor 1,26–30",
+     "usfm": "1CO.1.26-1CO.1.30"
+    },
+    {
+     "text": "1Kor 1,31",
+     "usfm": "1CO.1.31"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 9,22–23",
+     "usfm": "JER.9.23-JER.9.24"
+    }
+   ]
+  },
+  {
+   "id": "A-204",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Mut trotz Drohung",
+   "art": "Zitat",
+   "erklaerung": "Die Gemeinde betet mit Psalm 2 um Mut.",
+   "nt": [
+    {
+     "text": "Apg 4,23–30",
+     "usfm": "ACT.4.23-ACT.4.30"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 2,1–2",
+     "usfm": "PSA.2.1-PSA.2.2"
+    }
+   ]
+  },
+  {
+   "id": "A-206",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Ich lasse dich nicht im Stich",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert die Zusage an Israel und Josua.",
+   "nt": [
+    {
+     "text": "Hebr 13,5–6",
+     "usfm": "HEB.13.5-HEB.13.6"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 31,6",
+     "usfm": "DEU.31.6"
+    },
+    {
+     "text": "5Mo 31,8",
+     "usfm": "DEU.31.8"
+    },
+    {
+     "text": "Jos 1,5",
+     "usfm": "JOS.1.5"
+    },
+    {
+     "text": "Ps 118,6",
+     "usfm": "PSA.118.6"
+    }
+   ]
+  },
+  {
+   "id": "A-208",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Demut",
+   "art": "Zitat",
+   "erklaerung": "Jesus sagt, wer sich selbst klein macht, werde gross. Jakobus und Petrus zitieren dazu die Sprüche.",
+   "nt": [
+    {
+     "text": "Lk 14,11",
+     "usfm": "LUK.14.11"
+    },
+    {
+     "text": "Lk 18,14",
+     "usfm": "LUK.18.14"
+    },
+    {
+     "text": "Jak 4,6",
+     "usfm": "JAS.4.6"
+    },
+    {
+     "text": "1Petr 5,5–6",
+     "usfm": "1PE.5.5-1PE.5.6"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 3,34",
+     "usfm": "PRO.3.34"
+    },
+    {
+     "text": "Spr 25,6–7",
+     "usfm": "PRO.25.6-PRO.25.7"
+    }
+   ],
+   "hinweis": "Jakobus und Petrus folgen der griechischen Fassung von Spr 3,34."
+  },
+  {
+   "id": "A-209",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Gott erzieht",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert die Sprüche für bedrängte Christen.",
+   "nt": [
+    {
+     "text": "Hebr 12,5–11",
+     "usfm": "HEB.12.5-HEB.12.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 3,11–12",
+     "usfm": "PRO.3.11-PRO.3.12"
+    }
+   ]
+  },
+  {
+   "id": "A-210",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Aus Glauben leben",
+   "art": "Zitat",
+   "erklaerung": "Paulus und der Hebräerbrief zitieren Habakuk.",
+   "nt": [
+    {
+     "text": "Röm 1,17",
+     "usfm": "ROM.1.17"
+    },
+    {
+     "text": "Gal 3,11",
+     "usfm": "GAL.3.11"
+    },
+    {
+     "text": "Hebr 10,37–38",
+     "usfm": "HEB.10.37-HEB.10.38"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hab 2,4",
+     "usfm": "HAB.2.4"
+    }
+   ],
+   "hinweis": "Das hebräische Wort kann auch «Treue» heissen."
+  },
+  {
+   "id": "A-211",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Der Gerechte wird knapp gerettet",
+   "art": "Zitat",
+   "erklaerung": "Der erste Petrusbrief zitiert die Sprüche.",
+   "nt": [
+    {
+     "text": "1Petr 4,12–19",
+     "usfm": "1PE.4.12-1PE.4.19"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 11,31",
+     "usfm": "PRO.11.31"
+    }
+   ],
+   "hinweis": "Der Petrusbrief folgt der griechischen Fassung, die vom Hebräischen abweicht."
+  },
+  {
+   "id": "A-212",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Samuel und Jesus wachsen heran",
+   "art": "Anspielung",
+   "erklaerung": "Lukas beschreibt den jungen Jesus fast mit denselben Worten wie das Buch Samuel den jungen Samuel.",
+   "nt": [
+    {
+     "text": "Lk 2,52",
+     "usfm": "LUK.2.52"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Sam 2,26",
+     "usfm": "1SA.2.26"
+    }
+   ]
+  },
+  {
+   "id": "A-213",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Vor Gott und Menschen",
+   "art": "Anspielung",
+   "erklaerung": "Paulus nimmt einen Satz aus den Sprüchen auf, als es um Geld geht.",
+   "nt": [
+    {
+     "text": "2Kor 8,21",
+     "usfm": "2CO.8.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 3,3–4",
+     "usfm": "PRO.3.3-PRO.3.4"
+    }
+   ]
+  },
+  {
+   "id": "A-214",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Füsse der Freudenboten",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert: Wie schön sind die Füsse derer, die Gutes melden.",
+   "nt": [
+    {
+     "text": "Röm 10,15",
+     "usfm": "ROM.10.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 52,7",
+     "usfm": "ISA.52.7"
+    },
+    {
+     "text": "Nah 2,1",
+     "usfm": "NAM.1.15"
+    }
+   ]
+  },
+  {
+   "id": "A-215",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Meine Geschwister",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief legt Jesus Worte aus Psalm 22 und Jesaja in den Mund.",
+   "nt": [
+    {
+     "text": "Hebr 2,11–13",
+     "usfm": "HEB.2.11-HEB.2.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 22,23",
+     "usfm": "PSA.22.22"
+    },
+    {
+     "text": "Jes 8,17–18",
+     "usfm": "ISA.8.17-ISA.8.18"
+    }
+   ]
+  },
+  {
+   "id": "A-216",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Gott wohnt bei den Menschen",
+   "art": "Anspielung",
+   "erklaerung": "Johannes schreibt, das Wort habe unter uns gezeltet. Das erinnert an das Zelt in der Wüste.",
+   "nt": [
+    {
+     "text": "Joh 1,14",
+     "usfm": "JHN.1.14"
+    },
+    {
+     "text": "Offb 21,1–3",
+     "usfm": "REV.21.1-REV.21.3"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 25,8",
+     "usfm": "EXO.25.8"
+    },
+    {
+     "text": "2Mo 29,45–46",
+     "usfm": "EXO.29.45-EXO.29.46"
+    },
+    {
+     "text": "2Mo 40,34",
+     "usfm": "EXO.40.34"
+    },
+    {
+     "text": "3Mo 26,11–12",
+     "usfm": "LEV.26.11-LEV.26.12"
+    },
+    {
+     "text": "Sach 2,14",
+     "usfm": "ZEC.2.10"
+    }
+   ]
+  },
+  {
+   "id": "A-217",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Ich will unter ihnen wohnen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 3. Mose und Hesekiel und nennt die Gemeinde Gottes Tempel.",
+   "nt": [
+    {
+     "text": "2Kor 6,16",
+     "usfm": "2CO.6.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "3Mo 26,11–12",
+     "usfm": "LEV.26.11-LEV.26.12"
+    },
+    {
+     "text": "Hes 11,20",
+     "usfm": "EZK.11.20"
+    },
+    {
+     "text": "Hes 36,28",
+     "usfm": "EZK.36.28"
+    },
+    {
+     "text": "Hes 37,23",
+     "usfm": "EZK.37.23"
+    },
+    {
+     "text": "Hes 37,27",
+     "usfm": "EZK.37.27"
+    },
+    {
+     "text": "Sach 8,8",
+     "usfm": "ZEC.8.8"
+    }
+   ]
+  },
+  {
+   "id": "A-218",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Nicht mein Volk, mein Volk",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Hosea und deutet es auf Nichtjuden.",
+   "nt": [
+    {
+     "text": "Röm 9,23–26",
+     "usfm": "ROM.9.23-ROM.9.26"
+    },
+    {
+     "text": "1Petr 2,10",
+     "usfm": "1PE.2.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hos 1,6–2,1",
+     "usfm": "HOS.1.6-HOS.1.10"
+    },
+    {
+     "text": "Hos 2,3",
+     "usfm": "HOS.2.1"
+    },
+    {
+     "text": "Hos 2,25",
+     "usfm": "HOS.2.23"
+    }
+   ],
+   "hinweis": "Hosea spricht vom Nordreich Israel."
+  },
+  {
+   "id": "A-223",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Liebe deckt vieles zu",
+   "art": "Anspielung",
+   "erklaerung": "Der erste Petrusbrief nimmt einen Spruch auf.",
+   "nt": [
+    {
+     "text": "1Petr 4,8",
+     "usfm": "1PE.4.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 10,12",
+     "usfm": "PRO.10.12"
+    }
+   ]
+  },
+  {
+   "id": "A-224",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Zwei werden eins",
+   "art": "Zitat",
+   "erklaerung": "Jesus antwortet auf die Frage nach der Scheidung mit 1. Mose 1 und 2.",
+   "nt": [
+    {
+     "text": "Mt 19,4–6",
+     "usfm": "MAT.19.4-MAT.19.6"
+    },
+    {
+     "text": "Mk 10,6–9",
+     "usfm": "MRK.10.6-MRK.10.9"
+    },
+    {
+     "text": "1Kor 6,16",
+     "usfm": "1CO.6.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 1,27",
+     "usfm": "GEN.1.27"
+    },
+    {
+     "text": "1Mo 2,24",
+     "usfm": "GEN.2.24"
+    }
+   ]
+  },
+  {
+   "id": "A-230",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Das Buch mit den Namen",
+   "art": "Anspielung",
+   "erklaerung": "Mose spricht von Gottes Buch, Daniel auch. Die Offenbarung nennt es Buch des Lebens.",
+   "nt": [
+    {
+     "text": "Lk 10,20",
+     "usfm": "LUK.10.20"
+    },
+    {
+     "text": "Offb 3,5",
+     "usfm": "REV.3.5"
+    },
+    {
+     "text": "Offb 20,15",
+     "usfm": "REV.20.15"
+    },
+    {
+     "text": "Offb 21,27",
+     "usfm": "REV.21.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 32,32",
+     "usfm": "EXO.32.32"
+    },
+    {
+     "text": "Dan 12,1",
+     "usfm": "DAN.12.1"
+    }
+   ]
+  },
+  {
+   "id": "A-231",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Aus der Wüste lernen",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Paulus erzählt vom Zug durch die Wüste und sagt: Das ist für uns aufgeschrieben.",
+   "nt": [
+    {
+     "text": "1Kor 10,5–13",
+     "usfm": "1CO.10.5-1CO.10.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 14,1–45",
+     "usfm": "NUM.14.1-NUM.14.45"
+    }
+   ]
+  },
+  {
+   "id": "A-232",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Den Feind satt machen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert die Sprüche: Gib deinem Feind zu essen.",
+   "nt": [
+    {
+     "text": "Röm 12,20–21",
+     "usfm": "ROM.12.20-ROM.12.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 25,21–22",
+     "usfm": "PRO.25.21-PRO.25.22"
+    }
+   ]
+  },
+  {
+   "id": "A-233",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Hiobs Ausdauer",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jakobus nennt Hiob als Beispiel für Ausdauer.",
+   "nt": [
+    {
+     "text": "Jak 5,11",
+     "usfm": "JAS.5.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hiob 1,20–22",
+     "usfm": "JOB.1.20-JOB.1.22"
+    },
+    {
+     "text": "Hiob 2,9–10",
+     "usfm": "JOB.2.9-JOB.2.10"
+    },
+    {
+     "text": "Hiob 19,25–27",
+     "usfm": "JOB.19.25-JOB.19.27"
+    },
+    {
+     "text": "Hiob 42,10–17",
+     "usfm": "JOB.42.10-JOB.42.17"
+    }
+   ]
+  },
+  {
+   "id": "A-235",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Elijas Gebet",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jakobus sagt: Elija war ein Mensch wie wir, und er betete.",
+   "nt": [
+    {
+     "text": "Jak 5,15–18",
+     "usfm": "JAS.5.15-JAS.5.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 17,1",
+     "usfm": "1KI.17.1"
+    },
+    {
+     "text": "1Kön 18,1",
+     "usfm": "1KI.18.1"
+    },
+    {
+     "text": "1Kön 18,41–46",
+     "usfm": "1KI.18.41-1KI.18.46"
+    }
+   ]
+  },
+  {
+   "id": "A-237",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Gott lieben",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert das Höre Israel als wichtigstes Gebot.",
+   "nt": [
+    {
+     "text": "Mt 22,37",
+     "usfm": "MAT.22.37"
+    },
+    {
+     "text": "Mk 12,30",
+     "usfm": "MRK.12.30"
+    },
+    {
+     "text": "Lk 10,27–28",
+     "usfm": "LUK.10.27-LUK.10.28"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 6,5",
+     "usfm": "DEU.6.5"
+    }
+   ]
+  },
+  {
+   "id": "A-238",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Den Nächsten lieben",
+   "art": "Zitat",
+   "erklaerung": "Jesus stellt 3. Mose 19 daneben. Dort gilt es auch dem Fremden.",
+   "nt": [
+    {
+     "text": "Mt 22,39",
+     "usfm": "MAT.22.39"
+    },
+    {
+     "text": "Mk 12,31",
+     "usfm": "MRK.12.31"
+    },
+    {
+     "text": "Lk 10,27",
+     "usfm": "LUK.10.27"
+    },
+    {
+     "text": "Jak 2,8",
+     "usfm": "JAS.2.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "3Mo 19,18",
+     "usfm": "LEV.19.18"
+    },
+    {
+     "text": "3Mo 19,34",
+     "usfm": "LEV.19.34"
+    }
+   ]
+  },
+  {
+   "id": "A-240",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Könige und Priester",
+   "art": "Anspielung",
+   "erklaerung": "Der erste Petrusbrief nennt die Gemeinde königliche Priesterschaft. So nennt 2. Mose das Volk Israel am Sinai.",
+   "nt": [
+    {
+     "text": "1Petr 2,5",
+     "usfm": "1PE.2.5"
+    },
+    {
+     "text": "1Petr 2,9",
+     "usfm": "1PE.2.9"
+    },
+    {
+     "text": "Offb 1,6",
+     "usfm": "REV.1.6"
+    },
+    {
+     "text": "Offb 5,9–10",
+     "usfm": "REV.5.9-REV.5.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 19,6",
+     "usfm": "EXO.19.6"
+    }
+   ]
+  },
+  {
+   "id": "A-241",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Dem Ochsen das Maul nicht verbinden",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 5. Mose: Wer arbeitet, soll davon leben.",
+   "nt": [
+    {
+     "text": "1Kor 9,7–12",
+     "usfm": "1CO.9.7-1CO.9.12"
+    },
+    {
+     "text": "1Tim 5,17–18",
+     "usfm": "1TI.5.17-1TI.5.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 25,4",
+     "usfm": "DEU.25.4"
+    }
+   ]
+  },
+  {
+   "id": "A-243",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Wie Schafe zum Schlachten",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Psalm 44, eine Klage, und sagt: Nichts trennt uns.",
+   "nt": [
+    {
+     "text": "Röm 8,35–39",
+     "usfm": "ROM.8.35-ROM.8.39"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 44,23",
+     "usfm": "PSA.44.22"
+    }
+   ]
+  },
+  {
+   "id": "A-246",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Leuchten wie Sterne",
+   "art": "Anspielung",
+   "erklaerung": "Paulus und Jesus nehmen Daniels Bild vom Leuchten auf.",
+   "nt": [
+    {
+     "text": "Mt 13,43",
+     "usfm": "MAT.13.43"
+    },
+    {
+     "text": "Phil 2,15–16",
+     "usfm": "PHP.2.15-PHP.2.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 12,3",
+     "usfm": "DAN.12.3"
+    }
+   ]
+  },
+  {
+   "id": "A-249",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Die es nie gehört haben",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 52, um seine Reisen zu erklären.",
+   "nt": [
+    {
+     "text": "Röm 15,20–21",
+     "usfm": "ROM.15.20-ROM.15.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 52,13–15",
+     "usfm": "ISA.52.13-ISA.52.15"
+    }
+   ]
+  },
+  {
+   "id": "A-252",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Fremde Sprachen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 28.",
+   "nt": [
+    {
+     "text": "1Kor 14,21–25",
+     "usfm": "1CO.14.21-1CO.14.25"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 28,11–12",
+     "usfm": "ISA.28.11-ISA.28.12"
+    }
+   ],
+   "hinweis": "Bei Jesaja ist die fremde Sprache ein Zeichen des Gerichts."
+  },
+  {
+   "id": "A-253",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Gerade Wege",
+   "art": "Anspielung",
+   "erklaerung": "Der Hebräerbrief nimmt einen Satz aus den Sprüchen auf.",
+   "nt": [
+    {
+     "text": "Hebr 12,12–13",
+     "usfm": "HEB.12.12-HEB.12.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 4,26",
+     "usfm": "PRO.4.26"
+    },
+    {
+     "text": "Jes 26,7",
+     "usfm": "ISA.26.7"
+    }
+   ]
+  },
+  {
+   "id": "A-254",
+   "gruppe": "Leben der Gemeinde",
+   "titel": "Ein Nachfolger für Judas",
+   "art": "Zitat",
+   "erklaerung": "Petrus zitiert zwei Psalmen.",
+   "nt": [
+    {
+     "text": "Apg 1,20–21",
+     "usfm": "ACT.1.20-ACT.1.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 69,26",
+     "usfm": "PSA.69.25"
+    },
+    {
+     "text": "Ps 109,8",
+     "usfm": "PSA.109.8"
+    }
+   ]
+  },
+  {
+   "id": "A-255",
+   "gruppe": "Neue Welt",
+   "titel": "Neuer Himmel, neue Erde",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung nimmt Jesajas Verheissung auf.",
+   "nt": [
+    {
+     "text": "Offb 21,1–8",
+     "usfm": "REV.21.1-REV.21.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 42,9",
+     "usfm": "ISA.42.9"
+    },
+    {
+     "text": "Jes 48,6",
+     "usfm": "ISA.48.6"
+    },
+    {
+     "text": "Jes 65,17–19",
+     "usfm": "ISA.65.17-ISA.65.19"
+    },
+    {
+     "text": "Jes 66,22",
+     "usfm": "ISA.66.22"
+    }
+   ]
+  },
+  {
+   "id": "A-257",
+   "gruppe": "Neue Welt",
+   "titel": "Zwölf Tore",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiels Stadt hat zwölf Tore mit den Namen der Stämme, die Stadt der Offenbarung auch.",
+   "nt": [
+    {
+     "text": "Offb 21,12",
+     "usfm": "REV.21.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 48,30–31",
+     "usfm": "EZK.48.30-EZK.48.31"
+    }
+   ]
+  },
+  {
+   "id": "A-258",
+   "gruppe": "Neue Welt",
+   "titel": "Gott bei den Menschen",
+   "art": "Anspielung",
+   "erklaerung": "Die alte Zusage «Ich will unter ihnen wohnen» steht am Ende der Bibel wieder.",
+   "nt": [
+    {
+     "text": "Offb 21,1–3",
+     "usfm": "REV.21.1-REV.21.3"
+    },
+    {
+     "text": "Offb 22,3–5",
+     "usfm": "REV.22.3-REV.22.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 25,8",
+     "usfm": "EXO.25.8"
+    },
+    {
+     "text": "2Mo 29,45–46",
+     "usfm": "EXO.29.45-EXO.29.46"
+    },
+    {
+     "text": "2Mo 40,34",
+     "usfm": "EXO.40.34"
+    },
+    {
+     "text": "3Mo 26,11–12",
+     "usfm": "LEV.26.11-LEV.26.12"
+    },
+    {
+     "text": "Hes 11,20",
+     "usfm": "EZK.11.20"
+    },
+    {
+     "text": "Hes 36,28",
+     "usfm": "EZK.36.28"
+    },
+    {
+     "text": "Hes 37,23",
+     "usfm": "EZK.37.23"
+    },
+    {
+     "text": "Hes 37,27",
+     "usfm": "EZK.37.27"
+    },
+    {
+     "text": "Sach 2,14",
+     "usfm": "ZEC.2.10"
+    },
+    {
+     "text": "Sach 8,8",
+     "usfm": "ZEC.8.8"
+    }
+   ]
+  },
+  {
+   "id": "A-259",
+   "gruppe": "Neue Welt",
+   "titel": "Zeichen auf der Stirn",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiel sieht ein Schutzzeichen auf der Stirn. Die Offenbarung nimmt es auf.",
+   "nt": [
+    {
+     "text": "Offb 7,1–3",
+     "usfm": "REV.7.1-REV.7.3"
+    },
+    {
+     "text": "Offb 9,4",
+     "usfm": "REV.9.4"
+    },
+    {
+     "text": "Offb 14,1",
+     "usfm": "REV.14.1"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 9,4",
+     "usfm": "EZK.9.4"
+    }
+   ]
+  },
+  {
+   "id": "A-262",
+   "gruppe": "Neue Welt",
+   "titel": "Ein Reich für die Heiligen",
+   "art": "Anspielung",
+   "erklaerung": "Daniel sieht, wie die Heiligen das Reich empfangen. Die Offenbarung nimmt es auf.",
+   "nt": [
+    {
+     "text": "Offb 22,5",
+     "usfm": "REV.22.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 7,18",
+     "usfm": "DAN.7.18"
+    },
+    {
+     "text": "Dan 7,27",
+     "usfm": "DAN.7.27"
+    }
+   ]
+  },
+  {
+   "id": "A-263",
+   "gruppe": "Neue Welt",
+   "titel": "Keine Tränen mehr",
+   "art": "Zitat",
+   "erklaerung": "Jesaja 25 sagt, Gott wische die Tränen ab. Paulus und die Offenbarung greifen es auf.",
+   "nt": [
+    {
+     "text": "1Kor 15,54–57",
+     "usfm": "1CO.15.54-1CO.15.57"
+    },
+    {
+     "text": "Offb 7,14–17",
+     "usfm": "REV.7.14-REV.7.17"
+    },
+    {
+     "text": "Offb 21,3–7",
+     "usfm": "REV.21.3-REV.21.7"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 25,7–8",
+     "usfm": "ISA.25.7-ISA.25.8"
+    }
+   ]
+  },
+  {
+   "id": "A-264",
+   "gruppe": "Neue Welt",
+   "titel": "Kein Hunger, kein Durst",
+   "art": "Anspielung",
+   "erklaerung": "Die Offenbarung nimmt Jesajas Worte für die Heimkehrenden auf.",
+   "nt": [
+    {
+     "text": "Offb 7,16–17",
+     "usfm": "REV.7.16-REV.7.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 49,10",
+     "usfm": "ISA.49.10"
+    }
+   ]
+  },
+  {
+   "id": "A-265",
+   "gruppe": "Neue Welt",
+   "titel": "Keine Sonne nötig",
+   "art": "Anspielung",
+   "erklaerung": "Jesaja 60 sagt, Gott selbst werde das Licht sein. Die Offenbarung sagt es von der Stadt.",
+   "nt": [
+    {
+     "text": "Offb 7,16–17",
+     "usfm": "REV.7.16-REV.7.17"
+    },
+    {
+     "text": "Offb 21,23–26",
+     "usfm": "REV.21.23-REV.21.26"
+    },
+    {
+     "text": "Offb 22,5",
+     "usfm": "REV.22.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 49,10",
+     "usfm": "ISA.49.10"
+    },
+    {
+     "text": "Jes 60,3",
+     "usfm": "ISA.60.3"
+    },
+    {
+     "text": "Jes 60,5",
+     "usfm": "ISA.60.5"
+    },
+    {
+     "text": "Jes 60,11",
+     "usfm": "ISA.60.11"
+    },
+    {
+     "text": "Jes 60,19–21",
+     "usfm": "ISA.60.19-ISA.60.21"
+    },
+    {
+     "text": "Sach 14,6–7",
+     "usfm": "ZEC.14.6-ZEC.14.7"
+    }
+   ]
+  },
+  {
+   "id": "A-266",
+   "gruppe": "Neue Welt",
+   "titel": "Edelsteine der neuen Stadt",
+   "art": "Anspielung",
+   "erklaerung": "Die Stadt ist aus Edelsteinen gebaut, wie Jesaja sie beschreibt.",
+   "nt": [
+    {
+     "text": "Offb 21,18–21",
+     "usfm": "REV.21.18-REV.21.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 54,11–12",
+     "usfm": "ISA.54.11-ISA.54.12"
+    },
+    {
+     "text": "2Mo 28,17–20",
+     "usfm": "EXO.28.17-EXO.28.20"
+    }
+   ]
+  },
+  {
+   "id": "A-268",
+   "gruppe": "Neue Welt",
+   "titel": "König über die ganze Erde",
+   "art": "Anspielung",
+   "erklaerung": "Sacharja erwartet Gott als König über die ganze Erde. Die Offenbarung verkündet seine Herrschaft über die Welt.",
+   "nt": [
+    {
+     "text": "Offb 11,15",
+     "usfm": "REV.11.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 14,9",
+     "usfm": "ZEC.14.9"
+    }
+   ]
+  },
+  {
+   "id": "A-269",
+   "gruppe": "Neue Welt",
+   "titel": "Bäume, die heilen",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiel sieht am Fluss Bäume mit Blättern zum Heilen. Die Offenbarung übernimmt das Bild.",
+   "nt": [
+    {
+     "text": "Offb 21,6",
+     "usfm": "REV.21.6"
+    },
+    {
+     "text": "Offb 22,1–2",
+     "usfm": "REV.22.1-REV.22.2"
+    },
+    {
+     "text": "Offb 22,17",
+     "usfm": "REV.22.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 47,1–6",
+     "usfm": "EZK.47.1-EZK.47.6"
+    },
+    {
+     "text": "Hes 47,12",
+     "usfm": "EZK.47.12"
+    },
+    {
+     "text": "Joel 4,18",
+     "usfm": "JOL.3.18"
+    },
+    {
+     "text": "Sach 14,8",
+     "usfm": "ZEC.14.8"
+    }
+   ]
+  },
+  {
+   "id": "A-270",
+   "gruppe": "Neue Welt",
+   "titel": "Das grosse Festessen",
+   "art": "Anspielung",
+   "erklaerung": "Jesaja sieht ein Festmahl für alle Völker. Die Offenbarung spricht vom Hochzeitsmahl.",
+   "nt": [
+    {
+     "text": "Mt 22,2–10",
+     "usfm": "MAT.22.2-MAT.22.10"
+    },
+    {
+     "text": "Offb 19,6–9",
+     "usfm": "REV.19.6-REV.19.9"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 25,6",
+     "usfm": "ISA.25.6"
+    },
+    {
+     "text": "Jes 25,9",
+     "usfm": "ISA.25.9"
+    }
+   ]
+  },
+  {
+   "id": "A-271",
+   "gruppe": "Zelt und Tempel",
+   "titel": "Nach dem Muster vom Berg",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert 2. Mose: Das Zelt ist ein Abbild.",
+   "nt": [
+    {
+     "text": "Hebr 8,5",
+     "usfm": "HEB.8.5"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 25,9",
+     "usfm": "EXO.25.9"
+    },
+    {
+     "text": "2Mo 25,40",
+     "usfm": "EXO.25.40"
+    }
+   ]
+  },
+  {
+   "id": "A-272",
+   "gruppe": "Zelt und Tempel",
+   "titel": "Haus des Gebets",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Jesaja und Jeremia, als er Händler aus dem Tempel treibt.",
+   "nt": [
+    {
+     "text": "Mt 21,12–13",
+     "usfm": "MAT.21.12-MAT.21.13"
+    },
+    {
+     "text": "Mk 11,15–17",
+     "usfm": "MRK.11.15-MRK.11.17"
+    },
+    {
+     "text": "Lk 19,44–46",
+     "usfm": "LUK.19.44-LUK.19.46"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 56,7",
+     "usfm": "ISA.56.7"
+    },
+    {
+     "text": "Jer 7,11",
+     "usfm": "JER.7.11"
+    }
+   ]
+  },
+  {
+   "id": "A-273",
+   "gruppe": "Zelt und Tempel",
+   "titel": "Eifer für dein Haus",
+   "art": "Zitat",
+   "erklaerung": "Den Jüngern fällt Psalm 69 ein.",
+   "nt": [
+    {
+     "text": "Joh 2,14–17",
+     "usfm": "JHN.2.14-JHN.2.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 69,10",
+     "usfm": "PSA.69.9"
+    }
+   ]
+  },
+  {
+   "id": "A-275",
+   "gruppe": "Zelt und Tempel",
+   "titel": "Stimme aus der Wolke",
+   "art": "Anspielung",
+   "erklaerung": "Bei der Verklärung spricht Gott aus einer Wolke, wie am Zelt und im Tempel.",
+   "nt": [
+    {
+     "text": "Mt 17,5",
+     "usfm": "MAT.17.5"
+    },
+    {
+     "text": "Mk 9,7",
+     "usfm": "MRK.9.7"
+    },
+    {
+     "text": "Lk 9,34–35",
+     "usfm": "LUK.9.34-LUK.9.35"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 40,34–38",
+     "usfm": "EXO.40.34-EXO.40.38"
+    },
+    {
+     "text": "1Kön 8,10–11",
+     "usfm": "1KI.8.10-1KI.8.11"
+    },
+    {
+     "text": "2Chr 5,13–14",
+     "usfm": "2CH.5.13-2CH.5.14"
+    },
+    {
+     "text": "2Chr 7,1–3",
+     "usfm": "2CH.7.1-2CH.7.3"
+    }
+   ]
+  },
+  {
+   "id": "A-278",
+   "gruppe": "Opfer und Gesetz",
+   "titel": "Jedes Jahr wieder",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Der Hebräerbrief vergleicht den jährlichen Versöhnungstag mit Jesu einmaliger Tat.",
+   "nt": [
+    {
+     "text": "Hebr 7,27",
+     "usfm": "HEB.7.27"
+    },
+    {
+     "text": "Hebr 9,12",
+     "usfm": "HEB.9.12"
+    },
+    {
+     "text": "Hebr 9,22–26",
+     "usfm": "HEB.9.22-HEB.9.26"
+    },
+    {
+     "text": "Hebr 10,3–4",
+     "usfm": "HEB.10.3-HEB.10.4"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 29,36–42",
+     "usfm": "EXO.29.36-EXO.29.42"
+    },
+    {
+     "text": "3Mo 1,1–7,38",
+     "usfm": "LEV.1.1-LEV.7.38"
+    },
+    {
+     "text": "3Mo 16,1–34",
+     "usfm": "LEV.16.1-LEV.16.34"
+    }
+   ]
+  },
+  {
+   "id": "A-279",
+   "gruppe": "Opfer und Gesetz",
+   "titel": "Barmherzigkeit statt Opfer",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Hosea zweimal.",
+   "nt": [
+    {
+     "text": "Mt 9,13",
+     "usfm": "MAT.9.13"
+    },
+    {
+     "text": "Mt 12,7",
+     "usfm": "MAT.12.7"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hos 6,6",
+     "usfm": "HOS.6.6"
+    }
+   ]
+  },
+  {
+   "id": "A-282",
+   "gruppe": "Opfer und Gesetz",
+   "titel": "Das Wort ist dir nahe",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 5. Mose 30 und deutet es auf Christus.",
+   "nt": [
+    {
+     "text": "Röm 10,5–13",
+     "usfm": "ROM.10.5-ROM.10.13"
+    }
+   ],
+   "at": [
+    {
+     "text": "3Mo 18,5",
+     "usfm": "LEV.18.5"
+    },
+    {
+     "text": "5Mo 30,11–14",
+     "usfm": "DEU.30.11-DEU.30.14"
+    },
+    {
+     "text": "Jes 28,16",
+     "usfm": "ISA.28.16"
+    },
+    {
+     "text": "Joel 3,5",
+     "usfm": "JOL.2.32"
+    }
+   ],
+   "hinweis": "Das griechische Wort in Röm 10,4 kann «Ende» und «Ziel» heissen."
+  },
+  {
+   "id": "A-283",
+   "gruppe": "Opfer und Gesetz",
+   "titel": "Liebe erfüllt das Gesetz",
+   "art": "Zitat",
+   "erklaerung": "Paulus fasst die Gebote mit 3. Mose 19 zusammen.",
+   "nt": [
+    {
+     "text": "Mt 22,39–40",
+     "usfm": "MAT.22.39-MAT.22.40"
+    },
+    {
+     "text": "Röm 13,9–10",
+     "usfm": "ROM.13.9-ROM.13.10"
+    },
+    {
+     "text": "Gal 5,14",
+     "usfm": "GAL.5.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "2Mo 20,13–17",
+     "usfm": "EXO.20.13-EXO.20.17"
+    },
+    {
+     "text": "3Mo 19,18",
+     "usfm": "LEV.19.18"
+    },
+    {
+     "text": "3Mo 19,34",
+     "usfm": "LEV.19.34"
+    },
+    {
+     "text": "5Mo 5,17–21",
+     "usfm": "DEU.5.17-DEU.5.21"
+    }
+   ]
+  },
+  {
+   "id": "A-284",
+   "gruppe": "Menschen und Schuld",
+   "titel": "Keiner ist gerecht",
+   "art": "Zitat",
+   "erklaerung": "Paulus reiht Psalmworte und Jesaja aneinander.",
+   "nt": [
+    {
+     "text": "Röm 3,9–23",
+     "usfm": "ROM.3.9-ROM.3.23"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 5,10",
+     "usfm": "PSA.5.9"
+    },
+    {
+     "text": "Ps 10,7",
+     "usfm": "PSA.10.7"
+    },
+    {
+     "text": "Ps 14,1–3",
+     "usfm": "PSA.14.1-PSA.14.3"
+    },
+    {
+     "text": "Ps 36,2",
+     "usfm": "PSA.36.1"
+    },
+    {
+     "text": "Ps 53,2–3",
+     "usfm": "PSA.53.1-PSA.53.2"
+    },
+    {
+     "text": "Ps 140,4",
+     "usfm": "PSA.140.3"
+    },
+    {
+     "text": "Pred 7,20",
+     "usfm": "ECC.7.20"
+    },
+    {
+     "text": "Jes 59,7–8",
+     "usfm": "ISA.59.7-ISA.59.8"
+    }
+   ]
+  },
+  {
+   "id": "A-285",
+   "gruppe": "Menschen und Schuld",
+   "titel": "Nur mit den Lippen",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert Jesaja im Streit über Reinheitsregeln.",
+   "nt": [
+    {
+     "text": "Mt 15,7–9",
+     "usfm": "MAT.15.7-MAT.15.9"
+    },
+    {
+     "text": "Mk 7,5–8",
+     "usfm": "MRK.7.5-MRK.7.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 29,13",
+     "usfm": "ISA.29.13"
+    }
+   ]
+  },
+  {
+   "id": "A-289",
+   "gruppe": "Menschen und Schuld",
+   "titel": "Bileam",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Petrus- und Judasbrief nennen ihn als Beispiel für Gier.",
+   "nt": [
+    {
+     "text": "2Petr 2,15–16",
+     "usfm": "2PE.2.15-2PE.2.16"
+    },
+    {
+     "text": "Jud 11",
+     "usfm": "JUD.1.11"
+    },
+    {
+     "text": "Offb 2,14",
+     "usfm": "REV.2.14"
+    }
+   ],
+   "at": [
+    {
+     "text": "4Mo 22,4–6",
+     "usfm": "NUM.22.4-NUM.22.6"
+    },
+    {
+     "text": "4Mo 25,1–3",
+     "usfm": "NUM.25.1-NUM.25.3"
+    },
+    {
+     "text": "4Mo 31,8",
+     "usfm": "NUM.31.8"
+    },
+    {
+     "text": "4Mo 31,16",
+     "usfm": "NUM.31.16"
+    }
+   ]
+  },
+  {
+   "id": "A-290",
+   "gruppe": "Menschen und Schuld",
+   "titel": "Der Hund und sein Erbrochenes",
+   "art": "Zitat",
+   "erklaerung": "Der zweite Petrusbrief zitiert ein derbes Sprichwort.",
+   "nt": [
+    {
+     "text": "2Petr 2,20–22",
+     "usfm": "2PE.2.20-2PE.2.22"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 26,11",
+     "usfm": "PRO.26.11"
+    }
+   ]
+  },
+  {
+   "id": "A-291",
+   "gruppe": "Mächte",
+   "titel": "Der Ankläger",
+   "art": "Anspielung",
+   "erklaerung": "Sacharja sieht Satan als Ankläger vor Gott. Die Offenbarung sagt, er sei gestürzt.",
+   "nt": [
+    {
+     "text": "Offb 12,10–11",
+     "usfm": "REV.12.10-REV.12.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 3,1–4",
+     "usfm": "ZEC.3.1-ZEC.3.4"
+    }
+   ]
+  },
+  {
+   "id": "A-294",
+   "gruppe": "Entscheidung",
+   "titel": "Säen und ernten",
+   "art": "Anspielung",
+   "erklaerung": "Paulus und Jakobus sprechen wie Hosea vom Säen und Ernten.",
+   "nt": [
+    {
+     "text": "Gal 6,7–9",
+     "usfm": "GAL.6.7-GAL.6.9"
+    },
+    {
+     "text": "Jak 3,18",
+     "usfm": "JAS.3.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "Spr 11,18",
+     "usfm": "PRO.11.18"
+    },
+    {
+     "text": "Hos 8,7–9",
+     "usfm": "HOS.8.7-HOS.8.9"
+    },
+    {
+     "text": "Hos 10,12–13",
+     "usfm": "HOS.10.12-HOS.10.13"
+    }
+   ]
+  },
+  {
+   "id": "A-297",
+   "gruppe": "Endzeit",
+   "titel": "Das Gräuelbild",
+   "art": "im Neuen Testament genannt",
+   "erklaerung": "Jesus verweist ausdrücklich auf Daniel.",
+   "nt": [
+    {
+     "text": "Mt 24,15–25",
+     "usfm": "MAT.24.15-MAT.24.25"
+    },
+    {
+     "text": "Lk 21,20–28",
+     "usfm": "LUK.21.20-LUK.21.28"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 9,26–27",
+     "usfm": "DAN.9.26-DAN.9.27"
+    },
+    {
+     "text": "Dan 11,31–32",
+     "usfm": "DAN.11.31-DAN.11.32"
+    }
+   ]
+  },
+  {
+   "id": "A-299",
+   "gruppe": "Endzeit",
+   "titel": "Ein Maul voll grosser Worte",
+   "art": "Anspielung",
+   "erklaerung": "Das Tier der Offenbarung redet wie das kleine Horn bei Daniel.",
+   "nt": [
+    {
+     "text": "2Thess 2,3–4",
+     "usfm": "2TH.2.3-2TH.2.4"
+    },
+    {
+     "text": "Offb 13,1",
+     "usfm": "REV.13.1"
+    },
+    {
+     "text": "Offb 13,5–8",
+     "usfm": "REV.13.5-REV.13.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 7,8",
+     "usfm": "DAN.7.8"
+    },
+    {
+     "text": "Dan 11,36",
+     "usfm": "DAN.11.36"
+    }
+   ]
+  },
+  {
+   "id": "A-300",
+   "gruppe": "Endzeit",
+   "titel": "Dreieinhalb Zeiten",
+   "art": "Anspielung",
+   "erklaerung": "Daniel und die Offenbarung nennen dieselbe Frist der Bedrängnis.",
+   "nt": [
+    {
+     "text": "Offb 11,3",
+     "usfm": "REV.11.3"
+    },
+    {
+     "text": "Offb 11,7",
+     "usfm": "REV.11.7"
+    },
+    {
+     "text": "Offb 12,14",
+     "usfm": "REV.12.14"
+    },
+    {
+     "text": "Offb 13,1–10",
+     "usfm": "REV.13.1-REV.13.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 7,7–8",
+     "usfm": "DAN.7.7-DAN.7.8"
+    },
+    {
+     "text": "Dan 7,24–25",
+     "usfm": "DAN.7.24-DAN.7.25"
+    },
+    {
+     "text": "Dan 12,7",
+     "usfm": "DAN.12.7"
+    }
+   ]
+  },
+  {
+   "id": "A-301",
+   "gruppe": "Endzeit",
+   "titel": "Das Feuer erlischt nicht",
+   "art": "Zitat",
+   "erklaerung": "Jesus zitiert den letzten Vers von Jesaja.",
+   "nt": [
+    {
+     "text": "Mk 9,47–48",
+     "usfm": "MRK.9.47-MRK.9.48"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 66,24",
+     "usfm": "ISA.66.24"
+    }
+   ],
+   "hinweis": "Ob das Feuer Vernichtung oder dauernde Strafe meint, wird verschieden gelesen."
+  },
+  {
+   "id": "A-302",
+   "gruppe": "Endzeit",
+   "titel": "Gog und Magog",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiel erzählt von Gog aus dem Land Magog. Die Offenbarung macht daraus Namen für alle Völker.",
+   "nt": [
+    {
+     "text": "Offb 20,6–9",
+     "usfm": "REV.20.6-REV.20.9"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 38,1–6",
+     "usfm": "EZK.38.1-EZK.38.6"
+    },
+    {
+     "text": "Hes 39,1–6",
+     "usfm": "EZK.39.1-EZK.39.6"
+    }
+   ]
+  },
+  {
+   "id": "A-303",
+   "gruppe": "Endzeit",
+   "titel": "Grosse Bedrängnis",
+   "art": "Anspielung",
+   "erklaerung": "Jesus spricht mit Daniels Worten von einer Not wie nie zuvor.",
+   "nt": [
+    {
+     "text": "Mt 24,21–31",
+     "usfm": "MAT.24.21-MAT.24.31"
+    },
+    {
+     "text": "Mk 13,19–27",
+     "usfm": "MRK.13.19-MRK.13.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 12,1",
+     "usfm": "DAN.12.1"
+    }
+   ]
+  },
+  {
+   "id": "A-304",
+   "gruppe": "Endzeit",
+   "titel": "Die letzten Tage",
+   "art": "Anspielung",
+   "erklaerung": "Propheten sprechen vom Ende der Tage. Der Hebräerbrief sagt, mit Jesus habe es begonnen.",
+   "nt": [
+    {
+     "text": "Apg 2,16–17",
+     "usfm": "ACT.2.16-ACT.2.17"
+    },
+    {
+     "text": "2Tim 3,1–5",
+     "usfm": "2TI.3.1-2TI.3.5"
+    },
+    {
+     "text": "Hebr 1,2",
+     "usfm": "HEB.1.2"
+    },
+    {
+     "text": "Hebr 9,26",
+     "usfm": "HEB.9.26"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 2,2",
+     "usfm": "ISA.2.2"
+    },
+    {
+     "text": "Dan 12,13",
+     "usfm": "DAN.12.13"
+    },
+    {
+     "text": "Hos 3,5",
+     "usfm": "HOS.3.5"
+    },
+    {
+     "text": "Mi 4,1",
+     "usfm": "MIC.4.1"
+    }
+   ]
+  },
+  {
+   "id": "A-305",
+   "gruppe": "Endzeit",
+   "titel": "Alle Völker versammelt",
+   "art": "Anspielung",
+   "erklaerung": "Joel und Sacharja sehen die Völker vor Jerusalem. Die Offenbarung nimmt das Bild auf.",
+   "nt": [
+    {
+     "text": "Offb 16,13–21",
+     "usfm": "REV.16.13-REV.16.21"
+    },
+    {
+     "text": "Offb 17,12–14",
+     "usfm": "REV.17.12-REV.17.14"
+    },
+    {
+     "text": "Offb 19,14–21",
+     "usfm": "REV.19.14-REV.19.21"
+    },
+    {
+     "text": "Offb 20,7–10",
+     "usfm": "REV.20.7-REV.20.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Joel 4,1–2",
+     "usfm": "JOL.3.1-JOL.3.2"
+    },
+    {
+     "text": "Joel 4,9–16",
+     "usfm": "JOL.3.9-JOL.3.16"
+    },
+    {
+     "text": "Sach 12,2–5",
+     "usfm": "ZEC.12.2-ZEC.12.5"
+    },
+    {
+     "text": "Sach 14,2–5",
+     "usfm": "ZEC.14.2-ZEC.14.5"
+    }
+   ]
+  },
+  {
+   "id": "A-306",
+   "gruppe": "Endzeit",
+   "titel": "Auferstehung aller",
+   "art": "Anspielung",
+   "erklaerung": "Daniel spricht von vielen, die aus dem Staub erwachen. Jesus nimmt es auf.",
+   "nt": [
+    {
+     "text": "Mt 25,46",
+     "usfm": "MAT.25.46"
+    },
+    {
+     "text": "Joh 5,28–29",
+     "usfm": "JHN.5.28-JHN.5.29"
+    },
+    {
+     "text": "Joh 11,24",
+     "usfm": "JHN.11.24"
+    },
+    {
+     "text": "Offb 20,12–15",
+     "usfm": "REV.20.12-REV.20.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Dan 12,2",
+     "usfm": "DAN.12.2"
+    }
+   ]
+  },
+  {
+   "id": "A-308",
+   "gruppe": "Endzeit",
+   "titel": "Becher des Zorns",
+   "art": "Anspielung",
+   "erklaerung": "Jeremia reicht den Völkern einen Becher. Die Offenbarung nimmt das Bild auf.",
+   "nt": [
+    {
+     "text": "Offb 14,9–11",
+     "usfm": "REV.14.9-REV.14.11"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jer 25,15–18",
+     "usfm": "JER.25.15-JER.25.18"
+    }
+   ]
+  },
+  {
+   "id": "A-309",
+   "gruppe": "Endzeit",
+   "titel": "Die Weinpresse",
+   "art": "Anspielung",
+   "erklaerung": "Jesaja und Joel vergleichen das Gericht mit dem Keltern. Die Offenbarung tut es auch.",
+   "nt": [
+    {
+     "text": "Offb 14,17–20",
+     "usfm": "REV.14.17-REV.14.20"
+    },
+    {
+     "text": "Offb 19,15",
+     "usfm": "REV.19.15"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 63,3–6",
+     "usfm": "ISA.63.3-ISA.63.6"
+    },
+    {
+     "text": "Klgl 1,15",
+     "usfm": "LAM.1.15"
+    },
+    {
+     "text": "Joel 4,13",
+     "usfm": "JOL.3.13"
+    }
+   ]
+  },
+  {
+   "id": "A-310",
+   "gruppe": "Endzeit",
+   "titel": "Vier Plagen",
+   "art": "Anspielung",
+   "erklaerung": "Hesekiel nennt Schwert, Hunger, wilde Tiere und Pest. Dieselben vier stehen in der Offenbarung.",
+   "nt": [
+    {
+     "text": "Offb 6,8",
+     "usfm": "REV.6.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 14,21",
+     "usfm": "EZK.14.21"
+    }
+   ]
+  },
+  {
+   "id": "A-311",
+   "gruppe": "Endzeit",
+   "titel": "Vier Reiter",
+   "art": "Anspielung",
+   "erklaerung": "Sacharja sieht Wagen mit Pferden in vier Farben, die Offenbarung vier Reiter.",
+   "nt": [
+    {
+     "text": "Offb 6,1–8",
+     "usfm": "REV.6.1-REV.6.8"
+    }
+   ],
+   "at": [
+    {
+     "text": "Sach 6,1–8",
+     "usfm": "ZEC.6.1-ZEC.6.8"
+    }
+   ]
+  },
+  {
+   "id": "A-312",
+   "gruppe": "Endzeit",
+   "titel": "Versiegelt",
+   "art": "Anspielung",
+   "erklaerung": "Wie bei Hesekiel werden Menschen vor dem Gericht mit einem Zeichen geschützt.",
+   "nt": [
+    {
+     "text": "Offb 7,2–4",
+     "usfm": "REV.7.2-REV.7.4"
+    },
+    {
+     "text": "Offb 9,3–4",
+     "usfm": "REV.9.3-REV.9.4"
+    },
+    {
+     "text": "Offb 14,1",
+     "usfm": "REV.14.1"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hes 9,4–6",
+     "usfm": "EZK.9.4-EZK.9.6"
+    }
+   ]
+  },
+  {
+   "id": "A-313",
+   "gruppe": "Tag des HERRN",
+   "titel": "Der Tag des HERRN kommt plötzlich",
+   "art": "Anspielung",
+   "erklaerung": "Joel und Zefanja kündigen ihn an. Paulus vergleicht ihn mit einem Dieb in der Nacht.",
+   "nt": [
+    {
+     "text": "1Thess 5,2–3",
+     "usfm": "1TH.5.2-1TH.5.3"
+    },
+    {
+     "text": "2Petr 3,10",
+     "usfm": "2PE.3.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "Joel 1,15",
+     "usfm": "JOL.1.15"
+    },
+    {
+     "text": "Zef 1,14",
+     "usfm": "ZEP.1.14"
+    }
+   ]
+  },
+  {
+   "id": "A-314",
+   "gruppe": "Tag des HERRN",
+   "titel": "Sonne und Mond verdunkeln sich",
+   "art": "Anspielung",
+   "erklaerung": "Jesus und die Offenbarung sprechen mit Bildern aus Jesaja und Joel.",
+   "nt": [
+    {
+     "text": "Mt 24,29–30",
+     "usfm": "MAT.24.29-MAT.24.30"
+    },
+    {
+     "text": "Mk 13,24–26",
+     "usfm": "MRK.13.24-MRK.13.26"
+    },
+    {
+     "text": "Hebr 12,26–27",
+     "usfm": "HEB.12.26-HEB.12.27"
+    },
+    {
+     "text": "Offb 6,12–17",
+     "usfm": "REV.6.12-REV.6.17"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 13,9–13",
+     "usfm": "ISA.13.9-ISA.13.13"
+    },
+    {
+     "text": "Jes 34,4",
+     "usfm": "ISA.34.4"
+    },
+    {
+     "text": "Joel 2,10–11",
+     "usfm": "JOL.2.10-JOL.2.11"
+    },
+    {
+     "text": "Joel 3,3–4",
+     "usfm": "JOL.2.30-JOL.2.31"
+    },
+    {
+     "text": "Zef 1,14–18",
+     "usfm": "ZEP.1.14-ZEP.1.18"
+    }
+   ]
+  },
+  {
+   "id": "A-316",
+   "gruppe": "Tag des HERRN",
+   "titel": "Wie du getan hast",
+   "art": "Anspielung",
+   "erklaerung": "Obadja sagt es den Edomitern, Jesus und Paulus sagen es allen.",
+   "nt": [
+    {
+     "text": "Mt 16,27",
+     "usfm": "MAT.16.27"
+    },
+    {
+     "text": "Röm 2,5–6",
+     "usfm": "ROM.2.5-ROM.2.6"
+    },
+    {
+     "text": "Kol 3,24–25",
+     "usfm": "COL.3.24-COL.3.25"
+    },
+    {
+     "text": "Offb 22,12",
+     "usfm": "REV.22.12"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 62,13",
+     "usfm": "PSA.62.12"
+    },
+    {
+     "text": "Obd 15–16",
+     "usfm": "OBA.1.15-OBA.1.16"
+    }
+   ]
+  },
+  {
+   "id": "A-319",
+   "gruppe": "Tag des HERRN",
+   "titel": "Himmel und Erde beben",
+   "art": "Zitat",
+   "erklaerung": "Der Hebräerbrief zitiert Haggai.",
+   "nt": [
+    {
+     "text": "Hebr 12,26–28",
+     "usfm": "HEB.12.26-HEB.12.28"
+    }
+   ],
+   "at": [
+    {
+     "text": "Hag 2,6",
+     "usfm": "HAG.2.6"
+    }
+   ]
+  },
+  {
+   "id": "A-320",
+   "gruppe": "Gott und Israel",
+   "titel": "Jakob und Esau",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 1. Mose und Maleachi.",
+   "nt": [
+    {
+     "text": "Röm 9,10–16",
+     "usfm": "ROM.9.10-ROM.9.16"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Mo 25,23",
+     "usfm": "GEN.25.23"
+    },
+    {
+     "text": "Mal 1,2–3",
+     "usfm": "MAL.1.2-MAL.1.3"
+    }
+   ],
+   "hinweis": "Maleachi spricht von den Völkern Israel und Edom."
+  },
+  {
+   "id": "A-322",
+   "gruppe": "Gott und Israel",
+   "titel": "Ein Rest kehrt um",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja.",
+   "nt": [
+    {
+     "text": "Röm 9,27–28",
+     "usfm": "ROM.9.27-ROM.9.28"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 10,21–23",
+     "usfm": "ISA.10.21-ISA.10.23"
+    }
+   ]
+  },
+  {
+   "id": "A-323",
+   "gruppe": "Gott und Israel",
+   "titel": "Siebentausend",
+   "art": "Zitat",
+   "erklaerung": "Paulus erinnert an Elija: Du bist nicht allein.",
+   "nt": [
+    {
+     "text": "Röm 11,1–6",
+     "usfm": "ROM.11.1-ROM.11.6"
+    }
+   ],
+   "at": [
+    {
+     "text": "1Kön 19,14",
+     "usfm": "1KI.19.14"
+    },
+    {
+     "text": "1Kön 19,18",
+     "usfm": "1KI.19.18"
+    }
+   ]
+  },
+  {
+   "id": "A-324",
+   "gruppe": "Gott und Israel",
+   "titel": "Ganz Israel wird gerettet",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja: Der Erlöser kommt aus Zion.",
+   "nt": [
+    {
+     "text": "Röm 11,25–27",
+     "usfm": "ROM.11.25-ROM.11.27"
+    }
+   ],
+   "at": [
+    {
+     "text": "Jes 27,9",
+     "usfm": "ISA.27.9"
+    },
+    {
+     "text": "Jes 59,20–21",
+     "usfm": "ISA.59.20-ISA.59.21"
+    }
+   ],
+   "hinweis": "Wer mit «ganz Israel» gemeint ist, wird verschieden gelesen."
+  },
+  {
+   "id": "A-325",
+   "gruppe": "Gott und Israel",
+   "titel": "Wer hat geglaubt?",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert Jesaja 53 und Psalm 19.",
+   "nt": [
+    {
+     "text": "Röm 10,16–18",
+     "usfm": "ROM.10.16-ROM.10.18"
+    }
+   ],
+   "at": [
+    {
+     "text": "Ps 19,2–5",
+     "usfm": "PSA.19.1-PSA.19.4"
+    },
+    {
+     "text": "Jes 53,1",
+     "usfm": "ISA.53.1"
+    }
+   ]
+  },
+  {
+   "id": "A-326",
+   "gruppe": "Gott und Israel",
+   "titel": "Gefunden, ohne zu suchen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert das Moselied und Jesaja 65.",
+   "nt": [
+    {
+     "text": "Röm 10,19–21",
+     "usfm": "ROM.10.19-ROM.10.21"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 32,21",
+     "usfm": "DEU.32.21"
+    },
+    {
+     "text": "Jes 65,1–2",
+     "usfm": "ISA.65.1-ISA.65.2"
+    }
+   ]
+  },
+  {
+   "id": "A-327",
+   "gruppe": "Gott und Israel",
+   "titel": "Augen, die nicht sehen",
+   "art": "Zitat",
+   "erklaerung": "Paulus zitiert 5. Mose, Jesaja und Psalm 69.",
+   "nt": [
+    {
+     "text": "Röm 11,7–10",
+     "usfm": "ROM.11.7-ROM.11.10"
+    }
+   ],
+   "at": [
+    {
+     "text": "5Mo 29,3",
+     "usfm": "DEU.29.4"
+    },
+    {
+     "text": "Ps 69,23–24",
+     "usfm": "PSA.69.22-PSA.69.23"
+    },
+    {
+     "text": "Jes 29,10",
+     "usfm": "ISA.29.10"
+    }
+   ]
+  }
+ ]
+}

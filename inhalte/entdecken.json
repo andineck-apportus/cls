@@ -1,0 +1,6650 @@
+{
+ "titel": "Entdecken",
+ "zweck": "Kurze Impulse zu einzelnen Bibelabschnitten: beobachten, fragen, weiterdenken.",
+ "stand": "2026-12-27",
+ "arten": {
+  "einstieg": "Ein Satz, der in den Text führt",
+  "entdecken": "Frage, deren Antwort im Text steht",
+  "beobachten": "Was dasteht oder auffällt",
+  "damals": "Angaben zur Zeit, aus dem Text",
+  "weiterdenken": "Offene Frage ohne vorgegebene Antwort",
+  "hinweis": "Was man vorher wissen sollte"
+ },
+ "eintraege": [
+  {
+   "id": "E-J15-T2-L06",
+   "titel": "Wind, Atem, Geist",
+   "stellen": [
+    {
+     "text": "1Mo 1,1–2",
+     "usfm": "GEN.1.1-GEN.1.2"
+    },
+    {
+     "text": "Hiob 33,4",
+     "usfm": "JOB.33.4"
+    },
+    {
+     "text": "Ps 104,29–30",
+     "usfm": "PSA.104.29-PSA.104.30"
+    },
+    {
+     "text": "Hes 37,1–10",
+     "usfm": "EZK.37.1-EZK.37.10"
+    },
+    {
+     "text": "Lk 4,14–19",
+     "usfm": "LUK.4.14-LUK.4.19"
+    },
+    {
+     "text": "Apg 2,1–13",
+     "usfm": "ACT.2.1-ACT.2.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was tut der Geist an jeder dieser Stellen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L01",
+   "titel": "Das Licht vor der Sonne",
+   "stellen": [
+    {
+     "text": "1Mo 1,3–5",
+     "usfm": "GEN.1.3-GEN.1.5"
+    },
+    {
+     "text": "1Mo 1,6–8",
+     "usfm": "GEN.1.6-GEN.1.8"
+    },
+    {
+     "text": "1Mo 1,14–19",
+     "usfm": "GEN.1.14-GEN.1.19"
+    },
+    {
+     "text": "Ps 113,3",
+     "usfm": "PSA.113.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 1,1–19",
+     "frage": "Was kommt zuerst, das Licht oder die Sonne?",
+     "antwort": "Das Licht"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Text nennt die Reihenfolge, erklärt sie aber nicht."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T1-L07",
+   "titel": "Das Meer bekommt eine Grenze",
+   "stellen": [
+    {
+     "text": "1Mo 1,6–10",
+     "usfm": "GEN.1.6-GEN.1.10"
+    },
+    {
+     "text": "Spr 8,29",
+     "usfm": "PRO.8.29"
+    },
+    {
+     "text": "Jer 5,22",
+     "usfm": "JER.5.22"
+    },
+    {
+     "text": "Ps 33,7",
+     "usfm": "PSA.33.7"
+    },
+    {
+     "text": "Hiob 38,8–11",
+     "usfm": "JOB.38.8-JOB.38.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Mehrere Texte erzählen, dass das Meer eine Grenze bekommt (Spr 8,29; Jer 5,22; Hiob 38,8–11)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welches Bild vom Meer steckt in diesen Versen? Vergleiche es mit deinem eigenen."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T1-L06",
+   "titel": "Was Menschen und Tiere essen",
+   "stellen": [
+    {
+     "text": "1Mo 1,11–12",
+     "usfm": "GEN.1.11-GEN.1.12"
+    },
+    {
+     "text": "1Mo 1,29–30",
+     "usfm": "GEN.1.29-GEN.1.30"
+    },
+    {
+     "text": "Ps 104,14",
+     "usfm": "PSA.104.14"
+    },
+    {
+     "text": "1Mo 9,3",
+     "usfm": "GEN.9.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 1,29–30",
+     "frage": "Was gibt Gott den Menschen zu essen, was den Tieren?",
+     "antwort": "Pflanzen und Früchte mit Samen; alle grünen Pflanzen"
+    },
+    {
+     "art": "beobachten",
+     "text": "Ausdrücklich gibt Gott den Menschen auch Tiere zur Nahrung erst nach der Flut (1Mo 9,3)."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T1-L03",
+   "titel": "Grosses und kleines Licht",
+   "stellen": [
+    {
+     "text": "1Mo 1,16–18",
+     "usfm": "GEN.1.16-GEN.1.18"
+    },
+    {
+     "text": "Ps 148,3",
+     "usfm": "PSA.148.3"
+    },
+    {
+     "text": "Ps 136,7–9",
+     "usfm": "PSA.136.7-PSA.136.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "1Mo 1,16",
+     "text": "Der Text sagt «grosses» und «kleines Licht», nicht «Sonne» und «Mond». Einen Grund nennt er nicht."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "In Ps 148,3 sollen Sonne und Mond Gott loben. Wie liest du das neben 1Mo 1,16?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T2-L09",
+   "titel": "Der erste Segen",
+   "stellen": [
+    {
+     "text": "1Mo 1,20–23",
+     "usfm": "GEN.1.20-GEN.1.23"
+    },
+    {
+     "text": "Ps 104,25–26",
+     "usfm": "PSA.104.25-PSA.104.26"
+    },
+    {
+     "text": "Ps 148,7",
+     "usfm": "PSA.148.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 1",
+     "frage": "Wen segnet Gott in der Bibel als Erstes?",
+     "antwort": "Die Wassertiere und die Vögel, 1,22"
+    },
+    {
+     "art": "beobachten",
+     "zu": "1Mo 1,21",
+     "text": "Das hebräische Wort tannin meint grosse Meerwesen, Seeungeheuer."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L06",
+   "titel": "Leviatan und die Tiere",
+   "stellen": [
+    {
+     "text": "1Mo 1,20–23",
+     "usfm": "GEN.1.20-GEN.1.23"
+    },
+    {
+     "text": "Ps 104,24–27",
+     "usfm": "PSA.104.24-PSA.104.27"
+    },
+    {
+     "text": "Hiob 12,7–8",
+     "usfm": "JOB.12.7-JOB.12.8"
+    },
+    {
+     "text": "Ps 84,4",
+     "usfm": "PSA.84.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Ps 104,26",
+     "text": "Das Meeresungeheuer Leviatan spielt im Meer, oder Gott spielt mit ihm; der hebräische Satz lässt beides zu."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Hiob 12,7–8",
+     "text": "Hiob schickt seine Freunde zu den Tieren in die Schule. Was könnten sie dort lernen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T2-L13",
+   "titel": "Ein Tag für Landtiere und Menschen",
+   "stellen": [
+    {
+     "text": "1Mo 1,24–31",
+     "usfm": "GEN.1.24-GEN.1.31"
+    },
+    {
+     "text": "Ps 104,18–22",
+     "usfm": "PSA.104.18-PSA.104.22"
+    },
+    {
+     "text": "Ps 50,10–11",
+     "usfm": "PSA.50.10-PSA.50.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 1,24–31",
+     "frage": "Welche Tiere entstehen am selben Tag wie die Menschen?",
+     "antwort": "Die Tiere auf dem Land"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Menschen und Landtiere teilen sich einen Schöpfungstag. Was verbindet sie in diesem Abschnitt, was unterscheidet sie?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L07",
+   "titel": "Herrschen, bebauen, bewahren",
+   "stellen": [
+    {
+     "text": "1Mo 1,24–31",
+     "usfm": "GEN.1.24-GEN.1.31"
+    },
+    {
+     "text": "1Mo 2,15",
+     "usfm": "GEN.2.15"
+    },
+    {
+     "text": "1Mo 2,19",
+     "usfm": "GEN.2.19"
+    },
+    {
+     "text": "1Mo 3,8–9",
+     "usfm": "GEN.3.8-GEN.3.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "1Mo 1,28 sagt «herrschen», 1Mo 2,15 «bebauen und bewahren»; beide Kapitel nebeneinander lesen."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie gehören diese Wörter für dich zusammen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L06",
+   "titel": "Zwei Kapitel über den Anfang",
+   "stellen": [
+    {
+     "text": "1Mo 1,24–31",
+     "usfm": "GEN.1.24-GEN.1.31"
+    },
+    {
+     "text": "1Mo 2,1–4",
+     "usfm": "GEN.2.1-GEN.2.4"
+    },
+    {
+     "text": "1Mo 2,7",
+     "usfm": "GEN.2.7"
+    },
+    {
+     "text": "1Mo 2,15–24",
+     "usfm": "GEN.2.15-GEN.2.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "1Mo 1 und 2 nebeneinander. 1,27 nennt Mann und Frau zusammen als Bild Gottes; Kapitel 2 erzählt, wie der Mensch aus Erde und dann die Frau aus seiner Rippe (auch: Seite) entsteht."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "In 2,18 ist zum ersten Mal etwas nicht gut. Was ändert sich bis 2,23?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was gibt Gott den Tieren in 1,30 zu essen?",
+     "antwort": "Grüne Pflanzen"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L08",
+   "titel": "Als Mann und Frau",
+   "stellen": [
+    {
+     "text": "1Mo 1,27",
+     "usfm": "GEN.1.27"
+    },
+    {
+     "text": "Gal 3,28",
+     "usfm": "GAL.3.28"
+    },
+    {
+     "text": "1Kor 11,11–12",
+     "usfm": "1CO.11.11-1CO.11.12"
+    },
+    {
+     "text": "Eph 5,21",
+     "usfm": "EPH.5.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "1Mo 1,27",
+     "text": "Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen. Wie sich Texte wie 1Kor 11,3 und Eph 5,21–33 dazu verhalten, lesen die Kirchen verschieden."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Paulus schreibt in 1Kor 11,11–12 zwei Sätze, in denen Frau und Mann die Plätze tauschen. Was ändert der zweite am ersten?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L19",
+   "titel": "Alle warten auf Nahrung",
+   "stellen": [
+    {
+     "text": "1Mo 1,30",
+     "usfm": "GEN.1.30"
+    },
+    {
+     "text": "Ps 145,15–16",
+     "usfm": "PSA.145.15-PSA.145.16"
+    },
+    {
+     "text": "Ps 147,8–9",
+     "usfm": "PSA.147.8-PSA.147.9"
+    },
+    {
+     "text": "Ps 104,21",
+     "usfm": "PSA.104.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Ps 145,15–16",
+     "text": "Alle Augen warten, und Gott gibt Nahrung. In Ps 104,21 gehören auch die Löwen dazu, die nach Beute brüllen. Wie verändert sich dein Bild, wenn du beide Psalmen nebeneinander liest?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Psalm lobt Gott; andere Texte erzählen auch von Hunger (1Mo 12,10)."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L22",
+   "titel": "Siebenmal gut",
+   "stellen": [
+    {
+     "text": "1Mo 1,31",
+     "usfm": "GEN.1.31"
+    },
+    {
+     "text": "1Mo 1,4–25",
+     "usfm": "GEN.1.4-GEN.1.25"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 1",
+     "frage": "Siebenmal sieht Gott, dass etwas gut ist. An welchem der sechs Tage fehlt der Satz im hebräischen Text?",
+     "antwort": "Am zweiten, 1,6–8"
+    },
+    {
+     "art": "beobachten",
+     "text": "Beim siebten Mal steht «sehr gut» (1,31), und zwar über allem zusammen, nicht über dem Menschen allein."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T1-L03",
+   "titel": "Atem in der Nase",
+   "stellen": [
+    {
+     "text": "1Mo 2,7",
+     "usfm": "GEN.2.7"
+    },
+    {
+     "text": "Hiob 27,3",
+     "usfm": "JOB.27.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "1Mo 2,7",
+     "frage": "Wohin bläst Gott dem Menschen den Atem?",
+     "antwort": "In die Nase"
+    },
+    {
+     "art": "beobachten",
+     "text": "Hiob schwört, solange Gottes Atem in seiner Nase sei (Hiob 27,3)."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L10",
+   "titel": "Atem",
+   "stellen": [
+    {
+     "text": "1Mo 2,7",
+     "usfm": "GEN.2.7"
+    },
+    {
+     "text": "Hes 37,5–10",
+     "usfm": "EZK.37.5-EZK.37.10"
+    },
+    {
+     "text": "Apg 17,25",
+     "usfm": "ACT.17.25"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 2,7",
+     "text": "Staub, der zu atmen beginnt."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Hes 37,5–10",
+     "text": "Ein Feld voll Knochen, und dann kommt Wind."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 17,25",
+     "text": "Paulus sagt den Athenern, woher ihr Atem kommt."
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L11",
+   "titel": "Vom Garten zur Stadt",
+   "stellen": [
+    {
+     "text": "1Mo 2,8–17",
+     "usfm": "GEN.2.8-GEN.2.17"
+    },
+    {
+     "text": "1Mo 3,22–24",
+     "usfm": "GEN.3.22-GEN.3.24"
+    },
+    {
+     "text": "Jes 65,17–19",
+     "usfm": "ISA.65.17-ISA.65.19"
+    },
+    {
+     "text": "Hes 47,1–12",
+     "usfm": "EZK.47.1-EZK.47.12"
+    },
+    {
+     "text": "Offb 21,1–8",
+     "usfm": "REV.21.1-REV.21.8"
+    },
+    {
+     "text": "Offb 22,1–5",
+     "usfm": "REV.22.1-REV.22.5"
+    },
+    {
+     "text": "Offb 21,27",
+     "usfm": "REV.21.27"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 3,22–24",
+     "text": "Der Weg zum Baum ist versperrt."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Hes 47,1–12",
+     "text": "Ein Rinnsal unter der Schwelle wird zum Fluss."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welcher Baum steht in 1Mo 2,9 und wieder in Offb 22,2?",
+     "antwort": "Baum des Lebens"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L09",
+   "titel": "Ein Satz verändert sich",
+   "stellen": [
+    {
+     "text": "1Mo 2,16–17",
+     "usfm": "GEN.2.16-GEN.2.17"
+    },
+    {
+     "text": "1Mo 3,1–6",
+     "usfm": "GEN.3.1-GEN.3.6"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Vergleiche 1Mo 2,16–17 mit 3,1–3. Was fügt die Frau zu Gottes Satz hinzu?",
+     "antwort": "Nicht berühren"
+    },
+    {
+     "art": "beobachten",
+     "text": "Die Schlange fragt nach «allen Bäumen», Gott hatte alle bis auf einen freigegeben."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie verändert sich ein Satz, wenn jemand ihn weitererzählt?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L07",
+   "titel": "Wo bist du?",
+   "stellen": [
+    {
+     "text": "1Mo 3,1–24",
+     "usfm": "GEN.3.1-GEN.3.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was macht Gott für die beiden, bevor sie gehen?",
+     "antwort": "Kleider aus Fell, 3,21"
+    },
+    {
+     "art": "beobachten",
+     "text": "Paulus schreibt, durch einen Menschen sei die Sünde in die Welt gekommen (Röm 5,12). Ob und wie Schuld vererbt wird, lehren die Kirchen verschieden; 1Mo 3 sagt dazu nichts."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "«Wo bist du?» ist Gottes erste Frage nach dem Essen (3,9). Was hörst du darin?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L01",
+   "titel": "Schritte im Garten",
+   "stellen": [
+    {
+     "text": "1Mo 3,8–10",
+     "usfm": "GEN.3.8-GEN.3.10"
+    },
+    {
+     "text": "Röm 8,26–27",
+     "usfm": "ROM.8.26-ROM.8.27"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 3,8–10",
+     "text": "Schritte im Garten, und zwei verstecken sich."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Gott fragt: Wo bist du? Was für ein Ton liegt für dich in dieser Frage?"
+    },
+    {
+     "art": "beobachten",
+     "zu": "Röm 8,26",
+     "text": "Paulus schreibt, uns fehlten beim Beten die Worte, und zählt sich selbst dazu; der Geist selbst tritt mit Seufzen für sie ein."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L01",
+   "titel": "Kain und Abel",
+   "stellen": [
+    {
+     "text": "1Mo 4,1–16",
+     "usfm": "GEN.4.1-GEN.4.16"
+    },
+    {
+     "text": "Hebr 11,4",
+     "usfm": "HEB.11.4"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "1Mo 4,4–5 nennt keinen Grund, warum Gott auf Abels Gabe schaut und auf Kains nicht. Hebr 11,4 sagt, Abel habe aus Glauben geopfert."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Gott redet mit Kain vor der Tat und nach der Tat (1Mo 4,6–10). Was fällt dir an diesen beiden Gesprächen auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L01",
+   "titel": "Vor und nach der Flut",
+   "stellen": [
+    {
+     "text": "1Mo 6,5–13",
+     "usfm": "GEN.6.5-GEN.6.13"
+    },
+    {
+     "text": "1Mo 6,17–18",
+     "usfm": "GEN.6.17-GEN.6.18"
+    },
+    {
+     "text": "1Mo 7,21–23",
+     "usfm": "GEN.7.21-GEN.7.23"
+    },
+    {
+     "text": "1Mo 8,21",
+     "usfm": "GEN.8.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "1Mo 6,5 und 8,21 sagen fast dasselbe über das Herz der Menschen, einmal vor der Flut, einmal beim Versprechen danach."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was hat sich zwischen 6,5–7 und 8,21 verändert, was ist gleich geblieben?"
+    },
+    {
+     "art": "hinweis",
+     "text": "In dieser Geschichte sterben Menschen und Tiere (1Mo 7,21–23)."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T1-L04",
+   "titel": "Noah wartet",
+   "stellen": [
+    {
+     "text": "1Mo 8,1–12",
+     "usfm": "GEN.8.1-GEN.8.12"
+    },
+    {
+     "text": "1Mo 8,13–22",
+     "usfm": "GEN.8.13-GEN.8.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was trägt die Taube im Schnabel, als sie am Abend zurückkommt?",
+     "antwort": "Ein frisches Ölbaumblatt, 1Mo 8,11"
+    },
+    {
+     "art": "einstieg",
+     "text": "Ein Vogel fliegt hinaus und findet keinen Platz zum Landen."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Der Boden ist trocken, doch Noah geht erst, als Gott ihn ruft (1Mo 8,13–16). Was könnte in ihm vorgehen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T1-L05",
+   "titel": "Der Bogen in den Wolken",
+   "stellen": [
+    {
+     "text": "1Mo 8,20–22",
+     "usfm": "GEN.8.20-GEN.8.22"
+    },
+    {
+     "text": "1Mo 9,8–17",
+     "usfm": "GEN.9.8-GEN.9.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Der Bogen soll Gott erinnern, von den Menschen sagt der Text das nicht (1Mo 9,15–16). Und der Bund gilt nicht nur Noah, sondern allen Lebewesen auf der Erde (9,10–12)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was bedeutet es für dich, dass Gott sich selbst ein Zeichen setzt?"
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J09-T1",
+   "titel": "Abraham und die Seinen",
+   "stellen": [
+    {
+     "text": "1Mo 13,5–12",
+     "usfm": "GEN.13.5-GEN.13.12"
+    },
+    {
+     "text": "1Mo 16,1–13",
+     "usfm": "GEN.16.1-GEN.16.13"
+    },
+    {
+     "text": "1Mo 18,23–32",
+     "usfm": "GEN.18.23-GEN.18.32"
+    },
+    {
+     "text": "1Mo 26,17–22",
+     "usfm": "GEN.26.17-GEN.26.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 13,5–12",
+     "text": "Der Ältere lässt den Jüngeren zuerst wählen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 16,1–13",
+     "text": "Eine Magd läuft weg, und jemand sieht sie."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 18,23–32",
+     "text": "Abraham handelt mit Gott, von fünfzig bis zehn."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 26,17–22",
+     "text": "Streit um Brunnen, und einer gräbt weiter."
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L01",
+   "titel": "Ein beschnittenes Herz",
+   "stellen": [
+    {
+     "text": "1Mo 17,9–14",
+     "usfm": "GEN.17.9-GEN.17.14"
+    },
+    {
+     "text": "5Mo 10,14–19",
+     "usfm": "DEU.10.14-DEU.10.19"
+    },
+    {
+     "text": "5Mo 30,6",
+     "usfm": "DEU.30.6"
+    },
+    {
+     "text": "Jer 4,3–4",
+     "usfm": "JER.4.3-JER.4.4"
+    },
+    {
+     "text": "Röm 2,28–29",
+     "usfm": "ROM.2.28-ROM.2.29"
+    },
+    {
+     "text": "Röm 4,9–12",
+     "usfm": "ROM.4.9-ROM.4.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "«Beschneidung des Herzens» ist kein Gedanke erst von Paulus; schon 5. Mose und Jeremia reden so."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "In 5Mo 10,16 sollen die Menschen ihr Herz beschneiden, in 5Mo 30,6 tut es Gott. Wie passt das für dich zusammen?"
+    },
+    {
+     "art": "damals",
+     "text": "Beschneidung am achten Tag als Zeichen des Bundes."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L02",
+   "titel": "Abraham lacht",
+   "stellen": [
+    {
+     "text": "1Mo 17,15–19",
+     "usfm": "GEN.17.15-GEN.17.19"
+    },
+    {
+     "text": "Röm 4,18–21",
+     "usfm": "ROM.4.18-ROM.4.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Hundert Jahre alt, und er soll Vater werden."
+    },
+    {
+     "art": "beobachten",
+     "text": "Paulus schreibt, Abraham habe nicht gezweifelt (Röm 4,20). In 1Mo 17,17 lacht Abraham über dieselbe Zusage."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie hörst du Abrahams Lachen in 1Mo 17,17?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T2-L01",
+   "titel": "Dreimal Lachen",
+   "stellen": [
+    {
+     "text": "1Mo 17,17–19",
+     "usfm": "GEN.17.17-GEN.17.19"
+    },
+    {
+     "text": "1Mo 18,1–15",
+     "usfm": "GEN.18.1-GEN.18.15"
+    },
+    {
+     "text": "1Mo 21,1–7",
+     "usfm": "GEN.21.1-GEN.21.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Dreimal wird gelacht: Abraham lacht (1Mo 17,17), Sara lacht für sich und streitet es ab (18,12–15), nach der Geburt sagt sie, Gott habe ihr ein Lachen bereitet (21,6). Isaaks Name klingt hebräisch wie ‹er lacht›."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie klingt jedes dieser Lachen für dich?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L12",
+   "titel": "Durst",
+   "stellen": [
+    {
+     "text": "1Mo 24,11–20",
+     "usfm": "GEN.24.11-GEN.24.20"
+    },
+    {
+     "text": "Joh 4,6–9",
+     "usfm": "JHN.4.6-JHN.4.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 24,17–20",
+     "text": "Sie gibt nicht nur ihm zu trinken, sondern auch den Kamelen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Joh 4,6–9",
+     "text": "Jesus ist müde und bittet eine Fremde um Wasser."
+    },
+    {
+     "art": "damals",
+     "text": "Nach 1Mo 24,11 gehen am Abend die Frauen hinaus, um Wasser zu schöpfen."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L01",
+   "titel": "Zwei Brüder und ein Topf Linsen",
+   "stellen": [
+    {
+     "text": "1Mo 25,19–34",
+     "usfm": "GEN.25.19-GEN.25.34"
+    },
+    {
+     "text": "5Mo 21,17",
+     "usfm": "DEU.21.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Isaak liebt Esau, Rebekka liebt Jakob (25,28). Für Isaak steht ein Grund da, für Rebekka nicht. Was fällt dir dazu ein?"
+    },
+    {
+     "art": "damals",
+     "text": "Nach 5Mo 21,17 erhält der Erstgeborene den doppelten Erbteil."
+    },
+    {
+     "art": "einstieg",
+     "text": "Zwei Brüder, ein Topf Linsen und ein Recht, das man nicht essen kann."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L11",
+   "titel": "Jakobs Weg in sechs Stationen",
+   "stellen": [
+    {
+     "text": "1Mo 25,27–34",
+     "usfm": "GEN.25.27-GEN.25.34"
+    },
+    {
+     "text": "1Mo 27,1–29",
+     "usfm": "GEN.27.1-GEN.27.29"
+    },
+    {
+     "text": "1Mo 28,10–22",
+     "usfm": "GEN.28.10-GEN.28.22"
+    },
+    {
+     "text": "1Mo 29,15–30",
+     "usfm": "GEN.29.15-GEN.29.30"
+    },
+    {
+     "text": "1Mo 32,23–33",
+     "usfm": "GEN.32.22-GEN.32.32"
+    },
+    {
+     "text": "1Mo 33,1–11",
+     "usfm": "GEN.33.1-GEN.33.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Jahre ist Jakob bei Laban?",
+     "antwort": "Zwanzig, 31,41"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie oft verneigt sich Jakob vor Esau?",
+     "antwort": "Siebenmal, 33,3"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer begräbt Isaak?",
+     "antwort": "Esau und Jakob, 35,29"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L02",
+   "titel": "Jakob holt sich den Segen",
+   "stellen": [
+    {
+     "text": "1Mo 27,1–29",
+     "usfm": "GEN.27.1-GEN.27.29"
+    },
+    {
+     "text": "1Mo 25,23",
+     "usfm": "GEN.25.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein blinder Vater tastet, riecht und zweifelt."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was verrät Jakob beinahe?",
+     "antwort": "Seine Stimme, 27,22"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Erzähler urteilt hier nicht; Isaak nennt es Betrug (27,35)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Isaak fragt mehrmals nach. Was weiss er, was ahnt er?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L06",
+   "titel": "Fünf Sinne",
+   "stellen": [
+    {
+     "text": "1Mo 27,1",
+     "usfm": "GEN.27.1"
+    },
+    {
+     "text": "1Mo 27,18–27",
+     "usfm": "GEN.27.18-GEN.27.27"
+    },
+    {
+     "text": "Joh 20,24–29",
+     "usfm": "JHN.20.24-JHN.20.29"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein alter Mann sieht nichts mehr und prüft mit Ohren, Händen, Mund und Nase."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welcher Sinn sagt Isaak die Wahrheit, welcher täuscht ihn (1Mo 27,22)?",
+     "antwort": "Das Hören sagt Jakob, das Tasten sagt Esau"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Thomas will sehen und anfassen (Joh 20,25). Jesus kommt und bietet es ihm an. Was fällt dir daran auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L03",
+   "titel": "Esau weint",
+   "stellen": [
+    {
+     "text": "1Mo 27,30–45",
+     "usfm": "GEN.27.30-GEN.27.45"
+    },
+    {
+     "text": "1Mo 28,1–5",
+     "usfm": "GEN.28.1-GEN.28.5"
+    },
+    {
+     "text": "1Mo 31,41",
+     "usfm": "GEN.31.41"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Esau fragt, ob der Vater nur einen Segen hat (27,38). Was hörst du in Isaaks Antwort (27,39–40)?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Rebekka rechnet mit ein paar Tagen (27,44). Wie viele Jahre ist Jakob dann bei Laban?",
+     "antwort": "Zwanzig, 31,41"
+    },
+    {
+     "art": "einstieg",
+     "text": "Der starke Jäger weint laut."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L04",
+   "titel": "Jakobs Traum in Bet-El",
+   "stellen": [
+    {
+     "text": "1Mo 28,10–22",
+     "usfm": "GEN.28.10-GEN.28.22"
+    },
+    {
+     "text": "1Mo 35,7",
+     "usfm": "GEN.35.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Auf der Flucht, ein Stein unter dem Kopf, und dann ein Traum."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie hiess Bet-El vorher?",
+     "antwort": "Lus, 28,19"
+    },
+    {
+     "art": "beobachten",
+     "text": "Gott verspricht Land, Nachkommen, Schutz und Rückkehr (28,13–15); der Betrug kommt nicht zur Sprache. Erst nach dem Aufwachen merkt Jakob, dass Gott an diesem Ort ist, und er erschrickt (28,16–17)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Gott sagt: Ich bin mit dir. Jakob antwortet mit einem Wenn (28,20–22). Wie hörst du dieses Wenn?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L06",
+   "titel": "Lea statt Rahel",
+   "stellen": [
+    {
+     "text": "1Mo 29,1–30",
+     "usfm": "GEN.29.1-GEN.29.30"
+    },
+    {
+     "text": "1Mo 29,31–35",
+     "usfm": "GEN.29.31-GEN.29.35"
+    },
+    {
+     "text": "1Mo 27,35",
+     "usfm": "GEN.27.35"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Laban sagt, man gebe hier nicht die Jüngere vor der Erstgeborenen (29,26). Jakob, der Jüngere, hat es umgekehrt gemacht. Sein Vorwurf (29,25) hat denselben hebräischen Wortstamm wie «Betrug» in 27,35."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was Lea in dieser Nacht denkt, steht nicht da. Was erfährst du in 29,31–35?"
+    },
+    {
+     "art": "einstieg",
+     "text": "Sieben Jahre Arbeit, und am Morgen ist es Lea."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L08",
+   "titel": "Jakob bricht auf",
+   "stellen": [
+    {
+     "text": "1Mo 31,1–20",
+     "usfm": "GEN.31.1-GEN.31.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In 31,19 stiehlt Rahel die Hausgötter; in 31,20 stiehlt Jakob, wörtlich, Labans Herz: Er täuscht ihn."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Rahel und Lea antworten gemeinsam (31,14–16). Wie siehst du nach ihren Worten den Aufbruch?"
+    },
+    {
+     "art": "einstieg",
+     "text": "Alle packen, und niemand sagt Laban etwas."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L09",
+   "titel": "Der Steinhaufen",
+   "stellen": [
+    {
+     "text": "1Mo 31,21–54",
+     "usfm": "GEN.31.21-GEN.31.54"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Laban und Jakob häufen Steine auf und essen daran (31,46–52). Was trennt der Haufen, was verbindet er?"
+    },
+    {
+     "art": "damals",
+     "text": "Hausgötter waren kleine Götterfiguren; warum Rahel sie nimmt, sagt der Text nicht."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wo versteckt Rahel die Figuren?",
+     "antwort": "Im Kamelsattel, 31,34"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T2-L10",
+   "titel": "Jakob und Esau treffen sich wieder",
+   "stellen": [
+    {
+     "text": "1Mo 32,4–33",
+     "usfm": "GEN.32.3-GEN.32.32"
+    },
+    {
+     "text": "1Mo 33,1–17",
+     "usfm": "GEN.33.1-GEN.33.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Vierhundert Männer kommen Jakob entgegen, und der Bruder, den er betrogen hat, beginnt zu laufen."
+    },
+    {
+     "art": "beobachten",
+     "text": "Nach der Nacht nennt Jakob den Ort «Gesicht Gottes» (32,31). Dann sagt er, Esaus Gesicht zu sehen sei, wie Gottes Gesicht zu sehen (33,10). Das Wort «vergeben» fällt nicht; der Text zeigt Laufen, Umarmen, Weinen (33,4)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jakob kündigt an, nach Seir zu kommen, und zieht nach Sukkot (33,14–17). Was ist zwischen den Brüdern geklärt, was bleibt offen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L03",
+   "titel": "Josef in der Grube",
+   "stellen": [
+    {
+     "text": "1Mo 37,3–4",
+     "usfm": "GEN.37.3-GEN.37.4"
+    },
+    {
+     "text": "1Mo 37,12–28",
+     "usfm": "GEN.37.12-GEN.37.28"
+    },
+    {
+     "text": "1Mo 39,2",
+     "usfm": "GEN.39.2"
+    },
+    {
+     "text": "1Mo 45,5",
+     "usfm": "GEN.45.5"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In 1Mo 37 kommt Gott nicht vor; erst 39,2 sagt, der HERR sei mit Josef, und da ist er schon Sklave."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Warum erfährst du das erst in Ägypten und nicht schon in der Grube?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Josef selbst sagt später, Gott habe ihn vorausgesandt (45,5)."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L04",
+   "titel": "Josefs Kleider",
+   "stellen": [
+    {
+     "text": "1Mo 37,3",
+     "usfm": "GEN.37.3"
+    },
+    {
+     "text": "1Mo 37,31–33",
+     "usfm": "GEN.37.31-GEN.37.33"
+    },
+    {
+     "text": "1Mo 39,12–13",
+     "usfm": "GEN.39.12-GEN.39.13"
+    },
+    {
+     "text": "1Mo 41,14",
+     "usfm": "GEN.41.14"
+    },
+    {
+     "text": "1Mo 41,42",
+     "usfm": "GEN.41.42"
+    },
+    {
+     "text": "1Mo 45,22",
+     "usfm": "GEN.45.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 37,3",
+     "text": "Ein Geschenk, das Streit bringt."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 37,31–33",
+     "text": "Der Vater erkennt das Gewand."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 39,12–13",
+     "text": "Ein Kleid bleibt zurück."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 41,14",
+     "text": "Aus dem Loch, rasiert und umgezogen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 41,42",
+     "text": "Der Pharao kleidet ihn neu."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 45,22",
+     "text": "Nun verschenkt Josef Kleider."
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L03",
+   "titel": "Josef und die Träume",
+   "stellen": [
+    {
+     "text": "1Mo 37,5–11",
+     "usfm": "GEN.37.5-GEN.37.11"
+    },
+    {
+     "text": "1Mo 41,15–16",
+     "usfm": "GEN.41.15-GEN.41.16"
+    },
+    {
+     "text": "1Mo 42,6–9",
+     "usfm": "GEN.42.6-GEN.42.9"
+    },
+    {
+     "text": "1Mo 45,4–8",
+     "usfm": "GEN.45.4-GEN.45.8"
+    },
+    {
+     "text": "1Mo 50,20",
+     "usfm": "GEN.50.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Mo 37,5–11",
+     "text": "Ein Bruder erzählt einen Traum, den keiner hören will."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Mo 42,6–9",
+     "text": "Sie verneigen sich, und nur einer erinnert sich an den Traum."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "1Mo 45,5–8",
+     "text": "Josef sagt, Gott habe ihn geschickt. Verkauft haben ihn die Brüder. Kann beides stimmen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L05",
+   "titel": "Das Körbchen und die Arche",
+   "stellen": [
+    {
+     "text": "2Mo 2,1–10",
+     "usfm": "EXO.2.1-EXO.2.10"
+    },
+    {
+     "text": "1Mo 6,14",
+     "usfm": "GEN.6.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Das hebräische Wort für das Körbchen (teva) steht in der Bibel sonst nur für Noahs Arche; beide werden abgedichtet (1Mo 6,14; 2Mo 2,3)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welche Szenen aus der Flutgeschichte kommen dir bei 2Mo 2,1–10 in den Sinn, und wo hinkt der Vergleich?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L06",
+   "titel": "Wer rettet das Kind Mose?",
+   "stellen": [
+    {
+     "text": "2Mo 2,5–10",
+     "usfm": "EXO.2.5-EXO.2.10"
+    },
+    {
+     "text": "2Mo 1,15–22",
+     "usfm": "EXO.1.15-EXO.1.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wer bezahlt Moses Mutter dafür, dass sie ihr eigenes Kind stillt?",
+     "antwort": "Die Tochter des Pharao, 2,9"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "2Mo 1,15–2,10",
+     "text": "Gott wird in 2,1–10 nicht erwähnt. Wer handelt in diesen Versen, und was könnte jede Person dabei bewegen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T2-L06",
+   "titel": "Mose am Brunnen",
+   "stellen": [
+    {
+     "text": "2Mo 2,11–22",
+     "usfm": "EXO.2.11-EXO.2.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Flüchtling setzt sich an einen Brunnen, und sieben Schwestern kommen mit ihren Schafen."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wofür halten die Schwestern Mose?",
+     "antwort": "Für einen Ägypter, 2Mo 2,19"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Mose ist selbst fremd und verfolgt, als er eingreift (2Mo 2,15–17). Was könnte ihn dazu bewegen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L04",
+   "titel": "Mose hat Einwände",
+   "stellen": [
+    {
+     "text": "2Mo 3,10–14",
+     "usfm": "EXO.3.10-EXO.3.14"
+    },
+    {
+     "text": "2Mo 4,1–17",
+     "usfm": "EXO.4.1-EXO.4.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Mose hat fünf Einwände, und auf jeden bekommt er eine Antwort."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wen bekommt Mose als Sprecher zur Seite?",
+     "antwort": "Aaron, 2Mo 4,14"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Beim letzten Einwand wird Gott zornig und gibt trotzdem Hilfe. Was liest du daraus?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L04",
+   "titel": "Zwei Becher",
+   "stellen": [
+    {
+     "text": "2Mo 12,3–14",
+     "usfm": "EXO.12.3-EXO.12.14"
+    },
+    {
+     "text": "2Mo 13,8",
+     "usfm": "EXO.13.8"
+    },
+    {
+     "text": "Lk 22,14–20",
+     "usfm": "LUK.22.14-LUK.22.20"
+    },
+    {
+     "text": "1Kor 11,23–26",
+     "usfm": "1CO.11.23-1CO.11.26"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Nach Lk 22,15 isst Jesus das Passamahl. Es erinnert an die Befreiung aus Ägypten (2Mo 12,14; 13,8) und wird im Judentum bis heute gefeiert."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Becher nennt Lk 22,14–20?",
+     "antwort": "Zwei, 22,17 und 22,20"
+    },
+    {
+     "art": "beobachten",
+     "text": "Lukas und Paulus schreiben beide: zu meiner Erinnerung (Lk 22,19; 1Kor 11,24–25). Wie Christus im Mahl gegenwärtig ist, verstehen die Kirchen verschieden."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T4-L01",
+   "titel": "Manna",
+   "stellen": [
+    {
+     "text": "2Mo 16,1–5",
+     "usfm": "EXO.16.1-EXO.16.5"
+    },
+    {
+     "text": "2Mo 16,10–21",
+     "usfm": "EXO.16.10-EXO.16.21"
+    },
+    {
+     "text": "2Mo 16,31",
+     "usfm": "EXO.16.31"
+    },
+    {
+     "text": "2Mo 16,35",
+     "usfm": "EXO.16.35"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Am Morgen liegt etwas am Boden, und niemand weiss, was es ist."
+    },
+    {
+     "art": "beobachten",
+     "text": "Wer viel sammelt, hat nichts übrig, wer wenig sammelt, dem fehlt nichts (2Mo 16,18). Aufgespartes verdirbt (16,20)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was verändert sich, wenn man immer nur für den Tag sammeln kann?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T2-L08",
+   "titel": "Müde Arme",
+   "stellen": [
+    {
+     "text": "2Mo 17,8–16",
+     "usfm": "EXO.17.8-EXO.17.16"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Unten wird gekämpft, und oben werden einem Mann die Arme schwer."
+    },
+    {
+     "art": "beobachten",
+     "text": "Mose nimmt den Gottesstab mit auf den Hügel (17,9). Was die erhobenen Hände bedeuten, erklärt der Text nicht."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Worauf sitzt Mose, als ihm die Arme schwer werden?",
+     "antwort": "Auf einem Stein, 17,12"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L10",
+   "titel": "Aufatmen am siebten Tag",
+   "stellen": [
+    {
+     "text": "2Mo 23,12",
+     "usfm": "EXO.23.12"
+    },
+    {
+     "text": "Mk 6,30–32",
+     "usfm": "MRK.6.30-MRK.6.32"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "2Mo 23,12",
+     "text": "Der siebte Tag wird mit dem Aufatmen von Rind, Esel, Sklavenkind und Fremdem begründet."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Mk 6,31",
+     "text": "So viele Leute, dass nicht einmal Zeit zum Essen bleibt."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wer kommt in deiner Umgebung selten zum Ausruhen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L07",
+   "titel": "Zweimal Gold",
+   "stellen": [
+    {
+     "text": "2Mo 32,1–6",
+     "usfm": "EXO.32.1-EXO.32.6"
+    },
+    {
+     "text": "2Mo 35,30–35",
+     "usfm": "EXO.35.30-EXO.35.35"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Zweimal Gold im selben Buch: In 2Mo 32 wird daraus ein Kalb, in 2Mo 35 arbeitet Bezalel damit am Heiligtum, erfüllt mit Gottes Geist."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Gleiches Material, gleiche Handwerkskunst: Worin liegt für dich der Unterschied?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L01",
+   "titel": "Mose will Gott sehen",
+   "stellen": [
+    {
+     "text": "2Mo 33,7–23",
+     "usfm": "EXO.33.7-EXO.33.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In 33,11 reden die beiden von Angesicht zu Angesicht, in 33,20 kann niemand Gottes Gesicht sehen. Vers 11 erklärt sein Bild gleich selbst: wie jemand mit seinem Freund redet. Wie beides zusammengeht, wird verschieden erklärt."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Womit deckt Gott Mose zu?",
+     "antwort": "Mit seiner Hand, 33,22"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Mose darf nur hinterhersehen. Was sieht man von jemandem, der schon vorbei ist?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L08",
+   "titel": "Wer kann was?",
+   "stellen": [
+    {
+     "text": "2Mo 35,30–35",
+     "usfm": "EXO.35.30-EXO.35.35"
+    },
+    {
+     "text": "1Kön 5,20",
+     "usfm": "1KI.5.6"
+    },
+    {
+     "text": "1Kön 7,13–14",
+     "usfm": "1KI.7.13-1KI.7.14"
+    },
+    {
+     "text": "1Chr 12,33",
+     "usfm": "1CH.12.32"
+    },
+    {
+     "text": "1Chr 15,22",
+     "usfm": "1CH.15.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "In diesen Versen können Menschen Verschiedenes: Gold, Holz und Stoffe verarbeiten und andere darin unterrichten (Bezalel und Oholiab), Bäume fällen (die Sidonier), Bronze giessen (Hiram), singen (Kenanja), die Zeiten verstehen (die Leute aus Issachar)."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "2Mo 35,31–34",
+     "text": "Gottes Geist und Handwerk stehen hier in einem Satz. Was fällt dir daran auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L06",
+   "titel": "Laubhütten",
+   "stellen": [
+    {
+     "text": "3Mo 23,39–43",
+     "usfm": "LEV.23.39-LEV.23.43"
+    },
+    {
+     "text": "Neh 8,13–18",
+     "usfm": "NEH.8.13-NEH.8.18"
+    },
+    {
+     "text": "Joh 7,1–13",
+     "usfm": "JHN.7.1-JHN.7.13"
+    },
+    {
+     "text": "Joh 7,37–39",
+     "usfm": "JHN.7.37-JHN.7.39"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "3Mo 23,39–43",
+     "text": "Sieben Tage wohnen unter Zweigen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Neh 8,13–18",
+     "text": "Auf Dächern, in Höfen, auf Plätzen: überall Hütten."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Joh 7,37–39",
+     "text": "Am letzten Festtag ruft einer vom Durst."
+    },
+    {
+     "art": "beobachten",
+     "text": "Auch die Menge, Jesus und seine Brüder sind Juden. Mit «die Juden» in Joh 7,13 können darum nicht alle gemeint sein."
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L11",
+   "titel": "Fische, Gurken und Melonen",
+   "stellen": [
+    {
+     "text": "4Mo 11,4–15",
+     "usfm": "NUM.11.4-NUM.11.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "4Mo 11,4–6",
+     "text": "Sie erinnern sich an Fische, Gurken und Melonen. Woran erinnern sie sich nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L07",
+   "titel": "Zwei Berichte über dasselbe Land",
+   "stellen": [
+    {
+     "text": "4Mo 13,27–33",
+     "usfm": "NUM.13.27-NUM.13.33"
+    },
+    {
+     "text": "4Mo 14,6–10",
+     "usfm": "NUM.14.6-NUM.14.10"
+    },
+    {
+     "text": "Ps 56,4–5",
+     "usfm": "PSA.56.3-PSA.56.4"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "4Mo 13,33",
+     "frage": "Womit vergleichen sich die Kundschafter?",
+     "antwort": "Heuschrecken"
+    },
+    {
+     "art": "beobachten",
+     "text": "Alle sehen dasselbe Land und dieselben Städte, und es entstehen zwei Berichte. Josua und Kaleb begründen ihren Mut damit, dass der HERR mit ihnen ist (14,9)."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Ps 56,4–5",
+     "text": "Angst und Vertrauen stehen hier dicht beieinander. Kennst du beides zugleich?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L05",
+   "titel": "Hände auflegen",
+   "stellen": [
+    {
+     "text": "4Mo 27,18–23",
+     "usfm": "NUM.27.18-NUM.27.23"
+    },
+    {
+     "text": "5Mo 34,9",
+     "usfm": "DEU.34.9"
+    },
+    {
+     "text": "Mk 10,16",
+     "usfm": "MRK.10.16"
+    },
+    {
+     "text": "Apg 6,1–6",
+     "usfm": "ACT.6.1-ACT.6.6"
+    },
+    {
+     "text": "Apg 13,1–3",
+     "usfm": "ACT.13.1-ACT.13.3"
+    },
+    {
+     "text": "1Tim 5,22",
+     "usfm": "1TI.5.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Die Hand auflegen ist eine Geste mit mehreren Bedeutungen: einsetzen (Josua, 4Mo 27,18–23), segnen (Kinder, Mk 10,16), beauftragen (Apg 6,6; 13,3), für Kranke beten (Apg 28,8)."
+    },
+    {
+     "art": "beobachten",
+     "text": "In 4Mo 27,18 hat Josua den Geist schon, bevor Mose ihm die Hand auflegt; 5Mo 34,9 verbindet beides anders."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L11",
+   "titel": "Die Liebe Gottes",
+   "stellen": [
+    {
+     "text": "5Mo 7,7–9",
+     "usfm": "DEU.7.7-DEU.7.9"
+    },
+    {
+     "text": "Jer 31,3",
+     "usfm": "JER.31.3"
+    },
+    {
+     "text": "Mt 5,43–45",
+     "usfm": "MAT.5.43-MAT.5.45"
+    },
+    {
+     "text": "Röm 5,8",
+     "usfm": "ROM.5.8"
+    },
+    {
+     "text": "1Joh 4,7–8",
+     "usfm": "1JN.4.7-1JN.4.8"
+    },
+    {
+     "text": "Joh 13,34–35",
+     "usfm": "JHN.13.34-JHN.13.35"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "5Mo 7,7",
+     "frage": "Welchen Grund für Gottes Wahl schliesst der Text ausdrücklich aus?",
+     "antwort": "Dass Israel grösser wäre als andere Völker"
+    },
+    {
+     "art": "beobachten",
+     "text": "Angesprochen ist Israel; als Grund steht nur da, dass Gott liebt und seinen Eid hält (7,8)."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mt 5,45",
+     "text": "Warum nimmt Jesus Sonne und Regen als Beispiel für Gottes Umgang mit Menschen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L06",
+   "titel": "Womit die Bibel schreibt",
+   "stellen": [
+    {
+     "text": "5Mo 17,18",
+     "usfm": "DEU.17.18"
+    },
+    {
+     "text": "Jer 36,18–23",
+     "usfm": "JER.36.18-JER.36.23"
+    },
+    {
+     "text": "2Tim 4,13",
+     "usfm": "2TI.4.13"
+    },
+    {
+     "text": "Hiob 19,23–24",
+     "usfm": "JOB.19.23-JOB.19.24"
+    },
+    {
+     "text": "Lk 4,17–20",
+     "usfm": "LUK.4.17-LUK.4.20"
+    },
+    {
+     "text": "Ps 119,105",
+     "usfm": "PSA.119.105"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Tinte auf eine Rolle (Jer 36,18), Pergamente im Gepäck (2Tim 4,13), Blei und Fels als Wunsch (Hiob 19,23–24), eine Rolle zum Aufrollen (Lk 4,17–20)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was macht König Jojakim in Jer 36,23 mit der Rolle?",
+     "antwort": "Er lässt sie Stück für Stück abschneiden und verbrennt sie."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Ps 119,105",
+     "text": "Wie weit leuchtet eine Lampe für den Fuss?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L08",
+   "titel": "Die vergessene Garbe, der wachsende Same",
+   "stellen": [
+    {
+     "text": "5Mo 24,19",
+     "usfm": "DEU.24.19"
+    },
+    {
+     "text": "Mk 4,26–29",
+     "usfm": "MRK.4.26-MRK.4.29"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "5Mo 24,19",
+     "frage": "Für wen bleibt die vergessene Garbe liegen?",
+     "antwort": "Fremde, Waise und Witwe"
+    },
+    {
+     "art": "einstieg",
+     "zu": "Mk 4,26–29",
+     "text": "Einer sät, schläft, steht auf, und weiss nicht, wie es wächst."
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J09-T2",
+   "titel": "Frauen im Land",
+   "stellen": [
+    {
+     "text": "Jos 2,1–15",
+     "usfm": "JOS.2.1-JOS.2.15"
+    },
+    {
+     "text": "Ri 4,4–9",
+     "usfm": "JDG.4.4-JDG.4.9"
+    },
+    {
+     "text": "Rut 1,14–18",
+     "usfm": "RUT.1.14-RUT.1.18"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Jos 2,1–15",
+     "text": "Zwei Fremde auf dem Dach, versteckt unter Flachs."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Ri 4,4–9",
+     "text": "Der Heerführer geht nur, wenn sie mitkommt."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Rut 1,14–18",
+     "text": "Eine kehrt um, eine bleibt."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L01",
+   "titel": "Gideon fragt zurück",
+   "stellen": [
+    {
+     "text": "Ri 6,1–6",
+     "usfm": "JDG.6.1-JDG.6.6"
+    },
+    {
+     "text": "Ri 6,11–24",
+     "usfm": "JDG.6.11-JDG.6.24"
+    },
+    {
+     "text": "Ri 6,25–32",
+     "usfm": "JDG.6.25-JDG.6.32"
+    },
+    {
+     "text": "Ri 6,36–40",
+     "usfm": "JDG.6.36-JDG.6.40"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Der Engel sagt, Gott sei mit Gideon. Gideon fragt zurück, warum dann alles so gekommen ist (Ri 6,13). Welche Antwort bekommt er, und welche nicht?"
+    },
+    {
+     "art": "einstieg",
+     "text": "Einer drischt heimlich Weizen und wird als Held angesprochen."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L02",
+   "titel": "Der Traum vom Gerstenbrot",
+   "stellen": [
+    {
+     "text": "Ri 7,1–22",
+     "usfm": "JDG.7.1-JDG.7.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Gott rechnet mit Gideons Angst: Er soll mit seinem Diener hinuntergehen und zuhören (Ri 7,10–11). Mut bekommt er durch den Traum eines Feindes (7,13–15)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was rollt in diesem Traum ins Lager?",
+     "antwort": "Ein Laib Gerstenbrot, Ri 7,13"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L05",
+   "titel": "Engel als Boten",
+   "stellen": [
+    {
+     "text": "Ri 13,2–23",
+     "usfm": "JDG.13.2-JDG.13.23"
+    },
+    {
+     "text": "2Kön 6,8–23",
+     "usfm": "2KI.6.8-2KI.6.23"
+    },
+    {
+     "text": "Apg 12,6–11",
+     "usfm": "ACT.12.6-ACT.12.11"
+    },
+    {
+     "text": "Mt 28,1–7",
+     "usfm": "MAT.28.1-MAT.28.7"
+    },
+    {
+     "text": "Hebr 1,14",
+     "usfm": "HEB.1.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Ri 13,2–23",
+     "text": "Ein Fremder bringt eine Nachricht und will seinen Namen nicht sagen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "2Kön 6,8–23",
+     "text": "Einer sieht die Pferde vor der Stadt, der andere sieht mehr."
+    },
+    {
+     "art": "damals",
+     "text": "Das hebräische und das griechische Wort für Engel heissen zuerst einfach Bote."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L07",
+   "titel": "Rut geht mit",
+   "stellen": [
+    {
+     "text": "Rut 1,8–18",
+     "usfm": "RUT.1.8-RUT.1.18"
+    },
+    {
+     "text": "Rut 1,22",
+     "usfm": "RUT.1.22"
+    },
+    {
+     "text": "Rut 2,2–3",
+     "usfm": "RUT.2.2-RUT.2.3"
+    },
+    {
+     "text": "3Mo 19,9–10",
+     "usfm": "LEV.19.9-LEV.19.10"
+    },
+    {
+     "text": "5Mo 24,19",
+     "usfm": "DEU.24.19"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Was bei der Ernte liegen bleibt, gehört nach 3Mo 19,9–10 und 5Mo 24,19 den Armen, Fremden, Waisen und Witwen. Rut ist arm, fremd und Witwe."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Rut 1,8–18",
+     "text": "Noomi schickt Rut mehrmals zurück. Was verrät der Text über Ruts Gründe zu bleiben, was nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L08",
+   "titel": "Rut fragt Boas",
+   "stellen": [
+    {
+     "text": "Rut 2,4–13",
+     "usfm": "RUT.2.4-RUT.2.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Rut 2,10–13",
+     "text": "Rut fragt Boas, warum er sie beachtet, obwohl sie eine Fremde ist. Was antwortet er, und was an seiner Antwort könnte sie getröstet haben?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Als was wird Rut Boas vorgestellt?",
+     "antwort": "Als junge Frau aus Moab, 2,6"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T1-L08",
+   "titel": "Rut und Boas",
+   "stellen": [
+    {
+     "text": "Rut 2,12",
+     "usfm": "RUT.2.12"
+    },
+    {
+     "text": "Rut 3,1–13",
+     "usfm": "RUT.3.1-RUT.3.13"
+    },
+    {
+     "text": "Rut 4,9–17",
+     "usfm": "RUT.4.9-RUT.4.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Ein Löser ist ein naher Verwandter, der für die Familie einsteht und zum Beispiel ihr Land zurückkauft."
+    },
+    {
+     "art": "beobachten",
+     "text": "Boas spricht von der Zuflucht unter Gottes Flügeln (Rut 2,12). In 3,9 bittet Rut ihn, seinen ‹Flügel› über sie zu breiten: Dasselbe hebräische Wort meint auch den Gewandzipfel."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L09",
+   "titel": "Vier Fragen an Hanna",
+   "stellen": [
+    {
+     "text": "1Sam 1,1–8",
+     "usfm": "1SA.1.1-1SA.1.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Der Text bewertet Elkanas Worte nicht."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "1Sam 1,8",
+     "text": "Elkana stellt Hanna vier Fragen. Lies sie einmal so, als wärst du Hanna. Wie klingen sie?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L10",
+   "titel": "Hanna betet",
+   "stellen": [
+    {
+     "text": "1Sam 1,9–20",
+     "usfm": "1SA.1.9-1SA.1.20"
+    },
+    {
+     "text": "1Sam 1,26–28",
+     "usfm": "1SA.1.26-1SA.1.28"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Hannas Gesicht ändert sich (1,18), bevor sich ihre Lage ändert (1,20)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was ist zwischen 1,10 und 1,18 geschehen, das Hanna wieder essen lässt?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Der Text erzählt von Hanna. Er verspricht nicht, dass jede Bitte so ausgeht."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L12",
+   "titel": "Samuel hört eine Stimme",
+   "stellen": [
+    {
+     "text": "1Sam 3,1–18",
+     "usfm": "1SA.3.1-1SA.3.18"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Eine Stimme in der Nacht, und dreimal läuft der Junge zu Eli."
+    },
+    {
+     "art": "damals",
+     "text": "Samuel schläft im Heiligtum bei der Lade, nicht zu Hause (3,3)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Beim wievielten Mal versteht Eli, wer ruft?",
+     "antwort": "Beim dritten, 3,8"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "1Sam 3,11–18",
+     "text": "Samuel fürchtet sich am Morgen, Eli zu sagen, was er gehört hat. Was macht diese Botschaft schwer, für ihn und für Eli?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L06",
+   "titel": "Was ein König nehmen wird",
+   "stellen": [
+    {
+     "text": "1Sam 8,4–22",
+     "usfm": "1SA.8.4-1SA.8.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Volk will einen König und hört vorher den Preis."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Samuel zählt auf, was ein König nehmen wird. Was fällt dir an dieser Liste auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J09-T4",
+   "titel": "Samuel, Saul, David",
+   "stellen": [
+    {
+     "text": "1Sam 8,4–22",
+     "usfm": "1SA.8.4-1SA.8.22"
+    },
+    {
+     "text": "1Sam 10,20–24",
+     "usfm": "1SA.10.20-1SA.10.24"
+    },
+    {
+     "text": "1Sam 21,11–16",
+     "usfm": "1SA.21.10-1SA.21.15"
+    },
+    {
+     "text": "1Sam 24,1–23",
+     "usfm": "1SA.23.29-1SA.24.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Sam 8,4–22",
+     "text": "Sie wollen einen König und hören, was er kosten wird."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Sam 10,20–24",
+     "text": "Der neue König versteckt sich beim Gepäck."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Sam 21,11–16",
+     "text": "David spielt den Verrückten."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Sam 24,1–23",
+     "text": "Der Verfolger steht ahnungslos in derselben Höhle."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T1-L06",
+   "titel": "Wer sieht was?",
+   "stellen": [
+    {
+     "text": "1Sam 16,7",
+     "usfm": "1SA.16.7"
+    },
+    {
+     "text": "2Kön 6,17",
+     "usfm": "2KI.6.17"
+    },
+    {
+     "text": "Ps 94,9",
+     "usfm": "PSA.94.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Sam 16,7",
+     "text": "Samuel schaut auf die Grösse, Gott anderswohin."
+    },
+    {
+     "art": "einstieg",
+     "zu": "2Kön 6,17",
+     "text": "Ein Diener sieht plötzlich mehr als vorher."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Ps 94,9",
+     "text": "Eine Frage an alle, die meinen, Gott merke nichts."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L14",
+   "titel": "Löwe, Bär und Goliat",
+   "stellen": [
+    {
+     "text": "1Sam 17,32–37",
+     "usfm": "1SA.17.32-1SA.17.37"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "1Sam 17,32–37",
+     "text": "David erzählt von Löwe und Bär, weil Saul ihm den Kampf gegen Goliat nicht zutraut."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "David sagt, der HERR habe ihn vor Löwe und Bär gerettet und werde ihn auch jetzt retten (17,37). Worauf stützt er seine Zuversicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J10-T2",
+   "titel": "Unerwartet",
+   "stellen": [
+    {
+     "text": "1Sam 25,18–33",
+     "usfm": "1SA.25.18-1SA.25.33"
+    },
+    {
+     "text": "1Sam 28,20–25",
+     "usfm": "1SA.28.20-1SA.28.25"
+    },
+    {
+     "text": "2Sam 9,1–13",
+     "usfm": "2SA.9.1-2SA.9.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "1Sam 25,18–33",
+     "text": "Sie kommt mit Broten und hält vierhundert Männer auf."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Sam 28,20–25",
+     "text": "Sie hat Angst vor ihm und kocht ihm trotzdem etwas."
+    },
+    {
+     "art": "einstieg",
+     "zu": "2Sam 9,1–13",
+     "text": "Er rechnet mit dem Schlimmsten und bekommt einen Platz am Tisch."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L01",
+   "titel": "Ein hörendes Herz",
+   "stellen": [
+    {
+     "text": "1Kön 3,5–28",
+     "usfm": "1KI.3.5-1KI.3.28"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er darf sich alles wünschen und bittet um ein hörendes Herz."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Salomo bittet um ein Herz, das hören kann (1Kön 3,9). Was hört er in 3,16–28 heraus?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Die Zusage in 1Kön 3,12–14 gilt Salomo."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L02",
+   "titel": "Ein Haus für Gott",
+   "stellen": [
+    {
+     "text": "1Kön 5,27–32",
+     "usfm": "1KI.5.13-1KI.5.18"
+    },
+    {
+     "text": "1Kön 6,1–7",
+     "usfm": "1KI.6.1-1KI.6.7"
+    },
+    {
+     "text": "1Kön 8,27–30",
+     "usfm": "1KI.8.27-1KI.8.30"
+    },
+    {
+     "text": "1Kön 8,41–43",
+     "usfm": "1KI.8.41-1KI.8.43"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was hört man laut 1Kön 6,7 auf der Baustelle nicht?",
+     "antwort": "Hammer, Meissel, eisernes Werkzeug"
+    },
+    {
+     "art": "damals",
+     "text": "Salomo hebt 30 000 Männer zur Fronarbeit aus (5,27); das wird später zum Streit (12,4)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Salomo weiht ein Haus ein und fragt, ob Gott darin wohnen kann (8,27). Wozu dient es ihm dann?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L03",
+   "titel": "Pferde, Frauen, Gold",
+   "stellen": [
+    {
+     "text": "1Kön 11,1–13",
+     "usfm": "1KI.11.1-1KI.11.13"
+    },
+    {
+     "text": "5Mo 17,14–20",
+     "usfm": "DEU.17.14-DEU.17.20"
+    },
+    {
+     "text": "1Kön 10,14–29",
+     "usfm": "1KI.10.14-1KI.10.29"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Welche drei Dinge soll ein König nach 5Mo 17,16–17 nicht anhäufen?",
+     "antwort": "Pferde, Frauen, Silber und Gold"
+    },
+    {
+     "art": "beobachten",
+     "text": "Daneben 1Kön 10,14–11,4 lesen: Der Bericht über Salomos Glanz zählt genau diese drei auf."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie liest du danach den Bericht über Salomos Reichtum?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L06",
+   "titel": "Der zerrissene Mantel",
+   "stellen": [
+    {
+     "text": "1Kön 11,29–39",
+     "usfm": "1KI.11.29-1KI.11.39"
+    },
+    {
+     "text": "1Kön 12,26–33",
+     "usfm": "1KI.12.26-1KI.12.33"
+    },
+    {
+     "text": "2Mo 32,4",
+     "usfm": "EXO.32.4"
+    },
+    {
+     "text": "1Kön 13,1–6",
+     "usfm": "1KI.13.1-1KI.13.6"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein neuer Mantel, in zwölf Stücke gerissen."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wovor fürchtet sich Jerobeam in 1Kön 12,27?",
+     "antwort": "Dass das Volk zu Rehabeam zurückkehrt und ihn tötet"
+    },
+    {
+     "art": "beobachten",
+     "text": "Sein Satz über die Kälber (12,28) gleicht fast wörtlich 2Mo 32,4."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was hörst du in dieser Wiederholung?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L05",
+   "titel": "Zwei Ratschläge für Rehabeam",
+   "stellen": [
+    {
+     "text": "1Kön 12,1–16",
+     "usfm": "1KI.12.1-1KI.12.16"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein neuer König, zwei Ratschläge, drei Tage Zeit."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was macht den Rat der Jungen für Rehabeam wohl anziehender als den der Alten (1Kön 12,6–11)?"
+    },
+    {
+     "art": "beobachten",
+     "text": "12,15 nennt eine Wendung von Gott her, die Erzählung zeigt Rehabeams eigene Wahl. Der Text lässt beides stehen."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L15",
+   "titel": "Elija kündigt Trockenheit an",
+   "stellen": [
+    {
+     "text": "1Kön 16,29–33",
+     "usfm": "1KI.16.29-1KI.16.33"
+    },
+    {
+     "text": "1Kön 17,1",
+     "usfm": "1KI.17.1"
+    },
+    {
+     "text": "1Kön 17,7",
+     "usfm": "1KI.17.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Ahab lässt für Baal ein Haus und einen Altar bauen (1Kön 16,32). Gleich danach kündigt Elija die Trockenheit an (17,1)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wen trifft die Trockenheit in 1Kön 17 alles?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L16",
+   "titel": "Raben am Bach Kerit",
+   "stellen": [
+    {
+     "text": "1Kön 17,2–9",
+     "usfm": "1KI.17.2-1KI.17.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein versteckter Bach, und zweimal am Tag kommen Raben."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "1Kön 17,5–9",
+     "text": "Der Bach, zu dem Gott Elija schickt, trocknet aus. Wie liest du die Geschichte mit diesem Vers, wie ohne ihn?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Weiter führt der Weg zur Witwe von Zarpat (17,8–16)."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T4-L05",
+   "titel": "Die Witwe von Zarpat",
+   "stellen": [
+    {
+     "text": "1Kön 17,7–16",
+     "usfm": "1KI.17.7-1KI.17.16"
+    },
+    {
+     "text": "1Kön 17,17–24",
+     "usfm": "1KI.17.17-1KI.17.24"
+    },
+    {
+     "text": "Lk 4,25–26",
+     "usfm": "LUK.4.25-LUK.4.26"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Zarpat gehört zu Sidon, ausserhalb Israels. Die Witwe ist Ausländerin, und Elija kommt als Bittsteller."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Sie sagt, dass sie und ihr Sohn danach sterben werden (1Kön 17,12). Elija bittet zuerst um Brot für sich und sagt ihr zu, dass Mehl und Öl nicht ausgehen (17,13–14). Was hättest du an ihrer Stelle getan?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L04",
+   "titel": "Eine Wolke, klein wie eine Hand",
+   "stellen": [
+    {
+     "text": "1Kön 18,1–6",
+     "usfm": "1KI.18.1-1KI.18.6"
+    },
+    {
+     "text": "1Kön 18,41–46",
+     "usfm": "1KI.18.41-1KI.18.46"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Siebenmal schaut einer aufs Meer, dann steigt etwas auf, klein wie eine Hand."
+    },
+    {
+     "art": "beobachten",
+     "text": "Gott hat den Regen schon zugesagt (1Kön 18,1), und trotzdem beugt sich Elija tief zur Erde (18,42)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was fällt dir an diesem Warten auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L05",
+   "titel": "Elija am Horeb",
+   "stellen": [
+    {
+     "text": "1Kön 19,1–14",
+     "usfm": "1KI.19.1-1KI.19.14"
+    },
+    {
+     "text": "1Kön 19,15–21",
+     "usfm": "1KI.19.15-1KI.19.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Elija will nicht mehr leben. Der Engel hält ihm keine Rede: Er rührt ihn an, und da sind Brot und Wasser, zweimal (1Kön 19,4–7)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Zweimal stellt Gott dieselbe Frage, und zweimal antwortet Elija gleich (19,9–14). Was hat sich dazwischen verändert, was nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L08",
+   "titel": "Nabots Weinberg",
+   "stellen": [
+    {
+     "text": "1Kön 21,1–29",
+     "usfm": "1KI.21.1-1KI.21.29"
+    },
+    {
+     "text": "3Mo 25,23",
+     "usfm": "LEV.25.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein König will einen Garten, und ein Mann sagt Nein."
+    },
+    {
+     "art": "damals",
+     "text": "Nabot verkauft nicht, weil das Land Erbe der Familie ist (1Kön 21,3; 3Mo 25,23)."
+    },
+    {
+     "art": "beobachten",
+     "text": "Elija kündigt dem König Gottes Gericht an, und Ahab beugt sich (21,17–29)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Viele sind an 21,8–14 beteiligt. Wer hätte an welcher Stelle Nein sagen können?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L11",
+   "titel": "Naaman und Gehasi",
+   "stellen": [
+    {
+     "text": "2Kön 5,15–27",
+     "usfm": "2KI.5.15-2KI.5.27"
+    },
+    {
+     "text": "Spr 20,10",
+     "usfm": "PRO.20.10"
+    },
+    {
+     "text": "5Mo 10,17",
+     "usfm": "DEU.10.17"
+    },
+    {
+     "text": "2Mo 23,8",
+     "usfm": "EXO.23.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "2Kön 5,15–27",
+     "text": "Der eine lehnt das Geschenk ab, der andere rennt ihm nach."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was lässt sich Gehasi von Naaman geben?",
+     "antwort": "Zwei Talente Silber, zwei Festkleider"
+    },
+    {
+     "art": "beobachten",
+     "text": "2Mo 23,8 sagt, was Bestechung tut: Sie macht Sehende blind. 5Mo 10,17: Gott nimmt kein Bestechungsgeschenk."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L08",
+   "titel": "Ein Heer geht satt nach Hause",
+   "stellen": [
+    {
+     "text": "2Kön 6,8–23",
+     "usfm": "2KI.6.8-2KI.6.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Heer kommt, um einen einzigen Mann zu fangen, und geht satt wieder nach Hause."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was sollen die Gefangenen nach Elischas Rat bekommen?",
+     "antwort": "Brot und Wasser, 2Kön 6,22"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Zweimal bittet Elischa um offene Augen (6,17.20). Was sehen die einen, was die andern?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L06",
+   "titel": "Hiskija wird krank",
+   "stellen": [
+    {
+     "text": "2Kön 20,1–7",
+     "usfm": "2KI.20.1-2KI.20.7"
+    },
+    {
+     "text": "2Kor 12,7–9",
+     "usfm": "2CO.12.7-2CO.12.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er dreht das Gesicht zur Wand und weint."
+    },
+    {
+     "art": "beobachten",
+     "text": "Zur Heilung gehört ein Umschlag aus Feigen (20,7). Paulus bittet dreimal und bekommt eine andere Antwort (2Kor 12,8–9)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wofür betet Hiskija in 20,3, und was sagt er nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L07",
+   "titel": "Gesandte aus Babel",
+   "stellen": [
+    {
+     "text": "2Kön 20,12–19",
+     "usfm": "2KI.20.12-2KI.20.19"
+    },
+    {
+     "text": "2Chr 32,25–26",
+     "usfm": "2CH.32.25-2CH.32.26"
+    },
+    {
+     "text": "2Chr 32,31",
+     "usfm": "2CH.32.31"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er zeigt den Fremden alles, wirklich alles."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "2Kön 20,19",
+     "text": "Hiskija hört, was seinen Nachkommen droht, und nennt das Wort gut. Wie klingt sein Satz für dich?"
+    },
+    {
+     "art": "beobachten",
+     "text": "2Kön erzählt ohne Urteil; 2Chr 32,31 nennt es eine Prüfung."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L04",
+   "titel": "Die Prophetin Hulda",
+   "stellen": [
+    {
+     "text": "2Kön 22,12–20",
+     "usfm": "2KI.22.12-2KI.22.20"
+    },
+    {
+     "text": "2Kön 23,1–3",
+     "usfm": "2KI.23.1-2KI.23.3"
+    },
+    {
+     "text": "2Kön 23,29–30",
+     "usfm": "2KI.23.29-2KI.23.30"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Die Prophetin Hulda wohnt in Jerusalem. Fünf Männer des Königs gehen zu ihr, und sie antwortet mit einem Gotteswort (22,14–20)."
+    },
+    {
+     "art": "beobachten",
+     "text": "Joschija soll in Frieden begraben werden (22,20), wird aber in Megiddo getötet (23,29). Der Text löst das nicht auf."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L03",
+   "titel": "David tanzt",
+   "stellen": [
+    {
+     "text": "1Chr 15,25–29",
+     "usfm": "1CH.15.25-1CH.15.29"
+    },
+    {
+     "text": "1Chr 16,1–4",
+     "usfm": "1CH.16.1-1CH.16.4"
+    },
+    {
+     "text": "1Chr 16,31–34",
+     "usfm": "1CH.16.31-1CH.16.34"
+    },
+    {
+     "text": "2Sam 6,14–22",
+     "usfm": "2SA.6.14-2SA.6.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Der König tanzt auf der Strasse, und eine schaut vom Fenster aus zu."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer schaut aus dem Fenster?",
+     "antwort": "Michal, 1Chr 15,29"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Alle sehen denselben Tanz. Michal verachtet David dafür. Was könnte sie sehen, was die anderen nicht sehen?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Dazu das Gespräch der beiden in 2Sam 6,20–22."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L09",
+   "titel": "Vierhundert sagen Ja",
+   "stellen": [
+    {
+     "text": "2Chr 18,1–34",
+     "usfm": "2CH.18.1-2CH.18.34"
+    },
+    {
+     "text": "2Chr 19,1–3",
+     "usfm": "2CH.19.1-2CH.19.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Vierhundert sagen Ja, einer sagt, was er gesehen hat."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Joschafat besteht auf einer weiteren Stimme (2Chr 18,6) und zieht dann doch mit (18,28). Was geht dazwischen wohl in ihm vor?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L10",
+   "titel": "Ein König weiss nicht weiter",
+   "stellen": [
+    {
+     "text": "2Chr 20,1–24",
+     "usfm": "2CH.20.1-2CH.20.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein König gibt vor allen zu, dass er nicht weiterweiss."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Joschafat betet vor Familien und Kindern und zeigt seine Ratlosigkeit (2Chr 20,12–13). Wie wirkt das auf dich?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Text führt die Rettung auf Gott zurück; die Angreifer vernichten einander (20,22–23)."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L11",
+   "titel": "Ein Kind, im Tempel versteckt",
+   "stellen": [
+    {
+     "text": "2Chr 22,10–12",
+     "usfm": "2CH.22.10-2CH.22.12"
+    },
+    {
+     "text": "2Chr 24,1–25",
+     "usfm": "2CH.24.1-2CH.24.25"
+    },
+    {
+     "text": "2Kön 12,1–4",
+     "usfm": "2KI.11.21-2KI.12.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Kind, sechs Jahre lang im Tempel versteckt."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Joasch hört erst auf Jojada, dann auf die Oberen (2Chr 24,2.17). Wo zeigt der Text, was er selbst will?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Die Geschichte erzählt von Mord in der Familie (22,10) und von einer Steinigung (24,21)."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L04",
+   "titel": "Ein Fest einen Monat zu spät",
+   "stellen": [
+    {
+     "text": "2Chr 30,1–3",
+     "usfm": "2CH.30.1-2CH.30.3"
+    },
+    {
+     "text": "2Chr 30,10–11",
+     "usfm": "2CH.30.10-2CH.30.11"
+    },
+    {
+     "text": "2Chr 30,17–20",
+     "usfm": "2CH.30.17-2CH.30.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Das Fest kommt einen Monat zu spät, und die Boten werden ausgelacht."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Warum feiern sie das Passa erst im zweiten Monat?",
+     "antwort": "Zu wenige Priester waren bereit, und das Volk war nicht versammelt, 30,3"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "2Chr 30,18–20",
+     "text": "Viele essen gegen die Vorschrift, Hiskija betet für sie, und Gott erhört ihn (30,20). Wofür genau bittet er?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L05",
+   "titel": "Hiskija und Sanherib",
+   "stellen": [
+    {
+     "text": "2Chr 32,1–23",
+     "usfm": "2CH.32.1-2CH.32.23"
+    },
+    {
+     "text": "2Kön 18,13–16",
+     "usfm": "2KI.18.13-2KI.18.16"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "2Chr 32 erzählt die Rettung Jerusalems, 2Kön 18,14–16 auch, dass Hiskija Tribut zahlt."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was lässt Hiskija mit den Quellen vor der Stadt machen?",
+     "antwort": "Zuschütten, 2Chr 32,3–4"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Hiskija baut Mauern und betet. Wie gehört das hier zusammen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L02",
+   "titel": "Joschija und das gefundene Buch",
+   "stellen": [
+    {
+     "text": "2Chr 34,1–33",
+     "usfm": "2CH.34.1-2CH.34.33"
+    },
+    {
+     "text": "2Kön 22,8–20",
+     "usfm": "2KI.22.8-2KI.22.20"
+    },
+    {
+     "text": "2Kön 23,20–25",
+     "usfm": "2KI.23.20-2KI.23.25"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Beim Aufräumen im Tempel taucht ein Buch auf."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer liest es dem König vor?",
+     "antwort": "Schafan, 2Chr 34,18"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wen lässt der König fragen?",
+     "antwort": "Die Prophetin Hulda, 34,22"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Text nennt es das Buch des Gesetzes (34,14–15). Welcher Teil der Bibel gemeint ist, sagt er nicht."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Das Unheil kommt trotzdem (34,24–28), und Joschija erneuert den Bund. Was treibt ihn wohl an?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L07",
+   "titel": "Eine Baustelle steht still",
+   "stellen": [
+    {
+     "text": "Esra 4,1–5",
+     "usfm": "EZR.4.1-EZR.4.5"
+    },
+    {
+     "text": "Esra 5,1–2",
+     "usfm": "EZR.5.1-EZR.5.2"
+    },
+    {
+     "text": "Hag 1,1–15",
+     "usfm": "HAG.1.1-HAG.1.15"
+    },
+    {
+     "text": "Sach 4,6–10",
+     "usfm": "ZEC.4.6-ZEC.4.10"
+    },
+    {
+     "text": "Esra 6,14–16",
+     "usfm": "EZR.6.14-EZR.6.16"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Hag 1,1–11",
+     "text": "Schöne Häuser rundherum, und in der Mitte eine Ruine."
+    },
+    {
+     "art": "damals",
+     "text": "Haggai datiert seine Worte in das zweite Jahr des Königs Darius (Hag 1,1)."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Sach 4,10",
+     "text": "Wer verachtet hier den kleinen Anfang, und warum wohl?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L17",
+   "titel": "Nehemia hört von Jerusalem",
+   "stellen": [
+    {
+     "text": "Neh 1,1–4",
+     "usfm": "NEH.1.1-NEH.1.4"
+    },
+    {
+     "text": "Neh 1,11",
+     "usfm": "NEH.1.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Welches Amt hat Nehemia am Königshof?",
+     "antwort": "Mundschenk, 1,11"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Neh 1,1–4",
+     "text": "Nehemia lebt weit weg am Königshof. Was an der Nachricht trifft ihn wohl so sehr, dass er tagelang trauert?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T1-L18",
+   "titel": "Nehemia vor dem König",
+   "stellen": [
+    {
+     "text": "Neh 2,1–9",
+     "usfm": "NEH.2.1-NEH.2.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Der König stellt eine Frage, und Nehemia betet, bevor er antwortet."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Neh 2,1–5",
+     "text": "Nehemia fürchtet sich sehr (2,2) und redet trotzdem. Was könnte in ihm vorgehen zwischen der Frage des Königs und seiner Antwort?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L08",
+   "titel": "Die Mauer und das Buch",
+   "stellen": [
+    {
+     "text": "Neh 2,11–16",
+     "usfm": "NEH.2.11-NEH.2.16"
+    },
+    {
+     "text": "Neh 6,15–16",
+     "usfm": "NEH.6.15-NEH.6.16"
+    },
+    {
+     "text": "Neh 8,1–12",
+     "usfm": "NEH.8.1-NEH.8.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Neh 2,11–16",
+     "text": "Einer reitet nachts um eine zerstörte Mauer und sagt niemandem, warum."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Neh 8,1–12",
+     "text": "Ein Buch wird vorgelesen, und ein ganzer Platz weint."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Tage dauert der Mauerbau?",
+     "antwort": "52"
+    },
+    {
+     "art": "damals",
+     "text": "Leviten erklären den Leuten, was vorgelesen wird (Neh 8,7–8)."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L05",
+   "titel": "Esra liest vor",
+   "stellen": [
+    {
+     "text": "Neh 8,1–12",
+     "usfm": "NEH.8.1-NEH.8.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Einer liest vor, vom Morgen bis zum Mittag. Alle weinen, und dann gibt es ein Fest."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was sollen die Leute denen schicken, die nichts vorbereitet haben?",
+     "antwort": "Etwas vom Essen, Neh 8,10"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Die Leute weinen, als sie die Worte hören. Warum, sagt der Text nicht. Was könnte es sein?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L08",
+   "titel": "Waschti kommt nicht",
+   "stellen": [
+    {
+     "text": "Est 1,10–22",
+     "usfm": "EST.1.10-EST.1.22"
+    },
+    {
+     "text": "Est 2,5–20",
+     "usfm": "EST.2.5-EST.2.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Waschti kommt nicht, und der Text nennt keinen Grund. Was erfährst du in 1,10–12 über ihre Lage?"
+    },
+    {
+     "art": "einstieg",
+     "text": "Eine Königin sagt Nein, und ein ganzes Reich gerät in Aufregung."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L09",
+   "titel": "Mordechai kniet nicht",
+   "stellen": [
+    {
+     "text": "Est 2,21–23",
+     "usfm": "EST.2.21-EST.2.23"
+    },
+    {
+     "text": "Est 3,1–15",
+     "usfm": "EST.3.1-EST.3.15"
+    },
+    {
+     "text": "Est 4,1–14",
+     "usfm": "EST.4.1-EST.4.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Warum Mordechai nicht kniet, sagt der Text nicht; er nennt nur, dass er Jude ist (3,4)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Mordechai sagt zu Ester: Wer weiss? (4,14) Was ist in seinen Worten sicher, was lässt er offen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L10",
+   "titel": "Der König kann nicht schlafen",
+   "stellen": [
+    {
+     "text": "Est 4,15–17",
+     "usfm": "EST.4.15-EST.4.17"
+    },
+    {
+     "text": "Est 5,1–14",
+     "usfm": "EST.5.1-EST.5.14"
+    },
+    {
+     "text": "Est 6,1–14",
+     "usfm": "EST.6.1-EST.6.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Der König kann nicht schlafen, und alles kehrt sich um."
+    },
+    {
+     "art": "beobachten",
+     "text": "Das hebräische Esterbuch nennt Gott nie."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Such in Kapitel 6 die Wendungen, die niemand geplant hat. Was fällt dir auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L11",
+   "titel": "Zwei Erlasse und das Purimfest",
+   "stellen": [
+    {
+     "text": "Est 7,1–10",
+     "usfm": "EST.7.1-EST.7.10"
+    },
+    {
+     "text": "Est 8,3–11",
+     "usfm": "EST.8.3-EST.8.11"
+    },
+    {
+     "text": "Est 8,15–17",
+     "usfm": "EST.8.15-EST.8.17"
+    },
+    {
+     "text": "Est 9,5–16",
+     "usfm": "EST.9.5-EST.9.16"
+    },
+    {
+     "text": "Est 9,20–28",
+     "usfm": "EST.9.20-EST.9.28"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Ein Erlass des Königs ist unwiderruflich, darum braucht es einen zweiten (8,8). Er erlaubt den Juden, sich zu wehren (8,11). Kapitel 9 nennt viele Tote und sagt dreimal, dass niemand plündert (9,10.15.16). An das Ende der Gefahr erinnert das Purimfest (9,20–28)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie liest du 9,5–16 neben 3,13?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L06",
+   "titel": "Schlange, Satan, Teufel",
+   "stellen": [
+    {
+     "text": "Hiob 1,6–12",
+     "usfm": "JOB.1.6-JOB.1.12"
+    },
+    {
+     "text": "1Mo 3,1–5",
+     "usfm": "GEN.3.1-GEN.3.5"
+    },
+    {
+     "text": "Lk 4,1–13",
+     "usfm": "LUK.4.1-LUK.4.13"
+    },
+    {
+     "text": "Offb 12,7–12",
+     "usfm": "REV.12.7-REV.12.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Womit antwortet Jesus auf die drei Versuchungen in Lk 4,1–13?",
+     "antwort": "Jedes Mal mit einem Satz aus der Schrift, 4,4.8.12"
+    },
+    {
+     "art": "beobachten",
+     "text": "In 1Mo 3 steht nur «die Schlange». In Hiob 1 steht im Hebräischen «der Satan», mit Artikel; das Wort heisst Gegner oder Ankläger. Ausdrücklich setzt Offb 12,9 Schlange, Satan und Teufel gleich."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T3-L03",
+   "titel": "Hiob klagt",
+   "stellen": [
+    {
+     "text": "Hiob 1,13–22",
+     "usfm": "JOB.1.13-JOB.1.22"
+    },
+    {
+     "text": "Hiob 2,7–13",
+     "usfm": "JOB.2.7-JOB.2.13"
+    },
+    {
+     "text": "Hiob 3,1–3",
+     "usfm": "JOB.3.1-JOB.3.3"
+    },
+    {
+     "text": "Hiob 42,7–17",
+     "usfm": "JOB.42.7-JOB.42.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Hiob klagt laut und verflucht den Tag seiner Geburt (Hiob 3,1–3). Am Ende sagt Gott, Hiob habe recht von ihm geredet, die Freunde nicht (42,7)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Sieben Tage sitzen die Freunde schweigend bei ihm (2,13). Was verändert sich, als sie zu reden beginnen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T1-L08",
+   "titel": "Wolken, Regen, Flüsse",
+   "stellen": [
+    {
+     "text": "Hiob 26,8",
+     "usfm": "JOB.26.8"
+    },
+    {
+     "text": "Hiob 36,27–28",
+     "usfm": "JOB.36.27-JOB.36.28"
+    },
+    {
+     "text": "Pred 1,7",
+     "usfm": "ECC.1.7"
+    },
+    {
+     "text": "Ps 147,8",
+     "usfm": "PSA.147.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Hiob 26,8",
+     "text": "Hiob staunt, dass die Wolken so viel Wasser tragen und nicht reissen. Worüber am Himmel staunst du, auch wenn du es erklären kannst?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Pred 1,7 und Hiob 36,27–28 beschreiben den Weg des Wassers: Flüsse, Tropfen, Wolken, Regen."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L11",
+   "titel": "Regen, wo niemand wohnt",
+   "stellen": [
+    {
+     "text": "Hiob 38,25–27",
+     "usfm": "JOB.38.25-JOB.38.27"
+    },
+    {
+     "text": "1Kön 18,43–45",
+     "usfm": "1KI.18.43-1KI.18.45"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Hiob 38,25–27",
+     "text": "Gott lässt es regnen, wo gar niemand wohnt. Was sagt das über den Regen, und was über den Menschen?"
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Kön 18,43–45",
+     "text": "Siebenmal schauen, dann eine kleine Wolke."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L20",
+   "titel": "Raben",
+   "stellen": [
+    {
+     "text": "Hiob 38,41",
+     "usfm": "JOB.38.41"
+    },
+    {
+     "text": "Ps 147,9",
+     "usfm": "PSA.147.9"
+    },
+    {
+     "text": "1Kön 17,1–7",
+     "usfm": "1KI.17.1-1KI.17.7"
+    },
+    {
+     "text": "Lk 12,22–24",
+     "usfm": "LUK.12.22-LUK.12.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Hiob 38,41",
+     "text": "Junge Raben schreien. Wer hört sie?"
+    },
+    {
+     "art": "einstieg",
+     "zu": "Ps 147,9",
+     "text": "Auch sie bekommen ihr Futter."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Kön 17,1–7",
+     "text": "Jetzt bringen Raben das Essen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Lk 12,22–24",
+     "text": "Jesus zeigt auf einen Vogel, der keine Scheune hat."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L21",
+   "titel": "Auch die Tiere von Ninive",
+   "stellen": [
+    {
+     "text": "Ps 36,6–7",
+     "usfm": "PSA.36.5-PSA.36.6"
+    },
+    {
+     "text": "Ps 104,10–13",
+     "usfm": "PSA.104.10-PSA.104.13"
+    },
+    {
+     "text": "1Mo 1,31",
+     "usfm": "GEN.1.31"
+    },
+    {
+     "text": "Jona 4,11",
+     "usfm": "JON.4.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "Jona 4,11",
+     "frage": "Wen nennt Gott im letzten Satz des Buches ausser den Menschen von Ninive?",
+     "antwort": "Viele Tiere"
+    },
+    {
+     "art": "beobachten",
+     "text": "Ps 36,7 nennt Mensch und Tier zusammen, Ps 104,10–13 lässt Wildesel und Vögel an Gottes Quellen trinken."
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L02",
+   "titel": "Tausend Jahre wie ein Tag",
+   "stellen": [
+    {
+     "text": "Ps 90,1–12",
+     "usfm": "PSA.90.1-PSA.90.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Mit welchen zwei Zeitspannen vergleicht Ps 90,4 tausend Jahre?",
+     "antwort": "Der gestrige Tag, eine Nachtwache"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Ps 90,12",
+     "text": "Was könnte es heissen, seine Tage zu zählen, ohne Angst zu bekommen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L17",
+   "titel": "Brot, Wein und Öl",
+   "stellen": [
+    {
+     "text": "Ps 104,14–15",
+     "usfm": "PSA.104.14-PSA.104.15"
+    },
+    {
+     "text": "Ps 104,23–24",
+     "usfm": "PSA.104.23-PSA.104.24"
+    },
+    {
+     "text": "1Mo 1,29",
+     "usfm": "GEN.1.29"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Ps 104,14–15",
+     "text": "Der Psalm nennt Wein, Öl und Brot. Gott lässt wachsen, der Mensch baut an, beides im selben Satz."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Geh den Weg eines Brotes zurück. Was davon beschreibt der Psalm, was lässt er aus?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T1-L04",
+   "titel": "Wer nachts wach ist",
+   "stellen": [
+    {
+     "text": "Ps 104,19–23",
+     "usfm": "PSA.104.19-PSA.104.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Wenn die einen schlafen, wachen die anderen auf."
+    },
+    {
+     "art": "entdecken",
+     "zu": "Ps 104,19–23",
+     "frage": "Wer geht in diesem Psalm nachts auf Nahrungssuche, und wer geht am Morgen an die Arbeit?",
+     "antwort": "Die Tiere des Waldes mit den jungen Löwen; der Mensch"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L04",
+   "titel": "Wohin fliehen?",
+   "stellen": [
+    {
+     "text": "Ps 139,7–12",
+     "usfm": "PSA.139.7-PSA.139.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Ps 139,7–10",
+     "text": "Der Beter zählt Fluchtwege auf: Himmel, Totenwelt, Osten, Westen."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Der Beter fragt, wohin er fliehen könnte (139,7). Was findet er dort überall (139,10)?"
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T3-L15",
+   "titel": "Staunen über den Anfang des Lebens",
+   "stellen": [
+    {
+     "text": "Ps 139,13–16",
+     "usfm": "PSA.139.13-PSA.139.16"
+    },
+    {
+     "text": "1Mo 1,26–28",
+     "usfm": "GEN.1.26-GEN.1.28"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Ps 139,13–16",
+     "text": "Hier staunt jemand über den Anfang des eigenen Lebens. Welche Bilder findet der Psalm dafür, und welches spricht dich an oder bleibt dir fremd?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Psalm ist das Gebet eines Einzelnen."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L07",
+   "titel": "Verstand und Einsicht",
+   "stellen": [
+    {
+     "text": "Spr 3,5",
+     "usfm": "PRO.3.5"
+    },
+    {
+     "text": "Spr 4,5–8",
+     "usfm": "PRO.4.5-PRO.4.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Spr 3,5 warnt davor, sich auf den eigenen Verstand zu stützen. Spr 4,5–8 drängt, Einsicht zu erwerben. Wie gehen für dich beide Sätze zusammen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L08",
+   "titel": "Weder Armut noch Reichtum",
+   "stellen": [
+    {
+     "text": "Spr 30,7–9",
+     "usfm": "PRO.30.7-PRO.30.9"
+    },
+    {
+     "text": "Lk 12,13–21",
+     "usfm": "LUK.12.13-LUK.12.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Spr 30,7–9",
+     "text": "Agur bittet um weder Armut noch Reichtum und nennt für beides einen Grund. Welcher leuchtet dir mehr ein?"
+    },
+    {
+     "art": "beobachten",
+     "zu": "Lk 12,16–19",
+     "text": "Der Bauer spricht nur mit sich selbst; Jesus nennt ihn am Schluss nicht reich bei Gott (12,21)."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T2-L04",
+   "titel": "Alles ist Hauch",
+   "stellen": [
+    {
+     "text": "Pred 1,1–3",
+     "usfm": "ECC.1.1-ECC.1.3"
+    },
+    {
+     "text": "Pred 2,11–15",
+     "usfm": "ECC.2.11-ECC.2.15"
+    },
+    {
+     "text": "Pred 2,24–26",
+     "usfm": "ECC.2.24-ECC.2.26"
+    },
+    {
+     "text": "Pred 9,2",
+     "usfm": "ECC.9.2"
+    },
+    {
+     "text": "Pred 12,1",
+     "usfm": "ECC.12.1"
+    },
+    {
+     "text": "Pred 12,13",
+     "usfm": "ECC.12.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Das Leitwort des Buches heisst wörtlich Hauch oder Dunst (hebräisch hével): flüchtig, nicht zu fassen."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "In Pred 2,11 ist alle Mühe ein Hauch, in 2,24 kommt die Freude am Essen und an der Arbeit von Gott. Wie passt das für dich zusammen?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Das Buch schliesst mit dem Rat, Gott zu fürchten und seine Gebote zu halten (12,13)."
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L03",
+   "titel": "Alles hat seine Zeit",
+   "stellen": [
+    {
+     "text": "Pred 3,1–15",
+     "usfm": "ECC.3.1-ECC.3.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Gegensatzpaare zählt Pred 3,2–8?",
+     "antwort": "Vierzehn"
+    },
+    {
+     "art": "beobachten",
+     "text": "Die Liste nennt, was seine Zeit hat, auch Krieg und Hass. 3,11 sagt, Gott habe alles schön gemacht zu seiner Zeit, und der Mensch könne sein Werk nicht ergründen."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welches Paar passt gerade zu deinem Leben, und bei welchem widersprichst du?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L03",
+   "titel": "Jesaja sieht den Thron",
+   "stellen": [
+    {
+     "text": "Jes 6,1–13",
+     "usfm": "ISA.6.1-ISA.6.13"
+    },
+    {
+     "text": "Jes 1,10–17",
+     "usfm": "ISA.1.10-ISA.1.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er sieht den Thron und erschrickt über seine eigenen Lippen."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Jes 1,11–17",
+     "text": "Was will Gott hier nicht mehr hören, und was verlangt er stattdessen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L05",
+   "titel": "König Ahas will kein Zeichen",
+   "stellen": [
+    {
+     "text": "Jes 7,1–14",
+     "usfm": "ISA.7.1-ISA.7.14"
+    },
+    {
+     "text": "2Chr 28,16–21",
+     "usfm": "2CH.28.16-2CH.28.21"
+    },
+    {
+     "text": "2Kön 16,7–9",
+     "usfm": "2KI.16.7-2KI.16.9"
+    },
+    {
+     "text": "Mt 1,22–23",
+     "usfm": "MAT.1.22-MAT.1.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Das Herz des Königs zittert wie Bäume im Wind."
+    },
+    {
+     "art": "beobachten",
+     "text": "Jesaja kündigt Ahas die Geburt eines Kindes an, das Immanuel heisst (7,14). Mt 1,23 bezieht den Satz auf Jesus."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Ahas sagt, er wolle Gott nicht auf die Probe stellen (Jes 7,12). Klingt das für dich fromm oder ausweichend? Woran merkst du es?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L01",
+   "titel": "Frage um Frage",
+   "stellen": [
+    {
+     "text": "Jes 40,12–31",
+     "usfm": "ISA.40.12-ISA.40.31"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Jes 40,12–31 stellt Frage um Frage. Erst Vers 27 zeigt, wem sie gelten: Menschen, die sich von Gott übersehen fühlen."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Womit vergleicht 40,15 die Völker?",
+     "antwort": "Tropfen am Eimer, Staub auf der Waage"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Trösten dich diese Fragen, oder machen sie dich klein?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L04",
+   "titel": "Von wem redet der Prophet?",
+   "stellen": [
+    {
+     "text": "Jes 42,1–4",
+     "usfm": "ISA.42.1-ISA.42.4"
+    },
+    {
+     "text": "Jes 49,3–6",
+     "usfm": "ISA.49.3-ISA.49.6"
+    },
+    {
+     "text": "Jes 53,4–5",
+     "usfm": "ISA.53.4-ISA.53.5"
+    },
+    {
+     "text": "Jes 61,1–2",
+     "usfm": "ISA.61.1-ISA.61.2"
+    },
+    {
+     "text": "Lk 4,17–21",
+     "usfm": "LUK.4.17-LUK.4.21"
+    },
+    {
+     "text": "Apg 8,30–35",
+     "usfm": "ACT.8.30-ACT.8.35"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Der Reisende aus Äthiopien fragt in Apg 8,34, von wem der Prophet redet. Jes 49,3 nennt den Knecht Israel. Das Neue Testament liest die Lieder auf Jesus hin (Apg 8,35)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welche Zeile aus Jes 42,1–4 überrascht dich an einem, der Recht bringen soll?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L07",
+   "titel": "Regen und Wort",
+   "stellen": [
+    {
+     "text": "Jes 55,10–11",
+     "usfm": "ISA.55.10-ISA.55.11"
+    },
+    {
+     "text": "Hes 33,30–33",
+     "usfm": "EZK.33.30-EZK.33.33"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Jes 55,10–11",
+     "text": "Regen kommt nicht leer zurück, aber er wirkt langsam. Was sagt das Bild über Gottes Wort, was lässt es offen?"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Hes 33,30–33",
+     "text": "Die Leute hören Hesekiel zu wie einem schönen Lied. Was fehlt?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L05",
+   "titel": "Fasten",
+   "stellen": [
+    {
+     "text": "Jes 58,3–7",
+     "usfm": "ISA.58.3-ISA.58.7"
+    },
+    {
+     "text": "Jona 3,5–8",
+     "usfm": "JON.3.5-JON.3.8"
+    },
+    {
+     "text": "Esra 8,21–23",
+     "usfm": "EZR.8.21-EZR.8.23"
+    },
+    {
+     "text": "Mt 6,16–18",
+     "usfm": "MAT.6.16-MAT.6.18"
+    },
+    {
+     "text": "Mt 9,14–15",
+     "usfm": "MAT.9.14-MAT.9.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Fasten, Sacktuch und Asche als Zeichen von Trauer und Umkehr."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer fastet in Ninive ausser den Menschen?",
+     "antwort": "Die Tiere, Jona 3,7"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Jes 58,3–7",
+     "text": "Was nennt Gott hier Fasten? Warum wohl gerade das?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Die Texte sind keine Aufforderung an Jugendliche, nichts zu essen."
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L04",
+   "titel": "Jeremia wird berufen",
+   "stellen": [
+    {
+     "text": "Jer 1,4–19",
+     "usfm": "JER.1.4-JER.1.19"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er sagt, er sei zu jung, und bekommt trotzdem eine Aufgabe."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Worauf in Jeremias Einwand geht Gott in Jer 1,7–8 ein, worauf nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L06",
+   "titel": "Der Töpfer und der Krug",
+   "stellen": [
+    {
+     "text": "Jer 18,1–12",
+     "usfm": "JER.18.1-JER.18.12"
+    },
+    {
+     "text": "Jer 19,1–15",
+     "usfm": "JER.19.1-JER.19.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was geschieht laut Jer 18,8, wenn das Volk umkehrt?",
+     "antwort": "Gott lässt vom angekündigten Unheil ab."
+    },
+    {
+     "art": "beobachten",
+     "text": "In Jer 18 formt der Töpfer weichen Ton neu. In Jer 19 zerbricht Jeremia einen fertigen Krug."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Beim Töpfer ist der Ton noch weich, beim Krug nicht mehr. Was ändert das an der Botschaft?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L05",
+   "titel": "Alles ist dir möglich",
+   "stellen": [
+    {
+     "text": "Jer 32,17",
+     "usfm": "JER.32.17"
+    },
+    {
+     "text": "Mk 14,36",
+     "usfm": "MRK.14.36"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Dass Gott alles möglich ist, steht gerade an schwierigen Orten: Jeremia in der belagerten Stadt (Jer 32,17), Jesus in Getsemani (Mk 14,36)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jesus sagt, dem Vater sei alles möglich, und der Kelch geht nicht vorüber. Was machst du mit diesem Satz?"
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J10-T4",
+   "titel": "Ein Buch, das fast verloren ging",
+   "stellen": [
+    {
+     "text": "Jer 36,20–32",
+     "usfm": "JER.36.20-JER.36.32"
+    },
+    {
+     "text": "2Chr 34,14–21",
+     "usfm": "2CH.34.14-2CH.34.21"
+    },
+    {
+     "text": "Lk 1,1–4",
+     "usfm": "LUK.1.1-LUK.1.4"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Jer 36,20–32",
+     "text": "Der König schneidet die Rolle Stück für Stück ab und wirft sie ins Feuer."
+    },
+    {
+     "art": "einstieg",
+     "zu": "2Chr 34,14–21",
+     "text": "Beim Aufräumen im Tempel taucht ein Buch auf."
+    },
+    {
+     "art": "beobachten",
+     "text": "Lukas sagt selbst, wie er gearbeitet hat (Lk 1,1–4)."
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L05",
+   "titel": "Jeremia in der Zisterne",
+   "stellen": [
+    {
+     "text": "Jer 38,1–13",
+     "usfm": "JER.38.1-JER.38.13"
+    },
+    {
+     "text": "Jer 39,15–18",
+     "usfm": "JER.39.15-JER.39.18"
+    },
+    {
+     "text": "Jer 15,10–21",
+     "usfm": "JER.15.10-JER.15.21"
+    },
+    {
+     "text": "Jer 20,7–9",
+     "usfm": "JER.20.7-JER.20.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Fremder am Hof holt den Propheten aus dem Schlamm."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Womit schützt Ebed-Melech Jeremias Arme vor den Seilen?",
+     "antwort": "Alte Lumpen und Kleider, Jer 38,11–12"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jeremia nennt Gott einen Bach, der trügt (15,18). Was geschieht zwischen den beiden in 15,18–21?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L02",
+   "titel": "Orte zum Beten",
+   "stellen": [
+    {
+     "text": "Dan 6,11",
+     "usfm": "DAN.6.10"
+    },
+    {
+     "text": "Lk 6,12",
+     "usfm": "LUK.6.12"
+    },
+    {
+     "text": "Apg 16,13",
+     "usfm": "ACT.16.13"
+    },
+    {
+     "text": "Apg 16,25",
+     "usfm": "ACT.16.25"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Dan 6,11",
+     "text": "Das Fenster bleibt offen, obwohl es verboten ist."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Lk 6,12",
+     "text": "Eine ganze Nacht auf dem Berg."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 16,13",
+     "text": "Vor der Stadt, am Fluss."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 16,25",
+     "text": "Mitternacht im Gefängnis, und zwei singen."
+    },
+    {
+     "art": "entdecken",
+     "frage": "In welche Richtung öffnen sich Daniels Fenster?",
+     "antwort": "Nach Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L06",
+   "titel": "Siebzig Jahre",
+   "stellen": [
+    {
+     "text": "Dan 9,1–19",
+     "usfm": "DAN.9.1-DAN.9.19"
+    },
+    {
+     "text": "Jer 25,11–12",
+     "usfm": "JER.25.11-JER.25.12"
+    },
+    {
+     "text": "Jer 29,10",
+     "usfm": "JER.29.10"
+    },
+    {
+     "text": "Esra 1,1–4",
+     "usfm": "EZR.1.1-EZR.1.4"
+    },
+    {
+     "text": "Esra 3,10–13",
+     "usfm": "EZR.3.10-EZR.3.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Dan 9,1–19",
+     "text": "Einer liest in alten Schriften und zählt die Jahre."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Esra 3,10–13",
+     "text": "Die Alten weinen, die Jungen jubeln, und niemand hört den Unterschied."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Bei welchem Propheten liest Daniel?",
+     "antwort": "Jeremia"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L02",
+   "titel": "Hosea und die Namen seiner Kinder",
+   "stellen": [
+    {
+     "text": "Hos 1,2–9",
+     "usfm": "HOS.1.2-HOS.1.9"
+    },
+    {
+     "text": "Hos 2,1–3",
+     "usfm": "HOS.1.10-HOS.2.1"
+    },
+    {
+     "text": "Hos 2,21–25",
+     "usfm": "HOS.2.19-HOS.2.23"
+    },
+    {
+     "text": "Hos 11,1–9",
+     "usfm": "HOS.11.1-HOS.11.9"
+    },
+    {
+     "text": "Hos 14,2–10",
+     "usfm": "HOS.14.1-HOS.14.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Drei Kinder mit schlimmen Namen, und dann ändert sich alles."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie heissen Hoseas Kinder in Hos 1, und was wird in Hos 2,1–3 und 2,25 aus ihren Namen?",
+     "antwort": "Jesreel, Kein Erbarmen, Nicht mein Volk. Später heisst es: Erbarmen und mein Volk; Jesreel klingt hebräisch wie «Gott sät»."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "In Hos 11,8–9 spricht Gott von seinem Herzen und sagt, er sei Gott und nicht Mensch. Was hörst du in diesen Sätzen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L09",
+   "titel": "Söhne, Töchter, Alte, Junge",
+   "stellen": [
+    {
+     "text": "Joel 2,12–13",
+     "usfm": "JOL.2.12-JOL.2.13"
+    },
+    {
+     "text": "Joel 3,1–2",
+     "usfm": "JOL.2.28-JOL.2.29"
+    },
+    {
+     "text": "Apg 2,16–18",
+     "usfm": "ACT.2.16-ACT.2.18"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wer bekommt in Joel 3,1–2 Gottes Geist?",
+     "antwort": "Söhne, Töchter, Alte, Junge, Knechte und Mägde"
+    },
+    {
+     "art": "beobachten",
+     "text": "Petrus führt den Abschnitt an Pfingsten an (Apg 2,16–18)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welche Gruppe in dieser Reihe überrascht dich am meisten?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L01",
+   "titel": "Amos und der Priester",
+   "stellen": [
+    {
+     "text": "Am 7,10–15",
+     "usfm": "AMO.7.10-AMO.7.15"
+    },
+    {
+     "text": "Am 5,10–15",
+     "usfm": "AMO.5.10-AMO.5.15"
+    },
+    {
+     "text": "Am 5,21–24",
+     "usfm": "AMO.5.21-AMO.5.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Am 7,10–15",
+     "text": "Ein Viehhirt redet, und der Priester schickt ihn ausser Landes."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Amazja nennt Bet-El ein Heiligtum des Königs (Am 7,13). Was hörst du in diesem Satz?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Am 5,21–24 neben 5,11–12 stellen: Feste und Lieder auf der einen Seite, das Recht der Armen auf der andern."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L01",
+   "titel": "Jona flieht",
+   "stellen": [
+    {
+     "text": "Jona 1,1–16",
+     "usfm": "JON.1.1-JON.1.16"
+    },
+    {
+     "text": "Jona 2,1–11",
+     "usfm": "JON.1.17-JON.2.10"
+    },
+    {
+     "text": "Jona 4,2",
+     "usfm": "JON.4.2"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Auftrag nach Ninive, ein Schiff nach Tarschisch."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Erst in 4,2 sagt Jona, warum er geflohen ist. Wie liest du Kapitel 1 danach?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T1-L02",
+   "titel": "Jona und Ninive",
+   "stellen": [
+    {
+     "text": "Jona 3,1–10",
+     "usfm": "JON.3.1-JON.3.10"
+    },
+    {
+     "text": "Jona 4,1–11",
+     "usfm": "JON.4.1-JON.4.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Das Buch Jona endet mit einer Frage Gottes, eine Antwort steht nicht da. Was könnte Jona sagen?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer soll in Ninive ausser den Menschen fasten?",
+     "antwort": "Die Tiere, 3,7"
+    },
+    {
+     "art": "einstieg",
+     "text": "Eine Stadt wird verschont, und einer ist wütend."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L08",
+   "titel": "Ein Satz von Micha rettet Jeremia",
+   "stellen": [
+    {
+     "text": "Mi 3,9–12",
+     "usfm": "MIC.3.9-MIC.3.12"
+    },
+    {
+     "text": "Jer 26,8–19",
+     "usfm": "JER.26.8-JER.26.19"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Jer 26,8–19",
+     "text": "Ein Prophet soll sterben, und ein alter Satz hilft ihm."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welchen Propheten zitieren die Ältesten in Jer 26,18?",
+     "antwort": "Micha"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mi 3,11",
+     "text": "Die Führer sagen, Gott sei doch bei ihnen, darum könne nichts geschehen. Was macht diesen Satz für Micha so gefährlich?"
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L03",
+   "titel": "Habakuk fragt Gott",
+   "stellen": [
+    {
+     "text": "Hab 1,2–6",
+     "usfm": "HAB.1.2-HAB.1.6"
+    },
+    {
+     "text": "Hab 1,12–13",
+     "usfm": "HAB.1.12-HAB.1.13"
+    },
+    {
+     "text": "Hab 2,1–4",
+     "usfm": "HAB.2.1-HAB.2.4"
+    },
+    {
+     "text": "Hab 3,16–19",
+     "usfm": "HAB.3.16-HAB.3.19"
+    },
+    {
+     "text": "Ps 73,1–3",
+     "usfm": "PSA.73.1-PSA.73.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Prophet redet nicht den Leuten ins Gewissen, sondern Gott."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Am Ende sind Feigenbaum und Stall leer, und Habakuk freut sich (Hab 3,17–18). Was hat sich seit 1,2 verändert, was nicht?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf."
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L01",
+   "titel": "Zefanja",
+   "stellen": [
+    {
+     "text": "Zef 1,12–18",
+     "usfm": "ZEP.1.12-ZEP.1.18"
+    },
+    {
+     "text": "Zef 2,1–3",
+     "usfm": "ZEP.2.1-ZEP.2.3"
+    },
+    {
+     "text": "Zef 3,9–17",
+     "usfm": "ZEP.3.9-ZEP.3.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Es beginnt mit Finsternis und endet damit, dass Gott singt."
+    },
+    {
+     "art": "damals",
+     "text": "Zefanja redet zur Zeit des Königs Joschija gegen Jerusalem (1,1.12)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was geschieht zwischen Zef 1,15 und 3,17, dass sich der Ton so ändert?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L09",
+   "titel": "Maleachi, ein Streitgespräch",
+   "stellen": [
+    {
+     "text": "Mal 1,1–8",
+     "usfm": "MAL.1.1-MAL.1.8"
+    },
+    {
+     "text": "Mal 2,13–17",
+     "usfm": "MAL.2.13-MAL.2.17"
+    },
+    {
+     "text": "Mal 3,6–10",
+     "usfm": "MAL.3.6-MAL.3.10"
+    },
+    {
+     "text": "Mal 3,13–20",
+     "usfm": "MAL.3.13-MAL.4.2"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Maleachi ist wie ein Streitgespräch gebaut: Gott sagt etwas, die Leute fragen zurück."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welche Rückfrage kommt in 1,2 auf den Satz, dass Gott sie liebt?",
+     "antwort": "Womit hast du uns geliebt?"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welche der Rückfragen in Maleachi könnte auch von heute stammen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L03",
+   "titel": "Flucht nach Ägypten",
+   "stellen": [
+    {
+     "text": "Mt 2,13–15",
+     "usfm": "MAT.2.13-MAT.2.15"
+    },
+    {
+     "text": "Mt 2,16–18",
+     "usfm": "MAT.2.16-MAT.2.18"
+    },
+    {
+     "text": "Mt 2,19–23",
+     "usfm": "MAT.2.19-MAT.2.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mt 2,13–15",
+     "text": "Mitten in der Nacht aufbrechen, mit einem kleinen Kind."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer warnt Josef?",
+     "antwort": "Ein Engel im Traum, 2,13"
+    },
+    {
+     "art": "hinweis",
+     "text": "In Mt 2,16–18 werden Kinder getötet."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L08",
+   "titel": "Reich der Himmel, Reich Gottes",
+   "stellen": [
+    {
+     "text": "Mt 4,17",
+     "usfm": "MAT.4.17"
+    },
+    {
+     "text": "Mk 1,15",
+     "usfm": "MRK.1.15"
+    },
+    {
+     "text": "Lk 17,20–21",
+     "usfm": "LUK.17.20-LUK.17.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Matthäus schreibt «Reich der Himmel», wo Markus «Reich Gottes» hat; gemeint ist dasselbe (Mt 4,17 neben Mk 1,15). Zu Lk 17,21: Das griechische Wort kann «mitten unter euch» oder «in euch» heissen; Jesus spricht hier zu Pharisäern."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was ändert sich für dich je nach Übersetzung?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T3-L07",
+   "titel": "Das Vaterunser",
+   "stellen": [
+    {
+     "text": "Mt 6,5–13",
+     "usfm": "MAT.6.5-MAT.6.13"
+    },
+    {
+     "text": "Lk 11,1–4",
+     "usfm": "LUK.11.1-LUK.11.4"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "text": "Jesus sagt, der Vater weiss schon, was ihr braucht, und gibt dann doch Worte zum Bitten. Wozu dann bitten?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Worum bittet das Gebet ausdrücklich für heute?",
+     "antwort": "Brot, Mt 6,11"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Schluss «Denn dein ist das Reich» fehlt in den ältesten Handschriften, wird aber in vielen Kirchen gebetet."
+    }
+   ]
+  },
+  {
+   "id": "E-J00-T2-L11",
+   "titel": "Schaut die Vögel an",
+   "stellen": [
+    {
+     "text": "Mt 6,26",
+     "usfm": "MAT.6.26"
+    },
+    {
+     "text": "Ps 104,12",
+     "usfm": "PSA.104.12"
+    },
+    {
+     "text": "Ps 104,17",
+     "usfm": "PSA.104.17"
+    },
+    {
+     "text": "Ps 84,4",
+     "usfm": "PSA.84.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Ps 104,12.17 erzählt von Nestern in den Bäumen, Ps 84,4 von einem Nest bei Gottes Altar."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mt 6,26",
+     "text": "Jesus sagt: Schaut die Vögel an. Tu das einmal ein paar Minuten lang. Lies danach seinen Satz nochmals. Was fällt dir auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T2-L05",
+   "titel": "Die Lilien auf dem Feld",
+   "stellen": [
+    {
+     "text": "Mt 6,28–30",
+     "usfm": "MAT.6.28-MAT.6.30"
+    },
+    {
+     "text": "Lk 12,27",
+     "usfm": "LUK.12.27"
+    },
+    {
+     "text": "Jes 35,1–2",
+     "usfm": "ISA.35.1-ISA.35.2"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "Mt 6,28–30",
+     "frage": "Mit wem vergleicht Jesus die Lilien?",
+     "antwort": "Mit Salomo"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jesus redet von der Sorge um Kleider und schickt die Leute zu den Blumen. Was sollen sie dort sehen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L09",
+   "titel": "Womit Jesus das Himmelreich vergleicht",
+   "stellen": [
+    {
+     "text": "Mt 13,31–33",
+     "usfm": "MAT.13.31-MAT.13.33"
+    },
+    {
+     "text": "Mt 13,44–46",
+     "usfm": "MAT.13.44-MAT.13.46"
+    },
+    {
+     "text": "Mt 20,1–16",
+     "usfm": "MAT.20.1-MAT.20.16"
+    },
+    {
+     "text": "Mt 18,1–5",
+     "usfm": "MAT.18.1-MAT.18.5"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mt 13,33",
+     "text": "Eine Frau, viel Mehl und etwas, das man bald nicht mehr sieht."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Mt 20,1–16",
+     "text": "Eine Stunde gearbeitet, gleich viel Lohn."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mt 13,44–46",
+     "text": "Der eine stösst zufällig auf den Schatz, der andere sucht Perlen. Was ist bei beiden gleich, was anders?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L04",
+   "titel": "Mutter und Brüder",
+   "stellen": [
+    {
+     "text": "Mt 13,54–56",
+     "usfm": "MAT.13.54-MAT.13.56"
+    },
+    {
+     "text": "Mk 3,31–35",
+     "usfm": "MRK.3.31-MRK.3.35"
+    },
+    {
+     "text": "Lk 8,19–21",
+     "usfm": "LUK.8.19-LUK.8.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Lk 8,19–21",
+     "text": "Draussen steht Jesu Familie, drinnen sitzen seine Zuhörer. Wen nennt er Mutter und Brüder, und wie klingt das für die draussen?"
+    },
+    {
+     "art": "entdecken",
+     "zu": "Mt 13,55",
+     "frage": "Wie heissen Jesu Brüder?",
+     "antwort": "Jakobus, Josef, Simon, Judas"
+    },
+    {
+     "art": "beobachten",
+     "text": "Der Text sagt «Brüder»; ob leibliche Brüder oder nahe Verwandte gemeint sind, verstehen die Kirchen verschieden."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T4-L06",
+   "titel": "Fünf Brote und zwei Fische",
+   "stellen": [
+    {
+     "text": "Mt 14,13–21",
+     "usfm": "MAT.14.13-MAT.14.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Körbe werden am Ende mit Resten voll?",
+     "antwort": "Zwölf, Mt 14,20"
+    },
+    {
+     "art": "beobachten",
+     "text": "Die Jünger wollen die Leute wegschicken; Jesus gibt die Aufgabe an sie zurück (Mt 14,15–16)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wer trägt in dieser Szene was bei?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T2-L03",
+   "titel": "Petrus auf dem Wasser",
+   "stellen": [
+    {
+     "text": "Mt 14,22–33",
+     "usfm": "MAT.14.22-MAT.14.33"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Die Jünger schreien nicht wegen der Wellen, sondern weil sie Jesus für ein Gespenst halten (Mt 14,26)."
+    },
+    {
+     "art": "einstieg",
+     "text": "Mitten auf dem See steigt einer aus dem Boot."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Petrus geht auf dem Wasser, und kurz darauf sinkt er (Mt 14,29–30). Was nennt der Text dazwischen, und was sagt Jesus dazu (14,30–31)?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L26",
+   "titel": "Zweimal Brot für viele",
+   "stellen": [
+    {
+     "text": "Mt 15,32–38",
+     "usfm": "MAT.15.32-MAT.15.38"
+    },
+    {
+     "text": "Mt 14,15–21",
+     "usfm": "MAT.14.15-MAT.14.21"
+    },
+    {
+     "text": "Mt 16,9–10",
+     "usfm": "MAT.16.9-MAT.16.10"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "zu": "Mt 15,32–38",
+     "frage": "Wie viele Brote sind am Anfang da, wie viele Körbe bleiben übrig?",
+     "antwort": "Sieben und sieben"
+    },
+    {
+     "art": "beobachten",
+     "text": "Matthäus erzählt zwei solche Mahlzeiten (14,15–21; 15,32–38), und in 16,9–10 nennt Jesus beide."
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T4-L07",
+   "titel": "Zwei Blinde rufen",
+   "stellen": [
+    {
+     "text": "Mt 20,29–34",
+     "usfm": "MAT.20.29-MAT.20.34"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Alle sagen: Seid still. Zwei rufen nur noch lauter."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jesus fragt die beiden Blinden, was er für sie tun soll (Mt 20,32). Was bewirkt diese Frage?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L04",
+   "titel": "Kinder rufen im Tempel",
+   "stellen": [
+    {
+     "text": "Mt 21,12–17",
+     "usfm": "MAT.21.12-MAT.21.17"
+    },
+    {
+     "text": "Mk 10,13–16",
+     "usfm": "MRK.10.13-MRK.10.16"
+    },
+    {
+     "text": "Ps 8,3",
+     "usfm": "PSA.8.2"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mt 21,14–17",
+     "text": "Kinder rufen im Tempel, und nicht alle freuen sich."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Mk 10,13–16",
+     "text": "Die Freunde wollen abwimmeln, und Jesus wird ärgerlich."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was rufen die Kinder?",
+     "antwort": "Hosanna dem Sohn Davids, 21,15"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Womit antwortet Jesus?",
+     "antwort": "Mit einem Satz aus Psalm 8 (Ps 8,3), Mt 21,16"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was könnte die Priester am Rufen der Kinder stören?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L10",
+   "titel": "Zwei Söhne, ein Ja und ein Nein",
+   "stellen": [
+    {
+     "text": "Mt 21,28–32",
+     "usfm": "MAT.21.28-MAT.21.32"
+    },
+    {
+     "text": "Offb 21,3–5",
+     "usfm": "REV.21.3-REV.21.5"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mt 21,28–32",
+     "text": "Zwei Söhne, ein Ja und ein Nein, und beide tun das Gegenteil."
+    },
+    {
+     "art": "entdecken",
+     "zu": "Offb 21,4",
+     "frage": "Was soll es dann nicht mehr geben?",
+     "antwort": "Tod, Trauer, Geschrei, Schmerz"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Offb 21,3 sagt, wo Gott wohnen wird. Was löst das bei dir aus?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L10",
+   "titel": "Sechs Notlagen",
+   "stellen": [
+    {
+     "text": "Mt 25,31–46",
+     "usfm": "MAT.25.31-MAT.25.46"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Welche sechs Notlagen nennt Mt 25,35–36?",
+     "antwort": "Hungrig, durstig, fremd, ohne Kleider, krank, gefangen"
+    },
+    {
+     "art": "beobachten",
+     "text": "Beide Gruppen sind überrascht und fragen, wann sie den König gesehen hätten. Der Text endet mit zwei Ausgängen (25,46)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was sagt dir die Überraschung auf beiden Seiten?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L10",
+   "titel": "Der Gelähmte und das Dach",
+   "stellen": [
+    {
+     "text": "Mk 2,1–12",
+     "usfm": "MRK.2.1-MRK.2.12"
+    },
+    {
+     "text": "Lk 5,17–26",
+     "usfm": "LUK.5.17-LUK.5.26"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Mk 2,5",
+     "text": "Vier decken ein Dach ab, damit ihr Freund gehen kann, und Jesus sagt zuerst etwas ganz anderes. Wie mag das für sie geklungen haben?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie viele tragen den Gelähmten?",
+     "antwort": "Vier, 2,3"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L09",
+   "titel": "Sturm auf dem See",
+   "stellen": [
+    {
+     "text": "Mk 4,35–41",
+     "usfm": "MRK.4.35-MRK.4.41"
+    },
+    {
+     "text": "Mt 8,23–27",
+     "usfm": "MAT.8.23-MAT.8.27"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mk 4,35–41",
+     "text": "Ein Sturm, ein volles Boot, und einer schläft."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mk 4,41",
+     "text": "Der See ist still, und jetzt fürchten sie sich erst recht. Wovor?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Bei Markus fragen die Jünger, ob es ihn nicht kümmere (4,38); bei Matthäus bitten sie um Rettung (8,25)."
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T3-L02",
+   "titel": "Müde, hungrig, kalt",
+   "stellen": [
+    {
+     "text": "Mk 6,31–32",
+     "usfm": "MRK.6.31-MRK.6.32"
+    },
+    {
+     "text": "2Mo 22,25–26",
+     "usfm": "EXO.22.26-EXO.22.27"
+    },
+    {
+     "text": "2Tim 4,13",
+     "usfm": "2TI.4.13"
+    },
+    {
+     "text": "1Sam 14,24–30",
+     "usfm": "1SA.14.24-1SA.14.30"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mk 6,31",
+     "text": "So viel los, dass niemand zum Essen kommt."
+    },
+    {
+     "art": "einstieg",
+     "zu": "2Tim 4,13",
+     "text": "Paulus will seinen Mantel."
+    },
+    {
+     "art": "einstieg",
+     "zu": "1Sam 14,27",
+     "text": "Ein bisschen Honig, und die Augen werden hell."
+    },
+    {
+     "art": "damals",
+     "zu": "2Mo 22,25–26",
+     "text": "Der Mantel war auch die Decke."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was darf laut 2Mo 22,25 nicht über Nacht beim Gläubiger bleiben?",
+     "antwort": "Der Mantel"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L12",
+   "titel": "Jesus geht auf dem See",
+   "stellen": [
+    {
+     "text": "Mk 6,45–52",
+     "usfm": "MRK.6.45-MRK.6.52"
+    },
+    {
+     "text": "Joh 6,16–21",
+     "usfm": "JHN.6.16-JHN.6.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was meinen die Jünger zu sehen?",
+     "antwort": "Ein Gespenst, 6,49"
+    },
+    {
+     "art": "beobachten",
+     "zu": "Mk 6,45–52",
+     "text": "Jesus will an ihnen vorübergehen (6,48); einen Grund nennt Markus nicht. Am Schluss haben die Jünger nichts verstanden (6,52)."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L08",
+   "titel": "Ein Kind in der Mitte",
+   "stellen": [
+    {
+     "text": "Mk 9,33–37",
+     "usfm": "MRK.9.33-MRK.9.37"
+    },
+    {
+     "text": "Mt 18,1–5",
+     "usfm": "MAT.18.1-MAT.18.5"
+    },
+    {
+     "text": "Offb 7,9",
+     "usfm": "REV.7.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mk 9,33–37",
+     "text": "Sie haben gestritten, wer der Grösste ist. Jesus stellt ein Kind in die Mitte."
+    },
+    {
+     "art": "entdecken",
+     "zu": "Offb 7,9",
+     "frage": "Woher kommen die vielen Menschen?",
+     "antwort": "Aus allen Nationen, Stämmen, Völkern und Sprachen"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L07",
+   "titel": "Jesus und die Kinder",
+   "stellen": [
+    {
+     "text": "Mk 10,13–16",
+     "usfm": "MRK.10.13-MRK.10.16"
+    },
+    {
+     "text": "Mt 19,13–15",
+     "usfm": "MAT.19.13-MAT.19.15"
+    },
+    {
+     "text": "Lk 18,15–17",
+     "usfm": "LUK.18.15-LUK.18.17"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mk 10,13–16",
+     "text": "Die Jünger wollen sie wegschicken, und Jesus wird zornig."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Jesus sagt, das Reich Gottes gehöre solchen wie den Kindern. Was könnte er an ihnen meinen?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Wer die Kinder bringt, sagt der Text nicht."
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J09-T3",
+   "titel": "Jesus erzählt und isst mit",
+   "stellen": [
+    {
+     "text": "Mk 10,17–22",
+     "usfm": "MRK.10.17-MRK.10.22"
+    },
+    {
+     "text": "Lk 14,16–24",
+     "usfm": "LUK.14.16-LUK.14.24"
+    },
+    {
+     "text": "Apg 12,12–16",
+     "usfm": "ACT.12.12-ACT.12.16"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Mk 10,17–22",
+     "text": "Jesus schaut ihn an, gewinnt ihn lieb, und er geht traurig weg."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Lk 14,16–24",
+     "text": "Das Essen ist bereit, und alle haben eine Ausrede."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 12,12–16",
+     "text": "Vor lauter Freude lässt sie ihn draussen stehen."
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L11",
+   "titel": "Bartimäus",
+   "stellen": [
+    {
+     "text": "Mk 10,46–52",
+     "usfm": "MRK.10.46-MRK.10.52"
+    },
+    {
+     "text": "Lk 18,35–43",
+     "usfm": "LUK.18.35-LUK.18.43"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Mk 10,51",
+     "text": "Ein Blinder steht vor Jesus, und Jesus fragt ihn, was er will. Warum fragt er?"
+    },
+    {
+     "art": "entdecken",
+     "zu": "Mk 10,50",
+     "frage": "Was wirft Bartimäus weg, als Jesus ihn ruft?",
+     "antwort": "Seinen Mantel"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L03",
+   "titel": "Bitten, und was daraus wird",
+   "stellen": [
+    {
+     "text": "Mk 11,23–25",
+     "usfm": "MRK.11.23-MRK.11.25"
+    },
+    {
+     "text": "Mk 14,36",
+     "usfm": "MRK.14.36"
+    },
+    {
+     "text": "2Kor 12,7–9",
+     "usfm": "2CO.12.7-2CO.12.9"
+    },
+    {
+     "text": "1Joh 5,14–15",
+     "usfm": "1JN.5.14-1JN.5.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Mk 11,24 verspricht Erhörung. 1Joh 5,14 sagt: wenn wir nach seinem Willen bitten. Jesus bittet in Mk 14,36, dass der Kelch vorbeigeht. Paulus bittet dreimal und bekommt eine andere Antwort (2Kor 12,8–9)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was hört Paulus statt dessen, worum er bat?"
+    }
+   ]
+  },
+  {
+   "id": "E-TH-J10-T1",
+   "titel": "Wo das Markusevangelium aufhört",
+   "stellen": [
+    {
+     "text": "Mk 16,1–8",
+     "usfm": "MRK.16.1-MRK.16.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In den ältesten Handschriften endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in vielen späteren."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Die Frauen laufen vom Grab weg und sagen niemandem etwas (16,8). Was ändert sich, wenn die Geschichte hier aufhört?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L19",
+   "titel": "Krippe und Herberge",
+   "stellen": [
+    {
+     "text": "Lk 2,1–7",
+     "usfm": "LUK.2.1-LUK.2.7"
+    },
+    {
+     "text": "Lk 22,11",
+     "usfm": "LUK.22.11"
+    },
+    {
+     "text": "Lk 10,34",
+     "usfm": "LUK.10.34"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wohin legt Maria das Kind?",
+     "antwort": "In eine Krippe, 2,7"
+    },
+    {
+     "art": "beobachten",
+     "text": "Von einem Stall steht nichts da. Das griechische Wort für «Herberge» (katalyma) steht auch in Lk 22,11, dort für einen Raum im Haus; das Gasthaus in Lk 10,34 heisst anders. Ob in Lk 2,7 eine Unterkunft oder ein Raum in einem Haus gemeint ist, bleibt offen."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L20",
+   "titel": "Das Zeichen für die Hirten",
+   "stellen": [
+    {
+     "text": "Lk 2,8–15",
+     "usfm": "LUK.2.8-LUK.2.15"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Nacht auf dem Feld, und plötzlich wird es hell."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Woran sollen die Hirten das Kind erkennen?",
+     "antwort": "In Windeln gewickelt, in einer Krippe, 2,12"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Der Engel nennt das Kind Retter, Christus und Herr. Wie passt das Zeichen dazu?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L21",
+   "titel": "Drei Antworten auf die Nachricht",
+   "stellen": [
+    {
+     "text": "Lk 2,15–20",
+     "usfm": "LUK.2.15-LUK.2.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Lk 2,17–20",
+     "text": "Die Leute staunen, Maria bewahrt die Worte im Herzen, die Hirten loben Gott. Worin unterscheiden sich diese drei Reaktionen, und welche ist dir am nächsten?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Maria denkt über das Gehörte nach; dass sie alles versteht, sagt der Text nicht."
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L22",
+   "titel": "Was Lukas von Jesu Kindheit erzählt",
+   "stellen": [
+    {
+     "text": "Lk 2,17–20",
+     "usfm": "LUK.2.17-LUK.2.20"
+    },
+    {
+     "text": "Lk 2,40–52",
+     "usfm": "LUK.2.40-LUK.2.52"
+    },
+    {
+     "text": "Lk 3,21–23",
+     "usfm": "LUK.3.21-LUK.3.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Nach den ersten Wochen erzählt Lukas bis zur Taufe nur wenig: Das Kind wächst (2,40), der Zwölfjährige bleibt im Tempel (2,41–52)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie alt ist Jesus ungefähr, als er auftritt?",
+     "antwort": "Etwa dreissig, 3,23"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L02",
+   "titel": "Simeon hält das Kind im Arm",
+   "stellen": [
+    {
+     "text": "Lk 2,22–32",
+     "usfm": "LUK.2.22-LUK.2.32"
+    },
+    {
+     "text": "Lk 2,33–35",
+     "usfm": "LUK.2.33-LUK.2.35"
+    },
+    {
+     "text": "Lk 2,36–38",
+     "usfm": "LUK.2.36-LUK.2.38"
+    },
+    {
+     "text": "Lk 2,40",
+     "usfm": "LUK.2.40"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Lk 2,22–32",
+     "text": "Ein alter Mann hält ein Kind im Arm und sagt: Jetzt kann ich gehen."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Lk 2,33–35",
+     "text": "Auf den Dank folgt ein schweres Wort an Maria. Warum erzählt Lukas beides?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L05",
+   "titel": "Der zwölfjährige Jesus",
+   "stellen": [
+    {
+     "text": "Lk 2,41–52",
+     "usfm": "LUK.2.41-LUK.2.52"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Nach wie vielen Tagen finden ihn die Eltern?",
+     "antwort": "Nach drei Tagen, 2,46"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Lk 2,48–50",
+     "text": "Maria fragt, warum er ihnen das angetan hat. Jesus fragt zurück, und sie verstehen ihn nicht. Was sagt er damit über sich?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T3-L06",
+   "titel": "Der grosse Fang",
+   "stellen": [
+    {
+     "text": "Lk 5,1–11",
+     "usfm": "LUK.5.1-LUK.5.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Lk 5,1–11",
+     "text": "Die ganze Nacht nichts, und dann reissen die Netze."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Petrus hat gerade einen riesigen Fang gemacht und bittet Jesus wegzugehen. Was ist da passiert?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T3-L03",
+   "titel": "Wer ist mein Nächster?",
+   "stellen": [
+    {
+     "text": "Lk 10,25–37",
+     "usfm": "LUK.10.25-LUK.10.37"
+    },
+    {
+     "text": "Joh 4,9",
+     "usfm": "JHN.4.9"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Juden und Samaritaner mieden einander (Joh 4,9)."
+    },
+    {
+     "art": "beobachten",
+     "text": "Warum Priester und Levit vorbeigehen, sagt der Text nicht."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Der Gelehrte fragt: Wer ist mein Nächster? Jesus fragt zurück: Wer ist ihm zum Nächsten geworden? Was ändert sich mit der zweiten Frage?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T4-L04",
+   "titel": "Mitternacht, kein Brot im Haus",
+   "stellen": [
+    {
+     "text": "Lk 11,5–13",
+     "usfm": "LUK.11.5-LUK.11.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Mitternacht, kein Brot im Haus, und ein Gast steht da."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie viele Brote möchte der Mann?",
+     "antwort": "Drei, 11,5"
+    },
+    {
+     "art": "damals",
+     "text": "Der Nachbar sagt: Die Tür ist schon zu, und meine Kinder liegen bei mir im Bett (11,7)."
+    },
+    {
+     "art": "beobachten",
+     "text": "Jesus sagt: Bittet, und euch wird gegeben (11,9). Als Gabe nennt er am Schluss den Heiligen Geist (11,13)."
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L08",
+   "titel": "Jesus und das Geld",
+   "stellen": [
+    {
+     "text": "Lk 12,13–21",
+     "usfm": "LUK.12.13-LUK.12.21"
+    },
+    {
+     "text": "Lk 18,18–30",
+     "usfm": "LUK.18.18-LUK.18.30"
+    },
+    {
+     "text": "Mt 6,19–24",
+     "usfm": "MAT.6.19-MAT.6.24"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Er plant grössere Scheunen. Für diese Nacht hat er nicht geplant."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was sagt Jesus in diesen Texten über den Besitz, und was über den Menschen, der ihn hat?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T3-L05",
+   "titel": "Eine Münze fehlt",
+   "stellen": [
+    {
+     "text": "Lk 15,8–10",
+     "usfm": "LUK.15.8-LUK.15.10"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Eine Münze fehlt, und das ganze Haus wird gefegt."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wen ruft die Frau, als sie die Münze gefunden hat?",
+     "antwort": "Freundinnen und Nachbarinnen, 15,9"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Neun Münzen hat sie noch. Was macht die eine so wichtig?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L03",
+   "titel": "Der Vater und die zwei Söhne",
+   "stellen": [
+    {
+     "text": "Lk 15,11–32",
+     "usfm": "LUK.15.11-LUK.15.32"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Was tut der Vater, bevor der Sohn ein Wort sagt?",
+     "antwort": "Er sieht ihn, hat Mitleid, läuft, umarmt und küsst ihn, 15,20"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welche Bitte legt sich der Sohn in 15,18–19 zurecht, sagt sie dem Vater in 15,21 aber nicht?",
+     "antwort": "Mach mich zu einem deiner Tagelöhner."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Die Erzählung endet, bevor klar ist, ob der Ältere hineingeht. Warum hört sie da auf?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T4-L08",
+   "titel": "Zehn Aussätzige",
+   "stellen": [
+    {
+     "text": "Lk 17,11–19",
+     "usfm": "LUK.17.11-LUK.17.19"
+    },
+    {
+     "text": "3Mo 13,45–46",
+     "usfm": "LEV.13.45-LEV.13.46"
+    },
+    {
+     "text": "3Mo 14,1–3",
+     "usfm": "LEV.14.1-LEV.14.3"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Zehn werden gesund, einer kehrt um, und ausgerechnet er gilt als fremd."
+    },
+    {
+     "art": "damals",
+     "text": "Wer Aussatz hatte, lebte abseits; ein Priester musste die Heilung prüfen (3Mo 13,46; 14,2–3)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Alle zehn gehen, wie Jesus gesagt hat (Lk 17,14). Trotzdem fragt er nach den neun (17,17). Wie verstehst du seine Frage?"
+    }
+   ]
+  },
+  {
+   "id": "E-J01-T2-L23",
+   "titel": "Zachäus klettert auf den Baum",
+   "stellen": [
+    {
+     "text": "Lk 19,1–4",
+     "usfm": "LUK.19.1-LUK.19.4"
+    },
+    {
+     "text": "Lk 3,12–13",
+     "usfm": "LUK.3.12-LUK.3.13"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein reicher Mann klettert auf einen Baum."
+    },
+    {
+     "art": "damals",
+     "text": "Zachäus ist Oberzöllner. Was man Zöllnern vorwarf, zeigt Lk 3,12–13: mehr zu verlangen als festgesetzt."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was erfährst du in Lk 19,1–4 über Zachäus, und was vermutest du nur?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L10",
+   "titel": "Zachäus und die Zöllner",
+   "stellen": [
+    {
+     "text": "Lk 19,1–10",
+     "usfm": "LUK.19.1-LUK.19.10"
+    },
+    {
+     "text": "Lk 3,10–14",
+     "usfm": "LUK.3.10-LUK.3.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Drei Gruppen fragen Johannes, was sie tun sollen (Lk 3,10–14). Was antwortet er den Zöllnern?",
+     "antwort": "Nicht mehr verlangen als festgesetzt, 3,13"
+    },
+    {
+     "art": "beobachten",
+     "zu": "Lk 19,8",
+     "text": "Im Griechischen steht Gegenwart: «ich gebe», «ich erstatte». Die einen lesen einen Entschluss in diesem Moment; dafür spricht «heute» (19,9). Andere lesen, Zachäus verteidige, was er schon tut; dafür spricht das Murren (19,7)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was ändert sich je nach Lesart?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T3-L09",
+   "titel": "Ein Ohr wird geheilt, und wie oft vergeben?",
+   "stellen": [
+    {
+     "text": "Lk 22,47–53",
+     "usfm": "LUK.22.47-LUK.22.53"
+    },
+    {
+     "text": "Joh 18,10",
+     "usfm": "JHN.18.10"
+    },
+    {
+     "text": "Mt 18,15–17",
+     "usfm": "MAT.18.15-MAT.18.17"
+    },
+    {
+     "text": "Mt 18,21–22",
+     "usfm": "MAT.18.21-MAT.18.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Lk 22,47–53",
+     "text": "Mitten im Tumult heilt einer ein Ohr."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie heisst der verletzte Mann?",
+     "antwort": "Malchus, Joh 18,10"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Mt 18,21–22",
+     "text": "Petrus nennt eine Zahl, Jesus eine viel grössere. Was ändert das an der Frage?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Der Text verlangt nicht, Unrecht zu verschweigen: Mt 18,15–17 beginnt damit, es anzusprechen und andere beizuziehen."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T3-L02",
+   "titel": "Sie wollen ihn zum König machen",
+   "stellen": [
+    {
+     "text": "Joh 6,1–15",
+     "usfm": "JHN.6.1-JHN.6.15"
+    },
+    {
+     "text": "Mk 6,39–41",
+     "usfm": "MRK.6.39-MRK.6.41"
+    },
+    {
+     "text": "Mt 14,19–21",
+     "usfm": "MAT.14.19-MAT.14.21"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Wer rechnet vor, was das Brot kosten würde?",
+     "antwort": "Philippus, Joh 6,7"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was wollen die Leute am Schluss aus Jesus machen?",
+     "antwort": "Einen König, 6,15"
+    },
+    {
+     "art": "beobachten",
+     "text": "Bei Johannes teilt Jesus selbst aus, bei Markus tun es die Jünger."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Alle sind satt und wollen ihn zum König. Er geht weg. Was denkst du dazu?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L10",
+   "titel": "Maria salbt Jesus",
+   "stellen": [
+    {
+     "text": "Joh 12,1–8",
+     "usfm": "JHN.12.1-JHN.12.8"
+    },
+    {
+     "text": "Mk 14,3–9",
+     "usfm": "MRK.14.3-MRK.14.9"
+    },
+    {
+     "text": "5Mo 15,11",
+     "usfm": "DEU.15.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "entdecken",
+     "frage": "Womit trocknet Maria die Füsse?",
+     "antwort": "Mit ihren Haaren, Joh 12,3"
+    },
+    {
+     "art": "beobachten",
+     "text": "Das Öl wird auf 300 Denare geschätzt (Joh 12,5); in Mt 20,2 ist ein Denar der Lohn für einen Tag. «Arme habt ihr immer» erinnert an 5Mo 15,11, wo es weitergeht: Öffne deine Hand. Jesus bezieht die Salbung auf sein Begräbnis (Joh 12,7). In Mk 14 bleibt die Frau ohne Namen und salbt den Kopf."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was spricht für den Einwand in Joh 12,5, was für Maria?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T2-L07",
+   "titel": "Der Beistand",
+   "stellen": [
+    {
+     "text": "Joh 14,16–17",
+     "usfm": "JHN.14.16-JHN.14.17"
+    },
+    {
+     "text": "Joh 14,26",
+     "usfm": "JHN.14.26"
+    },
+    {
+     "text": "Joh 16,7–13",
+     "usfm": "JHN.16.7-JHN.16.13"
+    },
+    {
+     "text": "Eph 4,30",
+     "usfm": "EPH.4.30"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Das griechische Wort parakletos meint jemanden, der zur Hilfe herbeigerufen wird, etwa vor Gericht. Übersetzt wird es mit Tröster, Beistand oder Anwalt; in 1Joh 2,1 ist es Jesus."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welche zwei Dinge tut der Beistand nach Joh 14,26?",
+     "antwort": "Lehren, erinnern"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L05",
+   "titel": "Weinstock und Frucht",
+   "stellen": [
+    {
+     "text": "Joh 15,1–8",
+     "usfm": "JHN.15.1-JHN.15.8"
+    },
+    {
+     "text": "Lk 8,11–15",
+     "usfm": "LUK.8.11-LUK.8.15"
+    },
+    {
+     "text": "Gal 5,19–23",
+     "usfm": "GAL.5.19-GAL.5.23"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Gal 5,19–23",
+     "text": "Paulus schreibt von Werken in der Mehrzahl, aber von der Frucht in der Einzahl."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was erstickt den Samen unter den Dornen (Lk 8,14)?",
+     "antwort": "Sorgen, Reichtum und Vergnügen"
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Joh 15,1–8",
+     "text": "Was tut in diesem Bild der Weingärtner, was der Weinstock, was die Rebe?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L03",
+   "titel": "Taufberichte der Apostelgeschichte",
+   "stellen": [
+    {
+     "text": "Apg 2,37–41",
+     "usfm": "ACT.2.37-ACT.2.41"
+    },
+    {
+     "text": "Apg 8,14–17",
+     "usfm": "ACT.8.14-ACT.8.17"
+    },
+    {
+     "text": "Apg 8,26–39",
+     "usfm": "ACT.8.26-ACT.8.39"
+    },
+    {
+     "text": "Apg 10,44–48",
+     "usfm": "ACT.10.44-ACT.10.48"
+    },
+    {
+     "text": "Apg 16,25–34",
+     "usfm": "ACT.16.25-ACT.16.34"
+    },
+    {
+     "text": "Apg 19,1–7",
+     "usfm": "ACT.19.1-ACT.19.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In Apg 8,14–17 kommt der Geist nach der Taufe, in Apg 10,44–48 vorher, in Apg 19,5–6 mit den Händen des Paulus."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was geschieht in Apg 10,44–48 zuerst, die Taufe oder das Kommen des Geistes?",
+     "antwort": "Der Geist kommt zuerst"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was könnte es bedeuten, dass die Reihenfolge wechselt?"
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L09",
+   "titel": "Barnabas",
+   "stellen": [
+    {
+     "text": "Apg 4,36–37",
+     "usfm": "ACT.4.36-ACT.4.37"
+    },
+    {
+     "text": "Apg 9,26–31",
+     "usfm": "ACT.9.26-ACT.9.31"
+    },
+    {
+     "text": "Apg 11,19–30",
+     "usfm": "ACT.11.19-ACT.11.30"
+    },
+    {
+     "text": "Apg 15,36–39",
+     "usfm": "ACT.15.36-ACT.15.39"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Apg 4,36–37",
+     "text": "Sein Beiname verrät etwas über ihn."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 9,26–28",
+     "text": "Alle haben Angst vor Saulus, einer nimmt ihn mit."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 11,22–26",
+     "text": "Er reist bis Tarsus, um ihn zu holen."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 15,36–39",
+     "text": "Und dann streiten die beiden."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Barnabas glaubt Saulus, die anderen nicht. Woran könnte das liegen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T3-L11",
+   "titel": "Gamaliels Rat",
+   "stellen": [
+    {
+     "text": "Apg 5,33–42",
+     "usfm": "ACT.5.33-ACT.5.42"
+    },
+    {
+     "text": "Lk 1,1–4",
+     "usfm": "LUK.1.1-LUK.1.4"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Apg 5,34–39",
+     "text": "Gamaliel, ein angesehener Pharisäer, bewahrt die Apostel vor dem Tod, mit einem Argument aus der Geschichte."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Gamaliel rät, abzuwarten, was Bestand hat. Wann überzeugt dich das, wann nicht?"
+    },
+    {
+     "art": "damals",
+     "zu": "Lk 1,1–4",
+     "text": "Lukas nennt Augenzeugen, Vorgänger, eigene Nachforschung und einen Empfänger."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L07",
+   "titel": "Der Reisende aus Äthiopien",
+   "stellen": [
+    {
+     "text": "Apg 8,26–40",
+     "usfm": "ACT.8.26-ACT.8.40"
+    },
+    {
+     "text": "Jes 53,7–8",
+     "usfm": "ISA.53.7-ISA.53.8"
+    },
+    {
+     "text": "Jes 56,3–7",
+     "usfm": "ISA.56.3-ISA.56.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Einer liest laut im Wagen und fragt: Von wem ist hier die Rede?"
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welches Buch liest der Mann?",
+     "antwort": "Jesaja, 8,28"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Er sagt: Wie soll ich es verstehen, wenn mich niemand anleitet? Wobei hilft dir jemand beim Verstehen, wobei nicht?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Er ist Eunuch, dazu Jes 56,3–5."
+    }
+   ]
+  },
+  {
+   "id": "E-J06-T4-L08",
+   "titel": "Saulus vor Damaskus",
+   "stellen": [
+    {
+     "text": "Apg 9,1–25",
+     "usfm": "ACT.9.1-ACT.9.25"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "zu": "Apg 9,1–9",
+     "text": "Er wollte andere gefesselt abführen und muss nun selbst geführt werden."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 9,10–19",
+     "text": "Hananias soll zu dem Mann, vor dem alle Angst haben."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Apg 9,23–25",
+     "text": "Eine Flucht im Korb."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Hananias sagt als Erstes Bruder zu ihm. Wie klingt das für Saulus, wie für Hananias?"
+    }
+   ]
+  },
+  {
+   "id": "E-J03-T2-L04",
+   "titel": "Tabita",
+   "stellen": [
+    {
+     "text": "Apg 9,36–42",
+     "usfm": "ACT.9.36-ACT.9.42"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Die Witwen weinen und zeigen die Kleider, die Tabita gemacht hat."
+    },
+    {
+     "art": "beobachten",
+     "text": "Petrus betet, und Tabita öffnet die Augen (9,40)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was erfährst du über Tabita aus dem, was die Witwen zeigen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L07",
+   "titel": "Petrus und die Grenze",
+   "stellen": [
+    {
+     "text": "Apg 10,9–48",
+     "usfm": "ACT.10.9-ACT.10.48"
+    },
+    {
+     "text": "Apg 11,1–18",
+     "usfm": "ACT.11.1-ACT.11.18"
+    },
+    {
+     "text": "Gal 2,11–14",
+     "usfm": "GAL.2.11-GAL.2.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Erst isst er mit allen. Dann kommt Besuch."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Gal 2,11–14",
+     "text": "Paulus nennt es Heuchelei. Was könnte Petrus zu seiner Verteidigung sagen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T2-L01",
+   "titel": "Der unbekannte Gott",
+   "stellen": [
+    {
+     "text": "Apg 17,22–31",
+     "usfm": "ACT.17.22-ACT.17.31"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Apg 17,22–31",
+     "text": "Paulus beginnt seine Rede mit einem Altar der Athener und einem ihrer Dichter."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Was steht auf dem Altar?",
+     "antwort": "Einem unbekannten Gott"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Woran knüpft Paulus an, und ab wo sagt er etwas Neues?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T4-L02",
+   "titel": "Zeltmacher in Korinth",
+   "stellen": [
+    {
+     "text": "Apg 18,1–4",
+     "usfm": "ACT.18.1-ACT.18.4"
+    },
+    {
+     "text": "Pred 2,10–11",
+     "usfm": "ECC.2.10-ECC.2.11"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Pred 2,10 freut sich an der Arbeit, 2,11 nennt sie Windhauch; beides steht direkt nebeneinander."
+    },
+    {
+     "art": "damals",
+     "text": "Paulus arbeitet als Zeltmacher bei Aquila und Priszilla, die aus Rom ausgewiesen wurden."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer musste Rom verlassen und wohnt jetzt in Korinth?",
+     "antwort": "Aquila und Priszilla, Apg 18,2"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L06",
+   "titel": "Sieben Brüder und ein fremder Name",
+   "stellen": [
+    {
+     "text": "Apg 18,24–28",
+     "usfm": "ACT.18.24-ACT.18.28"
+    },
+    {
+     "text": "Apg 19,1–20",
+     "usfm": "ACT.19.1-ACT.19.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Sieben Brüder leihen sich einen Namen, den sie nur vom Hörensagen kennen."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wer erklärt dem gelehrten Apollos den Weg genauer?",
+     "antwort": "Priszilla und Aquila, Apg 18,26"
+    },
+    {
+     "art": "damals",
+     "text": "Auf 50 000 Silberstücke schätzt man die Zauberbücher, die in Ephesus verbrannt werden (Apg 19,19)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was unterscheidet in Apg 19,11–16 Paulus von den Beschwörern?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L07",
+   "titel": "Zwei Stunden Geschrei",
+   "stellen": [
+    {
+     "text": "Apg 19,23–40",
+     "usfm": "ACT.19.23-ACT.19.40"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Eine ganze Stadt schreit, und die meisten wissen nicht, warum."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Wie lange ruft die Menge?",
+     "antwort": "Etwa zwei Stunden, Apg 19,34"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Demetrius nennt mehrere Gründe (Apg 19,25–27). Welcher wiegt für ihn wohl am meisten, und woran liest du das ab?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L08",
+   "titel": "Eutychus im Fenster",
+   "stellen": [
+    {
+     "text": "Apg 20,7–12",
+     "usfm": "ACT.20.7-ACT.20.12"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Paulus redet bis Mitternacht, und im Fenster kämpft einer gegen den Schlaf."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Aus welchem Stockwerk fällt Eutychus?",
+     "antwort": "Aus dem dritten, Apg 20,9"
+    },
+    {
+     "art": "beobachten",
+     "text": "Nach 20,9 hebt man ihn tot auf. In 20,10 sagt Paulus, es sei Leben in ihm, und in 20,12 bringt man ihn lebend."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L09",
+   "titel": "Abschied in Milet",
+   "stellen": [
+    {
+     "text": "Apg 20,17–38",
+     "usfm": "ACT.20.17-ACT.20.38"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Am Hafen weinen Männer, weil sie einen Freund nicht wiedersehen werden."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Paulus zählt auf, was er nie verlangt und was er selbst getan hat (Apg 20,33–35). Welches Bild von Leitung entsteht dabei?"
+    },
+    {
+     "art": "beobachten",
+     "text": "Das Jesuswort in 20,35 steht in keinem der vier Evangelien."
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L10",
+   "titel": "Der fremde Gürtel",
+   "stellen": [
+    {
+     "text": "Apg 20,22–24",
+     "usfm": "ACT.20.22-ACT.20.24"
+    },
+    {
+     "text": "Apg 21,4–14",
+     "usfm": "ACT.21.4-ACT.21.14"
+    },
+    {
+     "text": "Apg 21,17–20",
+     "usfm": "ACT.21.17-ACT.21.20"
+    }
+   ],
+   "teile": [
+    {
+     "art": "einstieg",
+     "text": "Ein Prophet bindet sich mit einem fremden Gürtel die Füsse."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Die Freunde in Tyrus warnen Paulus durch den Geist (Apg 21,4), er selbst sieht sich im Geist gebunden zu gehen (20,22). Wie liest du beides nebeneinander?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L11",
+   "titel": "Paulus redet auf der Treppe",
+   "stellen": [
+    {
+     "text": "Apg 21,20–40",
+     "usfm": "ACT.21.20-ACT.21.40"
+    },
+    {
+     "text": "Apg 22,1–22",
+     "usfm": "ACT.22.1-ACT.22.22"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Paulus bleibt Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "In welcher Sprache spricht Paulus den Offizier an, in welcher die Menge?",
+     "antwort": "Griechisch 21,37; Hebräisch 22,2"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T1-L02",
+   "titel": "Bilder für die Taufe",
+   "stellen": [
+    {
+     "text": "Röm 6,3–4",
+     "usfm": "ROM.6.3-ROM.6.4"
+    },
+    {
+     "text": "1Petr 3,21",
+     "usfm": "1PE.3.21"
+    },
+    {
+     "text": "Apg 22,16",
+     "usfm": "ACT.22.16"
+    },
+    {
+     "text": "Gal 3,27",
+     "usfm": "GAL.3.27"
+    },
+    {
+     "text": "Lk 7,29–30",
+     "usfm": "LUK.7.29-LUK.7.30"
+    },
+    {
+     "text": "Apg 8,36–38",
+     "usfm": "ACT.8.36-ACT.8.38"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "Bilder für die Taufe nebeneinander: Begraben und neu leben (Röm 6,3–4), Abwaschen (Apg 22,16), Rettung und Bitte um ein gutes Gewissen (1Petr 3,21), ein Kleid anziehen (Gal 3,27). Kirchen gewichten sie verschieden, darum taufen sie verschieden."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welches dieser Bilder sagt dir etwas, welches bleibt dir fremd?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T2-L11",
+   "titel": "Abba",
+   "stellen": [
+    {
+     "text": "Röm 8,1–17",
+     "usfm": "ROM.8.1-ROM.8.17"
+    },
+    {
+     "text": "Röm 8,26",
+     "usfm": "ROM.8.26"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "Röm 8,15",
+     "text": "Abba ist aramäisch und heisst Vater; Paulus lässt das Wort stehen, obwohl er griechisch schreibt."
+    },
+    {
+     "art": "beobachten",
+     "zu": "Röm 8,26",
+     "text": "Hier fehlen beim Beten die Worte, und gerade da hilft der Geist."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was verändert dieser Satz an deiner Vorstellung vom Beten?"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T1-L10",
+   "titel": "Was vom Herrn kommt und was Paulus meint",
+   "stellen": [
+    {
+     "text": "1Kor 7,7–28",
+     "usfm": "1CO.7.7-1CO.7.28"
+    },
+    {
+     "text": "Apg 18,1–3",
+     "usfm": "ACT.18.1-ACT.18.3"
+    },
+    {
+     "text": "Röm 16,3–5",
+     "usfm": "ROM.16.3-ROM.16.5"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "zu": "1Kor 7",
+     "text": "Paulus trennt selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25)."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welches Handwerk verbindet Paulus mit Aquila und Priszilla?",
+     "antwort": "Sie sind Zeltmacher, Apg 18,3"
+    }
+   ]
+  },
+  {
+   "id": "E-J13-T2-L06",
+   "titel": "Der Kranz und die hartnäckige Witwe",
+   "stellen": [
+    {
+     "text": "1Kor 9,24–27",
+     "usfm": "1CO.9.24-1CO.9.27"
+    },
+    {
+     "text": "Lk 18,1–8",
+     "usfm": "LUK.18.1-LUK.18.8"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Paulus schreibt nach Korinth von Laufen, Boxen und einem Kranz, der verwelkt (1Kor 9,24–27)."
+    },
+    {
+     "art": "einstieg",
+     "zu": "Lk 18,1–8",
+     "text": "Sie hat keine Macht, aber sie kommt wieder."
+    },
+    {
+     "art": "weiterdenken",
+     "zu": "Lk 18,1–8",
+     "text": "Jesus vergleicht mit einem ungerechten Richter. Worin gleicht Gott ihm, worin nicht?"
+    }
+   ]
+  },
+  {
+   "id": "E-J15-T2-L09",
+   "titel": "Fuss, Ohr, Auge und Kopf",
+   "stellen": [
+    {
+     "text": "1Kor 12,4–11",
+     "usfm": "1CO.12.4-1CO.12.11"
+    },
+    {
+     "text": "1Kor 12,14–26",
+     "usfm": "1CO.12.14-1CO.12.26"
+    },
+    {
+     "text": "1Kor 12,28–31",
+     "usfm": "1CO.12.28-1CO.12.31"
+    },
+    {
+     "text": "1Kor 13,1–3",
+     "usfm": "1CO.13.1-1CO.13.3"
+    },
+    {
+     "text": "1Kor 14,18–19",
+     "usfm": "1CO.14.18-1CO.14.19"
+    }
+   ],
+   "teile": [
+    {
+     "art": "beobachten",
+     "text": "In 1Kor 12,29–30 reiht Paulus sieben Fragen, auf die er jedes Mal ein Nein erwartet."
+    },
+    {
+     "art": "entdecken",
+     "frage": "Welche zwei Körperteile meinen in 12,15–16, sie gehörten nicht dazu?",
+     "antwort": "Fuss und Ohr"
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Fuss und Ohr zweifeln an sich, Auge und Kopf an den anderen. Was erkennst du wieder?"
+    }
+   ]
+  },
+  {
+   "id": "E-J14-T1-L09",
+   "titel": "Die Sammlung für Jerusalem",
+   "stellen": [
+    {
+     "text": "2Kor 8,1–15",
+     "usfm": "2CO.8.1-2CO.8.15"
+    },
+    {
+     "text": "2Kor 9,6–15",
+     "usfm": "2CO.9.6-2CO.9.15"
+    },
+    {
+     "text": "Röm 15,25–27",
+     "usfm": "ROM.15.25-ROM.15.27"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Gemeinden in Mazedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26)."
+    },
+    {
+     "art": "beobachten",
+     "text": "2Kor 8,13–15 nennt Ausgleich als Ziel, 9,7 schliesst Zwang aus."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Paulus will Ausgleich, keine Not bei den Gebenden. Was würde das bei euch heissen?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L02",
+   "titel": "Der Aufpasser im Galaterbrief",
+   "stellen": [
+    {
+     "text": "Gal 3,15–29",
+     "usfm": "GAL.3.15-GAL.3.29"
+    },
+    {
+     "text": "Gal 5,6",
+     "usfm": "GAL.5.6"
+    },
+    {
+     "text": "Röm 7,12",
+     "usfm": "ROM.7.12"
+    },
+    {
+     "text": "Röm 3,31",
+     "usfm": "ROM.3.31"
+    },
+    {
+     "text": "5Mo 30,11–14",
+     "usfm": "DEU.30.11-DEU.30.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "Gal 3,24 nennt das Gesetz einen «Aufpasser» (griechisch paidagōgós). So hiess der Sklave, der Kinder begleitete und beaufsichtigte."
+    },
+    {
+     "art": "beobachten",
+     "text": "Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Welche Aufgabe hat der Aufpasser in diesem Bild, und wann ist sie erfüllt?"
+    }
+   ]
+  },
+  {
+   "id": "E-J12-T1-L05",
+   "titel": "Paulus tröstet Trauernde",
+   "stellen": [
+    {
+     "text": "1Thess 4,13–18",
+     "usfm": "1TH.4.13-1TH.4.18"
+    },
+    {
+     "text": "1Thess 5,1–11",
+     "usfm": "1TH.5.1-1TH.5.11"
+    },
+    {
+     "text": "Mt 24,36",
+     "usfm": "MAT.24.36"
+    },
+    {
+     "text": "Offb 21,1–7",
+     "usfm": "REV.21.1-REV.21.7"
+    }
+   ],
+   "teile": [
+    {
+     "art": "damals",
+     "text": "In Thessalonich sind Menschen gestorben, und die Gemeinde trauert (1Thess 4,13)."
+    },
+    {
+     "art": "beobachten",
+     "text": "Paulus schreibt, dass die Toten auferstehen und die Lebenden mit ihnen dem Herrn entgegen entrückt werden (4,16–17). Den Ablauf deuten Christen verschieden; den Tag kennt niemand (Mt 24,36). Sein Schluss lautet: Tröstet einander (4,18)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Was an diesen Sätzen tröstet?"
+    }
+   ]
+  },
+  {
+   "id": "E-J02-T1-L04",
+   "titel": "Segen und Fluch aus demselben Mund",
+   "stellen": [
+    {
+     "text": "Jak 3,9–10",
+     "usfm": "JAS.3.9-JAS.3.10"
+    },
+    {
+     "text": "Ps 19,15",
+     "usfm": "PSA.19.14"
+    }
+   ],
+   "teile": [
+    {
+     "art": "weiterdenken",
+     "zu": "Jak 3,9–10",
+     "text": "Derselbe Mund segnet und verflucht. Wo hast du beides schon nah beieinander gehört?"
+    },
+    {
+     "art": "einstieg",
+     "zu": "Ps 19,15",
+     "text": "Einer bittet, dass seine Worte gefallen."
+    }
+   ]
+  }
+ ]
+}
