@@ -7,11 +7,13 @@ BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT =
 def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
 ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
+FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # was neugierig macht und weiterführt: docs/PRUEFUNG.md, Regeln 22 bis 27
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
-FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
+FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
           'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
-          'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
+          'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
+          'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
 SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bPessach': 'Passa', r'\bNoemi\b': 'Noomi', r'\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
 APPELL = re.compile(r'\b(ich|du|dich|dir|dein\w*|wir|uns|unser\w*|euch|euer|sollst|sollen|musst|müssen|darfst|immer|jeder|alle Menschen)\b', re.I)
@@ -37,7 +39,7 @@ def gang(o, wo, art):
             ids.add(wo)
             if set(o) - FELDER[art]: f(wo, f'unbekannte Felder {set(o) - FELDER[art]}')
         for k, x in o.items():
-            if k not in ('id', 'openbible_id', 'link'): gang(x, wo, art)
+            if k not in ('id', 'openbible_id', 'link', 'zeichen'): gang(x, wo, art)
     elif isinstance(o, list):
         for x in o: gang(x, wo, art)
     elif isinstance(o, str):
@@ -93,6 +95,44 @@ for r in D['leseplan']['reihen']:
         if r['alter'] <= 5 and VERSCHLUCKBAR.search(a['anregung']): f(a['id'], f"Anregung für kleine Kinder mit «{VERSCHLUCKBAR.search(a['anregung']).group()}»: Erstickungsgefahr")
         if not a['stellen']: f(a['id'], 'ohne Stelle')
         if APPELL.search(re.sub('«[^»]*»', '', a['titel'])) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
+# Zeichen, Rate-Frage, Vers zum Mitnehmen und «Mehr dazu»
+ZEICHEN = set(json.loads((W / 'werkzeug/zeichen.json').read_text(encoding='utf-8'))); SCHULE = re.compile(r'\b(Tabelle|Spalten?|[Uu]nterstreich\w*|Liste|[Nn]otier\w*|lernt)\b'); fragen = {q['frage']: q['id'] for q in D['fragen']['eintraege']}
+def verse(s):
+    a, _, b = s['usfm'].partition('-'); (k, c, v), (_, d, w) = a.split('.'), (b or a).split('.'); c, v, d, w = int(c), int(v), int(d), int(w); o = set()
+    while (c, v) <= (d, w):
+        o.add((k, c, v)); v += 1
+        if v > BUCH[k]['verse'][c - 1]: c, v = c + 1, 1
+    return o
+def raetsel(wo, x, eigene):
+    w = lambda t: len(t.split())
+    if '?' not in x['frage'] or w(x['frage']) > 24 or w(x['antwort']) > 16: f(wo, f"Rate-Frage ohne Fragezeichen oder zu lang: {x['frage'][:50]}")
+    if fragen.setdefault(x['frage'], wo) != wo: f(wo, f"Rate-Frage doppelt, auch in {fragen[x['frage']]}")
+    if not verse(x['fragestelle']) <= set().union(*map(verse, eigene)): f(wo, f"Antwort steht nicht im Abschnitt: {x['fragestelle']['text']}")
+def mitnehmen(wo, m, bis):
+    if not 2 <= len(m['text'].split()) <= bis: f(wo, f"Vers zum Mitnehmen: {len(m['text'].split())} Wörter, höchstens {bis}")
+    if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'][-1] not in '.!?': f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
+def zeichen(wo, z, n):
+    if len(set(z)) != n or set(z) - ZEICHEN: f(wo, f'Zeichen {z}')
+for r in D['leseplan']['reihen']:
+    al = r['alter']
+    for a in r['abschnitte']:
+        if set(FORM) - set(a): f(a['id'], f'es fehlt {sorted(set(FORM) - set(a))}'); continue
+        zeichen(a['id'], a['zeichen'], 3); raetsel(a['id'], a, a['stellen']); mitnehmen(a['id'], a['merkvers'], 9 if al < 6 else 16 if al < 10 else 24)
+        if not 1 <= len(a['mehr']) <= 4: f(a['id'], f"Mehr dazu: {len(a['mehr'])} Stellen")
+        eigen = set().union(*map(verse, a['stellen']))
+        for m in a['mehr']:
+            if verse(m['stelle']) <= eigen: f(a['id'], f"Mehr dazu wird schon gelesen: {m['stelle']['text']}")
+            if len(m['satz'].split()) > 20 or REGEL.search(m['satz']): f(a['id'], f"Mehr dazu, Satz: {m['satz'][:50]}")
+        if SCHULE.search(a['anregung']): f(a['id'], f"Anregung riecht nach Schule: «{SCHULE.search(a['anregung']).group()}»")
+for k in D['kurzpfade']['pfade']:
+    zeichen(k['id'], k['zeichen'], 3); mitnehmen(k['id'], k['merkvers'], 24)
+    if not 5 <= len(k['stationen']) <= 7 or len(k['einleitung'].split()) > 42: f(k['id'], 'fünf bis sieben Stationen, Einleitung höchstens 42 Wörter')
+    if not k['streit']['frage'].endswith('?') or SCHULE.search(k['anregung']): f(k['id'], 'Streitfrage oder Anregung')
+    for s in k['stationen']:
+        zeichen(k['id'], [s['zeichen']], 1); raetsel(k['id'], s, [s['stelle']])
+        if len(s['satz'].split()) > 30: f(k['id'], f"Satz zu lang: {s['satz'][:50]}")
+    for t in (k['titel'], k['einleitung'], k['anregung'], *k['streit'].values(), *(x for s in k['stationen'] for x in (s['titel'], s['satz'], s['frage'], s['antwort']))):
+        if REGEL.search(re.sub('«[^»]*»', '', t)): f(k['id'], f'Appell oder Regel: {t[:60]}')
 for e in D['at-im-nt']['eintraege']:
     if e['art'] not in ('Zitat', 'Anspielung', 'im Neuen Testament genannt'): f(e['id'], f"Art {e['art']}")
     if not e['nt'] or not e['at']: f(e['id'], 'braucht Stellen aus beiden Testamenten')

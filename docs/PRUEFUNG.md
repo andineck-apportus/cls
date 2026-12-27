@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.2, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.3, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -13,10 +13,14 @@ Fassung 1.2, 27.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus de
 | **Theologie** | Wird der Text dem gerecht, was die Bibel sagt, auch in dem, was fehlt? | «Steht das so da?» |
 | **Pädagogik** | Kann ein Kind in diesem Alter damit etwas anfangen, und bleibt es frei? | «Wann und wie?» |
 | **Mutter** | Würde ich das heute Abend mit meinem Kind lesen? | «Kann ich das meinem Kind zumuten?» |
+| **Kind** (6, 10 und 14 Jahre) | Will ich wissen, wie es weitergeht, und wo steige ich aus? | macht Vorschläge |
+| **Erzählerin** | Was steht im Text, das diese Geschichte zum Leuchten bringt, und was bleibt davon im Alltag? | macht Vorschläge |
 | **Werkzeug** | Gibt es die Stelle, stimmen Form und Verweise? | Form |
 | **Herausgeber** | Was kommt auf die Website? | alles Offene |
 
 Die Rolle der Mutter steht für alle, die mit einem Kind lesen: Eltern, Grosseltern, Patinnen und Paten. Sie braucht kein Fachwissen. Sie kennt ihr Kind.
+
+Theologie, Pädagogik und Mutter schützen: Sie sagen, was stört. **Kind und Erzählerin machen Lust:** Sie sagen, was fehlt. Beide stützen sich auf die Analyse [Was Kinder brauchen](KINDER.md). Sie haben kein Veto, aber ein Text ist erst fertig, wenn sie gefragt worden sind. Was sie vorschlagen, muss im Bibeltext stehen oder als Wissen über die Zeit gesichert sein, und es geht danach nochmals durch Theologie und Mutter.
 
 ## Regeln für alle Rollen
 
@@ -66,6 +70,32 @@ Widersprechen sich zwei Rollen, gilt die letzte Spalte der Tabelle. Bis 9 Jahre 
 - **M6 Sprache:** Kann ich das vorlesen, ohne zu stolpern oder zu übersetzen?
 - **M7 Alltag:** Geht die Anregung in zehn Minuten, mit dem, was da ist, auch mit einem Geschwister daneben?
 - **M8 Ton:** Fühle ich mich eingeladen oder belehrt? Passt es auch, wenn unsere Familie anders ist?
+
+## Prüffragen Kind
+
+Das Kind liest nicht einzelne Texte, sondern eine ganze Reihe am Stück. Es gibt es in drei Altern: **6** (hört zu, bewegt sich, fragt), **10** (liest selbst, will es genau wissen) und **14** (hat genug von Schule, merkt jede Belehrung). Es ist müde von der Woche und muss nichts können.
+
+- **K1 Anfang:** Will ich nach der Frage und dem Titel wissen, wie es weitergeht?
+- **K2 Weg:** Wo steige ich aus? Bei welchem Satz?
+- **K3 Ich:** Kenne ich so etwas von mir, ohne dass es mir jemand erklären muss?
+- **K4 Lachen und Staunen:** Was erzähle ich morgen jemandem weiter?
+- **K5 Tun:** Habe ich Lust auf den Vorschlag, oder riecht er nach Schule?
+- **K6 Wahl:** Darf ich auswählen, überspringen, anders denken?
+- **K7 Reihe:** Ist jedes Mal etwas anders, oder ist es immer dasselbe?
+- **K8 Nochmals:** Freue ich mich auf das nächste Mal?
+
+## Prüffragen Erzählerin
+
+Die Erzählerin hat die besten Absichten. Sie liebt diese Geschichten und möchte, dass Kinder Spass haben, dass etwas davon in ihrem ganz gewöhnlichen Alltag bleibt und dass sie mit der Bibel vertraut werden. Sie erfindet nichts und predigt nicht.
+
+- **E1 Einstieg:** Beginnt es mit einem Menschen in einer Lage, einem Ding oder einer Frage, und nicht mit einer Erklärung?
+- **E2 Schatz im Text:** Was bietet der Text an, das wir liegen lassen: ein Ding, ein Geräusch, ein Geruch, eine Zahl, eine Wiederholung, etwas Komisches?
+- **E3 Stimme:** Redet jemand selbst?
+- **E4 Lücke:** Stellen wir eine Frage, wo der Text schweigt, statt die Lücke zu füllen?
+- **E5 Alltag:** Gibt es etwas, das am Znachttisch, auf dem Schulweg oder im Bett wiederkommt?
+- **E6 Mehr:** Führt etwas weiter, zu einer anderen Geschichte, die man jetzt auch noch hören will?
+- **E7 Vers:** Kann man den Vers zum Mitnehmen gut sagen, und stimmt er auch allein?
+- **E8 Abend:** Kann ich das müde gut erzählen?
 
 ## Was je Alter besonders zählt
 
@@ -124,6 +154,15 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 20. **Der Hinweis passt zur Anregung.** Empfiehlt er, bei einem Vers aufzuhören, darf die Anregung nichts aus den Versen danach verlangen. Der empfohlene Teil enthält den schweren Vers nicht.
 21. **Der Hinweis erklärt nicht mehr, als dasteht.** Auch ein Trost braucht einen Vers. «Es wird alles gut» verspricht der Text meistens nicht.
 
+**Freude statt Schule** (aus der Analyse [Was Kinder brauchen](KINDER.md))
+
+22. **Zuerst wenig.** Sichtbar sind Zeichen, Titel und eine Frage zum Raten. Alles Weitere öffnet sich auf Antippen.
+23. **Keine Schulwörter und keine Schulaufgaben.** Nichts notieren, tabellieren, unterstreichen. Reden, spielen, ausprobieren, still sein. Gern zwei Vorschläge zur Wahl.
+24. **Nichts wird gezählt oder belohnt.** Keine Punkte, Serien, Abzeichen, kein «lernt».
+25. **Eine Frage ist ein Rätsel, kein Test.** Sie macht neugierig, ihre Antwort steht im Text, und danebenliegen ist lustig.
+26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Er ist eine eigene Übertragung aus dem Urtext.
+27. **Mehr dazu statt Belegstellen.** Jede weitere Stelle ist ein Sinnabschnitt und sagt in einem Satz, was dort steht.
+
 ## Ergebnis der ersten Prüfung
 
 Gelesen wurden 871 Einträge: 627 Abschnitte im Leseplan, 211 Impulse, 33 Einträge der Lesepfade (5 Pfade, 28 Stationen). Die drei Rollen hat eine KI in zehn getrennten Durchgängen übernommen.
@@ -139,7 +178,7 @@ Daraus wurden 588 Befunde zu 370 Einträgen. Danach stehen 195 Hinweise im Lesep
 ## Ablauf
 
 1. Schreiben, Werkzeug, Gegenlesen am Bibeltext.
-2. Theologie, Pädagogik und Mutter lesen gleichzeitig und getrennt.
+2. Theologie, Pädagogik und Mutter lesen gleichzeitig und getrennt. Kind und Erzählerin lesen ganze Reihen und machen Vorschläge.
 3. Befunde zusammenlegen. *Muss* und *soll* werden behoben oder mit Grund abgelehnt, *kann* wird abgewogen.
 4. Geänderte Texte nochmals am Bibeltext prüfen, dann Werkzeug.
 5. Der Herausgeber entscheidet, was offen ist.

@@ -20,7 +20,7 @@ if(F){
   const setze=q=>{$('#frage').textContent=q.f;$('#loesung').textContent=q.a;$('#mehr').href=q.u;$('#mehr').textContent=q.s+' · '+q.t;zu(true);};
   const da=()=>F.classList.add('da');
   $$('.nurjs').forEach(e=>e.hidden=false);zu(true);zeig.onclick=()=>zu(!a.hidden);
-  fetch('fragen.json').then(r=>r.json()).then(L=>{setze(zieh(L));$('#naechste').onclick=()=>setze(zieh(L));}).catch(()=>$('#naechste').hidden=true).finally(da);
+  fetch('fragen.json').then(r=>r.json()).then(A=>{const L=A.filter(q=>q.f);setze(zieh(L));$('#naechste').onclick=()=>setze(zieh(L));}).catch(()=>$('#naechste').hidden=true).finally(da);
 }
 // Entdecken: suchen und nach Teil der Bibel filtern
 const S=$('#suche');
@@ -38,15 +38,47 @@ if(S){
   if(!G.some(g=>g.id===teil))teil='';S.oninput=los;$('.suche').hidden=false;los();
 }
 // Leseplan: Häkchen bleiben auf diesem Gerät
-const H=$$('.reihe input');
+const H=$$('.karte input,.gelesen input');
 if(H.length){
   let da=new Set();try{da=new Set(JSON.parse(localStorage.getItem('cls-gelesen')||'[]'));}catch{}
-  const zahl=r=>{const i=$$('input',r);$('.zahl',r).textContent=`${i.filter(x=>x.checked).length} von ${i.length} gelesen`;};
+  const zahl=r=>{if(!r)return;const i=$$('input',r),n=i.filter(x=>x.checked).length;$('.zahl',r).textContent=n?`${n} von ${i.length} gelesen`:`${i.length} Abschnitte`;};
   for(const i of H){i.checked=da.has(i.value);i.onchange=()=>{da[i.checked?'add':'delete'](i.value);try{localStorage.setItem('cls-gelesen',JSON.stringify([...da]));}catch{}zahl(i.closest('.reihe'));};}
   $$('.reihe').forEach(zahl);
-  const alle=$('#alle'),D=$$('.mehr');
-  if(alle&&D.length){alle.hidden=false;alle.onclick=()=>{const auf=!D.every(d=>d.open);D.forEach(d=>d.open=auf);nenn();};const nenn=()=>alle.textContent=D.every(d=>d.open)?'Alle zuklappen':'Alle aufklappen';D.forEach(d=>d.addEventListener('toggle',nenn));nenn();}
+  // «Überrasch uns»: ein zufälliger Abschnitt, lieber einer, der noch nicht dran war
+  const z=$('#zufall');
+  if(z){z.hidden=false;z.onclick=()=>{const K=$$('.karte'),N=K.filter(k=>!$('input',k).checked),W=N.length?N:K;location.href=$('a',W[Math.floor(Math.random()*W.length)]).href;};}
 }
+// Vers zum Mitnehmen: Wörter verstecken und wieder antippen
+const M=$('#vers');
+if(M){
+  const b=$('blockquote',M),weg=$('#weg'),her=$('#her'),T=b.textContent.split(/(\s+)/);b.textContent='';
+  const W=T.map(t=>{if(/^\s*$/.test(t)){b.append(t);return null;}const m=t.match(/^([«‹(]*)(.*?)([.,;:!?»›)]*)$/),s=document.createElement('span');s.textContent=m[2];b.append(m[1],s,m[3]);return s;}).filter(Boolean);
+  const zu=new Set(),stand=()=>{her.hidden=!zu.size;weg.hidden=zu.size===W.length;weg.textContent=zu.size?'Noch mehr verstecken':'Wörter verstecken';};
+  const auf=i=>{const s=document.createElement('span');s.textContent=W[i].textContent;W[i].replaceWith(s);W[i]=s;zu.delete(i);};
+  const deck=i=>{const k=document.createElement('button');k.type='button';k.className='w';k.textContent=W[i].textContent;k.setAttribute('aria-label','Verstecktes Wort zeigen');k.onclick=()=>{auf(i);stand();};W[i].replaceWith(k);W[i]=k;zu.add(i);};
+  weg.onclick=()=>{const R=W.map((_,i)=>i).filter(i=>!zu.has(i));for(let n=Math.max(1,Math.ceil(W.length/4));n&&R.length;n--)deck(R.splice(Math.floor(Math.random()*R.length),1)[0]);stand();if(weg.hidden)her.focus();};
+  her.onclick=()=>{[...zu].forEach(auf);stand();weg.focus();};
+  $('.nurjs',M).hidden=false;
+}
+// Rätsel: Fragen und Geschichten, die man an drei Zeichen erkennt
+const SVG='http://www.w3.org/2000/svg',male3=(e,Z,r)=>{e.textContent='';for(const z of Z||[]){const s=document.createElementNS(SVG,'svg'),u=document.createElementNS(SVG,'use');s.setAttribute('aria-hidden','true');u.setAttribute('href',`${r}zeichensatz.svg#${z}`);s.append(u);e.append(s);}};
+const misch=L=>{for(let i=L.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[L[i],L[j]]=[L[j],L[i]];}return L;};
+const loese=(e,q,r)=>{const a=document.createElement('a');a.href=r+q.u;a.textContent=q.z?q.s:`${q.s} · ${q.t}`;e.textContent=q.a+(q.z?'.':'');e.append(a);};
+const RU=$('#runde');
+if(RU)fetch('../fragen.json').then(r=>r.json()).then(A=>{
+  const P=$('.spiel',RU),auf=$('#auf'),wtr=$('#weiter'),L=$('.loes',P),K=$$('.wahl button',RU);let R=[],n=0,wer='';
+  const zeige=()=>{const q=R[n];$('.wo',P).textContent=`Rätsel ${n+1} von ${R.length}`;$('.gross',P).textContent=q.f||'Welche Geschichte ist das?';male3($('.bild',P),q.z,'../');L.textContent='';auf.hidden=false;wtr.textContent=n+1<R.length?'Nächstes Rätsel':'Neue Runde';};
+  const neu=()=>{const B=A.filter(q=>!wer||(q.g?q.g===wer||q.g==='m':wer==='g'));const Z=misch(B.filter(q=>q.z)),F=misch(B.filter(q=>q.f));R=misch([...Z.slice(0,2),...F.slice(0,Z.length>1?3:5-Z.length)]);n=0;zeige();};
+  auf.onclick=()=>{loese(L,R[n],'../');auf.hidden=true;wtr.focus();};wtr.onclick=()=>{if(++n<R.length)zeige();else neu();};
+  for(const k of K)k.onclick=()=>{wer=k.dataset.w;K.forEach(x=>x.setAttribute('aria-pressed',x===k));neu();};
+  $('.fest',RU).hidden=true;P.hidden=false;$('.wahl',RU).hidden=false;neu();
+}).catch(()=>{});
+const ZR=$('#zeichenraetsel');
+if(ZR)fetch('fragen.json').then(r=>r.json()).then(A=>{
+  const L=misch(A.filter(q=>q.z));if(!L.length)return;let n=0;const auf=$('.auf',ZR),o=$('.loes',ZR);
+  const zeige=()=>{male3($('.bild',ZR),L[n%L.length].z,'');o.textContent='';auf.hidden=false;};
+  auf.onclick=()=>{loese(o,L[n%L.length],'');auf.hidden=true;};$('.neu',ZR).onclick=()=>{n++;zeige();};$$('.nurjs',ZR).forEach(e=>e.hidden=false);zeige();
+}).catch(()=>{});
 // Abdeckung: bis zu welchem Alter, im Plan oder nur, was abgehakt ist
 const T=$('#abdeckung');
 if(T){
@@ -58,8 +90,8 @@ if(T){
   let bis=+B.at(-1).dataset.a,sicht=new URLSearchParams(location.search).get('sicht')==='gelesen'?'gelesen':'plan',wo;
   const sammle=(bis,sicht)=>{
     const w=new Map();
-    for(const [a,id,t,st] of P){if(a>bis||(sicht==='gelesen'&&!da.has(id)))continue;
-      for(const [k,c,x,d,y] of st)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++)e.v.add(z);e.t.set(id,[a,t]);}}
+    for(const [a,id,t,st,u] of P){if(a>bis||(sicht==='gelesen'&&!da.has(id)))continue;
+      for(const [k,c,x,d,y] of st)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++)e.v.add(z);e.t.set(id,[a,t,u]);}}
     return w;};
   const summe=w=>[...w.values()].reduce((s,e)=>s+e.v.size,0);
   const male=()=>{
@@ -78,7 +110,7 @@ if(T){
   const zeigK=(i,halt)=>{
     const li=i.closest('li'),k=li.dataset.b,c=[...i.parentNode.children].indexOf(i)+1,e=wo.get(k+'.'+c),g=V[k][c-1];O.textContent='';
     const b=document.createElement('b');b.textContent=`${N[k]} ${c}`;O.append(b,e?`${e.v.size} von ${g} Versen`:sicht==='gelesen'?'Noch nicht abgehakt':bis<+B.at(-1).dataset.a?`Kommt bis Alter ${bis} nicht vor`:'Kommt im Leseplan nicht vor');
-    if(e){const u=document.createElement('ul'),T=[...e.t];for(const [id,[a,t]] of T.slice(0,6)){const l=document.createElement('li'),x=document.createElement('a');x.href=`../${a}/#${id}`;x.textContent=`Alter ${a}: ${t}`;l.append(x);u.append(l);}if(T.length>6){const l=document.createElement('li');l.textContent=`und ${T.length-6} weitere`;u.append(l);}O.append(u);}
+    if(e){const u=document.createElement('ul'),T=[...e.t];for(const [id,[a,t,s]] of T.slice(0,6)){const l=document.createElement('li'),x=document.createElement('a');x.href=`../${a}/${s}/`;x.textContent=`Alter ${a}: ${t}`;l.append(x);u.append(l);}if(T.length>6){const l=document.createElement('li');l.textContent=`und ${T.length-6} weitere`;u.append(l);}O.append(u);}
     O.hidden=false;O.style.pointerEvents=halt?'auto':'none';const r=i.getBoundingClientRect(),w=O.offsetWidth,hh=O.offsetHeight,D=document.documentElement;
     O.style.left=Math.max(16,Math.min(D.clientWidth-w-16,r.left+r.width/2-w/2))+scrollX+'px';O.style.top=(r.top>hh+14?r.top-hh-10:r.bottom+10)+scrollY+'px';
     $$('.kap i.da').forEach(x=>x.classList.remove('da'));if(halt)i.classList.add('da');};

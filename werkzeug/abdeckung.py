@@ -36,7 +36,7 @@ def seite(R, G, NAME, GRUPPEN, band):
     for _, name, von, bis in GRUPPEN:
         b += f'<h2>{name}</h2><ul>' + ''.join(f'<li data-b="{k}"><h3>{"Psalmen" if k == "PSA" else NAME[k]}<span>{prozent(summe(k), sum(BUCH[k]["verse"]))}</span></h3><div class="kap">{kaestchen(k, G)}</div></li>' for k in K[von:bis]) + '</ul>'
     for k in K: t += f'<tr data-b="{k}"><td>{"Psalmen" if k == "PSA" else NAME[k]}</td><td>{tausend(summe(k))}</td><td>{tausend(sum(BUCH[k]["verse"]))}</td><td>{sum(x == k for x, _ in G["je"])} von {len(BUCH[k]["verse"])}</td></tr>'
-    daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']]] for r in R for x in r['abschnitte']]}
+    daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']], x['slug']] for r in R for x in r['abschnitte']]}
     luecken = ''.join(f'<div><h3>{h(l["titel"])}</h3><p>{h(l["text"])}</p></div>' for l in LUECKEN)
     return band(f'''<ul class="zahlen" aria-live="polite"><li><b id="z-p">{G['prozent']}</b><span id="z-v">{tausend(G['v'])} von {tausend(ALLE)} Versen</span></li><li><b id="z-k">{G['kapitel']}</b>von {tausend(KAPITEL)} Kapiteln</li><li><b id="z-b">{G['buecher']}</b>von {len(K)} Büchern</li></ul>
 <div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="plan" aria-pressed="true">Im Leseplan</button><button type="button" data-s="gelesen" aria-pressed="false">Von uns abgehakt</button></div>

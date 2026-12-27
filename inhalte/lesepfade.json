@@ -13,6 +13,7 @@
     {
      "id": "LP-J13-T4-L11-1",
      "titel": "Ein kleines Volk hört, warum Gott es gewählt hat.",
+     "zeichen": "menschen",
      "stellen": [
       {
        "text": "5Mo 7,7–9",
@@ -50,6 +51,7 @@
     {
      "id": "LP-J13-T4-L11-2",
      "titel": "Menschen, die dem Schwert entkommen sind, hören von ewiger Liebe.",
+     "zeichen": "weg",
      "stellen": [
       {
        "text": "Jer 31,1–3",
@@ -80,6 +82,7 @@
     {
      "id": "LP-J13-T4-L11-3",
      "titel": "Die Sonne geht über Bösen und Guten auf.",
+     "zeichen": "sonne",
      "stellen": [
       {
        "text": "Mt 5,43–48",
@@ -124,6 +127,7 @@
     {
      "id": "LP-J13-T4-L11-4",
      "titel": "Am letzten Abend bekommen die Jünger ein neues Gebot.",
+     "zeichen": "kelch",
      "stellen": [
       {
        "text": "Joh 13,31–38",
@@ -163,6 +167,7 @@
     {
      "id": "LP-J13-T4-L11-5",
      "titel": "Paulus sagt, wann Christus starb: als wir noch Sünder waren.",
+     "zeichen": "herz",
      "stellen": [
       {
        "text": "Röm 5,6–8",
@@ -192,6 +197,7 @@
     {
      "id": "LP-J13-T4-L11-6",
      "titel": "Der Brief sagt, wo die Liebe anfängt.",
+     "zeichen": "feuer",
      "stellen": [
       {
        "text": "1Joh 4,7–12",
@@ -269,6 +275,7 @@
     {
      "id": "LP-J13-T4-L09-1",
      "titel": "Zwischen dem Weizen wächst Unkraut, und der Hausherr lässt es stehen.",
+     "zeichen": "aehre",
      "stellen": [
       {
        "text": "Mt 13,24–30",
@@ -305,6 +312,7 @@
     {
      "id": "LP-J13-T4-L09-2",
      "titel": "Etwas Kleines auf dem Feld, etwas Verborgenes im Mehl.",
+     "zeichen": "baum",
      "stellen": [
       {
        "text": "Mt 13,31–33",
@@ -338,6 +346,7 @@
     {
      "id": "LP-J13-T4-L09-3",
      "titel": "Einer findet einen Schatz im Feld, ein anderer sucht Perlen.",
+     "zeichen": "edelstein",
      "stellen": [
       {
        "text": "Mt 13,44–46",
@@ -378,6 +387,7 @@
     {
      "id": "LP-J13-T4-L09-4",
      "titel": "Die Jünger fragen nach dem Grössten, und Jesus ruft ein Kind.",
+     "zeichen": "kind",
      "stellen": [
       {
        "text": "Mt 18,1–5",
@@ -413,6 +423,7 @@
     {
      "id": "LP-J13-T4-L09-5",
      "titel": "Eine Stunde gearbeitet, gleich viel Lohn.",
+     "zeichen": "uhr",
      "stellen": [
       {
        "text": "Mt 20,1–16",
@@ -525,6 +536,7 @@
     {
      "id": "LP-J02-T3-L07-1",
      "titel": "Die Jünger schimpfen, und Jesus wird ärgerlich.",
+     "zeichen": "kind",
      "stellen": [
       {
        "text": "Mk 10,13–16",
@@ -569,6 +581,7 @@
     {
      "id": "LP-J02-T3-L07-2",
      "titel": "Er legt ihnen die Hände auf und zieht weiter.",
+     "zeichen": "hand",
      "stellen": [
       {
        "text": "Mt 19,13–15",
@@ -593,6 +606,7 @@
     {
      "id": "LP-J02-T3-L07-3",
      "titel": "Auch die ganz Kleinen werden gebracht.",
+     "zeichen": "menschen",
      "stellen": [
       {
        "text": "Lk 18,15–17",
@@ -617,6 +631,7 @@
     {
      "id": "LP-J02-T3-L07-4",
      "titel": "Schon vorher stellt Jesus ein Kind in die Mitte.",
+     "zeichen": "haus",
      "stellen": [
       {
        "text": "Mk 9,33–37",
@@ -727,6 +742,7 @@
     {
      "id": "LP-J15-T4-L11-1",
      "titel": "Ein Garten, ein Strom und zwei Bäume mit Namen.",
+     "zeichen": "baum",
      "stellen": [
       {
        "text": "1Mo 2,8–17",
@@ -760,6 +776,7 @@
     {
      "id": "LP-J15-T4-L11-2",
      "titel": "Der Weg zum Baum ist versperrt.",
+     "zeichen": "schwert",
      "stellen": [
       {
        "text": "1Mo 3,22–24",
@@ -793,6 +810,7 @@
     {
      "id": "LP-J15-T4-L11-3",
      "titel": "Wer ein Haus baut, wohnt auch darin.",
+     "zeichen": "haus",
      "stellen": [
       {
        "text": "Jes 65,17–25",
@@ -829,6 +847,7 @@
     {
      "id": "LP-J15-T4-L11-4",
      "titel": "Ein Rinnsal unter der Schwelle wird zum Fluss.",
+     "zeichen": "wasser",
      "stellen": [
       {
        "text": "Hes 47,1–12",
@@ -870,6 +889,7 @@
     {
      "id": "LP-J15-T4-L11-5",
      "titel": "Die Stadt kommt herab, und Gott wohnt bei den Menschen.",
+     "zeichen": "haeuser",
      "stellen": [
       {
        "text": "Offb 21,1–8",
@@ -903,6 +923,7 @@
     {
      "id": "LP-J15-T4-L11-6",
      "titel": "Der Baum des Lebens steht wieder da, und die Tore bleiben offen.",
+     "zeichen": "frucht",
      "stellen": [
       {
        "text": "Offb 21,22–22,5",
@@ -1041,6 +1062,7 @@
     {
      "id": "LP-J13-T4-L02-1",
      "titel": "Dreissig Tage lang ist es verboten, und Daniel betet wie vorher.",
+     "zeichen": "fenster",
      "stellen": [
       {
        "text": "Dan 6,11",
@@ -1074,6 +1096,7 @@
     {
      "id": "LP-J13-T4-L02-2",
      "titel": "Viele kommen, und er zieht sich zurück.",
+     "zeichen": "palme",
      "stellen": [
       {
        "text": "Lk 5,15–16",
@@ -1105,6 +1128,7 @@
     {
      "id": "LP-J13-T4-L02-3",
      "titel": "Eine ganze Nacht auf dem Berg.",
+     "zeichen": "berg",
      "stellen": [
       {
        "text": "Lk 6,12–13",
@@ -1137,6 +1161,7 @@
     {
      "id": "LP-J13-T4-L02-4",
      "titel": "Im Tempel wird verkauft, und Jesus stösst die Tische um.",
+     "zeichen": "tempel",
      "stellen": [
       {
        "text": "Mk 11,15–17",
@@ -1177,6 +1202,7 @@
     {
      "id": "LP-J13-T4-L02-5",
      "titel": "Am Sabbat, vor dem Stadttor, am Fluss.",
+     "zeichen": "wasser",
      "stellen": [
       {
        "text": "Apg 16,13–15",
@@ -1214,6 +1240,7 @@
     {
      "id": "LP-J13-T4-L02-6",
      "titel": "Mitternacht im Gefängnis, und zwei singen.",
+     "zeichen": "schloss",
      "stellen": [
       {
        "text": "Apg 16,22–26",
@@ -1251,6 +1278,7 @@
     {
      "id": "LP-J13-T4-L02-7",
      "titel": "Kein Ort, dafür jede Zeit.",
+     "zeichen": "gebet",
      "stellen": [
       {
        "text": "Ps 62,9",
