@@ -69,6 +69,8 @@ for p in LP['pfade']:
     for x in p['lesarten'] + [t for s in p['stationen'] for t in s['teile']]: belegt |= set(x.get('quellen', []))
     if 'vergleich' in p and any(len(z) != len(p['vergleich']['kopf']) for z in p['vergleich']['zeilen']): f(p['id'], 'Tabelle mit ungleichen Zeilen')
 if belegt != quellen: f('lesepfade', f'Quellen fehlen oder sind unbenutzt: {belegt ^ quellen}')
+# Bis 5 Jahre nichts Kleines oder Hartes, an dem ein Kind (oder ein Geschwister am selben Tisch) ersticken kann: docs/PRUEFUNG.md, P5
+VERSCHLUCKBAR = re.compile(r'\b(Nuss|Nüssen?|Erdnüsse\w*|Mandeln?|Knopf|Knöpfen?|Murmeln?|Perlen?|Münzen?|Rüebli|Karotten?)\b')
 saetze = {}
 for r in D['leseplan']['reihen']:
     for a in r['abschnitte']:
@@ -79,6 +81,7 @@ for r in D['leseplan']['reihen']:
             if REGEL.search(t): f(a['id'], f'{k}: Appell oder Regel («{REGEL.search(t).group()}»)')
             for s in re.split(r'(?<=[.?]) ', t):
                 if len(s.split()) > 3 and saetze.setdefault(s, a['id']) != a['id']: f(a['id'], f'{k}: gleicher Satz wie in {saetze[s]}: {s[:60]}')
+        if r['alter'] <= 5 and VERSCHLUCKBAR.search(a['anregung']): f(a['id'], f"Anregung für kleine Kinder mit «{VERSCHLUCKBAR.search(a['anregung']).group()}»: Erstickungsgefahr")
         if not a['stellen']: f(a['id'], 'ohne Stelle')
         if APPELL.search(re.sub('«[^»]*»', '', a['titel'])) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
 for e in D['at-im-nt']['eintraege']:

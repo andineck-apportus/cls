@@ -96,7 +96,7 @@ Die Erde lässt Pflanzen und Obstbäume wachsen. Gott sagt zu den Menschen: Ich 
 
 - **Damals:** An dieser Stelle ist nur von Pflanzen und Früchten die Rede. Fleisch nennt die Bibel als Speise erst nach der Flut (1Mo 9,3).
 - **Heute:** Zuerst trinkt ein Kind Milch. Dann kommt der erste Brei, eine Banane, ein Stück weiches Brot.
-- **Anregung:** Haltet dem Kind eine ganze Birne oder ein Rüebli hin. Es darf anfassen und riechen. Sagt langsam das Wort dazu.
+- **Anregung:** Haltet dem Kind eine ganze Orange hin. Es darf anfassen und riechen. Lasst die Orange dabei nicht los, denn Babys stecken alles in den Mund. Sagt langsam das Wort dazu.
 
 #### Nahrung für die Tiere
 
@@ -1006,7 +1006,7 @@ Ein Schiff mit Paulus an Bord kommt in einen Sturm. Er dauert viele Tage. Die Le
 
 - **Damals:** Schiffe hatten Segel und keinen Motor. Die Seeleute schauten nach Sonne und Sternen, damit sie den Weg fanden. Im Sturm war beides nicht zu sehen (Apg 27,20).
 - **Heute:** Bei Sturm rüttelt es an den Fensterläden, und der Regen prasselt. Drinnen hört sich das anders an als draussen auf dem Wasser.
-- **Anregung:** Lasst in einer Schüssel mit Wasser ein Schiffchen schwimmen. Pustet erst sanft, dann kräftiger. Legt Knöpfe darauf und nehmt sie wieder weg. Wann schwimmt es besser?
+- **Anregung:** Lasst in einer Schüssel mit Wasser ein Schiffchen schwimmen. Pustet erst sanft, dann kräftiger. Legt kleine Löffel darauf und nehmt sie wieder weg. Wann schwimmt es besser?
 
 #### Samuel im Heiligtum
 
@@ -1540,7 +1540,7 @@ Hiskija teilt Priester und Leviten in Gruppen ein. Die Leute bringen für sie Ko
 
 - **Damals:** Priester und Leviten arbeiteten für den Tempel und hatten kein eigenes Stammesland (4Mo 18,20–21). Darum gaben ihnen die anderen den Zehnten. Das heisst: von zehn Teilen einen.
 - **Heute:** In vielen Familien und Kitas helfen Listen: Wer deckt den Tisch, wer giesst die Pflanzen? Und Vorräte liegen im Keller, im Schrank oder in der Tiefkühltruhe.
-- **Anregung:** Legt zehn Nüsse oder Klötze in eine Reihe und schiebt einen davon auf die Seite. Das ist der zehnte Teil. Macht das mehrmals. Wie schnell wächst der Haufen?
+- **Anregung:** Legt zehn Klötze oder Löffel in eine Reihe und schiebt einen davon auf die Seite. Das ist der zehnte Teil. Macht das mehrmals. Wie schnell wächst der Haufen?
 
 #### Das goldene Kalb
 
@@ -5478,7 +5478,7 @@ Mt 1,18–25 · `L-2YT2-01`
 
 Maria ist schwanger, bevor sie und Josef zusammenleben. Josef will sich heimlich trennen. Ein Engel sagt ihm im Traum, das Kind sei vom Heiligen Geist. Josef nimmt Maria zu sich und nennt den Sohn Jesus.
 
-- **Damals:** Eine Verlobung war damals rechtlich fast so bindend wie eine Ehe. Darum heisst Josef schon «ihr Mann» (Mt 1,19), und lösen konnte er sich nur durch eine Scheidung. Auf Untreue stand im Gesetz auch für Verlobte die Todesstrafe (5Mo 22,23–24).
+- **Damals:** Eine Verlobung war damals rechtlich fast so bindend wie eine Ehe. Darum heisst Josef schon «ihr Mann» (Mt 1,19), und lösen konnte er sich nur durch eine Scheidung. Auf Untreue stand im Gesetz auch für Verlobte die Todesstrafe. Josef will Maria nicht blossstellen.
 - **Heute:** Matthäus erzählt viel von Josef, ohne ein einziges Wort von ihm zu zitieren. Man erfährt nur, was er überlegt, träumt und tut. Manche Menschen lernt man bis heute eher durch ihr Handeln kennen als durch ihre Worte.
 - **Anregung:** Lies Mt 1,18–25 und danach Lk 1,26–38. Aus wessen Sicht erzählt Matthäus, aus wessen Sicht Lukas? Notiere, was nur im einen und was nur im anderen Text steht.
 

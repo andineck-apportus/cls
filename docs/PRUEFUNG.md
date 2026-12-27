@@ -51,7 +51,7 @@ Widersprechen sich zwei Rollen, gilt die letzte Spalte der Tabelle. Bis 9 Jahre 
 - **P2 Erfahrung:** Knüpft «Heute» an etwas an, das Kinder in diesem Alter kennen? Auch Kinder, die anders leben als der Durchschnitt?
 - **P3 Zugang:** Passen Wörter, Satzlänge und Denkschritte zum Alter? Ist jedes schwierige Wort erklärt?
 - **P4 Frage:** Ist die Frage echt? Eine Frage mit nur einer erwünschten Antwort ist keine.
-- **P5 Tun:** Ist die Anregung machbar, ungefährlich und mit dem Text verbunden, nicht bloss Beschäftigung?
+- **P5 Tun:** Ist die Anregung machbar, ungefährlich und mit dem Text verbunden, nicht bloss Beschäftigung? Bis 5 Jahre nichts Kleines oder Hartes, das ein Kind verschlucken kann (Nüsse, Knöpfe, Murmeln, rohe Rüebli), auch wegen jüngerer Geschwister am selben Tisch. Kerze und Messer nur durch Erwachsene.
 - **P6 Freiheit:** Darf ein Kind anders denken oder nichts sagen? Kein Druck, keine Vereinnahmung, kein Bekenntnis als Aufgabe.
 - **P7 Schutz:** Fragt nichts ein Kind über Angst, Schuld, Streit oder Verlust aus, ohne dass es ausweichen kann?
 - **P8 Weg:** Bringt eine Geschichte, die wiederkommt, im höheren Alter etwas Neues?
