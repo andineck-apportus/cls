@@ -4,7 +4,7 @@ In Reihen durch die Bibel, von 0 bis 15 Jahren. Jeder Eintrag ist ein zusammenh�
 
 _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
-**Für heute Abend** (kurz und ohne Hinweis): Alter 0: Die Nacht, der Mond und die Sterne, Die Vögel, Alles war sehr gut; Alter 1: Samuel hört seinen Namen, Jesus wird geboren, Jesus gibt vielen Menschen zu essen; Alter 2: Jesus und die Kinder, Himmel und Nacht, Der gute Hirte; Alter 3: Der Bogen in den Wolken, Jakobs Traum, Hinlegen und schlafen; Alter 4: Jesus ruft Jünger, Esel, Störche und Löwen, Esau verkauft sein Erstgeburtsrecht; Alter 5: Zachäus, Maria und Marta, Er zählt die Sterne; Alter 6: Die verlorene Münze, Fünf Gerstenbrote, Der Traum in Bet-El; Alter 7: Wasser aus Betlehem, Die erste Gemeinde teilt, Petrus auf dem Wasser; Alter 8: Der Gelähmte und das Dach, Die Frau aus Schunem bekommt ihr Land zurück, Sonne, Hagel und Riesentiere; Alter 9: Der Turm von Babel, Jesus redet über das Sorgen, Ein Nest beim Altar
+**Für heute Abend** (kurz und ohne Hinweis): Alter 0: Die Nacht, der Mond und die Sterne, Die Vögel, Alles war sehr gut; Alter 1: Samuel hört seinen Namen, Jesus bei Zachäus, Jesus gibt vielen Menschen zu essen; Alter 2: Jesus und die Kinder, Himmel und Nacht, Der gute Hirte; Alter 3: Fünf Brote und zwei Fische, Jakobs Traum, Hinlegen und schlafen; Alter 4: Die Menschen, Gottes Bild, Esel, Störche und Löwen, Esau verkauft sein Erstgeburtsrecht; Alter 5: Zachäus, Maria und Marta, Er zählt die Sterne; Alter 6: Die verlorene Münze, Fünf Gerstenbrote, Der Traum in Bet-El; Alter 7: Wasser aus Betlehem, Die erste Gemeinde teilt, Petrus auf dem Wasser; Alter 8: Der Gelähmte und das Dach, Jesus mit zwölf Jahren, Sonne, Hagel und Riesentiere; Alter 9: Der Turm von Babel, Jesus redet über das Sorgen, Ein Nest beim Altar
 
 ## Alter 0 (bis 2 Jahre)
 
@@ -2161,7 +2161,7 @@ Marta nimmt Jesus bei sich auf und hat viel zu tun. Ihre Schwester Maria sitzt b
 
 Lk 19,1–10 · `L-1KI2-06`
 
-Jesus will im Haus des reichen Oberzöllners Zachäus bleiben, und die Leute murren. Zachäus sagt, er gebe die Hälfte seines Besitzes den Armen und Erpresstes vierfach zurück.
+Zachäus ist reich und klein. Weil er Jesus sehen will, steigt er auf einen Baum. Jesus will bei ihm bleiben, und die Leute murren. Zachäus gibt die Hälfte den Armen. Wem er zu viel abgenommen hat, dem gibt er es vierfach zurück.
 
 - **Damals:** Zöllner nahmen an den Strassen Geld für die Herrscher ein. Viele verlangten zu viel und waren deshalb unbeliebt. Jericho lag an einer wichtigen Strasse nach Jerusalem.
 - **Heute:** Manche Leute haben einen schlechten Ruf, und niemand setzt sich neben sie. Tut es doch jemand, wird schnell getuschelt.
@@ -3557,7 +3557,7 @@ David kämpft gegen die Philister und wird müde. Ein Mann mit einem schweren Sp
 
 2Sam 23,13–17 · `L-1PR2-05`
 
-David hätte gern Wasser aus dem Brunnen von Betlehem. Drei Männer schlagen sich durchs Lager der Philister und holen es. David trinkt es nicht, sondern giesst es für Gott aus.
+David hätte gern Wasser aus dem Brunnen von Betlehem. Drei Männer schlagen sich durchs Lager der Philister und holen es. David trinkt es nicht. Es ist für ihn wie ihr Blut, weil sie ihr Leben wagten. Er giesst es für Gott aus.
 
 - **Damals:** Betlehem war Davids Heimatort, und gerade dort standen feindliche Soldaten (2Sam 23,14). Etwas Flüssiges vor Gott auszugiessen war eine Art Opfer (1Mo 35,14).
 - **Heute:** Aus dem Wasserhahn kommt Wasser, ohne dass jemand etwas riskiert. Manche Geschenke sind trotzdem kostbar, weil jemand dafür einen weiten Weg gemacht hat.
@@ -4151,7 +4151,7 @@ Im Tempel werden Tiere verkauft und Münzen gewechselt. Jesus macht aus Stricken
 
 Lk 5,17–26 · `L-2PR1-07`
 
-Männer bringen einen Gelähmten auf einer Trage. Weil so viele Leute im Weg sind, lassen sie ihn durch das Dach hinunter. Jesus spricht ihm Vergebung zu. Einige Gelehrte halten das für Lästerung. Da heilt Jesus den Mann.
+Männer bringen einen Gelähmten auf einer Trage. Weil so viele Leute im Weg sind, lassen sie ihn durch das Dach hinunter. Jesus vergibt ihm seine Sünden. Einige Gelehrte denken: Das kann nur Gott. Da heilt Jesus den Mann.
 
 - **Damals:** Viele Häuser hatten ein flaches Dach, auf das man von aussen steigen konnte. Lukas schreibt von Ziegeln (Lk 5,19), so wie seine Leserinnen und Leser Dächer vermutlich kannten.
 - **Heute:** Treppen, enge Türen und volle Räume versperren Menschen im Rollstuhl oft den Weg. Rampen und Lifte helfen, manchmal auch ein paar Leute, die anpacken.
@@ -4614,7 +4614,7 @@ Elischa lässt ein versunkenes Axteisen schwimmen. In Dotan umstellt ihn das Hee
 
 2Kön 8,1–6 · `L-2PR4-11`
 
-Elischa rät der Frau, wegen einer Hungersnot wegzuziehen. Nach sieben Jahren kommt sie zurück und bittet den König um Haus und Feld. Gerade da erzählt Gehasi dem König von ihr und ihrem Sohn.
+Elischa hat den toten Sohn der Frau wieder lebendig gemacht. Jetzt schickt er sie fort: Gott lässt sieben Jahre Hunger kommen. Danach bittet sie den König um Haus und Feld. Gerade da erzählt Gehasi von ihr, und sie bekommt alles zurück.
 
 - **Damals:** Sieben Jahre lebte die Familie bei den Philistern, einem Nachbarvolk am Meer. Um Haus und Feld wiederzubekommen, wandte sie sich direkt an den König (2Kön 8,3). Er war der oberste Richter.
 - **Heute:** Viele Familien auf der Welt verlassen ihr Zuhause wegen Hunger oder Krieg. Kommen sie zurück, wohnt manchmal jemand anders in ihrem Haus.
@@ -5318,7 +5318,7 @@ Mt 6,19–34 · `L-1MI3-06`
 
 Motten zerfressen Schätze, und Diebe stehlen sie, sagt Jesus. Dann lenkt er den Blick auf Vögel und Blumen: Gott, sagt er, ernährt und kleidet sie. Darum sollen sich die Leute nicht um morgen sorgen.
 
-- **Damals:** Gute Stoffe waren teuer, und man bewahrte sie lange auf. Motten konnten einen ganzen Vorrat zerstören. Salomo, den Jesus erwähnt, war für seinen Reichtum bekannt (1Kön 10,14–23).
+- **Damals:** Gute Stoffe waren teuer, und man bewahrte sie lange auf. Motten konnten einen ganzen Vorrat zerstören. Salomo, den Jesus erwähnt, war für seinen Reichtum bekannt (1Kön 10,14–23). Mammon ist ein aramäisches Wort für Geld und Besitz.
 - **Heute:** Sorgen kennen Kinder genauso wie Erwachsene: eine Prüfung, ein Streit, eine Krankheit, zu wenig Geld. Manche verschwinden über Nacht, andere bleiben und werden leichter, wenn jemand davon weiss.
 - **Mach was draus:** Flüstert eine Sorge, die erst morgen dran ist, in eine leere Schachtel. Deckel zu und hinaus damit vor die Zimmertür. Heute Abend hat sie hier drin nichts verloren. Oder erzählt sie einander unter der Decke, das hilft manchmal noch besser.
 - **Zeichen:** vogel, blume, kleid

@@ -29,7 +29,7 @@ _Unsicher: Wo Ur, Salem und Morija liegen, ist umstritten. Gezeigt ist die verbr
 | Salem | 1Mo 14,18–20 | Auf dem Rückweg kommt Melchisedek, König und Priester des höchsten Gottes. Er bringt Abram Brot und Wein und segnet ihn. Mit Salem ist wohl Jerusalem gemeint. | 31.777, 35.234 (unsicher) |
 | Hebron | 1Mo 15,1–6 | Gott führt Abram nach draussen: Zähl die Sterne, wenn du kannst. So viele Nachkommen wirst du haben. Abram glaubt ihm. | 31.525, 35.102 (wahrscheinlich) |
 | Hebron | 1Mo 18,1–15 | Sie heissen jetzt Abraham und Sara (1Mo 17,5–15). Drei Besucher stehen vor dem Zelt, und Gott verspricht: In einem Jahr habt ihr einen Sohn. Sara ist alt und lacht. | 31.525, 35.102 (wahrscheinlich) |
-| Wüste bei Beer-Seba | 1Mo 21,1–21 | Isaak kommt zur Welt. Auf Saras Wunsch schickt Abraham Hagar und Ismael fort, seinen ersten Sohn. In der Wüste geht das Wasser aus, und Gott rettet beide. | 31.245, 34.841 (unsicher) |
+| Wüste bei Beer-Seba | 1Mo 21,1–21 | Isaak kommt zur Welt. Sara will Hagar und deren Sohn Ismael fortschicken. Gott sagt zu Abraham: Hör auf sie. In der Wüste geht das Wasser aus, und Gott rettet beide. | 31.245, 34.841 (unsicher) |
 | Beer-Seba | 1Mo 21,25–34 | Abraham und König Abimelech streiten um einen Brunnen und schliessen Frieden. Abraham pflanzt einen Baum. | 31.245, 34.841 (wahrscheinlich) |
 | Morija | 1Mo 22,1–14 | Gott stellt Abraham auf die Probe: Er soll seinen Sohn Isaak opfern. Da ruft Gottes Engel: Tu ihm nichts. Abraham opfert stattdessen einen Widder. | 31.778, 35.236 (unsicher) |
 | Hebron | 1Mo 23,1–20 | Sara stirbt, und Abraham weint um sie. Er kauft ein Feld mit einer Höhle als Grab. Später begraben Isaak und Ismael auch ihn dort (1Mo 25,9). | 31.525, 35.102 (wahrscheinlich) |
@@ -86,6 +86,8 @@ _Aus Ägypten in die Freiheit_ · `W-wueste`
 
 Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.
 
+> **Bevor du losgehst:** Gott schickt Schlangen, und viele sterben (4Mo 21,6). Auch an einer Plage sterben Tausende (4Mo 25,9). Wer die Schlange aus Bronze ansieht, bleibt am Leben.
+
 _Unsicher: Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor ist offen._
 
 | Ort | Stelle | Was geschieht | Lage |
@@ -95,9 +97,9 @@ _Unsicher: Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor
 | Berg Hor | 4Mo 21,4–9 | Das Volk klagt über Gott und Mose. Gott schickt Schlangen, viele sterben. Wer gebissen ist und die Schlange aus Bronze ansieht, bleibt am Leben. | 30.832, 35.057 (unsicher) |
 | Obot | 4Mo 21,10–11 | Nach den Schlangen stellt Israel hier die Zelte auf. Erst das nächste Lager liegt bei Moab. | 30.617, 35.19 (unsicher) |
 | Arnon | 4Mo 21,13 | Der Fluss ist die Grenze zwischen Moab und den Amoritern. | 31.466, 35.573 (wahrscheinlich) |
-| Jahaz | 4Mo 21,23 | König Sihon lässt Israel nicht durch und wird besiegt. | 31.588, 35.908 (unsicher) |
+| Jahaz | 4Mo 21,21–24 | König Sihon lässt Israel nicht durch und wird besiegt. | 31.588, 35.908 (unsicher) |
 | Edrei | 4Mo 21,33–35 | Auch König Og von Baschan wird besiegt. Von seinen Leuten überlebt niemand. | 32.625, 36.106 (wahrscheinlich) |
-| Schittim | 4Mo 25,1–3 | Das letzte Lager vor dem Jordan. Viele verehren hier den Baal von Peor, und Tausende sterben an einer Plage (4Mo 25,9). | 31.84, 35.674 (wahrscheinlich) |
+| Schittim | 4Mo 25,1–3 | Das letzte Lager vor dem Jordan. Viele beten hier einen fremden Gott an, den Baal von Peor. Gott wird zornig, und Tausende sterben an einer Plage (4Mo 25,9). | 31.84, 35.674 (wahrscheinlich) |
 | Berg Nebo | 5Mo 34,1–6 | Gott zeigt Mose das ganze Land. Hinein darf er nicht. Mose stirbt, und niemand kennt sein Grab. | 31.749, 35.744 (wahrscheinlich) |
 
 ### Israel kommt ins Land
@@ -110,18 +112,18 @@ _Unsicher: Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt. Auch die St
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
-| Schittim | Jos 2,1 | Josua schickt zwei Kundschafter los. Rahab versteckt sie in Jericho. | 31.84, 35.674 (wahrscheinlich) |
+| Schittim | Jos 2,1–6 | Josua schickt zwei Kundschafter los. Rahab versteckt sie in Jericho. | 31.84, 35.674 (wahrscheinlich) |
 | Jordan | Jos 3,13–17 | Der Fluss ist voll bis über die Ufer. Gott hält das Wasser an, und das Volk geht trocken hindurch. | 31.761, 35.558 (wahrscheinlich) |
-| Gilgal | Jos 4,19–20 | Zwölf Steine aus dem Fluss erinnern an diesen Tag. Hier ist das Lager. | 31.882, 35.46 (wahrscheinlich) |
+| Gilgal | Jos 4,19–20 | Zwölf Steine aus dem Fluss erinnern an diesen Tag. Hier ist das Lager. | 31.882, 35.46 (unsicher) |
 | Jericho | Jos 6,1–25 | Die Mauern fallen. Israel tötet die Menschen in der Stadt, nur Rahab und ihre Familie werden verschont. | 31.872, 35.445 (wahrscheinlich) |
-| Ai | Jos 8,1–19 | Zuerst verliert Israel. Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein. | 31.917, 35.261 (wahrscheinlich) |
+| Ai | Jos 8,1–29 | Zuerst verliert Israel (Jos 7,4–5). Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein. Israel tötet alle, Männer und Frauen. | 31.917, 35.261 (unsicher) |
 | Berg Ebal | Jos 8,30–35 | Josua baut einen Altar aus Steinen, die kein Eisen berührt hat. Dann liest er allen die Weisung des Mose vor, auch den Kindern. | 32.234, 35.273 (wahrscheinlich) |
 | Gibeon | Jos 9,3–15 | Mit alten Schuhen und trockenem Brot tun die Leute von Gibeon so, als kämen sie von weit her. So bekommen sie Frieden. | 31.847, 35.183 (wahrscheinlich) |
-| Makkeda | Jos 10,16 | Fünf Könige verstecken sich in einer Höhle. Josua lässt sie herausholen und töten. | 31.535, 34.967 (unsicher) |
-| Lachisch | Jos 10,31–33 | Am zweiten Tag nimmt Israel die Stadt ein. Auch der König von Geser, der ihr helfen will, verliert. | 31.565, 34.849 (wahrscheinlich) |
-| Hebron | Jos 10,36 | Später bekommt Kaleb diese Stadt. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13). | 31.525, 35.102 (wahrscheinlich) |
-| Debir | Jos 10,38 | Die letzte Stadt auf dem Zug durch den Süden. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15). | 31.432, 35.015 (wahrscheinlich) |
-| Hazor | Jos 11,10 | Nach dem Sieg am Wasser von Merom wird die mächtigste Stadt im Norden verbrannt. | 33.018, 35.569 (wahrscheinlich) |
+| Makkeda | Jos 10,16–26 | Fünf Könige verstecken sich in einer Höhle. Josua lässt sie herausholen und töten. | 31.535, 34.967 (unsicher) |
+| Lachisch | Jos 10,31–33 | Am zweiten Tag nimmt Israel die Stadt ein und tötet alle, die darin sind. Auch der König von Geser, der ihr helfen will, wird besiegt. | 31.565, 34.849 (wahrscheinlich) |
+| Hebron | Jos 10,36–37 | Israel erobert die Stadt und tötet die Menschen darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13). | 31.525, 35.102 (wahrscheinlich) |
+| Debir | Jos 10,38–39 | Die letzte Stadt auf dem Zug durch den Süden. Auch hier bleibt niemand am Leben. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15). | 31.432, 35.015 (unsicher) |
+| Hazor | Jos 11,5–11 | Nach dem Sieg am Wasser von Merom erobert Israel die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt. | 33.018, 35.569 (wahrscheinlich) |
 | Schilo | Jos 18,1–10 | Das heilige Zelt wird aufgestellt. Sieben Stämme warten noch auf ihr Land, und Josua verteilt es mit dem Los. | 32.056, 35.29 (wahrscheinlich) |
 | Sichem | Jos 24,24–27 | Das Volk verspricht, Gott zu dienen. Josua stellt einen grossen Stein auf, der alles gehört hat. | 32.214, 35.282 (wahrscheinlich) |
 
@@ -136,28 +138,28 @@ _Unsicher: Moab ist ein ganzes Land. Wo die Familie dort lebt, sagt der Text nic
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Betlehem | Rut 1,1–2 | In Betlehem herrscht Hunger. Noomi zieht mit ihrem Mann und zwei Söhnen fort, in ein fremdes Land. | 31.704, 35.208 (wahrscheinlich) |
-| Moab | Rut 1,3–14 | Die Söhne heiraten Orpa und Rut. Dann sterben Noomis Mann und beide Söhne. Drei Frauen bleiben zurück. Noomi will wieder heim. | 31.181, 35.701 (wahrscheinlich) |
+| Moab | Rut 1,3–7 | Zuerst stirbt Noomis Mann. Die Söhne heiraten Orpa und Rut, zwei Frauen aus Moab. Nach etwa zehn Jahren sterben auch die Söhne. Noomi hört: Gott gibt daheim wieder Brot. Sie bricht auf. | 31.181, 35.701 (wahrscheinlich) |
 | Moab | Rut 1,8–18 | «Kehrt um», sagt Noomi unterwegs. Orpa weint und geht zurück. Rut bleibt: Wo du hingehst, gehe ich auch hin. Dein Volk ist mein Volk, dein Gott ist mein Gott. | 31.181, 35.701 (wahrscheinlich) |
 | Betlehem | Rut 1,19–2,12 | Die Gerstenernte beginnt. Rut sammelt liegen gebliebene Ähren auf dem Feld von Boas. Er sagt: Bleib hier, und trink, wenn du Durst hast. | 31.704, 35.208 (wahrscheinlich) |
-| Betlehem | Rut 3,1–13 | Nachts auf der Dreschtenne fragt Rut, ob Boas sie heiratet und für sie und Noomi sorgt. Er sagt: Fürchte dich nicht, ich kümmere mich darum. | 31.704, 35.208 (wahrscheinlich) |
+| Betlehem | Rut 3,1–13 | Noomi schickt Rut in der Nacht zum Dreschplatz. Dort bittet Rut Boas, sie zu heiraten, denn er ist mit der Familie verwandt. Er sagt: Fürchte dich nicht, ich kümmere mich darum. | 31.704, 35.208 (wahrscheinlich) |
 | Betlehem | Rut 4,13–17 | Rut und Boas heiraten, und Gott schenkt ihnen ein Kind: Obed. Noomi nimmt ihn auf den Schoss. Er wird der Grossvater von König David. | 31.704, 35.208 (wahrscheinlich) |
 
 ### Samuel
 
 _Saul, David und Salomo_ · `W-samuel`
 
-Vom Kind im Heiligtum zum letzten Richter. Jedes Jahr zieht er durch dieselben Städte.
+Vom Kind im Heiligtum zum Propheten und Richter, der ganz Israel leitet. Jedes Jahr zieht er durch dieselben Städte.
 
 _Unsicher: Rama, Gilgal und Mizpa sind nicht sicher bestimmt._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Rama | 1Sam 1,19–20 | Hier wohnen Hanna und Elkana. Hanna hat Gott um ein Kind gebeten, und nun kommt Samuel zur Welt. | 31.854, 35.232 (unsicher) |
-| Schilo | 1Sam 1,24 | Hanna bringt ihn zum Priester Eli. Eines Nachts ruft Gott ihn beim Namen (1Sam 3,1–10). | 32.056, 35.29 (wahrscheinlich) |
-| Mizpa | 1Sam 7,5–10 | Die Philister greifen an. Samuel betet, und Gott lässt es so laut donnern, dass sie durcheinandergeraten. | 31.885, 35.216 (wahrscheinlich) |
+| Schilo | 1Sam 1,24–28 | Als Samuel nicht mehr gestillt wird, bringt Hanna ihn zum Priester Eli ins Heiligtum, wie sie es Gott versprochen hat (1Sam 1,11). Eines Nachts ruft Gott ihn beim Namen (1Sam 3,1–10). | 32.056, 35.29 (wahrscheinlich) |
+| Mizpa | 1Sam 7,5–10 | Die Philister greifen an. Samuel betet, und Gott lässt es so laut donnern, dass sie durcheinandergeraten. | 31.885, 35.216 (unsicher) |
 | Bet-El | 1Sam 7,16 | Die erste Stadt auf seiner jährlichen Runde. | 31.923, 35.241 (wahrscheinlich) |
-| Gilgal | 1Sam 7,16 | Hier macht das Volk später Saul zum König und feiert ein grosses Fest (1Sam 11,15). | 31.882, 35.46 (wahrscheinlich) |
-| Mizpa | 1Sam 7,16 | Auch hier spricht er Recht: Er entscheidet, wenn Leute sich streiten. | 31.885, 35.216 (wahrscheinlich) |
+| Gilgal | 1Sam 7,16 | Hier macht das Volk später Saul zum König und feiert ein grosses Fest (1Sam 11,15). | 31.882, 35.46 (unsicher) |
+| Mizpa | 1Sam 7,16 | Auch hier spricht er Recht: Er entscheidet, wenn Leute sich streiten. | 31.885, 35.216 (unsicher) |
 | Rama | 1Sam 7,17 | Danach kehrt er nach Hause zurück. Hier baut er Gott einen Altar. | 31.854, 35.232 (unsicher) |
 | Betlehem | 1Sam 16,4–13 | Sieben Söhne von Isai schaut er an, keiner ist es. Dann holt man David von den Schafen, und Samuel salbt ihn. | 31.704, 35.208 (wahrscheinlich) |
 
@@ -177,7 +179,7 @@ _Unsicher: Rama, Nob und Ziklag sind nicht sicher bestimmt. Auch die Höhle von 
 | Rama | 1Sam 19,9–18 | Während David Harfe spielt, wirft Saul den Speer nach ihm. Nachts lässt Davids Frau Michal ihn aus dem Fenster hinunter. Er flieht zu Samuel. | 31.854, 35.232 (unsicher) |
 | Nob | 1Sam 21,2–10 | Der Priester Ahimelech gibt ihm heiliges Brot und das Schwert von Goliat. Dafür lässt Saul später die ganze Stadt töten. Nur ein Sohn entkommt (1Sam 22,16–20). | 31.793, 35.244 (unsicher) |
 | Gat | 1Sam 21,11–16 | Bei den Philistern, Israels Feinden, erkennt man ihn. Da tut er, als habe er den Verstand verloren, kritzelt ans Tor und sabbert in den Bart. So kommt er davon. | 31.7, 34.847 (wahrscheinlich) |
-| Adullam | 1Sam 22,1–2 | In einer Höhle sammeln sich 400 Männer um ihn. Viele haben Schulden oder Sorgen. | 31.652, 35.002 (wahrscheinlich) |
+| Adullam | 1Sam 22,1–2 | In einer Höhle sammeln sich 400 Männer um ihn. Viele haben Schulden oder Sorgen. | 31.652, 35.002 (unsicher) |
 | Moab | 1Sam 22,3–4 | Er bringt seine Eltern beim König von Moab in Sicherheit. Aus Moab kam einst seine Urgrossmutter Rut (Rut 4,13–17). | 31.181, 35.701 (wahrscheinlich) |
 | Wüste Sif | 1Sam 23,14–18 | Jonatan, Sauls Sohn und Davids Freund, kommt zu ihm und macht ihm Mut: Fürchte dich nicht. Du wirst König. Die beiden schliessen vor Gott einen Bund. | 31.475, 35.135 (wahrscheinlich) |
 | En-Gedi | 1Sam 24,1–8 | Saul muss mal und geht in eine Höhle. Ausgerechnet dort versteckt sich David. Er tut ihm nichts und schneidet nur einen Zipfel vom Mantel ab. | 31.45, 35.383 (wahrscheinlich) |
@@ -193,7 +195,7 @@ _Zwei Königreiche_ · `W-elija`
 
 Ein Prophet, der es mit einem König aufnimmt und dann nicht mehr kann.
 
-> **Bevor du losgehst:** Elija möchte einmal nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+> **Bevor du losgehst:** Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 _Unsicher: Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umstritten. Auch der Bach Kerit und Abel-Mehola sind nicht sicher bestimmt._
 
@@ -201,7 +203,7 @@ _Unsicher: Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umst
 |---|---|---|---|
 | Bach Kerit | 1Kön 17,1–6 | Elija sagt zu König Ahab: Es wird nicht mehr regnen. Gott versteckt Elija hier am Bach, und Raben bringen ihm morgens und abends Brot und Fleisch. | 32.395, 35.591 (unsicher) |
 | Sarepta | 1Kön 17,8–24 | Eine Witwe teilt ihr letztes Brot mit ihm. Das Mehl geht nicht mehr aus. Ihr Sohn stirbt, und Gott gibt ihm das Leben zurück. | 33.457, 35.296 (wahrscheinlich) |
-| Karmel | 1Kön 18,20–40 | Wer ist Gott, Baal oder der HERR? Die Propheten von Baal rufen stundenlang, nichts geschieht. Elija betet, und Feuer fällt vom Himmel. Danach tötet er sie. | 32.672, 35.023 (wahrscheinlich) |
+| Karmel | 1Kön 18,20–40 | Wer ist Gott: Baal oder der HERR, Israels Gott? Baals Propheten rufen stundenlang, nichts geschieht. Elija betet, und Feuer fällt vom Himmel. Danach tötet er die Propheten. | 32.672, 35.023 (wahrscheinlich) |
 | Jesreel | 1Kön 18,41–46 | Zuerst eine Wolke über dem Meer, so klein wie eine Hand. Dann schüttet es, und Elija rennt dem Wagen des Königs voraus bis nach Jesreel. | 32.558, 35.328 (wahrscheinlich) |
 | Beer-Seba | 1Kön 19,1–8 | Königin Isebel will ihn töten. In der Wüste will Elija nicht mehr leben. Er schläft ein, und ein Engel bringt ihm Brot und Wasser. | 31.245, 34.841 (wahrscheinlich) |
 | Horeb | 1Kön 19,8–18 | Sturm, Erdbeben, Feuer: Der HERR ist nicht darin. Dann ein ganz leiser Ton. Elija meint, er sei allein. Gott sagt: Siebentausend halten noch zu mir. | 28.54, 33.973 (unsicher) |
@@ -219,14 +221,14 @@ _Unsicher: Die Lage von Gilgal und Abel-Mehola ist unsicher. Wo Naaman im Jordan
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
-| Abel-Mehola | 1Kön 19,16–19 | Hier kommt er her. Er pflügt gerade mit Ochsen, da wirft ihm Elija im Vorbeigehen seinen Mantel über. | 32.374, 35.561 (wahrscheinlich) |
+| Abel-Mehola | 1Kön 19,16–19 | Hier kommt er her. Er pflügt gerade mit Ochsen, da wirft ihm Elija im Vorbeigehen seinen Mantel über. | 32.374, 35.561 (unsicher) |
 | Jericho | 2Kön 2,15 | Elija ist im Sturm in den Himmel geholt worden. Die Prophetenschüler sehen: Sein Geist ruht jetzt auf Elischa. | 31.872, 35.445 (wahrscheinlich) |
 | Schunem | 2Kön 4,8–37 | Eine Frau richtet ihm oben im Haus ein Zimmer ein, mit Bett, Tisch, Stuhl und Lampe. Später stirbt ihr Sohn. Elischa betet, und das Kind lebt wieder. | 32.606, 35.334 (wahrscheinlich) |
 | Gilgal | 2Kön 4,38–41 | In einer Hungersnot gerät etwas Giftiges in den grossen Suppentopf. Elischa wirft Mehl hinein, und alle können essen. | 32.031, 35.225 (unsicher) |
 | Jordan | 2Kön 5,10–14 | Naaman, ein General aus Aram, hat kranke Haut. Zuerst ist er wütend über Elischas Rat, dann taucht er siebenmal unter und wird gesund. | 31.761, 35.558 (wahrscheinlich) |
-| Dotan | 2Kön 6,13–17 | Feinde umstellen die Stadt. Da öffnet Gott dem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer. | 32.414, 35.24 (wahrscheinlich) |
-| Samaria | 2Kön 6,20–23 | Die Feinde bekommen ein Festessen und dürfen heimgehen. | 32.276, 35.195 (wahrscheinlich) |
-| Damaskus | 2Kön 8,7–11 | Gott zeigt Elischa, was Hasaël als König Israel antun wird. Da weint Elischa. | 33.511, 36.306 (wahrscheinlich) |
+| Dotan | 2Kön 6,13–17 | Feinde umstellen die Stadt, um Elischa zu fangen. Elischa betet, und Gott öffnet seinem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer. | 32.414, 35.24 (wahrscheinlich) |
+| Samaria | 2Kön 6,18–23 | Gott lässt die Feinde nichts mehr sehen, und Elischa führt sie hierher. Der König will sie töten. Elischa sagt Nein. Sie bekommen ein Festessen und dürfen heimgehen. | 32.276, 35.195 (wahrscheinlich) |
+| Damaskus | 2Kön 8,7–13 | Der König von Aram ist krank und schickt Hasaël zu Elischa. Gott hat Elischa gezeigt, was Hasaël als König Israel antun wird. Da weint Elischa. | 33.511, 36.306 (wahrscheinlich) |
 
 ### Jonas Umweg
 
@@ -242,8 +244,8 @@ _Unsicher: Tarschisch sucht man meist im Süden von Spanien. Wo der Fisch Jona a
 |---|---|---|---|
 | Gat-Hefer | 2Kön 14,25 | Hier ist der Prophet Jona daheim. Gott sagt zu ihm: Geh in die grosse Stadt Ninive, denn dort geschieht viel Böses (Jona 1,1–2). | 32.738, 35.32 (wahrscheinlich) |
 | Jafo | Jona 1,1–3 | Im Hafen findet er ein Schiff und steigt ein. Er will weg von Gott. | 32.054, 34.753 (wahrscheinlich) |
-| Tarschisch | Jona 1,4–2,11 | Hier kommt er nie an. Gott schickt einen Sturm, und Jona wird ins Meer geworfen. Ein grosser Fisch verschluckt ihn und spuckt ihn nach drei Tagen an Land. | 37.272, -6.944 (unsicher) |
-| Ninive | Jona 3,1–10 | Jetzt geht er doch. Die ganze Stadt kehrt um. Sogar Rinder und Schafe sollen Trauerkleider tragen. Gott verschont die Stadt. | 36.359, 43.153 (wahrscheinlich) |
+| Tarschisch | Jona 1,4–2,11 | Hier kommt er nie an. Gott schickt einen Sturm, und Jona wird ins Meer geworfen. Gott schickt auch einen Fisch, der ihn verschluckt und nach drei Tagen an Land spuckt. | 37.272, -6.944 (unsicher) |
+| Ninive | Jona 3,1–10 | Jetzt geht er doch und ruft: Noch vierzig Tage, dann geht Ninive unter. Alle hören mit dem Bösen auf. Sogar Rinder und Schafe sollen Trauerkleider tragen. Gott verschont die Stadt. | 36.359, 43.153 (wahrscheinlich) |
 | Vor der Stadt | Jona 4,1–11 | Jona ist wütend, weil Gott die Stadt verschont. Er sitzt draussen unter einer Pflanze. Gott fragt ihn: Soll mir Ninive nicht leidtun? Damit endet das Buch. | 36.359, 43.153 (wahrscheinlich) |
 
 ### Das Nordreich wird verschleppt
@@ -291,18 +293,20 @@ _Jesus_ · `W-maria`
 
 Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an dabei.
 
-_Unsicher: Wo Elisabet wohnt, sagt Lukas nicht. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander._
+> **Bevor du losgehst:** Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.
+
+_Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Nazaret | Lk 1,26–38 | Der Engel Gabriel sagt: Fürchte dich nicht, Maria. Du wirst einen Sohn bekommen, den Sohn Gottes. Sie fragt nach. Dann sagt sie: So soll es geschehen. | 32.702, 35.298 (wahrscheinlich) |
-| Bergland von Judäa | Lk 1,39–56 | Sie besucht Elisabet, die auch ein Kind erwartet. Maria singt: Gott stösst Mächtige vom Thron und gibt den Hungrigen gute Dinge. | 31.767, 35.163 (unsicher) |
-| Betlehem | Lk 2,1–20 | Hier kommt Jesus zur Welt. Hirten erzählen, was die Engel gesagt haben. Maria behält alles in ihrem Herzen und denkt darüber nach. | 31.704, 35.208 (wahrscheinlich) |
-| Jerusalem | Lk 2,22–35 | Im Tempel nimmt der alte Simeon das Kind in die Arme und lobt Gott. Zu Maria sagt er, dass es ihr noch sehr wehtun wird. | 31.777, 35.234 (wahrscheinlich) |
+| Bergland von Judäa | Lk 1,39–56 | Sie besucht Elisabet, die auch ein Kind erwartet. Maria lobt Gott: Er stösst Mächtige vom Thron und gibt den Hungrigen gute Dinge. | 31.767, 35.163 (unsicher) |
+| Betlehem | Lk 2,1–20 | Hier kommt Jesus zur Welt. Hirten erzählen, was ihnen ein Engel über das Kind gesagt hat. Maria behält alles in ihrem Herzen und denkt darüber nach. | 31.704, 35.208 (wahrscheinlich) |
+| Jerusalem | Lk 2,22–35 | Im Tempel nimmt Simeon das Kind in die Arme und lobt Gott. Zu Maria sagt er, dass es ihr noch sehr wehtun wird. | 31.777, 35.234 (wahrscheinlich) |
 | Ägypten | Mt 2,13–15 | König Herodes will das Kind töten. Ein Engel warnt Josef im Traum. Noch in der Nacht fliehen sie zu dritt hierher. | 30.129, 31.308 (wahrscheinlich) |
-| Nazaret | Mt 2,19–23 | Herodes ist tot, und sie können zurück. In Nazaret wächst Jesus auf. | 32.702, 35.298 (wahrscheinlich) |
-| Jerusalem | Lk 2,41–51 | Drei Tage suchen Maria und Josef ihren zwölfjährigen Sohn. Endlich finden sie ihn im Tempel. «Kind, warum hast du uns das angetan?», fragt Maria. | 31.777, 35.234 (wahrscheinlich) |
-| Kana | Joh 2,1–11 | An einer Hochzeit geht der Wein aus. Maria sagt es Jesus, und den Dienern sagt sie: Tut, was er euch sagt. Da wird Wasser zu Wein. | 32.822, 35.303 (unsicher) |
+| Nazaret | Mt 2,19–23 | Herodes ist tot. Wieder kommt im Traum ein Engel zu Josef: Geht zurück nach Israel. Sie wohnen jetzt in Nazaret, und dort wächst Jesus auf (Lk 2,39–40). | 32.702, 35.298 (wahrscheinlich) |
+| Jerusalem | Lk 2,41–51 | Nach dem Passafest fehlt der zwölfjährige Jesus. Maria und Josef suchen ihn voller Angst und finden ihn nach drei Tagen im Tempel. «Kind, warum hast du uns das angetan?», fragt Maria. | 31.777, 35.234 (wahrscheinlich) |
+| Kana | Joh 2,1–11 | An einer Hochzeit geht der Wein aus. Maria sagt es Jesus. Er sagt: Meine Stunde ist noch nicht da. Sie sagt den Dienern: Tut, was er sagt. Da wird Wasser zu Wein. | 32.822, 35.303 (unsicher) |
 | Jerusalem | Joh 19,25–27 | Maria steht beim Kreuz. Jesus sieht sie und den Jünger, den er lieb hat, und sagt zu ihr: Das ist jetzt dein Sohn. Der Jünger nimmt sie zu sich. | 31.777, 35.234 (wahrscheinlich) |
 | Jerusalem | Apg 1,3–14 | Jesus ist auferstanden. Maria ist mit den Jüngern, anderen Frauen und den Brüdern von Jesus zusammen, und sie beten. | 31.777, 35.234 (wahrscheinlich) |
 
@@ -312,18 +316,20 @@ _Jesus_ · `W-jesus`
 
 Er erzählt vom Reich Gottes, macht Kranke gesund und isst mit Menschen, über die andere schimpfen. Von Betlehem bis Jerusalem, meist zu Fuss.
 
+> **Bevor du losgehst:** In Jerusalem wird Jesus gekreuzigt und stirbt. Der Weg endet dort nicht: Am dritten Tag ist das Grab leer (Mk 16,1–7).
+
 _Unsicher: Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolge hier ist vereinfacht. Kana, Emmaus und die Stelle der Taufe am Jordan sind nicht sicher bestimmt._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
-| Betlehem | Lk 2,1–20 | Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten kommen als Erste. | 31.704, 35.208 (wahrscheinlich) |
+| Betlehem | Lk 2,1–20 | Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten vom Feld kommen und finden ihn. | 31.704, 35.208 (wahrscheinlich) |
 | Nazaret | Lk 2,39–52 | Hier wächst er auf. Mit zwölf bleibt er nach dem Passafest allein in Jerusalem zurück. Nach drei Tagen finden ihn die Eltern im Tempel, im Gespräch mit den Lehrern. | 32.702, 35.298 (wahrscheinlich) |
 | Jordan | Mk 1,9–11 | Johannes der Täufer tauft ihn im Fluss. Eine Stimme aus dem Himmel sagt: Du bist mein geliebter Sohn. | 31.761, 35.558 (unsicher) |
 | Kana | Joh 2,1–11 | Bei einer Hochzeit geht der Wein aus. Jesus lässt sechs grosse Krüge mit Wasser füllen, und es wird Wein. | 32.822, 35.303 (unsicher) |
 | Sychar | Joh 4,5–30 | Müde setzt er sich an einen Brunnen und bittet eine Samariterin um Wasser. Juden und Samariter reden sonst nicht miteinander. Diese zwei reden lange. | 32.218, 35.289 (wahrscheinlich) |
 | Kafarnaum | Mk 1,16–34 | Am See ruft er Fischer, mit ihm zu gehen: seine ersten Jünger. Am Abend steht die ganze Stadt vor der Tür, und er heilt viele. | 32.881, 35.575 (wahrscheinlich) |
 | Nain | Lk 7,11–17 | Der einzige Sohn einer Witwe ist gestorben. «Weine nicht», sagt Jesus und gibt ihn ihr lebendig zurück. | 32.631, 35.35 (wahrscheinlich) |
-| Tyrus | Mk 7,24–30 | Eine Mutter bittet ihn für ihre kranke Tochter. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen. | 33.271, 35.196 (wahrscheinlich) |
+| Tyrus | Mk 7,24–30 | Eine Mutter bittet ihn für ihre Tochter, die ein böser Geist plagt. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen. | 33.271, 35.196 (wahrscheinlich) |
 | Cäsarea Philippi | Mk 8,27–30 | «Wer bin ich für euch?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen. | 33.249, 35.694 (wahrscheinlich) |
 | Jericho | Lk 19,1–10 | Der reiche Zöllner Zachäus ist klein und klettert auf einen Baum, um Jesus zu sehen. Jesus schaut hinauf: Heute muss ich zu dir nach Hause. | 31.852, 35.436 (wahrscheinlich) |
 | Betanien | Joh 11,1–44 | Sein Freund Lazarus ist seit vier Tagen tot. Jesus weint. Dann ruft er: Lazarus, komm heraus. Und Lazarus kommt lebendig aus dem Grab. | 31.772, 35.256 (wahrscheinlich) |
@@ -350,17 +356,17 @@ _Unsicher: Wo Betsaida lag, ist nicht sicher. Wo Petrus starb, sagt die Bibel ni
 | Jerusalem | Apg 2,1–41 | An Pfingsten kommt der Heilige Geist, mit einem Brausen wie ein Sturm. Petrus steht auf und redet zu einer grossen Menge. Etwa dreitausend Menschen lassen sich taufen. | 31.777, 35.234 (wahrscheinlich) |
 | Samarien | Apg 8,14–20 | Er und Johannes beten, und die Getauften empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld. | 32.276, 35.195 (unsicher) |
 | Lydda | Apg 9,32–35 | Äneas ist seit acht Jahren gelähmt. Petrus sagt: Jesus Christus heilt dich. Steh auf und mach dein Bett. Und er steht auf. | 31.95, 34.9 (wahrscheinlich) |
-| Jafo | Apg 9,36–43 | Tabita hat für viele Kleider genäht. Nun ist sie tot, und alle weinen. Petrus betet, und sie öffnet die Augen. | 32.054, 34.753 (wahrscheinlich) |
+| Jafo | Apg 9,36–43 | Tabita ist gestorben. Weinend zeigen die Witwen Petrus die Kleider, die sie genäht hat. Petrus betet und sagt: Tabita, steh auf. Sie öffnet die Augen. | 32.054, 34.753 (wahrscheinlich) |
 | Jafo | Apg 10,9–16 | Auf dem Dach bekommt Petrus Hunger. Da sieht er ein Tuch voller Tiere vom Himmel kommen. Eine Stimme sagt: Was Gott rein macht, nenne nicht unrein. | 32.054, 34.753 (wahrscheinlich) |
 | Cäsarea | Apg 10,24–48 | Nun geht er ins Haus des römischen Hauptmanns Kornelius und versteht: Gott nimmt Menschen aus jedem Volk an. Der Heilige Geist kommt auf alle, die zuhören. | 32.5, 34.892 (wahrscheinlich) |
-| Jerusalem | Apg 12,1–17 | König Herodes lässt ihn einsperren. In der Nacht führt ihn ein Engel hinaus. Die Magd Rhode hört seine Stimme und vergisst vor Freude, das Tor aufzumachen. | 31.777, 35.234 (wahrscheinlich) |
+| Jerusalem | Apg 12,1–17 | Ein späterer König Herodes lässt ihn einsperren. In der Nacht führt ihn ein Engel hinaus. Die Magd Rhode hört seine Stimme und vergisst vor Freude, das Tor aufzumachen. | 31.777, 35.234 (wahrscheinlich) |
 | Antiochia | Gal 2,11–14 | Er isst mit Christen aus anderen Völkern am selben Tisch. Dann zieht er sich aus Angst zurück. Paulus widerspricht ihm vor allen. Was Petrus antwortet, steht nicht da. | 36.227, 36.172 (wahrscheinlich) |
 
 ### Philippus
 
 _Die ersten Gemeinden_ · `W-philippus`
 
-Philippus ist einer der Sieben aus Jerusalem. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.
+Philippus ist einer der Sieben aus Jerusalem, nicht der Apostel mit demselben Namen. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.
 
 _Unsicher: Welche Stadt in Samarien gemeint ist, sagt der Text nicht. Den Ort der Taufe an der Strasse nach Gaza kennt man nicht._
 
@@ -382,8 +388,8 @@ Paulus hat früher die Christen verfolgt (Apg 8,3; 9,1–20). Jetzt reist er mit
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Antiochia | Apg 13,1–3 | Hier heissen die Jünger zum ersten Mal Christen (Apg 11,26). Beim Fasten und Beten sagt der Heilige Geist: Barnabas und Saulus habe ich für eine Aufgabe ausgesucht. | 36.227, 36.172 (wahrscheinlich) |
-| Salamis | Apg 13,4–5 | Auf Zypern ist Barnabas daheim. Zuerst reden sie in den Synagogen, wo sich die jüdische Gemeinde trifft. Johannes Markus hilft ihnen. | 35.185, 33.902 (wahrscheinlich) |
-| Paphos | Apg 13,6–12 | Ein Zauberer will den römischen Statthalter vom Glauben abhalten. Gott macht ihn für eine Weile blind. Der Statthalter glaubt. Ab hier heisst Saulus im Text Paulus. | 34.756, 32.404 (wahrscheinlich) |
+| Salamis | Apg 13,4–5 | Auf Zypern ist Barnabas daheim (Apg 4,36). Zuerst reden sie in den Synagogen, wo sich die jüdische Gemeinde trifft. Johannes Markus hilft ihnen. | 35.185, 33.902 (wahrscheinlich) |
+| Paphos | Apg 13,6–12 | Ein Zauberer will den römischen Statthalter vom Glauben abhalten. Gott macht den Zauberer für eine Weile blind. Der Statthalter glaubt. Ab hier heisst Saulus im Text Paulus. | 34.756, 32.404 (wahrscheinlich) |
 | Perge | Apg 13,13 | Johannes Markus trennt sich von ihnen und geht nach Jerusalem zurück. Warum, steht nicht da. Später gibt es deswegen Streit (Apg 15,37–39). | 36.96, 30.854 (wahrscheinlich) |
 | Antiochia in Pisidien | Apg 13,14–52 | In der Synagoge bitten viele: Redet am nächsten Sabbat weiter. Da kommt fast die ganze Stadt. Es gibt Streit, und angesehene Leute vertreiben sie. | 38.306, 31.189 (wahrscheinlich) |
 | Ikonion | Apg 13,51–14,6 | Viele glauben, Juden und Griechen. Andere wollen sie steinigen, und sie fliehen. | 37.872, 32.492 (wahrscheinlich) |
@@ -552,14 +558,14 @@ Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, blei
 | W-wueste | In der Wüste singt ganz Israel ein Lied für jemanden, der gar keine Ohren hat: für den Mond, einen Brunnen oder einen Berg? | Für einen Brunnen. «Steig auf!», singen sie ihm zu. | 4Mo 21,17 |
 | W-landnahme | Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen? | Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los. | Jos 14,7–12 |
 | W-rut | Rut sammelt Ähren auf dem Feld von Boas. Was sagt Boas seinen Leuten, damit sie mehr findet? | Sie sollen Halme aus den Bündeln ziehen und für Rut liegen lassen. | Rut 2,15–16 |
-| W-samuel | Der Prophet Samuel kommt unangemeldet nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd? | Zitternd. Sie fragen sofort, ob er in Frieden kommt. | 1Sam 16,4 |
+| W-samuel | Der Prophet Samuel kommt nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd? | Zitternd. Sie fragen sofort, ob er in Frieden kommt. | 1Sam 16,4 |
 | W-david | Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört? | Dem Riesen Goliat. David hat ihn besiegt. «So eines gibt es nicht noch einmal», sagt er. | 1Sam 21,9–10 |
 | W-elija | Elischa pflügt mit vielen Ochsen. Womit macht Elija ihm im Vorbeigehen klar: Du kommst mit? | Er wirft ihm seinen Mantel über. | 1Kön 19,19–21 |
 | W-elischa | Der kranke König von Damaskus schickt Elischa Geschenke. Wie viele Kamele tragen sie: vier, vierzig oder vierhundert? | Vierzig Kamele, voll mit dem Besten aus Damaskus. | 2Kön 8,9 |
 | W-jona | «Werft mich ins Meer, dann wird es still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst? | Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein. | Jona 1,12–15 |
 | W-nordreich | Die neuen Siedler in Samarien ehren jetzt Israels Gott. Was machen sie mit ihren alten Göttern: vergraben, verkaufen oder behalten? | Behalten. Sie dienen einfach beiden. | 2Kön 17,33 |
 | W-heimkehr | Nehemia bringt dem König den Wein, wie immer. Woran merkt der König, dass etwas nicht stimmt? | An seinem Gesicht. So traurig war Nehemia vor ihm noch nie. | Neh 2,1–2 |
-| W-maria | Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria zur Tür hereinkommt? | Das Kind in Elisabets Bauch. | Lk 1,39–44 |
+| W-maria | Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria sie grüsst? | Das Kind in Elisabets Bauch. | Lk 1,39–44 |
 | W-jesus | Am Brunnen redet Jesus mit einer Frau. Was lässt sie stehen, als sie in die Stadt läuft, um von ihm zu erzählen? | Ihren Wasserkrug. | Joh 4,28–29 |
 | W-petrus | Der Hauptmann Kornelius wirft sich vor Petrus auf den Boden. Was sagt Petrus zu ihm? | Steh auf! Ich bin auch nur ein Mensch. | Apg 10,25–26 |
 | W-philippus | Philippus wohnt am Meer und hat vier Töchter. Was tun sie: Netze flicken, Schiffe steuern oder als Prophetinnen reden? | Sie reden als Prophetinnen, alle vier. | Apg 21,8–9 |

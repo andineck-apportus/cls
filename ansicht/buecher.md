@@ -13,7 +13,7 @@ Wie alles anfängt: Welt, Menschen, grosse Flut. Dann eine Familie durch vier Ge
 - **Für wen:** Israel erzählt hier, woher es kommt.
 - **Hier anfangen:** Die Schöpfung (Alter 9): Licht, Meer, Sterne, Tiere, Menschen. Und dann ist zum ersten Mal Ruhe.
 - **Hinweis:** Die Überlieferung denkt an Mose, im Buch steht kein Name. Schwer: die Flut, Isaak auf dem Altar (Kapitel 22), Gewalt an Dina (Kapitel 34).
-- **Rätsel (leicht):** Mein erster Satz handelt vom Anfang, mein letzter von einem Sarg in Ägypten. Dazwischen passt sogar eine Flut. (1Mo 1,1; 1Mo 50,26)
+- **Rätsel (leicht):** Mein erster Satz handelt vom Anfang, mein letzter von einem Sarg in Ägypten. Dazwischen passt sogar eine Flut. (1Mo 1,1; 1Mo 7,17; 1Mo 50,26)
 
 ## 2. Mose
 
@@ -24,7 +24,7 @@ Gott holt Israel aus der Sklaverei in Ägypten. Mose führt das Volk durchs Meer
 - **Für wen:** Israel erzählt, wie Gott es befreit hat.
 - **Hier anfangen:** Der brennende Dornbusch (Alter 7): Ein Busch brennt und verbrennt nicht. Dann ruft jemand Mose beim Namen.
 - **Hinweis:** Schwer ist Kapitel 12: Gott lässt in Ägypten alle Erstgeborenen sterben. Ab Kapitel 25 geht es lange um Baupläne.
-- **Rätsel (leicht):** Dreizehn meiner vierzig Kapitel drehen sich um ein Zelt und alles, was dazugehört. Vorher geht ein ganzes Volk trocken durchs Meer. (2Mo 14,22; 2Mo 40,2)
+- **Rätsel (leicht):** Dreizehn meiner vierzig Kapitel drehen sich um ein Zelt und alles, was dazugehört. Vorher geht ein ganzes Volk trocken durchs Meer. (2Mo 14,22; 2Mo 25,8–9; 2Mo 40,33)
 
 ## 3. Mose
 
@@ -57,7 +57,7 @@ Am Jordan hält Mose seine Abschiedsreden: Vergesst nicht, wie Gott euch aus Äg
 - **Für wen:** Mose redet zu ganz Israel, kurz vor dem Einzug ins Land.
 - **Hier anfangen:** Vierzig Jahre Wüste (Alter 14): Vierzig Jahre Wüste. Mose erinnert sich, was weh tat und was nie kaputtging.
 - **Hinweis:** Schwer sind Kapitel 7 und 20: Auf Gottes Befehl soll Israel ganze Völker vernichten. Auch Kapitel 28 mit seinen langen Flüchen ist hart.
-- **Rätsel (mittel):** Fast immer redet in mir derselbe Mann. Am Schluss begräbt ihn Gott, und bis heute weiss niemand, wo. (5Mo 34,5–6)
+- **Rätsel (mittel):** Fast immer redet in mir derselbe Mann. Am Schluss begräbt ihn Gott, und bis heute weiss niemand, wo. (5Mo 1,1; 5Mo 34,5–6)
 
 ## Josua
 
@@ -78,7 +78,7 @@ Israel wohnt im Land, ohne König. Immer wieder vergisst es Gott, gerät in Not 
 
 - **Für wen:** «Richter» heissen hier Leute, die Israel retten und führen.
 - **Hier anfangen:** Gideon (Alter 9): Gideon hat Angst. Gegen ein ganzes Heer bekommt er dreihundert Leute mit Krügen.
-- **Hinweis:** Sehr grausam: Jiftachs Versprechen trifft seine Tochter (Kapitel 11), eine Frau wird zu Tode misshandelt (19), danach bekriegen sich Stämme (20 und 21). Nichts für Kinder.
+- **Hinweis:** Grausam, nichts für Kinder: Jiftachs Gelübde trifft seine Tochter (Kapitel 11), eine Frau wird zu Tode misshandelt (19), ein Stamm fast ausgelöscht (20), Frauen geraubt (21).
 - **Rätsel (mittel):** Ich kenne siebenhundert Linkshänder, die mit der Schleuder ein Haar treffen. Einen König hat Israel noch nicht. (Ri 20,16; Ri 21,25)
 
 ## Rut
@@ -111,7 +111,7 @@ David ist König. Er macht Jerusalem zur Hauptstadt, nimmt Urija die Frau, läss
 - **Für wen:** Setzt genau dort ein, wo König Saul gestorben ist.
 - **Hier anfangen:** David und Mefi-Boschet (Alter 10): David sucht jemanden aus Sauls Familie. Als der kommt, hat er Angst.
 - **Hinweis:** Schwer sind Kapitel 11 und 12, wo David schuldig wird, und Kapitel 13, wo Amnon seiner Halbschwester Tamar Gewalt antut.
-- **Rätsel (mittel):** Ich bin Band zwei von zwei. Ein Königssohn lässt sich nur einmal im Jahr die Haare schneiden. Dann wiegt er sie. (2Sam 14,26)
+- **Rätsel (mittel):** Ich bin Band zwei von zwei. Ein Königssohn lässt sich nur einmal im Jahr die Haare schneiden. Dann wiegt er sie. (2Sam 13,1; 2Sam 14,25–26)
 
 ## 1. Könige
 
@@ -144,7 +144,7 @@ Erst lange Stammbäume, dann König David: Er holt Gottes heilige Truhe nach Jer
 - **Für wen:** Vieles davon steht ähnlich im zweiten Samuelbuch.
 - **Hier anfangen:** David holt die Lade (Alter 6): Ein Umzug mit Hörnern und Harfen. König David tanzt, und nicht allen gefällt das.
 - **Hinweis:** Die Geschichte von David und Batseba fehlt hier. Kapitel 1 bis 9 bestehen fast nur aus Namen, da darf man springen.
-- **Rätsel (mittel):** Mein erstes Wort ist Adam. Danach kommen neun Kapitel lang fast nur Namen. Bin ich ein Telefonbuch? Nein, aber Band eins von zwei. (1Chr 1,1)
+- **Rätsel (mittel):** Mein erstes Wort ist Adam. Danach kommen neun Kapitel lang fast nur Namen. Bin ich ein Telefonbuch? Nein, aber Band eins von zwei. (1Chr 1,1; 1Chr 9,44)
 
 ## 2. Chronik
 
@@ -188,7 +188,7 @@ Die junge Jüdin Ester wird Königin von Persien. Als der mächtige Haman alle J
 - **Für wen:** Der Schluss erklärt, woher das jüdische Purimfest kommt.
 - **Hier anfangen:** Ester wird Königin (Alter 6): Eine Königin sagt Nein. Damit fängt alles an.
 - **Hinweis:** In Kapitel 2 lässt der König viele Mädchen in sein Frauenhaus bringen. In Kapitel 9 wehren sich die Juden, und Zehntausende ihrer Feinde sterben.
-- **Rätsel (mittel):** Das Wort «Gott» sucht man in mir vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss. (Est 1,3; Est 2,18; Est 9,22)
+- **Rätsel (mittel):** Das Wort «Gott» sucht man in mir vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss. (Est 1,3; Est 7,1; Est 9,22)
 
 ## Hiob
 
@@ -199,7 +199,7 @@ Hiob verliert alles und versteht nicht, warum. Seine Freunde geben ihm die Schul
 - **Für wen:** Hiob, seine Freunde und Gott reden, meist in Gedichtform.
 - **Hier anfangen:** Gott antwortet aus dem Sturm (Alter 13): Endlich antwortet Gott, und zwar mit lauter Fragen.
 - **Hinweis:** Am Anfang sterben Hiobs Kinder, in Kapitel 3 wünscht er, er wäre nie geboren. Warum er leiden muss, erfährt er auch am Schluss nicht.
-- **Rätsel (mittel):** In mir redet Gott aus dem Sturm und erzählt unter anderem vom Strauss, der das Pferd und seinen Reiter auslacht. (Hiob 38,1; Hiob 39,18)
+- **Rätsel (mittel):** In mir redet Gott aus dem Sturm und erzählt unter anderem vom Strauss, der das Pferd und seinen Reiter auslacht. (Hiob 38,1; Hiob 39,13–18)
 
 ## Psalmen
 
@@ -254,7 +254,7 @@ Jesaja warnt Jerusalem vor leerem Gottesdienst und Unrecht. Dann tröstet das Bu
 - **Für wen:** Der Prophet Jesaja redet zu Juda und Jerusalem.
 - **Hier anfangen:** Ein Kind, ein Spross, ein Friedensreich (Alter 13): Ein Kind kommt zur Welt, und wilde Tiere werden friedlich.
 - **Hinweis:** Viele Forscher hören ab Kapitel 40 spätere Stimmen, andere nur Jesaja. Wer der leidende Diener in Kapitel 53 ist, deuten Juden und Christen verschieden.
-- **Rätsel (mittel):** Ich habe 66 Kapitel, genau so viele, wie diese Bibel Bücher hat. Ein Baby bekommt bei mir einen Namen aus vier hebräischen Wörtern. (Jes 8,1–3)
+- **Rätsel (mittel):** Ich habe 66 Kapitel, genau so viele, wie diese Bibel Bücher hat. Ein Baby bekommt bei mir einen Namen aus vier hebräischen Wörtern. (Jes 8,1–3; Jes 66,24)
 
 ## Jeremia
 
@@ -275,8 +275,8 @@ Jerusalem ist zerstört, und fünf Lieder weinen darum. Mitten im Dunkel steht: 
 
 - **Für wen:** Kein Name steht dabei. Menschen klagen Gott ihr Leid.
 - **Hier anfangen:** Klagelieder: Die Stadt sitzt einsam (Alter 14): Erst ist alles leer und still. Dann, in der Mitte, kommt Hoffnung.
-- **Hinweis:** Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der belagerten Stadt verhungern Kinder.
-- **Rätsel (mittel):** Ich bestehe aus fünf traurigen Liedern. Vier haben 22 Verse, so viele, wie das hebräische Alphabet Buchstaben hat. Das mittlere hat dreimal so viele. (Klgl 3,1–66)
+- **Hinweis:** Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der Stadt verhungern Kinder, und Schlimmeres geschieht (Klgl 4,10).
+- **Rätsel (mittel):** Ich bestehe aus fünf traurigen Liedern. Vier haben 22 Verse, so viele, wie das hebräische Alphabet Buchstaben hat. Das mittlere hat dreimal so viele. (Klgl 1,22; Klgl 2,22; Klgl 3,66; Klgl 4,22; Klgl 5,22)
 
 ## Hesekiel
 
@@ -373,9 +373,9 @@ _Propheten_ · `B-NAM`
 Ninive, die Hauptstadt der Assyrer, hat viele Völker gequält. Nahum kündigt an: Gott macht damit Schluss, die Stadt fällt.
 
 - **Für wen:** Nahum aus Elkosch redet über Ninive und tröstet Juda.
-- **Hier anfangen:** Obadja und Nahum über zwei Völker (Alter 14): Im zweiten Teil kommt Gott im Sturm, und trotzdem ist er eine Zuflucht.
+- **Hier anfangen:** Obadja und Nahum über zwei Völker (Alter 14): Gott kommt im Sturm, und trotzdem ist er eine Zuflucht.
 - **Hinweis:** Kapitel 2 und 3 beschreiben den Untergang der Stadt sehr hart. Der Leseabschnitt beginnt beim Buch Obadja.
-- **Rätsel (knifflig):** Schüttelt man meine Festungen, fallen sie wie reife Feigen in den Mund. Es geht um die Stadt, in die Jona nicht wollte. (Nah 3,12)
+- **Rätsel (knifflig):** Schüttelt man meine Festungen, fallen sie wie reife Feigen in den Mund. Es geht um die Stadt, in die Jona nicht wollte. (Nah 1,1; Nah 3,12; Jona 1,2–3)
 
 ## Habakuk
 
@@ -397,7 +397,7 @@ Zefanja warnt Jerusalem vor einem dunklen Tag, an dem Gott abrechnet. Am Schluss
 - **Für wen:** Zefanja redet zur Zeit von König Joschija in Juda.
 - **Hier anfangen:** Zefanja (Alter 14): Es fängt sehr finster an. Umso schöner ist der Schluss.
 - **Hinweis:** Kapitel 1 droht, dass alles weggerafft wird. Das ist harte Kost. Hell wird es erst in Kapitel 3.
-- **Rätsel (knifflig):** Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach durchsucht Gott Jerusalem mit Lampen. (Zef 1,1; Zef 1,12)
+- **Rätsel (knifflig):** Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach kündigt Gott an, Jerusalem mit Lampen zu durchsuchen. (Zef 1,1; Zef 1,12)
 
 ## Haggai
 
@@ -518,7 +518,7 @@ Paulus verteidigt sich: Er hat viel durchgemacht und ist alles andere als stark.
 - **Für wen:** Paulus und Timotheus schreiben noch einmal an die Gemeinde in Korinth.
 - **Hier anfangen:** Paulus und der Dorn im Fleisch (Alter 15): Schiffbruch, Schläge, Flucht und ein Dorn: Paulus gibt mit seinen Schwächen an.
 - **Hinweis:** Der Ton wechselt stark. Viele Forscher halten es für möglich, dass hier mehrere Briefe zusammengekommen sind.
-- **Rätsel (knifflig):** Ich bin der zweite Brief an dieselbe Stadt. In mir steht: Unser Brief seid ihr selbst, geschrieben ganz ohne Tinte. (2Kor 3,2–3)
+- **Rätsel (knifflig):** Ich bin der zweite Brief an dieselbe Stadt. In mir steht: Unser Brief seid ihr selbst, geschrieben ganz ohne Tinte. (2Kor 1,1; 2Kor 3,2–3)
 
 ## Galater
 
@@ -595,7 +595,7 @@ Timotheus soll in Ephesus eine Gemeinde leiten. Er bekommt Rat: wer Verantwortun
 - **Für wen:** Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.
 - **Hier anfangen:** Der erste Brief an Timotheus (Alter 15): Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verbietet Frauen das Lehren; wie das gemeint ist, darüber streiten Christen bis heute.
-- **Rätsel (knifflig):** In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn. (1Tim 5,23)
+- **Rätsel (knifflig):** In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn. (1Tim 1,2; 1Tim 4,12; 1Tim 5,23)
 
 ## 2. Timotheus
 
@@ -606,7 +606,7 @@ Es klingt wie ein Abschied: Paulus ist gefangen, fast alle sind weg, sein Lauf i
 - **Für wen:** Paulus schreibt aus der Haft an Timotheus, sein geliebtes Kind.
 - **Hier anfangen:** Der zweite Brief an Timotheus (Alter 15): Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten.
-- **Rätsel (mittel):** «Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann. (2Tim 4,21)
+- **Rätsel (mittel):** «Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann. (2Tim 1,2; 2Tim 1,8; 2Tim 4,21)
 
 ## Titus
 
@@ -616,7 +616,7 @@ Titus soll auf Kreta Ordnung in die jungen Gemeinden bringen: verlässliche Leut
 
 - **Für wen:** Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.
 - **Hier anfangen:** Der Brief an Titus (Alter 15): Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.
-- **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Was Kapitel 1 über Kreter sagt, ist ein altes Zitat.
+- **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.
 - **Rätsel (mittel):** In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben? (Tit 1,12)
 
 ## Philemon
@@ -637,7 +637,7 @@ _Brief_ · `B-HEB`
 Jesus, höher als die Engel und zugleich ein Priester, der uns versteht. Müde Christen hören von Abraham, Mose und Rahab: Gebt nicht auf.
 
 - **Für wen:** Ohne Absender. Die Leser kennen Israels Bibel gut und werden müde.
-- **Hier anfangen:** Laufen, Gäste aufnehmen, Gefangene besuchen (Alter 14): Das Leben als Rennen, mit einer Wolke von Zuschauern.
+- **Hier anfangen:** Laufen, Gäste aufnehmen, Gefangene besuchen (Alter 14): Das Leben als Rennen, und ringsum eine Wolke von Zeugen.
 - **Hinweis:** Wer schrieb, ist offen. Das Buch setzt viel über Opfer und Priester in Israel voraus, vor allem in Kapitel 5 bis 10.
 - **Rätsel (mittel):** In einem einzigen Kapitel steht bei mir achtzehnmal «Durch Glauben». Nur wer mich geschrieben hat, das weiss niemand sicher. (Hebr 11,3–31)
 
@@ -661,7 +661,7 @@ Trost für Christen, die verspottet werden und sich fremd fühlen: Ihr seid Gott
 - **Für wen:** Petrus schreibt an verstreut lebende Christen in der heutigen Türkei.
 - **Hier anfangen:** Petrus: Hoffnung in der Fremde (Alter 14): Hier geht es um etwas, das sogar Engel neugierig macht.
 - **Hinweis:** Ob Petrus selbst schrieb, ist umstritten. Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen, Kapitel 3 ordnet Frauen unter. Niemand muss Gewalt aushalten.
-- **Rätsel (mittel):** Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins. (1Petr 1,1; 1Petr 2,5)
+- **Rätsel (mittel):** Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins. (1Petr 1,1; 1Petr 2,5; Mt 16,18)
 
 ## 2. Petrus
 
@@ -683,7 +683,7 @@ Gott ist Licht, Gott ist Liebe. Wer sagt, er liebe Gott, und hasst seine Geschwi
 - **Für wen:** Kein Absender, kein Gruss. Angesprochen sind «meine Kinder».
 - **Hier anfangen:** Gott ist Liebe (Alter 13): Drei Wörter über Gott, und alles andere folgt daraus.
 - **Hinweis:** Die Überlieferung nennt Johannes, im Text steht kein Name.
-- **Rätsel (mittel):** Man nennt mich Brief, aber ich habe weder Absender noch Gruss. Dafür steht nur bei mir wörtlich: Gott ist Liebe. (1Joh 4,8)
+- **Rätsel (mittel):** Man nennt mich Brief, aber ich habe weder Absender noch Gruss. Dafür steht nur bei mir wörtlich: Gott ist Liebe. (1Joh 1,1–4; 1Joh 4,8; 1Joh 4,16)
 
 ## 2. Johannes
 
@@ -694,7 +694,7 @@ Ein kurzer Gruss an eine Gemeinde oder eine Frau: Liebt einander, bleibt bei der
 - **Für wen:** «Der Älteste» schreibt an eine «Herrin» und ihre Kinder.
 - **Hier anfangen:** Zwei kurze Briefe (Alter 13): Zwei ganze Bibelbücher, gelesen in fünf Minuten.
 - **Hinweis:** Ob die «Herrin» eine Frau ist oder eine ganze Gemeinde, ist offen. Die Überlieferung nennt Johannes als Absender.
-- **Rätsel (knifflig):** Ich habe nur dreizehn Verse, weniger hat kein anderes Buch. Geschrieben bin ich an eine Herrin und ihre Kinder. (2Joh 1)
+- **Rätsel (knifflig):** Ich habe nur dreizehn Verse, weniger hat kein anderes Buch. Geschrieben bin ich an eine Herrin und ihre Kinder. (2Joh 1; 2Joh 13)
 
 ## 3. Johannes
 
@@ -727,4 +727,4 @@ Johannes sieht in gewaltigen Bildern, wie das Böse tobt und verliert. Am Ende w
 - **Für wen:** Johannes schreibt von der Insel Patmos an sieben Gemeinden.
 - **Hier anfangen:** Eine Menge, die niemand zählen kann (Alter 15): So viele Menschen, dass niemand sie zählen kann. Woher kommen sie alle?
 - **Hinweis:** Kapitel 6 bis 20 machen Angst: Gott lässt Plagen kommen, Menschen sterben. Halt gibt der Schluss, Kapitel 21. Wie man die Bilder deutet, ist umstritten.
-- **Rätsel (leicht):** In mir donnert, posaunt und brüllt es fast ohne Pause. Nur einmal ist es im Himmel eine halbe Stunde lang still. (Offb 8,1)
+- **Rätsel (leicht):** In mir donnert, posaunt und brüllt es fast ohne Pause. Nur einmal ist es im Himmel eine halbe Stunde lang still. (Offb 8,1; Offb 8,5–7; Offb 10,3)

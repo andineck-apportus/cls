@@ -141,7 +141,7 @@
       "text": "1Mo 21,1–21",
       "usfm": "GEN.21.1-GEN.21.21"
      },
-     "text": "Isaak kommt zur Welt. Auf Saras Wunsch schickt Abraham Hagar und Ismael fort, seinen ersten Sohn. In der Wüste geht das Wasser aus, und Gott rettet beide."
+     "text": "Isaak kommt zur Welt. Sara will Hagar und deren Sohn Ismael fortschicken. Gott sagt zu Abraham: Hör auf sie. In der Wüste geht das Wasser aus, und Gott rettet beide."
     },
     {
      "ort": "Beer-Seba",
@@ -468,6 +468,7 @@
    "titel": "Von Kadesch zum Nebo",
    "zeit": "auszug",
    "worum": "Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.",
+   "hinweis": "Gott schickt Schlangen, und viele sterben (4Mo 21,6). Auch an einer Plage sterben Tausende (4Mo 25,9). Wer die Schlange aus Bronze ansieht, bleibt am Leben.",
    "zeichen": [
     "schlange",
     "stab",
@@ -548,8 +549,8 @@
      "lage": "unsicher",
      "openbible_id": "ad9b1cd",
      "stelle": {
-      "text": "4Mo 21,23",
-      "usfm": "NUM.21.23"
+      "text": "4Mo 21,21–24",
+      "usfm": "NUM.21.21-NUM.21.24"
      },
      "text": "König Sihon lässt Israel nicht durch und wird besiegt."
     },
@@ -575,7 +576,7 @@
       "text": "4Mo 25,1–3",
       "usfm": "NUM.25.1-NUM.25.3"
      },
-     "text": "Das letzte Lager vor dem Jordan. Viele verehren hier den Baal von Peor, und Tausende sterben an einer Plage (4Mo 25,9)."
+     "text": "Das letzte Lager vor dem Jordan. Viele beten hier einen fremden Gott an, den Baal von Peor. Gott wird zornig, und Tausende sterben an einer Plage (4Mo 25,9)."
     },
     {
      "ort": "Berg Nebo",
@@ -616,8 +617,8 @@
      "lage": "wahrscheinlich",
      "openbible_id": "af64fb3",
      "stelle": {
-      "text": "Jos 2,1",
-      "usfm": "JOS.2.1"
+      "text": "Jos 2,1–6",
+      "usfm": "JOS.2.1-JOS.2.6"
      },
      "text": "Josua schickt zwei Kundschafter los. Rahab versteckt sie in Jericho."
     },
@@ -637,7 +638,7 @@
      "ort": "Gilgal",
      "breite": 31.882,
      "laenge": 35.46,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "ab94aea",
      "stelle": {
       "text": "Jos 4,19–20",
@@ -661,13 +662,13 @@
      "ort": "Ai",
      "breite": 31.917,
      "laenge": 35.261,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a7e13e1",
      "stelle": {
-      "text": "Jos 8,1–19",
-      "usfm": "JOS.8.1-JOS.8.19"
+      "text": "Jos 8,1–29",
+      "usfm": "JOS.8.1-JOS.8.29"
      },
-     "text": "Zuerst verliert Israel. Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein."
+     "text": "Zuerst verliert Israel (Jos 7,4–5). Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein. Israel tötet alle, Männer und Frauen."
     },
     {
      "ort": "Berg Ebal",
@@ -700,8 +701,8 @@
      "lage": "unsicher",
      "openbible_id": "abf8e4e",
      "stelle": {
-      "text": "Jos 10,16",
-      "usfm": "JOS.10.16"
+      "text": "Jos 10,16–26",
+      "usfm": "JOS.10.16-JOS.10.26"
      },
      "text": "Fünf Könige verstecken sich in einer Höhle. Josua lässt sie herausholen und töten."
     },
@@ -715,7 +716,7 @@
       "text": "Jos 10,31–33",
       "usfm": "JOS.10.31-JOS.10.33"
      },
-     "text": "Am zweiten Tag nimmt Israel die Stadt ein. Auch der König von Geser, der ihr helfen will, verliert."
+     "text": "Am zweiten Tag nimmt Israel die Stadt ein und tötet alle, die darin sind. Auch der König von Geser, der ihr helfen will, wird besiegt."
     },
     {
      "ort": "Hebron",
@@ -724,22 +725,22 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a85151a",
      "stelle": {
-      "text": "Jos 10,36",
-      "usfm": "JOS.10.36"
+      "text": "Jos 10,36–37",
+      "usfm": "JOS.10.36-JOS.10.37"
      },
-     "text": "Später bekommt Kaleb diese Stadt. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13)."
+     "text": "Israel erobert die Stadt und tötet die Menschen darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13)."
     },
     {
      "ort": "Debir",
      "breite": 31.432,
      "laenge": 35.015,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "ad2048e",
      "stelle": {
-      "text": "Jos 10,38",
-      "usfm": "JOS.10.38"
+      "text": "Jos 10,38–39",
+      "usfm": "JOS.10.38-JOS.10.39"
      },
-     "text": "Die letzte Stadt auf dem Zug durch den Süden. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15)."
+     "text": "Die letzte Stadt auf dem Zug durch den Süden. Auch hier bleibt niemand am Leben. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15)."
     },
     {
      "ort": "Hazor",
@@ -748,10 +749,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a6f33c5",
      "stelle": {
-      "text": "Jos 11,10",
-      "usfm": "JOS.11.10"
+      "text": "Jos 11,5–11",
+      "usfm": "JOS.11.5-JOS.11.11"
      },
-     "text": "Nach dem Sieg am Wasser von Merom wird die mächtigste Stadt im Norden verbrannt."
+     "text": "Nach dem Sieg am Wasser von Merom erobert Israel die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt."
     },
     {
      "ort": "Schilo",
@@ -816,10 +817,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa0b1d6",
      "stelle": {
-      "text": "Rut 1,3–14",
-      "usfm": "RUT.1.3-RUT.1.14"
+      "text": "Rut 1,3–7",
+      "usfm": "RUT.1.3-RUT.1.7"
      },
-     "text": "Die Söhne heiraten Orpa und Rut. Dann sterben Noomis Mann und beide Söhne. Drei Frauen bleiben zurück. Noomi will wieder heim."
+     "text": "Zuerst stirbt Noomis Mann. Die Söhne heiraten Orpa und Rut, zwei Frauen aus Moab. Nach etwa zehn Jahren sterben auch die Söhne. Noomi hört: Gott gibt daheim wieder Brot. Sie bricht auf."
     },
     {
      "ort": "Moab",
@@ -855,7 +856,7 @@
       "text": "Rut 3,1–13",
       "usfm": "RUT.3.1-RUT.3.13"
      },
-     "text": "Nachts auf der Dreschtenne fragt Rut, ob Boas sie heiratet und für sie und Noomi sorgt. Er sagt: Fürchte dich nicht, ich kümmere mich darum."
+     "text": "Noomi schickt Rut in der Nacht zum Dreschplatz. Dort bittet Rut Boas, sie zu heiraten, denn er ist mit der Familie verwandt. Er sagt: Fürchte dich nicht, ich kümmere mich darum."
     },
     {
      "ort": "Betlehem",
@@ -875,14 +876,14 @@
    "id": "W-samuel",
    "titel": "Samuel",
    "zeit": "koenige",
-   "worum": "Vom Kind im Heiligtum zum letzten Richter. Jedes Jahr zieht er durch dieselben Städte.",
+   "worum": "Vom Kind im Heiligtum zum Propheten und Richter, der ganz Israel leitet. Jedes Jahr zieht er durch dieselben Städte.",
    "zeichen": [
     "ohr",
     "gewitter",
     "horn"
    ],
    "unsicher": "Rama, Gilgal und Mizpa sind nicht sicher bestimmt.",
-   "frage": "Der Prophet Samuel kommt unangemeldet nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd?",
+   "frage": "Der Prophet Samuel kommt nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd?",
    "antwort": "Zitternd. Sie fragen sofort, ob er in Frieden kommt.",
    "fragestelle": {
     "text": "1Sam 16,4",
@@ -908,16 +909,16 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa4680a",
      "stelle": {
-      "text": "1Sam 1,24",
-      "usfm": "1SA.1.24"
+      "text": "1Sam 1,24–28",
+      "usfm": "1SA.1.24-1SA.1.28"
      },
-     "text": "Hanna bringt ihn zum Priester Eli. Eines Nachts ruft Gott ihn beim Namen (1Sam 3,1–10)."
+     "text": "Als Samuel nicht mehr gestillt wird, bringt Hanna ihn zum Priester Eli ins Heiligtum, wie sie es Gott versprochen hat (1Sam 1,11). Eines Nachts ruft Gott ihn beim Namen (1Sam 3,1–10)."
     },
     {
      "ort": "Mizpa",
      "breite": 31.885,
      "laenge": 35.216,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a736f6c",
      "stelle": {
       "text": "1Sam 7,5–10",
@@ -941,7 +942,7 @@
      "ort": "Gilgal",
      "breite": 31.882,
      "laenge": 35.46,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "ab94aea",
      "stelle": {
       "text": "1Sam 7,16",
@@ -953,7 +954,7 @@
      "ort": "Mizpa",
      "breite": 31.885,
      "laenge": 35.216,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a736f6c",
      "stelle": {
       "text": "1Sam 7,16",
@@ -1058,7 +1059,7 @@
      "ort": "Adullam",
      "breite": 31.652,
      "laenge": 35.002,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "af82614",
      "stelle": {
       "text": "1Sam 22,1–2",
@@ -1175,7 +1176,7 @@
     "brot"
    ],
    "unsicher": "Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umstritten. Auch der Bach Kerit und Abel-Mehola sind nicht sicher bestimmt.",
-   "hinweis": "Elija möchte einmal nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
    "frage": "Elischa pflügt mit vielen Ochsen. Womit macht Elija ihm im Vorbeigehen klar: Du kommst mit?",
    "antwort": "Er wirft ihm seinen Mantel über.",
    "fragestelle": {
@@ -1217,7 +1218,7 @@
       "text": "1Kön 18,20–40",
       "usfm": "1KI.18.20-1KI.18.40"
      },
-     "text": "Wer ist Gott, Baal oder der HERR? Die Propheten von Baal rufen stundenlang, nichts geschieht. Elija betet, und Feuer fällt vom Himmel. Danach tötet er sie."
+     "text": "Wer ist Gott: Baal oder der HERR, Israels Gott? Baals Propheten rufen stundenlang, nichts geschieht. Elija betet, und Feuer fällt vom Himmel. Danach tötet er die Propheten."
     },
     {
      "ort": "Jesreel",
@@ -1315,7 +1316,7 @@
      "ort": "Abel-Mehola",
      "breite": 32.374,
      "laenge": 35.561,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a5a1bdd",
      "stelle": {
       "text": "1Kön 19,16–19",
@@ -1381,7 +1382,7 @@
       "text": "2Kön 6,13–17",
       "usfm": "2KI.6.13-2KI.6.17"
      },
-     "text": "Feinde umstellen die Stadt. Da öffnet Gott dem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer."
+     "text": "Feinde umstellen die Stadt, um Elischa zu fangen. Elischa betet, und Gott öffnet seinem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer."
     },
     {
      "ort": "Samaria",
@@ -1390,10 +1391,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a041bb3",
      "stelle": {
-      "text": "2Kön 6,20–23",
-      "usfm": "2KI.6.20-2KI.6.23"
+      "text": "2Kön 6,18–23",
+      "usfm": "2KI.6.18-2KI.6.23"
      },
-     "text": "Die Feinde bekommen ein Festessen und dürfen heimgehen."
+     "text": "Gott lässt die Feinde nichts mehr sehen, und Elischa führt sie hierher. Der König will sie töten. Elischa sagt Nein. Sie bekommen ein Festessen und dürfen heimgehen."
     },
     {
      "ort": "Damaskus",
@@ -1402,10 +1403,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a69c1d4",
      "stelle": {
-      "text": "2Kön 8,7–11",
-      "usfm": "2KI.8.7-2KI.8.11"
+      "text": "2Kön 8,7–13",
+      "usfm": "2KI.8.7-2KI.8.13"
      },
-     "text": "Gott zeigt Elischa, was Hasaël als König Israel antun wird. Da weint Elischa."
+     "text": "Der König von Aram ist krank und schickt Hasaël zu Elischa. Gott hat Elischa gezeigt, was Hasaël als König Israel antun wird. Da weint Elischa."
     }
    ]
   },
@@ -1462,7 +1463,7 @@
       "text": "Jona 1,4–2,11",
       "usfm": "JON.1.4-JON.2.10"
      },
-     "text": "Hier kommt er nie an. Gott schickt einen Sturm, und Jona wird ins Meer geworfen. Ein grosser Fisch verschluckt ihn und spuckt ihn nach drei Tagen an Land."
+     "text": "Hier kommt er nie an. Gott schickt einen Sturm, und Jona wird ins Meer geworfen. Gott schickt auch einen Fisch, der ihn verschluckt und nach drei Tagen an Land spuckt."
     },
     {
      "ort": "Ninive",
@@ -1474,7 +1475,7 @@
       "text": "Jona 3,1–10",
       "usfm": "JON.3.1-JON.3.10"
      },
-     "text": "Jetzt geht er doch. Die ganze Stadt kehrt um. Sogar Rinder und Schafe sollen Trauerkleider tragen. Gott verschont die Stadt."
+     "text": "Jetzt geht er doch und ruft: Noch vierzig Tage, dann geht Ninive unter. Alle hören mit dem Bösen auf. Sogar Rinder und Schafe sollen Trauerkleider tragen. Gott verschont die Stadt."
     },
     {
      "ort": "Vor der Stadt",
@@ -1716,13 +1717,14 @@
    "titel": "Marias Weg",
    "zeit": "jesus",
    "worum": "Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an dabei.",
+   "hinweis": "Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.",
    "zeichen": [
     "herz",
     "kind",
     "krug"
    ],
-   "unsicher": "Wo Elisabet wohnt, sagt Lukas nicht. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander.",
-   "frage": "Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria zur Tür hereinkommt?",
+   "unsicher": "Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander.",
+   "frage": "Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria sie grüsst?",
    "antwort": "Das Kind in Elisabets Bauch.",
    "fragestelle": {
     "text": "Lk 1,39–44",
@@ -1750,7 +1752,7 @@
       "text": "Lk 1,39–56",
       "usfm": "LUK.1.39-LUK.1.56"
      },
-     "text": "Sie besucht Elisabet, die auch ein Kind erwartet. Maria singt: Gott stösst Mächtige vom Thron und gibt den Hungrigen gute Dinge."
+     "text": "Sie besucht Elisabet, die auch ein Kind erwartet. Maria lobt Gott: Er stösst Mächtige vom Thron und gibt den Hungrigen gute Dinge."
     },
     {
      "ort": "Betlehem",
@@ -1762,7 +1764,7 @@
       "text": "Lk 2,1–20",
       "usfm": "LUK.2.1-LUK.2.20"
      },
-     "text": "Hier kommt Jesus zur Welt. Hirten erzählen, was die Engel gesagt haben. Maria behält alles in ihrem Herzen und denkt darüber nach."
+     "text": "Hier kommt Jesus zur Welt. Hirten erzählen, was ihnen ein Engel über das Kind gesagt hat. Maria behält alles in ihrem Herzen und denkt darüber nach."
     },
     {
      "ort": "Jerusalem",
@@ -1774,7 +1776,7 @@
       "text": "Lk 2,22–35",
       "usfm": "LUK.2.22-LUK.2.35"
      },
-     "text": "Im Tempel nimmt der alte Simeon das Kind in die Arme und lobt Gott. Zu Maria sagt er, dass es ihr noch sehr wehtun wird."
+     "text": "Im Tempel nimmt Simeon das Kind in die Arme und lobt Gott. Zu Maria sagt er, dass es ihr noch sehr wehtun wird."
     },
     {
      "ort": "Ägypten",
@@ -1798,7 +1800,7 @@
       "text": "Mt 2,19–23",
       "usfm": "MAT.2.19-MAT.2.23"
      },
-     "text": "Herodes ist tot, und sie können zurück. In Nazaret wächst Jesus auf."
+     "text": "Herodes ist tot. Wieder kommt im Traum ein Engel zu Josef: Geht zurück nach Israel. Sie wohnen jetzt in Nazaret, und dort wächst Jesus auf (Lk 2,39–40)."
     },
     {
      "ort": "Jerusalem",
@@ -1810,7 +1812,7 @@
       "text": "Lk 2,41–51",
       "usfm": "LUK.2.41-LUK.2.51"
      },
-     "text": "Drei Tage suchen Maria und Josef ihren zwölfjährigen Sohn. Endlich finden sie ihn im Tempel. «Kind, warum hast du uns das angetan?», fragt Maria."
+     "text": "Nach dem Passafest fehlt der zwölfjährige Jesus. Maria und Josef suchen ihn voller Angst und finden ihn nach drei Tagen im Tempel. «Kind, warum hast du uns das angetan?», fragt Maria."
     },
     {
      "ort": "Kana",
@@ -1822,7 +1824,7 @@
       "text": "Joh 2,1–11",
       "usfm": "JHN.2.1-JHN.2.11"
      },
-     "text": "An einer Hochzeit geht der Wein aus. Maria sagt es Jesus, und den Dienern sagt sie: Tut, was er euch sagt. Da wird Wasser zu Wein."
+     "text": "An einer Hochzeit geht der Wein aus. Maria sagt es Jesus. Er sagt: Meine Stunde ist noch nicht da. Sie sagt den Dienern: Tut, was er sagt. Da wird Wasser zu Wein."
     },
     {
      "ort": "Jerusalem",
@@ -1855,6 +1857,7 @@
    "titel": "Mit Jesus unterwegs",
    "zeit": "jesus",
    "worum": "Er erzählt vom Reich Gottes, macht Kranke gesund und isst mit Menschen, über die andere schimpfen. Von Betlehem bis Jerusalem, meist zu Fuss.",
+   "hinweis": "In Jerusalem wird Jesus gekreuzigt und stirbt. Der Weg endet dort nicht: Am dritten Tag ist das Grab leer (Mk 16,1–7).",
    "zeichen": [
     "krippe",
     "boot",
@@ -1878,7 +1881,7 @@
       "text": "Lk 2,1–20",
       "usfm": "LUK.2.1-LUK.2.20"
      },
-     "text": "Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten kommen als Erste."
+     "text": "Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten vom Feld kommen und finden ihn."
     },
     {
      "ort": "Nazaret",
@@ -1962,7 +1965,7 @@
       "text": "Mk 7,24–30",
       "usfm": "MRK.7.24-MRK.7.30"
      },
-     "text": "Eine Mutter bittet ihn für ihre kranke Tochter. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen."
+     "text": "Eine Mutter bittet ihn für ihre Tochter, die ein böser Geist plagt. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen."
     },
     {
      "ort": "Cäsarea Philippi",
@@ -2174,7 +2177,7 @@
       "text": "Apg 9,36–43",
       "usfm": "ACT.9.36-ACT.9.43"
      },
-     "text": "Tabita hat für viele Kleider genäht. Nun ist sie tot, und alle weinen. Petrus betet, und sie öffnet die Augen."
+     "text": "Tabita ist gestorben. Weinend zeigen die Witwen Petrus die Kleider, die sie genäht hat. Petrus betet und sagt: Tabita, steh auf. Sie öffnet die Augen."
     },
     {
      "ort": "Jafo",
@@ -2210,7 +2213,7 @@
       "text": "Apg 12,1–17",
       "usfm": "ACT.12.1-ACT.12.17"
      },
-     "text": "König Herodes lässt ihn einsperren. In der Nacht führt ihn ein Engel hinaus. Die Magd Rhode hört seine Stimme und vergisst vor Freude, das Tor aufzumachen."
+     "text": "Ein späterer König Herodes lässt ihn einsperren. In der Nacht führt ihn ein Engel hinaus. Die Magd Rhode hört seine Stimme und vergisst vor Freude, das Tor aufzumachen."
     },
     {
      "ort": "Antiochia",
@@ -2230,7 +2233,7 @@
    "id": "W-philippus",
    "titel": "Philippus",
    "zeit": "gemeinden",
-   "worum": "Philippus ist einer der Sieben aus Jerusalem. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.",
+   "worum": "Philippus ist einer der Sieben aus Jerusalem, nicht der Apostel mit demselben Namen. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.",
    "zeichen": [
     "rolle",
     "wasser",
@@ -2360,7 +2363,7 @@
       "text": "Apg 13,4–5",
       "usfm": "ACT.13.4-ACT.13.5"
      },
-     "text": "Auf Zypern ist Barnabas daheim. Zuerst reden sie in den Synagogen, wo sich die jüdische Gemeinde trifft. Johannes Markus hilft ihnen."
+     "text": "Auf Zypern ist Barnabas daheim (Apg 4,36). Zuerst reden sie in den Synagogen, wo sich die jüdische Gemeinde trifft. Johannes Markus hilft ihnen."
     },
     {
      "ort": "Paphos",
@@ -2372,7 +2375,7 @@
       "text": "Apg 13,6–12",
       "usfm": "ACT.13.6-ACT.13.12"
      },
-     "text": "Ein Zauberer will den römischen Statthalter vom Glauben abhalten. Gott macht ihn für eine Weile blind. Der Statthalter glaubt. Ab hier heisst Saulus im Text Paulus."
+     "text": "Ein Zauberer will den römischen Statthalter vom Glauben abhalten. Gott macht den Zauberer für eine Weile blind. Der Statthalter glaubt. Ab hier heisst Saulus im Text Paulus."
     },
     {
      "ort": "Perge",

@@ -8,7 +8,7 @@ if(A){
   A.onclick=()=>window.clsAnsicht(document.documentElement.dataset.ansicht==='dunkel'?'hell':'dunkel');
   document.addEventListener('cls-ansicht',nenne);nenne();
 }
-// Startseite: zufällige Frage aus dem ganzen Fundus. Das Gerät merkt sich, welche schon dran waren; sind alle durch, beginnt es neu gemischt.
+// Startseite: zufällige Frage aus dem ganzen Fundus. Das Gerät merkt sich, welche schon dran waren; sind alle durch, beginnt es neu gemischt. Beim allerersten Besuch kommt eine Frage zum Auswählen.
 const F=$('#fragen');
 if(F){
   const zeig=$('#zeig'),a=$('#antwort'),lies=()=>{try{return JSON.parse(localStorage.getItem('cls-fragen')||'[]');}catch{return [];}};
@@ -20,7 +20,7 @@ if(F){
   const setze=q=>{$('#frage').textContent=q.f||'Welche Geschichte ist das?';male3($('#drei'),q.z,'');$('#loesung').textContent=q.a+(q.z?'.':'');$('#mehr').href=q.u;$('#mehr').textContent=q.z?q.s:q.s+' · '+q.t;zu(true);};
   const da=()=>F.classList.add('da');
   $$('.nurjs').forEach(e=>e.hidden=false);zu(true);zeig.onclick=()=>zu(!a.hidden);
-  fetch('fragen.json').then(r=>r.json()).then(A=>{const L=A;setze(zieh(L));$('#naechste').onclick=()=>setze(zieh(L));}).catch(()=>$('#naechste').hidden=true).finally(da);
+  fetch('fragen.json').then(r=>r.json()).then(A=>{const L=A,leicht=L.filter(q=>q.f&&q.g!=='g'&&/[,:].* oder /.test(q.f));setze(zieh(war.length||!leicht.length?L:leicht));$('#naechste').onclick=()=>setze(zieh(L));}).catch(()=>$('#naechste').hidden=true).finally(da);
 }
 // Entdecken: suchen und nach Teil der Bibel filtern
 const S=$('#suche');

@@ -3247,10 +3247,11 @@
    "zeit": "Väter",
    "stellen": [
     {
-     "text": "1Mo 14,1–9",
-     "usfm": "GEN.14.1-GEN.14.9"
+     "text": "1Mo 14,1–16",
+     "usfm": "GEN.14.1-GEN.14.16"
     }
-   ]
+   ],
+   "text": "Er zieht mit drei Königen in den Krieg. Sie verschleppen Lot, und Abram holt ihn zurück."
   },
   {
    "id": "H-003",
@@ -3367,7 +3368,8 @@
      "text": "Jos 10,1–27",
      "usfm": "JOS.10.1-JOS.10.27"
     }
-   ]
+   ],
+   "text": "Fünf Könige greifen Gibeon an, weil die Stadt Frieden mit Israel hat. Josua hilft der Stadt, besiegt die fünf und tötet sie."
   },
   {
    "id": "H-010",
@@ -3608,7 +3610,8 @@
      "text": "2Chr 14,8–14",
      "usfm": "2CH.14.9-2CH.14.15"
     }
-   ]
+   ],
+   "text": "Er zieht mit einem riesigen Heer gegen Juda. König Asa ruft zu Gott, und Gott schlägt das Heer."
   },
   {
    "id": "H-025",
@@ -3690,7 +3693,8 @@
      "text": "Jes 7,1–8",
      "usfm": "ISA.7.1-ISA.7.8"
     }
-   ]
+   ],
+   "text": "Er zieht mit König Pekach gegen Jerusalem und kann die Stadt nicht einnehmen."
   },
   {
    "id": "H-029",
@@ -3810,14 +3814,15 @@
    "zeit": "Juda allein",
    "stellen": [
     {
-     "text": "2Kön 20,12",
-     "usfm": "2KI.20.12"
+     "text": "2Kön 20,12–13",
+     "usfm": "2KI.20.12-2KI.20.13"
     },
     {
-     "text": "Jes 39,1",
-     "usfm": "ISA.39.1"
+     "text": "Jes 39,1–2",
+     "usfm": "ISA.39.1-ISA.39.2"
     }
-   ]
+   ],
+   "text": "Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze."
   },
   {
    "id": "H-037",
@@ -3899,7 +3904,8 @@
      "text": "Jer 52,31–34",
      "usfm": "JER.52.31-JER.52.34"
     }
-   ]
+   ],
+   "text": "Er lässt den gefangenen König Jojachin aus dem Gefängnis holen. Von da an isst Jojachin jeden Tag an seinem Tisch."
   },
   {
    "id": "H-042",

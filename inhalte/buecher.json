@@ -19,6 +19,10 @@
      "usfm": "GEN.1.1"
     },
     {
+     "text": "1Mo 7,17",
+     "usfm": "GEN.7.17"
+    },
+    {
      "text": "1Mo 50,26",
      "usfm": "GEN.50.26"
     }
@@ -46,8 +50,12 @@
      "usfm": "EXO.14.22"
     },
     {
-     "text": "2Mo 40,2",
-     "usfm": "EXO.40.2"
+     "text": "2Mo 25,8–9",
+     "usfm": "EXO.25.8-EXO.25.9"
+    },
+    {
+     "text": "2Mo 40,33",
+     "usfm": "EXO.40.33"
     }
    ],
    "stufe": "leicht",
@@ -131,6 +139,10 @@
    "raetsel": "Fast immer redet in mir derselbe Mann. Am Schluss begräbt ihn Gott, und bis heute weiss niemand, wo.",
    "raetselstellen": [
     {
+     "text": "5Mo 1,1",
+     "usfm": "DEU.1.1"
+    },
+    {
      "text": "5Mo 34,5–6",
      "usfm": "DEU.34.5-DEU.34.6"
     }
@@ -177,7 +189,7 @@
    "fuer_wen": "«Richter» heissen hier Leute, die Israel retten und führen.",
    "anfangen": "L-1MI2-09",
    "warum": "Gideon hat Angst. Gegen ein ganzes Heer bekommt er dreihundert Leute mit Krügen.",
-   "hinweis": "Sehr grausam: Jiftachs Versprechen trifft seine Tochter (Kapitel 11), eine Frau wird zu Tode misshandelt (19), danach bekriegen sich Stämme (20 und 21). Nichts für Kinder.",
+   "hinweis": "Grausam, nichts für Kinder: Jiftachs Gelübde trifft seine Tochter (Kapitel 11), eine Frau wird zu Tode misshandelt (19), ein Stamm fast ausgelöscht (20), Frauen geraubt (21).",
    "raetsel": "Ich kenne siebenhundert Linkshänder, die mit der Schleuder ein Haar treffen. Einen König hat Israel noch nicht.",
    "raetselstellen": [
     {
@@ -261,8 +273,12 @@
    "raetsel": "Ich bin Band zwei von zwei. Ein Königssohn lässt sich nur einmal im Jahr die Haare schneiden. Dann wiegt er sie.",
    "raetselstellen": [
     {
-     "text": "2Sam 14,26",
-     "usfm": "2SA.14.26"
+     "text": "2Sam 13,1",
+     "usfm": "2SA.13.1"
+    },
+    {
+     "text": "2Sam 14,25–26",
+     "usfm": "2SA.14.25-2SA.14.26"
     }
    ],
    "stufe": "mittel",
@@ -336,6 +352,10 @@
     {
      "text": "1Chr 1,1",
      "usfm": "1CH.1.1"
+    },
+    {
+     "text": "1Chr 9,44",
+     "usfm": "1CH.9.44"
     }
    ],
    "stufe": "mittel",
@@ -438,8 +458,8 @@
      "usfm": "EST.1.3"
     },
     {
-     "text": "Est 2,18",
-     "usfm": "EST.2.18"
+     "text": "Est 7,1",
+     "usfm": "EST.7.1"
     },
     {
      "text": "Est 9,22",
@@ -469,8 +489,8 @@
      "usfm": "JOB.38.1"
     },
     {
-     "text": "Hiob 39,18",
-     "usfm": "JOB.39.18"
+     "text": "Hiob 39,13–18",
+     "usfm": "JOB.39.13-JOB.39.18"
     }
    ],
    "stufe": "mittel",
@@ -594,6 +614,10 @@
     {
      "text": "Jes 8,1–3",
      "usfm": "ISA.8.1-ISA.8.3"
+    },
+    {
+     "text": "Jes 66,24",
+     "usfm": "ISA.66.24"
     }
    ],
    "stufe": "mittel",
@@ -634,12 +658,28 @@
    "fuer_wen": "Kein Name steht dabei. Menschen klagen Gott ihr Leid.",
    "anfangen": "L-E14B-02",
    "warum": "Erst ist alles leer und still. Dann, in der Mitte, kommt Hoffnung.",
-   "hinweis": "Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der belagerten Stadt verhungern Kinder.",
+   "hinweis": "Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der Stadt verhungern Kinder, und Schlimmeres geschieht (Klgl 4,10).",
    "raetsel": "Ich bestehe aus fünf traurigen Liedern. Vier haben 22 Verse, so viele, wie das hebräische Alphabet Buchstaben hat. Das mittlere hat dreimal so viele.",
    "raetselstellen": [
     {
-     "text": "Klgl 3,1–66",
-     "usfm": "LAM.3.1-LAM.3.66"
+     "text": "Klgl 1,22",
+     "usfm": "LAM.1.22"
+    },
+    {
+     "text": "Klgl 2,22",
+     "usfm": "LAM.2.22"
+    },
+    {
+     "text": "Klgl 3,66",
+     "usfm": "LAM.3.66"
+    },
+    {
+     "text": "Klgl 4,22",
+     "usfm": "LAM.4.22"
+    },
+    {
+     "text": "Klgl 5,22",
+     "usfm": "LAM.5.22"
     }
    ],
    "stufe": "mittel",
@@ -848,13 +888,21 @@
    "kern": "Ninive, die Hauptstadt der Assyrer, hat viele Völker gequält. Nahum kündigt an: Gott macht damit Schluss, die Stadt fällt.",
    "fuer_wen": "Nahum aus Elkosch redet über Ninive und tröstet Juda.",
    "anfangen": "L-E14B-11",
-   "warum": "Im zweiten Teil kommt Gott im Sturm, und trotzdem ist er eine Zuflucht.",
+   "warum": "Gott kommt im Sturm, und trotzdem ist er eine Zuflucht.",
    "hinweis": "Kapitel 2 und 3 beschreiben den Untergang der Stadt sehr hart. Der Leseabschnitt beginnt beim Buch Obadja.",
    "raetsel": "Schüttelt man meine Festungen, fallen sie wie reife Feigen in den Mund. Es geht um die Stadt, in die Jona nicht wollte.",
    "raetselstellen": [
     {
+     "text": "Nah 1,1",
+     "usfm": "NAM.1.1"
+    },
+    {
      "text": "Nah 3,12",
      "usfm": "NAM.3.12"
+    },
+    {
+     "text": "Jona 1,2–3",
+     "usfm": "JON.1.2-JON.1.3"
     }
    ],
    "stufe": "knifflig",
@@ -896,7 +944,7 @@
    "anfangen": "L-2YT1-01",
    "warum": "Es fängt sehr finster an. Umso schöner ist der Schluss.",
    "hinweis": "Kapitel 1 droht, dass alles weggerafft wird. Das ist harte Kost. Hell wird es erst in Kapitel 3.",
-   "raetsel": "Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach durchsucht Gott Jerusalem mit Lampen.",
+   "raetsel": "Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach kündigt Gott an, Jerusalem mit Lampen zu durchsuchen.",
    "raetselstellen": [
     {
      "text": "Zef 1,1",
@@ -1192,6 +1240,10 @@
    "raetsel": "Ich bin der zweite Brief an dieselbe Stadt. In mir steht: Unser Brief seid ihr selbst, geschrieben ganz ohne Tinte.",
    "raetselstellen": [
     {
+     "text": "2Kor 1,1",
+     "usfm": "2CO.1.1"
+    },
+    {
      "text": "2Kor 3,2–3",
      "usfm": "2CO.3.2-2CO.3.3"
     }
@@ -1361,6 +1413,14 @@
    "raetsel": "In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn.",
    "raetselstellen": [
     {
+     "text": "1Tim 1,2",
+     "usfm": "1TI.1.2"
+    },
+    {
+     "text": "1Tim 4,12",
+     "usfm": "1TI.4.12"
+    },
+    {
      "text": "1Tim 5,23",
      "usfm": "1TI.5.23"
     }
@@ -1384,6 +1444,14 @@
    "raetsel": "«Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann.",
    "raetselstellen": [
     {
+     "text": "2Tim 1,2",
+     "usfm": "2TI.1.2"
+    },
+    {
+     "text": "2Tim 1,8",
+     "usfm": "2TI.1.8"
+    },
+    {
      "text": "2Tim 4,21",
      "usfm": "2TI.4.21"
     }
@@ -1403,7 +1471,7 @@
    "fuer_wen": "Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.",
    "anfangen": "L-E15B-06",
    "warum": "Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Was Kapitel 1 über Kreter sagt, ist ein altes Zitat.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
    "raetsel": "In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben?",
    "raetselstellen": [
     {
@@ -1448,7 +1516,7 @@
    "kern": "Jesus, höher als die Engel und zugleich ein Priester, der uns versteht. Müde Christen hören von Abraham, Mose und Rahab: Gebt nicht auf.",
    "fuer_wen": "Ohne Absender. Die Leser kennen Israels Bibel gut und werden müde.",
    "anfangen": "L-E14A-05",
-   "warum": "Das Leben als Rennen, mit einer Wolke von Zuschauern.",
+   "warum": "Das Leben als Rennen, und ringsum eine Wolke von Zeugen.",
    "hinweis": "Wer schrieb, ist offen. Das Buch setzt viel über Opfer und Priester in Israel voraus, vor allem in Kapitel 5 bis 10.",
    "raetsel": "In einem einzigen Kapitel steht bei mir achtzehnmal «Durch Glauben». Nur wer mich geschrieben hat, das weiss niemand sicher.",
    "raetselstellen": [
@@ -1505,6 +1573,10 @@
     {
      "text": "1Petr 2,5",
      "usfm": "1PE.2.5"
+    },
+    {
+     "text": "Mt 16,18",
+     "usfm": "MAT.16.18"
     }
    ],
    "stufe": "mittel",
@@ -1553,8 +1625,16 @@
    "raetsel": "Man nennt mich Brief, aber ich habe weder Absender noch Gruss. Dafür steht nur bei mir wörtlich: Gott ist Liebe.",
    "raetselstellen": [
     {
+     "text": "1Joh 1,1–4",
+     "usfm": "1JN.1.1-1JN.1.4"
+    },
+    {
      "text": "1Joh 4,8",
      "usfm": "1JN.4.8"
+    },
+    {
+     "text": "1Joh 4,16",
+     "usfm": "1JN.4.16"
     }
    ],
    "stufe": "mittel",
@@ -1578,6 +1658,10 @@
     {
      "text": "2Joh 1",
      "usfm": "2JN.1.1"
+    },
+    {
+     "text": "2Joh 13",
+     "usfm": "2JN.1.13"
     }
    ],
    "stufe": "knifflig",
@@ -1655,6 +1739,14 @@
     {
      "text": "Offb 8,1",
      "usfm": "REV.8.1"
+    },
+    {
+     "text": "Offb 8,5–7",
+     "usfm": "REV.8.5-REV.8.7"
+    },
+    {
+     "text": "Offb 10,3",
+     "usfm": "REV.10.3"
     }
    ],
    "stufe": "leicht",

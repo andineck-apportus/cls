@@ -219,14 +219,14 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Name | Volk oder Ort | Zeit | Wer | Stellen | Hinweis |
 |---|---|---|---|---|---|
 | Nimrod | Schinar | Urzeit | Die Bibel nennt ihn einen gewaltigen Jäger. Sein Reich beginnt in Babel. | 1Mo 10,8–12 |  |
-| Kedor-Laomer und drei Verbündete | Elam, Schinar, Ellasar, Gojim | Väter |  | 1Mo 14,1–9 |  |
+| Kedor-Laomer und drei Verbündete | Elam, Schinar, Ellasar, Gojim | Väter | Er zieht mit drei Königen in den Krieg. Sie verschleppen Lot, und Abram holt ihn zurück. | 1Mo 14,1–16 |  |
 | Abimelech | Gerar | Väter | Er lässt Sara holen. Gott warnt ihn im Traum, und er gibt sie Abraham zurück. | 1Mo 20,2–18; 1Mo 26,1–31 | In 1Mo 26 heisst der König zur Zeit Isaaks ebenso. Ob es derselbe ist, ist offen. |
 | Pharao des Josef | Ägypten | Väter | Er träumt von mageren und fetten Kühen. Josef deutet den Traum und wird Verwalter. | 1Mo 41,1–46 | Die Bibel nennt keinen Namen. |
 | Pharao des Auszugs | Ägypten | Auszug | Er lässt Israel lange nicht ziehen. Zuletzt gibt er nach und jagt dem Volk trotzdem nach. | 2Mo 5,1–9; 2Mo 12,31–32; 2Mo 14,5–9 | Die Bibel nennt keinen Namen. In 2Mo 1 regiert ein anderer Pharao, er stirbt in 2Mo 2,23. |
 | Sihon | Amoriter (Heschbon) | Auszug | Er lässt Israel nicht durch sein Land ziehen und verliert den Krieg. | 4Mo 21,21–30 |  |
 | Og | Baschan | Auszug | Er kämpft gegen Israel und verliert. Von seinem riesigen Bett aus Eisen erzählt 5. Mose. | 4Mo 21,33–35; 5Mo 3,11 |  |
 | Balak | Moab | Auszug | Er hat Angst vor Israel und lässt Bileam holen. Der soll das Volk verfluchen. | 4Mo 22,2–7 |  |
-| Adoni-Zedek und vier Verbündete | Jerusalem, Hebron, Jarmut, Lachisch, Eglon | Landnahme |  | Jos 10,1–27 |  |
+| Adoni-Zedek und vier Verbündete | Jerusalem, Hebron, Jarmut, Lachisch, Eglon | Landnahme | Fünf Könige greifen Gibeon an, weil die Stadt Frieden mit Israel hat. Josua hilft der Stadt, besiegt die fünf und tötet sie. | Jos 10,1–27 |  |
 | Jabin | Hazor | Landnahme |  | Jos 11,1–11; Ri 4,2 | In Jos 11 und Ri 4 trägt der König von Hazor denselben Namen. |
 | Kuschan-Rischatajim | Aram | Richterzeit |  | Ri 3,8–10 |  |
 | Eglon | Moab | Richterzeit | Israel muss ihm achtzehn Jahre dienen. Dann tötet ihn Ehud, und Israel wird frei. | Ri 3,12–25 |  |
@@ -241,11 +241,11 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Hadad | Edom | Salomo |  | 1Kön 11,14–22 |  |
 | Reson | Damaskus | Salomo |  | 1Kön 11,23–25 |  |
 | Schischak | Ägypten | Geteiltes Reich | Er nimmt in Jerusalem die Schätze und alle goldenen Schilde Salomos mit. | 1Kön 11,40; 1Kön 14,25–26; 2Chr 12,2–9 |  |
-| Serach | Kusch | Geteiltes Reich |  | 2Chr 14,8–14 |  |
+| Serach | Kusch | Geteiltes Reich | Er zieht mit einem riesigen Heer gegen Juda. König Asa ruft zu Gott, und Gott schlägt das Heer. | 2Chr 14,8–14 |  |
 | Ben-Hadad | Aram | Geteiltes Reich |  | 1Kön 15,18–20; 1Kön 20,1–34; 2Kön 6,24; 2Kön 8,7–15 | Der Name steht für mehrere Könige. |
 | Mescha | Moab | Geteiltes Reich |  | 2Kön 3,4–20 | Von ihm gibt es eine eigene Inschrift, die Mescha-Stele. |
 | Hasaël | Aram | Geteiltes Reich |  | 1Kön 19,15; 2Kön 8,7–15; 2Kön 12,18–19; 2Kön 13,22–25 |  |
-| Rezin | Aram | Geteiltes Reich |  | 2Kön 15,37; 2Kön 16,5–9; Jes 7,1–8 |  |
+| Rezin | Aram | Geteiltes Reich | Er zieht mit König Pekach gegen Jerusalem und kann die Stadt nicht einnehmen. | 2Kön 15,37; 2Kön 16,5–9; Jes 7,1–8 |  |
 | Tiglat-Pileser (Pul) | Assyrien | Geteiltes Reich | Er bekommt Silber von König Menahem und führt später viele Menschen aus Israel weg. | 2Kön 15,19; 2Kön 15,29; 2Kön 16,7–10; 1Chr 5,26 |  |
 | Salmanassar | Assyrien | Geteiltes Reich | Er belagert Samaria. Nach drei Jahren wird die Stadt erobert, und Israel wird weggeführt. | 2Kön 17,3–6; 2Kön 18,9–11 |  |
 | Sargon | Assyrien | Geteiltes Reich |  | Jes 20,1 |  |
@@ -253,12 +253,12 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Sanherib | Assyrien | Juda allein | Er bedroht Jerusalem und spottet über Gott. Gott rettet die Stadt, und er zieht ab. | 2Kön 18,13–19,37; Jes 36,1–37,38 |  |
 | Tirhaka | Kusch | Juda allein |  | 2Kön 19,9 |  |
 | Asarhaddon | Assyrien | Juda allein |  | 2Kön 19,37; Esra 4,2 |  |
-| Merodach-Baladan | Babel | Juda allein |  | 2Kön 20,12; Jes 39,1 |  |
+| Merodach-Baladan | Babel | Juda allein | Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze. | 2Kön 20,12–13; Jes 39,1–2 |  |
 | Necho | Ägypten | Juda allein | Im Kampf gegen ihn wird König Joschija tödlich verwundet. Später setzt er Jojakim als König ein. | 2Kön 23,29–35; 2Chr 35,20–24; Jer 46,2 |  |
 | Hofra | Ägypten | Juda allein |  | Jer 44,30 |  |
 | Nebukadnezzar | Babel | Juda allein | Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babel. | 2Kön 24,1–25,22; Jer 39,1–7; Dan 1,1–4,34 |  |
 | Baalis | Ammon | Exil |  | Jer 40,14 |  |
-| Ewil-Merodach | Babel | Exil |  | 2Kön 25,27–30; Jer 52,31–34 |  |
+| Ewil-Merodach | Babel | Exil | Er lässt den gefangenen König Jojachin aus dem Gefängnis holen. Von da an isst Jojachin jeden Tag an seinem Tisch. | 2Kön 25,27–30; Jer 52,31–34 |  |
 | Belschazzar | Babel | Exil | Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand. | Dan 5,1–30 |  |
 | Darius der Meder | Babel | Exil | Er lässt Daniel zu den Löwen werfen und kann die ganze Nacht nicht schlafen. | Dan 6,1–29; Dan 9,1 | Ausserhalb der Bibel ist er unter diesem Namen nicht bekannt. |
 | Kyrus | Persien | Rückkehr | Gott bewegt ihn dazu: Die Verschleppten dürfen heimkehren und den Tempel wieder aufbauen. | Esra 1,1–8; 2Chr 36,22–23; Jes 44,28; Jes 45,1–4 |  |

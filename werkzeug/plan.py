@@ -29,7 +29,7 @@ def bauen(R, G, ALTER, stufen, o):
         for i, r in enumerate(RA):
             t += f'<section class="reihe t{i % 4 + 1}" id="{r["id"]}"><div class="rk"><h2>{h(r["titel"])}</h2><p class="zahl">{len(r["abschnitte"])} Abschnitte</p></div><ul class="karten">{"".join(karte(x) for x in r["abschnitte"])}</ul></section>'
         abend = {x['id']: x for r in RA for x in r['abschnitte']}; abend = [abend[i] for i in o['abend'].get(str(a), [])]
-        if abend: t = f'<section class="abend"><h2>Für heute Abend</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{(1, 2, 4)[a % 3]}">{"".join(tuer(x, "../../") for x in abend)}</ul></section>' + t
+        if abend: t = f'<section class="abend"><h2>Für heute Abend</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{(1, 2, 4)[a % 3]}">{"".join(tuer(x, "../../", o["abendzeile"](x)) for x in abend)}</ul></section>' + t
         haken = 'Was ihr abhakt, bleibt auf diesem Gerät: <a href="../abdeckung/?sicht=gelesen">Das haben wir schon gelesen</a>.' if a < 10 else 'Was du abhakst, bleibt auf diesem Gerät: <a href="../abdeckung/?sicht=gelesen">Das habe ich schon gelesen</a>.'
         seite(f'leseplan/{a}/', f'Leseplan, Alter {a} · CLS', band(f'<div class="vorspann"><p class="vor">{ton(a)} {haken}</p><button class="kn tanne nurjs" id="zufall" type="button" hidden>Überrasch {"uns" if a < 10 else "mich"}</button></div>{t}'), 'leseplan', f'Bibelabschnitte für Alter {a}',
               titel('<a class="ort" href="../">Leseplan</a>', f'Alter {a}', '', f'<div class="alter">{stufen("../", a)}</div>', 'mit'))
@@ -42,11 +42,13 @@ def abschnitt(x, a, vor, nach, o):
     rate = f'<p class="gross">{h(x["frage"])}</p><details class="rate"><summary><span class="kn">Antwort zeigen</span></summary><p>{ht(x["antwort"])} <small>{h(x["fragestelle"]["text"])}</small></p></details>' if 'frage' in x else ''
     kopf = f'<div class="szene"><div class="innen">{bild(x["zeichen"], "../../../") if "zeichen" in x else ""}<div><a class="ort" href="../#{r["id"]}">Alter {a} · {h(r["titel"])}</a><h1>{h(x["titel"])}</h1>{rate}</div></div></div>'
     hier, rest = o['hier'](x); ort = lambda s: 'in Level Bible' if 'Level' in link(s)[1] else 'in der Lutherbibel auf bibleserver.com'
-    lies = '<div class="knopfreihe">' + ''.join(f'<a class="kn voll" href="{h(link(s)[0])}">{h(voll(s))} öffnen</a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.</p>' if rest else ''
+    lies = '<div class="knopfreihe">' + ''.join(f'<a class="kn voll" href="{h(link(s)[0])}">{h(voll(s))} öffnen&nbsp;<span aria-hidden="true">↗︎</span></a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.</p>' if rest else ''
     aussen = [s for s in x['stellen'] if s not in rest]
     if aussen: hier += '<p class="wohin">Oder öffne ' + ' und '.join(f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in aussen) + f' {ort(aussen[0])}.</p>'
     vorher = f'<div class="vorher"><h2>{"Vor dem Vorlesen" if ihr else "Bevor du liest"}</h2><p>{ht(x["hinweis"])}</p></div>' if 'hinweis' in x else ''
-    links = f'{vorher}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2><p class="nurdruck">{" · ".join(h(voll(s)) for s in x["stellen"])}</p>{hier}{lies}<p>{ht(x["inhalt"])}</p></section>'
+    kurz = f'<h2 class="kurz">{"Kurz erzählt" if ihr else "Darum geht es"}</h2><p>{ht(x["inhalt"])}</p>'   # bei den Kleinen zuerst: Am Abend genügt das
+    klein = f'<section class="lesen">{kurz}<p class="wohin">Für kleine Kinder genügt das. Wer mag, liest danach den Bibeltext.</p></section>' if a < 6 else ''
+    links = f'{vorher}{klein}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2><p class="nurdruck">{" · ".join(h(voll(s)) for s in x["stellen"])}</p>{hier}{lies}{"" if a < 6 else kurz}</section>'
     links += f'<section class="tun"><h2>Macht was draus</h2><p>{ht(x["anregung"])}</p></section>' if ihr else f'<section class="tun"><h2>Mach was draus</h2><p>{ht(x["anregung"])}</p></section>'
     mv = x.get('merkvers'); rechts = vers(mv, voll) if mv else ''
     f = fach('Damals', f'<p>{ht(x["damals"])}</p>') + fach('Heute', f'<p>{ht(x["heute"])}</p>')

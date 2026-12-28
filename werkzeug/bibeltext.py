@@ -29,22 +29,23 @@ def rede(L):
     if vorn or hinten: L[0] = vorn + L[0]; L[-1] += hinten
     return L, False
 def ganz(T, V): return all('%s.%d.%d' % x in T or '%s.%d.%d' % x in SPAETER for x in V)
+def da(x, T, verse): return [s for s in x['stellen'] if ganz(T, verse(s))]
 def hier(x, T, verse, voll):
-    """Aufklapper «Hier lesen» mit allen Stellen, die ganz übersetzt sind; dazu die Stellen, die es nur ausserhalb gibt"""
-    da = [s for s in x['stellen'] if ganz(T, verse(s))]
-    if not da: return '', x['stellen']
-    o = ''
-    for s in da:
+    """Je Stelle, die ganz übersetzt ist, ein Aufklapper mit Länge; dazu die Stellen, die es nur ausserhalb gibt"""
+    D = da(x, T, verse); o = ''
+    for i, s in enumerate(D):
         t = ''; kap = None; fehlt = []; V = sorted(verse(s), key=lambda q: q[1:]); da_ = ['%s.%d.%d' % q for q in V if '%s.%d.%d' % q in T]
-        text = dict(zip(da_, rede([T[q] for q in da_])[0]))
+        text = dict(zip(da_, rede([T[q] for q in da_])[0])); minuten = max(1, round(sum(len(z.split()) for z in text.values()) / 130))   # vorgelesen
         for k, c, v in V:
             c2, n = nummer(k, c, v); key = f'{k}.{c}.{v}'
             if key not in T: fehlt.append(n); continue
             if c2 != kap: t += ('</p>' if kap else '') + '<p>'
             t += f'<sup>{f"{c2},{n}" if c2 != kap else n}</sup>{h(text[key])} '; kap = c2
         if {('JHN', 8, 11), ('MRK', 16, 20)} & set(verse(s)): fehlt = []; t += '</p><p class="fein">Diese Verse stehen nicht in den ältesten Handschriften.'
-        o += f'<h3>{h(voll(s))}</h3>{t}</p>' + (f'<p class="fein">Vers {fehlt[0]} steht nicht in den ältesten Handschriften.</p>' if fehlt else '')
-    return f'<details class="hier"><summary><span class="kn voll">Hier lesen</span></summary><div class="bibeltext">{o}<p class="fein">Unsere eigene Übersetzung, nah am Urtext und noch nicht von einer Fachperson geprüft.{" Wo «der HERR» steht, nennt der Urtext Gottes Namen." if "HERR" in o else ""}</p></div></details>', [s for s in x['stellen'] if s not in da]
+        laenge = f'{len(da_)} Vers{"e" if len(da_) > 1 else ""}, etwa {minuten} Minute{"n" if minuten > 1 else ""}'
+        o += f'<details class="hier"><summary><span class="kn {"voll" if not i else "tanne"}">{"Hier lesen" if len(x["stellen"]) == 1 else h(voll(s))}</span> <small>{laenge}</small></summary><div class="bibeltext"><h3>{h(voll(s))}</h3>{t}</p>' + (f'<p class="fein">Vers {fehlt[0]} steht nicht in den ältesten Handschriften.</p>' if fehlt else '') + \
+             f'<p class="fein">Unsere eigene Übersetzung, nah am Urtext und noch nicht von einer Fachperson geprüft.{" Wo «der HERR» steht, nennt der Urtext Gottes Namen." if "HERR" in t else ""}</p></div></details>'
+    return o, [s for s in x['stellen'] if s not in D]
 def holen(app):
     import website as B, subprocess
     T = {}
