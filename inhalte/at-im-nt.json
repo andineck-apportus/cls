@@ -8,7 +8,7 @@
    "gruppe": "Gott",
    "titel": "Trost",
    "art": "Anspielung",
-   "erklaerung": "Paulus nennt Gott den Gott allen Trostes. Jesaja lässt Gott sagen: Ich tröste euch.",
+   "erklaerung": "Bei Jesaja sagt Gott selbst: Ich tröste euch. Paulus nennt ihn den Gott, von dem aller Trost kommt, und schreibt: Er tröstet uns in jeder Not.",
    "nt": [
     {
      "text": "2Kor 1,3–4",
@@ -35,7 +35,7 @@
    "gruppe": "Gott",
    "titel": "Gott bleibt treu",
    "art": "Zitat",
-   "erklaerung": "Paulus führt Psalm 51 an: Gott behält recht, auch wenn Menschen untreu sind.",
+   "erklaerung": "In Psalm 51 bekennt jemand seine Schuld und sagt zu Gott: Du hast recht. Paulus zitiert das und sagt: Auch wenn Menschen untreu sind, bleibt Gott treu.",
    "nt": [
     {
      "text": "Röm 3,3–4",
@@ -54,7 +54,7 @@
    "gruppe": "Gott",
    "titel": "Salomos Pracht",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus vergleicht die Lilien mit Salomos Reichtum: Gott kleidet sie noch schöner.",
+   "erklaerung": "Das erste Buch der Könige erzählt von Salomos Gold und seinem Thron aus Elfenbein. Jesus sagt: Nicht einmal Salomo war so schön gekleidet wie eine Lilie auf dem Feld. So kleidet Gott sogar die Blumen.",
    "nt": [
     {
      "text": "Mt 6,28–30",
@@ -66,14 +66,20 @@
      "text": "1Kön 10,14–24",
      "usfm": "1KI.10.14-1KI.10.24"
     }
-   ]
+   ],
+   "frage": "Alle drei Jahre bringen Schiffe König Salomo Gold, Silber und Elfenbein. Was ist noch an Bord: Affen, Eisbären oder Pinguine?",
+   "antwort": "Affen. Und wohl auch Pfauen, ganz sicher ist die Übersetzung nicht.",
+   "fragestelle": {
+    "text": "1Kön 10,22",
+    "usfm": "1KI.10.22"
+   }
   },
   {
    "id": "A-005",
    "gruppe": "Gott",
    "titel": "Gottes Glanz",
    "art": "Anspielung",
-   "erklaerung": "Das helle Licht bei den Hirten und in der Stadt der Offenbarung erinnert an Hesekiels Bild: Das Land leuchtet von Gottes Glanz.",
+   "erklaerung": "Hesekiel sieht, wie das Land von Gottes Glanz leuchtet. Auch um die Hirten bei Betlehem wird es hell von diesem Glanz. Und in der Offenbarung braucht Gottes Stadt keine Sonne mehr, weil sein Glanz sie hell macht.",
    "nt": [
     {
      "text": "Lk 2,9",
@@ -121,9 +127,9 @@
   {
    "id": "A-010",
    "gruppe": "Gott",
-   "titel": "Gott schafft Recht",
+   "titel": "Nicht selbst rächen",
    "art": "Zitat",
-   "erklaerung": "Paulus führt das Moselied an: Vergeltung ist Gottes Sache, nicht unsere.",
+   "erklaerung": "Im Lied des Mose sagt Gott: Vergelten ist meine Sache. Paulus zitiert das und schreibt: Rächt euch nicht selbst.",
    "nt": [
     {
      "text": "Röm 12,19",
@@ -140,14 +146,10 @@
   {
    "id": "A-011",
    "gruppe": "Gott",
-   "titel": "Nach den Taten",
+   "titel": "Was Menschen getan haben, zählt",
    "art": "Anspielung",
-   "erklaerung": "Gott gibt jedem nach dem, was er getan hat. So steht es auch bei Hiob und im Buch Prediger.",
+   "erklaerung": "Im Buch Hiob und im Buch Prediger steht: Gott sieht, was ein Mensch tut, und richtet danach. Paulus schreibt dasselbe. In der Offenbarung steht alles, was Menschen getan haben, in Büchern.",
    "nt": [
-    {
-     "text": "Mt 16,27",
-     "usfm": "MAT.16.27"
-    },
     {
      "text": "Röm 2,6–11",
      "usfm": "ROM.2.6-ROM.2.11"
@@ -157,16 +159,8 @@
      "usfm": "ROM.2.16"
     },
     {
-     "text": "2Kor 5,10",
-     "usfm": "2CO.5.10"
-    },
-    {
      "text": "Offb 20,12–13",
      "usfm": "REV.20.12-REV.20.13"
-    },
-    {
-     "text": "Offb 22,12",
-     "usfm": "REV.22.12"
     }
    ],
    "at": [
@@ -193,7 +187,7 @@
    "gruppe": "Gott",
    "titel": "Gericht beginnt bei Gottes Volk",
    "art": "Anspielung",
-   "erklaerung": "Der Petrusbrief sagt, das Gericht fange bei Gottes Haus an. Bei Hesekiel beginnt es am Heiligtum.",
+   "erklaerung": "In einer Vision Hesekiels beginnt Gottes Gericht beim Tempel. Der erste Petrusbrief nimmt das auf: Das Gericht fängt bei Gottes Haus an, also bei denen, die zu ihm gehören.",
    "nt": [
     {
      "text": "1Petr 4,17",
@@ -205,14 +199,15 @@
      "text": "Hes 9,6",
      "usfm": "EZK.9.6"
     }
-   ]
+   ],
+   "hinweis": "Hesekiel 9 ist schwer zu lesen: Gott lässt in Jerusalem viele Menschen töten, auch Kinder. Lies es nicht allein. Wer über das Unrecht in der Stadt seufzt, wird verschont (Hes 9,4.6)."
   },
   {
    "id": "A-013",
    "gruppe": "Gott",
    "titel": "Gottes Geduld",
    "art": "Anspielung",
-   "erklaerung": "Der Petrusbrief nennt Gott geduldig. Dahinter steht die alte Formel: langsam zum Zorn.",
+   "erklaerung": "Im Alten Testament heisst es immer wieder: Gott ist gnädig und wird nicht schnell zornig. Der zweite Petrusbrief sagt: Gott hat Geduld, weil er niemanden verlieren will.",
    "nt": [
     {
      "text": "2Petr 3,9",
@@ -261,9 +256,9 @@
   {
    "id": "A-015",
    "gruppe": "Gott",
-   "titel": "Stimme wie grosse Wasser",
+   "titel": "Stimme wie rauschendes Wasser",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung beschreibt die Stimme des Menschensohns mit Hesekiels Bild für Gottes Stimme.",
+   "erklaerung": "Hesekiel hört ein Rauschen wie von viel Wasser, als Gottes Glanz kommt. In der Offenbarung klingt die Stimme Jesu genauso.",
    "nt": [
     {
      "text": "Offb 1,15",
@@ -286,15 +281,11 @@
    "gruppe": "Gott",
    "titel": "Töpfer und Ton",
    "art": "Zitat",
-   "erklaerung": "Paulus nimmt Jesajas Frage auf: Darf der Ton den Töpfer kritisieren? Dazu zitiert er Jesajas Wort vom Überrest.",
+   "erklaerung": "Jesaja fragt: Darf der Ton zum Töpfer sagen, was er falsch macht? Paulus stellt dieselbe Frage neu, als Menschen Gott widersprechen wollen.",
    "nt": [
     {
      "text": "Röm 9,19–24",
      "usfm": "ROM.9.19-ROM.9.24"
-    },
-    {
-     "text": "Röm 9,29",
-     "usfm": "ROM.9.29"
     }
    ],
    "at": [
@@ -305,17 +296,13 @@
     {
      "text": "Jes 45,9",
      "usfm": "ISA.45.9"
-    },
-    {
-     "text": "Jes 1,9",
-     "usfm": "ISA.1.9"
     }
    ]
   },
   {
    "id": "A-017",
    "gruppe": "Gott",
-   "titel": "Gottes Herrschaft",
+   "titel": "Ein Reich, das nie aufhört",
    "art": "Anspielung",
    "erklaerung": "Die Offenbarung verkündet ein Reich ohne Ende. Daniel sagt dasselbe über Gottes Reich.",
    "nt": [
@@ -437,7 +424,7 @@
    "gruppe": "Gott",
    "titel": "Weisheit der Welt",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja: Gott lässt die Weisheit der Weisen vergehen.",
+   "erklaerung": "Bei Jesaja sagt Gott: Die Weisheit der Weisen vergeht. Paulus zitiert das, als er vom Kreuz redet: Vielen kommt es dumm vor, für die Glaubenden ist es Gottes Kraft.",
    "nt": [
     {
      "text": "1Kor 1,18–25",
@@ -454,9 +441,9 @@
   {
    "id": "A-022",
    "gruppe": "Gott",
-   "titel": "Die Klugen fangen sich selbst",
+   "titel": "Von der eigenen Schlauheit gefangen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Hiob und einen Psalm über Menschen, die sich für klug halten.",
+   "erklaerung": "Im Buch Hiob sagt Elifas: Gott fängt die Klugen mit ihrer eigenen Schlauheit. Ein Psalm sagt: Gott weiss, dass die Gedanken der Menschen nur ein Hauch sind. Paulus zitiert beides für Leute, die sich für klug halten.",
    "nt": [
     {
      "text": "1Kor 3,19–20",
@@ -472,14 +459,20 @@
      "text": "Ps 94,11",
      "usfm": "PSA.94.11"
     }
-   ]
+   ],
+   "frage": "Womit fängt Gott im Buch Hiob die Schlauen: mit einem Netz, mit Käse oder mit ihrer eigenen Schlauheit?",
+   "antwort": "Mit ihrer eigenen Schlauheit. Und was sie planen, überstürzt sich.",
+   "fragestelle": {
+    "text": "Hiob 5,13",
+    "usfm": "JOB.5.13"
+   }
   },
   {
    "id": "A-023",
    "gruppe": "Wer Jesus ist",
    "titel": "Der Gesalbte",
    "art": "Zitat",
-   "erklaerung": "Die Gemeinde betet mit Psalm 2 und deutet den «Gesalbten» auf Jesus.",
+   "erklaerung": "In Psalm 2 ist «der Gesalbte» der König, den Gott einsetzt. Die Gemeinde in Jerusalem betet mit diesem Psalm und denkt dabei an Jesus. «Gesalbter» heisst hebräisch Messias und griechisch Christus.",
    "nt": [
     {
      "text": "Joh 1,41",
@@ -502,7 +495,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Spross aus Isais Wurzel",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja: Aus Isais Wurzel kommt einer, auf den die Völker hoffen.",
+   "erklaerung": "Jesaja kündigt einen an, der aus der Familie Isais kommt, des Vaters von David. Auf ihn hoffen die Völker. Paulus zitiert das und meint Jesus. Die Offenbarung nennt Jesus «Wurzel Davids».",
    "nt": [
     {
      "text": "Röm 15,12",
@@ -529,38 +522,11 @@
    ]
   },
   {
-   "id": "A-025",
-   "gruppe": "Wer Jesus ist",
-   "titel": "König aus Davids Haus",
-   "art": "Anspielung",
-   "erklaerung": "Matthäus und die Offenbarung nennen Jesus König. Jeremia kündigt einen gerechten Spross Davids an.",
-   "nt": [
-    {
-     "text": "Mt 2,2",
-     "usfm": "MAT.2.2"
-    },
-    {
-     "text": "Offb 17,14",
-     "usfm": "REV.17.14"
-    }
-   ],
-   "at": [
-    {
-     "text": "Jer 23,5–6",
-     "usfm": "JER.23.5-JER.23.6"
-    },
-    {
-     "text": "Jer 33,15–16",
-     "usfm": "JER.33.15-JER.33.16"
-    }
-   ]
-  },
-  {
    "id": "A-029",
    "gruppe": "Wer Jesus ist",
    "titel": "Brot vom Himmel",
-   "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus knüpft an das Manna in der Wüste an und nennt sich selbst das Brot des Lebens.",
+   "art": "Zitat",
+   "erklaerung": "In der Wüste gibt Gott den Israeliten Manna zu essen, Brot vom Himmel. Die Leute erinnern Jesus daran. Er antwortet: Ich bin das Brot des Lebens.",
    "nt": [
     {
      "text": "Joh 6,30–58",
@@ -595,6 +561,10 @@
     {
      "text": "Neh 9,15",
      "usfm": "NEH.9.15"
+    },
+    {
+     "text": "Ps 78,24",
+     "usfm": "PSA.78.24"
     },
     {
      "text": "Ps 105,40",
@@ -634,7 +604,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Der verworfene Stein",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Psalm 118: Der verworfene Stein wird zum Eckstein.",
+   "erklaerung": "In Psalm 118 finden Bauleute einen Stein unbrauchbar, doch Gott macht ihn zum Eckstein, dem wichtigsten am Haus. Jesus zitiert das, und Petrus sagt: Dieser Stein ist Jesus.",
    "nt": [
     {
      "text": "Mt 21,42–45",
@@ -669,7 +639,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Du bleibst derselbe",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief überträgt Worte aus Psalm 102 über Gott auf Jesus.",
+   "erklaerung": "Psalm 102 sagt zu Gott: Himmel und Erde werden alt wie ein Kleid, du aber bleibst derselbe. Der Hebräerbrief bezieht diese Worte auf Jesus.",
    "nt": [
     {
      "text": "Hebr 1,10–12",
@@ -685,7 +655,13 @@
      "text": "Ps 102,26–28",
      "usfm": "PSA.102.25-PSA.102.27"
     }
-   ]
+   ],
+   "frage": "In Psalm 102 werden sogar Himmel und Erde alt. Wie was: wie ein Käse, wie ein Kleid oder wie ein Baum?",
+   "antwort": "Wie ein Kleid. Gott wechselt sie aus, er selbst bleibt.",
+   "fragestelle": {
+    "text": "Ps 102,26–27",
+    "usfm": "PSA.102.25-PSA.102.26"
+   }
   },
   {
    "id": "A-034",
@@ -727,7 +703,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Der gute Hirte",
    "art": "Anspielung",
-   "erklaerung": "Hesekiel klagt schlechte Hirten an und verspricht einen Hirten wie David. Jesus sagt: Ich bin der gute Hirte.",
+   "erklaerung": "Bei Hesekiel klagt Gott die schlechten Hirten Israels an. Er will seine Schafe selbst suchen und ihnen einen Hirten geben, seinen Knecht David. Jesus sagt: Ich bin der gute Hirte.",
    "nt": [
     {
      "text": "Mt 18,12–14",
@@ -748,6 +724,10 @@
      "usfm": "EZK.34.1-EZK.34.4"
     },
     {
+     "text": "Hes 34,11–16",
+     "usfm": "EZK.34.11-EZK.34.16"
+    },
+    {
      "text": "Hes 34,23",
      "usfm": "EZK.34.23"
     }
@@ -758,7 +738,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Nicht im Grab gelassen",
    "art": "Zitat",
-   "erklaerung": "Petrus und Paulus zitieren Psalm 16 und deuten ihn auf die Auferstehung Jesu.",
+   "erklaerung": "In Psalm 16 sagt David zu Gott: Du überlässt mich nicht dem Reich der Toten. Petrus und Paulus zitieren das und deuten es auf Jesus: Gott hat ihn vom Tod auferweckt.",
    "nt": [
     {
      "text": "Apg 2,25–32",
@@ -801,7 +781,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Feuer, das reinigt",
    "art": "Anspielung",
-   "erklaerung": "Johannes der Täufer kündigt Feuer an. Maleachi vergleicht den Kommenden mit dem Feuer des Schmelzers.",
+   "erklaerung": "Maleachi vergleicht den, der kommt, mit dem Feuer, in dem Silber rein wird. Johannes der Täufer sagt: Der nach mir kommt, wird euch mit heiligem Geist und Feuer taufen. Bei beiden verbrennt das Feuer auch, was wie Stroh ist.",
    "nt": [
     {
      "text": "Mt 3,11–12",
@@ -828,7 +808,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Schwert aus dem Mund",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung malt mit Jesajas Bild: Worte wie ein scharfes Schwert.",
+   "erklaerung": "Bei Jesaja sagt Gottes Knecht: Gott hat meinen Mund wie ein scharfes Schwert gemacht. In der Offenbarung sieht Johannes Jesus mit einem Schwert, das aus seinem Mund kommt. Es ist ein Bild für seine Worte.",
    "nt": [
     {
      "text": "2Thess 2,8",
@@ -867,15 +847,11 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Lohn nach dem Tun",
    "art": "Anspielung",
-   "erklaerung": "Jesus sagt, er werde jedem nach seinem Tun geben. Dieselben Worte stehen in Psalm 62.",
+   "erklaerung": "In Psalm 62 sagt jemand zu Gott: Du gibst jedem zurück nach dem, was er getan hat. Jesus sagt fast dasselbe von sich, wenn er wiederkommt.",
    "nt": [
     {
      "text": "Mt 16,27",
      "usfm": "MAT.16.27"
-    },
-    {
-     "text": "1Kor 3,8",
-     "usfm": "1CO.3.8"
     },
     {
      "text": "2Kor 5,10",
@@ -890,10 +866,6 @@
     {
      "text": "Ps 62,13",
      "usfm": "PSA.62.12"
-    },
-    {
-     "text": "Obd 15–16",
-     "usfm": "OBA.1.15-OBA.1.16"
     }
    ]
   },
@@ -902,7 +874,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Melchisedek",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Der Hebräerbrief erklärt Jesus mit Melchisedek, der bei Abraham König und Priester zugleich ist.",
+   "erklaerung": "Melchisedek kommt in der Geschichte Abrahams vor. Er ist König und Priester zugleich und bringt Brot und Wein. Der Hebräerbrief erklärt mit ihm, was für ein Priester Jesus ist.",
    "nt": [
     {
      "text": "Hebr 7,1–3",
@@ -921,7 +893,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Davids Thron",
    "art": "Anspielung",
-   "erklaerung": "Gabriel verspricht Maria: Ihr Kind bekommt Davids Thron. Jeremia und Hesekiel erwarten einen solchen König.",
+   "erklaerung": "Jeremia und Hesekiel erwarten einen König aus der Familie Davids. Der Engel Gabriel sagt zu Maria: Gott wird deinem Kind den Thron Davids geben.",
    "nt": [
     {
      "text": "Lk 1,31–33",
@@ -930,8 +902,12 @@
    ],
    "at": [
     {
-     "text": "Jer 33,17",
-     "usfm": "JER.33.17"
+     "text": "Jer 23,5–6",
+     "usfm": "JER.23.5-JER.23.6"
+    },
+    {
+     "text": "Jer 33,15–17",
+     "usfm": "JER.33.15-JER.33.17"
     },
     {
      "text": "Hes 37,24–25",
@@ -944,7 +920,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Der Schlüssel Davids",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung überträgt ein Wort Jesajas über den Verwalter Eljakim auf Jesus.",
+   "erklaerung": "Bei Jesaja bekommt Eljakim den Schlüssel zum Haus Davids: Was er öffnet, schliesst niemand mehr zu. In der Offenbarung hat Jesus diesen Schlüssel.",
    "nt": [
     {
      "text": "Offb 3,7",
@@ -956,14 +932,20 @@
      "text": "Jes 22,22",
      "usfm": "ISA.22.22"
     }
-   ]
+   ],
+   "frage": "Bei Jesaja bekommt Eljakim den Schlüssel zum Haus Davids. Wo trägt er ihn: am Gürtel, um den Hals oder auf der Schulter?",
+   "antwort": "Auf der Schulter. Was er damit öffnet, schliesst niemand mehr zu.",
+   "fragestelle": {
+    "text": "Jes 22,22",
+    "usfm": "ISA.22.22"
+   }
   },
   {
    "id": "A-048",
    "gruppe": "Wer Jesus ist",
    "titel": "Der König auf dem Esel",
    "art": "Zitat",
-   "erklaerung": "Matthäus und Johannes zitieren Sacharja, als Jesus nach Jerusalem reitet.",
+   "erklaerung": "Sacharja ruft Jerusalem zu: Freu dich, dein König kommt und reitet auf einem Esel! Matthäus und Johannes zitieren das, als Jesus nach Jerusalem reitet.",
    "nt": [
     {
      "text": "Mt 21,4–9",
@@ -986,7 +968,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Priester für immer",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert Psalm 110 und deutet ihn auf Jesus.",
+   "erklaerung": "In Psalm 110 schwört Gott dem König in Jerusalem: Du bist Priester für immer, so wie Melchisedek. Der Hebräerbrief zitiert das und deutet es auf Jesus.",
    "nt": [
     {
      "text": "Hebr 5,6–10",
@@ -1009,7 +991,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Licht im Dunkeln",
    "art": "Anspielung",
-   "erklaerung": "Johannes beginnt mit dem Licht, das im Dunkeln leuchtet. Jesaja sieht ein Volk im Dunkeln, das ein grosses Licht sieht.",
+   "erklaerung": "Jesaja sieht Menschen im Dunkeln, über denen ein grosses Licht aufgeht. Das Johannesevangelium beginnt mit einem Licht, das im Dunkeln scheint. Jesus sagt dort: Ich bin als Licht in die Welt gekommen.",
    "nt": [
     {
      "text": "Joh 1,4–5",
@@ -1036,11 +1018,11 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Löwe aus Juda",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung nennt Jesus so. Das Bild stammt aus dem Segen Jakobs für Juda.",
+   "erklaerung": "Jakob segnet seinen Sohn Juda und nennt ihn einen jungen Löwen. Die Offenbarung nennt Jesus den Löwen aus dem Stamm Juda. Doch als Johannes hinschaut, sieht er ein Lamm.",
    "nt": [
     {
-     "text": "Offb 5,5",
-     "usfm": "REV.5.5"
+     "text": "Offb 5,5–6",
+     "usfm": "REV.5.5-REV.5.6"
     }
    ],
    "at": [
@@ -1048,14 +1030,20 @@
      "text": "1Mo 49,9–10",
      "usfm": "GEN.49.9-GEN.49.10"
     }
-   ]
+   ],
+   "frage": "In der Offenbarung wird Johannes ein siegreicher Löwe angekündigt. Er schaut hin. Was steht da: ein Löwe, ein Lamm oder ein Adler?",
+   "antwort": "Ein Lamm. Es hat sieben Hörner und sieben Augen.",
+   "fragestelle": {
+    "text": "Offb 5,5–6",
+    "usfm": "REV.5.5-REV.5.6"
+   }
   },
   {
    "id": "A-054",
    "gruppe": "Wer Jesus ist",
    "titel": "Setz dich zu meiner Rechten",
    "art": "Zitat",
-   "erklaerung": "Jesus und Petrus zitieren Psalm 110.",
+   "erklaerung": "In Psalm 110 sagt Gott zu einem, den David «mein Herr» nennt: Setz dich neben mich, auf den Ehrenplatz. Jesus macht daraus eine knifflige Frage. Petrus sagt: Gott hat Jesus diesen Platz gegeben.",
    "nt": [
     {
      "text": "Mt 22,41–46",
@@ -1091,14 +1079,15 @@
      "text": "Ps 110,1",
      "usfm": "PSA.110.1"
     }
-   ]
+   ],
+   "hinweis": "Mk 16,9–20 fehlt in den ältesten Handschriften."
   },
   {
    "id": "A-055",
    "gruppe": "Wer Jesus ist",
    "titel": "Mittler des Bundes",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Der Hebräerbrief stellt Jesus und Mose nebeneinander: Beide vermitteln einen Bund.",
+   "erklaerung": "Am Berg Sinai bringt Mose Gottes Worte zum Volk und die Antwort des Volkes zu Gott. So entsteht ein Bund. Wer so vermittelt, heisst Mittler. Der Hebräerbrief nennt Jesus den Mittler eines neuen Bundes.",
    "nt": [
     {
      "text": "Joh 1,17",
@@ -1152,7 +1141,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Mehr als Salomo",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus erinnert an die Königin von Saba: Sie reiste weit, um Salomo zu hören.",
+   "erklaerung": "Die Königin von Saba reiste weit, um Salomos Weisheit zu hören. Jesus erinnert an sie und sagt: Hier ist mehr als Salomo.",
    "nt": [
     {
      "text": "Mt 12,42",
@@ -1179,7 +1168,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Das Passalamm",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Paulus nennt Christus unser Passalamm und erinnert so an die Nacht des Auszugs.",
+   "erklaerung": "In der Nacht des Auszugs aus Ägypten streichen die Israeliten das Blut eines Lammes an ihre Türen, und Gott verschont ihre Häuser, als er Ägypten schlägt. Paulus nennt Christus «unser Passalamm».",
    "nt": [
     {
      "text": "1Kor 5,7",
@@ -1202,7 +1191,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Kein Knochen gebrochen",
    "art": "Zitat",
-   "erklaerung": "Johannes sieht hier die Vorschrift für das Passalamm und ein Psalmwort erfüllt.",
+   "erklaerung": "Beim Passalamm darf kein Knochen gebrochen werden. Und Psalm 34 sagt von einem Gerechten: Gott behütet alle seine Knochen. Johannes denkt daran, weil die Soldaten Jesus am Kreuz die Beine nicht brechen.",
    "nt": [
     {
      "text": "Joh 19,32–36",
@@ -1219,8 +1208,8 @@
      "usfm": "EXO.12.46"
     },
     {
-     "text": "Ps 34,21",
-     "usfm": "PSA.34.20"
+     "text": "Ps 34,20–21",
+     "usfm": "PSA.34.19-PSA.34.20"
     }
    ]
   },
@@ -1229,7 +1218,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Ein Prophet wie Mose",
    "art": "Zitat",
-   "erklaerung": "Petrus zitiert Mose: Gott wird einen Propheten wie mich schicken.",
+   "erklaerung": "Mose sagt zu Israel: Gott wird euch einen Propheten schicken wie mich, auf den sollt ihr hören. Petrus zitiert das und meint Jesus.",
    "nt": [
     {
      "text": "Joh 1,21",
@@ -1268,19 +1257,11 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Wasser aus dem Felsen",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Paulus erzählt den Zug durch die Wüste nach und deutet den Felsen auf Christus.",
+   "erklaerung": "In der Wüste schlägt Mose an einen Felsen, und Gott lässt Wasser herauskommen. Paulus redet von einem Felsen, der mit dem Volk mitzog, und sagt: Der Fels war Christus.",
    "nt": [
     {
-     "text": "Joh 4,14",
-     "usfm": "JHN.4.14"
-    },
-    {
-     "text": "Joh 7,37–39",
-     "usfm": "JHN.7.37-JHN.7.39"
-    },
-    {
-     "text": "1Kor 10,4",
-     "usfm": "1CO.10.4"
+     "text": "1Kor 10,1–4",
+     "usfm": "1CO.10.1-1CO.10.4"
     }
    ],
    "at": [
@@ -1292,14 +1273,20 @@
      "text": "4Mo 20,8–11",
      "usfm": "NUM.20.8-NUM.20.11"
     }
-   ]
+   ],
+   "frage": "In der Wüste trinkt Israel Wasser aus einem Felsen. Was macht dieser Fels, als Paulus davon erzählt: leuchten, singen oder mitwandern?",
+   "antwort": "Mitwandern. Und Paulus schreibt: Der Fels war Christus.",
+   "fragestelle": {
+    "text": "1Kor 10,4",
+    "usfm": "1CO.10.4"
+   }
   },
   {
    "id": "A-066",
    "gruppe": "Wer Jesus ist",
    "titel": "Eisernes Zepter",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung überträgt Worte über den König aus Psalm 2 auf Jesus.",
+   "erklaerung": "In Psalm 2 bekommt Gottes König einen eisernen Stab und kann die Völker damit zerschlagen wie Tongeschirr. Die Offenbarung überträgt das auf Jesus. Auch wer ihm treu bleibt, soll diese Macht bekommen.",
    "nt": [
     {
      "text": "Offb 2,26–27",
@@ -1346,10 +1333,10 @@
   },
   {
    "id": "A-071",
-   "gruppe": "Wer Jesus ist",
+   "gruppe": "Mächte",
    "titel": "Der Kopf der Schlange",
    "art": "Anspielung",
-   "erklaerung": "Paulus schreibt, Gott werde den Satan unter den Füssen zertreten. Das erinnert an das Wort zur Schlange in 1. Mose 3.",
+   "erklaerung": "In 1. Mose 3 sagt Gott zur Schlange: Zwischen dir und der Frau wird Feindschaft sein, und du wirst am Kopf getroffen. Paulus schreibt: Gott wird den Satan bald unter euren Füssen zertreten.",
    "nt": [
     {
      "text": "Röm 16,20",
@@ -1361,14 +1348,15 @@
      "text": "1Mo 3,15",
      "usfm": "GEN.3.15"
     }
-   ]
+   ],
+   "hinweis": "Viele Christen lesen 1Mo 3,15 als Hinweis auf Jesus. Das Neue Testament sagt das nicht ausdrücklich."
   },
   {
    "id": "A-072",
    "gruppe": "Wer Jesus ist",
    "titel": "Segen für alle Völker",
    "art": "Zitat",
-   "erklaerung": "Paulus deutet die Zusage an Abraham: In Jesus kommt der Segen zu allen Völkern.",
+   "erklaerung": "Gott sagt zu Abraham: Durch dich werden alle Völker gesegnet. Petrus und Paulus zitieren das und sagen: Dieser Segen kommt durch Jesus.",
    "nt": [
     {
      "text": "Apg 3,25–26",
@@ -1403,7 +1391,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Der Knecht, der nicht schreit",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Jesaja 42, als Jesus im Stillen heilt.",
+   "erklaerung": "Bei Jesaja stellt Gott seinen Knecht vor: Er schreit nicht, und ein geknicktes Rohr zerbricht er nicht. Matthäus zitiert das, als Jesus viele heilt und nicht will, dass man davon redet.",
    "nt": [
     {
      "text": "Mt 12,15–21",
@@ -1415,14 +1403,20 @@
      "text": "Jes 42,1–4",
      "usfm": "ISA.42.1-ISA.42.4"
     }
-   ]
+   ],
+   "frage": "Etwas glimmt nur noch. Gottes Knecht löscht es bei Jesaja nicht aus. Was ist es: ein Docht, ein Vulkan oder ein Grill?",
+   "antwort": "Ein Docht. Auch ein geknicktes Rohr zerbricht er nicht.",
+   "fragestelle": {
+    "text": "Jes 42,3",
+    "usfm": "ISA.42.3"
+   }
   },
   {
    "id": "A-074",
    "gruppe": "Wer Jesus ist",
    "titel": "Licht für die Völker",
    "art": "Zitat",
-   "erklaerung": "Simeon und Paulus nehmen Jesajas Wort vom Licht für die Völker auf.",
+   "erklaerung": "Bei Jesaja macht Gott seinen Knecht zum Licht für die Völker. Simeon sagt das über das Kind Jesus. Paulus und Barnabas sagen es über ihren eigenen Auftrag.",
    "nt": [
     {
      "text": "Lk 2,30–32",
@@ -1453,15 +1447,15 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Blinde sehen, Lahme gehen",
    "art": "Anspielung",
-   "erklaerung": "Jesus antwortet dem Täufer mit Bildern aus Jesaja 35 und 61.",
+   "erklaerung": "Jesaja sagt: Wenn Gott kommt, sehen Blinde, und Lahme springen wie Hirsche. Johannes der Täufer lässt aus dem Gefängnis fragen, ob Jesus der ist, der kommen soll. Jesus antwortet mit solchen Bildern.",
    "nt": [
     {
-     "text": "Mt 11,4–5",
-     "usfm": "MAT.11.4-MAT.11.5"
+     "text": "Mt 11,2–5",
+     "usfm": "MAT.11.2-MAT.11.5"
     },
     {
-     "text": "Lk 7,22",
-     "usfm": "LUK.7.22"
+     "text": "Lk 7,19–22",
+     "usfm": "LUK.7.19-LUK.7.22"
     }
    ],
    "at": [
@@ -1470,8 +1464,8 @@
      "usfm": "ISA.29.18-ISA.29.19"
     },
     {
-     "text": "Jes 35,5–6",
-     "usfm": "ISA.35.5-ISA.35.6"
+     "text": "Jes 35,4–6",
+     "usfm": "ISA.35.4-ISA.35.6"
     },
     {
      "text": "Jes 61,1",
@@ -1484,7 +1478,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Du bist mein Sohn",
    "art": "Zitat",
-   "erklaerung": "Paulus und der Hebräerbrief zitieren Psalm 2. Bei der Taufe Jesu klingt er an.",
+   "erklaerung": "In Psalm 2 sagt Gott zu seinem König: Du bist mein Sohn. Paulus und der Hebräerbrief zitieren das für Jesus. Bei seiner Taufe sagt eine Stimme vom Himmel fast dasselbe.",
    "nt": [
     {
      "text": "Mt 3,17",
@@ -1561,9 +1555,9 @@
   {
    "id": "A-082",
    "gruppe": "Wer Jesus ist",
-   "titel": "Wie Johannes ihn sieht",
+   "titel": "Augen wie Feuer",
    "art": "Anspielung",
-   "erklaerung": "Goldener Gürtel, Augen wie Feuer, Füsse wie Metall: Johannes beschreibt den Menschensohn mit Daniels Bild vom Mann im Leinenkleid.",
+   "erklaerung": "Daniel sieht einen Mann in Leinen: goldener Gürtel, Augen wie Feuer, Füsse wie glänzendes Metall. Mit denselben Bildern beschreibt Johannes in der Offenbarung Jesus.",
    "nt": [
     {
      "text": "Offb 1,13–16",
@@ -1594,14 +1588,20 @@
      "text": "Mal 3,20",
      "usfm": "MAL.4.2"
     }
-   ]
+   ],
+   "frage": "Beim Propheten Maleachi geht eine Sonne auf. Sie hat etwas, das man sonst von Vögeln kennt. Was?",
+   "antwort": "Flügel. Sie bringen Heilung, und die Menschen hüpfen wie Kälber.",
+   "fragestelle": {
+    "text": "Mal 3,20",
+    "usfm": "MAL.4.2"
+   }
   },
   {
    "id": "A-088",
    "gruppe": "Wer Jesus ist",
    "titel": "Der Stammbaum Jesu",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Matthäus führt den Stammbaum bis Abraham, Lukas bis Adam. Viele Namen stehen auch in 1. Mose, Rut und 1. Chronik.",
+   "erklaerung": "Matthäus beginnt den Stammbaum bei Abraham. Lukas geht zurück bis zu Adam und zu Gott. Viele Namen stehen auch in 1. Mose, Rut und 1. Chronik.",
    "nt": [
     {
      "text": "Mt 1,1–17",
@@ -1646,14 +1646,20 @@
      "usfm": "1CH.3.1-1CH.3.24"
     }
    ],
-   "hinweis": "Ab David nennen Matthäus und Lukas verschiedene Namen."
+   "hinweis": "Nach David nennen Matthäus und Lukas meistens verschiedene Namen.",
+   "frage": "Lukas zählt die Vorfahren von Jesus auf, immer weiter zurück. Wo landet er am Schluss: bei Abraham, bei Adam oder bei Gott?",
+   "antwort": "Bei Gott. Gleich davor kommt Adam.",
+   "fragestelle": {
+    "text": "Lk 3,38",
+    "usfm": "LUK.3.38"
+   }
   },
   {
    "id": "A-095",
    "gruppe": "Vorfahren Jesu",
    "titel": "Adam und Christus",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Paulus stellt sie gegenüber: Durch einen kam der Tod, durch einen kommt das Leben.",
+   "erklaerung": "In 1. Mose 3 essen Adam und seine Frau vom verbotenen Baum, und Gott sagt zu Adam: Du wirst wieder zu Staub. Paulus stellt Adam und Christus gegenüber: Durch einen kam der Tod, durch einen kommt das Leben.",
    "nt": [
     {
      "text": "Röm 5,12–19",
@@ -1670,6 +1676,10 @@
    ],
    "at": [
     {
+     "text": "1Mo 2,7",
+     "usfm": "GEN.2.7"
+    },
+    {
      "text": "1Mo 3,1–19",
      "usfm": "GEN.3.1-GEN.3.19"
     }
@@ -1680,12 +1690,8 @@
    "gruppe": "Vorfahren Jesu",
    "titel": "David und Jesus",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Beide kommen aus Betlehem, beide werden Hirte und König genannt. Paulus zieht die Linie von David zu Jesus.",
+   "erklaerung": "David hütet in Betlehem Schafe und wird zum König gesalbt. Lukas nennt Betlehem «die Stadt Davids», als Jesus dort zur Welt kommt. Paulus sagt: Jesus kommt aus Davids Familie.",
    "nt": [
-    {
-     "text": "Mt 2,1",
-     "usfm": "MAT.2.1"
-    },
     {
      "text": "Lk 1,32–33",
      "usfm": "LUK.1.32-LUK.1.33"
@@ -1693,10 +1699,6 @@
     {
      "text": "Lk 2,4–11",
      "usfm": "LUK.2.4-LUK.2.11"
-    },
-    {
-     "text": "Joh 10,11–18",
-     "usfm": "JHN.10.11-JHN.10.18"
     },
     {
      "text": "Apg 13,22–23",
@@ -1711,10 +1713,6 @@
     {
      "text": "1Sam 16,11–13",
      "usfm": "1SA.16.11-1SA.16.13"
-    },
-    {
-     "text": "Hes 34,23–24",
-     "usfm": "EZK.34.23-EZK.34.24"
     }
    ]
   },
@@ -1746,7 +1744,7 @@
    "gruppe": "Vorfahren Jesu",
    "titel": "Der Bund mit David",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja: Gott hält, was er David zugesagt hat.",
+   "erklaerung": "Bei Jesaja verspricht Gott dem Volk einen Bund für immer, so wie er es David zugesagt hat. Paulus zitiert das, als er sagt: Gott hat Jesus vom Tod auferweckt.",
    "nt": [
     {
      "text": "Apg 13,34",
@@ -1765,7 +1763,7 @@
    "gruppe": "Vorfahren Jesu",
    "titel": "Rahab",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Hebräer- und Jakobusbrief nennen sie als Vorbild. Matthäus führt sie im Stammbaum Jesu.",
+   "erklaerung": "Rahab aus Jericho versteckt zwei Kundschafter Israels auf ihrem Dach. Der Hebräerbrief und der Jakobusbrief nennen sie als Vorbild. Matthäus führt sie im Stammbaum Jesu auf.",
    "nt": [
     {
      "text": "Mt 1,5–6",
@@ -1782,21 +1780,18 @@
    ],
    "at": [
     {
-     "text": "Jos 2,1",
-     "usfm": "JOS.2.1"
-    },
-    {
-     "text": "Jos 2,8–11",
-     "usfm": "JOS.2.8-JOS.2.11"
+     "text": "Jos 2,1–11",
+     "usfm": "JOS.2.1-JOS.2.11"
     }
-   ]
+   ],
+   "hinweis": "Viele Bibeln nennen Rahab eine Prostituierte oder Dirne. Der Text macht sie deswegen nicht schlecht."
   },
   {
    "id": "A-101",
    "gruppe": "Vorfahren Jesu",
    "titel": "Rut",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Eine Frau aus Moab wird Urgrossmutter Davids. Matthäus nennt sie im Stammbaum Jesu.",
+   "erklaerung": "Rut aus Moab zieht mit ihrer Schwiegermutter Noomi nach Betlehem und wird die Urgrossmutter von König David. Matthäus nennt sie im Stammbaum Jesu.",
    "nt": [
     {
      "text": "Mt 1,5",
@@ -1811,15 +1806,25 @@
     {
      "text": "Rut 1,16–17",
      "usfm": "RUT.1.16-RUT.1.17"
+    },
+    {
+     "text": "Rut 4,13–17",
+     "usfm": "RUT.4.13-RUT.4.17"
     }
-   ]
+   ],
+   "frage": "Rut kommt aus dem fremden Land Moab nach Betlehem. Ihr Urenkel wird später berühmt. Wer ist es?",
+   "antwort": "König David. Ruts Sohn Obed ist sein Grossvater.",
+   "fragestelle": {
+    "text": "Rut 4,13–17",
+    "usfm": "RUT.4.13-RUT.4.17"
+   }
   },
   {
    "id": "A-102",
    "gruppe": "Vorfahren Jesu",
    "titel": "Serubbabel",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Er führt Heimkehrende nach Jerusalem und beginnt den Tempelbau. Er steht in beiden Stammbäumen Jesu.",
+   "erklaerung": "Serubbabel kommt mit vielen Heimkehrenden aus Babylon nach Jerusalem und beginnt, den Tempel wieder aufzubauen. Er steht in beiden Stammbäumen Jesu.",
    "nt": [
     {
      "text": "Mt 1,12–13",
@@ -1909,14 +1914,15 @@
      "text": "Mal 3,1",
      "usfm": "MAL.3.1"
     }
-   ]
+   ],
+   "hinweis": "Markus nennt nur Jesaja. Der Satz vom Boten steht bei Maleachi."
   },
   {
    "id": "A-105",
    "gruppe": "Johannes der Täufer",
    "titel": "Wie Elija",
    "art": "Anspielung",
-   "erklaerung": "Der Engel sagt, Johannes komme in Geist und Kraft des Elija, wie Maleachi es erwartet.",
+   "erklaerung": "Bei Maleachi sagt Gott, er werde den Propheten Elija wieder schicken. Ein Engel kündigt an, Johannes werde in Geist und Kraft des Elija kommen. Jesus sagt später: Wenn ihr es annehmen wollt, ist er Elija.",
    "nt": [
     {
      "text": "Mt 11,7–14",
@@ -1941,9 +1947,9 @@
   {
    "id": "A-106",
    "gruppe": "Johannes der Täufer",
-   "titel": "Fell und Ledergürtel",
+   "titel": "Haar und Ledergürtel",
    "art": "Anspielung",
-   "erklaerung": "Johannes ist gekleidet wie Elija.",
+   "erklaerung": "Ein König erkennt Elija allein an der Beschreibung: Haar und Ledergürtel. Johannes der Täufer trägt Kamelhaar und auch einen Ledergürtel.",
    "nt": [
     {
      "text": "Mt 3,4",
@@ -1966,7 +1972,7 @@
    "gruppe": "Johannes der Täufer",
    "titel": "Die Abteilung Abija",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Der Vater des Täufers gehört zu dieser Gruppe von Priestern. David hatte die Priester in 24 Gruppen eingeteilt.",
+   "erklaerung": "David teilt die Priester in 24 Gruppen ein, Abija ist die achte. Zu dieser Gruppe gehört Zacharias, der Vater von Johannes dem Täufer.",
    "nt": [
     {
      "text": "Lk 1,5",
@@ -1975,14 +1981,20 @@
    ],
    "at": [
     {
-     "text": "1Chr 24,10",
-     "usfm": "1CH.24.10"
+     "text": "1Chr 24,3–18",
+     "usfm": "1CH.24.3-1CH.24.18"
     },
     {
      "text": "Neh 12,17",
      "usfm": "NEH.12.17"
     }
-   ]
+   ],
+   "frage": "König David teilt die Priester in 24 Gruppen ein. Wie wird die Reihenfolge bestimmt: Wettlauf, Los oder Alphabet?",
+   "antwort": "Mit dem Los. Die Gruppe Abija bekommt die Nummer acht.",
+   "fragestelle": {
+    "text": "1Chr 24,5–10",
+    "usfm": "1CH.24.5-1CH.24.10"
+   }
   },
   {
    "id": "A-108",
@@ -2008,7 +2020,7 @@
    "gruppe": "Geburt Jesu",
    "titel": "Was ist der Mensch?",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert Psalm 8 und deutet ihn auf Jesus, der Mensch wird.",
+   "erklaerung": "Psalm 8 staunt: Was ist der Mensch, dass Gott an ihn denkt und ihn mit Ehre krönt? Der Hebräerbrief zitiert das und deutet es auf Jesus, der Mensch wird.",
    "nt": [
     {
      "text": "Hebr 2,6–18",
@@ -2047,7 +2059,7 @@
    "gruppe": "Geburt Jesu",
    "titel": "Rahel weint",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Jeremia, als in Betlehem Kinder getötet werden.",
+   "erklaerung": "Bei Jeremia weint Rahel, eine Stammmutter Israels, um ihre Kinder. Matthäus zitiert das, als König Herodes in Betlehem kleine Kinder töten lässt.",
    "nt": [
     {
      "text": "Mt 2,16–18",
@@ -2071,7 +2083,7 @@
    "gruppe": "Versuchung",
    "titel": "Nicht vom Brot allein",
    "art": "Zitat",
-   "erklaerung": "Jesus antwortet dem Versucher mit einem Satz aus 5. Mose.",
+   "erklaerung": "Mose erinnert Israel daran, wie Gott das Volk in der Wüste mit Manna versorgte, und sagt: Der Mensch lebt nicht vom Brot allein. Jesus antwortet damit, als der Teufel sagt: Mach aus Steinen Brot!",
    "nt": [
     {
      "text": "Mt 4,2–4",
@@ -2094,7 +2106,7 @@
    "gruppe": "Versuchung",
    "titel": "Gott nicht auf die Probe stellen",
    "art": "Zitat",
-   "erklaerung": "Jesus antwortet mit 5. Mose, das an Massa erinnert.",
+   "erklaerung": "In Massa hatte Israel Durst und fragte: Ist Gott bei uns oder nicht? Darum heisst es in 5. Mose: Stellt Gott nicht auf die Probe. Jesus antwortet damit, als der Teufel sagt: Spring vom Tempel!",
    "nt": [
     {
      "text": "Mt 4,5–7",
@@ -2109,23 +2121,27 @@
     {
      "text": "5Mo 6,16",
      "usfm": "DEU.6.16"
+    },
+    {
+     "text": "2Mo 17,1–7",
+     "usfm": "EXO.17.1-EXO.17.7"
     }
    ]
   },
   {
    "id": "A-114",
    "gruppe": "Versuchung",
-   "titel": "Engel beschützen dich",
+   "titel": "Der Teufel zitiert einen Psalm",
    "art": "Zitat",
-   "erklaerung": "In der Versuchung zitiert der Teufel Psalm 91.",
+   "erklaerung": "Psalm 91 sagt: Gottes Engel tragen dich auf Händen. Der Teufel zitiert das, damit Jesus vom Tempel springt. Jesus springt nicht.",
    "nt": [
     {
-     "text": "Mt 4,6",
-     "usfm": "MAT.4.6"
+     "text": "Mt 4,5–7",
+     "usfm": "MAT.4.5-MAT.4.7"
     },
     {
-     "text": "Lk 4,10–11",
-     "usfm": "LUK.4.10-LUK.4.11"
+     "text": "Lk 4,9–12",
+     "usfm": "LUK.4.9-LUK.4.12"
     }
    ],
    "at": [
@@ -2140,7 +2156,7 @@
    "gruppe": "Versuchung",
    "titel": "Gott allein dienen",
    "art": "Zitat",
-   "erklaerung": "Jesus weist Macht über alle Reiche ab, mit einem Satz aus 5. Mose.",
+   "erklaerung": "Der Teufel zeigt Jesus alle Reiche der Welt: Das alles gehört dir, wenn du mich anbetest. Jesus antwortet mit einem Satz aus 5. Mose: Gott allein sollst du dienen.",
    "nt": [
     {
      "text": "Mt 4,8–10",
@@ -2163,7 +2179,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Der Geist ist auf mir",
    "art": "Zitat",
-   "erklaerung": "Jesus liest in Nazaret aus Jesaja 61 und sagt: Heute ist das erfüllt.",
+   "erklaerung": "Jesaja 61 redet von guter Nachricht für Arme und Freiheit für Gefangene. Jesus liest das am Sabbat in der Synagoge von Nazaret vor und sagt: Heute ist das erfüllt.",
    "nt": [
     {
      "text": "Lk 4,16–21",
@@ -2186,7 +2202,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Schafe ohne Hirten",
    "art": "Anspielung",
-   "erklaerung": "Jesus sieht die Menschen so, wie der Prophet Micha ben Jimla Israel unter Ahab sah.",
+   "erklaerung": "Mose bittet Gott, sein Volk solle nicht sein wie Schafe ohne Hirten. Später sieht der Prophet Micha ben Jimla Israel genau so. Auch Jesus sieht die Menschen so und hat Erbarmen mit ihnen.",
    "nt": [
     {
      "text": "Mt 9,35–36",
@@ -2199,6 +2215,10 @@
    ],
    "at": [
     {
+     "text": "4Mo 27,17",
+     "usfm": "NUM.27.17"
+    },
+    {
      "text": "1Kön 22,17",
      "usfm": "1KI.22.17"
     }
@@ -2209,7 +2229,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Deinen Willen tun",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief legt Jesus Psalm 40 in den Mund.",
+   "erklaerung": "In Psalm 40 sagt jemand zu Gott: Du willst keine Opfer. Hier bin ich, ich tue gern, was du willst. Im Hebräerbrief sagt Jesus diese Worte, als er in die Welt kommt.",
    "nt": [
     {
      "text": "Hebr 10,5–10",
@@ -2229,7 +2249,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Ohne Grund gehasst",
    "art": "Zitat",
-   "erklaerung": "Jesus deutet die Ablehnung mit einem Psalmwort.",
+   "erklaerung": "In zwei Psalmen klagt jemand: Sie hassen mich ohne Grund. Jesus sagt das auch von sich, als Menschen ihn ablehnen.",
    "nt": [
     {
      "text": "Joh 15,22–25",
@@ -2252,7 +2272,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Er trug unsere Krankheiten",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Jesaja 53, als Jesus Kranke heilt.",
+   "erklaerung": "Jesaja 53 erzählt von Gottes Knecht, der unsere Krankheiten trägt. Matthäus zitiert das, als Jesus viele Kranke heilt.",
    "nt": [
     {
      "text": "Mt 8,16–17",
@@ -2271,7 +2291,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Licht für Galiläa",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Jesaja, als Jesus in Galiläa beginnt.",
+   "erklaerung": "Jesaja sagt über das Land Sebulon und Naftali: Das Volk im Dunkeln sieht ein grosses Licht. Matthäus zitiert das, weil Jesus genau in dieser Gegend, in Galiläa, zu predigen beginnt.",
    "nt": [
     {
      "text": "Mt 4,12–17",
@@ -2302,18 +2322,19 @@
      "text": "Ps 8,3",
      "usfm": "PSA.8.2"
     }
-   ]
+   ],
+   "hinweis": "Matthäus folgt der griechischen Fassung: «Lob». Im Hebräischen steht: «Macht»."
   },
   {
    "id": "A-127",
    "gruppe": "Wirken Jesu",
-   "titel": "Witwe und Naaman",
+   "titel": "Die Witwe und der Heerführer",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus erinnert in Nazaret daran, dass Elija und Elischa Fremden halfen.",
+   "erklaerung": "Elija hilft einer Witwe in Sarepta, durch Elischa wird der syrische Heerführer Naaman gesund. Beide sind nicht aus Israel. Als Jesus in Nazaret daran erinnert, werden die Leute wütend.",
    "nt": [
     {
-     "text": "Lk 4,22–27",
-     "usfm": "LUK.4.22-LUK.4.27"
+     "text": "Lk 4,22–28",
+     "usfm": "LUK.4.22-LUK.4.28"
     }
    ],
    "at": [
@@ -2332,7 +2353,7 @@
    "gruppe": "Wirken Jesu",
    "titel": "Ninive kehrt um",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus stellt die Leute von Ninive als Vorbild hin.",
+   "erklaerung": "In Ninive kehren alle um, als Jona sie warnt, vom König bis zu den Kleinsten. Jesus stellt die Leute von Ninive als Vorbild hin.",
    "nt": [
     {
      "text": "Mt 12,41",
@@ -2344,14 +2365,20 @@
      "text": "Jona 3,5–9",
      "usfm": "JON.3.5-JON.3.9"
     }
-   ]
+   ],
+   "frage": "Der König von Ninive hört Jonas Warnung und steht vom Thron auf. Wohin setzt er sich: aufs Pferd, in die Asche oder ins Boot?",
+   "antwort": "In die Asche. Auch seinen Mantel legt er ab.",
+   "fragestelle": {
+    "text": "Jona 3,6",
+    "usfm": "JON.3.6"
+   }
   },
   {
    "id": "A-129",
    "gruppe": "Wirken Jesu",
    "titel": "Reden in Gleichnissen",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Psalm 78.",
+   "erklaerung": "In Psalm 78 will jemand in Gleichnissen reden und alte Rätsel erzählen. Matthäus zitiert das, weil Jesus den Leuten vieles in Gleichnissen sagt, also in kurzen Geschichten und Vergleichen.",
    "nt": [
     {
      "text": "Mt 13,34–35",
@@ -2363,14 +2390,20 @@
      "text": "Ps 78,2",
      "usfm": "PSA.78.2"
     }
-   ]
+   ],
+   "frage": "In Psalm 78 macht jemand den Mund auf und will etwas erzählen. Was: Witze, Rätsel oder den Wetterbericht?",
+   "antwort": "Rätsel aus alter Zeit. Vorher sagt er: Ohren auf!",
+   "fragestelle": {
+    "text": "Ps 78,1–2",
+    "usfm": "PSA.78.1-PSA.78.2"
+   }
   },
   {
    "id": "A-130",
    "gruppe": "Wirken Jesu",
    "titel": "Hören und nicht verstehen",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Jesajas Berufung, als er über Gleichnisse spricht.",
+   "erklaerung": "Gott schickt Jesaja mit einem harten Satz zum Volk: Hört nur, aber versteht nicht! Jesus zitiert das, als die Jünger fragen, warum er in Gleichnissen redet.",
    "nt": [
     {
      "text": "Mt 13,10–15",
@@ -2398,14 +2431,15 @@
      "text": "Jes 6,9–10",
      "usfm": "ISA.6.9-ISA.6.10"
     }
-   ]
+   ],
+   "hinweis": "Im Hebräischen soll Jesaja das Herz des Volkes hart machen. Bei Matthäus steht wie in der griechischen Fassung: Das Volk hat selbst die Augen zugemacht. Wie beides zusammengeht, wird verschieden gelesen."
   },
   {
    "id": "A-131",
    "gruppe": "Verrat und Verhaftung",
    "titel": "Verraten von einem Freund",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Psalm 41 über den, der sein Brot isst.",
+   "erklaerung": "In Psalm 41 klagt jemand: Sogar mein Freund, der mein Brot isst, ist gegen mich. Jesus zitiert das beim letzten Essen mit seinen Jüngern und meint den, der ihn verrät.",
    "nt": [
     {
      "text": "Lk 22,21",
@@ -2428,11 +2462,11 @@
    "gruppe": "Verrat und Verhaftung",
    "titel": "Dreissig Silberstücke",
    "art": "Zitat",
-   "erklaerung": "Matthäus verbindet den Lohn des Judas mit dem Lohn des Hirten bei Sacharja.",
+   "erklaerung": "Bei Sacharja bekommt ein Hirte dreissig Silberstücke als Lohn und wirft sie im Haus Gottes dem Töpfer hin. Matthäus denkt daran, als Judas sein Geld in den Tempel wirft.",
    "nt": [
     {
-     "text": "Mt 26,14–17",
-     "usfm": "MAT.26.14-MAT.26.17"
+     "text": "Mt 26,14–16",
+     "usfm": "MAT.26.14-MAT.26.16"
     },
     {
      "text": "Mt 27,3–10",
@@ -2445,18 +2479,22 @@
      "usfm": "ZEC.11.12-ZEC.11.13"
     },
     {
-     "text": "Jer 19,1–13",
-     "usfm": "JER.19.1-JER.19.13"
+     "text": "Jer 19,1–2",
+     "usfm": "JER.19.1-JER.19.2"
+    },
+    {
+     "text": "Jer 32,6–9",
+     "usfm": "JER.32.6-JER.32.9"
     }
    ],
-   "hinweis": "Matthäus nennt Jeremia; der Wortlaut steht vor allem bei Sacharja."
+   "hinweis": "Matthäus nennt Jeremia; der Wortlaut steht vor allem bei Sacharja. In Mt 27,5 nimmt sich Judas das Leben. Denkst du oder denkt jemand, den du kennst, ans Sterben, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht)."
   },
   {
    "id": "A-133",
    "gruppe": "Verrat und Verhaftung",
    "titel": "Der Hirte wird geschlagen",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Sacharja und sagt voraus, dass die Jünger fliehen.",
+   "erklaerung": "Bei Sacharja lässt Gott einen Hirten schlagen, und die Schafe laufen auseinander. Jesus zitiert das und sagt voraus, dass seine Jünger fliehen.",
    "nt": [
     {
      "text": "Mt 26,31",
@@ -2487,7 +2525,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Die erhöhte Schlange",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus vergleicht seine Kreuzigung mit der Schlange, die Mose aufrichtet.",
+   "erklaerung": "In der Wüste macht Mose im Auftrag Gottes eine Schlange aus Bronze und hängt sie an eine Stange. Wer gebissen ist und sie ansieht, bleibt am Leben. Jesus sagt: So muss auch der Menschensohn erhöht werden. Er meint seinen Tod am Kreuz.",
    "nt": [
     {
      "text": "Joh 3,14–15",
@@ -2506,7 +2544,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Er trug unsere Schuld",
    "art": "Anspielung",
-   "erklaerung": "Der erste Petrusbrief beschreibt Jesu Tod mit Worten aus Jesaja 53.",
+   "erklaerung": "Jesaja erzählt von einem Knecht Gottes, der leidet und die Schuld anderer trägt. Der erste Petrusbrief beschreibt den Tod Jesu mit diesen Worten.",
    "nt": [
     {
      "text": "Röm 4,25",
@@ -2522,7 +2560,8 @@
      "text": "Jes 53,4–12",
      "usfm": "ISA.53.4-ISA.53.12"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. In Jes 49,3 heisst das Volk Israel so. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-137",
@@ -2567,7 +2606,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Warum hast du mich verlassen?",
    "art": "Zitat",
-   "erklaerung": "Jesus betet am Kreuz den Anfang von Psalm 22.",
+   "erklaerung": "Jesus betet am Kreuz den Anfang von Psalm 22. Der Psalm beginnt mit einer Klage. Später heisst es darin: Gott hat gehört, als ich zu ihm schrie.",
    "nt": [
     {
      "text": "Mt 27,45–46",
@@ -2582,6 +2621,10 @@
     {
      "text": "Ps 22,2",
      "usfm": "PSA.22.1"
+    },
+    {
+     "text": "Ps 22,25",
+     "usfm": "PSA.22.24"
     }
    ]
   },
@@ -2590,7 +2633,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Essig zu trinken",
    "art": "Anspielung",
-   "erklaerung": "Alle vier Evangelien erzählen davon. Dahinter steht Psalm 69.",
+   "erklaerung": "In Psalm 69 klagt jemand: Für meinen Durst geben sie mir Essig. Alle vier Evangelien erzählen, dass Jesus am Kreuz Essig bekommt, also sauren Wein.",
    "nt": [
     {
      "text": "Mt 27,34",
@@ -2623,9 +2666,9 @@
   {
    "id": "A-143",
    "gruppe": "Kreuz und Tod",
-   "titel": "Der Fluch",
+   "titel": "Er nimmt den Fluch auf sich",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 5. Mose: Jesus nimmt den Fluch auf sich.",
+   "erklaerung": "Ein Fluch ist das Gegenteil von Segen. In 5. Mose heisst ein Mensch, der am Holz hängt, von Gott verflucht. Paulus zitiert das und sagt: Christus nahm den Fluch auf sich, um uns davon frei zu machen.",
    "nt": [
     {
      "text": "Gal 3,13",
@@ -2667,7 +2710,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Der Spott trifft mich",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Psalm 69 als Beispiel dafür, nicht für sich selbst zu leben.",
+   "erklaerung": "In Psalm 69 sagt jemand zu Gott: Wer über dich spottet, trifft mich. Paulus zitiert das und sagt: So hat auch Christus nicht für sich selbst gelebt.",
    "nt": [
     {
      "text": "Röm 15,3",
@@ -2686,7 +2729,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Los um die Kleider",
    "art": "Zitat",
-   "erklaerung": "Johannes zitiert Psalm 22, als die Soldaten um das Gewand losen.",
+   "erklaerung": "In Psalm 22 klagt jemand: Sie teilen meine Kleider unter sich auf und werfen das Los um mein Gewand. Johannes zitiert das, als die Soldaten um das Gewand Jesu losen.",
    "nt": [
     {
      "text": "Mt 27,35",
@@ -2717,7 +2760,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Zu den Verbrechern gezählt",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Jesaja 53 vor seiner Verhaftung.",
+   "erklaerung": "Jesaja sagt von Gottes Knecht: Man zählte ihn zu den Verbrechern. Kurz vor seiner Verhaftung sagt Jesus: So geht es auch mir.",
    "nt": [
     {
      "text": "Mk 15,27–28",
@@ -2741,7 +2784,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Den sie durchbohrt haben",
    "art": "Zitat",
-   "erklaerung": "Johannes zitiert Sacharja, als ein Soldat Jesus in die Seite sticht.",
+   "erklaerung": "Bei Sacharja schaut das Volk voll Trauer auf einen, der durchbohrt wurde. Johannes zitiert das, als ein Soldat Jesus in die Seite sticht.",
    "nt": [
     {
      "text": "Joh 19,34",
@@ -2764,15 +2807,15 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Er schwieg",
    "art": "Zitat",
-   "erklaerung": "Jesus schweigt vor Pilatus. In der Apostelgeschichte liest ein Mann aus Äthiopien Jesajas Lied vom stummen Schaf, und Philippus erzählt ihm von Jesus.",
+   "erklaerung": "Bei Jesaja bleibt Gottes Knecht stumm wie ein Schaf, das geschoren wird. Auch Jesus schweigt vor Pilatus. In der Apostelgeschichte liest ein Mann aus Äthiopien diese Stelle und fragt, wer gemeint ist. Philippus erzählt ihm von Jesus.",
    "nt": [
     {
      "text": "Mt 27,12–14",
      "usfm": "MAT.27.12-MAT.27.14"
     },
     {
-     "text": "Apg 8,32–33",
-     "usfm": "ACT.8.32-ACT.8.33"
+     "text": "Apg 8,30–35",
+     "usfm": "ACT.8.30-ACT.8.35"
     }
    ],
    "at": [
@@ -2780,14 +2823,20 @@
      "text": "Jes 53,7",
      "usfm": "ISA.53.7"
     }
-   ]
+   ],
+   "frage": "Im Reisewagen liest ein Mann bei Jesaja von einem Lamm, das stumm bleibt. Was will er von Philippus wissen?",
+   "antwort": "Wen der Prophet meint: sich selbst oder einen anderen.",
+   "fragestelle": {
+    "text": "Apg 8,32–34",
+    "usfm": "ACT.8.32-ACT.8.34"
+   }
   },
   {
    "id": "A-154",
    "gruppe": "Kreuz und Tod",
    "titel": "Geschlagen und angespuckt",
    "art": "Anspielung",
-   "erklaerung": "Jesus wird geschlagen und angespuckt. So erzählt es Jesaja vom Knecht.",
+   "erklaerung": "Bei Jesaja sagt Gottes Knecht: Ich habe mein Gesicht nicht versteckt, als man mich anspuckte. Auch Jesus wird geschlagen und angespuckt.",
    "nt": [
     {
      "text": "Mt 26,67",
@@ -2814,7 +2863,7 @@
    "gruppe": "Opfer und Bund",
    "titel": "Asche und Wasser",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Der Hebräerbrief vergleicht das Reinigungsritual mit der roten Kuh und das Blut Christi.",
+   "erklaerung": "In 4. Mose wird die Asche einer roten Kuh mit Wasser gemischt. Wer einen Toten berührt hat, wird damit wieder rein. Der Hebräerbrief sagt: Das Blut Christi macht sogar das Gewissen rein.",
    "nt": [
     {
      "text": "Hebr 9,13–14",
@@ -2829,6 +2878,14 @@
     {
      "text": "4Mo 19,9",
      "usfm": "NUM.19.9"
+    },
+    {
+     "text": "4Mo 19,11–12",
+     "usfm": "NUM.19.11-NUM.19.12"
+    },
+    {
+     "text": "4Mo 19,17",
+     "usfm": "NUM.19.17"
     }
    ]
   },
@@ -2837,7 +2894,7 @@
    "gruppe": "Opfer und Bund",
    "titel": "Leben im Blut",
    "art": "Anspielung",
-   "erklaerung": "Nach 3. Mose schafft Blut Sühne. Der Hebräerbrief sagt: Jesus hat das ein für alle Mal getan.",
+   "erklaerung": "In 3. Mose sagt Gott: Im Blut ist das Leben. Auf dem Altar soll es die Menschen mit ihm versöhnen. Der Hebräerbrief sagt: Jesus hat sich dafür ein für alle Mal selbst gegeben.",
    "nt": [
     {
      "text": "Hebr 9,22–26",
@@ -2856,7 +2913,7 @@
    "gruppe": "Opfer und Bund",
    "titel": "Der neue Bund",
    "art": "Zitat",
-   "erklaerung": "Beim letzten Mahl spricht Jesus vom Bund. Der Hebräerbrief zitiert dazu Jeremia 31 ganz.",
+   "erklaerung": "Bei Jeremia verspricht Gott Israel und Juda einen neuen Bund: Er schreibt ihnen seine Weisung ins Herz. Jesus spricht beim letzten Mahl vom neuen Bund, und der Hebräerbrief zitiert die ganze Stelle.",
    "nt": [
     {
      "text": "Mt 26,28",
@@ -2871,8 +2928,8 @@
      "usfm": "1CO.11.25"
     },
     {
-     "text": "Hebr 8,8–13",
-     "usfm": "HEB.8.8-HEB.8.13"
+     "text": "Hebr 8,8–12",
+     "usfm": "HEB.8.8-HEB.8.12"
     },
     {
      "text": "Hebr 9,14–15",
@@ -5549,12 +5606,20 @@
     {
      "text": "Röm 9,27–28",
      "usfm": "ROM.9.27-ROM.9.28"
+    },
+    {
+     "text": "Röm 9,29",
+     "usfm": "ROM.9.29"
     }
    ],
    "at": [
     {
      "text": "Jes 10,21–23",
      "usfm": "ISA.10.21-ISA.10.23"
+    },
+    {
+     "text": "Jes 1,9",
+     "usfm": "ISA.1.9"
     }
    ],
    "hinweis": "Dabei bleibt Paulus nicht stehen. Zwei Kapitel später schreibt er: Gott hat sein Volk nicht verstossen (Röm 11,1)."
