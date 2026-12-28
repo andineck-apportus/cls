@@ -198,7 +198,7 @@ Kein Weg: Ob und wann Paulus nach Rom noch gereist ist, bleibt offen.
 | Elija | Kerit | 1Kön 17,3 | Raben bringen ihm Brot und Fleisch. | 32.395, 35.591 (unsicher) |
 | Elija | Jordan | 2Kön 2,7 | Elija wird im Sturm in den Himmel geholt. | 31.761, 35.558 (wahrscheinlich) |
 | Jonas Umweg | Gat-Hefer | 2Kön 14,25 | Hier ist Jona zu Hause. | 32.738, 35.32 (wahrscheinlich) |
-| Exil und Heimkehr | Ribla | 2Kön 25,6 | Nebukadnezar hält Gericht über König Zidkija. | 34.46, 36.573 (wahrscheinlich) |
+| Exil und Heimkehr | Ribla | 2Kön 25,6 | Nebukadnezzar hält Gericht über König Zidkija. | 34.46, 36.573 (wahrscheinlich) |
 | Jesus: von Betlehem bis Jerusalem | Betanien | Joh 1,28 | Johannes tauft jenseits des Jordan. | 31.837, 35.55 (unsicher) |
 | Jesus: von Betlehem bis Jerusalem | Tyrus | Mk 7,24 | Eine Mutter lässt sich nicht abweisen. | 33.271, 35.196 (wahrscheinlich) |
 | Jesus: von Betlehem bis Jerusalem | Dekapolis | Mk 7,31 | Ein Mann kann wieder hören und reden. | 32.717, 35.8 (wahrscheinlich) |

@@ -2896,7 +2896,7 @@
    "gruppe": "Opfer und Bund",
    "titel": "Ohne Fehler",
    "art": "Anspielung",
-   "erklaerung": "Opfertiere mussten gesund sein. Der erste Petrusbrief nennt Jesus ein Lamm ohne Fehler.",
+   "erklaerung": "Tiere für ein Opfer durften keinen Fehler haben, also nicht verletzt oder krank sein. Der erste Petrusbrief vergleicht Jesus mit einem Lamm ohne Fehler.",
    "nt": [
     {
      "text": "1Petr 1,18–19",
@@ -2915,7 +2915,7 @@
    "gruppe": "Auferstehung",
    "titel": "Erhöht",
    "art": "Anspielung",
-   "erklaerung": "Der Philipperbrief sagt, Gott habe Jesus erhöht. Jesaja sagt es vom Knecht.",
+   "erklaerung": "Bei Jesaja sagt Gott von seinem Knecht, er werde hoch erhoben sein. Der Philipperbrief sagt: Gott hat Jesus über alles erhöht.",
    "nt": [
     {
      "text": "Phil 2,9–11",
@@ -2927,14 +2927,15 @@
      "text": "Jes 52,13",
      "usfm": "ISA.52.13"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen: das Volk Israel oder ein einzelner Mensch."
   },
   {
    "id": "A-162",
    "gruppe": "Auferstehung",
    "titel": "Aufgestiegen und Gaben gebracht",
    "art": "Zitat",
-   "erklaerung": "Der Epheserbrief zitiert Psalm 68.",
+   "erklaerung": "Psalm 68 besingt Gott, der in die Höhe steigt und Gaben empfängt. Der Epheserbrief bezieht das auf Christus: Er steigt auf und macht Geschenke. Es sind Menschen, zum Beispiel Apostel, Hirten und Lehrer.",
    "nt": [
     {
      "text": "Eph 4,7–13",
@@ -2947,14 +2948,20 @@
      "usfm": "PSA.68.18"
     }
    ],
-   "hinweis": "Im Psalm empfängt Gott Gaben, im Epheserbrief gibt Christus sie."
+   "hinweis": "Im Psalm empfängt Gott Gaben, im Epheserbrief gibt Christus sie.",
+   "frage": "Im Epheserbrief macht Christus der Gemeinde Geschenke. Was schenkt er ihr: Gold, Bücher oder Menschen?",
+   "antwort": "Menschen: Apostel, Propheten, Evangelisten, Hirten und Lehrer.",
+   "fragestelle": {
+    "text": "Eph 4,11",
+    "usfm": "EPH.4.11"
+   }
   },
   {
    "id": "A-163",
    "gruppe": "Wiederkunft",
    "titel": "Wie in den Tagen Noahs",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus vergleicht sein Kommen mit der Flut: Niemand rechnete damit.",
+   "erklaerung": "Zur Zeit Noahs assen, tranken und heirateten die Menschen und merkten nichts, bis die Flut kam. Jesus sagt: So wird es sein, wenn der Menschensohn kommt. Damit meint er sich selbst.",
    "nt": [
     {
      "text": "Mt 24,37–41",
@@ -2981,7 +2988,7 @@
    "gruppe": "Wiederkunft",
    "titel": "Mit seinen Heiligen",
    "art": "Anspielung",
-   "erklaerung": "Paulus erwartet, dass Jesus mit seinen Heiligen kommt. Sacharja sagt es von Gott.",
+   "erklaerung": "Sacharja sagt: Gott wird kommen und alle Heiligen mit ihm. Paulus erwartet, dass Jesus so kommt.",
    "nt": [
     {
      "text": "1Thess 3,13",
@@ -2993,14 +3000,15 @@
      "text": "Sach 14,5",
      "usfm": "ZEC.14.5"
     }
-   ]
+   ],
+   "hinweis": "Ob mit den Heiligen Engel oder Menschen gemeint sind, wird verschieden gelesen."
   },
   {
    "id": "A-165",
    "gruppe": "Wiederkunft",
    "titel": "Jedes Knie",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 45. Im Philipperbrief gilt der Satz Jesus.",
+   "erklaerung": "Bei Jesaja schwört Gott: Vor mir wird sich jedes Knie beugen. Paulus zitiert das im Römerbrief. Im Philipperbrief beugt sich jedes Knie im Namen Jesu.",
    "nt": [
     {
      "text": "Röm 14,9–11",
@@ -3023,7 +3031,7 @@
    "gruppe": "Reich ohne Ende",
    "titel": "Ein Haus für David",
    "art": "Anspielung",
-   "erklaerung": "Gott verspricht David ein Königshaus für immer. Gabriel nimmt das auf.",
+   "erklaerung": "Gott verspricht David ein Haus. Gemeint ist eine Königsfamilie, die für immer bleibt. Der Engel Gabriel sagt zu Maria: Gott wird deinem Sohn den Thron Davids geben. Auch Petrus erinnert an Pfingsten daran.",
    "nt": [
     {
      "text": "Lk 1,31–33",
@@ -3069,7 +3077,7 @@
    "gruppe": "Reich ohne Ende",
    "titel": "Davids verfallene Hütte",
    "art": "Zitat",
-   "erklaerung": "Jakobus zitiert Amos, um die Aufnahme der Nichtjuden zu begründen.",
+   "erklaerung": "Bei Amos verspricht Gott, Davids verfallene Hütte wieder aufzurichten. Jakobus zitiert das und sagt: Gott holt sich auch aus den anderen Völkern Menschen.",
    "nt": [
     {
      "text": "Apg 15,14–18",
@@ -3089,7 +3097,7 @@
    "gruppe": "Was Jesus bringt",
    "titel": "Ruhe im Land",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Josua führt das Volk zur Ruhe. Der Hebräerbrief spricht von einer Ruhe, die noch kommt.",
+   "erklaerung": "Im Buch Josua gibt Gott dem Volk Israel Ruhe im Land. Der Hebräerbrief sagt: Auf Gottes Volk wartet noch eine andere Ruhe.",
    "nt": [
     {
      "text": "Hebr 4,1–13",
@@ -3098,8 +3106,8 @@
    ],
    "at": [
     {
-     "text": "Jos 1,6",
-     "usfm": "JOS.1.6"
+     "text": "Jos 1,13",
+     "usfm": "JOS.1.13"
     },
     {
      "text": "Jos 21,43–44",
@@ -3112,7 +3120,7 @@
    "gruppe": "Was Jesus bringt",
    "titel": "Josua und Jesus",
    "art": "Anspielung",
-   "erklaerung": "Beide tragen denselben Namen. Er bedeutet: Der HERR ist Rettung.",
+   "erklaerung": "Mose gibt Hoschea, dem Sohn Nuns, einen neuen Namen: Josua. Er bedeutet: Der HERR ist Rettung. Jesus ist auf Griechisch derselbe Name. Der Engel erklärt ihn so: Er wird sein Volk von ihren Sünden retten.",
    "nt": [
     {
      "text": "Mt 1,21",
@@ -3150,7 +3158,7 @@
    "gruppe": "Was Jesus bringt",
    "titel": "Die Kinderlose jubelt",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 54, wenn er von Sara und Hagar spricht.",
+   "erklaerung": "Jesaja tröstet Jerusalem wie eine Frau ohne Kinder: Juble, du wirst viele Kinder haben! Paulus zitiert das, als er von Sara und Hagar erzählt, und sagt der Gemeinde: Ihr seid Kinder des Versprechens, wie Isaak.",
    "nt": [
     {
      "text": "Gal 4,21–31",
@@ -3162,14 +3170,15 @@
      "text": "Jes 54,1",
      "usfm": "ISA.54.1"
     }
-   ]
+   ],
+   "hinweis": "Jesajas Trost gilt Jerusalem und Israel. Paulus redet in Bildern und mitten in einem Streit. Ein Urteil über Jüdinnen und Juden ist das nicht."
   },
   {
    "id": "A-180",
    "gruppe": "Was Jesus bringt",
    "titel": "Tod, wo ist dein Sieg?",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja und Hosea.",
+   "erklaerung": "Jesaja sagt: Gott wird den Tod für immer verschlingen. Hosea fragt: Tod, wo sind deine Seuchen? Paulus macht daraus einen Jubelruf: Gott gibt uns den Sieg durch Jesus Christus.",
    "nt": [
     {
      "text": "1Kor 15,54–57",
@@ -3185,14 +3194,15 @@
      "text": "Hos 13,14",
      "usfm": "HOS.13.14"
     }
-   ]
+   ],
+   "hinweis": "Ob der Satz bei Hosea Rettung oder Drohung ist, wird verschieden gelesen."
   },
   {
    "id": "A-182",
    "gruppe": "Was Jesus bringt",
    "titel": "Wer den Namen anruft",
    "art": "Zitat",
-   "erklaerung": "Petrus und Paulus zitieren Joel.",
+   "erklaerung": "Bei Joel heisst es: Wer den Namen des HERRN anruft, wird gerettet. Petrus zitiert das an Pfingsten. Paulus bezieht es auf Jesus und sagt: Es gilt für alle, für Juden und Griechen.",
    "nt": [
     {
      "text": "Apg 2,21",
@@ -3215,7 +3225,7 @@
    "gruppe": "Was Jesus bringt",
    "titel": "Jetzt ist die Zeit",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 49 und sagt: Jetzt.",
+   "erklaerung": "Bei Jesaja sagt Gott zu seinem Knecht: Zur rechten Zeit habe ich dich erhört, am Tag der Rettung habe ich dir geholfen. Paulus zitiert das und ruft: Jetzt ist diese Zeit!",
    "nt": [
     {
      "text": "2Kor 6,1–2",
@@ -3234,12 +3244,8 @@
    "gruppe": "Was Jesus bringt",
    "titel": "Wasser aus den Quellen",
    "art": "Anspielung",
-   "erklaerung": "Jesaja spricht vom Wasser aus den Quellen der Rettung. Jesus verspricht Wasser, das nie versiegt.",
+   "erklaerung": "Jesaja verspricht: Ihr werdet mit Freude Wasser aus den Quellen der Rettung schöpfen. Jesus sagt zu einer Frau am Brunnen: Wer mein Wasser trinkt, in dem wird es selbst zur Quelle.",
    "nt": [
-    {
-     "text": "Joh 4,10",
-     "usfm": "JHN.4.10"
-    },
     {
      "text": "Joh 4,14",
      "usfm": "JHN.4.14"
@@ -3249,19 +3255,21 @@
     {
      "text": "Jes 12,3",
      "usfm": "ISA.12.3"
-    },
-    {
-     "text": "Jer 2,13",
-     "usfm": "JER.2.13"
     }
-   ]
+   ],
+   "frage": "Womit schöpft man beim Propheten Jesaja Wasser aus den Quellen der Rettung: mit Krügen, mit Helmen oder mit Freude?",
+   "antwort": "Mit Freude. Von einem Krug sagt Jesaja nichts.",
+   "fragestelle": {
+    "text": "Jes 12,3",
+    "usfm": "ISA.12.3"
+   }
   },
   {
    "id": "A-188",
    "gruppe": "Heiliger Geist",
    "titel": "Geist für alle",
    "art": "Zitat",
-   "erklaerung": "Petrus zitiert an Pfingsten Joel.",
+   "erklaerung": "Joel verspricht: Gott giesst seinen Geist über alle aus, über Söhne und Töchter, Alte und Junge, Knechte und Mägde. An Pfingsten sagt Petrus: Das geschieht jetzt.",
    "nt": [
     {
      "text": "Apg 2,16–18",
@@ -3284,7 +3292,7 @@
    "gruppe": "Heiliger Geist",
    "titel": "Was kein Auge gesehen hat",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert frei nach Jesaja 64.",
+   "erklaerung": "Jesaja sagt: Kein Auge hat je einen Gott gesehen wie dich, der denen hilft, die auf ihn warten. Paulus nimmt das frei auf: Kein Auge hat gesehen, was Gott für die bereithält, die ihn lieben.",
    "nt": [
     {
      "text": "1Kor 2,6–10",
@@ -3303,7 +3311,7 @@
    "gruppe": "Gottes Wort",
    "titel": "Gottes Wort bleibt",
    "art": "Zitat",
-   "erklaerung": "Der erste Petrusbrief zitiert Jesaja 40: Gras verdorrt, Gottes Wort bleibt.",
+   "erklaerung": "Jesaja vergleicht die Menschen mit Gras, das verdorrt. Gottes Wort aber bleibt. Der erste Petrusbrief zitiert das und meint damit die gute Nachricht, die seine Leserinnen und Leser gehört haben.",
    "nt": [
     {
      "text": "1Petr 1,23–25",
@@ -3322,7 +3330,7 @@
    "gruppe": "Gottes Wort",
    "titel": "Heute auf ihn hören",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief legt Psalm 95 aus.",
+   "erklaerung": "Psalm 95 erinnert an die Zeit in der Wüste und bittet: Hört heute auf Gott und macht euer Herz nicht hart. Der Hebräerbrief sagt: Dieses Heute gilt immer noch.",
    "nt": [
     {
      "text": "Hebr 3,7–19",
@@ -3345,7 +3353,7 @@
    "gruppe": "Gottes Wort",
    "titel": "Nichts dazutun",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung schliesst mit derselben Warnung wie 5. Mose.",
+   "erklaerung": "Mose sagt zu Israel: Fügt Gottes Worten nichts hinzu und nehmt nichts weg. Am Schluss der Offenbarung steht eine ähnliche Warnung für dieses Buch.",
    "nt": [
     {
      "text": "Offb 22,18–19",
@@ -3368,7 +3376,7 @@
    "gruppe": "Gottes Wort",
    "titel": "Ihr seid Götter",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Psalm 82, als man ihm Gotteslästerung vorwirft.",
+   "erklaerung": "In Psalm 82 sagt Gott: Ihr seid Götter. Als man Jesus Gotteslästerung vorwirft, zitiert er diesen Satz: Wenn die Schrift Menschen so nennt, warum darf er sich dann nicht Gottes Sohn nennen?",
    "nt": [
     {
      "text": "Joh 10,33–36",
@@ -3380,14 +3388,15 @@
      "text": "Ps 82,6",
      "usfm": "PSA.82.6"
     }
-   ]
+   ],
+   "hinweis": "Wen Gott im Psalm anspricht, wird verschieden gelesen: Richter, das Volk Israel oder himmlische Wesen."
   },
   {
    "id": "A-200",
    "gruppe": "Leben der Gemeinde",
    "titel": "Er gibt den Armen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Psalm 112, als er für Jerusalem sammelt.",
+   "erklaerung": "Psalm 112 beschreibt einen Menschen, der Gott ernst nimmt und den Armen gibt. Paulus zitiert ihn, als er in Korinth Geld für die Gemeinde in Jerusalem sammelt.",
    "nt": [
     {
      "text": "2Kor 9,8–11",
@@ -3441,7 +3450,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Zornig, ohne zu sündigen",
    "art": "Zitat",
-   "erklaerung": "Der Epheserbrief zitiert Psalm 4.",
+   "erklaerung": "Psalm 4 rät: Sündigt nicht, denkt im Bett nach und werdet still. Der Epheserbrief rät: Seid zornig, aber sündigt nicht, und lasst die Sonne nicht über eurem Zorn untergehen.",
    "nt": [
     {
      "text": "Eph 4,26–27",
@@ -3461,7 +3470,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Worauf man stolz sein darf",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jeremia: Wer sich rühmt, rühme sich des Herrn.",
+   "erklaerung": "Bei Jeremia sagt Gott: Niemand soll mit Klugheit, Kraft oder Reichtum angeben, höchstens damit, dass er mich kennt. Paulus fasst es kurz: Wer stolz sein will, soll auf den Herrn stolz sein.",
    "nt": [
     {
      "text": "1Kor 1,26–30",
@@ -3484,7 +3493,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Mut trotz Drohung",
    "art": "Zitat",
-   "erklaerung": "Die Gemeinde betet mit Psalm 2 um Mut.",
+   "erklaerung": "Psalm 2 fragt, warum sich Könige gegen Gott und seinen Gesalbten verbünden. Petrus und Johannes sind bedroht worden. Da betet die Gemeinde mit diesem Psalm und bittet Gott um Mut.",
    "nt": [
     {
      "text": "Apg 4,23–30",
@@ -3503,7 +3512,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Ich lasse dich nicht im Stich",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert die Zusage an Israel und Josua.",
+   "erklaerung": "Gott verspricht Israel und Josua: Ich lasse dich nicht im Stich. Der Hebräerbrief gibt dieses Versprechen weiter, als es ums Geld geht: Seid zufrieden mit dem, was ihr habt.",
    "nt": [
     {
      "text": "Hebr 13,5–6",
@@ -3532,9 +3541,9 @@
   {
    "id": "A-208",
    "gruppe": "Leben der Gemeinde",
-   "titel": "Demut",
+   "titel": "Sich nicht vordrängen",
    "art": "Zitat",
-   "erklaerung": "Jesus sagt, wer sich selbst klein macht, werde gross. Jakobus und Petrus zitieren dazu die Sprüche.",
+   "erklaerung": "Die Sprüche raten, sich beim König nicht vorzudrängen. Jesus sagt: Wer sich selbst klein macht, wird gross gemacht. Der Jakobusbrief und der erste Petrusbrief zitieren die Sprüche: Gott stellt sich gegen die Stolzen, den Bescheidenen hilft er.",
    "nt": [
     {
      "text": "Lk 14,11",
@@ -3570,7 +3579,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Gott erzieht",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert die Sprüche für bedrängte Christen.",
+   "erklaerung": "Die Sprüche vergleichen Gott mit einem Vater, der sein Kind zurechtweist, weil er es lieb hat. Der Hebräerbrief macht damit Menschen Mut, die es wegen ihres Glaubens schwer haben.",
    "nt": [
     {
      "text": "Hebr 12,5–11",
@@ -3582,14 +3591,15 @@
      "text": "Spr 3,11–12",
      "usfm": "PRO.3.11-PRO.3.12"
     }
-   ]
+   ],
+   "hinweis": "In Hebr 12,6 ist auch von Schlägen die Rede. Kinder darf niemand schlagen. Wirst du geschlagen, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht)."
   },
   {
    "id": "A-210",
    "gruppe": "Leben der Gemeinde",
    "titel": "Aus Glauben leben",
    "art": "Zitat",
-   "erklaerung": "Paulus und der Hebräerbrief zitieren Habakuk.",
+   "erklaerung": "Habakuk wartet auf Gottes Antwort und hört: Der Gerechte wird durch seinen Glauben leben. Paulus sagt damit: Vor Gott zählt der Glaube. Der Hebräerbrief macht damit Mut, nicht aufzugeben.",
    "nt": [
     {
      "text": "Röm 1,17",
@@ -3617,7 +3627,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Der Gerechte wird knapp gerettet",
    "art": "Zitat",
-   "erklaerung": "Der erste Petrusbrief zitiert die Sprüche.",
+   "erklaerung": "Die Sprüche sagen: Gute und böse Menschen erleben schon auf der Erde die Folgen ihres Tuns. Der erste Petrusbrief nimmt den Satz auf für Menschen, die leiden, weil sie zu Christus gehören. Er rät ihnen: Vertraut euch Gott an.",
    "nt": [
     {
      "text": "1Petr 4,12–19",
@@ -3630,7 +3640,7 @@
      "usfm": "PRO.11.31"
     }
    ],
-   "hinweis": "Der Petrusbrief folgt der griechischen Fassung, die vom Hebräischen abweicht."
+   "hinweis": "Der Petrusbrief folgt der griechischen Fassung: «Der Gerechte wird knapp gerettet.» Im Hebräischen steht: «Dem Gerechten wird auf der Erde vergolten.»"
   },
   {
    "id": "A-212",
@@ -3656,7 +3666,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Vor Gott und Menschen",
    "art": "Anspielung",
-   "erklaerung": "Paulus nimmt einen Satz aus den Sprüchen auf, als es um Geld geht.",
+   "erklaerung": "Die Sprüche sagen: Bleib gütig und treu, dann findest du Zustimmung bei Gott und den Menschen. Paulus nimmt das auf, als er Geld für andere sammelt: Es soll ehrlich zugehen, vor Gott und vor den Menschen.",
    "nt": [
     {
      "text": "2Kor 8,21",
@@ -3673,9 +3683,9 @@
   {
    "id": "A-214",
    "gruppe": "Leben der Gemeinde",
-   "titel": "Füsse der Freudenboten",
+   "titel": "Gute Nachricht über die Berge",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert: Wie schön sind die Füsse derer, die Gutes melden.",
+   "erklaerung": "Bei Jesaja läuft ein Bote über die Berge und bringt Jerusalem die Nachricht vom Frieden. Sogar seine Füsse sind schön. Paulus zitiert das für die Menschen, die von Jesus erzählen.",
    "nt": [
     {
      "text": "Röm 10,15",
@@ -3691,14 +3701,20 @@
      "text": "Nah 2,1",
      "usfm": "NAM.1.15"
     }
-   ]
+   ],
+   "frage": "Ein Bote bringt gute Nachricht. Was findet Jesaja an ihm besonders schön: die Stimme, die Füsse oder den Hut?",
+   "antwort": "Die Füsse. Sie kommen über die Berge gelaufen.",
+   "fragestelle": {
+    "text": "Jes 52,7",
+    "usfm": "ISA.52.7"
+   }
   },
   {
    "id": "A-215",
    "gruppe": "Leben der Gemeinde",
    "titel": "Meine Geschwister",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief legt Jesus Worte aus Psalm 22 und Jesaja in den Mund.",
+   "erklaerung": "In Psalm 22 will ein Beter seinen Geschwistern von Gott erzählen. Jesaja steht da mit den Kindern, die Gott ihm gegeben hat. Der Hebräerbrief legt beide Sätze Jesus in den Mund: Er schämt sich nicht, Menschen seine Geschwister zu nennen.",
    "nt": [
     {
      "text": "Hebr 2,11–13",
@@ -3719,17 +3735,13 @@
   {
    "id": "A-216",
    "gruppe": "Leben der Gemeinde",
-   "titel": "Gott wohnt bei den Menschen",
+   "titel": "Das Wort zeltet bei uns",
    "art": "Anspielung",
-   "erklaerung": "Johannes schreibt, das Wort habe unter uns gezeltet. Das erinnert an das Zelt in der Wüste.",
+   "erklaerung": "In der Wüste wohnt Gott in einem Zelt mitten unter Israel. Johannes nennt Jesus «das Wort» und schreibt, es habe unter uns gewohnt. Auf Griechisch steht da: gezeltet.",
    "nt": [
     {
      "text": "Joh 1,14",
      "usfm": "JHN.1.14"
-    },
-    {
-     "text": "Offb 21,1–3",
-     "usfm": "REV.21.1-REV.21.3"
     }
    ],
    "at": [
@@ -3744,14 +3756,6 @@
     {
      "text": "2Mo 40,34",
      "usfm": "EXO.40.34"
-    },
-    {
-     "text": "3Mo 26,11–12",
-     "usfm": "LEV.26.11-LEV.26.12"
-    },
-    {
-     "text": "Sach 2,14",
-     "usfm": "ZEC.2.10"
     }
    ]
   },
@@ -3760,7 +3764,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Ich will unter ihnen wohnen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 3. Mose und Hesekiel und nennt die Gemeinde Gottes Tempel.",
+   "erklaerung": "In 3. Mose und bei Hesekiel verspricht Gott, bei seinem Volk Israel zu wohnen. Paulus zitiert das und nennt die Gemeinde Gottes Tempel.",
    "nt": [
     {
      "text": "2Kor 6,16",
@@ -3799,7 +3803,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Nicht mein Volk, mein Volk",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Hosea und deutet es auf Nichtjuden.",
+   "erklaerung": "Hosea muss seinen Sohn «Nicht mein Volk» nennen. Dann verspricht Gott: Ihr werdet wieder Kinder des lebendigen Gottes heissen. Paulus zitiert das für Menschen aus den anderen Völkern, die Gott auch ruft.",
    "nt": [
     {
      "text": "Röm 9,23–26",
@@ -3831,7 +3835,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Liebe deckt vieles zu",
    "art": "Anspielung",
-   "erklaerung": "Der erste Petrusbrief nimmt einen Spruch auf.",
+   "erklaerung": "In den Sprüchen heisst es: Hass weckt Streit, Liebe deckt alles Unrecht zu. Der erste Petrusbrief nimmt das auf und bittet: Habt einander von Herzen lieb.",
    "nt": [
     {
      "text": "1Petr 4,8",
@@ -3843,14 +3847,15 @@
      "text": "Spr 10,12",
      "usfm": "PRO.10.12"
     }
-   ]
+   ],
+   "hinweis": "Zudecken heisst nicht verschweigen. Tut dir jemand weh, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht)."
   },
   {
    "id": "A-224",
    "gruppe": "Leben der Gemeinde",
    "titel": "Zwei werden eins",
    "art": "Zitat",
-   "erklaerung": "Jesus antwortet auf die Frage nach der Scheidung mit 1. Mose 1 und 2.",
+   "erklaerung": "In 1. Mose schafft Gott Mann und Frau, und die zwei werden eins. Jesus zitiert das, als man ihn nach der Scheidung fragt, und sagt: Was Gott verbunden hat, soll der Mensch nicht trennen.",
    "nt": [
     {
      "text": "Mt 19,4–6",
@@ -3859,10 +3864,6 @@
     {
      "text": "Mk 10,6–9",
      "usfm": "MRK.10.6-MRK.10.9"
-    },
-    {
-     "text": "1Kor 6,16",
-     "usfm": "1CO.6.16"
     }
    ],
    "at": [
@@ -3874,14 +3875,15 @@
      "text": "1Mo 2,24",
      "usfm": "GEN.2.24"
     }
-   ]
+   ],
+   "hinweis": "Trennen sich Eltern, sind die Kinder nicht schuld daran. Kirchen gehen mit Scheidung verschieden um."
   },
   {
    "id": "A-230",
    "gruppe": "Leben der Gemeinde",
    "titel": "Das Buch mit den Namen",
    "art": "Anspielung",
-   "erklaerung": "Mose spricht von Gottes Buch, Daniel auch. Die Offenbarung nennt es Buch des Lebens.",
+   "erklaerung": "Mose spricht von einem Buch, das Gott geschrieben hat, Daniel auch. Jesus sagt seinen Jüngern: Eure Namen sind im Himmel aufgeschrieben. Die Offenbarung nennt es das Buch des Lebens.",
    "nt": [
     {
      "text": "Lk 10,20",
@@ -3916,7 +3918,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Aus der Wüste lernen",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Paulus erzählt vom Zug durch die Wüste und sagt: Das ist für uns aufgeschrieben.",
+   "erklaerung": "In der Wüste murrt das Volk Israel und will zurück nach Ägypten. Paulus erinnert an solche Geschichten und sagt: Sie sind aufgeschrieben, um uns zu warnen.",
    "nt": [
     {
      "text": "1Kor 10,5–13",
@@ -3925,8 +3927,16 @@
    ],
    "at": [
     {
+     "text": "2Mo 32,6",
+     "usfm": "EXO.32.6"
+    },
+    {
      "text": "4Mo 14,1–45",
      "usfm": "NUM.14.1-NUM.14.45"
+    },
+    {
+     "text": "4Mo 21,5–9",
+     "usfm": "NUM.21.5-NUM.21.9"
     }
    ]
   },
@@ -3935,7 +3945,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Den Feind satt machen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert die Sprüche: Gib deinem Feind zu essen.",
+   "erklaerung": "In den Sprüchen steht: Hat dein Feind Hunger, gib ihm zu essen. Paulus zitiert das und sagt: Besiege das Böse mit Gutem.",
    "nt": [
     {
      "text": "Röm 12,20–21",
@@ -3947,14 +3957,15 @@
      "text": "Spr 25,21–22",
      "usfm": "PRO.25.21-PRO.25.22"
     }
-   ]
+   ],
+   "hinweis": "Was die glühenden Kohlen auf dem Kopf des Feindes bedeuten, wird verschieden gelesen. Vielleicht meint das Bild, dass er sich schämt."
   },
   {
    "id": "A-233",
    "gruppe": "Leben der Gemeinde",
    "titel": "Hiobs Ausdauer",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jakobus nennt Hiob als Beispiel für Ausdauer.",
+   "erklaerung": "Hiob verliert fast alles. Er klagt laut, aber er hält an Gott fest. Jakobus nennt ihn als Beispiel für Ausdauer und sagt: Gott hat ein Herz voll Erbarmen.",
    "nt": [
     {
      "text": "Jak 5,11",
@@ -3978,14 +3989,20 @@
      "text": "Hiob 42,10–17",
      "usfm": "JOB.42.10-JOB.42.17"
     }
-   ]
+   ],
+   "frage": "Am Schluss hat Hiob mehr Tiere als am Anfang. Wie viele Kamele sind es: 6, 60 oder 6000?",
+   "antwort": "6000. Dazu kommen 14 000 Schafe.",
+   "fragestelle": {
+    "text": "Hiob 42,12",
+    "usfm": "JOB.42.12"
+   }
   },
   {
    "id": "A-235",
    "gruppe": "Leben der Gemeinde",
    "titel": "Elijas Gebet",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jakobus sagt: Elija war ein Mensch wie wir, und er betete.",
+   "erklaerung": "Elija kündigt an, dass kein Regen fällt. Jahre später kauert er auf dem Berg Karmel, bis eine kleine Wolke kommt. Jakobus sagt: Er war ein Mensch wie wir. Er betete, und der Regen blieb aus und kam wieder.",
    "nt": [
     {
      "text": "Jak 5,15–18",
@@ -4005,14 +4022,20 @@
      "text": "1Kön 18,41–46",
      "usfm": "1KI.18.41-1KI.18.46"
     }
-   ]
+   ],
+   "frage": "Elija wartet auf dem Berg Karmel auf Regen. Wo hat er dabei sein Gesicht: im Wind, im Gras oder zwischen den Knien?",
+   "antwort": "Zwischen den Knien. Nach dem Regen muss sein Diener Ausschau halten.",
+   "fragestelle": {
+    "text": "1Kön 18,42",
+    "usfm": "1KI.18.42"
+   }
   },
   {
    "id": "A-237",
    "gruppe": "Leben der Gemeinde",
    "titel": "Gott lieben",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert das Höre Israel als wichtigstes Gebot.",
+   "erklaerung": "«Höre, Israel» ist bis heute ein wichtiges jüdisches Gebet. Es geht weiter: Liebe Gott mit ganzem Herzen. Für Jesus ist das das wichtigste Gebot. Bei Lukas sagt es ein Gesetzeslehrer auf, und Jesus gibt ihm recht.",
    "nt": [
     {
      "text": "Mt 22,37",
@@ -4029,8 +4052,8 @@
    ],
    "at": [
     {
-     "text": "5Mo 6,5",
-     "usfm": "DEU.6.5"
+     "text": "5Mo 6,4–5",
+     "usfm": "DEU.6.4-DEU.6.5"
     }
    ]
   },
@@ -4039,7 +4062,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Den Nächsten lieben",
    "art": "Zitat",
-   "erklaerung": "Jesus stellt 3. Mose 19 daneben. Dort gilt es auch dem Fremden.",
+   "erklaerung": "In 3. Mose steht: Liebe deinen Nächsten wie dich selbst. Etwas später gilt das auch für den Fremden. Jesus stellt diesen Satz gleich neben das Gebot, Gott zu lieben. Auch der Jakobusbrief zitiert ihn.",
    "nt": [
     {
      "text": "Mt 22,39",
@@ -4074,7 +4097,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Könige und Priester",
    "art": "Anspielung",
-   "erklaerung": "Der erste Petrusbrief nennt die Gemeinde königliche Priesterschaft. So nennt 2. Mose das Volk Israel am Sinai.",
+   "erklaerung": "Am Sinai sagt Gott zu Israel: Ihr sollt für mich ein Königreich von Priestern sein. Der erste Petrusbrief und die Offenbarung sagen es auch von den Menschen, die zu Jesus gehören.",
    "nt": [
     {
      "text": "1Petr 2,5",
@@ -4105,7 +4128,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Dem Ochsen das Maul nicht verbinden",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 5. Mose: Wer arbeitet, soll davon leben.",
+   "erklaerung": "Ein Ochse, der Getreide drischt, soll dabei fressen dürfen. So steht es in 5. Mose. Paulus schliesst daraus: Auch wer für die Gemeinde arbeitet, soll davon leben können.",
    "nt": [
     {
      "text": "1Kor 9,7–12",
@@ -4121,14 +4144,20 @@
      "text": "5Mo 25,4",
      "usfm": "DEU.25.4"
     }
-   ]
+   ],
+   "frage": "Bei welcher Arbeit soll man einem Ochsen das Maul nicht zubinden: beim Pflügen, beim Dreschen oder beim Singen?",
+   "antwort": "Beim Dreschen. Paulus findet: Wer arbeitet, soll auch davon leben.",
+   "fragestelle": {
+    "text": "5Mo 25,4",
+    "usfm": "DEU.25.4"
+   }
   },
   {
    "id": "A-243",
    "gruppe": "Leben der Gemeinde",
    "titel": "Wie Schafe zum Schlachten",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Psalm 44, eine Klage, und sagt: Nichts trennt uns.",
+   "erklaerung": "Psalm 44 klagt: Wir werden behandelt wie Schafe, die man schlachtet. Paulus zitiert das und sagt: Nichts kann uns von Gottes Liebe trennen.",
    "nt": [
     {
      "text": "Röm 8,35–39",
@@ -4147,7 +4176,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Leuchten wie Sterne",
    "art": "Anspielung",
-   "erklaerung": "Paulus und Jesus nehmen Daniels Bild vom Leuchten auf.",
+   "erklaerung": "Daniel sagt: Wer andere zum Guten führt, wird leuchten wie die Sterne. Jesus sagt: Die Gerechten werden leuchten wie die Sonne. Paulus schreibt der Gemeinde: Ihr leuchtet wie Lichter in der Welt.",
    "nt": [
     {
      "text": "Mt 13,43",
@@ -4170,7 +4199,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Die es nie gehört haben",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 52, um seine Reisen zu erklären.",
+   "erklaerung": "Bei Jesaja staunen Völker und Könige über Gottes Knecht, von dem sie noch nie gehört haben. Paulus zitiert das, weil er dorthin reisen will, wo noch niemand von Christus weiss.",
    "nt": [
     {
      "text": "Röm 15,20–21",
@@ -4189,7 +4218,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Fremde Sprachen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 28.",
+   "erklaerung": "Jesaja warnt: Weil das Volk nicht zuhört, wird Gott durch eine fremde Sprache zu ihm reden. Paulus zitiert das, als in Korinth viele in Sprachen reden, die niemand versteht. Er möchte, dass man im Gottesdienst versteht, was gesagt wird.",
    "nt": [
     {
      "text": "1Kor 14,21–25",
@@ -4209,7 +4238,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Gerade Wege",
    "art": "Anspielung",
-   "erklaerung": "Der Hebräerbrief nimmt einen Satz aus den Sprüchen auf.",
+   "erklaerung": "Die Sprüche raten: Mach den Weg für deine Füsse eben. Der Hebräerbrief sagt es müden Menschen: Geht auf geraden Wegen, damit gesund wird, was lahm ist.",
    "nt": [
     {
      "text": "Hebr 12,12–13",
@@ -4232,7 +4261,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Ein Nachfolger für Judas",
    "art": "Zitat",
-   "erklaerung": "Petrus zitiert zwei Psalmen.",
+   "erklaerung": "In zwei Psalmen wünscht ein Beter seinen Feinden: Ihr Platz soll leer bleiben, ein anderer soll ihr Amt bekommen. Petrus zitiert das nach dem Tod von Judas. Darum sucht die Gemeinde einen Nachfolger.",
    "nt": [
     {
      "text": "Apg 1,20–21",
@@ -4255,22 +4284,14 @@
    "gruppe": "Neue Welt",
    "titel": "Neuer Himmel, neue Erde",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung nimmt Jesajas Verheissung auf.",
+   "erklaerung": "Bei Jesaja verspricht Gott einen neuen Himmel und eine neue Erde, und in Jerusalem soll niemand mehr weinen. In der Offenbarung sieht Johannes den neuen Himmel, die neue Erde und ein neues Jerusalem.",
    "nt": [
     {
-     "text": "Offb 21,1–8",
-     "usfm": "REV.21.1-REV.21.8"
+     "text": "Offb 21,1–5",
+     "usfm": "REV.21.1-REV.21.5"
     }
    ],
    "at": [
-    {
-     "text": "Jes 42,9",
-     "usfm": "ISA.42.9"
-    },
-    {
-     "text": "Jes 48,6",
-     "usfm": "ISA.48.6"
-    },
     {
      "text": "Jes 65,17–19",
      "usfm": "ISA.65.17-ISA.65.19"
@@ -4295,8 +4316,8 @@
    ],
    "at": [
     {
-     "text": "Hes 48,30–31",
-     "usfm": "EZK.48.30-EZK.48.31"
+     "text": "Hes 48,30–35",
+     "usfm": "EZK.48.30-EZK.48.35"
     }
    ]
   },
@@ -4305,7 +4326,7 @@
    "gruppe": "Neue Welt",
    "titel": "Gott bei den Menschen",
    "art": "Anspielung",
-   "erklaerung": "Die alte Zusage «Ich will unter ihnen wohnen» steht am Ende der Bibel wieder.",
+   "erklaerung": "In der Wüste und durch die Propheten verspricht Gott Israel: Ich will unter euch wohnen. Fast am Schluss der Bibel kommt das wieder. Eine Stimme ruft: Das Zelt Gottes ist bei den Menschen!",
    "nt": [
     {
      "text": "Offb 21,1–3",
@@ -4318,32 +4339,12 @@
    ],
    "at": [
     {
-     "text": "2Mo 25,8",
-     "usfm": "EXO.25.8"
-    },
-    {
      "text": "2Mo 29,45–46",
      "usfm": "EXO.29.45-EXO.29.46"
     },
     {
-     "text": "2Mo 40,34",
-     "usfm": "EXO.40.34"
-    },
-    {
      "text": "3Mo 26,11–12",
      "usfm": "LEV.26.11-LEV.26.12"
-    },
-    {
-     "text": "Hes 11,20",
-     "usfm": "EZK.11.20"
-    },
-    {
-     "text": "Hes 36,28",
-     "usfm": "EZK.36.28"
-    },
-    {
-     "text": "Hes 37,23",
-     "usfm": "EZK.37.23"
     },
     {
      "text": "Hes 37,27",
@@ -4352,10 +4353,6 @@
     {
      "text": "Sach 2,14",
      "usfm": "ZEC.2.10"
-    },
-    {
-     "text": "Sach 8,8",
-     "usfm": "ZEC.8.8"
     }
    ]
   },
@@ -4364,7 +4361,7 @@
    "gruppe": "Neue Welt",
    "titel": "Zeichen auf der Stirn",
    "art": "Anspielung",
-   "erklaerung": "Hesekiel sieht ein Schutzzeichen auf der Stirn. Die Offenbarung nimmt es auf.",
+   "erklaerung": "Hesekiel sieht: Wer über das Unrecht in Jerusalem trauert, bekommt ein Zeichen auf die Stirn und wird verschont. In der Offenbarung bekommen die Diener Gottes ein Siegel auf die Stirn, das sie schützt.",
    "nt": [
     {
      "text": "Offb 7,1–3",
@@ -4384,14 +4381,15 @@
      "text": "Hes 9,4",
      "usfm": "EZK.9.4"
     }
-   ]
+   ],
+   "hinweis": "Dass das Zeichen schützt, steht in Hes 9,6. Dort werden die anderen Menschen in der Stadt getötet, auch Kinder."
   },
   {
    "id": "A-262",
    "gruppe": "Neue Welt",
    "titel": "Ein Reich für die Heiligen",
    "art": "Anspielung",
-   "erklaerung": "Daniel sieht, wie die Heiligen das Reich empfangen. Die Offenbarung nimmt es auf.",
+   "erklaerung": "Daniel hört: Die Heiligen des Höchsten bekommen das Reich, für immer. In der Offenbarung steht von den Dienern Gottes: Sie werden für immer regieren.",
    "nt": [
     {
      "text": "Offb 22,5",
@@ -4414,7 +4412,7 @@
    "gruppe": "Neue Welt",
    "titel": "Keine Tränen mehr",
    "art": "Zitat",
-   "erklaerung": "Jesaja 25 sagt, Gott wische die Tränen ab. Paulus und die Offenbarung greifen es auf.",
+   "erklaerung": "Bei Jesaja verschlingt Gott den Tod für immer und wischt die Tränen von allen Gesichtern. Paulus zitiert den Satz vom Tod, die Offenbarung nimmt den Satz von den Tränen auf.",
    "nt": [
     {
      "text": "1Kor 15,54–57",
@@ -4441,7 +4439,7 @@
    "gruppe": "Neue Welt",
    "titel": "Kein Hunger, kein Durst",
    "art": "Anspielung",
-   "erklaerung": "Die Offenbarung nimmt Jesajas Worte für die Heimkehrenden auf.",
+   "erklaerung": "Jesaja verspricht Menschen, die aus der Gefangenschaft heimkehren: Sie werden weder Hunger noch Durst haben, Gott führt sie zu Wasserquellen. Die Offenbarung sagt das von denen, die aus grosser Not kommen und vor Gottes Thron stehen.",
    "nt": [
     {
      "text": "Offb 7,16–17",
@@ -4460,12 +4458,8 @@
    "gruppe": "Neue Welt",
    "titel": "Keine Sonne nötig",
    "art": "Anspielung",
-   "erklaerung": "Jesaja 60 sagt, Gott selbst werde das Licht sein. Die Offenbarung sagt es von der Stadt.",
+   "erklaerung": "Bei Jesaja hört Jerusalem: Du brauchst weder Sonne noch Mond, Gott selbst ist dein Licht. Deine Tore stehen immer offen. In der Offenbarung ist das neue Jerusalem genau so.",
    "nt": [
-    {
-     "text": "Offb 7,16–17",
-     "usfm": "REV.7.16-REV.7.17"
-    },
     {
      "text": "Offb 21,23–26",
      "usfm": "REV.21.23-REV.21.26"
@@ -4476,10 +4470,6 @@
     }
    ],
    "at": [
-    {
-     "text": "Jes 49,10",
-     "usfm": "ISA.49.10"
-    },
     {
      "text": "Jes 60,3",
      "usfm": "ISA.60.3"
@@ -4507,7 +4497,7 @@
    "gruppe": "Neue Welt",
    "titel": "Edelsteine der neuen Stadt",
    "art": "Anspielung",
-   "erklaerung": "Die Stadt ist aus Edelsteinen gebaut, wie Jesaja sie beschreibt.",
+   "erklaerung": "Bei Jesaja tröstet Gott Jerusalem: Ich baue dich mit Edelsteinen wieder auf. In der Offenbarung schmücken zwölf Sorten Edelsteine die Grundmauern der neuen Stadt. Zwölf Edelsteine trug auch der Hohepriester auf der Brust.",
    "nt": [
     {
      "text": "Offb 21,18–21",
@@ -4523,7 +4513,13 @@
      "text": "2Mo 28,17–20",
      "usfm": "EXO.28.17-EXO.28.20"
     }
-   ]
+   ],
+   "frage": "Die neue Stadt in der Offenbarung hat zwölf Tore. Woraus ist jedes gemacht: aus einer Eiche, einer Perle oder einem Eisblock?",
+   "antwort": "Aus einer einzigen Perle.",
+   "fragestelle": {
+    "text": "Offb 21,21",
+    "usfm": "REV.21.21"
+   }
   },
   {
    "id": "A-268",
@@ -4552,47 +4548,33 @@
    "erklaerung": "Hesekiel sieht am Fluss Bäume mit Blättern zum Heilen. Die Offenbarung übernimmt das Bild.",
    "nt": [
     {
-     "text": "Offb 21,6",
-     "usfm": "REV.21.6"
-    },
-    {
      "text": "Offb 22,1–2",
      "usfm": "REV.22.1-REV.22.2"
-    },
-    {
-     "text": "Offb 22,17",
-     "usfm": "REV.22.17"
     }
    ],
    "at": [
     {
-     "text": "Hes 47,1–6",
-     "usfm": "EZK.47.1-EZK.47.6"
-    },
-    {
      "text": "Hes 47,12",
      "usfm": "EZK.47.12"
-    },
-    {
-     "text": "Joel 4,18",
-     "usfm": "JOL.3.18"
-    },
-    {
-     "text": "Sach 14,8",
-     "usfm": "ZEC.14.8"
     }
-   ]
+   ],
+   "frage": "Wie oft trägt der Baum des Lebens in der Offenbarung Früchte: einmal im Jahr, jeden Monat oder jeden Tag?",
+   "antwort": "Jeden Monat, also zwölfmal.",
+   "fragestelle": {
+    "text": "Offb 22,2",
+    "usfm": "REV.22.2"
+   }
   },
   {
    "id": "A-270",
    "gruppe": "Neue Welt",
    "titel": "Das grosse Festessen",
    "art": "Anspielung",
-   "erklaerung": "Jesaja sieht ein Festmahl für alle Völker. Die Offenbarung spricht vom Hochzeitsmahl.",
+   "erklaerung": "Bei Jesaja deckt Gott allen Völkern den Tisch zu einem grossen Fest. Jesus erzählt von einem Gastgeber, der Arme, Blinde und Lahme holen lässt, bis sein Haus voll ist. Die Offenbarung spricht vom Hochzeitsmahl des Lammes.",
    "nt": [
     {
-     "text": "Mt 22,2–10",
-     "usfm": "MAT.22.2-MAT.22.10"
+     "text": "Lk 14,15–23",
+     "usfm": "LUK.14.15-LUK.14.23"
     },
     {
      "text": "Offb 19,6–9",
@@ -4615,7 +4597,7 @@
    "gruppe": "Zelt und Tempel",
    "titel": "Nach dem Muster vom Berg",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert 2. Mose: Das Zelt ist ein Abbild.",
+   "erklaerung": "Auf dem Berg zeigt Gott Mose ein Muster: Genau so soll er das heilige Zelt bauen. Der Hebräerbrief zitiert das und sagt: Das Zelt ist ein Abbild von etwas im Himmel.",
    "nt": [
     {
      "text": "Hebr 8,5",
@@ -4638,7 +4620,7 @@
    "gruppe": "Zelt und Tempel",
    "titel": "Haus des Gebets",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Jesaja und Jeremia, als er Händler aus dem Tempel treibt.",
+   "erklaerung": "Bei Jesaja nennt Gott sein Haus ein Haus des Gebets für alle Völker. Bei Jeremia fragt er, ob es eine Räuberhöhle geworden ist. Jesus zitiert beides, als er Händler aus dem Tempel treibt.",
    "nt": [
     {
      "text": "Mt 21,12–13",
@@ -4649,8 +4631,8 @@
      "usfm": "MRK.11.15-MRK.11.17"
     },
     {
-     "text": "Lk 19,44–46",
-     "usfm": "LUK.19.44-LUK.19.46"
+     "text": "Lk 19,45–46",
+     "usfm": "LUK.19.45-LUK.19.46"
     }
    ],
    "at": [
@@ -4669,7 +4651,7 @@
    "gruppe": "Zelt und Tempel",
    "titel": "Eifer für dein Haus",
    "art": "Zitat",
-   "erklaerung": "Den Jüngern fällt Psalm 69 ein.",
+   "erklaerung": "In Psalm 69 sagt jemand zu Gott: Der Eifer für dein Haus frisst mich auf. Daran denken die Jünger, als Jesus die Händler aus dem Tempel treibt.",
    "nt": [
     {
      "text": "Joh 2,14–17",
@@ -4688,7 +4670,7 @@
    "gruppe": "Zelt und Tempel",
    "titel": "Stimme aus der Wolke",
    "art": "Anspielung",
-   "erklaerung": "Bei der Verklärung spricht Gott aus einer Wolke, wie am Zelt und im Tempel.",
+   "erklaerung": "Am Sinai ruft Gott Mose aus einer Wolke. Eine Wolke liegt auch über dem Zelt in der Wüste und füllt Salomos neuen Tempel. Bei Jesus auf dem Berg kommt wieder eine Stimme aus der Wolke: Das ist mein geliebter Sohn.",
    "nt": [
     {
      "text": "Mt 17,5",
@@ -4705,6 +4687,10 @@
    ],
    "at": [
     {
+     "text": "2Mo 24,15–16",
+     "usfm": "EXO.24.15-EXO.24.16"
+    },
+    {
      "text": "2Mo 40,34–38",
      "usfm": "EXO.40.34-EXO.40.38"
     },
@@ -4715,10 +4701,6 @@
     {
      "text": "2Chr 5,13–14",
      "usfm": "2CH.5.13-2CH.5.14"
-    },
-    {
-     "text": "2Chr 7,1–3",
-     "usfm": "2CH.7.1-2CH.7.3"
     }
    ]
   },
@@ -4727,7 +4709,7 @@
    "gruppe": "Opfer und Gesetz",
    "titel": "Jedes Jahr wieder",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Der Hebräerbrief vergleicht den jährlichen Versöhnungstag mit Jesu einmaliger Tat.",
+   "erklaerung": "Am Versöhnungstag, einmal im Jahr, bringt der Hohepriester Opfer, damit das Volk von seiner Schuld frei wird. Der Hebräerbrief sagt: Jesus hat sich selbst gegeben, ein für alle Mal.",
    "nt": [
     {
      "text": "Hebr 7,27",
@@ -4748,25 +4730,22 @@
    ],
    "at": [
     {
-     "text": "2Mo 29,36–42",
-     "usfm": "EXO.29.36-EXO.29.42"
-    },
-    {
-     "text": "3Mo 1,1–7,38",
-     "usfm": "LEV.1.1-LEV.7.38"
+     "text": "2Mo 29,38–42",
+     "usfm": "EXO.29.38-EXO.29.42"
     },
     {
      "text": "3Mo 16,1–34",
      "usfm": "LEV.16.1-LEV.16.34"
     }
-   ]
+   ],
+   "hinweis": "Jüdinnen und Juden feiern den Versöhnungstag (Jom Kippur) bis heute, mit Fasten und Beten."
   },
   {
    "id": "A-279",
    "gruppe": "Opfer und Gesetz",
    "titel": "Barmherzigkeit statt Opfer",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Hosea zweimal.",
+   "erklaerung": "Bei Hosea sagt Gott: Ich will Barmherzigkeit, nicht Opfer. Jesus zitiert das zweimal, als sich jemand beschwert: weil er mit Zöllnern isst und weil seine hungrigen Jünger am Sabbat Ähren abreissen.",
    "nt": [
     {
      "text": "Mt 9,13",
@@ -4789,7 +4768,7 @@
    "gruppe": "Opfer und Gesetz",
    "titel": "Das Wort ist dir nahe",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 5. Mose 30 und deutet es auf Christus.",
+   "erklaerung": "Mose sagt zu Israel: Gottes Gebot ist nicht zu schwer und nicht weit weg. Du hast das Wort im Mund und im Herzen. Paulus zitiert das und deutet es auf Christus, von dem er erzählt.",
    "nt": [
     {
      "text": "Röm 10,5–13",
@@ -4821,7 +4800,7 @@
    "gruppe": "Opfer und Gesetz",
    "titel": "Liebe erfüllt das Gesetz",
    "art": "Zitat",
-   "erklaerung": "Paulus fasst die Gebote mit 3. Mose 19 zusammen.",
+   "erklaerung": "Nicht töten, nicht stehlen: Solche Gebote stehen in 2. und 5. Mose. Paulus sagt: Sie stecken alle in einem Satz aus 3. Mose: Liebe deinen Nächsten wie dich selbst.",
    "nt": [
     {
      "text": "Mt 22,39–40",
@@ -4860,7 +4839,7 @@
    "gruppe": "Menschen und Schuld",
    "titel": "Keiner ist gerecht",
    "art": "Zitat",
-   "erklaerung": "Paulus reiht Psalmworte und Jesaja aneinander.",
+   "erklaerung": "In den Psalmen und bei Jesaja klagen Menschen über Lüge und Gewalt. Paulus reiht viele solche Sätze aneinander und sagt: Alle haben Schuld, Juden genauso wie Nichtjuden.",
    "nt": [
     {
      "text": "Röm 3,9–23",
@@ -4907,7 +4886,7 @@
    "gruppe": "Menschen und Schuld",
    "titel": "Nur mit den Lippen",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert Jesaja im Streit über Reinheitsregeln.",
+   "erklaerung": "Bei Jesaja klagt Gott: Dieses Volk ehrt mich mit den Lippen, aber sein Herz ist weit weg. Jesus zitiert das, als man ihn fragt, warum seine Jünger mit ungewaschenen Händen essen.",
    "nt": [
     {
      "text": "Mt 15,7–9",
@@ -4930,7 +4909,7 @@
    "gruppe": "Menschen und Schuld",
    "titel": "Bileam",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Petrus- und Judasbrief nennen ihn als Beispiel für Gier.",
+   "erklaerung": "König Balak holt Bileam, damit er Israel verflucht. Unterwegs redet seine Eselin mit ihm. Der zweite Petrusbrief erinnert daran und nennt Bileam geldgierig, der Judasbrief auch. In der Offenbarung ist er ein schlechter Ratgeber.",
    "nt": [
     {
      "text": "2Petr 2,15–16",
@@ -4951,16 +4930,12 @@
      "usfm": "NUM.22.4-NUM.22.6"
     },
     {
+     "text": "4Mo 22,21–34",
+     "usfm": "NUM.22.21-NUM.22.34"
+    },
+    {
      "text": "4Mo 25,1–3",
      "usfm": "NUM.25.1-NUM.25.3"
-    },
-    {
-     "text": "4Mo 31,8",
-     "usfm": "NUM.31.8"
-    },
-    {
-     "text": "4Mo 31,16",
-     "usfm": "NUM.31.16"
     }
    ]
   },
@@ -4969,7 +4944,7 @@
    "gruppe": "Menschen und Schuld",
    "titel": "Der Hund und sein Erbrochenes",
    "art": "Zitat",
-   "erklaerung": "Der zweite Petrusbrief zitiert ein derbes Sprichwort.",
+   "erklaerung": "Ein Hund kehrt zu dem zurück, was er erbrochen hat: So derb reden die Sprüche von jemandem, der seine Dummheit wiederholt. Der zweite Petrusbrief zitiert das für Menschen, die in ihr altes Leben zurückfallen.",
    "nt": [
     {
      "text": "2Petr 2,20–22",
@@ -4981,14 +4956,20 @@
      "text": "Spr 26,11",
      "usfm": "PRO.26.11"
     }
-   ]
+   ],
+   "frage": "Eine Sau ist frisch gewaschen. Was macht sie im zweiten Petrusbrief als Nächstes: schlafen, fressen oder sich wieder im Dreck wälzen?",
+   "antwort": "Sie wälzt sich wieder im Dreck. Das ist ein Sprichwort.",
+   "fragestelle": {
+    "text": "2Petr 2,22",
+    "usfm": "2PE.2.22"
+   }
   },
   {
    "id": "A-291",
    "gruppe": "Mächte",
    "titel": "Der Ankläger",
    "art": "Anspielung",
-   "erklaerung": "Sacharja sieht Satan als Ankläger vor Gott. Die Offenbarung sagt, er sei gestürzt.",
+   "erklaerung": "Sacharja sieht, wie der Satan den Hohepriester Jeschua anklagt. Das hebräische Wort Satan heisst Ankläger. Gott weist ihn zurück. In der Offenbarung ruft eine Stimme: Der Ankläger ist gestürzt!",
    "nt": [
     {
      "text": "Offb 12,10–11",
@@ -5000,14 +4981,20 @@
      "text": "Sach 3,1–4",
      "usfm": "ZEC.3.1-ZEC.3.4"
     }
-   ]
+   ],
+   "frage": "Sacharja sieht den Hohepriester Jeschua vor einem Engel stehen. Was hat er an: eine Rüstung, schmutzige Kleider oder eine Krone?",
+   "antwort": "Schmutzige Kleider. Gleich darauf bekommt er festliche.",
+   "fragestelle": {
+    "text": "Sach 3,3–4",
+    "usfm": "ZEC.3.3-ZEC.3.4"
+   }
   },
   {
    "id": "A-294",
    "gruppe": "Entscheidung",
    "titel": "Säen und ernten",
    "art": "Anspielung",
-   "erklaerung": "Paulus und Jakobus sprechen wie Hosea vom Säen und Ernten.",
+   "erklaerung": "Hosea sagt: Sie säen Wind und ernten Sturm. Paulus schreibt: Was ein Mensch sät, das wird er ernten. Darum sollen wir nicht müde werden, Gutes zu tun. Auch Jakobus redet so: Wer Frieden stiftet, sät etwas Gutes.",
    "nt": [
     {
      "text": "Gal 6,7–9",
@@ -5031,14 +5018,20 @@
      "text": "Hos 10,12–13",
      "usfm": "HOS.10.12-HOS.10.13"
     }
-   ]
+   ],
+   "frage": "Der Prophet Hosea redet von Leuten, die Wind säen. Was ernten sie: Regen, Sturm oder Löwenzahn?",
+   "antwort": "Sturm. Daraus ist ein Sprichwort geworden.",
+   "fragestelle": {
+    "text": "Hos 8,7",
+    "usfm": "HOS.8.7"
+   }
   },
   {
    "id": "A-297",
    "gruppe": "Endzeit",
-   "titel": "Das Gräuelbild",
+   "titel": "Der Gräuel im Heiligtum",
    "art": "im Neuen Testament genannt",
-   "erklaerung": "Jesus verweist ausdrücklich auf Daniel.",
+   "erklaerung": "Daniel schreibt von Soldaten, die das Heiligtum entweihen und dort einen «Gräuel» aufstellen, etwas Abscheuliches. Jesus erinnert ausdrücklich daran: Wer das sieht, soll fliehen.",
    "nt": [
     {
      "text": "Mt 24,15–25",
@@ -5058,14 +5051,15 @@
      "text": "Dan 11,31–32",
      "usfm": "DAN.11.31-DAN.11.32"
     }
-   ]
+   ],
+   "hinweis": "Was genau gemeint ist, sagt der Text nicht. Es wird verschieden gelesen: als etwas, das schon geschehen ist, oder als etwas, das noch kommt."
   },
   {
    "id": "A-299",
    "gruppe": "Endzeit",
    "titel": "Ein Maul voll grosser Worte",
    "art": "Anspielung",
-   "erklaerung": "Das Tier der Offenbarung redet wie das kleine Horn bei Daniel.",
+   "erklaerung": "Daniel sieht im Traum ein Tier mit einem kleinen Horn, das Augen hat und grosse Worte redet. Das Horn steht für einen König. Auch das Tier in der Offenbarung prahlt gegen Gott. Der zweite Thessalonicherbrief redet von einem Menschen, der sich über Gott stellt.",
    "nt": [
     {
      "text": "2Thess 2,3–4",
@@ -5089,53 +5083,47 @@
      "text": "Dan 11,36",
      "usfm": "DAN.11.36"
     }
-   ]
+   ],
+   "hinweis": "Wer mit diesen Bildern gemeint ist, wird verschieden gelesen."
   },
   {
    "id": "A-300",
    "gruppe": "Endzeit",
    "titel": "Dreieinhalb Zeiten",
    "art": "Anspielung",
-   "erklaerung": "Daniel und die Offenbarung nennen dieselbe Frist der Bedrängnis.",
+   "erklaerung": "Daniel hört, wie lange die Not dauert: eine Zeit, zwei Zeiten und eine halbe Zeit. Die Offenbarung nennt dieselbe Frist und redet auch von 42 Monaten und 1260 Tagen. Zählt man eine Zeit als ein Jahr, ist alles gleich lang.",
    "nt": [
     {
      "text": "Offb 11,3",
      "usfm": "REV.11.3"
     },
     {
-     "text": "Offb 11,7",
-     "usfm": "REV.11.7"
-    },
-    {
      "text": "Offb 12,14",
      "usfm": "REV.12.14"
     },
     {
-     "text": "Offb 13,1–10",
-     "usfm": "REV.13.1-REV.13.10"
+     "text": "Offb 13,5",
+     "usfm": "REV.13.5"
     }
    ],
    "at": [
     {
-     "text": "Dan 7,7–8",
-     "usfm": "DAN.7.7-DAN.7.8"
-    },
-    {
-     "text": "Dan 7,24–25",
-     "usfm": "DAN.7.24-DAN.7.25"
+     "text": "Dan 7,25",
+     "usfm": "DAN.7.25"
     },
     {
      "text": "Dan 12,7",
      "usfm": "DAN.12.7"
     }
-   ]
+   ],
+   "hinweis": "Ob das genau so lang oder als Bild gemeint ist, wird verschieden gelesen."
   },
   {
    "id": "A-301",
    "gruppe": "Endzeit",
    "titel": "Das Feuer erlischt nicht",
    "art": "Zitat",
-   "erklaerung": "Jesus zitiert den letzten Vers von Jesaja.",
+   "erklaerung": "Das Buch Jesaja endet mit einem harten Bild vom Gericht: einem Feuer, das nicht erlischt. Jesus nimmt diesen Satz auf, als er eindringlich davor warnt, Böses zu tun.",
    "nt": [
     {
      "text": "Mk 9,47–48",
@@ -5148,14 +5136,14 @@
      "usfm": "ISA.66.24"
     }
    ],
-   "hinweis": "Ob das Feuer Vernichtung oder dauernde Strafe meint, wird verschieden gelesen."
+   "hinweis": "Ob das Feuer Vernichtung oder dauernde Strafe meint, wird verschieden gelesen. Dass man ein Auge ausreissen soll (Mk 9,47), ist ein übertriebenes Bild. Niemand soll sich verletzen."
   },
   {
    "id": "A-302",
    "gruppe": "Endzeit",
    "titel": "Gog und Magog",
    "art": "Anspielung",
-   "erklaerung": "Hesekiel erzählt von Gog aus dem Land Magog. Die Offenbarung macht daraus Namen für alle Völker.",
+   "erklaerung": "Hesekiel erzählt von Gog aus dem Land Magog. Er zieht gegen Israel, und Gott besiegt ihn. In der Offenbarung sind Gog und Magog Namen für Völker von allen vier Ecken der Erde.",
    "nt": [
     {
      "text": "Offb 20,6–9",
@@ -5171,14 +5159,15 @@
      "text": "Hes 39,1–6",
      "usfm": "EZK.39.1-EZK.39.6"
     }
-   ]
+   ],
+   "hinweis": "Welche Völker gemeint sind, sagt der Text nicht."
   },
   {
    "id": "A-303",
    "gruppe": "Endzeit",
    "titel": "Grosse Bedrängnis",
    "art": "Anspielung",
-   "erklaerung": "Jesus spricht mit Daniels Worten von einer Not wie nie zuvor.",
+   "erklaerung": "Daniel kündigt eine Not an, wie es sie noch nie gab, und sagt: Dein Volk wird gerettet. Jesus nimmt diese Worte auf. Er sagt auch: Gott verkürzt diese Tage.",
    "nt": [
     {
      "text": "Mt 24,21–31",
@@ -5201,7 +5190,7 @@
    "gruppe": "Endzeit",
    "titel": "Die letzten Tage",
    "art": "Anspielung",
-   "erklaerung": "Propheten sprechen vom Ende der Tage. Der Hebräerbrief sagt, mit Jesus habe es begonnen.",
+   "erklaerung": "Jesaja und Micha sehen, wie am Ende der Tage die Völker zu Gottes Berg ziehen. An Pfingsten sagt Petrus: Jetzt geschieht, was für die letzten Tage versprochen ist. Auch der Hebräerbrief sagt: Mit Jesus sind sie da.",
    "nt": [
     {
      "text": "Apg 2,16–17",
@@ -5244,23 +5233,23 @@
    "gruppe": "Endzeit",
    "titel": "Alle Völker versammelt",
    "art": "Anspielung",
-   "erklaerung": "Joel und Sacharja sehen die Völker vor Jerusalem. Die Offenbarung nimmt das Bild auf.",
+   "erklaerung": "Bei Joel versammelt Gott die Völker, um sie zu richten. Bei Sacharja wird Jerusalem zu einem schweren Stein: Wer ihn wegheben will, verletzt sich. In der Offenbarung sammeln sich Könige und Völker zum Kampf, aber das Lamm besiegt sie.",
    "nt": [
     {
-     "text": "Offb 16,13–21",
-     "usfm": "REV.16.13-REV.16.21"
+     "text": "Offb 16,14–16",
+     "usfm": "REV.16.14-REV.16.16"
     },
     {
      "text": "Offb 17,12–14",
      "usfm": "REV.17.12-REV.17.14"
     },
     {
-     "text": "Offb 19,14–21",
-     "usfm": "REV.19.14-REV.19.21"
+     "text": "Offb 19,19",
+     "usfm": "REV.19.19"
     },
     {
-     "text": "Offb 20,7–10",
-     "usfm": "REV.20.7-REV.20.10"
+     "text": "Offb 20,7–9",
+     "usfm": "REV.20.7-REV.20.9"
     }
    ],
    "at": [
@@ -5275,10 +5264,6 @@
     {
      "text": "Sach 12,2–5",
      "usfm": "ZEC.12.2-ZEC.12.5"
-    },
-    {
-     "text": "Sach 14,2–5",
-     "usfm": "ZEC.14.2-ZEC.14.5"
     }
    ]
   },
@@ -5287,7 +5272,7 @@
    "gruppe": "Endzeit",
    "titel": "Auferstehung aller",
    "art": "Anspielung",
-   "erklaerung": "Daniel spricht von vielen, die aus dem Staub erwachen. Jesus nimmt es auf.",
+   "erklaerung": "Daniel sagt: Viele, die im Staub schlafen, werden aufwachen, die einen zum ewigen Leben, die anderen zur Schande. Auch Marta kennt diese Hoffnung. Jesus sagt es von allen, die in den Gräbern sind.",
    "nt": [
     {
      "text": "Mt 25,46",
@@ -5318,7 +5303,7 @@
    "gruppe": "Endzeit",
    "titel": "Becher des Zorns",
    "art": "Anspielung",
-   "erklaerung": "Jeremia reicht den Völkern einen Becher. Die Offenbarung nimmt das Bild auf.",
+   "erklaerung": "Gott gibt Jeremia einen Becher voll Zorn, ein Bild für sein Gericht. Jeremia reicht ihn Jerusalem und vielen anderen Völkern. In der Offenbarung trinkt aus diesem Becher, wer das böse Tier anbetet.",
    "nt": [
     {
      "text": "Offb 14,9–11",
@@ -5330,18 +5315,19 @@
      "text": "Jer 25,15–18",
      "usfm": "JER.25.15-JER.25.18"
     }
-   ]
+   ],
+   "hinweis": "In Offb 14,10–11 ist von Qualen im Feuer die Rede. Wie das gemeint ist, lesen Kirchen verschieden."
   },
   {
    "id": "A-309",
    "gruppe": "Endzeit",
    "titel": "Die Weinpresse",
    "art": "Anspielung",
-   "erklaerung": "Jesaja und Joel vergleichen das Gericht mit dem Keltern. Die Offenbarung tut es auch.",
+   "erklaerung": "Früher stampfte man Trauben mit den Füssen, bis der rote Saft spritzte. Bei Jesaja, bei Joel und in den Klageliedern ist das ein Bild für Gottes Gericht. Die Offenbarung nimmt es auf.",
    "nt": [
     {
-     "text": "Offb 14,17–20",
-     "usfm": "REV.14.17-REV.14.20"
+     "text": "Offb 14,18–19",
+     "usfm": "REV.14.18-REV.14.19"
     },
     {
      "text": "Offb 19,15",
@@ -5368,7 +5354,7 @@
    "gruppe": "Endzeit",
    "titel": "Vier Plagen",
    "art": "Anspielung",
-   "erklaerung": "Hesekiel nennt Schwert, Hunger, wilde Tiere und Pest. Dieselben vier stehen in der Offenbarung.",
+   "erklaerung": "Bei Hesekiel nennt Gott vier schlimme Strafen: Schwert, Hunger, wilde Tiere und Pest. Dieselben vier stehen in der Offenbarung.",
    "nt": [
     {
      "text": "Offb 6,8",
@@ -5387,7 +5373,7 @@
    "gruppe": "Endzeit",
    "titel": "Vier Reiter",
    "art": "Anspielung",
-   "erklaerung": "Sacharja sieht Wagen mit Pferden in vier Farben, die Offenbarung vier Reiter.",
+   "erklaerung": "Sacharja sieht vier Wagen mit Pferden: rot, schwarz, weiss und gescheckt. Sie ziehen über die ganze Erde. In der Offenbarung kommen vier Reiter auf Pferden: weiss, feuerrot, schwarz und fahl, also ganz blass.",
    "nt": [
     {
      "text": "Offb 6,1–8",
@@ -5399,41 +5385,20 @@
      "text": "Sach 6,1–8",
      "usfm": "ZEC.6.1-ZEC.6.8"
     }
-   ]
-  },
-  {
-   "id": "A-312",
-   "gruppe": "Endzeit",
-   "titel": "Versiegelt",
-   "art": "Anspielung",
-   "erklaerung": "Wie bei Hesekiel werden Menschen vor dem Gericht mit einem Zeichen geschützt.",
-   "nt": [
-    {
-     "text": "Offb 7,2–4",
-     "usfm": "REV.7.2-REV.7.4"
-    },
-    {
-     "text": "Offb 9,3–4",
-     "usfm": "REV.9.3-REV.9.4"
-    },
-    {
-     "text": "Offb 14,1",
-     "usfm": "REV.14.1"
-    }
    ],
-   "at": [
-    {
-     "text": "Hes 9,4–6",
-     "usfm": "EZK.9.4-EZK.9.6"
-    }
-   ]
+   "frage": "Der Prophet Sacharja sieht vier Wagen zwischen zwei Bergen hervorkommen. Woraus sind die Berge: aus Eis, aus Bronze oder aus Salz?",
+   "antwort": "Aus Bronze.",
+   "fragestelle": {
+    "text": "Sach 6,1",
+    "usfm": "ZEC.6.1"
+   }
   },
   {
    "id": "A-313",
    "gruppe": "Tag des HERRN",
    "titel": "Der Tag des HERRN kommt plötzlich",
    "art": "Anspielung",
-   "erklaerung": "Joel und Zefanja kündigen ihn an. Paulus vergleicht ihn mit einem Dieb in der Nacht.",
+   "erklaerung": "Der Tag des HERRN ist der Tag, an dem Gott eingreift und richtet. Joel und Zefanja sagen: Er ist nahe. Paulus und der zweite Petrusbrief sagen: Er kommt wie ein Dieb in der Nacht, wenn niemand damit rechnet.",
    "nt": [
     {
      "text": "1Thess 5,2–3",
@@ -5460,7 +5425,7 @@
    "gruppe": "Tag des HERRN",
    "titel": "Sonne und Mond verdunkeln sich",
    "art": "Anspielung",
-   "erklaerung": "Jesus und die Offenbarung sprechen mit Bildern aus Jesaja und Joel.",
+   "erklaerung": "Jesaja und Joel sagen: Am Tag des HERRN verlieren Sonne, Mond und Sterne ihr Licht. Jesus sagt das von der Zeit, bevor der Menschensohn kommt. In der Offenbarung wird die Sonne schwarz, und Sterne fallen vom Himmel.",
    "nt": [
     {
      "text": "Mt 24,29–30",
@@ -5469,10 +5434,6 @@
     {
      "text": "Mk 13,24–26",
      "usfm": "MRK.13.24-MRK.13.26"
-    },
-    {
-     "text": "Hebr 12,26–27",
-     "usfm": "HEB.12.26-HEB.12.27"
     },
     {
      "text": "Offb 6,12–17",
@@ -5497,22 +5458,24 @@
      "usfm": "JOL.2.30-JOL.2.31"
     },
     {
-     "text": "Zef 1,14–18",
-     "usfm": "ZEP.1.14-ZEP.1.18"
+     "text": "Zef 1,14–15",
+     "usfm": "ZEP.1.14-ZEP.1.15"
     }
-   ]
+   ],
+   "frage": "In der Offenbarung fallen Sterne vom Himmel wie Früchte von einem Baum im Wind. Welche Früchte: Äpfel, Feigen oder Zitronen?",
+   "antwort": "Feigen, und zwar unreife.",
+   "fragestelle": {
+    "text": "Offb 6,13",
+    "usfm": "REV.6.13"
+   }
   },
   {
    "id": "A-316",
    "gruppe": "Tag des HERRN",
    "titel": "Wie du getan hast",
    "art": "Anspielung",
-   "erklaerung": "Obadja sagt es den Edomitern, Jesus und Paulus sagen es allen.",
+   "erklaerung": "Obadja sagt zu Edom, dem Nachbarvolk Israels: Wie du getan hast, wird dir getan. Psalm 62 sagt zu Gott: Du gibst jedem nach dem, was er getan hat. Der Römerbrief und der Kolosserbrief nehmen das auf.",
    "nt": [
-    {
-     "text": "Mt 16,27",
-     "usfm": "MAT.16.27"
-    },
     {
      "text": "Röm 2,5–6",
      "usfm": "ROM.2.5-ROM.2.6"
@@ -5520,10 +5483,6 @@
     {
      "text": "Kol 3,24–25",
      "usfm": "COL.3.24-COL.3.25"
-    },
-    {
-     "text": "Offb 22,12",
-     "usfm": "REV.22.12"
     }
    ],
    "at": [
@@ -5542,7 +5501,7 @@
    "gruppe": "Tag des HERRN",
    "titel": "Himmel und Erde beben",
    "art": "Zitat",
-   "erklaerung": "Der Hebräerbrief zitiert Haggai.",
+   "erklaerung": "Beim Bau des neuen Tempels macht Haggai Mut. Gott sagt: Bald lasse ich Himmel und Erde beben. Der Hebräerbrief zitiert das und sagt: Das Reich, das Gott uns gibt, wackelt nicht.",
    "nt": [
     {
      "text": "Hebr 12,26–28",
@@ -5561,7 +5520,7 @@
    "gruppe": "Gott und Israel",
    "titel": "Jakob und Esau",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 1. Mose und Maleachi.",
+   "erklaerung": "Vor der Geburt der Zwillinge sagt Gott zu Rebekka: Der Ältere wird dem Jüngeren dienen. Bei Maleachi sagt Gott: Jakob habe ich geliebt, Esau gehasst. Paulus zitiert beides und sagt: Es kommt auf Gottes Erbarmen an.",
    "nt": [
     {
      "text": "Röm 9,10–16",
@@ -5578,14 +5537,14 @@
      "usfm": "MAL.1.2-MAL.1.3"
     }
    ],
-   "hinweis": "Maleachi spricht von den Völkern Israel und Edom."
+   "hinweis": "Maleachi spricht von den Völkern Israel und Edom. Was es heisst, dass Gott auswählt, lesen Kirchen verschieden."
   },
   {
    "id": "A-322",
    "gruppe": "Gott und Israel",
    "titel": "Ein Rest kehrt um",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja.",
+   "erklaerung": "Jesaja sagt: Auch wenn Israel so zahlreich ist wie der Sand am Meer, nur ein Rest kehrt zu Gott um. Paulus zitiert das, als er fragt, wie es mit seinem Volk weitergeht.",
    "nt": [
     {
      "text": "Röm 9,27–28",
@@ -5597,14 +5556,15 @@
      "text": "Jes 10,21–23",
      "usfm": "ISA.10.21-ISA.10.23"
     }
-   ]
+   ],
+   "hinweis": "Dabei bleibt Paulus nicht stehen. Zwei Kapitel später schreibt er: Gott hat sein Volk nicht verstossen (Röm 11,1)."
   },
   {
    "id": "A-323",
    "gruppe": "Gott und Israel",
    "titel": "Siebentausend",
    "art": "Zitat",
-   "erklaerung": "Paulus erinnert an Elija: Du bist nicht allein.",
+   "erklaerung": "Elija meint, er sei als Einziger übrig. Gott antwortet: Siebentausend halten zu mir. Paulus zitiert das und sagt: Gott hat sein Volk Israel nicht verstossen.",
    "nt": [
     {
      "text": "Röm 11,1–6",
@@ -5620,14 +5580,20 @@
      "text": "1Kön 19,18",
      "usfm": "1KI.19.18"
     }
-   ]
+   ],
+   "frage": "Siebentausend Menschen in Israel haben etwas nie geküsst, sagt Gott zu Elija. Was: einen Frosch, den König oder den Götzen Baal?",
+   "antwort": "Den Götzen Baal. Elija ist also nicht der Einzige, der zu Gott hält.",
+   "fragestelle": {
+    "text": "1Kön 19,18",
+    "usfm": "1KI.19.18"
+   }
   },
   {
    "id": "A-324",
    "gruppe": "Gott und Israel",
    "titel": "Ganz Israel wird gerettet",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja: Der Erlöser kommt aus Zion.",
+   "erklaerung": "Bei Jesaja verspricht Gott: Für Zion, das ist Jerusalem, kommt ein Erlöser. Paulus zitiert das und schreibt: Ganz Israel wird gerettet.",
    "nt": [
     {
      "text": "Röm 11,25–27",
@@ -5644,14 +5610,14 @@
      "usfm": "ISA.59.20-ISA.59.21"
     }
    ],
-   "hinweis": "Wer mit «ganz Israel» gemeint ist, wird verschieden gelesen."
+   "hinweis": "Wer mit «ganz Israel» gemeint ist, wird verschieden gelesen. Bei Jesaja kommt der Erlöser «nach Zion», bei Paulus «aus Zion»."
   },
   {
    "id": "A-325",
    "gruppe": "Gott und Israel",
    "titel": "Wer hat geglaubt?",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert Jesaja 53 und Psalm 19.",
+   "erklaerung": "Jesaja fragt: Wer glaubt unserer Nachricht? In Psalm 19 erzählt der Himmel ohne Worte von Gott, auf der ganzen Erde. Paulus zitiert beides: Die gute Nachricht ist überall zu hören, aber nicht alle glauben ihr.",
    "nt": [
     {
      "text": "Röm 10,16–18",
@@ -5674,7 +5640,7 @@
    "gruppe": "Gott und Israel",
    "titel": "Gefunden, ohne zu suchen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert das Moselied und Jesaja 65.",
+   "erklaerung": "Paulus zitiert Mose und Jesaja. Bei Jesaja sagt Gott: Ich liess mich finden von Menschen, die mich nicht suchten. Das bezieht Paulus auf die anderen Völker. Nach Israel streckt Gott den ganzen Tag die Hände aus, auch wenn es nicht hört.",
    "nt": [
     {
      "text": "Röm 10,19–21",
@@ -5690,14 +5656,15 @@
      "text": "Jes 65,1–2",
      "usfm": "ISA.65.1-ISA.65.2"
     }
-   ]
+   ],
+   "hinweis": "Ob Jesaja im ersten Satz von Israel oder von anderen Völkern redet, wird verschieden gelesen."
   },
   {
    "id": "A-327",
    "gruppe": "Gott und Israel",
    "titel": "Augen, die nicht sehen",
    "art": "Zitat",
-   "erklaerung": "Paulus zitiert 5. Mose, Jesaja und Psalm 69.",
+   "erklaerung": "Mose sagt zu Israel: Bis heute hat euch Gott keine Augen gegeben, die sehen. Jesaja redet von einem tiefen Schlaf. Paulus zitiert beides und einen Psalm, weil viele aus seinem Volk nicht an Jesus glauben.",
    "nt": [
     {
      "text": "Röm 11,7–10",
@@ -5717,7 +5684,8 @@
      "text": "Jes 29,10",
      "usfm": "ISA.29.10"
     }
-   ]
+   ],
+   "hinweis": "Gleich danach fragt Paulus: Sind sie gestolpert, damit sie fallen? Auf keinen Fall, antwortet er (Röm 11,11)."
   }
  ]
 }

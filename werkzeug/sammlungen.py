@@ -26,7 +26,7 @@ class Welt:
         for x in s.D['feste']['eintraege']: q('J' + x['id'][1:], x, x['name'], f'welt/feste/#{x["slug"]}', 'm')
         for x in s.D['karten']['wege'] + s.D['karten']['ortsebenen']: q(x['id'], x, x['titel'], f'welt/karten/{x["slug"]}/', 'm')
         for x in s.D['aemter']['personen'] + s.D['aemter']['herrscher']:
-            if 'wer_bin_ich' in x: w = x['wer_bin_ich']; o.append({'i': x['id'], 'f': w['text'] + ' Wer bin ich?', 'a': x['name'], 's': w['stelle']['text'], 't': 'Wer ist wer?', 'u': f'welt/personen/#{x["id"]}', 'g': 'm' if w['stufe'] == 'leicht' else 'g'})
+            if 'wer_bin_ich' in x: w = x['wer_bin_ich']; o.append({'i': x['id'], 'f': w['text'] + (' Wer sind wir?' if ' und ' in x['name'] else ' Wer bin ich?'), 'a': x['name'], 's': w['stelle']['text'], 't': 'Wer ist wer?', 'u': f'welt/personen/#{x["id"]}', 'g': 'm' if w['stufe'] == 'leicht' else 'g'})
         return o
     def verweise(s, R, verse):
         """Karten und Feste, die zu einem Abschnitt im Leseplan passen"""
@@ -118,7 +118,7 @@ class Welt:
             o += f'<section class="gruppe" id="{s.slug(z)}"><h2>{ZEIT[z]}</h2>{teil}</section>'
         wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{k}" aria-pressed="false">{n}</button>' for k, n, _ in AMT)
         q = next((x for x in s.F.values() if x['i'][:2] in ('P-', 'H-')), None)
-        s.seite('welt/personen/', 'Wer ist wer? · CLS', (s.band(s.quiz('P-,H-', 'Wer bin ich?', 'Aus dem ganzen Alten Testament, quer durcheinander.', q), 'minze') if q else '') + s.band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Amt oder Bibelbuch" aria-label="Personen durchsuchen"><div class="wahl" role="group" aria-label="Amt">{wahl}</div></div><p class="stand" id="stand" data-eins="Person" data-viele="Personen" aria-live="polite">{len(P)} Personen</p>{o}'), 'welt', 'Propheten, Priester, Könige und Richterinnen des Alten Testaments', s.titel(s.ort, 'Wer ist wer?', f'{len(P)} Menschen aus dem Alten Testament, die ein Amt hatten oder über ein Volk herrschten, der Reihe nach.'))
+        s.seite('welt/personen/', 'Wer ist wer? · CLS', (s.band(s.quiz('P-,H-', 'Wer bin ich?', 'Aus dem ganzen Alten Testament, quer durcheinander.', q), 'minze') if q else '') + s.band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Amt oder Bibelbuch" aria-label="Personen durchsuchen"><div class="wahl" role="group" aria-label="Amt">{wahl}</div></div><p class="stand" id="stand" data-eins="Person" data-viele="Personen" aria-live="polite">{len(P)} Personen</p><p class="fein">Von vielen erzählt die Bibel auch Krieg und Gewalt. Mit jüngeren Kindern schaust du die Stellen am besten vorher an.</p>{o}'), 'welt', 'Propheten, Priester, Könige und Richterinnen des Alten Testaments', s.titel(s.ort, 'Wer ist wer?', f'{len(P)} Menschen aus dem Alten Testament, die ein Amt hatten oder über ein Volk herrschten, der Reihe nach.'))
     def altneu(s):
         E = s.D['at-im-nt']['eintraege']; s.r = '../../'; GR = []; [GR.append(e['gruppe']) for e in E if e['gruppe'] not in GR]; o = ''
         for g in GR:

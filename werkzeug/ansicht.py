@@ -23,23 +23,27 @@ def leseplan():
         o += [f"### {r['titel']}", '']
         for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Bevor du liest'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Mach was draus:** {x['anregung']}"] + ([f"- **Zeichen:** {', '.join(x['zeichen'])}", f"- **Rate-Frage:** {x['frage']} _{x['antwort']}_ ({x['fragestelle']['text']})", f"- **Zum Mitnehmen:** {x['merkvers']['text']} ({x['merkvers']['wer']}, {x['merkvers']['stelle']['text']})"] + [f"- **Mehr dazu:** {m['stelle']['text']}: {m['satz']}" for m in x['mehr']] if 'frage' in x else []) + ['']
     return o
+def raetsel(X):
+    Z = [(x['id'], x['frage'], x['antwort'], st([x['fragestelle']])) for x in X if 'frage' in x] + [(x['id'], x['wer_bin_ich']['text'], x['name'], st([x['wer_bin_ich']['stelle']])) for x in X if 'wer_bin_ich' in x]
+    return ['', '## Zum Raten', ''] + tabelle(['Kennung', 'Rätsel', 'Antwort', 'Stelle'], Z) if Z else []
 def atnt():
     d = lade('at-im-nt'); o = kopf(d); g = {}
     for e in d['eintraege']: g.setdefault(e['gruppe'], []).append(e)
     for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Stichwort', 'Art', 'Worin der Bezug besteht', 'Neues Testament', 'Altes Testament'], [(e['titel'], e['art'], e['erklaerung'] + (f" _{e['hinweis']}_" if 'hinweis' in e else ''), st(e['nt']), st(e['at'])) for e in l])
-    return o
+    return o + raetsel(d['eintraege'])
 def feste():
     d = lade('feste'); o = kopf(d)
     for f in d['eintraege']:
         o += [f"## {f['name']}", ''] + [f"- **{n}:** {f[k]['text']} ({st(f[k]['stellen'])})" if f[k]['stellen'] else f"- **{n}:** {f[k]['text']}" for k, n in (('wann', 'Wann'), ('was', 'Was'), ('wozu', 'Wozu'), ('im_neuen_testament', 'Im Neuen Testament')) if k in f]
+        if 'heute' in f: o.append(f"- **Heute:** {f['heute']}")
         if 'hinweis' in f: o.append(f"- **Hinweis:** {f['hinweis']}")
         o.append('')
-    return o
+    return o + raetsel(d['eintraege'])
 def aemter():
     d = lade('aemter'); o = kopf(d); g = {}
     for p in d['personen']: g.setdefault(p['zeit'], []).append(p)
     for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Name', 'Amt', 'Wer', 'Stellen'], [(p['name'], p['amt'], p['text'] + (f" _{p['hinweis']}_" if 'hinweis' in p else ''), st(p['stellen'])) for p in l])
-    return o + ['## Herrscher anderer Völker', ''] + tabelle(['Name', 'Volk oder Ort', 'Zeit', 'Stellen', 'Hinweis'], [(h['name'], h['volk'], h['zeit'], st(h['stellen']), h.get('hinweis', '')) for h in d['herrscher']])
+    return o + ['## Herrscher anderer Völker', ''] + tabelle(['Name', 'Volk oder Ort', 'Zeit', 'Wer', 'Stellen', 'Hinweis'], [(h['name'], h['volk'], h['zeit'], h.get('text', ''), st(h['stellen']), h.get('hinweis', '')) for h in d['herrscher']]) + raetsel(d['personen'] + d['herrscher'])
 def karten():
     d = lade('karten'); o = kopf(d) + [f"Koordinaten: {d['koordinaten']}", '']
     lage = lambda s: f"{s['breite']}, {s['laenge']} ({s['lage']})" if 'breite' in s else s['lage']
@@ -48,7 +52,7 @@ def karten():
     o += ['## Orte ohne Weg', '']
     for e in d['ortsebenen']: o += [f"### {e['titel']}", '', e['hinweis'], ''] + tabelle(['Ort', 'Wer', 'Stelle', 'Bemerkung', 'Lage'], [(s['ort'], s.get('wer', ''), s['stelle']['text'], s['text'], lage(s)) for s in e['orte']])
     o += ['## Stationen zu weiteren Wegen', ''] + tabelle(['Weg', 'Ort', 'Stelle', 'Was geschieht', 'Lage'], [(w['weg'], s['ort'], s['stelle']['text'], s['text'], lage(s)) for w in d['weitere_stationen'] for s in w['stationen']])
-    return o + ['## Entfernungen ab Jerusalem (Luftlinie)', ''] + tabelle(['Ort', 'Kilometer', 'Stelle'], [(e['ort'], e['luftlinie_km'], e['stelle']['text']) for e in d['entfernungen_ab_jerusalem']])
+    return o + ['## Entfernungen ab Jerusalem (Luftlinie)', ''] + tabelle(['Ort', 'Kilometer', 'Stelle'], [(e['ort'], e['luftlinie_km'], e['stelle']['text']) for e in d['entfernungen_ab_jerusalem']]) + raetsel(d['wege'] + d['ortsebenen'])
 def lesepfade():
     d = lade('lesepfade'); o = kopf(d) + [d['zitate'], '']; q = {x['id']: i for i, x in enumerate(d['quellen'], 1)}
     ref = lambda x: ''.join(f" [{q[i]}]({next(y['link'] for y in d['quellen'] if y['id'] == i)})" for i in x.get('quellen', []))

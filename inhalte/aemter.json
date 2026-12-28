@@ -32,7 +32,15 @@
      "text": "1Mo 8,20",
      "usfm": "GEN.8.20"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich nehme das Dach von meinem Schiff und schaue hinaus. Endlich: Der Boden ist trocken!",
+    "stelle": {
+     "text": "1Mo 8,13",
+     "usfm": "GEN.8.13"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-003",
@@ -53,14 +61,22 @@
      "text": "Hebr 7,1–3",
      "usfm": "HEB.7.1-HEB.7.3"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin König und Priester zugleich. Abram kommt aus einem Kampf zurück, und ich bringe ihm Brot und Wein.",
+    "stelle": {
+     "text": "1Mo 14,17–18",
+     "usfm": "GEN.14.17-GEN.14.18"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-004",
    "name": "Abraham",
    "amt": "Prophet",
    "zeit": "Väter",
-   "text": "Gott ruft ihn. Er baut Altäre und wird einmal Prophet genannt.",
+   "text": "Gott ruft ihn. Er baut Altäre. Einmal nennt Gott ihn einen Propheten.",
    "stellen": [
     {
      "text": "1Mo 12,1–8",
@@ -78,14 +94,22 @@
      "text": "1Mo 22,9–13",
      "usfm": "GEN.22.9-GEN.22.13"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Gott führt mich hinaus und sagt: Zähl die Sterne, wenn du kannst! So viele Nachkommen soll ich haben.",
+    "stelle": {
+     "text": "1Mo 15,5",
+     "usfm": "GEN.15.5"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-005",
    "name": "Isaak",
    "amt": "baut Altar",
    "zeit": "Väter",
-   "text": "Gott erscheint ihm in Beerscheba.",
+   "text": "Gott erscheint ihm zweimal. In Beerscheba baut er einen Altar.",
    "stellen": [
     {
      "text": "1Mo 26,2–5",
@@ -120,7 +144,15 @@
      "text": "1Mo 49,1–28",
      "usfm": "GEN.49.1-GEN.49.28"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "An meinem Kopf liegt ein Stein statt eines Kissens. Im Traum gehen Engel eine Treppe hinauf und hinunter.",
+    "stelle": {
+     "text": "1Mo 28,11–12",
+     "usfm": "GEN.28.11-GEN.28.12"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-007",
@@ -141,14 +173,22 @@
      "text": "1Mo 41,15–46",
      "usfm": "GEN.41.15-GEN.41.46"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Vater schenkt mir ein besonderes Kleid. Und dann erzähle ich meinen Brüdern auch noch, was ich Grosses geträumt habe.",
+    "stelle": {
+     "text": "1Mo 37,3–8",
+     "usfm": "GEN.37.3-GEN.37.8"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-008",
    "name": "Potifera",
    "amt": "Priester (Ägypten)",
    "zeit": "Väter",
-   "text": "Priester in On, Schwiegervater Josefs.",
+   "text": "Priester in der Stadt On. Seine Tochter Asenat wird Josefs Frau.",
    "stellen": [
     {
      "text": "1Mo 41,45",
@@ -161,7 +201,7 @@
    "name": "Mose",
    "amt": "Prophet, Anführer",
    "zeit": "Auszug",
-   "text": "Er führt Israel aus Ägypten. Kein Prophet war wie er.",
+   "text": "Durch ihn führt Gott Israel aus Ägypten. Danach kam in Israel kein Prophet mehr wie er, sagt 5. Mose.",
    "stellen": [
     {
      "text": "2Mo 3,1–12",
@@ -187,14 +227,22 @@
      "text": "5Mo 34,10–12",
      "usfm": "DEU.34.10-DEU.34.12"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich hüte Schafe. Da steht ein Busch in Flammen und verbrennt nicht. Das will ich mir genauer ansehen!",
+    "stelle": {
+     "text": "2Mo 3,1–3",
+     "usfm": "EXO.3.1-EXO.3.3"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-010",
    "name": "Aaron",
    "amt": "Hohepriester",
    "zeit": "Auszug",
-   "text": "Bruder Moses. Er spricht für ihn und wird der erste Hohepriester.",
+   "text": "Bruder Moses. Er spricht für ihn und wird der erste Hohepriester, der oberste Priester.",
    "stellen": [
     {
      "text": "2Mo 4,14–16",
@@ -216,14 +264,22 @@
      "text": "3Mo 8,1–12",
      "usfm": "LEV.8.1-LEV.8.12"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Bruder findet, er könne nicht gut reden. Also rede ich für ihn zum Volk.",
+    "stelle": {
+     "text": "2Mo 4,10–16",
+     "usfm": "EXO.4.10-EXO.4.16"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-011",
    "name": "Mirjam",
    "amt": "Prophetin",
    "zeit": "Auszug",
-   "text": "Sie singt nach der Rettung am Meer. Micha nennt sie neben Mose und Aaron.",
+   "text": "Nach der Rettung am Meer singt sie, und alle Frauen tanzen mit. Gott hat sie mit Mose und Aaron vorausgeschickt, sagt Micha.",
    "stellen": [
     {
      "text": "2Mo 15,20–21",
@@ -237,7 +293,15 @@
      "text": "Mi 6,4",
      "usfm": "MIC.6.4"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Das Meer liegt hinter uns. Ich greife zur Handtrommel, und alle Frauen kommen trommelnd und tanzend hinter mir her.",
+    "stelle": {
+     "text": "2Mo 15,20",
+     "usfm": "EXO.15.20"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-012",
@@ -258,14 +322,22 @@
      "text": "2Mo 18,1–27",
      "usfm": "EXO.18.1-EXO.18.27"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Schwiegersohn schlichtet von früh bis spät den Streit der Leute. Ich rate ihm: Mach das nicht allein, verteil die Arbeit!",
+    "stelle": {
+     "text": "2Mo 18,13–22",
+     "usfm": "EXO.18.13-EXO.18.22"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-013",
    "name": "Bezalel und Oholiab",
    "amt": "Handwerker",
    "zeit": "Auszug",
-   "text": "Gott gibt ihnen Können für den Bau des Zelts.",
+   "text": "Gott gibt ihnen Können für den Bau des heiligen Zelts.",
    "stellen": [
     {
      "text": "2Mo 31,1–11",
@@ -282,20 +354,28 @@
    "name": "Eldad und Medad",
    "amt": "Älteste",
    "zeit": "Auszug",
-   "text": "Der Geist kommt auch auf sie, obwohl sie im Lager bleiben.",
+   "text": "Gottes Geist kommt auch auf sie, obwohl sie im Lager bleiben.",
    "stellen": [
     {
      "text": "4Mo 11,24–29",
      "usfm": "NUM.11.24-NUM.11.29"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Alle Ältesten stehen beim heiligen Zelt, nur wir zwei sind im Lager geblieben. Gottes Geist findet uns trotzdem.",
+    "stelle": {
+     "text": "4Mo 11,24–26",
+     "usfm": "NUM.11.24-NUM.11.26"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-015",
    "name": "Bileam",
    "amt": "Seher",
    "zeit": "Auszug",
-   "text": "Er soll Israel verfluchen und segnet es.",
+   "text": "König Balak will, dass er Israel verflucht. Gott lässt ihn nur segnen. Andere Stellen klagen ihn an.",
    "stellen": [
     {
      "text": "4Mo 22,1–24,25",
@@ -313,7 +393,15 @@
      "text": "2Petr 2,15–16",
      "usfm": "2PE.2.15-2PE.2.16"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Meine Eselin läuft vom Weg, drückt meinen Fuss an die Mauer und redet am Ende sogar mit mir.",
+    "stelle": {
+     "text": "4Mo 22,23–28",
+     "usfm": "NUM.22.23-NUM.22.28"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-016",
@@ -339,7 +427,7 @@
   {
    "id": "P-017",
    "name": "Pinhas",
-   "amt": "Hohepriester",
+   "amt": "Priester",
    "zeit": "Landnahme",
    "text": "Sohn Eleasars. Er klärt einen Streit mit den Stämmen im Osten.",
    "stellen": [
@@ -355,7 +443,8 @@
      "text": "Ri 20,27–28",
      "usfm": "JDG.20.27-JDG.20.28"
     }
-   ]
+   ],
+   "hinweis": "In 4Mo 25,7–8 tötet er zwei Menschen. Das ist schwer zu lesen."
   },
   {
    "id": "P-018",
@@ -380,14 +469,22 @@
      "text": "Jos 1,1–9",
      "usfm": "JOS.1.1-JOS.1.9"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Sieben Tage ziehen wir mit Hörnern um die Stadt. Reden ist verboten, bis ich sage: Jetzt schreit!",
+    "stelle": {
+     "text": "Jos 6,10–16",
+     "usfm": "JOS.6.10-JOS.6.16"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-019",
    "name": "Otniël",
    "amt": "Richter",
    "zeit": "Richterzeit",
-   "text": "Der erste Richter, aus Juda.",
+   "text": "Der erste Richter. Gottes Geist kommt auf ihn, und er befreit Israel.",
    "stellen": [
     {
      "text": "Ri 3,7–11",
@@ -400,7 +497,7 @@
    "name": "Ehud",
    "amt": "Richter",
    "zeit": "Richterzeit",
-   "text": "Linkshänder aus Benjamin.",
+   "text": "Linkshänder aus Benjamin. Er tötet König Eglon und befreit Israel von Moab.",
    "stellen": [
     {
      "text": "Ri 3,12–30",
@@ -413,7 +510,7 @@
    "name": "Schamgar",
    "amt": "Richter",
    "zeit": "Richterzeit",
-   "text": "Nur ein Vers erzählt von ihm.",
+   "text": "Nur ein Vers erzählt von ihm. Im Lied Deboras kommt sein Name noch einmal vor.",
    "stellen": [
     {
      "text": "Ri 3,31",
@@ -430,7 +527,7 @@
    "name": "Debora",
    "amt": "Prophetin, Richterin",
    "zeit": "Richterzeit",
-   "text": "Sie spricht Recht und ruft Barak.",
+   "text": "Unter einer Palme spricht sie Recht. Sie gibt Barak Gottes Auftrag weiter und zieht mit.",
    "stellen": [
     {
      "text": "Ri 4,4–9",
@@ -440,7 +537,15 @@
      "text": "Ri 5,1–31",
      "usfm": "JDG.5.1-JDG.5.31"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Platz ist unter einer Palme. Dorthin kommen die Leute, damit ich ihren Streit entscheide.",
+    "stelle": {
+     "text": "Ri 4,4–5",
+     "usfm": "JDG.4.4-JDG.4.5"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-023",
@@ -466,7 +571,15 @@
      "text": "Ri 6,11–8,35",
      "usfm": "JDG.6.11-JDG.8.35"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Am ersten Morgen ist meine Wolle nass und der Boden trocken. Am zweiten soll es genau umgekehrt sein.",
+    "stelle": {
+     "text": "Ri 6,37–40",
+     "usfm": "JDG.6.37-JDG.6.40"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-025",
@@ -492,7 +605,15 @@
      "text": "Ri 10,3–5",
      "usfm": "JDG.10.3-JDG.10.5"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich habe dreissig Söhne. Sie reiten auf dreissig Eseln, und dreissig Orte haben sie auch.",
+    "stelle": {
+     "text": "Ri 10,4",
+     "usfm": "JDG.10.4"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-027",
@@ -505,7 +626,8 @@
      "text": "Ri 11,1–12,7",
      "usfm": "JDG.11.1-JDG.12.7"
     }
-   ]
+   ],
+   "hinweis": "In Ri 11,30–40 trifft ein Versprechen an Gott Jiftachs Tochter. Das ist schwer zu lesen."
   },
   {
    "id": "P-028",
@@ -551,7 +673,7 @@
    "name": "Jonatan, Sohn Gerschoms",
    "amt": "Priester (Dan)",
    "zeit": "Richterzeit",
-   "text": "Ein Levit dient vor einem Götterbild.",
+   "text": "Ein Levit aus Betlehem. Er dient als Priester vor einem geschnitzten Bild.",
    "stellen": [
     {
      "text": "Ri 17,7–13",
@@ -569,28 +691,45 @@
    "name": "Simson",
    "amt": "Richter",
    "zeit": "Richterzeit",
-   "text": "Der Geist gibt ihm Kraft gegen die Philister.",
+   "text": "Gottes Geist gibt ihm Kraft gegen die Philister.",
    "stellen": [
     {
      "text": "Ri 13,1–16,31",
      "usfm": "JDG.13.1-JDG.16.31"
     }
-   ]
+   ],
+   "hinweis": "In Ri 16,21 sticht man ihm die Augen aus, in Ri 16,30 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).",
+   "wer_bin_ich": {
+    "text": "An meinem Fest gebe ich den Gästen ein Rätsel auf: Vom Starken kam Süsses. Drei Tage lang kommt niemand darauf.",
+    "stelle": {
+     "text": "Ri 14,12–14",
+     "usfm": "JDG.14.12-JDG.14.14"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-033",
    "name": "Eli",
    "amt": "Priester, Richter",
    "zeit": "Richterzeit",
-   "text": "Er erzieht Samuel im Heiligtum von Schilo.",
+   "text": "Bei ihm dient der junge Samuel im Heiligtum von Schilo.",
    "stellen": [
     {
      "text": "1Sam 1,9",
      "usfm": "1SA.1.9"
     },
     {
+     "text": "1Sam 2,11",
+     "usfm": "1SA.2.11"
+    },
+    {
      "text": "1Sam 2,27–36",
      "usfm": "1SA.2.27-1SA.2.36"
+    },
+    {
+     "text": "1Sam 3,1–18",
+     "usfm": "1SA.3.1-1SA.3.18"
     },
     {
      "text": "1Sam 4,12–18",
@@ -624,7 +763,7 @@
    "name": "Samuel",
    "amt": "Prophet, Richter",
    "zeit": "Samuel und Saul",
-   "text": "Der letzte Richter. Er salbt Saul und David.",
+   "text": "Er ist sein Leben lang Richter. Er salbt die ersten beiden Könige, Saul und David.",
    "stellen": [
     {
      "text": "1Sam 3,19–21",
@@ -651,14 +790,22 @@
      "usfm": "1SA.16.1-1SA.16.13"
     }
    ],
-   "hinweis": "1Sam 1,1 nennt ihn einen Efraimiter, 1Chr 6 führt ihn unter den Leviten."
+   "hinweis": "1Sam 1,1 nennt seinen Vater einen Efraimiter, 1Chr 6 führt die Familie unter den Leviten.",
+   "wer_bin_ich": {
+    "text": "Als Kind lebe ich im Heiligtum. Jedes Jahr bringt mir meine Mutter einen kleinen Mantel, den sie selbst gemacht hat.",
+    "stelle": {
+     "text": "1Sam 2,18–19",
+     "usfm": "1SA.2.18-1SA.2.19"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-036",
    "name": "Joel und Abija",
    "amt": "Richter",
    "zeit": "Samuel und Saul",
-   "text": "Söhne Samuels. Sie nehmen Geschenke an.",
+   "text": "Söhne Samuels. Sie lassen sich bestechen und urteilen ungerecht.",
    "stellen": [
     {
      "text": "1Sam 8,1–5",
@@ -689,7 +836,16 @@
      "text": "1Sam 31,1–6",
      "usfm": "1SA.31.1-1SA.31.6"
     }
-   ]
+   ],
+   "hinweis": "In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).",
+   "wer_bin_ich": {
+    "text": "Ich suche überall die Eselinnen meines Vaters. Statt Eselinnen finde ich einen Propheten, und der giesst mir Öl auf den Kopf.",
+    "stelle": {
+     "text": "1Sam 9,3–10,1",
+     "usfm": "1SA.9.3-1SA.10.1"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-038",
@@ -759,7 +915,7 @@
    "name": "Isch-Boschet",
    "amt": "König (Israel)",
    "zeit": "David",
-   "text": "Sohn Sauls, König im Norden.",
+   "text": "Sohn Sauls. Er ist König über Israel, während David erst über Juda regiert.",
    "stellen": [
     {
      "text": "2Sam 2,8–10",
@@ -794,14 +950,22 @@
      "text": "1Chr 12,39",
      "usfm": "1CH.12.38"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Meine sieben Brüder stehen schon vor Samuel. Nur ich bin noch bei den Schafen, denn ich bin der Jüngste.",
+    "stelle": {
+     "text": "1Sam 16,10–12",
+     "usfm": "1SA.16.10-1SA.16.12"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-043",
    "name": "Gad",
    "amt": "Prophet",
    "zeit": "David",
-   "text": "«Davids Seher».",
+   "text": "Er heisst «Davids Seher». Das ist ein älteres Wort für Prophet.",
    "stellen": [
     {
      "text": "1Sam 22,5",
@@ -826,7 +990,7 @@
    "name": "Natan",
    "amt": "Prophet",
    "zeit": "David",
-   "text": "Er stellt David wegen Batseba und Urija zur Rede.",
+   "text": "Er stellt David zur Rede. Dieser hat sich Batseba genommen und ihren Mann Urija töten lassen.",
    "stellen": [
     {
      "text": "2Sam 7,1–17",
@@ -919,14 +1083,15 @@
      "text": "1Chr 15,27",
      "usfm": "1CH.15.27"
     }
-   ]
+   ],
+   "hinweis": "Das hebräische Wort kann «Gesang» oder «Tragen» heissen. Vielleicht leitet er das Tragen der Lade."
   },
   {
    "id": "P-048",
    "name": "Absalom",
    "amt": "erhebt sich zum König",
    "zeit": "David",
-   "text": "Sohn Davids. Er nimmt dem Vater die Macht.",
+   "text": "Sohn Davids. Er lässt sich zum König ausrufen und stirbt im Kampf gegen Davids Leute.",
    "stellen": [
     {
      "text": "2Sam 15,1–12",
@@ -943,7 +1108,7 @@
    "name": "Adonija",
    "amt": "erhebt sich zum König",
    "zeit": "David",
-   "text": "Sohn Davids. Er will vor Salomo König werden.",
+   "text": "Sohn Davids. Er will statt Salomo König werden. Später lässt Salomo ihn töten.",
    "stellen": [
     {
      "text": "1Kön 1,5–10",
@@ -960,7 +1125,7 @@
    "name": "Salomo",
    "amt": "König",
    "zeit": "Salomo",
-   "text": "Er bittet um Weisheit und baut den Tempel.",
+   "text": "Er bittet um Weisheit und baut den Tempel. Im Alter verehrt er auch andere Götter.",
    "stellen": [
     {
      "text": "1Kön 1,38–40",
@@ -971,6 +1136,14 @@
      "usfm": "1KI.3.5-1KI.3.14"
     },
     {
+     "text": "1Kön 6,1–14",
+     "usfm": "1KI.6.1-1KI.6.14"
+    },
+    {
+     "text": "1Kön 11,1–13",
+     "usfm": "1KI.11.1-1KI.11.13"
+    },
+    {
      "text": "1Chr 29,22–25",
      "usfm": "1CH.29.22-1CH.29.25"
     },
@@ -978,7 +1151,15 @@
      "text": "2Chr 1,7–12",
      "usfm": "2CH.1.7-2CH.1.12"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Im Traum sagt Gott: Wünsch dir etwas! Ich bitte nicht um Reichtum, sondern um ein Herz, das zuhört.",
+    "stelle": {
+     "text": "1Kön 3,5–11",
+     "usfm": "1KI.3.5-1KI.3.11"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-051",
@@ -1101,7 +1282,15 @@
      "text": "2Chr 12,5–15",
      "usfm": "2CH.12.5-2CH.12.15"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "180 000 Krieger stehen bereit. Ich richte ihnen aus, was Gott sagt, und alle gehen wieder nach Hause.",
+    "stelle": {
+     "text": "1Kön 12,21–24",
+     "usfm": "1KI.12.21-1KI.12.24"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-057",
@@ -1198,7 +1387,7 @@
    "name": "Bascha",
    "amt": "König (Israel)",
    "zeit": "Geteiltes Reich",
-   "text": "Er stürzt Nadab.",
+   "text": "Er tötet König Nadab und wird selbst König.",
    "stellen": [
     {
      "text": "1Kön 15,27–16,7",
@@ -1252,8 +1441,8 @@
    "text": "Er regiert sieben Tage.",
    "stellen": [
     {
-     "text": "1Kön 16,9–20",
-     "usfm": "1KI.16.9-1KI.16.20"
+     "text": "1Kön 16,9–16",
+     "usfm": "1KI.16.9-1KI.16.16"
     }
    ]
   },
@@ -1295,18 +1484,34 @@
    "text": "Er fordert auf dem Karmel die Baalspropheten heraus.",
    "stellen": [
     {
-     "text": "1Kön 17,1–19,21",
-     "usfm": "1KI.17.1-1KI.19.21"
+     "text": "1Kön 17,1–24",
+     "usfm": "1KI.17.1-1KI.17.24"
+    },
+    {
+     "text": "1Kön 18,20–39",
+     "usfm": "1KI.18.20-1KI.18.39"
+    },
+    {
+     "text": "1Kön 19,9–21",
+     "usfm": "1KI.19.9-1KI.19.21"
     },
     {
      "text": "1Kön 21,17–29",
      "usfm": "1KI.21.17-1KI.21.29"
     },
     {
-     "text": "2Kön 1,1–2,12",
-     "usfm": "2KI.1.1-2KI.2.12"
+     "text": "2Kön 2,1–12",
+     "usfm": "2KI.2.1-2KI.2.12"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Siebenmal muss mein Diener zum Meer hinausschauen. Endlich steigt dort eine Wolke auf, klein wie eine Hand.",
+    "stelle": {
+     "text": "1Kön 18,43–44",
+     "usfm": "1KI.18.43-1KI.18.44"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-070",
@@ -1320,14 +1525,34 @@
      "usfm": "1KI.19.19-1KI.19.21"
     },
     {
-     "text": "2Kön 2,1–9,3",
-     "usfm": "2KI.2.1-2KI.9.3"
+     "text": "2Kön 2,1–15",
+     "usfm": "2KI.2.1-2KI.2.15"
+    },
+    {
+     "text": "2Kön 4,1–44",
+     "usfm": "2KI.4.1-2KI.4.44"
+    },
+    {
+     "text": "2Kön 5,1–19",
+     "usfm": "2KI.5.1-2KI.5.19"
+    },
+    {
+     "text": "2Kön 6,8–23",
+     "usfm": "2KI.6.8-2KI.6.23"
     },
     {
      "text": "2Kön 13,14–21",
      "usfm": "2KI.13.14-2KI.13.21"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich pflüge mit vielen Rindern. Da geht ein Prophet an mir vorbei und wirft mir seinen Mantel über.",
+    "stelle": {
+     "text": "1Kön 19,19",
+     "usfm": "1KI.19.19"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-071",
@@ -1382,7 +1607,7 @@
    "name": "Jahasiël",
    "amt": "Levit",
    "zeit": "Geteiltes Reich",
-   "text": "Der Geist kommt auf ihn. Er sagt: Fürchtet euch nicht.",
+   "text": "Gottes Geist kommt auf ihn. Er sagt zum Volk: Fürchtet euch nicht.",
    "stellen": [
     {
      "text": "2Chr 20,14–17",
@@ -1480,21 +1705,25 @@
    "name": "Jehu, Sohn Joschafats",
    "amt": "König (Israel)",
    "zeit": "Geteiltes Reich",
-   "text": "Er stürzt das Haus Ahabs.",
+   "text": "Er wird zum König gesalbt und lässt die ganze Familie Ahabs töten.",
    "stellen": [
     {
-     "text": "2Kön 9,1–10,36",
-     "usfm": "2KI.9.1-2KI.10.36"
+     "text": "2Kön 9,1–13",
+     "usfm": "2KI.9.1-2KI.9.13"
+    },
+    {
+     "text": "2Kön 10,28–36",
+     "usfm": "2KI.10.28-2KI.10.36"
     }
    ],
-   "hinweis": "Sein Vater ist nicht der König Joschafat von Juda."
+   "hinweis": "Sein Vater ist nicht der König Joschafat von Juda. 2Kön 9,14–10,27 erzählt von viel Gewalt."
   },
   {
    "id": "P-081",
    "name": "Atalja",
    "amt": "Königin (Juda)",
    "zeit": "Geteiltes Reich",
-   "text": "Sie regiert sechs Jahre.",
+   "text": "Sie lässt die Königsfamilie töten und regiert dann sechs Jahre.",
    "stellen": [
     {
      "text": "2Kön 11,1–20",
@@ -1511,11 +1740,11 @@
    "name": "Jojada",
    "amt": "Priester",
    "zeit": "Geteiltes Reich",
-   "text": "Er und Joscheba verstecken den kleinen Joasch.",
+   "text": "Seine Frau Joscheba rettet den kleinen Joasch. Jojada setzt ihm später die Krone auf.",
    "stellen": [
     {
-     "text": "2Kön 11,4–12,10",
-     "usfm": "2KI.11.4-2KI.12.9"
+     "text": "2Kön 11,1–12,10",
+     "usfm": "2KI.11.1-2KI.12.9"
     },
     {
      "text": "2Chr 22,11–24,16",
@@ -1538,14 +1767,22 @@
      "text": "2Chr 24,1–27",
      "usfm": "2CH.24.1-2CH.24.27"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Sechs Jahre lang bin ich im Tempel versteckt. Mit sieben setzt man mir die Krone auf.",
+    "stelle": {
+     "text": "2Kön 11,2–12,1",
+     "usfm": "2KI.11.2-2KI.11.21"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-084",
    "name": "Secharja, Sohn Jojadas",
    "amt": "Priester, Prophet",
    "zeit": "Geteiltes Reich",
-   "text": "Er wird im Tempelhof getötet.",
+   "text": "König Joasch lässt ihn im Tempelhof töten.",
    "stellen": [
     {
      "text": "2Chr 24,20–22",
@@ -1555,14 +1792,15 @@
      "text": "Mt 23,35",
      "usfm": "MAT.23.35"
     }
-   ]
+   ],
+   "hinweis": "Mt 23,35 nennt den Vater Berechja. Ob derselbe Secharja gemeint ist, ist nicht sicher."
   },
   {
    "id": "P-085",
    "name": "Joahas, Sohn Jehus",
    "amt": "König (Israel)",
    "zeit": "Geteiltes Reich",
-   "text": "Unter ihm wird Israel klein.",
+   "text": "Unter ihm bleibt Israel nur ein kleines Heer.",
    "stellen": [
     {
      "text": "2Kön 13,1–9",
@@ -1616,6 +1854,14 @@
      "usfm": "2KI.14.23-2KI.14.29"
     },
     {
+     "text": "Am 5,11–12",
+     "usfm": "AMO.5.11-AMO.5.12"
+    },
+    {
+     "text": "Am 6,1–6",
+     "usfm": "AMO.6.1-AMO.6.6"
+    },
+    {
      "text": "Am 7,9–11",
      "usfm": "AMO.7.9-AMO.7.11"
     }
@@ -1626,7 +1872,7 @@
    "name": "Jona",
    "amt": "Prophet",
    "zeit": "Geteiltes Reich",
-   "text": "Prophet unter Jerobeam II.",
+   "text": "Gott schickt ihn nach Ninive. Er will zuerst nicht.",
    "stellen": [
     {
      "text": "2Kön 14,25",
@@ -1636,7 +1882,15 @@
      "text": "Jona 1,1–4,11",
      "usfm": "JON.1.1-JON.4.11"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Der Sturm tobt, alle schreien, die Ladung fliegt über Bord. Und ich? Ich liege unten im Schiff und schlafe.",
+    "stelle": {
+     "text": "Jona 1,4–5",
+     "usfm": "JON.1.4-JON.1.5"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-090",
@@ -1725,8 +1979,8 @@
   },
   {
    "id": "P-095",
-   "name": "Asarja",
-   "amt": "Priester",
+   "name": "Asarja, Priester unter Usija",
+   "amt": "Hohepriester",
    "zeit": "Geteiltes Reich",
    "text": "Er stellt sich Usija im Tempel entgegen.",
    "stellen": [
@@ -1738,7 +1992,7 @@
   },
   {
    "id": "P-096",
-   "name": "Secharja",
+   "name": "Secharja, Sohn Jerobeams II.",
    "amt": "König (Israel)",
    "zeit": "Geteiltes Reich",
    "text": "Der letzte König aus Jehus Familie.",
@@ -1770,8 +2024,8 @@
    "text": "Er zahlt Silber an Assyrien.",
    "stellen": [
     {
-     "text": "2Kön 15,16–22",
-     "usfm": "2KI.15.16-2KI.15.22"
+     "text": "2Kön 15,17–22",
+     "usfm": "2KI.15.17-2KI.15.22"
     }
    ]
   },
@@ -1854,7 +2108,15 @@
      "text": "2Chr 28,8–15",
      "usfm": "2CH.28.8-2CH.28.15"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich stelle mich vor ein ganzes Heer und sage: Schickt die Gefangenen zurück! Sie bekommen Kleider, Schuhe und Essen und dürfen heim.",
+    "stelle": {
+     "text": "2Chr 28,9–15",
+     "usfm": "2CH.28.9-2CH.28.15"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-104",
@@ -1929,7 +2191,15 @@
      "text": "2Kön 20,1–19",
      "usfm": "2KI.20.1-2KI.20.19"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich höre Gott fragen: Wen soll ich senden? Da sage ich: Hier bin ich, sende mich!",
+    "stelle": {
+     "text": "Jes 6,8",
+     "usfm": "ISA.6.8"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-107",
@@ -1963,7 +2233,15 @@
      "text": "Jes 36,1–39,8",
      "usfm": "ISA.36.1-ISA.39.8"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Der Schatten auf der Treppe geht für mich zehn Stufen zurück. Das ist mein Zeichen: Gott macht mich gesund.",
+    "stelle": {
+     "text": "2Kön 20,8–11",
+     "usfm": "2KI.20.8-2KI.20.11"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-109",
@@ -1983,7 +2261,7 @@
    "name": "Manasse",
    "amt": "König (Juda)",
    "zeit": "Juda allein",
-   "text": "Er regiert 55 Jahre.",
+   "text": "Er regiert 55 Jahre und stellt im Tempel Altäre für andere Götter auf.",
    "stellen": [
     {
      "text": "2Kön 21,1–18",
@@ -2025,8 +2303,12 @@
      "usfm": "NAM.1.1"
     },
     {
-     "text": "Nah 3,8–10",
-     "usfm": "NAM.3.8-NAM.3.10"
+     "text": "Nah 2,9",
+     "usfm": "NAM.2.8"
+    },
+    {
+     "text": "Nah 3,7–8",
+     "usfm": "NAM.3.7-NAM.3.8"
     }
    ],
    "hinweis": "Das Buch nennt kein Datum. Die Zeit ist erschlossen."
@@ -2036,7 +2318,7 @@
    "name": "Joschija",
    "amt": "König (Juda)",
    "zeit": "Juda allein",
-   "text": "Im Tempel wird ein Gesetzbuch gefunden.",
+   "text": "Im Tempel wird das Buch der Weisung (Tora) gefunden. Er liest es dem ganzen Volk vor.",
    "stellen": [
     {
      "text": "2Kön 22,1–23,30",
@@ -2053,7 +2335,7 @@
    "name": "Hilkija",
    "amt": "Hohepriester",
    "zeit": "Juda allein",
-   "text": "Er findet das Buch.",
+   "text": "Er findet im Tempel das Buch der Weisung (Tora).",
    "stellen": [
     {
      "text": "2Kön 22,4–14",
@@ -2074,7 +2356,7 @@
    "name": "Hulda",
    "amt": "Prophetin",
    "zeit": "Juda allein",
-   "text": "Sie prüft das gefundene Buch.",
+   "text": "Der König lässt sie wegen des gefundenen Buches fragen. Sie sagt, was Gott antwortet.",
    "stellen": [
     {
      "text": "2Kön 22,14–20",
@@ -2084,7 +2366,15 @@
      "text": "2Chr 34,22–28",
      "usfm": "2CH.34.22-2CH.34.28"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Im Tempel ist ein Buch aufgetaucht, und der König ist erschrocken. Fünf Männer kommen zu mir, damit ich Gott frage.",
+    "stelle": {
+     "text": "2Kön 22,12–15",
+     "usfm": "2KI.22.12-2KI.22.15"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-116",
@@ -2199,14 +2489,22 @@
      "text": "Jer 38,1–13",
      "usfm": "JER.38.1-JER.38.13"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich sage zu Gott: Ich bin doch noch zu jung! Er berührt meinen Mund und legt seine Worte hinein.",
+    "stelle": {
+     "text": "Jer 1,6–9",
+     "usfm": "JER.1.6-JER.1.9"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-122",
    "name": "Paschhur",
    "amt": "Priester",
    "zeit": "Juda allein",
-   "text": "Er lässt Jeremia schlagen.",
+   "text": "Er schlägt Jeremia und schliesst ihn über Nacht in den Block.",
    "stellen": [
     {
      "text": "Jer 20,1–6",
@@ -2250,7 +2548,8 @@
      "text": "Jer 37,1–39,7",
      "usfm": "JER.37.1-JER.39.7"
     }
-   ]
+   ],
+   "hinweis": "In 2Kön 25,7 und Jer 39,6–7 werden seine Söhne getötet, und er wird blind gemacht."
   },
   {
    "id": "P-125",
@@ -2322,7 +2621,15 @@
      "text": "Jer 39,15–18",
      "usfm": "JER.39.15-JER.39.18"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ein Prophet steckt im Schlamm einer Zisterne. Ich lasse ihm alte Lumpen hinunter, die kommen unter die Arme und unter die Seile.",
+    "stelle": {
+     "text": "Jer 38,6–13",
+     "usfm": "JER.38.6-JER.38.13"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-129",
@@ -2378,7 +2685,15 @@
      "text": "Hes 37,1–14",
      "usfm": "EZK.37.1-EZK.37.14"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Vor mir liegt ein Tal voll trockener Knochen. Ich rede, wie Gott es mir sagt, und da beginnt es zu rasseln.",
+    "stelle": {
+     "text": "Hes 37,1–7",
+     "usfm": "EZK.37.1-EZK.37.7"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-132",
@@ -2403,7 +2718,15 @@
      "text": "Dan 6,1–29",
      "usfm": "DAN.5.31-DAN.6.28"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Eine Nacht lang sitze ich bei den Löwen, und keiner tut mir etwas. Gott hat ihnen durch einen Engel das Maul verschlossen.",
+    "stelle": {
+     "text": "Dan 6,17–23",
+     "usfm": "DAN.6.16-DAN.6.22"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-133",
@@ -2524,14 +2847,22 @@
      "text": "Esra 6,14",
      "usfm": "EZR.6.14"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich schaue auf und sehe eine Buchrolle durch die Luft fliegen. Sie ist zwanzig Ellen lang.",
+    "stelle": {
+     "text": "Sach 5,1–2",
+     "usfm": "ZEC.5.1-ZEC.5.2"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "P-138",
    "name": "Ester",
    "amt": "Königin (Persien)",
    "zeit": "Rückkehr",
-   "text": "Sie setzt sich für ihr Volk ein.",
+   "text": "Sie wagt ihr Leben und geht für ihr Volk zum König.",
    "stellen": [
     {
      "text": "Est 2,16–17",
@@ -2545,7 +2876,15 @@
      "text": "Est 7,1–6",
      "usfm": "EST.7.1-EST.7.6"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Niemand darf ungerufen zum König. Ich ziehe mein königliches Kleid an und gehe trotzdem, denn mein Volk ist in Gefahr.",
+    "stelle": {
+     "text": "Est 4,11–5,2",
+     "usfm": "EST.4.11-EST.5.2"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "P-139",
@@ -2566,14 +2905,22 @@
      "text": "Est 10,1–3",
      "usfm": "EST.10.1-EST.10.3"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich reite auf dem Pferd des Königs durch die Stadt. Vor mir her ruft ausgerechnet mein Feind, wie geehrt ich bin.",
+    "stelle": {
+     "text": "Est 6,10–11",
+     "usfm": "EST.6.10-EST.6.11"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-140",
    "name": "Esra",
    "amt": "Priester, Schriftgelehrter",
    "zeit": "Rückkehr",
-   "text": "Er liest dem Volk das Gesetz vor.",
+   "text": "Er liest dem Volk die Weisung Gottes vor, die Tora.",
    "stellen": [
     {
      "text": "Esra 7,1–10",
@@ -2583,24 +2930,48 @@
      "text": "Neh 8,1–12",
      "usfm": "NEH.8.1-NEH.8.12"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Ich stehe auf einem hohen Podest aus Holz und lese vor, vom frühen Morgen bis zum Mittag. Alle hören zu.",
+    "stelle": {
+     "text": "Neh 8,3–4",
+     "usfm": "NEH.8.3-NEH.8.4"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-141",
    "name": "Nehemia",
    "amt": "Statthalter",
    "zeit": "Rückkehr",
-   "text": "Er baut die Mauer Jerusalems wieder auf.",
+   "text": "Er baut mit dem Volk die Mauer Jerusalems wieder auf.",
    "stellen": [
     {
      "text": "Neh 1,1–2,8",
      "usfm": "NEH.1.1-NEH.2.8"
     },
     {
+     "text": "Neh 2,11–18",
+     "usfm": "NEH.2.11-NEH.2.18"
+    },
+    {
      "text": "Neh 5,14–19",
      "usfm": "NEH.5.14-NEH.5.19"
+    },
+    {
+     "text": "Neh 6,15–16",
+     "usfm": "NEH.6.15-NEH.6.16"
     }
-   ]
+   ],
+   "wer_bin_ich": {
+    "text": "Nachts reite ich heimlich an der kaputten Stadtmauer entlang. Bei den Trümmern kommt mein Tier nicht mehr durch.",
+    "stelle": {
+     "text": "Neh 2,12–15",
+     "usfm": "NEH.2.12-NEH.2.15"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "P-142",
@@ -2617,14 +2988,15 @@
      "text": "Neh 13,4–9",
      "usfm": "NEH.13.4-NEH.13.9"
     }
-   ]
+   ],
+   "hinweis": "Ob der Priester Eljaschib in Neh 13,4 derselbe ist, ist offen."
   },
   {
    "id": "P-143",
    "name": "Noadja",
-   "amt": "Prophetin (Gegnerin)",
+   "amt": "Prophetin",
    "zeit": "Rückkehr",
-   "text": "Sie will Nehemia Angst machen.",
+   "text": "Nehemia klagt: Sie und andere Propheten wollen ihm Angst machen.",
    "stellen": [
     {
      "text": "Neh 6,14",
@@ -2659,7 +3031,7 @@
    "name": "Joel",
    "amt": "Prophet",
    "zeit": "Zeit offen",
-   "text": "Er ruft zur Umkehr und verspricht den Geist für alle.",
+   "text": "Er ruft zur Umkehr. Durch ihn verspricht Gott seinen Geist für alle Menschen.",
    "stellen": [
     {
      "text": "Joel 1,1–14",
@@ -2688,7 +3060,16 @@
      "text": "1Mo 10,8–12",
      "usfm": "GEN.10.8-GEN.10.12"
     }
-   ]
+   ],
+   "text": "Die Bibel nennt ihn einen gewaltigen Jäger. Sein Reich beginnt in Babel.",
+   "wer_bin_ich": {
+    "text": "Ich bin ein so gewaltiger Jäger, dass die Leute ein Sprichwort daraus machen.",
+    "stelle": {
+     "text": "1Mo 10,9",
+     "usfm": "GEN.10.9"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "H-002",
@@ -2716,7 +3097,9 @@
      "text": "1Mo 26,1–31",
      "usfm": "GEN.26.1-GEN.26.31"
     }
-   ]
+   ],
+   "text": "Er lässt Sara holen. Gott warnt ihn im Traum, und er gibt sie Abraham zurück.",
+   "hinweis": "In 1Mo 26 heisst der König zur Zeit Isaaks ebenso. Ob es derselbe ist, ist offen."
   },
   {
    "id": "H-004",
@@ -2729,7 +3112,16 @@
      "usfm": "GEN.41.1-GEN.41.46"
     }
    ],
-   "hinweis": "Die Bibel nennt keinen Namen."
+   "hinweis": "Die Bibel nennt keinen Namen.",
+   "text": "Er träumt von mageren und fetten Kühen. Josef deutet den Traum und wird Verwalter.",
+   "wer_bin_ich": {
+    "text": "Magere Kühe fressen fette Kühe, und ich wache auf. Keiner meiner Weisen kann mir den Traum deuten.",
+    "stelle": {
+     "text": "1Mo 41,3–8",
+     "usfm": "GEN.41.3-GEN.41.8"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "H-005",
@@ -2738,15 +3130,20 @@
    "zeit": "Auszug",
    "stellen": [
     {
-     "text": "2Mo 1,8–22",
-     "usfm": "EXO.1.8-EXO.1.22"
-    },
-    {
      "text": "2Mo 5,1–9",
      "usfm": "EXO.5.1-EXO.5.9"
+    },
+    {
+     "text": "2Mo 12,31–32",
+     "usfm": "EXO.12.31-EXO.12.32"
+    },
+    {
+     "text": "2Mo 14,5–9",
+     "usfm": "EXO.14.5-EXO.14.9"
     }
    ],
-   "hinweis": "Die Bibel nennt keinen Namen."
+   "hinweis": "Die Bibel nennt keinen Namen. In 2Mo 1 regiert ein anderer Pharao, er stirbt in 2Mo 2,23.",
+   "text": "Er lässt Israel lange nicht ziehen. Zuletzt gibt er nach und jagt dem Volk trotzdem nach."
   },
   {
    "id": "H-006",
@@ -2758,7 +3155,8 @@
      "text": "4Mo 21,21–30",
      "usfm": "NUM.21.21-NUM.21.30"
     }
-   ]
+   ],
+   "text": "Er lässt Israel nicht durch sein Land ziehen und verliert den Krieg."
   },
   {
    "id": "H-007",
@@ -2769,8 +3167,13 @@
     {
      "text": "4Mo 21,33–35",
      "usfm": "NUM.21.33-NUM.21.35"
+    },
+    {
+     "text": "5Mo 3,11",
+     "usfm": "DEU.3.11"
     }
-   ]
+   ],
+   "text": "Er kämpft gegen Israel und verliert. Von seinem riesigen Bett aus Eisen erzählt 5. Mose."
   },
   {
    "id": "H-008",
@@ -2782,7 +3185,8 @@
      "text": "4Mo 22,2–7",
      "usfm": "NUM.22.2-NUM.22.7"
     }
-   ]
+   ],
+   "text": "Er hat Angst vor Israel und lässt Bileam holen. Der soll das Volk verfluchen."
   },
   {
    "id": "H-009",
@@ -2835,7 +3239,8 @@
      "text": "Ri 3,12–25",
      "usfm": "JDG.3.12-JDG.3.25"
     }
-   ]
+   ],
+   "text": "Israel muss ihm achtzehn Jahre dienen. Dann tötet ihn Ehud, und Israel wird frei."
   },
   {
    "id": "H-013",
@@ -2851,7 +3256,8 @@
      "text": "1Sam 12,12",
      "usfm": "1SA.12.12"
     }
-   ]
+   ],
+   "text": "Er belagert die Stadt Jabesch. Saul kommt ihr zu Hilfe und besiegt ihn."
   },
   {
    "id": "H-014",
@@ -2867,13 +3273,14 @@
      "text": "1Sam 15,32–33",
      "usfm": "1SA.15.32-1SA.15.33"
     }
-   ]
+   ],
+   "hinweis": "In 1Sam 15,33 tötet Samuel ihn. Das ist schwer zu lesen."
   },
   {
    "id": "H-015",
    "name": "Achisch",
    "volk": "Gat (Philister)",
-   "zeit": "David",
+   "zeit": "Samuel und Saul",
    "stellen": [
     {
      "text": "1Sam 21,11–16",
@@ -2883,7 +3290,8 @@
      "text": "1Sam 27,1–12",
      "usfm": "1SA.27.1-1SA.27.12"
     }
-   ]
+   ],
+   "text": "David sucht zweimal bei ihm Schutz. Beim ersten Mal stellt David sich verrückt."
   },
   {
    "id": "H-016",
@@ -2899,7 +3307,16 @@
      "text": "1Kön 5,15–26",
      "usfm": "1KI.5.1-1KI.5.12"
     }
-   ]
+   ],
+   "text": "Er schickt Zedernholz für Davids Haus und später für Salomos Tempel.",
+   "wer_bin_ich": {
+    "text": "Meine Leute binden Baumstämme zu Flössen und bringen sie übers Meer. Daraus wird in Jerusalem der Tempel.",
+    "stelle": {
+     "text": "1Kön 5,19–23",
+     "usfm": "1KI.5.5-1KI.5.9"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "H-017",
@@ -2923,7 +3340,8 @@
      "text": "2Sam 10,1–5",
      "usfm": "2SA.10.1-2SA.10.5"
     }
-   ]
+   ],
+   "text": "Er hält Davids Boten für Spione und schert ihnen den halben Bart ab."
   },
   {
    "id": "H-019",
@@ -2955,7 +3373,16 @@
      "text": "2Chr 9,1–12",
      "usfm": "2CH.9.1-2CH.9.12"
     }
-   ]
+   ],
+   "text": "Sie prüft Salomo mit schwierigen Fragen und bringt Gold, Edelsteine und kostbare Gewürze mit.",
+   "wer_bin_ich": {
+    "text": "Ich habe von einem weisen König gehört. Nun reise ich mit Kamelen voller Gold und Gewürze hin und prüfe ihn mit Fragen.",
+    "stelle": {
+     "text": "1Kön 10,1–2",
+     "usfm": "1KI.10.1-1KI.10.2"
+    },
+    "stufe": "leicht"
+   }
   },
   {
    "id": "H-021",
@@ -2999,7 +3426,8 @@
      "text": "2Chr 12,2–9",
      "usfm": "2CH.12.2-2CH.12.9"
     }
-   ]
+   ],
+   "text": "Er nimmt in Jerusalem die Schätze und alle goldenen Schilde Salomos mit."
   },
   {
    "id": "H-024",
@@ -3045,8 +3473,8 @@
    "zeit": "Geteiltes Reich",
    "stellen": [
     {
-     "text": "2Kön 3,4–27",
-     "usfm": "2KI.3.4-2KI.3.27"
+     "text": "2Kön 3,4–20",
+     "usfm": "2KI.3.4-2KI.3.20"
     }
    ],
    "hinweis": "Von ihm gibt es eine eigene Inschrift, die Mescha-Stele."
@@ -3117,7 +3545,8 @@
      "text": "1Chr 5,26",
      "usfm": "1CH.5.26"
     }
-   ]
+   ],
+   "text": "Er bekommt Silber von König Menahem und führt später viele Menschen aus Israel weg."
   },
   {
    "id": "H-030",
@@ -3133,7 +3562,8 @@
      "text": "2Kön 18,9–11",
      "usfm": "2KI.18.9-2KI.18.11"
     }
-   ]
+   ],
+   "text": "Er belagert Samaria. Nach drei Jahren wird die Stadt erobert, und Israel wird weggeführt."
   },
   {
    "id": "H-031",
@@ -3173,7 +3603,8 @@
      "text": "Jes 36,1–37,38",
      "usfm": "ISA.36.1-ISA.37.38"
     }
-   ]
+   ],
+   "text": "Er bedroht Jerusalem und spottet über Gott. Gott rettet die Stadt, und er zieht ab."
   },
   {
    "id": "H-034",
@@ -3237,7 +3668,8 @@
      "text": "Jer 46,2",
      "usfm": "JER.46.2"
     }
-   ]
+   ],
+   "text": "Im Kampf gegen ihn wird König Joschija tödlich verwundet. Später setzt er Jojakim als König ein."
   },
   {
    "id": "H-038",
@@ -3253,7 +3685,7 @@
   },
   {
    "id": "H-039",
-   "name": "Nebukadnezar",
+   "name": "Nebukadnezzar",
    "volk": "Babel",
    "zeit": "Juda allein",
    "stellen": [
@@ -3269,7 +3701,8 @@
      "text": "Dan 1,1–4,34",
      "usfm": "DAN.1.1-DAN.4.37"
     }
-   ]
+   ],
+   "text": "Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babel."
   },
   {
    "id": "H-040",
@@ -3301,7 +3734,7 @@
   },
   {
    "id": "H-042",
-   "name": "Belsazar",
+   "name": "Belschazzar",
    "volk": "Babel",
    "zeit": "Exil",
    "stellen": [
@@ -3309,7 +3742,16 @@
      "text": "Dan 5,1–30",
      "usfm": "DAN.5.1-DAN.5.30"
     }
-   ]
+   ],
+   "text": "Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand.",
+   "wer_bin_ich": {
+    "text": "Mitten in meinem Fest schreibt eine Hand an die Wand. Mir schlottern die Knie.",
+    "stelle": {
+     "text": "Dan 5,5–6",
+     "usfm": "DAN.5.5-DAN.5.6"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "H-043",
@@ -3326,7 +3768,16 @@
      "usfm": "DAN.9.1"
     }
    ],
-   "hinweis": "Ausserhalb der Bibel ist er nicht bekannt."
+   "hinweis": "Ausserhalb der Bibel ist er unter diesem Namen nicht bekannt.",
+   "text": "Er lässt Daniel zu den Löwen werfen und kann die ganze Nacht nicht schlafen.",
+   "wer_bin_ich": {
+    "text": "Ich habe nichts gegessen und nicht geschlafen. Kaum wird es hell, eile ich zur Löwengrube und rufe hinein.",
+    "stelle": {
+     "text": "Dan 6,19–21",
+     "usfm": "DAN.6.18-DAN.6.20"
+    },
+    "stufe": "knifflig"
+   }
   },
   {
    "id": "H-044",
@@ -3350,7 +3801,16 @@
      "text": "Jes 45,1–4",
      "usfm": "ISA.45.1-ISA.45.4"
     }
-   ]
+   ],
+   "text": "Gott bewegt ihn dazu: Die Verschleppten dürfen heimkehren und den Tempel wieder aufbauen.",
+   "wer_bin_ich": {
+    "text": "Tausende goldene und silberne Gefässe lagern in meinem Reich. Ich gebe sie zurück: Sie gehören in den Tempel von Jerusalem.",
+    "stelle": {
+     "text": "Esra 1,7–11",
+     "usfm": "EZR.1.7-EZR.1.11"
+    },
+    "stufe": "mittel"
+   }
   },
   {
    "id": "H-045",
@@ -3370,7 +3830,8 @@
      "text": "Hag 1,1",
      "usfm": "HAG.1.1"
     }
-   ]
+   ],
+   "text": "Er lässt in alten Schriften nachsehen. Danach darf der Tempelbau in Jerusalem weitergehen."
   },
   {
    "id": "H-046",
@@ -3383,10 +3844,19 @@
      "usfm": "EST.1.1-EST.1.3"
     },
     {
+     "text": "Est 3,8–11",
+     "usfm": "EST.3.8-EST.3.11"
+    },
+    {
+     "text": "Est 7,1–6",
+     "usfm": "EST.7.1-EST.7.6"
+    },
+    {
      "text": "Esra 4,6",
      "usfm": "EZR.4.6"
     }
-   ]
+   ],
+   "text": "Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester."
   },
   {
    "id": "H-047",
@@ -3410,7 +3880,8 @@
      "text": "Neh 5,14",
      "usfm": "NEH.5.14"
     }
-   ]
+   ],
+   "text": "Er lässt zuerst Esra und später Nehemia nach Jerusalem reisen."
   }
  ]
 }

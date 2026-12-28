@@ -10147,7 +10147,7 @@ Vier Ungeheuer steigen aus dem Meer. Ein Hochbetagter hält Gericht, und einer, 
 - **Zeichen:** traum, loewe, wolke
 - **Rate-Frage:** Einem Ungeheuer in Daniels Traum wächst ein zusätzliches Horn, ganz klein. Was ist daran so seltsam? _Es hat Augen wie ein Mensch und einen Mund, der grosse Reden schwingt._ (Dan 7,8)
 - **Zum Mitnehmen:** Er weiss, was im Dunkeln ist, und bei ihm wohnt das Licht. (Daniel, als er Gott lobt, Dan 2,22)
-- **Mehr dazu:** Dan 2,31–45: Nebukadnezar träumt von einer Riesenstatue, oben Gold, unten Ton. Ein Stein bringt sie zu Fall.
+- **Mehr dazu:** Dan 2,31–45: Nebukadnezzar träumt von einer Riesenstatue, oben Gold, unten Ton. Ein Stein bringt sie zu Fall.
 - **Mehr dazu:** Mk 14,55–62: Im Verhör fragt man Jesus, wer er ist. Seine Antwort klingt nach Daniels Traum von den Wolken.
 - **Mehr dazu:** Dan 6,17–24: Daniel verbringt eine Nacht bei Löwen. Gott schickt einen Engel, und der König kann nicht schlafen.
 - **Mehr dazu:** Dan 10,10–19: Nach einer Vision hat Daniel keine Kraft mehr. Da berührt ihn jemand und sagt: Hab keine Angst.

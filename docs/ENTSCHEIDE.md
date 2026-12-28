@@ -41,3 +41,19 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 31 | Neun Angaben aus der Zeit ausserhalb der Bibel sind nachgeschlagen und stehen mit Link in [QUELLEN.md](../QUELLEN.md). Die übrigen Angaben unter «Damals» bleiben ohne Einzelbeleg, wie im README steht. | Wer eine Inschrift erwähnt, soll zeigen können, woher das kommt. |
 | 32 | Gedruckt passt ein Abschnitt auf ein bis zwei Blätter. Die Antwort steht auf dem Kopf. | Am Familientisch oder in der Gruppe liegt oft Papier statt eines Bildschirms. |
 | 33 | Auch die nachträglich geschriebenen Hinweise und Ersatzfragen liest eine andere Instanz gegen. | Regel 1: Niemand prüft den eigenen Text. |
+
+## 2026-12-28: Abdeckung und die Welt der Bibel
+
+**Auftrag:** Die Abdeckung nachführen und weitermachen, bis alles auf der Vorschau ist.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 34 | Die Hauptzahl der Abdeckung zählt neu die Lesetexte und «Mehr dazu». Jedes Kästchen zeigt beides in zwei Tönen, und die Lesetexte allein stehen daneben. Das ersetzt Entscheid 14. | «Mehr dazu» gehört zu jedem Abschnitt. Mit zwei Tönen sieht man ehrlich, was Lesetext ist und was weiterführt. |
+| 35 | Karten, Feste, Personen und das Alte Testament im Neuen zählen nicht zur Abdeckung. | Dort wird nachgeschlagen, nicht gelesen. Die Zahl würde um einige Prozent steigen, ohne dass jemand mehr liest. |
+| 36 | Die vier Sammlungen bilden einen eigenen Bereich «Welt» mit Platz im Menü. Auf der Startseite steht er dort, wo vorher «Was noch kommt» stand. | Zum Stöbern, wenn beim Lesen eine Frage auftaucht: Wo war das, wer war das, wann wurde gefeiert? |
+| 37 | Jeder Weg hat eine selbst gezeichnete Karte, auf der man mit «Losgehen» von Station zu Station geht. Ohne Skript sind Karte und Stationen ganz sichtbar. | Mitgehen macht mehr Freude als eine Liste von Orten. |
+| 38 | Bei Elischa sind die Stationen nicht verbunden, bei der Verschleppung des Nordreichs gehen die Linien von Samaria aus. | Der Text erzählt dort keinen durchgehenden Weg. Eine Linie würde einen behaupten. |
+| 39 | Die Karten zeigen heutige Küsten und wenige Ortsnamen. Wo die Lage unsicher ist, steht es dabei. | Eine Karte wirkt schnell genauer, als das Wissen ist. |
+| 40 | Der Jahreskreis beginnt mit dem ersten Monat der Bibel im Frühling. | So zählt der Text. Unser Kalender steht bei jedem Fest daneben. |
+| 41 | Bei Personen ist der Text zugeklappt, und die Könige von Israel und Juda stehen nebeneinander. | Die Liste bleibt kurz, und man sieht, wer gleichzeitig regiert. |
+| 42 | Die Verbindungen zwischen Altem und Neuem Testament erscheinen als Bogenbild und als Liste, nur solche, die das Neue Testament selbst herstellt. | Das Bild macht neugierig, die Liste erklärt. Eigene Vergleiche bleiben draussen, siehe [Massstab](MASSSTAB.md). |
