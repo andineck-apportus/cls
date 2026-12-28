@@ -1,14 +1,14 @@
 {
  "titel": "Karten",
  "zweck": "Stationen und Orte mit Bibelstelle, zum Zeichnen eigener Karten.",
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "koordinaten": "OpenBible.info, CC BY 4.0",
  "wege": [
   {
    "id": "W-landnahme",
    "titel": "Israel kommt ins Land",
-   "worum": "Mit Josua über den Jordan. Das Josuabuch erzählt von schnellen Siegen, das Richterbuch auch davon, dass viele Kanaaniter bleiben.",
-   "unsicher": "Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt.",
+   "worum": "Mit Josua über den Jordan. Das Buch erzählt auch, dass Israel auf Gottes Befehl die Menschen ganzer Städte tötet. Das ist schwer zu verstehen. Viele Kanaaniter bleiben aber im Land (Jos 17,12–13; Ri 1,27–33).",
+   "unsicher": "Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt. Auch die Stelle am Jordan ist nur ungefähr bekannt.",
    "stationen": [
     {
      "ort": "Schittim",
@@ -29,10 +29,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ae686c9",
      "stelle": {
-      "text": "Jos 3,17",
-      "usfm": "JOS.3.17"
+      "text": "Jos 3,13–17",
+      "usfm": "JOS.3.13-JOS.3.17"
      },
-     "text": "Das Volk geht trocken hindurch."
+     "text": "Der Fluss ist voll bis über die Ufer. Gott hält das Wasser an, und das Volk geht trocken hindurch."
     },
     {
      "ort": "Gilgal",
@@ -41,10 +41,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ab94aea",
      "stelle": {
-      "text": "Jos 4,19",
-      "usfm": "JOS.4.19"
+      "text": "Jos 4,19–20",
+      "usfm": "JOS.4.19-JOS.4.20"
      },
-     "text": "Zwölf Steine erinnern an diesen Tag. Hier ist das Lager."
+     "text": "Zwölf Steine aus dem Fluss erinnern an diesen Tag. Hier ist das Lager."
     },
     {
      "ort": "Jericho",
@@ -53,10 +53,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a231f80",
      "stelle": {
-      "text": "Jos 6,1",
-      "usfm": "JOS.6.1"
+      "text": "Jos 6,1–25",
+      "usfm": "JOS.6.1-JOS.6.25"
      },
-     "text": "Die Mauern fallen. Rahab und ihre Familie werden verschont."
+     "text": "Die Mauern fallen. Israel tötet die Menschen in der Stadt, nur Rahab und ihre Familie werden verschont."
     },
     {
      "ort": "Ai",
@@ -65,10 +65,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a7e13e1",
      "stelle": {
-      "text": "Jos 8,1",
-      "usfm": "JOS.8.1"
+      "text": "Jos 8,1–19",
+      "usfm": "JOS.8.1-JOS.8.19"
      },
-     "text": "Nach einer Niederlage nimmt Israel die Stadt ein."
+     "text": "Zuerst verliert Israel. Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein."
     },
     {
      "ort": "Berg Ebal",
@@ -77,10 +77,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa5cc66",
      "stelle": {
-      "text": "Jos 8,30",
-      "usfm": "JOS.8.30"
+      "text": "Jos 8,30–35",
+      "usfm": "JOS.8.30-JOS.8.35"
      },
-     "text": "Josua baut einen Altar und liest das Gesetz vor."
+     "text": "Josua baut einen Altar aus Steinen, die kein Eisen berührt hat. Dann liest er allen die Weisung des Mose vor, auch den Kindern."
     },
     {
      "ort": "Gibeon",
@@ -89,10 +89,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aede336",
      "stelle": {
-      "text": "Jos 9,3",
-      "usfm": "JOS.9.3"
+      "text": "Jos 9,3–15",
+      "usfm": "JOS.9.3-JOS.9.15"
      },
-     "text": "Die Leute von Gibeon sichern sich mit einer List den Frieden."
+     "text": "Mit alten Schuhen und trockenem Brot tun die Leute von Gibeon so, als kämen sie von weit her. So bekommen sie Frieden."
     },
     {
      "ort": "Makkeda",
@@ -104,7 +104,7 @@
       "text": "Jos 10,16",
       "usfm": "JOS.10.16"
      },
-     "text": "Fünf Könige verstecken sich in einer Höhle."
+     "text": "Fünf Könige verstecken sich in einer Höhle. Josua lässt sie herausholen und töten."
     },
     {
      "ort": "Lachisch",
@@ -113,10 +113,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a3cc590",
      "stelle": {
-      "text": "Jos 10,31",
-      "usfm": "JOS.10.31"
+      "text": "Jos 10,31–33",
+      "usfm": "JOS.10.31-JOS.10.33"
      },
-     "text": "Josua zieht durch die Städte im Süden."
+     "text": "Am zweiten Tag nimmt Israel die Stadt ein. Auch der König von Geser, der ihr helfen will, verliert."
     },
     {
      "ort": "Hebron",
@@ -128,7 +128,7 @@
       "text": "Jos 10,36",
       "usfm": "JOS.10.36"
      },
-     "text": "Später bekommt Kaleb diese Stadt."
+     "text": "Später bekommt Kaleb diese Stadt. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13)."
     },
     {
      "ort": "Debir",
@@ -140,7 +140,7 @@
       "text": "Jos 10,38",
       "usfm": "JOS.10.38"
      },
-     "text": "Die letzte Stadt auf dem Zug durch den Süden."
+     "text": "Die letzte Stadt auf dem Zug durch den Süden. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15)."
     },
     {
      "ort": "Hazor",
@@ -161,10 +161,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa4680a",
      "stelle": {
-      "text": "Jos 18,1",
-      "usfm": "JOS.18.1"
+      "text": "Jos 18,1–10",
+      "usfm": "JOS.18.1-JOS.18.10"
      },
-     "text": "Das heilige Zelt wird aufgestellt und das Land verteilt."
+     "text": "Das heilige Zelt wird aufgestellt. Sieben Stämme warten noch auf ihr Land, und Josua verteilt es mit dem Los."
     },
     {
      "ort": "Sichem",
@@ -173,17 +173,28 @@
      "lage": "wahrscheinlich",
      "openbible_id": "adf74d4",
      "stelle": {
-      "text": "Jos 24,1",
-      "usfm": "JOS.24.1"
+      "text": "Jos 24,24–27",
+      "usfm": "JOS.24.24-JOS.24.27"
      },
-     "text": "Das Volk erneuert den Bund mit Gott."
+     "text": "Das Volk verspricht, Gott zu dienen. Josua stellt einen grossen Stein auf, der alles gehört hat."
     }
+   ],
+   "frage": "Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen?",
+   "antwort": "Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los.",
+   "fragestelle": {
+    "text": "Jos 14,7–12",
+    "usfm": "JOS.14.7-JOS.14.12"
+   },
+   "zeichen": [
+    "mauer",
+    "stein",
+    "horn"
    ]
   },
   {
    "id": "W-wueste",
    "titel": "Von Kadesch zum Nebo",
-   "worum": "Die letzte Strecke durch die Wüste. Fast alle, die aus Ägypten kamen, sterben unterwegs.",
+   "worum": "Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.",
    "unsicher": "Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor ist offen.",
    "stationen": [
     {
@@ -193,10 +204,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ac2cef0",
      "stelle": {
-      "text": "4Mo 20,1",
-      "usfm": "NUM.20.1"
+      "text": "4Mo 20,1–11",
+      "usfm": "NUM.20.1-NUM.20.11"
      },
-     "text": "Mirjam stirbt. Mose schlägt Wasser aus dem Felsen."
+     "text": "Mirjam stirbt. Gott gibt Wasser aus dem Felsen. Mose schlägt zweimal darauf, statt mit dem Felsen zu reden."
     },
     {
      "ort": "Berg Hor",
@@ -205,10 +216,10 @@
      "lage": "unsicher",
      "openbible_id": "ad8027f",
      "stelle": {
-      "text": "4Mo 20,22",
-      "usfm": "NUM.20.22"
+      "text": "4Mo 20,22–29",
+      "usfm": "NUM.20.22-NUM.20.29"
      },
-     "text": "Aaron stirbt, sein Sohn Eleasar folgt ihm nach."
+     "text": "Aaron stirbt oben auf dem Berg. Sein Sohn Eleasar trägt nun seine Priesterkleider."
     },
     {
      "ort": "Berg Hor",
@@ -217,10 +228,10 @@
      "lage": "unsicher",
      "openbible_id": "ad8027f",
      "stelle": {
-      "text": "4Mo 21,4",
-      "usfm": "NUM.21.4"
+      "text": "4Mo 21,4–9",
+      "usfm": "NUM.21.4-NUM.21.9"
      },
-     "text": "Unterwegs kommen Schlangen. Mose richtet eine aus Bronze auf."
+     "text": "Das Volk klagt über Gott und Mose. Gott schickt Schlangen, viele sterben. Wer gebissen ist und die Schlange aus Bronze ansieht, bleibt am Leben."
     },
     {
      "ort": "Obot",
@@ -229,10 +240,10 @@
      "lage": "unsicher",
      "openbible_id": "a0ef1e1",
      "stelle": {
-      "text": "4Mo 21,10",
-      "usfm": "NUM.21.10"
+      "text": "4Mo 21,10–11",
+      "usfm": "NUM.21.10-NUM.21.11"
      },
-     "text": "Ein Lagerplatz am Rand von Moab."
+     "text": "Nach den Schlangen stellt Israel hier die Zelte auf. Erst das nächste Lager liegt bei Moab."
     },
     {
      "ort": "Arnon",
@@ -265,10 +276,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aaa6f7a",
      "stelle": {
-      "text": "4Mo 21,33",
-      "usfm": "NUM.21.33"
+      "text": "4Mo 21,33–35",
+      "usfm": "NUM.21.33-NUM.21.35"
      },
-     "text": "Auch König Og von Baschan verliert."
+     "text": "Auch König Og von Baschan wird besiegt. Von seinen Leuten überlebt niemand."
     },
     {
      "ort": "Schittim",
@@ -277,10 +288,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "af64fb3",
      "stelle": {
-      "text": "4Mo 25,1",
-      "usfm": "NUM.25.1"
+      "text": "4Mo 25,1–3",
+      "usfm": "NUM.25.1-NUM.25.3"
      },
-     "text": "Das letzte Lager vor dem Jordan. Viele verehren fremde Götter."
+     "text": "Das letzte Lager vor dem Jordan. Viele verehren hier den Baal von Peor, und Tausende sterben an einer Plage (4Mo 25,9)."
     },
     {
      "ort": "Berg Nebo",
@@ -289,18 +300,29 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ab5bd29",
      "stelle": {
-      "text": "5Mo 34,1",
-      "usfm": "DEU.34.1"
+      "text": "5Mo 34,1–6",
+      "usfm": "DEU.34.1-DEU.34.6"
      },
-     "text": "Mose sieht das Land und stirbt."
+     "text": "Gott zeigt Mose das ganze Land. Hinein darf er nicht. Mose stirbt, und niemand kennt sein Grab."
     }
+   ],
+   "frage": "In der Wüste singt ganz Israel ein Lied für jemanden, der gar keine Ohren hat: für den Mond, einen Brunnen oder einen Berg?",
+   "antwort": "Für einen Brunnen. «Steig auf!», singen sie ihm zu.",
+   "fragestelle": {
+    "text": "4Mo 21,17",
+    "usfm": "NUM.21.17"
+   },
+   "zeichen": [
+    "schlange",
+    "stab",
+    "zelt"
    ]
   },
   {
    "id": "W-samuel",
    "titel": "Samuel",
    "worum": "Vom Kind im Heiligtum zum letzten Richter. Jedes Jahr zieht er durch dieselben Städte.",
-   "unsicher": "Gilgal und Mizpa sind nicht sicher bestimmt.",
+   "unsicher": "Rama, Gilgal und Mizpa sind nicht sicher bestimmt.",
    "stationen": [
     {
      "ort": "Rama",
@@ -309,10 +331,10 @@
      "lage": "unsicher",
      "openbible_id": "a90f6e1",
      "stelle": {
-      "text": "1Sam 1,19",
-      "usfm": "1SA.1.19"
+      "text": "1Sam 1,19–20",
+      "usfm": "1SA.1.19-1SA.1.20"
      },
-     "text": "Hier wohnen seine Eltern Hanna und Elkana."
+     "text": "Hier wohnen Hanna und Elkana. Hanna hat Gott um ein Kind gebeten, und nun kommt Samuel zur Welt."
     },
     {
      "ort": "Schilo",
@@ -324,7 +346,7 @@
       "text": "1Sam 1,24",
       "usfm": "1SA.1.24"
      },
-     "text": "Hanna bringt ihn zu Eli. In der Nacht ruft Gott das Kind beim Namen."
+     "text": "Hanna bringt ihn zum Priester Eli. Eines Nachts ruft Gott ihn beim Namen (1Sam 3,1–10)."
     },
     {
      "ort": "Mizpa",
@@ -333,10 +355,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a736f6c",
      "stelle": {
-      "text": "1Sam 7,5",
-      "usfm": "1SA.7.5"
+      "text": "1Sam 7,5–10",
+      "usfm": "1SA.7.5-1SA.7.10"
      },
-     "text": "Samuel betet für das Volk."
+     "text": "Die Philister greifen an. Samuel betet, und Gott lässt es so laut donnern, dass sie durcheinandergeraten."
     },
     {
      "ort": "Bet-El",
@@ -360,7 +382,7 @@
       "text": "1Sam 7,16",
       "usfm": "1SA.7.16"
      },
-     "text": "Hier wird später Saul als König gefeiert."
+     "text": "Hier macht das Volk später Saul zum König und feiert ein grosses Fest (1Sam 11,15)."
     },
     {
      "ort": "Mizpa",
@@ -372,7 +394,7 @@
       "text": "1Sam 7,16",
       "usfm": "1SA.7.16"
      },
-     "text": "Er spricht Recht für alle."
+     "text": "Auch hier spricht er Recht: Er entscheidet, wenn Leute sich streiten."
     },
     {
      "ort": "Rama",
@@ -384,7 +406,7 @@
       "text": "1Sam 7,17",
       "usfm": "1SA.7.17"
      },
-     "text": "Danach kehrt er nach Hause zurück."
+     "text": "Danach kehrt er nach Hause zurück. Hier baut er Gott einen Altar."
     },
     {
      "ort": "Betlehem",
@@ -393,18 +415,29 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a112427",
      "stelle": {
-      "text": "1Sam 16,4",
-      "usfm": "1SA.16.4"
+      "text": "1Sam 16,4–13",
+      "usfm": "1SA.16.4-1SA.16.13"
      },
-     "text": "Er salbt David."
+     "text": "Sieben Söhne von Isai schaut er an, keiner ist es. Dann holt man David von den Schafen, und Samuel salbt ihn."
     }
+   ],
+   "frage": "Der Prophet Samuel kommt unangemeldet nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd?",
+   "antwort": "Zitternd. Sie fragen sofort, ob er in Frieden kommt.",
+   "fragestelle": {
+    "text": "1Sam 16,4",
+    "usfm": "1SA.16.4"
+   },
+   "zeichen": [
+    "ohr",
+    "gewitter",
+    "horn"
    ]
   },
   {
    "id": "W-elischa",
    "titel": "Elischa",
    "worum": "Er hilft einer Mutter, einem fremden General und sogar den Feinden.",
-   "unsicher": "Die Lage von Gilgal und Abel-Mehola ist unsicher. Die Geschichten stehen nicht sicher in zeitlicher Folge.",
+   "unsicher": "Die Lage von Gilgal und Abel-Mehola ist unsicher. Wo Naaman im Jordan badet, sagt der Text nicht. Die Geschichten stehen nicht sicher in zeitlicher Folge.",
    "stationen": [
     {
      "ort": "Abel-Mehola",
@@ -413,10 +446,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a5a1bdd",
      "stelle": {
-      "text": "1Kön 19,16",
-      "usfm": "1KI.19.16"
+      "text": "1Kön 19,16–19",
+      "usfm": "1KI.19.16-1KI.19.19"
      },
-     "text": "Hier kommt er her. Elija wirft ihm seinen Mantel über."
+     "text": "Hier kommt er her. Er pflügt gerade mit Ochsen, da wirft ihm Elija im Vorbeigehen seinen Mantel über."
     },
     {
      "ort": "Jericho",
@@ -428,7 +461,7 @@
       "text": "2Kön 2,15",
       "usfm": "2KI.2.15"
      },
-     "text": "Nach Elijas Himmelfahrt erkennen ihn die Prophetenschüler als Nachfolger."
+     "text": "Elija ist im Sturm in den Himmel geholt worden. Die Prophetenschüler sehen: Sein Geist ruht jetzt auf Elischa."
     },
     {
      "ort": "Schunem",
@@ -437,10 +470,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ac86af5",
      "stelle": {
-      "text": "2Kön 4,8",
-      "usfm": "2KI.4.8"
+      "text": "2Kön 4,8–37",
+      "usfm": "2KI.4.8-2KI.4.37"
      },
-     "text": "Eine Frau in Schunem richtet ihm ein Zimmer ein. Ihr Sohn stirbt und lebt wieder."
+     "text": "Eine Frau richtet ihm oben im Haus ein Zimmer ein, mit Bett, Tisch, Stuhl und Lampe. Später stirbt ihr Sohn. Elischa betet, und das Kind lebt wieder."
     },
     {
      "ort": "Gilgal",
@@ -449,10 +482,10 @@
      "lage": "unsicher",
      "openbible_id": "a6399b3",
      "stelle": {
-      "text": "2Kön 4,38",
-      "usfm": "2KI.4.38"
+      "text": "2Kön 4,38–41",
+      "usfm": "2KI.4.38-2KI.4.41"
      },
-     "text": "In einer Hungersnot rettet er das Essen."
+     "text": "In einer Hungersnot gerät etwas Giftiges in den grossen Suppentopf. Elischa wirft Mehl hinein, und alle können essen."
     },
     {
      "ort": "Jordan",
@@ -461,10 +494,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ae686c9",
      "stelle": {
-      "text": "2Kön 5,10",
-      "usfm": "2KI.5.10"
+      "text": "2Kön 5,10–14",
+      "usfm": "2KI.5.10-2KI.5.14"
      },
-     "text": "Der aramäische General Naaman badet und wird gesund."
+     "text": "Naaman, ein General aus Aram, hat kranke Haut. Zuerst ist er wütend über Elischas Rat, dann taucht er siebenmal unter und wird gesund."
     },
     {
      "ort": "Dotan",
@@ -473,10 +506,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ab635e4",
      "stelle": {
-      "text": "2Kön 6,13",
-      "usfm": "2KI.6.13"
+      "text": "2Kön 6,13–17",
+      "usfm": "2KI.6.13-2KI.6.17"
      },
-     "text": "Sein Diener sieht, dass sie nicht allein sind."
+     "text": "Feinde umstellen die Stadt. Da öffnet Gott dem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer."
     },
     {
      "ort": "Samaria",
@@ -485,8 +518,8 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a041bb3",
      "stelle": {
-      "text": "2Kön 6,20",
-      "usfm": "2KI.6.20"
+      "text": "2Kön 6,20–23",
+      "usfm": "2KI.6.20-2KI.6.23"
      },
      "text": "Die Feinde bekommen ein Festessen und dürfen heimgehen."
     },
@@ -497,17 +530,28 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a69c1d4",
      "stelle": {
-      "text": "2Kön 8,7",
-      "usfm": "2KI.8.7"
+      "text": "2Kön 8,7–11",
+      "usfm": "2KI.8.7-2KI.8.11"
      },
-     "text": "Er weint, weil er sieht, was Hasaël tun wird."
+     "text": "Gott zeigt Elischa, was Hasaël als König Israel antun wird. Da weint Elischa."
     }
+   ],
+   "frage": "Der kranke König von Damaskus schickt Elischa Geschenke. Wie viele Kamele tragen sie: vier, vierzig oder vierhundert?",
+   "antwort": "Vierzig Kamele, voll mit dem Besten aus Damaskus.",
+   "fragestelle": {
+    "text": "2Kön 8,9",
+    "usfm": "2KI.8.9"
+   },
+   "zeichen": [
+    "mantel",
+    "topf",
+    "feuer"
    ]
   },
   {
    "id": "W-nordreich",
    "titel": "Das Nordreich wird verschleppt",
-   "worum": "Um 722 v. Chr. erobert Assyrien Samaria. Viele müssen weit weg, andere werden angesiedelt.",
+   "worum": "Um 722 v. Chr. erobert Assyrien Samaria, die Hauptstadt des Nordreichs Israel. Viele Menschen werden weit weggebracht, fremde werden dafür angesiedelt.",
    "unsicher": "Den Weg nennt der Text nicht. Die Lage von Halach ist nur ungefähr bekannt.",
    "stationen": [
     {
@@ -556,7 +600,7 @@
       "text": "2Kön 17,6",
       "usfm": "2KI.17.6"
      },
-     "text": "Andere kommen bis in die Städte der Meder."
+     "text": "Andere kommen bis in die Städte der Meder, weit im Osten, im heutigen Iran."
     },
     {
      "ort": "Babylon",
@@ -568,7 +612,7 @@
       "text": "2Kön 17,24",
       "usfm": "2KI.17.24"
      },
-     "text": "Von hier und aus anderen Städten holt der König neue Siedler."
+     "text": "Von hier und aus anderen Städten holt der König von Assyrien neue Siedler."
     },
     {
      "ort": "Samaria",
@@ -577,17 +621,28 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a041bb3",
      "stelle": {
-      "text": "2Kön 17,24",
-      "usfm": "2KI.17.24"
+      "text": "2Kön 17,24–28",
+      "usfm": "2KI.17.24-2KI.17.28"
      },
-     "text": "Sie wohnen nun in den Städten Samariens."
+     "text": "Die neuen Siedler wohnen nun in den Städten Samariens. Ein verschleppter Priester kommt zurück und lehrt sie, Gott zu ehren."
     }
+   ],
+   "frage": "Die neuen Siedler in Samarien ehren jetzt Israels Gott. Was machen sie mit ihren alten Göttern: vergraben, verkaufen oder behalten?",
+   "antwort": "Behalten. Sie dienen einfach beiden.",
+   "fragestelle": {
+    "text": "2Kön 17,33",
+    "usfm": "2KI.17.33"
+   },
+   "zeichen": [
+    "weg",
+    "loewe",
+    "wasser"
    ]
   },
   {
    "id": "W-philippus",
    "titel": "Philippus",
-   "worum": "Einer der Sieben aus Jerusalem. Er geht zu Menschen, die nicht dazugehören.",
+   "worum": "Philippus ist einer der Sieben aus Jerusalem. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.",
    "unsicher": "Welche Stadt in Samarien gemeint ist, sagt der Text nicht. Den Ort der Taufe an der Strasse nach Gaza kennt man nicht.",
    "stationen": [
     {
@@ -597,10 +652,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a15257a",
      "stelle": {
-      "text": "Apg 6,7",
-      "usfm": "ACT.6.7"
+      "text": "Apg 6,1–7",
+      "usfm": "ACT.6.1-ACT.6.7"
      },
-     "text": "Er gehört zu den Sieben, die sich um die Witwen kümmern."
+     "text": "Er gehört zu den Sieben, die dafür sorgen, dass beim Essen keine Witwe vergessen geht."
     },
     {
      "ort": "Samarien",
@@ -609,10 +664,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a282dce",
      "stelle": {
-      "text": "Apg 8,5",
-      "usfm": "ACT.8.5"
+      "text": "Apg 8,5–8",
+      "usfm": "ACT.8.5-ACT.8.8"
      },
-     "text": "Er erzählt von Christus. Viele werden gesund."
+     "text": "Er erzählt von Christus. Viele werden gesund, und in der ganzen Stadt ist grosse Freude."
     },
     {
      "ort": "Gaza",
@@ -621,10 +676,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa8edd2",
      "stelle": {
-      "text": "Apg 8,26",
-      "usfm": "ACT.8.26"
+      "text": "Apg 8,26–39",
+      "usfm": "ACT.8.26-ACT.8.39"
      },
-     "text": "Auf der Strasse dorthin liest ein Beamter aus Äthiopien Jesaja. Er lässt sich taufen."
+     "text": "Auf der Strasse dorthin liest ein Beamter aus Äthiopien im Wagen laut Jesaja. Philippus läuft hin und erklärt. Der Mann lässt sich taufen und fährt fröhlich weiter."
     },
     {
      "ort": "Aschdod",
@@ -633,10 +688,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a30c937",
      "stelle": {
-      "text": "Apg 8,40",
-      "usfm": "ACT.8.40"
+      "text": "Apg 8,39–40",
+      "usfm": "ACT.8.39-ACT.8.40"
      },
-     "text": "Von hier zieht er der Küste entlang nach Norden."
+     "text": "Gottes Geist hat ihn fortgeholt, plötzlich ist er hier. Von Stadt zu Stadt zieht er nach Norden."
     },
     {
      "ort": "Cäsarea",
@@ -648,7 +703,7 @@
       "text": "Apg 8,40",
       "usfm": "ACT.8.40"
      },
-     "text": "Hier endet sein Weg."
+     "text": "Bis hierher zieht er und erzählt unterwegs in allen Städten von Jesus."
     },
     {
      "ort": "Cäsarea",
@@ -657,11 +712,22 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a58735e",
      "stelle": {
-      "text": "Apg 21,8",
-      "usfm": "ACT.21.8"
+      "text": "Apg 21,8–9",
+      "usfm": "ACT.21.8-ACT.21.9"
      },
-     "text": "Viele Jahre später ist Paulus sein Gast."
+     "text": "Später ist Paulus hier sein Gast. Die vier Töchter von Philippus reden als Prophetinnen."
     }
+   ],
+   "frage": "Philippus wohnt am Meer und hat vier Töchter. Was tun sie: Netze flicken, Schiffe steuern oder als Prophetinnen reden?",
+   "antwort": "Sie reden als Prophetinnen, alle vier.",
+   "fragestelle": {
+    "text": "Apg 21,8–9",
+    "usfm": "ACT.21.8-ACT.21.9"
+   },
+   "zeichen": [
+    "rolle",
+    "wasser",
+    "freude"
    ]
   }
  ],
@@ -669,7 +735,7 @@
   {
    "id": "O-propheten",
    "titel": "Woher die Propheten kommen",
-   "hinweis": "Heimat und Wirkungsorte. Tischbe und Abel-Mehola sind nicht sicher bestimmt. Wo Nahums Heimat Elkosch lag, weiss man nicht, darum fehlt sie auf der Karte.",
+   "hinweis": "Heimat und Wirkungsorte. Tischbe, Abel-Mehola, Rama, Moreschet und Anatot sind nicht sicher bestimmt. Wo Nahums Heimat Elkosch lag, weiss man nicht, darum fehlt sie auf der Karte.",
    "orte": [
     {
      "ort": "Rama",
@@ -682,7 +748,7 @@
       "usfm": "1SA.7.17"
      },
      "wer": "Samuel",
-     "text": "Heimat"
+     "text": "Hier ist er zu Hause, hier spricht er Recht."
     },
     {
      "ort": "Schilo",
@@ -691,11 +757,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa4680a",
      "stelle": {
-      "text": "1Kön 14,2",
-      "usfm": "1KI.14.2"
+      "text": "1Kön 14,2–6",
+      "usfm": "1KI.14.2-1KI.14.6"
      },
      "wer": "Ahija",
-     "text": "Heimat"
+     "text": "Er ist alt und sieht nichts mehr. Die verkleidete Frau des Königs erkennt er trotzdem."
     },
     {
      "ort": "Gilead",
@@ -721,7 +787,7 @@
       "usfm": "1KI.19.16"
      },
      "wer": "Elischa",
-     "text": "Heimat"
+     "text": "Hier pflügt er mit Ochsen, bis Elija ihn ruft (1Kön 19,19)."
     },
     {
      "ort": "Gat-Hefer",
@@ -734,7 +800,7 @@
       "usfm": "2KI.14.25"
      },
      "wer": "Jona",
-     "text": "Heimat"
+     "text": "Von hier kommt der Jona, von dem das Buch mit dem grossen Fisch erzählt."
     },
     {
      "ort": "Tekoa",
@@ -747,7 +813,7 @@
       "usfm": "AMO.1.1"
      },
      "wer": "Amos",
-     "text": "Heimat"
+     "text": "Hier hat er Schafe, bis Gott ihn losschickt (Am 7,15)."
     },
     {
      "ort": "Bet-El",
@@ -773,7 +839,7 @@
       "usfm": "MIC.1.1"
      },
      "wer": "Micha",
-     "text": "Heimat"
+     "text": "Er kommt von hier. Seine Worte gelten den Hauptstädten Samaria und Jerusalem."
     },
     {
      "ort": "Jerusalem",
@@ -795,11 +861,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a15257a",
      "stelle": {
-      "text": "2Kön 22,14",
-      "usfm": "2KI.22.14"
+      "text": "2Kön 22,14–20",
+      "usfm": "2KI.22.14-2KI.22.20"
      },
      "wer": "Hulda",
-     "text": "Sie prüft das gefundene Gesetzbuch."
+     "text": "Im Tempel ist ein altes Buch gefunden worden. Der König lässt Hulda fragen, und sie sagt, was Gott dazu meint."
     },
     {
      "ort": "Anatot",
@@ -812,7 +878,7 @@
       "usfm": "JER.1.1"
      },
      "wer": "Jeremia",
-     "text": "Heimat"
+     "text": "Er kommt aus einer Familie von Priestern, nur etwa vier Kilometer von Jerusalem weg."
     },
     {
      "ort": "Kirjat-Jearim",
@@ -821,11 +887,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a9bba61",
      "stelle": {
-      "text": "Jer 26,20",
-      "usfm": "JER.26.20"
+      "text": "Jer 26,20–23",
+      "usfm": "JER.26.20-JER.26.23"
      },
      "wer": "Urija",
-     "text": "Heimat"
+     "text": "Er redet wie Jeremia und flieht nach Ägypten. König Jojakim lässt ihn zurückholen und töten."
     },
     {
      "ort": "Tachpanhes",
@@ -834,11 +900,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "adb008c",
      "stelle": {
-      "text": "Jer 43,8",
-      "usfm": "JER.43.8"
+      "text": "Jer 43,8–10",
+      "usfm": "JER.43.8-JER.43.10"
      },
      "wer": "Jeremia",
-     "text": "In Ägypten spricht er zum letzten Mal."
+     "text": "In Ägypten versteckt er in Gottes Auftrag grosse Steine vor dem Haus des Pharao."
     },
     {
      "ort": "Kebar",
@@ -847,11 +913,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a3d2f0a",
      "stelle": {
-      "text": "Hes 1,1",
-      "usfm": "EZK.1.1"
+      "text": "Hes 1,1–3",
+      "usfm": "EZK.1.1-EZK.1.3"
      },
      "wer": "Hesekiel",
-     "text": "Am Kanal in Babylonien wird er zum Propheten."
+     "text": "Am Fluss Kebar in Babylonien sieht er den Himmel offen und wird zum Propheten."
     },
     {
      "ort": "Babylon",
@@ -860,11 +926,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a217d18",
      "stelle": {
-      "text": "Dan 1,1",
-      "usfm": "DAN.1.1"
+      "text": "Dan 1,1–6",
+      "usfm": "DAN.1.1-DAN.1.6"
      },
      "wer": "Daniel",
-     "text": "Er lebt am Königshof."
+     "text": "Als junger Mann wird er hierher verschleppt und lebt am Königshof."
     },
     {
      "ort": "Jerusalem",
@@ -873,18 +939,29 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a15257a",
      "stelle": {
-      "text": "Esra 5,1",
-      "usfm": "EZR.5.1"
+      "text": "Esra 5,1–2",
+      "usfm": "EZR.5.1-EZR.5.2"
      },
      "wer": "Haggai und Sacharja",
-     "text": "Sie drängen zum Bau des Tempels."
+     "text": "Sie machen Mut, den Tempel wieder aufzubauen, und helfen dabei."
     }
+   ],
+   "frage": "Der alte Prophet Ahija sieht nichts mehr. Was hört er, als die verkleidete Frau des Königs hereinkommt: ihr Lachen, ihre Schritte oder ihren Hund?",
+   "antwort": "Ihre Schritte. Wer kommt, hat Gott ihm schon gesagt.",
+   "fragestelle": {
+    "text": "1Kön 14,5–6",
+    "usfm": "1KI.14.5-1KI.14.6"
+   },
+   "zeichen": [
+    "rufen",
+    "schaf",
+    "rolle"
    ]
   },
   {
    "id": "O-geteiltesreich",
    "titel": "Israel und Juda, zwei Königreiche",
-   "hinweis": "Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie.",
+   "hinweis": "Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie. Geba und Sela sind nicht sicher bestimmt.",
    "orte": [
     {
      "ort": "Sichem",
@@ -910,7 +987,7 @@
       "usfm": "1KI.12.25"
      },
      "wer": "Israel",
-     "text": "Auch diese Stadt baut Jerobeam aus."
+     "text": "Auch diese Stadt baut Jerobeam aus. Hier hat Jakob einst eine Nacht lang gerungen (1Mo 32,25–32)."
     },
     {
      "ort": "Tirza",
@@ -923,7 +1000,7 @@
       "usfm": "1KI.15.33"
      },
      "wer": "Israel",
-     "text": "Hauptstadt vor Samaria"
+     "text": "Hier regieren die Könige, bevor es Samaria gibt."
     },
     {
      "ort": "Samaria",
@@ -936,7 +1013,7 @@
       "usfm": "1KI.16.24"
      },
      "wer": "Israel",
-     "text": "Hauptstadt seit Omri"
+     "text": "König Omri kauft den Berg und baut darauf seine neue Hauptstadt."
     },
     {
      "ort": "Bet-El",
@@ -945,11 +1022,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a64f355",
      "stelle": {
-      "text": "1Kön 12,29",
-      "usfm": "1KI.12.29"
+      "text": "1Kön 12,26–29",
+      "usfm": "1KI.12.26-1KI.12.29"
      },
      "wer": "Israel",
-     "text": "Heiligtum mit goldenem Kalb"
+     "text": "Jerobeam stellt hier ein goldenes Kalb auf, damit niemand mehr zum Tempel nach Jerusalem geht."
     },
     {
      "ort": "Dan",
@@ -962,7 +1039,7 @@
       "usfm": "1KI.12.29"
      },
      "wer": "Israel",
-     "text": "Heiligtum mit goldenem Kalb"
+     "text": "Hier steht das zweite goldene Kalb, ganz im Norden."
     },
     {
      "ort": "Jerusalem",
@@ -1001,7 +1078,7 @@
       "usfm": "2KI.23.8"
      },
      "wer": "Juda",
-     "text": "Im Norden Judas"
+     "text": "Das nördliche Ende von Juda. «Von Geba bis Beerscheba» heisst: im ganzen Land."
     },
     {
      "ort": "Beerscheba",
@@ -1014,7 +1091,7 @@
       "usfm": "2KI.23.8"
      },
      "wer": "Juda",
-     "text": "Im Süden Judas"
+     "text": "Das südliche Ende von Juda, am Rand der Wüste"
     },
     {
      "ort": "Lachisch",
@@ -1023,11 +1100,11 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a3cc590",
      "stelle": {
-      "text": "2Kön 18,14",
-      "usfm": "2KI.18.14"
+      "text": "2Kön 18,13–14",
+      "usfm": "2KI.18.13-2KI.18.14"
      },
      "wer": "Juda",
-     "text": "Festung, von Sanherib erobert"
+     "text": "Eine Festung. Sanherib, der König von Assyrien, erobert sie."
     },
     {
      "ort": "Ramot in Gilead",
@@ -1066,7 +1143,7 @@
       "usfm": "1KI.16.31"
      },
      "wer": "Phönizien",
-     "text": "Isebels Vater ist König der Sidonier."
+     "text": "Von hier kommt Isebel, die Frau von König Ahab. Ihr Vater ist König der Sidonier."
     },
     {
      "ort": "Rabba",
@@ -1079,7 +1156,7 @@
       "usfm": "AMO.1.14"
      },
      "wer": "Ammon",
-     "text": "Hauptstadt"
+     "text": "Hauptstadt der Ammoniter. Hier zeigte man das riesige Bett von König Og, ganz aus Eisen (5Mo 3,11)."
     },
     {
      "ort": "Kir-Heres",
@@ -1105,7 +1182,7 @@
       "usfm": "2KI.14.7"
      },
      "wer": "Edom",
-     "text": "Festung"
+     "text": "Der Name heisst «Fels». König Amazja von Juda erobert den Ort."
     },
     {
      "ort": "Gaza",
@@ -1159,12 +1236,23 @@
      "wer": "Philister",
      "text": "Stadt im Hügelland"
     }
+   ],
+   "frage": "König Omri kauft einen Berg und baut darauf die Stadt Samaria. Nach wem heisst sie: nach ihm, seinem Pferd oder dem Verkäufer?",
+   "antwort": "Nach dem Verkäufer. Er hiess Schemer.",
+   "fragestelle": {
+    "text": "1Kön 16,24",
+    "usfm": "1KI.16.24"
+   },
+   "zeichen": [
+    "krone",
+    "mauer",
+    "tempel"
    ]
   },
   {
    "id": "O-paulusspaeter",
    "titel": "Orte aus den späteren Briefen",
-   "hinweis": "Kein Weg: Ob und wann Paulus nach Rom noch gereist ist, bleibt offen.",
+   "hinweis": "Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, bleibt offen. Spanien steht im Römerbrief, die anderen Orte stehen in den Briefen an Timotheus und Titus.",
    "orte": [
     {
      "ort": "Spanien",
@@ -1190,7 +1278,7 @@
       "usfm": "TIT.1.5"
      },
      "wer": "Titus",
-     "text": "Titus bleibt hier."
+     "text": "Titus bleibt hier und sucht in jeder Stadt Leute, die die Gemeinde leiten."
     },
     {
      "ort": "Ephesus",
@@ -1203,7 +1291,7 @@
       "usfm": "1TI.1.3"
      },
      "wer": "Timotheus",
-     "text": "Timotheus bleibt hier."
+     "text": "Timotheus bleibt hier, weil Paulus ihn darum bittet."
     },
     {
      "ort": "Makedonien",
@@ -1229,7 +1317,7 @@
       "usfm": "2TI.4.13"
      },
      "wer": "Karpus",
-     "text": "Hier liegt der Mantel des Paulus."
+     "text": "Hier liegen noch der Mantel des Paulus und seine Bücher. Timotheus soll sie mitbringen."
     },
     {
      "ort": "Milet",
@@ -1270,6 +1358,17 @@
      "wer": "Paulus",
      "text": "Hier will er den Winter verbringen."
     }
+   ],
+   "frage": "Paulus will Rom besuchen und danach noch weiterreisen. Wohin: nach Spanien, nach Indien oder in die Alpen?",
+   "antwort": "Nach Spanien. Ob er je hinkam, sagt die Bibel nicht.",
+   "fragestelle": {
+    "text": "Röm 15,24",
+    "usfm": "ROM.15.24"
+   },
+   "zeichen": [
+    "mantel",
+    "buch",
+    "weg"
    ]
   }
  ],
@@ -1284,10 +1383,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a513646",
      "stelle": {
-      "text": "1Mo 14,14",
-      "usfm": "GEN.14.14"
+      "text": "1Mo 14,14–16",
+      "usfm": "GEN.14.14-GEN.14.16"
      },
-     "text": "Abram befreit seinen Neffen Lot."
+     "text": "Bis hierher jagt Abram den Leuten nach, die seinen Neffen Lot verschleppt haben. In der Nacht befreit er ihn."
     },
     {
      "ort": "Salem",
@@ -1296,10 +1395,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aad7e4e",
      "stelle": {
-      "text": "1Mo 14,18",
-      "usfm": "GEN.14.18"
+      "text": "1Mo 14,18–20",
+      "usfm": "GEN.14.18-GEN.14.20"
      },
-     "text": "König Melchisedek segnet ihn."
+     "text": "König Melchisedek bringt Brot und Wein und segnet ihn. Mit Salem ist wohl Jerusalem gemeint."
     },
     {
      "ort": "Sodom",
@@ -1311,7 +1410,7 @@
       "text": "1Mo 19,1",
       "usfm": "GEN.19.1"
      },
-     "text": "Lot entkommt, bevor die Stadt zerstört wird."
+     "text": "Zwei Engel holen Lot und seine Töchter heraus, bevor Gott die Stadt zerstört (1Mo 19,15–25)."
     }
    ]
   },
@@ -1325,10 +1424,10 @@
      "lage": "unsicher",
      "openbible_id": "aa28709",
      "stelle": {
-      "text": "2Mo 12,37",
-      "usfm": "EXO.12.37"
+      "text": "2Mo 12,37–39",
+      "usfm": "EXO.12.37-EXO.12.39"
      },
-     "text": "Die erste Station nach dem Aufbruch."
+     "text": "Der erste Halt nach dem Aufbruch. Es gibt flaches Brot, denn der Teig hatte keine Zeit zum Aufgehen."
     },
     {
      "ort": "Hazerot",
@@ -1340,7 +1439,7 @@
       "text": "4Mo 11,35",
       "usfm": "NUM.11.35"
      },
-     "text": "Mirjam und Aaron stellen sich gegen Mose."
+     "text": "Mirjam und Aaron stellen sich gegen Mose. Gott lässt Mirjam krank werden, und das ganze Volk wartet sieben Tage auf sie (4Mo 12,1–15)."
     }
    ]
   },
@@ -1366,10 +1465,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "aa0b1d6",
      "stelle": {
-      "text": "1Sam 22,3",
-      "usfm": "1SA.22.3"
+      "text": "1Sam 22,3–4",
+      "usfm": "1SA.22.3-1SA.22.4"
      },
-     "text": "Er bringt seine Eltern in Sicherheit."
+     "text": "Er bringt seine Eltern beim König von Moab in Sicherheit."
     },
     {
      "ort": "Wüste Sif",
@@ -1393,7 +1492,7 @@
       "text": "1Sam 25,2",
       "usfm": "1SA.25.2"
      },
-     "text": "Abigajil verhindert ein Blutbad."
+     "text": "David will aus Zorn eine ganze Familie töten. Abigajil reitet ihm mit Brot und Feigenkuchen entgegen und hält ihn auf (1Sam 25,18–35)."
     },
     {
      "ort": "Berge von Gilboa",
@@ -1402,10 +1501,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "acf57c5",
      "stelle": {
-      "text": "1Sam 31,1",
-      "usfm": "1SA.31.1"
+      "text": "1Sam 31,1–6",
+      "usfm": "1SA.31.1-1SA.31.6"
      },
-     "text": "Saul und Jonatan sterben."
+     "text": "Im Kampf gegen die Philister sterben König Saul und drei seiner Söhne, auch Davids Freund Jonatan."
     }
    ]
   },
@@ -1419,10 +1518,10 @@
      "lage": "unsicher",
      "openbible_id": "aa7bee8",
      "stelle": {
-      "text": "1Kön 17,3",
-      "usfm": "1KI.17.3"
+      "text": "1Kön 17,3–6",
+      "usfm": "1KI.17.3-1KI.17.6"
      },
-     "text": "Raben bringen ihm Brot und Fleisch."
+     "text": "Am Morgen und am Abend bringen ihm Raben Brot und Fleisch."
     },
     {
      "ort": "Jordan",
@@ -1431,10 +1530,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ae686c9",
      "stelle": {
-      "text": "2Kön 2,7",
-      "usfm": "2KI.2.7"
+      "text": "2Kön 2,7–11",
+      "usfm": "2KI.2.7-2KI.2.11"
      },
-     "text": "Elija wird im Sturm in den Himmel geholt."
+     "text": "Ein Wagen und Pferde aus Feuer erscheinen, und Gott holt Elija im Sturm in den Himmel."
     }
    ]
   },
@@ -1468,7 +1567,7 @@
       "text": "2Kön 25,6",
       "usfm": "2KI.25.6"
      },
-     "text": "Nebukadnezzar hält Gericht über König Zidkija."
+     "text": "König Nebukadnezzar von Babylon verurteilt hier Zidkija, den letzten König von Juda. Die Strafe ist grausam (2Kön 25,7)."
     }
    ]
   },
@@ -1485,7 +1584,7 @@
       "text": "Joh 1,28",
       "usfm": "JHN.1.28"
      },
-     "text": "Johannes tauft jenseits des Jordan."
+     "text": "Hier, jenseits des Jordan, tauft Johannes. Es ist nicht das Betanien bei Jerusalem."
     },
     {
      "ort": "Tyrus",
@@ -1494,10 +1593,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a160272",
      "stelle": {
-      "text": "Mk 7,24",
-      "usfm": "MRK.7.24"
+      "text": "Mk 7,24–30",
+      "usfm": "MRK.7.24-MRK.7.30"
      },
-     "text": "Eine Mutter lässt sich nicht abweisen."
+     "text": "Eine Mutter bittet Jesus für ihre Tochter. Er lehnt zuerst ab, sie gibt nicht auf, und er hilft."
     },
     {
      "ort": "Dekapolis",
@@ -1506,10 +1605,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "ae733a2",
      "stelle": {
-      "text": "Mk 7,31",
-      "usfm": "MRK.7.31"
+      "text": "Mk 7,31–35",
+      "usfm": "MRK.7.31-MRK.7.35"
      },
-     "text": "Ein Mann kann wieder hören und reden."
+     "text": "«Effata!», sagt Jesus zu einem Mann, «öffne dich!» Jetzt kann er hören und richtig reden."
     },
     {
      "ort": "Cäsarea Philippi",
@@ -1527,19 +1626,19 @@
      "lage": "unsicher",
      "openbible_id": "ad14500",
      "stelle": {
-      "text": "Joh 11,54",
-      "usfm": "JHN.11.54"
+      "text": "Joh 11,53–54",
+      "usfm": "JHN.11.53-JHN.11.54"
      },
-     "text": "Jesus zieht sich mit den Jüngern zurück."
+     "text": "Führende Leute planen seinen Tod. Jesus bleibt mit den Jüngern hier, nahe bei der Wüste."
     },
     {
      "ort": "Ölberg",
      "lage": "Koordinaten fehlen noch",
      "stelle": {
-      "text": "Apg 1,12",
-      "usfm": "ACT.1.12"
+      "text": "Apg 1,9–12",
+      "usfm": "ACT.1.9-ACT.1.12"
      },
-     "text": "Von hier geht er zum Vater."
+     "text": "Vor den Augen der Jünger wird Jesus in den Himmel gehoben, und eine Wolke verhüllt ihn."
     }
    ]
   },
@@ -1550,10 +1649,10 @@
      "ort": "Cäsarea Philippi",
      "lage": "Koordinaten fehlen noch",
      "stelle": {
-      "text": "Mt 16,13",
-      "usfm": "MAT.16.13"
+      "text": "Mt 16,13–16",
+      "usfm": "MAT.16.13-MAT.16.16"
      },
-     "text": "Er sagt, wer Jesus für ihn ist."
+     "text": "Er sagt zu Jesus: Du bist der Christus, der Sohn des lebendigen Gottes."
     }
    ]
   },
@@ -1567,10 +1666,10 @@
      "lage": "wahrscheinlich",
      "openbible_id": "a6a7150",
      "stelle": {
-      "text": "Apg 16,11",
-      "usfm": "ACT.16.11"
+      "text": "Apg 16,9–11",
+      "usfm": "ACT.16.9-ACT.16.11"
      },
-     "text": "Der erste Hafen in Europa."
+     "text": "Der erste Hafen auf dem Festland von Makedonien. In der Nacht hatte Paulus einen Mann rufen sehen: Komm herüber!"
     },
     {
      "ort": "Kenchreä",
@@ -1582,7 +1681,7 @@
       "text": "Apg 18,18",
       "usfm": "ACT.18.18"
      },
-     "text": "Paulus lässt sich wegen eines Gelübdes die Haare schneiden."
+     "text": "Vor der Abfahrt lässt sich Paulus die Haare schneiden. Er hat Gott etwas versprochen."
     }
    ]
   },
@@ -1599,7 +1698,7 @@
       "text": "Apg 23,11",
       "usfm": "ACT.23.11"
      },
-     "text": "Gott macht ihm nachts Mut: Du kommst nach Rom."
+     "text": "In der Nacht steht der Herr bei ihm: Hab Mut! Auch in Rom sollst du von mir erzählen."
     },
     {
      "ort": "Rhegion",
@@ -1608,7 +1707,7 @@
       "text": "Apg 28,13",
       "usfm": "ACT.28.13"
      },
-     "text": "Ein Tag Halt an der Meerenge."
+     "text": "Ein Tag Halt an der engen Stelle zwischen Sizilien und Italien. Dann kommt Südwind auf."
     }
    ]
   }
@@ -1618,8 +1717,8 @@
    "ort": "Betanien",
    "luftlinie_km": 2,
    "stelle": {
-    "text": "Joh 11,1",
-    "usfm": "JHN.11.1"
+    "text": "Joh 11,18",
+    "usfm": "JHN.11.18"
    }
   },
   {

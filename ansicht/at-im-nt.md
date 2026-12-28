@@ -130,7 +130,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Lob aus dem Mund der Kinder | Zitat | Jesus zitiert Psalm 8, als Kinder ihm im Tempel zurufen. _Matthäus folgt der griechischen Fassung: «Lob». Im Hebräischen steht: «Macht»._ | Mt 21,15–16 | Ps 8,3 |
 | Die Witwe und der Heerführer | im Neuen Testament genannt | Elija hilft einer Witwe in Sarepta, durch Elischa wird der syrische Heerführer Naaman gesund. Beide sind nicht aus Israel. Als Jesus in Nazaret daran erinnert, werden die Leute wütend. | Lk 4,22–28 | 1Kön 17,9–16; 2Kön 5,1–19 |
 | Ninive kehrt um | im Neuen Testament genannt | In Ninive kehren alle um, als Jona sie warnt, vom König bis zu den Kleinsten. Jesus stellt die Leute von Ninive als Vorbild hin. | Mt 12,41 | Jona 3,5–9 |
-| Reden in Gleichnissen | Zitat | In Psalm 78 will jemand in Gleichnissen reden und alte Rätsel erzählen. Matthäus zitiert das, weil Jesus den Leuten vieles in Gleichnissen sagt, also in kurzen Geschichten und Vergleichen. | Mt 13,34–35 | Ps 78,2 |
+| Reden in Gleichnissen | Zitat | In Psalm 78 will jemand in Gleichnissen reden und alte Rätsel erzählen. Matthäus zitiert das, weil Jesus den Leuten vieles in Gleichnissen sagt, also in kurzen Geschichten und Vergleichen. | Mt 13,34–35 | Ps 78,1–2 |
 | Hören und nicht verstehen | Zitat | Gott schickt Jesaja mit einem harten Satz zum Volk: Hört nur, aber versteht nicht! Jesus zitiert das, als die Jünger fragen, warum er in Gleichnissen redet. _Im Hebräischen soll Jesaja das Herz des Volkes hart machen. Bei Matthäus steht wie in der griechischen Fassung: Das Volk hat selbst die Augen zugemacht. Wie beides zusammengeht, wird verschieden gelesen._ | Mt 13,10–15; Mk 4,10–12; Lk 8,10; Joh 12,37–41; Apg 28,27 | Jes 6,9–10 |
 
 ## Verrat und Verhaftung

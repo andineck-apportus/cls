@@ -1,13 +1,13 @@
 {
  "titel": "Feste",
- "zweck": "Feste und besondere Zeiten im Alten Testament und wo das Neue sie erwähnt.",
- "stand": "2026-12-27",
+ "zweck": "Feste und besondere Zeiten im Alten Testament und wo das Neue sie erwähnt. Viele jüdische Familien feiern die meisten davon bis heute.",
+ "stand": "2026-12-28",
  "eintraege": [
   {
    "id": "F-01",
    "name": "Sabbat",
    "wann": {
-    "text": "Der siebte Tag jeder Woche",
+    "text": "Der siebte Tag jeder Woche, unser Samstag",
     "stellen": [
      {
       "text": "1Mo 2,2–3",
@@ -24,7 +24,7 @@
     ]
    },
    "was": {
-    "text": "Niemand arbeitet, auch Angestellte, Fremde und Tiere nicht.",
+    "text": "Niemand arbeitet, auch Sklavinnen und Sklaven, Fremde und Tiere nicht.",
     "stellen": [
      {
       "text": "2Mo 20,8–11",
@@ -70,8 +70,12 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Jesus heilt am Sabbat und sagt: Der Sabbat ist für den Menschen da.",
+    "text": "Jesus geht am Sabbat in die Synagoge, wie er es gewohnt ist. Er heilt auch am Sabbat und sagt: Der Sabbat ist für den Menschen da.",
     "stellen": [
+     {
+      "text": "Lk 4,16",
+      "usfm": "LUK.4.16"
+     },
      {
       "text": "Mk 2,23–28",
       "usfm": "MRK.2.23-MRK.2.28"
@@ -93,19 +97,28 @@
       "usfm": "LUK.13.10-LUK.13.17"
      },
      {
-      "text": "Joh 5,16–17",
-      "usfm": "JHN.5.16-JHN.5.17"
+      "text": "Joh 5,8–9",
+      "usfm": "JHN.5.8-JHN.5.9"
      },
      {
       "text": "Joh 7,21–24",
       "usfm": "JHN.7.21-JHN.7.24"
-     },
-     {
-      "text": "Kol 2,16",
-      "usfm": "COL.2.16"
      }
     ]
-   }
+   },
+   "hinweis": "In 2Mo 31,14–15 steht für Arbeit am Sabbat sogar die Todesstrafe.",
+   "frage": "Nach sechs Tagen Schöpfung ruht Gott. Was tut er am siebten Tag noch, sagt 2. Mose: singen, aufatmen oder tanzen?",
+   "antwort": "Er atmet auf.",
+   "fragestelle": {
+    "text": "2Mo 31,17",
+    "usfm": "EXO.31.17"
+   },
+   "zeichen": [
+    "erde",
+    "esel",
+    "aehre"
+   ],
+   "heute": "Viele jüdische Familien zünden am Freitagabend Kerzen an, sprechen den Segen über Wein und Brot und essen zusammen. Bis Samstagabend ruht die Arbeit."
   },
   {
    "id": "F-02",
@@ -124,7 +137,7 @@
     ]
    },
    "was": {
-    "text": "Die Felder bleiben unbestellt. Schulden werden erlassen. Das Gesetz wird allen vorgelesen.",
+    "text": "Die Felder ruhen, niemand sät. Wer einem anderen Israeliten Geld geliehen hat, fordert es nicht zurück. Allen wird die Tora vorgelesen, die Weisung Gottes, auch den Kindern.",
     "stellen": [
      {
       "text": "3Mo 25,1–7",
@@ -160,7 +173,19 @@
       "usfm": "DEU.15.7-DEU.15.11"
      }
     ]
-   }
+   },
+   "frage": "Im siebten Jahr sät niemand, und die Armen essen, was trotzdem wächst. Wer bekommt den Rest: Könige, Händler oder wilde Tiere?",
+   "antwort": "Die wilden Tiere.",
+   "fragestelle": {
+    "text": "2Mo 23,11",
+    "usfm": "EXO.23.11"
+   },
+   "zeichen": [
+    "spross",
+    "traube",
+    "rolle"
+   ],
+   "heute": "In Israel halten manche jüdische Bauernfamilien das Sabbatjahr bis heute und lassen ihre Felder ruhen. Zuletzt war es im Herbst 2021 wieder so weit."
   },
   {
    "id": "F-03",
@@ -175,7 +200,7 @@
     ]
    },
    "was": {
-    "text": "Verkauftes Land geht an die Familie zurück. Israeliten, die sich verkaufen mussten, werden frei.",
+    "text": "Verkauftes Land geht an die Familie zurück. Israeliten, die sich aus Not als Arbeiter verkauft haben, werden frei.",
     "stellen": [
      {
       "text": "3Mo 25,10–17",
@@ -200,7 +225,7 @@
     ]
    },
    "wozu": {
-    "text": "Keine Familie soll ihr Land für immer verlieren.",
+    "text": "Das Land gehört Gott. Darum soll keine Familie ihr Land für immer verlieren.",
     "stellen": [
      {
       "text": "3Mo 25,10",
@@ -213,7 +238,7 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Jesus liest in Nazaret vom Gnadenjahr des Herrn.",
+    "text": "Jesus liest in Nazaret aus Jesaja vor, auch von einem «Gnadenjahr des Herrn». Viele denken dabei an das Erlassjahr. Der Text selbst sagt es nicht.",
     "stellen": [
      {
       "text": "Lk 4,16–21",
@@ -225,7 +250,19 @@
      }
     ]
    },
-   "hinweis": "Die Freilassung galt Israeliten, nicht fremden Sklaven (3Mo 25,44–46)."
+   "hinweis": "Die Freilassung galt Israeliten, nicht fremden Sklaven (3Mo 25,44–46).",
+   "frage": "Im Erlassjahr geht jedes verkaufte Feld an die Familie zurück. Wann ist ein Feld also billiger: kurz vorher oder kurz nachher?",
+   "antwort": "Kurz vorher. Der Käufer kann ja nur noch wenige Male ernten.",
+   "fragestelle": {
+    "text": "3Mo 25,15–16",
+    "usfm": "LEV.25.15-LEV.25.16"
+   },
+   "zeichen": [
+    "horn",
+    "muenzen",
+    "aehre"
+   ],
+   "heute": "Das Erlassjahr wird heute nicht mehr gehalten."
   },
   {
    "id": "F-04",
@@ -273,11 +310,11 @@
     ]
    },
    "wozu": {
-    "text": "Israel erinnert sich an die Nacht der Befreiung aus Ägypten.",
+    "text": "Israel erinnert sich an die Nacht, in der Gott das Volk aus Ägypten befreite. Er tötete die Erstgeborenen in Ägypten und ging an den Häusern Israels vorüber.",
     "stellen": [
      {
-      "text": "2Mo 12,14",
-      "usfm": "EXO.12.14"
+      "text": "2Mo 12,12–14",
+      "usfm": "EXO.12.12-EXO.12.14"
      },
      {
       "text": "2Mo 12,25–27",
@@ -290,7 +327,7 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Jesus feiert Passa mit seinen Jüngern. Paulus nennt Christus unser Passalamm.",
+    "text": "Jesus feiert Passa mit seinen Jüngern. Johannes erzählt, dass ihm am Kreuz kein Knochen gebrochen wurde. Paulus nennt Christus unser Passalamm.",
     "stellen": [
      {
       "text": "Mk 14,12–25",
@@ -305,8 +342,8 @@
       "usfm": "LUK.22.7-LUK.22.20"
      },
      {
-      "text": "Joh 19,31–36",
-      "usfm": "JHN.19.31-JHN.19.36"
+      "text": "Joh 19,33–36",
+      "usfm": "JHN.19.33-JHN.19.36"
      },
      {
       "text": "1Kor 5,7",
@@ -314,13 +351,25 @@
      }
     ]
    },
-   "hinweis": "Nach Markus feiert Jesus vor seinem Tod das Passamahl, nach Johannes stirbt er am Rüsttag."
+   "hinweis": "Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14).",
+   "frage": "Jemand ist an Passa gerade weit weg auf Reisen. Was gilt in 4. Mose: Pech gehabt, nachholen oder nächstes Jahr doppelt essen?",
+   "antwort": "Nachholen, genau einen Monat später.",
+   "fragestelle": {
+    "text": "4Mo 9,10–11",
+    "usfm": "NUM.9.10-NUM.9.11"
+   },
+   "zeichen": [
+    "schaf",
+    "brot",
+    "tuer"
+   ],
+   "heute": "Am ersten Abend essen viele Familien Mazza, flaches Brot, und bittere Kräuter. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten."
   },
   {
    "id": "F-05",
    "name": "Fest der ungesäuerten Brote",
    "wann": {
-    "text": "Sieben Tage ab dem 15. Tag im ersten Monat, direkt nach Passa",
+    "text": "Sieben Tage ab dem 15. Tag im ersten Monat (März/April), direkt nach Passa",
     "stellen": [
      {
       "text": "2Mo 12,18",
@@ -379,36 +428,40 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Jesus warnt vor dem «Sauerteig» der Pharisäer. Paulus nimmt das Bild auf: ein neuer Teig sein.",
+    "text": "Am ersten Tag dieses Festes lässt Jesus sein letztes Passamahl vorbereiten. Paulus macht aus dem Fest ein Bild: ohne den alten Sauerteig der Bosheit leben, ehrlich und wahr.",
     "stellen": [
      {
-      "text": "Mt 16,6",
-      "usfm": "MAT.16.6"
+      "text": "Mk 14,12",
+      "usfm": "MRK.14.12"
      },
      {
-      "text": "Mt 16,12",
-      "usfm": "MAT.16.12"
-     },
-     {
-      "text": "Mk 8,15",
-      "usfm": "MRK.8.15"
-     },
-     {
-      "text": "Lk 12,1",
-      "usfm": "LUK.12.1"
+      "text": "Lk 22,7",
+      "usfm": "LUK.22.7"
      },
      {
       "text": "1Kor 5,6–8",
       "usfm": "1CO.5.6-1CO.5.8"
      }
     ]
-   }
+   },
+   "frage": "Flaches Brot ohne Sauerteig erinnert Israel an den Auszug. Wie heisst es in 5. Mose: Königsbrot, Brot der Not oder Wanderbrot?",
+   "antwort": "Brot der Not. Israel brach in grosser Eile auf.",
+   "fragestelle": {
+    "text": "5Mo 16,3",
+    "usfm": "DEU.16.3"
+   },
+   "zeichen": [
+    "brot",
+    "kleid",
+    "haus"
+   ],
+   "heute": "Viele Familien putzen vorher das Haus, bis kein Krümel Gesäuertes mehr da ist. Sieben oder acht Tage lang gibt es dann Mazza statt Brot."
   },
   {
    "id": "F-06",
    "name": "Erstlingsgarbe",
    "wann": {
-    "text": "Während der Festwoche, am Tag nach dem Sabbat",
+    "text": "In der Zeit des Fests der ungesäuerten Brote, am Tag nach dem Sabbat",
     "stellen": [
      {
       "text": "3Mo 23,10–11",
@@ -417,7 +470,7 @@
     ]
    },
    "was": {
-    "text": "Die erste Garbe der neuen Ernte wird Gott gebracht. Vorher isst niemand vom neuen Korn.",
+    "text": "Das erste Bündel Ähren der neuen Ernte wird Gott gebracht. Vorher isst niemand vom neuen Korn.",
     "stellen": [
      {
       "text": "3Mo 23,10–14",
@@ -430,7 +483,7 @@
     ]
    },
    "wozu": {
-    "text": "Dank für das Land und seine Ernte",
+    "text": "3. Mose nennt keinen Grund. In 5. Mose danken alle, die Gott die ersten Früchte bringen, für das Land und seine Ernte.",
     "stellen": [
      {
       "text": "5Mo 26,1–11",
@@ -444,20 +497,28 @@
      {
       "text": "1Kor 15,20–23",
       "usfm": "1CO.15.20-1CO.15.23"
-     },
-     {
-      "text": "Röm 8,23",
-      "usfm": "ROM.8.23"
      }
     ]
    },
-   "hinweis": "Ob mit dem Sabbat der Festtag oder der Wochensabbat gemeint ist, war schon in der Antike umstritten."
+   "hinweis": "Ob mit dem Sabbat der Festtag oder der Samstag gemeint ist, war schon vor zweitausend Jahren umstritten.",
+   "frage": "Das erste Bündel Ähren der Ernte kommt zum Priester. Was macht er damit: Suppe kochen, hin und her schwingen oder Vögel füttern?",
+   "antwort": "Er schwingt es vor Gott hin und her.",
+   "fragestelle": {
+    "text": "3Mo 23,10–11",
+    "usfm": "LEV.23.10-LEV.23.11"
+   },
+   "zeichen": [
+    "aehre",
+    "schaf",
+    "korb"
+   ],
+   "heute": "Eine Garbe bringt niemand mehr. Viele zählen aber vom zweiten Passaabend an jeden Abend laut die Tage, neunundvierzig insgesamt, bis zum Wochenfest."
   },
   {
    "id": "F-07",
-   "name": "Wochenfest (Pfingsten)",
+   "name": "Wochenfest (Schawuot)",
    "wann": {
-    "text": "Fünfzig Tage nach der Erstlingsgarbe (Mai/Juni)",
+    "text": "Sieben Wochen nach der Erstlingsgarbe, am fünfzigsten Tag (Mai/Juni)",
     "stellen": [
      {
       "text": "3Mo 23,15–16",
@@ -504,7 +565,7 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "An diesem Fest kommt der Heilige Geist auf die Jünger.",
+    "text": "Griechisch heisst das Fest «der fünfzigste Tag», davon kommt unser Wort Pfingsten. An diesem Tag kommt der Heilige Geist auf die Jünger. Paulus will später zum Fest in Jerusalem sein.",
     "stellen": [
      {
       "text": "Apg 2,1–4",
@@ -515,7 +576,19 @@
       "usfm": "ACT.20.16"
      }
     ]
-   }
+   },
+   "frage": "An Passa ist Sauerteig verboten. Und bei den zwei Broten sieben Wochen später, am Wochenfest: verboten, erlaubt oder Vorschrift?",
+   "antwort": "Vorschrift. Diese beiden Brote werden mit Sauerteig gebacken.",
+   "fragestelle": {
+    "text": "3Mo 23,17",
+    "usfm": "LEV.23.17"
+   },
+   "zeichen": [
+    "brot",
+    "aehre",
+    "feuer"
+   ],
+   "heute": "In der Synagoge hören viele an diesem Fest die Zehn Gebote und das Buch Rut. Manche lernen die ganze Nacht. Daheim gibt es gern Käsekuchen."
   },
   {
    "id": "F-08",
@@ -555,13 +628,25 @@
      }
     ]
    },
-   "hinweis": "Neujahr (Rosch Haschana) heisst der Tag erst später."
+   "hinweis": "Neujahr (Rosch Haschana) heisst der Tag erst später.",
+   "frage": "Rosch Haschana ist heute das jüdische Neujahr. In welchem Monat steht dieser Tag bei Mose: im ersten, siebten oder zwölften?",
+   "antwort": "Im siebten. Als erster Monat zählt dort einer im Frühling.",
+   "fragestelle": {
+    "text": "3Mo 23,24",
+    "usfm": "LEV.23.24"
+   },
+   "zeichen": [
+    "horn",
+    "schaf",
+    "feuer"
+   ],
+   "heute": "An Rosch Haschana, dem jüdischen Neujahr, ertönt in der Synagoge das Schofar, ein Widderhorn. Daheim gibt es Apfelschnitze mit Honig, für ein süsses Jahr."
   },
   {
    "id": "F-09",
    "name": "Versöhnungstag (Jom Kippur)",
    "wann": {
-    "text": "Der zehnte Tag im siebten Monat",
+    "text": "Der zehnte Tag im siebten Monat (September/Oktober)",
     "stellen": [
      {
       "text": "3Mo 16,29",
@@ -574,7 +659,7 @@
     ]
    },
    "was": {
-    "text": "Der Hohepriester geht einmal im Jahr ins Allerheiligste. Ein Bock trägt die Schuld in die Wüste. Das Volk fastet und ruht.",
+    "text": "Einmal im Jahr geht der Hohepriester in den innersten Raum des Heiligtums. Ein Bock wird geopfert, ein zweiter trägt die Schuld des Volks in die Wüste. Alle fasten und ruhen.",
     "stellen": [
      {
       "text": "3Mo 16,2–34",
@@ -604,7 +689,7 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Der Hebräerbrief vergleicht: Jesus geht ein für alle Mal zu Gott hinein.",
+    "text": "Der Hebräerbrief vergleicht: Jesus geht ein für alle Mal zu Gott hinein. In der Apostelgeschichte heisst der Tag einfach «das Fasten».",
     "stellen": [
      {
       "text": "Hebr 9,6–14",
@@ -623,21 +708,29 @@
       "usfm": "HEB.10.19-HEB.10.22"
      },
      {
-      "text": "Röm 3,25",
-      "usfm": "ROM.3.25"
-     },
-     {
       "text": "Apg 27,9",
       "usfm": "ACT.27.9"
      }
     ]
-   }
+   },
+   "frage": "Am Versöhnungstag geht Aaron in den innersten Raum des Heiligtums. Wovon hat er beide Hände voll: Goldstaub, Mehl oder duftendes Räucherpulver?",
+   "antwort": "Räucherpulver. Auf der Glut wird daraus eine Wolke.",
+   "fragestelle": {
+    "text": "3Mo 16,12–13",
+    "usfm": "LEV.16.12-LEV.16.13"
+   },
+   "zeichen": [
+    "zelt",
+    "hand",
+    "kleid"
+   ],
+   "heute": "Jom Kippur ist für viele der wichtigste Tag im Jahr. Sie fasten etwa fünfundzwanzig Stunden und beten in der Synagoge. Vorher bittet man einander um Verzeihung."
   },
   {
    "id": "F-10",
-   "name": "Laubhüttenfest",
+   "name": "Laubhüttenfest (Sukkot)",
    "wann": {
-    "text": "Sieben Tage ab dem 15. Tag im siebten Monat, nach der Ernte",
+    "text": "Sieben Tage ab dem 15. Tag im siebten Monat (September/Oktober), nach der Ernte",
     "stellen": [
      {
       "text": "3Mo 23,34",
@@ -679,7 +772,7 @@
     ]
    },
    "wozu": {
-    "text": "Dank für die Ernte und Erinnerung an die Zeit in der Wüste",
+    "text": "Dank für die Ernte. Und Erinnerung: Als Gott Israel aus Ägypten führte, liess er das Volk in Hütten wohnen.",
     "stellen": [
      {
       "text": "3Mo 23,42–43",
@@ -692,20 +785,40 @@
     ]
    },
    "im_neuen_testament": {
-    "text": "Jesus geht zu diesem Fest nach Jerusalem und lehrt im Tempel.",
+    "text": "Jesus geht heimlich zu diesem Fest nach Jerusalem und lehrt mitten in der Festzeit im Tempel.",
     "stellen": [
      {
-      "text": "Joh 7,2–14",
-      "usfm": "JHN.7.2-JHN.7.14"
+      "text": "Joh 7,2",
+      "usfm": "JHN.7.2"
+     },
+     {
+      "text": "Joh 7,10",
+      "usfm": "JHN.7.10"
+     },
+     {
+      "text": "Joh 7,14",
+      "usfm": "JHN.7.14"
      }
     ]
-   }
+   },
+   "frage": "Was schreibt 3. Mose für das Laubhüttenfest vor, und zwar sieben Tage lang: sich freuen, schweigen oder früh schlafen gehen?",
+   "antwort": "Sich freuen. Palmzweige und schöne Früchte gehören auch dazu.",
+   "fragestelle": {
+    "text": "3Mo 23,40",
+    "usfm": "LEV.23.40"
+   },
+   "zeichen": [
+    "palme",
+    "blatt",
+    "traube"
+   ],
+   "heute": "An Sukkot bauen viele Familien im Garten, im Hof oder auf dem Balkon eine Laubhütte und essen darin. Durch das Dach aus Zweigen sieht man die Sterne."
   },
   {
    "id": "F-11",
    "name": "Schlussversammlung",
    "wann": {
-    "text": "Der achte Tag, nach dem Laubhüttenfest",
+    "text": "Der achte Tag, gleich nach den sieben Tagen des Laubhüttenfests (September/Oktober)",
     "stellen": [
      {
       "text": "3Mo 23,36",
@@ -748,7 +861,19 @@
      }
     ]
    },
-   "hinweis": "Ob Johannes mit dem letzten Tag den siebten oder den achten meint, ist offen."
+   "hinweis": "Ob Johannes mit dem letzten Tag den siebten oder den achten meint, ist offen.",
+   "frage": "Am letzten Tag eines Festes steht Jesus da und ruft laut. Wer soll zu ihm kommen: Müde, Durstige oder Verirrte?",
+   "antwort": "Die Durstigen. Sie sollen zu ihm kommen und trinken.",
+   "fragestelle": {
+    "text": "Joh 7,37",
+    "usfm": "JHN.7.37"
+   },
+   "zeichen": [
+    "fest",
+    "frucht",
+    "rufen"
+   ],
+   "heute": "Heute heisst der Tag Schemini Azeret. Dann oder am Tag danach ist Simchat Tora: Viele tanzen singend mit den Torarollen durch die Synagoge."
   },
   {
    "id": "F-12",
@@ -776,20 +901,33 @@
     ]
    },
    "wozu": {
-    "text": "Erinnerung an die Rettung der Juden zur Zeit Esters. Der Name kommt vom Los, «Pur».",
+    "text": "Erinnerung an die Rettung der Juden zur Zeit Esters. Haman wollte sie alle töten und liess dafür das Los werfen, das «Pur». Daher kommt der Name.",
     "stellen": [
      {
       "text": "Est 9,20–28",
       "usfm": "EST.9.20-EST.9.28"
      }
     ]
-   }
+   },
+   "hinweis": "Im selben Kapitel stehen auch Kämpfe mit vielen Toten (Est 9,5–16).",
+   "frage": "Königin Ester und ihr Volk sind gerettet. Was schicken sich seither alle an Purim: Masken, Blumen oder etwas zu essen?",
+   "antwort": "Etwas zu essen. Und die Armen bekommen Geschenke.",
+   "fragestelle": {
+    "text": "Est 9,22",
+    "usfm": "EST.9.22"
+   },
+   "zeichen": [
+    "wuerfel",
+    "geschenk",
+    "brief"
+   ],
+   "heute": "In der Synagoge wird das Buch Ester vorgelesen. Fällt der Name Haman, machen die Kinder Lärm mit Rasseln. Viele verkleiden sich, und es gibt gefülltes Gebäck."
   },
   {
    "id": "F-13",
    "name": "Neumond",
    "wann": {
-    "text": "Der erste Tag jedes Monats",
+    "text": "Der erste Tag jedes Monats. Damals begann der Monat, wenn die schmale Mondsichel wieder zu sehen war.",
     "stellen": [
      {
       "text": "4Mo 28,11",
@@ -835,7 +973,19 @@
       "usfm": "COL.2.16"
      }
     ]
-   }
+   },
+   "frage": "Zwei Trompeten klingen in Israel an jedem Neumond. Woraus sind sie: aus Gold, aus Silber oder aus Muscheln?",
+   "antwort": "Aus Silber, mit dem Hammer getrieben.",
+   "fragestelle": {
+    "text": "4Mo 10,2",
+    "usfm": "NUM.10.2"
+   },
+   "zeichen": [
+    "mond",
+    "horn",
+    "essen"
+   ],
+   "heute": "Der Tag heisst Rosch Chodesch. In der Synagoge kommen besondere Gebete dazu, sonst ist es meist ein gewöhnlicher Tag. Manche Frauen treffen sich zum Feiern."
   },
   {
    "id": "F-14",
@@ -849,7 +999,7 @@
     "stellen": []
    },
    "wozu": {
-    "text": "Erinnerung an die Neuweihe unter Judas dem Makkabäer, 164 v. Chr.",
+    "text": "Ein fremder König hatte im Tempel einen anderen Gott verehren lassen. Judas der Makkabäer und seine Leute holten den Tempel zurück und weihten ihn neu, um 164 v. Chr.",
     "stellen": []
    },
    "im_neuen_testament": {
@@ -861,7 +1011,19 @@
      }
     ]
    },
-   "hinweis": "Das Fest steht nicht im hebräischen Alten Testament. Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8."
+   "hinweis": "Das Fest steht nicht im hebräischen Alten Testament. Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In vielen evangelischen Bibeln fehlen diese Bücher oder stehen im Anhang.",
+   "frage": "Es ist Winter, und in Jerusalem ist das Fest der Tempelweihe. Wo geht Jesus umher: am Fluss, auf der Stadtmauer oder in einer Säulenhalle?",
+   "antwort": "In einer Säulenhalle beim Tempel. Sie heisst nach König Salomo.",
+   "fragestelle": {
+    "text": "Joh 10,22–23",
+    "usfm": "JHN.10.22-JHN.10.23"
+   },
+   "zeichen": [
+    "oellampe",
+    "tempel",
+    "harfe"
+   ],
+   "heute": "Acht Abende lang zünden viele Familien am Leuchter jeden Abend eine Kerze mehr an. Kinder spielen mit dem Kreisel, und es gibt in Öl Gebackenes."
   }
  ]
 }
