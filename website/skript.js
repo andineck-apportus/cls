@@ -41,7 +41,7 @@ if(S){
 // Karte: den Weg Station für Station gehen
 const RE=$('#reise');
 if(RE&&$('#vor',RE)){
-  const L=$$('.halte>li',RE),N=e=>(e.dataset.n||'').split(',').map(Number),T=$$('[data-n]',RE),hier=$('.hier',RE),vor=$('#vor'),rueck=$('#rueck');let k=0;
+  const L=$$('.halte>li',RE),N=e=>(e.dataset.n||'').split(',').map(Number),T=$$('[data-n]',RE),hier=$('p.hier',RE),vor=$('#vor'),rueck=$('#rueck');let k=0;
   const geh=n=>{
     k=n;RE.classList.toggle('unterwegs',k>0);
     for(const e of T){const z=N(e);e.classList.toggle('an',z.some(x=>x<=k));e.classList.remove('jetzt');if(z.includes(k)){void e.getBoundingClientRect();e.classList.add('jetzt');}}
