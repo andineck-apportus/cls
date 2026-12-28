@@ -128,7 +128,7 @@ def jahr(F, schrift_an=True):
             for (x, y, n, w), yy in zip(S, ys):
                 dx = math.sqrt(max(0, 128 ** 2 - (yy - M) ** 2)); tx = M + seite * max(dx, 34 if abs(yy - M) > 118 else dx); tx = min(tx, B - ENG(n, 14.5) - 6) if seite > 0 else max(tx, ENG(n, 14.5) + 6)
                 o += f'<path class="strich" d="M{x:.1f} {y:.1f}L{tx - seite * 3:.1f} {yy - 4:.1f}"/><text class="name" x="{tx:.1f}" y="{yy:.1f}" text-anchor="{"start" if seite > 0 else "end"}">{h(n)}</text>'
-    return f'<svg class="jahr{"" if schrift_an else " mini"}" viewBox="{"0 0 400 400" if schrift_an else "0 100 400 200"}" {"role=img aria-label=" + chr(34) + "Die Feste im Jahreskreis" + chr(34) if schrift_an else "aria-hidden=true"}>{o}</svg>'
+    return f'<svg class="jahr{"" if schrift_an else " mini"}" viewBox="{"0 40 400 356" if schrift_an else "0 100 400 200"}" {"role=img aria-label=" + chr(34) + "Die Feste im Jahreskreis" + chr(34) if schrift_an else "aria-hidden=true"}>{o}</svg>'
 KURZTEIL = {'mose': '1.–5. Mose', 'geschichte': 'Josua–Ester', 'weisheit': 'Psalmen & Co.', 'propheten': 'Propheten', 'evangelien': 'Evangelien', 'briefe': 'Apg, Briefe, Offb'}
 def boegen(P, TEILE, KAP, mini=False):
     """P = [(Teil, Buch, Kapitel, Buch, Kapitel)]; links das Alte, rechts das Neue Testament, jeder Bogen verbindet zwei Kapitel"""

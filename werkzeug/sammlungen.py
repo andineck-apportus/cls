@@ -18,7 +18,7 @@ class Welt:
         s.D, s.NAME, s.CODE, s.KAP, s.GR, s.slug = D, NAME, CODE, KAP, GRUPPEN, slug; s.__dict__.update(o)
         for w in D['karten']['wege'] + D['karten']['ortsebenen']: w['slug'] = slug(w['titel'])
         for f in D['feste']['eintraege']: f['slug'] = slug(f['name'])
-    def st(s, S, kurz=False): return ', '.join(f'<a href="{h(s.link(x)[0])}">{h(x["text"] if kurz else s.voll(x))}</a>' for x in S)
+    def st(s, S, kurz=False): return ' '.join(f'<span class="nb"><a href="{h(s.link(x)[0])}">{h(x["text"] if kurz else s.voll(x))}</a>{"," if i < len(S) - 1 else ""}</span>' for i, x in enumerate(S))
     # ---- Fragen für Startseite und Rätselrunde
     def fragen(s):
         o = []; q = lambda i, x, t, u, g='g': o.append({'i': i, 'f': x['frage'], 'a': x['antwort'], 's': x['fragestelle']['text'], 't': t, 'u': u, 'g': g}) if 'frage' in x else None

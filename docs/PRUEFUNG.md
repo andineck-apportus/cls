@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.4, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.5, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -169,6 +169,10 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 32. **Für alle machbar.** Niemand braucht Garten, Geschwister, zwei Eltern oder Geld. Ab 10 Jahren gibt es immer auch einen Weg für jemanden, der allein liest. Herd und Ofen bis 12 Jahre nur mit Erwachsenen.
 33. **Das Rätsel bleibt ein Rätsel.** Titel und Zeichen stehen über der Frage. Ab 6 Jahren verraten sie die Antwort nicht. Bis 5 Jahre dürfen die Zeichen sie zeigen: Wer noch nicht liest, findet sie im Bild.
 34. **Ein Vers, ein Wortlaut.** Derselbe Vers zum Mitnehmen heisst ab 6 Jahren überall gleich, auch in den Lesepfaden. Ein Teil davon ist erlaubt. Für Kleinere darf er einfacher sein.
+35. **Beide Seiten erzählen.** Wer zwei Bibelstellen verbindet, sagt kurz, was an beiden steht. «Paulus zitiert Jesaja» allein genügt nicht.
+36. **Die Stelle trägt den ganzen Satz.** Die angegebenen Verse belegen alles, was der Satz sagt, nicht nur den Ort oder den Namen.
+37. **Auch Karten verschweigen nichts.** Geschieht an einer Station Gewalt, steht es schlicht da. Ist die Lage eines Ortes unsicher, steht auch das da.
+38. **Jüdische Feste leben.** Sie tragen auch den Namen, den jüdische Familien heute gebrauchen, und werden nicht nur als Vorstufe zum Neuen Testament erzählt.
 
 ## Ergebnis der ersten Prüfung
 
@@ -196,7 +200,18 @@ Daraus wurden 959 Befunde zu 504 Einträgen: 454 Theologie, 245 Kind und Jugendl
 
 Die 41 Hinweise und 32 Ersatzfragen, die erst beim Zusammenbauen entstanden, hat danach nochmals eine andere Instanz gelesen und 34 davon berichtigt. Meist fehlte, wer handelt, oder ein vorgeschlagener Sprung ging nicht auf.
 
-Was diese Prüfung nicht ersetzt, steht im nächsten Abschnitt unter Schritt 6.
+## Ergebnis der dritten Prüfung
+
+Vier KI-Instanzen haben Karten, Feste, Personen und das Alte Testament im Neuen Eintrag für Eintrag mit den Versen verglichen, dazu kamen 96 Rätsel. Alle Vorschläge hat danach die Instanz gelesen, die sie eingebaut hat. Aus 592 Befunden zu 308 Einträgen (10 muss, 373 soll, 209 kann) wurde Folgendes deutlich:
+
+- **Der Inhalt fehlte.** Oft stand nur, wer wen zitiert, nicht was. Daraus wurde Regel 35.
+- **Stellen nannten nur den Ort.** Was geschieht, stand ein paar Verse weiter. Daraus wurde Regel 36.
+- **Schweres war verschwiegen,** am deutlichsten bei der Landnahme: Die Mauern fielen, aber von den Menschen in Jericho stand nichts da. Daraus wurde Regel 37.
+- **Gott fehlte, wo er handelt,** zum Beispiel am Jordan, beim Wasser aus dem Felsen und bei Mose auf dem Nebo.
+- **Frauen waren kleiner als im Text.** Hulda «prüfte» das Buch, statt Gottes Antwort zu geben, und die Töchter des Philippus fehlten.
+- **Feste waren zu schnell auf Jesus bezogen,** etwa mit dem Sauerteig der Pharisäer, der mit dem Fest nichts zu tun hat. Daraus wurde Regel 38.
+
+Was diese Prüfungen nicht ersetzen, steht im nächsten Abschnitt unter Schritt 6.
 
 ## Ablauf
 
