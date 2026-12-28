@@ -5,7 +5,7 @@
 /* Hell: Magenta, Minze und Tanne sind grosse Flächen, die Treppe ist weiss. Dunkel: neutrale Grautöne ohne Farbstich, Magenta nur noch als Figur (Treppe, Knopf, Karte). */
 :root{color-scheme:light dark;
   --marke:#cd0067;--feld:light-dark(#cd0067,#1f1f1f);--stufe:light-dark(#fff,#cd0067);--kn:light-dark(#fff,#cd0067);--knt:light-dark(#a30052,#fff);
-  --tief:light-dark(#06372f,#1f1f1f);--minze:#b9f3da;--flaeche:light-dark(#b9f3da,#1f1f1f);--auf:light-dark(#06372f,#f2f2f2);--leer:light-dark(#8fdcbd,#454545);--voll:light-dark(#cd0067,#ff5c9f);
+  --tief:light-dark(#06372f,#1f1f1f);--minze:#b9f3da;--flaeche:light-dark(#b9f3da,#1f1f1f);--auf:light-dark(#06372f,#f2f2f2);--leer:light-dark(#edfcf5,#3a3a3a);--mehr:light-dark(#f07db1,#a8366e);--voll:light-dark(#cd0067,#ff7ab2);
   --grund:light-dark(#fff,#141414);--zart:light-dark(#e6f9f0,#242424);--ink:light-dark(#0c2a24,#f2f2f2);--ink2:light-dark(#47625b,#b8b8b8);
   --linie:light-dark(#c9e8db,#3a3a3a);--link:light-dark(#b8005c,#ff8cb0);
   --lese:Literata,"Iowan Old Style",Palatino,Georgia,serif;--ui:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -63,7 +63,8 @@ h2{font-size:clamp(27px,3.2vw,40px);font-weight:750}
 @media(min-width:900px){.frage{max-width:min(35rem,50%);padding-bottom:222px}.frage .gross{font-size:clamp(32px,min(4.5vw,7.2vh),56px);min-height:3.36em}.antwort{max-width:25rem;min-height:92px}}
 
 /* Startseite: die ganze Bibel als Feld aus Kapiteln, dann sechs Farbfelder mit je einer Frage */
-.kap{display:flex;flex-wrap:wrap;gap:2px}.kap i{width:var(--k,11px);height:var(--k,11px);border-radius:2px;background:linear-gradient(to top,var(--voll) calc(var(--p,0)*10%),var(--leer) 0)}
+.kap{display:flex;flex-wrap:wrap;gap:2px}.kap i{width:var(--k,11px);height:var(--k,11px);border-radius:2px;background:linear-gradient(to top,var(--voll) calc(var(--p,0)*10%),var(--mehr) 0 calc(var(--q,var(--p,0))*10%),var(--leer) 0)}
+.bibel .legende{margin:16px 0 0;font-size:15px}
 .bibel{display:grid;gap:28px 64px;align-items:center}.bibel h2 a{text-decoration-thickness:3px;text-underline-offset:6px}.bibel p{margin-top:14px;font-size:18px}
 @media(min-width:900px){.bibel{grid-template-columns:minmax(0,5fr) minmax(0,8fr)}}
 .felder{display:grid}@media(min-width:680px){.felder{grid-template-columns:1fr 1fr}}@media(min-width:1040px){.felder{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -169,7 +170,7 @@ summary .zeig::after{content:"Antwort zeigen"}[open] summary .zeig::after{conten
 @media(min-width:900px){.regler .stufen{height:auto;align-items:end}.regler .stufen button{font-size:clamp(20px,2vw,27px);height:auto}.regler .stufen button::after{flex:none;height:calc(10px + var(--h)*180px)}}
 .zahlen{display:flex;flex-wrap:wrap;gap:10px 56px;margin:0 0 26px}.zahlen b{display:block;font-size:clamp(34px,4.4vw,56px);font-weight:750;line-height:1.05;letter-spacing:-.02em}.zahlen li{font-size:17px}
 .sicht{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}.sicht button{min-height:44px;padding:0 18px;border-radius:22px;font-weight:600;box-shadow:inset 0 0 0 2px var(--auf)}.sicht button[aria-pressed=true]{background:var(--auf);color:light-dark(#fff,#141414)}
-.legende{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:8px;font-size:16px}.legende span{display:inline-flex;align-items:center;gap:8px}.legende i{width:15px;height:15px;border-radius:3px;background:linear-gradient(to top,var(--voll) calc(var(--p,0)*10%),var(--leer) 0)}
+.legende{display:flex;flex-wrap:wrap;gap:6px 22px;margin-bottom:8px;font-size:16px}.legende span{display:inline-flex;align-items:center;gap:8px}.legende i{width:15px;height:15px;border-radius:3px;background:linear-gradient(to top,var(--voll) calc(var(--p,0)*10%),var(--mehr) 0 calc(var(--q,var(--p,0))*10%),var(--leer) 0)}
 .buecher h2{font-size:24px;margin:34px 0 14px}.buecher ul{columns:4 230px;column-gap:44px}.buecher li{break-inside:avoid;padding-bottom:18px}.buecher h3{display:flex;justify-content:space-between;gap:10px;font-size:16px;font-weight:650;letter-spacing:0;margin-bottom:5px}.buecher h3 span{font-weight:400;font-variant-numeric:tabular-nums}
 .buecher .kap{--k:14px}.buecher .kap i{cursor:pointer}.buecher .kap i:hover,.buecher .kap i.da{outline:2px solid var(--auf);outline-offset:1px}
 .blase{position:absolute;z-index:5;width:max-content;max-width:min(320px,calc(100vw - 32px));padding:14px 18px;border-radius:14px;background:light-dark(#06372f,#f2f2f2);color:light-dark(#fff,#141414);font-size:16px;line-height:1.4}.blase b{display:block}.blase li{margin-top:4px}.blase a{display:inline-block;padding:4px 0;text-underline-offset:3px}

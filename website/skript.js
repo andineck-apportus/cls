@@ -87,20 +87,21 @@ if(T){
   for(const p of P)for(const n of [3,5])p[n]=p[n].map(u=>{const [a,b]=u.split('-'),[k,c,x]=a.split('.'),[,d,y]=(b||a).split('.');return [k,+c,+x,+d,+y];});
   let da=new Set();try{da=new Set(JSON.parse(localStorage.getItem('cls-gelesen')||'[]'));}catch{}
   const pro=(n,m)=>(n&&n/m<.01?'unter 1':Math.round(100*n/m))+' %',Z=new Map($$('.buecher li').map(li=>[li.dataset.b,{li,i:$$('.kap i',li),s:$('h3 span',li)}])),R=new Map($$('.tab tbody tr').map(r=>[r.dataset.b,r.cells])),B=$$('.regler button'),S=$$('.sicht button');
-  let bis=+B.at(-1).dataset.a,sicht=new URLSearchParams(location.search).get('sicht')==='gelesen'?'gelesen':'plan',wo;
+  let bis=+B.at(-1).dataset.a,sicht=new URLSearchParams(location.search).get('sicht')==='gelesen'?'gelesen':'mehr',wo;
   const sammle=(bis,sicht)=>{
     const w=new Map();
     for(const [a,id,t,st,u,mz] of P){if(a>bis||(sicht==='gelesen'&&!da.has(id)))continue;
-      for(const [k,c,x,d,y] of sicht==='mehr'?[...st,...mz]:st)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++)e.v.add(z);e.t.set(id,[a,t,u]);}}
+      // v: alle Verse, l: nur die aus den Lesetexten
+      for(const [L,lese] of [[st,true],[sicht==='mehr'?mz:[],false]])for(const [k,c,x,d,y] of L)for(let q=c;q<=d;q++){const n=V[k][q-1],s=k+'.'+q;if(!w.has(s))w.set(s,{v:new Set(),l:new Set(),t:new Map()});const e=w.get(s);for(let z=q===c?x:1;z<=(q===d?y:n);z++){e.v.add(z);if(lese)e.l.add(z);}if(lese||!e.t.has(id))e.t.set(id,[a,t,u]);}}
     return w;};
   const summe=w=>[...w.values()].reduce((s,e)=>s+e.v.size,0);
   const male=()=>{
     wo=sammle(bis,sicht);const n=summe(wo),b=new Set([...wo.keys()].map(s=>s.slice(0,3)));
     $('#z-p').textContent=pro(n,gesamt);$('#z-v').textContent=`${tsd(n)} von ${tsd(gesamt)} Versen`;$('#z-k').textContent=wo.size;$('#z-b').textContent=b.size;
-    for(const k of K){const {i,s}=Z.get(k),L=V[k];let m=0,kap=0;L.forEach((g,c)=>{const e=wo.get(k+'.'+(c+1)),x=e?e.v.size:0;m+=x;kap+=!!x;i[c].style.setProperty('--p',!x?0:x===g?10:Math.min(9,Math.max(1,Math.round(10*x/g))));});
+    for(const k of K){const {i,s}=Z.get(k),L=V[k];let m=0,kap=0;L.forEach((g,c)=>{const e=wo.get(k+'.'+(c+1)),x=e?e.v.size:0;l=e?e.l.size:0,z=n=>!n?0:n===g?10:Math.min(9,Math.max(1,Math.round(10*n/g)));m+=x;kap+=!!x;const p=x>l?Math.min(9,z(l)):z(l);i[c].style.setProperty('--p',p);i[c].style.setProperty('--q',x>l?Math.min(10,Math.max(z(x),p+1)):p);});
       const g=L.reduce((a,b)=>a+b);s.textContent=pro(m,g);const r=R.get(k);r[1].textContent=tsd(m);r[3].textContent=`${kap} von ${L.length}`;}
     for(const x of B){x.classList.toggle('an',+x.dataset.a<=bis);x.setAttribute('aria-pressed',+x.dataset.a===bis);}
-    for(const x of S)x.setAttribute('aria-pressed',x.dataset.s===sicht);};
+    for(const x of S)x.setAttribute('aria-pressed',x.dataset.s===sicht);$('#l-mehr').hidden=sicht!=='mehr';};
   for(const b of B)b.onclick=()=>{bis=+b.dataset.a;weg();male();};
   for(const b of S)b.onclick=()=>{sicht=b.dataset.s;weg();male();};
   $('.sicht').hidden=false;
@@ -109,7 +110,7 @@ if(T){
   const weg=()=>{O.hidden=true;fest=null;$$('.kap i.da').forEach(i=>i.classList.remove('da'));};
   const zeigK=(i,halt)=>{
     const li=i.closest('li'),k=li.dataset.b,c=[...i.parentNode.children].indexOf(i)+1,e=wo.get(k+'.'+c),g=V[k][c-1];O.textContent='';
-    const b=document.createElement('b');b.textContent=`${N[k]} ${c}`;O.append(b,e?`${e.v.size} von ${g} Versen`:sicht==='gelesen'?'Noch nicht abgehakt':bis<+B.at(-1).dataset.a?`Kommt bis Alter ${bis} nicht vor`:'Kommt im Leseplan nicht vor');
+    const b=document.createElement('b');b.textContent=`${N[k]} ${c}`;O.append(b,e?`${e.v.size} von ${g} Versen${e.v.size>e.l.size?e.l.size?`, davon ${e.v.size-e.l.size} unter «Mehr dazu»`:' unter «Mehr dazu»':''}`:sicht==='gelesen'?'Noch nicht abgehakt':bis<+B.at(-1).dataset.a?`Kommt bis Alter ${bis} nicht vor`:'Kommt im Leseplan nicht vor');
     if(e){const u=document.createElement('ul'),T=[...e.t];for(const [id,[a,t,s]] of T.slice(0,6)){const l=document.createElement('li'),x=document.createElement('a');x.href=`../${a}/${s}/`;x.textContent=`Alter ${a}: ${t}`;l.append(x);u.append(l);}if(T.length>6){const l=document.createElement('li');l.textContent=`und ${T.length-6} weitere`;u.append(l);}O.append(u);}
     O.hidden=false;O.style.pointerEvents=halt?'auto':'none';const r=i.getBoundingClientRect(),w=O.offsetWidth,hh=O.offsetHeight,D=document.documentElement;
     O.style.left=Math.max(16,Math.min(D.clientWidth-w-16,r.left+r.width/2-w/2))+scrollX+'px';O.style.top=(r.top>hh+14?r.top-hh-10:r.bottom+10)+scrollY+'px';
