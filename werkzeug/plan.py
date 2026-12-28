@@ -44,7 +44,7 @@ def abschnitt(x, a, vor, nach, o):
     mv = x.get('merkvers'); rechts = vers(mv, voll) if mv else ''
     f = fach('Damals', f'<p>{ht(x["damals"])}</p>') + fach('Heute', f'<p>{ht(x["heute"])}</p>')
     if x.get('mehr'): f += fach('Mehr dazu', '<ul>' + ''.join(f'<li><a href="{h(link(m["stelle"])[0])}">{h(voll(m["stelle"]))}</a>{ht(m["satz"])}</li>' for m in x['mehr']) + '</ul>', 'weitere')
-    im = ''.join(f'<li><a href="../../../entdecken/{e["slug"]}/">{h(e["titel"])}</a>Impuls zum Entdecken</li>' for e in x['impulse'][:3]) + ''.join(f'<li><a href="../../../lesepfade/{q["slug"]}/#s{i}">{h(q["titel"])}</a>Lesepfad</li>' for q, i in x['pfade'][:3])
+    im = ''.join(f'<li><a href="../../../entdecken/{e["slug"]}/">{h(e["titel"])}</a>Impuls zum Entdecken</li>' for e in x['impulse'][:3]) + ''.join(f'<li><a href="../../../lesepfade/{q["slug"]}/#s{i}">{h(q["titel"])}</a>Lesepfad</li>' for q, i in x['pfade'][:3]) + ''.join(f'<li><a href="../../../{u}">{h(t)}</a>{n}</li>' for t, u, n in x.get('welt', [])[:3])
     if im: f += fach('Auf dieser Website', f'<ul>{im}</ul>', 'weitere')
     w = '<nav class="weiter" aria-label="Weitere Abschnitte">' + (f'<a href="../{vor["slug"]}/"><small>Davor</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Danach</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
     seite(x['adr'], f'{x["titel"]} · CLS', band(f'<div class="blatt"><div class="links">{links}</div><div class="rechts">{rechts}<div class="faecher">{f}</div></div></div><label class="gelesen"><input type="checkbox" value="{x["id"]}">{"Haben wir gelesen" if ihr else "Habe ich gelesen"}</label>{w}'), 'leseplan', f'{x["titel"]}: {voll(x["stellen"][0])}, Leseplan für Alter {a}', kopf)

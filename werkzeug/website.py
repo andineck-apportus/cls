@@ -1,7 +1,7 @@
 """Baut aus inhalte/*.json und website/ die fertige Website nach dist/. Aufruf: python3 werkzeug/website.py"""
 import json, pathlib, re, shutil, unicodedata, urllib.parse
 from html import escape as h
-import abdeckung as AB, lesepfade as LP, plan as PL
+import abdeckung as AB, lesepfade as LP, plan as PL, sammlungen as SA
 W = pathlib.Path(__file__).resolve().parent.parent; Q = W / 'website'; Z = W / 'dist'
 lade = lambda n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8'))
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); CODE = list(BUCH)
@@ -42,7 +42,7 @@ ANSICHT = (Q / 'ansicht.js').read_text(encoding='utf-8').split('\n', 1)[1].strip
 KNOPF = '<button class="ansicht" type="button" aria-label="Ansicht wechseln"><svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button>'
 def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
     """kopf = Inhalt im Magenta-Feld unter der Navigation"""
-    r = '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('leseplan', 'Leseplan'), ('lesepfade', 'Lesepfade'), ('entdecken', 'Entdecken'), ('raten', 'Raten')))
+    r = '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('leseplan', 'Leseplan'), ('lesepfade', 'Lesepfade'), ('entdecken', 'Entdecken'), ('raten', 'Raten'), ('welt', 'Welt')))
     t = f'''<!doctype html>
 <html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(titel)}</title>
 <meta name="description" content="{h(beschreibung or 'Impulse, Leseplan und Lesepfade zur Bibel von der Christlichen Lebensschulung CLS.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067"><script>{ANSICHT}</script>
@@ -83,6 +83,7 @@ def bauen():
             for x in PF['pfade']:
                 for i, st in enumerate(x['stationen'], 1):
                     if len(st['v'] & v) * 2 >= len(st['v']): st['plan'].append((r['alter'], a)); a['pfade'].append((x, i))
+    WT = SA.Welt({k: lade(k) for k in ('at-im-nt', 'feste', 'aemter', 'karten')}, NAME, CODE, {k: len(b['verse']) for k, b in BUCH.items()}, GRUPPEN, slug, dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht)); WT.verweise(R, verse)
     gruppe = lambda g: [e for e in E if g[2] <= CODE.index(buch(e['stellen'][0])) < g[3]]
     def stufen(p, jetzt=None): return '<div class="stufen">' + ''.join(f'<a href="{p}{i}/" aria-label="Leseplan für Alter {i}" style="--i:{i};--h:{(i / 15) ** 1.6:.3f}"{" aria-current=page" if i == jetzt else ""}>{i}</a>' for i in ALTER) + '</div>'
 
@@ -95,7 +96,7 @@ def bauen():
         if x.get('raten'): fr.append({'i': 'Z' + x['id'][1:], 'z': x['zeichen'], 'a': x['titel'], 's': x['stellen'][0]['text'], 't': x['titel'], 'u': x['adr'], **g})
     for k in KP:
         for n, x in enumerate(k['stationen'], 1): fr.append({'i': f"{k['id']}-{n}", 'f': x['frage'], 'a': x['antwort'], 's': x['fragestelle']['text'], 't': k['titel'], 'u': f"lesepfade/{k['slug']}/#s{n}", 'g': 'g'})
-    q = next(x for x in fr if x['i'] == START); (Z / 'fragen.json').write_text(json.dumps(fr, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    fr += WT.fragen(); q = next(x for x in fr if x['i'] == START); (Z / 'fragen.json').write_text(json.dumps(fr, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     kopf = f'''<div class="buehne"><div class="innen"><div class="frage" id="fragen"><h1>Rate mal</h1><p class="gross" id="frage">{h(q['f'])}</p>
 <div class="knoepfe"><button class="kn nurjs" id="zeig" aria-expanded="false" aria-controls="antwort" hidden>Antwort zeigen</button><button class="kn leise nurjs" id="naechste" hidden>Andere Frage</button></div>
 <div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">{h(q['s'])} · {h(q['t'])}</a></div></div></div>
@@ -104,7 +105,6 @@ def bauen():
     for (g, (t, frage), f) in zip(GRUPPEN, FELDER, (1, 2, 3, 4, 1, 2)):
         assert any(x.get('frage') == frage for x in NACH[t]['teile']), f'Frage nicht gefunden: {frage}'
         felder += f'<li class="f{f}"><h3><a href="entdecken/?teil={g[0]}">{g[1]}<span>{len(gruppe(g))} Impulse</span></a></h3><a class="gross" href="entdecken/{NACH[t]["slug"]}/">{h(frage)}</a></li>'
-    n = {k: lade(k) for k in ('at-im-nt', 'feste', 'aemter', 'karten')}
     alle = [x for r in R for x in r['abschnitte']]; G = AB.stand(alle)
     zr = next((x for x in alle if x.get('raten')), None)
     ratsel = band(f'''<div class="zeichenraetsel t2" id="zeichenraetsel">{PL.bild(zr['zeichen'], '')}<div><h2>Welche Geschichte ist das?</h2><p class="vor" style="margin-bottom:0">Drei Zeichen, eine Geschichte aus der Bibel.</p><div class="knopfreihe nurjs" hidden><button class="kn voll auf" type="button">Aufdecken</button><button class="kn tanne neu" type="button">Andere Geschichte</button></div><p class="loes" aria-live="polite"><a href="{zr['adr']}">{h(zr['titel'])}</a></p><p><a href="raten/">Rätselrunde für den Familientisch</a></p></div></div>''', 'zart') if zr else ''
@@ -112,7 +112,7 @@ def bauen():
         band(f'<h2>{len(E)} Impulse zum Entdecken</h2><p class="vor" style="margin-bottom:0">Jeder Impuls gehört zu einem Bibelabschnitt: ein Einstieg, etwas zum Beobachten und Fragen, die offen bleiben dürfen.</p>') + f'<ul class="felder">{felder}</ul>' + \
         (band(f'<h2>Hast du dich das auch schon gefragt?</h2><p class="vor">Lesepfade gehen einer Frage nach, von Geschichte zu Geschichte.</p>{LP.karten(KP[:8], "lesepfade/", "")}<p class="knopfzeile"><a class="kn voll" href="lesepfade/">Alle Lesepfade</a></p>') if KP else '') + \
         band('''<h2>Was dasteht, und was offen bleibt</h2><div class="drei" style="margin-top:26px"><div><h3>Beim Text bleiben</h3><p>Die Antworten stehen im Bibeltext. Was der Text nicht sagt, sagen wir auch nicht.</p></div><div><h3>Offen fragen</h3><p>«Weiterdenken» hat keine Lösung. Du darfst anders denken als die Person neben dir.</p></div><div><h3>Schwieriges zeigen</h3><p>Gericht, Gewalt und Wunder kommen vor. Lesen Kirchen einen Text verschieden, steht das ohne Wertung da.</p></div></div>''', 'zart') + \
-        band(f'''<h2>Was noch kommt</h2><p class="vor">Diese Sammlungen sind zusammengestellt und folgen später.</p><ul class="kommt"><li><b>Altes Testament im Neuen</b>{len(n['at-im-nt']['eintraege'])} Bezüge, jeder kurz erklärt</li><li><b>Feste</b>{len(n['feste']['eintraege'])} Feste und besondere Zeiten</li><li><b>Ämter und Herrscher</b>Wer war Priester, Prophetin, König?</li><li><b>Karten</b>{len(n['karten']['wege'])} Wege, von Kadesch bis zu Philippus</li></ul>''')
+        band(f'<h2>Die Welt der Bibel</h2><p class="vor">Wo war das? Wer war das? Wann wurde gefeiert?</p>{WT.kacheln("welt/", "")}')
     seite('', 'CLS · Impulse und Lesepläne zur Bibel', inhalt, kopf=kopf)
 
     # Entdecken: Übersicht
@@ -148,6 +148,9 @@ def bauen():
     seite('leseplan/abdeckung/', 'Abdeckung der Bibel · CLS', AB.seite(R, G, NAME, [g[:4] for g in GRUPPEN], band), 'leseplan', 'Welche Kapitel der Bibel der CLS-Leseplan von 0 bis 15 Jahren abdeckt',
           titel('<a class="ort" href="../">Leseplan</a>', 'Wie viel Bibel ist das?', '', AB.regler(R), 'mit'))
 
+    # Karten, Feste, Personen, Altes Testament im Neuen
+    WT.bauen(fr)
+
     # Lesepfade
     LP.kurz_bauen(KP, WZ); LP.bauen(PF, WZ, KP)
 
@@ -156,12 +159,13 @@ def bauen():
 <h2>Der Leseplan</h2><p>Der CLS-Lehrplan begleitet Kinder und Jugendliche von 0 bis 15 Jahren durch die Bibel. Daraus ist dieser Leseplan entstanden. Neue Abschnitte sind dazugekommen, vor allem aus Psalmen, Propheten und Briefen. So kommen alle 66 Bücher vor, wie die <a href="../leseplan/abdeckung/">Abdeckung der Bibel</a> zeigt.</p>
 <h2>Worauf wir achten</h2><ul><li>Wir geben wieder, was im Bibeltext steht, und nennen die Stelle.</li><li>Fragen dürfen offen bleiben. Niemand muss eine bestimmte Antwort finden.</li><li>Schwieriges kommt vor, ohne dass wir es ausmalen.</li><li>Verstehen Kirchen einen Text verschieden, steht das ohne Wertung da.</li><li>Niemand wird zu etwas gedrängt.</li><li>Es soll Freude machen. Darum gibt es keine Punkte, keine Abzeichen und nichts zum Abliefern.</li></ul>
 <h2>Die Verse zum Mitnehmen</h2><p>Der Wortlaut ist unsere eigene Übertragung aus dem Hebräischen und Griechischen, für die schon übersetzten Bücher die von Level Bible. Wo im Urtext der Gottesname steht, schreiben wir «der HERR».</p>
+<h2>Karten, Feste, Personen</h2><p>Der Bereich <a href="../welt/">Welt</a> beruht auf Registern und Karten der CLS, neu geprüft und neu gezeichnet. Koordinaten: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY 4.0). Küsten, Flüsse und Seen: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (gemeinfrei).</p>
 <h2>Die Zeichen</h2><p>Die meisten stammen aus dem freien Symbolsatz <a href="https://lucide.dev/">Lucide</a> (ISC-Lizenz). Was dort fehlt, vom Schaf bis zur Arche, haben wir selbst gezeichnet.</p>
 <h2>Wie wir prüfen</h2><p>Jeder Text wird mit dem Bibeltext verglichen. Danach lesen wir ihn aus fünf Blickwinkeln. Drei passen auf: Stimmt er theologisch? Kann ein Kind in diesem Alter etwas damit anfangen? Würde eine Mutter ihn heute Abend mit ihrem Kind lesen? Zwei machen Lust: Will ein Kind wissen, wie es weitergeht? Und was würde eine gute Erzählerin noch aus der Geschichte hervorholen?</p><p>Fachpersonen und Familien haben noch nicht mitgelesen. Angaben unter «Damals» stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen, noch nicht auf einzelne Quellen.</p>
 <h2>Wo du den Bibeltext liest</h2><p>Die Stellen öffnen sich in <a href="https://levelbible.pages.dev/">Level Bible</a>, wenn das Buch dort schon übersetzt ist. Alle anderen öffnen sich in der Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>. Gezählt wird wie in der Lutherbibel.</p>
 <h2>Kontakt und Impressum</h2><p>Folgen, bevor die Website online geht.</p></div>'''), 'ueber', kopf=titel('', 'Über diese Website'))
     # Die Website spricht mit Achtung von der Arbeit, auf der sie aufbaut: Was nicht übernommen ist, steht nur in docs/
-    for f in [Z / 'index.html', *(Z / x / 'index.html' for x in ('ueber', 'entdecken', 'leseplan', 'lesepfade', 'raten'))]:
+    for f in [Z / 'index.html', *(Z / x / 'index.html' for x in ('ueber', 'entdecken', 'leseplan', 'lesepfade', 'raten', 'welt'))]:
         for w in ('nicht übernommen', 'veraltet', 'aussortiert', 'draussen bleibt', 'nicht gut genug'):
             assert w not in f.read_text(encoding='utf-8'), f'{f.relative_to(Z)}: «{w}» gehört nicht auf die Website (docs/MASSSTAB.md, Ton)'
     print(f'{len(list(Z.rglob("*.html")))} Seiten in dist/, {sum(bool(e["plan"]) for e in E)} Impulse mit dem Leseplan verknüpft')

@@ -29,14 +29,40 @@ if(S){
   const E=G.flatMap(g=>$$('li',g).map(li=>({li,g,t:norm(li.dataset.t)})));let teil=new URLSearchParams(location.search).get('teil')||'';
   const los=()=>{
     const w=norm(S.value).split(/\s+/).filter(Boolean);let z=0;
-    for(const e of E){const ja=(!teil||e.g.id===teil)&&w.every(x=>e.t.includes(x));e.li.hidden=!ja;z+=ja;}
+    for(const e of E){const ja=(!teil||e.g.id===teil||(e.li.dataset.g||'').split(' ').includes(teil))&&w.every(x=>e.t.includes(x));e.li.hidden=!ja;z+=ja;}
     for(const g of G)g.hidden=!$$('li',g).some(li=>!li.hidden);
     for(const k of K)k.setAttribute('aria-pressed',k.dataset.g===teil);
-    $('#stand').textContent=z?`${z} ${z===1?'Impuls':'Impulse'}`:'Nichts gefunden. Versuch es mit einem Namen, einem Ort oder einem Buch der Bibel.';
+    const bf=$('.bogenfeld');if(bf){teil?bf.dataset.teil=teil:delete bf.dataset.teil;$$('.bo',bf).forEach(b=>b.classList.toggle('an',b.dataset.g===teil));}
+    const s=$('#stand');s.textContent=z?`${z} ${z===1?s.dataset.eins||'Impuls':s.dataset.viele||'Impulse'}`:'Nichts gefunden. Versuch es mit einem Namen, einem Ort oder einem Buch der Bibel.';
   };
   for(const k of K)k.onclick=()=>{teil=k.dataset.g;los();};
-  if(!G.some(g=>g.id===teil))teil='';S.oninput=los;$('.suche').hidden=false;los();
+  if(!K.some(k=>k.dataset.g===teil))teil='';S.oninput=los;$('.suche').hidden=false;$$('.wahl.nurjs').forEach(e=>e.hidden=false);los();
 }
+// Karte: den Weg Station für Station gehen
+const RE=$('#reise');
+if(RE&&$('#vor',RE)){
+  const L=$$('.halte>li',RE),N=e=>(e.dataset.n||'').split(',').map(Number),T=$$('[data-n]',RE),hier=$('.hier',RE),vor=$('#vor'),rueck=$('#rueck');let k=0;
+  const geh=n=>{
+    k=n;RE.classList.toggle('unterwegs',k>0);
+    for(const e of T){const z=N(e);e.classList.toggle('an',z.some(x=>x<=k));e.classList.remove('jetzt');if(z.includes(k)){void e.getBoundingClientRect();e.classList.add('jetzt');}}
+    L.forEach((l,i)=>l.classList.toggle('jetzt',i+1===k));hier.textContent='';
+    if(k){const b=document.createElement('b');b.textContent=`${k} von ${L.length}: ${$('h2',L[k-1]).firstChild.textContent}`;hier.append(b,$('p',L[k-1]).textContent);}
+    vor.textContent=!k?'Losgehen':k<L.length?'Weiter':'Nochmals von vorn';rueck.hidden=!k;};
+  vor.onclick=()=>geh(k<L.length?k+1:0);rueck.onclick=()=>geh(k-1);$('.gang',RE).hidden=false;
+  for(const e of T)e.addEventListener('click',()=>{const z=N(e);geh(z.find(x=>x>k)||z[0]);});
+  const m=location.hash.match(/^#s(\d+)$/);if(m&&+m[1]<=L.length)geh(+m[1]);
+}
+// Rätselkasten: zufällig aus allen Rätseln dieser Sammlung
+for(const Q of $$('.quiz')){
+  const V=Q.dataset.q.split(','),wurzel=new URL('../../',location.href);
+  fetch(new URL('fragen.json',wurzel)).then(r=>r.json()).then(A=>{
+    const L=A.filter(q=>V.some(v=>q.i.startsWith(v)));let R=[];const d=$('details',Q),n=$('button',Q);
+    n.onclick=()=>{if(!R.length)R=[...L].sort(()=>Math.random()-.5);const q=R.pop();d.open=false;$('.gross',Q).textContent=q.f;$('p b',d).textContent=q.a;const a=$('a',d);a.textContent=q.s;a.href=new URL(q.u,wurzel);};
+    n.onclick();n.hidden=false;}).catch(()=>{});
+}
+// Wer von einem Rätsel oder Link kommt, sieht den Eintrag offen
+const zielauf=()=>{let z;try{z=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)));}catch{}const d=z&&z.matches('.leute>li,.festkarten>li')&&($('details.fach',z)||$('details',z));if(d)d.open=true;};
+addEventListener('hashchange',zielauf);zielauf();
 // Leseplan: Häkchen bleiben auf diesem Gerät
 const H=$$('.karte input,.gelesen input');
 if(H.length){

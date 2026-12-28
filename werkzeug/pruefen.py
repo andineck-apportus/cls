@@ -8,10 +8,11 @@ def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
 ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
 FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # was neugierig macht und weiterführt: docs/PRUEFUNG.md, Regeln 22 bis 27
+RAETSEL = ('frage', 'antwort', 'fragestelle')   # in den vier Sammlungen, wo sich etwas zum Raten anbietet
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
-FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at'},
-          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis'}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis'},
-          'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km'},
+FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
+          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'},
+          'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
           'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
@@ -150,6 +151,18 @@ for e in D['at-im-nt']['eintraege']:
     if e['art'] not in ('Zitat', 'Anspielung', 'im Neuen Testament genannt'): f(e['id'], f"Art {e['art']}")
     if not e['nt'] or not e['at']: f(e['id'], 'braucht Stellen aus beiden Testamenten')
     if any(s['usfm'][:3] not in NT for s in e['nt']) or any(s['usfm'][:3] in NT for s in e['at']): f(e['id'], 'Stelle im falschen Testament')
+for n, X, eigene in (('at-im-nt', D['at-im-nt']['eintraege'], lambda x: x['at'] + x['nt']), ('feste', D['feste']['eintraege'], lambda x: [s for k in ('wann', 'was', 'wozu', 'im_neuen_testament') for s in x.get(k, {}).get('stellen', [])]), ('karten', D['karten']['wege'] + D['karten']['ortsebenen'], lambda x: [s['stelle'] for s in x.get('stationen', x.get('orte'))])):
+    for x in X:
+        if n != 'at-im-nt' and 'zeichen' in x: zeichen(x['id'], x['zeichen'], 3)
+        if 'frage' in x: raetsel(x['id'], x, eigene(x) if n == 'at-im-nt' else [x['fragestelle']])
+        elif n != 'at-im-nt': f(x['id'], 'ohne Rate-Frage')
+        if n != 'at-im-nt' and 'zeichen' not in x: f(x['id'], 'ohne Zeichen')
+namen = [p['name'] for p in D['aemter']['personen'] + D['aemter']['herrscher']]
+for p in D['aemter']['personen'] + D['aemter']['herrscher']:
+    if 'wer_bin_ich' in p:
+        w = p['wer_bin_ich']; vorname = re.split(r'[ ,]', p['name'])[0]
+        if set(w) != {'text', 'stelle', 'stufe'} or w['stufe'] not in ('leicht', 'mittel', 'knifflig') or len(w['text'].split()) > 24 or vorname in w['text']: f(p['id'], f"Wer bin ich: {w['text'][:60]}")
+        if not verse(w['stelle']): f(p['id'], 'Wer bin ich ohne Stelle')
 for n in ansicht.ANSICHTEN:
     p = W / 'ansicht' / f'{n}.md'
     if not p.exists() or p.read_text(encoding='utf-8') != ansicht.text(n): f(f'ansicht/{n}.md', 'veraltet, python3 werkzeug/ansicht.py ausführen')
