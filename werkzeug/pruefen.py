@@ -168,6 +168,8 @@ for x in ('personen-nt', 'personen-at'):
 n = [re.sub(r' \(.*', '', p['name']) for p in D['aemter']['personen'] + D['aemter']['herrscher']]
 for p in D['personen-at']['personen']:
     if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
+for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
+    for m in re.findall(r'Nummer 147 an \([^)]*\)', json.dumps(d, ensure_ascii=False)): f(paket, f'Nummer 147 nicht in der festen Form: {m}')
 # Wege, Zeitstrahl und Bücher: docs/PRUEFUNG.md, Regeln 42 bis 47
 schritte = [z['id'] for z in D['zeit']['schritte']]; abschnitte = {a['id']: a for r in D['leseplan']['reihen'] for a in r['abschnitte']}; w = lambda t: len(t.split())
 for x in D['karten']['wege']:

@@ -9,7 +9,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Name | Amt | Wer | Stellen |
 |---|---|---|---|
 | Henoch | Prophet | Er lebt mit Gott. Der Judasbrief nennt ihn einen Propheten. _Der Judasbrief zitiert hier das Buch Henoch._ | 1Mo 5,21–24; Jud 14–15 |
-| Noah | baut die Arche | Gott kündigt ihm eine grosse Flut an. Er baut die Arche für seine Familie und für Tiere aller Art. Danach setzt Gott den Regenbogen: Nie wieder soll eine solche Flut kommen. | 1Mo 6,13–22; 1Mo 8,20; 1Mo 9,8–17 |
+| Noah | baut die Arche | Gott kündigt ihm eine grosse Flut an. Er baut die Arche für seine Familie und für Tiere aller Art. Danach setzt Gott den Regenbogen: Nie wieder soll eine solche Flut kommen. _In der Flut sterben alle anderen Menschen und Tiere auf dem Land (1Mo 7,21–23). Das ist schwer zu verstehen._ | 1Mo 6,13–22; 1Mo 8,20; 1Mo 9,8–17 |
 
 ## Väter
 
@@ -17,8 +17,8 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 |---|---|---|---|
 | Melchisedek | Priester und König | König von Salem und Priester. Er segnet Abram. | 1Mo 14,18–20; Ps 110,4; Hebr 7,1–3 |
 | Abraham | Stammvater, Prophet | Gott sagt: Geh! Und er geht, ohne das Land zu kennen. Gott verspricht ihm Nachkommen, so viele wie Sterne. Er ist hundert Jahre alt, als Isaak zur Welt kommt. _Zuerst heisst er Abram. In 1. Mose 22 soll er Isaak opfern, und ein Engel hält ihn zurück. Das ist schwer zu verstehen._ | 1Mo 12,1–8; 1Mo 13,18; 1Mo 15,5; 1Mo 20,7; 1Mo 21,1–5; 1Mo 22,9–13 |
-| Isaak | Sohn von Abraham und Sara | Sein Name heisst «er lacht». Als Junge liegt er schon auf dem Altar, da hält ein Engel Abraham zurück. Später heiratet er Rebekka. Als andere um seine Brunnen streiten, gräbt er neue. | 1Mo 21,3–6; 1Mo 22,9–12; 1Mo 24,67; 1Mo 26,2–5; 1Mo 26,17–25 |
-| Jakob | Sohn von Isaak und Rebekka | Er nimmt seinem Bruder Esau den Segen weg und flieht. Im Traum sieht er eine Treppe zum Himmel. Zwanzig Jahre später fallen sich die Brüder um den Hals. Gott nennt ihn Israel. | 1Mo 27,18–45; 1Mo 28,12–15; 1Mo 31,41; 1Mo 33,1–4; 1Mo 33,20; 1Mo 35,1–10; 1Mo 49,1–28 |
+| Isaak | Sohn von Abraham und Sara | Sein Name heisst «er lacht». Als Junge liegt er schon auf dem Altar, da hält ein Engel Abraham zurück. Später heiratet er Rebekka. Als andere um seine Brunnen streiten, gräbt er neue. _In 1Mo 22 soll Abraham ihn opfern. Warum Gott das verlangt, ist schwer zu verstehen._ | 1Mo 21,3–6; 1Mo 22,9–12; 1Mo 24,67; 1Mo 26,2–5; 1Mo 26,17–25 |
+| Jakob | Sohn von Isaak und Rebekka | Er nimmt seinem Bruder Esau den Segen weg und flieht. Im Traum sieht er eine Treppe zum Himmel. Zwanzig Jahre später läuft Esau ihm entgegen und umarmt ihn. Gott nennt Jakob Israel. | 1Mo 27,18–45; 1Mo 28,12–15; 1Mo 31,41; 1Mo 33,1–4; 1Mo 33,20; 1Mo 35,1–10; 1Mo 49,1–28 |
 | Josef | Verwalter Ägyptens | Seine Brüder verkaufen ihn nach Ägypten. Dort kommt er unschuldig ins Gefängnis. Weil Gott ihm Träume erklärt, wird er Verwalter und rettet viele vor dem Hunger. Am Ende umarmt er seine Brüder. | 1Mo 37,5–11; 1Mo 37,26–28; 1Mo 39,19–20; 1Mo 40,8–22; 1Mo 41,15–46; 1Mo 41,53–57; 1Mo 45,4–15 |
 | Potifera | Priester (Ägypten) | Priester in der Stadt On. Seine Tochter Asenat wird Josefs Frau. | 1Mo 41,45 |
 
@@ -26,7 +26,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 | Name | Amt | Wer | Stellen |
 |---|---|---|---|
-| Mose | Prophet, Anführer | Als Baby liegt er in einem Körbchen im Nil. Aus einem brennenden Dornbusch schickt Gott ihn zum Pharao. Durch ihn führt Gott Israel aus Ägypten und gibt dem Volk die Zehn Gebote. | 2Mo 2,1–10; 2Mo 3,1–12; 2Mo 14,21–31; 2Mo 24,4–8; 2Mo 34,28; 4Mo 12,6–8; 5Mo 34,10–12 |
+| Mose | Prophet, Anführer | Als Baby liegt er in einem Körbchen im Schilf am Nil. Aus einem brennenden Dornbusch schickt Gott ihn zum Pharao. Durch ihn führt Gott Israel aus Ägypten und gibt die Zehn Gebote. | 2Mo 2,1–10; 2Mo 3,1–12; 2Mo 14,21–31; 2Mo 24,4–8; 2Mo 34,28; 4Mo 12,6–8; 5Mo 34,10–12 |
 | Aaron | Hohepriester | Der Bruder von Mose und Mirjam. Er redet für Mose und wird der erste Hohepriester, der oberste Priester. Als Mose lange auf dem Berg bleibt, macht er dem Volk ein goldenes Kalb. | 2Mo 4,14–16; 2Mo 7,1; 2Mo 15,20; 2Mo 28,1; 2Mo 29,1–9; 2Mo 32,1–6 |
 | Mirjam | Prophetin | Nach der Rettung am Meer singt sie, und alle Frauen tanzen mit. Gott hat sie mit Mose und Aaron vorausgeschickt, sagt Micha. | 2Mo 15,20–21; 4Mo 12,1–15; Mi 6,4 |
 | Jitro (Reguël) | Priester (Midian) | Schwiegervater Moses. Er rät ihm, Aufgaben zu verteilen. | 2Mo 2,16–21; 2Mo 3,1; 2Mo 18,1–27 |
@@ -59,8 +59,8 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Elon | Richter | Richter aus Sebulon. | Ri 12,11–12 |
 | Abdon | Richter | Richter aus Efraim. | Ri 12,13–15 |
 | Jonatan, Sohn Gerschoms | Priester (Dan) | Ein Levit aus Betlehem. Er dient als Priester vor einem geschnitzten Bild. _Als Grossvater nennen die Handschriften Mose oder Manasse._ | Ri 17,7–13; Ri 18,30 |
-| Simson | Richter | Ein Engel kündigt ihn an. Gottes Geist macht ihn stark. Er verrät Delila sein Geheimnis, die nie geschnittenen Haare, und die Philister nehmen ihn gefangen. Im Gefängnis wachsen die Haare wieder. _In Ri 16,21 sticht man ihm die Augen aus, in Ri 16,30 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht)._ | Ri 13,2–5; Ri 14,5–6; Ri 16,15–22; Ri 16,23–31 |
-| Eli | Priester, Richter | Bei ihm im Heiligtum von Schilo wächst Samuel auf. Nachts kommt der Junge dreimal gelaufen. Da merkt Eli: Es ist Gott, der ihn ruft. _Seine Söhne missbrauchen ihr Amt, und er wehrt ihnen nicht (1Sam 3,13)._ | 1Sam 1,9; 1Sam 2,11; 1Sam 3,1–18; 1Sam 4,12–18 |
+| Simson | Richter | Ein Engel kündigt ihn an. Gottes Geist macht ihn stark. Er verrät Delila sein Geheimnis, die nie geschnittenen Haare, und die Philister nehmen ihn gefangen. Im Gefängnis wachsen die Haare wieder. _In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | Ri 13,2–5; Ri 14,5–6; Ri 16,15–22; Ri 16,23–31 |
+| Eli | Priester, Richter | Bei ihm im Heiligtum von Schilo wächst Samuel auf. Nachts kommt der Junge dreimal gelaufen. Da merkt Eli: Es ist Gott, der ihn ruft. _Seine Söhne missbrauchen ihr Amt. Er redet mit ihnen, hält sie aber nicht auf (1Sam 2,22–25; 3,13). In 1Sam 4,17–18 sterben alle drei._ | 1Sam 1,9; 1Sam 2,11; 1Sam 3,1–18; 1Sam 4,12–18 |
 | Hofni und Pinhas | Priester | Söhne Elis. Sie missbrauchen ihr Amt. | 1Sam 1,3; 1Sam 2,12–17; 1Sam 4,11 |
 
 ## Samuel und Saul
@@ -69,7 +69,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 |---|---|---|---|
 | Samuel | Prophet, Richter | Schon als Kind hört er nachts Gottes Stimme. Er wird Prophet und Richter für ganz Israel. Als das Volk einen König will, salbt er die ersten beiden: Saul und David. _1Sam 1,1 nennt seinen Vater einen Efraimiter, 1Chr 6 führt die Familie unter den Leviten._ | 1Sam 3,1–21; 1Sam 7,6–17; 1Sam 8,4–22; 1Sam 10,1; 1Sam 16,1–13 |
 | Joel und Abija | Richter | Söhne Samuels. Sie lassen sich bestechen und urteilen ungerecht. | 1Sam 8,1–5 |
-| Saul | König (Israel) | Der erste König, einen Kopf grösser als alle. Er hält sich nicht an das, was Gott sagt. Davids Harfe tut ihm gut, und doch wirft er aus Eifersucht den Speer nach ihm. _In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht)._ | 1Sam 9,1–2; 1Sam 10,17–24; 1Sam 15,10–26; 1Sam 16,23; 1Sam 18,6–11; 1Sam 31,1–6 |
+| Saul | König (Israel) | Der erste König, einen Kopf grösser als alle. Er hält sich nicht an das, was Gott sagt. Davids Harfe tut ihm gut, und doch wirft er aus Eifersucht den Speer nach ihm. _In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 1Sam 9,1–2; 1Sam 10,17–24; 1Sam 15,10–26; 1Sam 16,23; 1Sam 18,6–11; 1Sam 31,1–6 |
 | Ahija, Sohn Ahitubs | Priester | Priester bei Saul, aus Elis Familie. | 1Sam 14,3; 1Sam 14,18–19; 1Sam 14,36–37 |
 | Ahimelech | Priester | Er hilft David. Saul lässt ihn töten. | 1Sam 21,2–10; 1Sam 22,9–19 |
 
@@ -116,7 +116,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Simri | König (Israel) | Er regiert sieben Tage. | 1Kön 16,9–16 |
 | Omri | König (Israel) | Er gründet die Hauptstadt Samaria. | 1Kön 16,16–28 |
 | Ahab | König (Israel) | Mit seiner Frau Isebel verehrt er Baal. Er will Nabots Weinberg, und Isebel lässt Nabot dafür töten. Als Elija ihm sagt, was Gott davon hält, bereut er. | 1Kön 16,29–33; 1Kön 18,17–18; 1Kön 21,1–29 |
-| Elija | Prophet | Raben bringen ihm Brot und Fleisch. Auf dem Karmel lässt Gott Feuer fallen. Später mag er nicht mehr. Da begegnet ihm Gott, ganz leise. Im Sturm fährt er zum Himmel. _In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht)._ | 1Kön 17,1–6; 1Kön 18,20–39; 1Kön 19,1–13; 1Kön 21,17–29; 2Kön 2,1–12 |
+| Elija | Prophet | Raben bringen ihm Brot und Fleisch. Auf dem Berg Karmel lässt Gott Feuer fallen. Später mag Elija nicht mehr. Da begegnet ihm Gott, ganz leise. Zuletzt fährt er im Sturm zum Himmel. _In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 1Kön 17,1–6; 1Kön 18,20–39; 1Kön 19,1–13; 1Kön 21,17–29; 2Kön 2,1–12 |
 | Elischa | Prophet | Elija wirft ihm seinen Mantel über, und er geht mit. Durch ihn hilft Gott vielen: Eine Witwe hat plötzlich genug Öl, ein totes Kind lebt wieder, der kranke Naaman wird gesund. | 1Kön 19,19–21; 2Kön 2,1–15; 2Kön 4,1–7; 2Kön 4,32–37; 2Kön 5,1–19; 2Kön 6,8–23 |
 | Micha, Sohn Jimlas | Prophet | Er widerspricht 400 Hofpropheten. _Nicht der Micha, nach dem ein Buch heisst._ | 1Kön 22,7–28; 2Chr 18,6–27 |
 | Joschafat | König (Juda) | Er schickt Lehrer durchs Land. | 1Kön 22,41–51; 2Chr 17,1–20,37 |
@@ -130,17 +130,17 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Jehu, Sohn Joschafats | König (Israel) | Er wird zum König gesalbt und lässt die ganze Familie Ahabs töten. _Sein Vater ist nicht der König Joschafat von Juda. 2Kön 9,14–10,27 erzählt von viel Gewalt._ | 2Kön 9,1–13; 2Kön 10,28–36 |
 | Atalja | Königin (Juda) | Sie lässt die Königsfamilie töten und regiert dann sechs Jahre. | 2Kön 11,1–20; 2Chr 22,10–23,21 |
 | Jojada | Priester | Seine Frau Joscheba rettet den kleinen Joasch. Jojada setzt ihm später die Krone auf. | 2Kön 11,1–12,10; 2Chr 22,11–24,16 |
-| Joasch, Sohn Ahasjas | König (Juda) | Als Baby rettet ihn seine Tante Joscheba. Sechs Jahre bleibt er im Tempel versteckt. Mit sieben wird er König, und später lässt er den Tempel reparieren. _In 2Chr 24,20–22 lässt er Secharja töten, den Sohn des Priesters, der ihn gerettet hat._ | 2Kön 11,1–12; 2Kön 12,1–13; 2Chr 24,1–14 |
+| Joasch, Sohn Ahasjas | König (Juda) | Seine Grossmutter Atalja lässt die Königsfamilie töten. Seine Tante Joscheba rettet ihn als Baby. Sechs Jahre bleibt er im Tempel versteckt. Mit sieben wird er König, später lässt er den Tempel reparieren. _In 2Chr 24,20–22 lässt er Secharja töten, den Sohn des Priesters Jojada. Dabei hat Jojada ihn beschützt und zum König gemacht._ | 2Kön 11,1–12; 2Kön 12,1–13; 2Chr 24,1–14 |
 | Secharja, Sohn Jojadas | Priester, Prophet | König Joasch lässt ihn im Tempelhof töten. _Mt 23,35 nennt den Vater Berechja. Ob derselbe Secharja gemeint ist, ist nicht sicher._ | 2Chr 24,20–22; Mt 23,35 |
 | Joahas, Sohn Jehus | König (Israel) | Unter ihm bleibt Israel nur ein kleines Heer. | 2Kön 13,1–9 |
 | Joasch, Sohn des Joahas | König (Israel) | Er weint am Bett des sterbenden Elischa. | 2Kön 13,10–25; 2Kön 14,8–16 |
 | Amazja | König (Juda) | Zwei Propheten reden ihm ins Gewissen. | 2Kön 14,1–20; 2Chr 25,1–28 |
 | Jerobeam II. | König (Israel) | Unter ihm geht es den Reichen gut, sagt Amos, den Armen nicht. | 2Kön 14,23–29; Am 5,11–12; Am 6,1–6; Am 7,9–11 |
-| Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
+| Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3). Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
 | Amos | Prophet | Er ist Hirte und erntet Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
 | Amazja von Bet-El | Priester (Bet-El) | Er will Amos wegschicken. | Am 7,10–17 |
 | Hosea | Prophet | Gott sagt zu ihm: Liebe eine Frau, die dir untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen. | Hos 1,1–9; Hos 3,1; Hos 11,1–4 |
-| Usija (Asarja) | König (Juda) | Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme und gräbt Brunnen, denn er liebt das Land. Im Tempel tut er, was nur Priester dürfen, und wird krank. | 2Kön 15,1–7; 2Chr 26,1–23; Jes 6,1 |
+| Usija (Asarja) | König (Juda) | Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme, gräbt Brunnen und liebt den Ackerbau. Im Tempel tut er, was nur Priester dürfen, und Gott macht ihn krank. | 2Kön 15,1–7; 2Chr 26,1–23; Jes 6,1 |
 | Secharja, Berater Usijas | Berater | Er unterweist Usija. | 2Chr 26,5 |
 | Asarja, Priester unter Usija | Hohepriester | Er stellt sich Usija im Tempel entgegen. | 2Chr 26,16–20 |
 | Secharja, Sohn Jerobeams II. | König (Israel) | Der letzte König aus Jehus Familie. | 2Kön 15,8–12 |
@@ -165,7 +165,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Manasse | König (Juda) | Er regiert 55 Jahre und stellt im Tempel Altäre für andere Götter auf. _2. Chronik erzählt von einer Umkehr, 2. Könige nicht._ | 2Kön 21,1–18; 2Chr 33,1–20 |
 | Amon | König (Juda) | Er wird nach zwei Jahren ermordet. | 2Kön 21,19–26; 2Chr 33,21–25 |
 | Nahum | Prophet | Er kündigt den Fall Ninives an. _Das Buch nennt kein Datum. Die Zeit ist erschlossen._ | Nah 1,1; Nah 2,9; Nah 3,7–8 |
-| Joschija | König (Juda) | Mit acht Jahren wird er König. Später findet man im Tempel das Buch der Weisung (Tora). Er erschrickt, liest es allen vor und lässt wegräumen, was für andere Götter dasteht. | 2Kön 22,1–13; 2Kön 23,1–6; 2Chr 34,1–33 |
+| Joschija | König (Juda) | Mit acht Jahren wird er König. Später findet man im Tempel das Buch der Weisung (Tora). Er erschrickt, liest es allen vor und lässt wegräumen, was für andere Götter dasteht. _In 2Kön 23,20 tötet er im Norden Priester, die an anderen Altären opfern._ | 2Kön 22,1–13; 2Kön 23,1–6; 2Chr 34,1–33 |
 | Hilkija | Hohepriester | Er findet im Tempel das Buch der Weisung (Tora). | 2Kön 22,4–14; 2Kön 23,4; 2Chr 34,9–22 |
 | Hulda | Prophetin | Der König lässt sie wegen des gefundenen Buches fragen. Sie sagt, was Gott antwortet. | 2Kön 22,14–20; 2Chr 34,22–28 |
 | Zefanja | Prophet | Er spricht zur Zeit Joschijas. | Zef 1,1–18; Zef 2,1–3 |
@@ -173,7 +173,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Jojakim (Eljakim) | König (Juda) | Er verbrennt die Buchrolle Jeremias. | 2Kön 23,34–24,6; 2Chr 36,5–8; Jer 36,1–32 |
 | Urija, Sohn Schemajas | Prophet | Jojakim lässt ihn töten. | Jer 26,20–23 |
 | Habakuk | Prophet | Er fragt Gott: Wie lange? _Das Buch nennt keinen König. Die Zeit ist erschlossen._ | Hab 1,2–11; Hab 2,1–4 |
-| Jeremia | Prophet | Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon, und man wirft ihn in eine Zisterne, eine tiefe Grube. Er sagt auch: Gott schliesst einen neuen Bund. | Jer 1,1–10; Jer 25,1–11; Jer 29,1–14; Jer 31,31–34; Jer 38,1–13 |
+| Jeremia | Prophet | Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine tiefe Grube, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund. | Jer 1,1–10; Jer 25,1–11; Jer 29,1–14; Jer 31,31–34; Jer 38,1–13 |
 | Paschhur | Priester | Er schlägt Jeremia und schliesst ihn über Nacht in den Block. | Jer 20,1–6 |
 | Jojachin | König (Juda) | Er wird nach Babel gebracht und später begnadigt. | 2Kön 24,8–17; 2Kön 25,27–30; Jer 22,24–30 |
 | Zidkija (Mattanja) | König (Juda) | Der letzte König Judas. _In 2Kön 25,7 und Jer 39,6–7 werden seine Söhne getötet, und er wird blind gemacht._ | 2Kön 24,17–25,7; Jer 37,1–39,7 |
@@ -189,21 +189,21 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Gedalja | Statthalter | Babel setzt ihn über die Zurückgebliebenen. | 2Kön 25,22–26; Jer 40,5–41,3 |
 | Obadja | Prophet | Er klagt Edom an. _Das Buch nennt kein Datum. Die Zeit ist erschlossen._ | Obd 1–4; Obd 10–15 |
 | Hesekiel | Prophet, Priester | Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: ein Tal voller Knochen, die wieder lebendig werden, und Wasser, das aus dem Tempel fliesst. | Hes 1,1–3; Hes 3,16–21; Hes 37,1–14; Hes 47,1–12 |
-| Daniel | am Hof in Babel | Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn. | Dan 1,1–7; Dan 2,19–28; Dan 2,46–49; Dan 5,13–29; Dan 6,1–29 |
+| Daniel | am Hof in Babel | Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn. _In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern._ | Dan 1,1–7; Dan 2,19–28; Dan 2,46–49; Dan 5,13–29; Dan 6,1–29 |
 
 ## Rückkehr
 
 | Name | Amt | Wer | Stellen |
 |---|---|---|---|
 | Scheschbazzar | Statthalter | Er bringt die Tempelgeräte zurück. | Esra 1,7–11; Esra 5,14–16 |
-| Serubbabel | Statthalter | Er kommt mit vielen aus Babylon zurück und beginnt mit ihnen den neuen Tempel. Als der Grund gelegt ist, jubeln die einen, und die Alten weinen laut. | Esra 2,1–2; Esra 3,2–13; Esra 5,1–2; Hag 1,12–14; Sach 4,6–10 |
+| Serubbabel | Statthalter | Er kommt mit vielen aus Babylon zurück und beginnt mit ihnen den neuen Tempel. Als der Grund gelegt ist, jubeln viele. Viele Alte, die den ersten Tempel noch kannten, weinen laut. | Esra 2,1–2; Esra 3,2–13; Esra 5,1–2; Hag 1,12–14; Sach 4,6–10 |
 | Jeschua (Joschua) | Hohepriester | Er baut mit Serubbabel den Tempel. | Esra 3,2; Esra 5,2; Hag 1,1; Sach 3,1–10; Sach 6,11 |
 | Haggai | Prophet | Durch ihn fragt Gott: Ihr wohnt in schönen Häusern, und mein Haus liegt in Trümmern? Da stehen alle auf und bauen weiter am Tempel. | Hag 1,1–15; Hag 2,1–9; Esra 5,1–2; Esra 6,14 |
 | Sacharja | Prophet | Er sieht Bilder, zum Beispiel einen goldenen Leuchter mit sieben Lampen. Gott verspricht durch ihn: In Jerusalem sitzen wieder alte Leute auf den Plätzen, und Kinder spielen. | Sach 1,1–6; Sach 4,1–10; Sach 8,1–5; Esra 5,1; Esra 6,14 |
-| Ester | Königin (Persien) | Ihre Eltern sind tot, ihr Cousin Mordechai zieht sie auf. Sie wird Königin. Als Haman alle Juden töten will, wagt sie ihr Leben und bittet den König für ihr Volk. _Beim Fest Purim wird ihre Geschichte bis heute vorgelesen._ | Est 2,5–7; Est 2,16–17; Est 3,5–6; Est 4,13–17; Est 7,1–6 |
+| Ester | Königin (Persien) | Ihre Eltern sind tot, ihr Cousin Mordechai zieht sie auf. Sie wird Königin. Als Haman alle Juden töten will, wagt sie ihr Leben und bittet den König für sie. Ihr Volk überlebt. _Am jüdischen Fest Purim wird ihre Geschichte bis heute vorgelesen._ | Est 2,5–7; Est 2,16–17; Est 3,5–6; Est 4,13–17; Est 7,1–6; Est 8,3–8; Est 9,20–22 |
 | Mordechai | Berater | Er zieht seine Cousine Ester auf. Er rettet dem König das Leben. Vor Haman verbeugt er sich nicht. Am Ende ist er der Zweite nach dem König und sorgt für sein Volk. | Est 2,5–7; Est 2,19–23; Est 3,1–6; Est 10,1–3 |
 | Esra | Priester, Schriftgelehrter | Er kommt aus Babylon nach Jerusalem und kennt die Tora, Gottes Weisung, besonders gut. Einen ganzen Morgen lang liest er sie Männern, Frauen und allen vor, die es verstehen. | Esra 7,1–10; Neh 8,1–12 |
-| Nehemia | Statthalter | Er schenkt dem König von Persien den Wein ein. Als er hört, dass Jerusalems Mauer kaputt ist, weint er. Er reist hin und baut sie mit allen in 52 Tagen wieder auf. | Neh 1,1–2,8; Neh 2,11–18; Neh 5,14–19; Neh 6,15–16 |
+| Nehemia | Statthalter | Er schenkt dem König von Persien den Wein ein. Als er hört, dass Jerusalems Mauer kaputt ist, weint er. Er reist hin und baut sie mit vielen in 52 Tagen wieder auf. | Neh 1,1–2,8; Neh 2,11–18; Neh 5,14–19; Neh 6,15–16 |
 | Eljaschib | Hohepriester | Er baut am Schaftor mit. _Ob der Priester Eljaschib in Neh 13,4 derselbe ist, ist offen._ | Neh 3,1; Neh 13,4–9 |
 | Noadja | Prophetin | Nehemia klagt: Sie und andere Propheten wollen ihm Angst machen. | Neh 6,14 |
 | Maleachi | Prophet | Er fragt nach Treue im Alltag. _Der Name heisst «mein Bote». Ob es ein Eigenname ist, ist offen._ | Mal 1,1; Mal 2,10; Mal 3,1–5 |

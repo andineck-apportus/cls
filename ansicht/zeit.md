@@ -18,7 +18,7 @@ Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Dann füllen d
 
 _Zeit offen, vielleicht vor rund 4000 Jahren_ · `vaeter`
 
-Gott ruft Abraham in ein fremdes Land und verspricht: Durch dich sollen alle Völker gesegnet sein. Sein Enkel Jakob bekommt den Namen Israel. Jakobs Söhne verkaufen ihren Bruder Josef nach Ägypten. Dort rettet er später alle vor dem Hunger. (1Mo 12,1–3; 1Mo 32,29; 1Mo 45,4–8; 1Mo 47,11–12)
+Gott ruft Abraham in ein fremdes Land und verspricht: Durch dich sollen alle Völker gesegnet sein. Sein Enkel Jakob bekommt den Namen Israel. Jakobs Söhne verkaufen ihren Bruder Josef nach Ägypten. Dort rettet er später seine Familie und viele andere vor dem Hunger. (1Mo 12,1–3; 1Mo 32,29; 1Mo 45,4–8; 1Mo 47,11–12)
 
 - **Und sonst in der Welt:** In Ägypten standen die grossen Pyramiden damals schon. Juden, Christen und Muslime erzählen bis heute von Abraham.
 - **Was offen ist:** Von Abraham erzählen nur die Bibel und Schriften, die später entstanden sind. Wann er gelebt hat, ist offen.
@@ -38,9 +38,9 @@ Aus der Familie ist das Volk Israel geworden. In Ägypten schuftet es in der Skl
 
 _wohl vor 1050 v. Chr._ · `richter`
 
-Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Dort wohnen schon andere Völker, und es gibt viel Krieg. In der Not schickt Gott Menschen wie Debora und Gideon. Bei Betlehem sammelt Rut Ähren, Davids Urgrossmutter. (Jos 1,2–6; Jos 3,10–17; Ri 2,16–18; Rut 2,1–3; Rut 4,13–17)
+Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Gegen die Völker dort führt es Krieg, nach dem Josuabuch auf Gottes Befehl. Später schickt Gott in der Not Menschen wie Debora und Gideon. Rut, Davids Urgrossmutter, sammelt bei Betlehem Ähren. (Jos 1,2–6; Jos 3,10–17; Jos 11,16–20; Ri 2,16–18; Rut 2,1–3; Rut 4,13–17)
 
-- **Und sonst in der Welt:** Um 1200 v. Chr. zerbrachen rund ums Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.
+- **Und sonst in der Welt:** Um 1200 v. Chr. zerbrachen rund ums östliche Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.
 - **Was offen ist:** Wie Israel ins Land kam, ob auf einmal oder nach und nach, ist in der Forschung umstritten.
 - **Hier einsteigen:** Durch den Jordan (Alter 9, `L-1MI2-03`), Gideon (Alter 9, `L-1MI2-09`), Rut und Boas (Alter 9, `L-1MI2-11`)
 
@@ -78,7 +78,7 @@ Der Tempel ist zerstört. Viele Menschen aus Juda müssen in Babylon leben, weit
 
 _ab 538 v. Chr._ · `rueckkehr`
 
-Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Man nennt sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk. (Esra 1,1–4; Esra 6,14–15; Neh 6,15; Neh 8,1–8; Est 8,3–8)
+Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Immer öfter nennt man sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk. (Esra 1,1–4; Esra 6,14–15; Neh 6,15; Neh 8,1–8; Est 8,3–8)
 
 - **Und sonst in der Welt:** Das Perserreich reichte von Indien bis nach Afrika, wie auch das Buch Ester sagt (Est 1,1).
 - **Was offen ist:** Ob Esra oder Nehemia zuerst nach Jerusalem kam, ist umstritten.
@@ -88,7 +88,7 @@ Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. 
 
 _etwa 400 bis 5 v. Chr._ · `zwischen`
 
-In vielen Bibeln springt die Geschichte hier über rund 400 Jahre. Juden leben in vielen Ländern, und ihre Schriften werden ins Griechische übersetzt. Als der Tempel neu geweiht wird, entsteht das Fest Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie. (Joh 10,22–23; Joh 7,41–42; Lk 3,15; Apg 2,5–11)
+In vielen Bibeln springt die Geschichte über rund 400 Jahre. Juden leben in vielen Ländern und übersetzen ihre Schriften ins Griechische. Ein fremder König entweiht den Tempel. Später weihen Juden ihn neu: So entsteht Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie. (Joh 10,22–23; Joh 7,41–42; Lk 3,15; Apg 2,5–11)
 
 - **Und sonst in der Welt:** Zuerst erobert Alexander der Grosse das Land, später kommen die Römer. Chanukka feiern jüdische Familien bis heute.
 - **Was offen ist:** Katholische und orthodoxe Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
@@ -97,7 +97,7 @@ In vielen Bibeln springt die Geschichte hier über rund 400 Jahre. Juden leben i
 
 _etwa 5 v. Chr. bis 30 n. Chr._ · `jesus`
 
-Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Seine Jünger sagen: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf. (Lk 2,1–21; Mt 4,23; Lk 15,1–2; Mk 8,27–30; Mk 15,16–37; Lk 24,1–7)
+Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Sein Jünger Petrus sagt: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf. (Lk 2,1–21; Mt 4,23; Lk 15,1–2; Mk 8,27–30; Mk 15,16–37; Lk 24,1–7)
 
 - **Und sonst in der Welt:** Das Land gehörte zum Römischen Reich. In Rom regierte Kaiser Augustus, nach ihm Tiberius.
 - **Was offen ist:** Jesus wurde wohl vor 4 v. Chr. geboren. Der Mönch, auf den unsere Jahreszählung zurückgeht, lag etwas daneben. Als Todesjahr nennt man meist 30 oder 33 n. Chr.
@@ -107,7 +107,7 @@ Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Go
 
 _etwa 30 bis 100 n. Chr._ · `gemeinden`
 
-An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich rund ums Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch sieht eine neue Welt ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Kol 4,15–16; Offb 21,1–4)
+An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich in vielen Städten am Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch der Bibel erzählt von einer Welt ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Kol 4,15–16; Offb 21,1–4)
 
 - **Und sonst in der Welt:** Im Jahr 70 zerstörten römische Truppen Jerusalem und den Tempel. Das Judentum lebt weiter, in Synagogen und Familien, bis heute.
 - **Was offen ist:** Wann und von wem einzelne Briefe geschrieben wurden, ist zum Teil umstritten.
@@ -127,20 +127,20 @@ An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist au
 | 4 | Rut sammelt Ähren auf dem Feld | Rut 2,1–3 |
 | 5 | David besiegt Goliat | 1Sam 17,48–51 |
 | 5 | Salomo baut den Tempel | 1Kön 6,1 |
-| 5 | Der Junge Samuel hört nachts seinen Namen | 1Sam 3,1–10 |
+| 4 | Der Junge Samuel hört nachts seinen Namen | 1Sam 3,1–10 |
 | 6 | Raben bringen Elija das Essen | 1Kön 17,2–6 |
 | 6 | Jona sitzt im Bauch des Fisches | Jona 2,1 |
-| 7 | Daniel sitzt in der Löwengrube | Dan 6,17–24 |
-| 7 | Drei Männer stehen im Feuerofen und verbrennen nicht | Dan 3,19–27 |
+| 7 | Eine Hand schreibt im Palast von Babylon an die Wand | Dan 5,5 |
+| 7 | Drei Männer gehen im Feuerofen umher und verbrennen nicht | Dan 3,19–27 |
 | 8 | Nehemia baut die Mauer von Jerusalem | Neh 6,15 |
 | 8 | Ester wird Königin in Persien | Est 2,17 |
 | 10 | Zachäus klettert auf einen Baum | Lk 19,1–4 |
 | 10 | Jesus schläft mitten im Sturm | Mk 4,37–38 |
-| 10 | Jesus macht mit fünf Broten und zwei Fischen alle satt | Joh 6,9–11 |
+| 10 | Jesus macht mit fünf Broten und zwei Fischen alle satt | Joh 6,9–13 |
 | 11 | Paulus erleidet Schiffbruch | Apg 27,41–44 |
 | 11 | Lydia lädt Paulus zu sich ein | Apg 16,14–15 |
 | 3 | Israel geht mitten durchs Meer | 2Mo 14,21–22 |
-| 8 | Viele kommen aus Babylon nach Hause | Esra 1,2–5 |
+| 8 | Viele kommen aus Babylon nach Hause | Esra 2,1 |
 | 10 | Ein Kind liegt in einer Futterkrippe | Lk 2,6–7 |
 | 10 | Frauen finden ein leeres Grab | Lk 24,1–3 |
 | 11 | An Pfingsten braust es wie ein Sturm | Apg 2,1–4 |

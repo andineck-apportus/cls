@@ -44,7 +44,7 @@
     "sterne",
     "brunnen"
    ],
-   "text": "Gott ruft Abraham in ein fremdes Land und verspricht: Durch dich sollen alle Völker gesegnet sein. Sein Enkel Jakob bekommt den Namen Israel. Jakobs Söhne verkaufen ihren Bruder Josef nach Ägypten. Dort rettet er später alle vor dem Hunger.",
+   "text": "Gott ruft Abraham in ein fremdes Land und verspricht: Durch dich sollen alle Völker gesegnet sein. Sein Enkel Jakob bekommt den Namen Israel. Jakobs Söhne verkaufen ihren Bruder Josef nach Ägypten. Dort rettet er später seine Familie und viele andere vor dem Hunger.",
    "stellen": [
     {
      "text": "1Mo 12,1–3",
@@ -120,7 +120,7 @@
     "aehre",
     "schwert"
    ],
-   "text": "Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Dort wohnen schon andere Völker, und es gibt viel Krieg. In der Not schickt Gott Menschen wie Debora und Gideon. Bei Betlehem sammelt Rut Ähren, Davids Urgrossmutter.",
+   "text": "Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Gegen die Völker dort führt es Krieg, nach dem Josuabuch auf Gottes Befehl. Später schickt Gott in der Not Menschen wie Debora und Gideon. Rut, Davids Urgrossmutter, sammelt bei Betlehem Ähren.",
    "stellen": [
     {
      "text": "Jos 1,2–6",
@@ -129,6 +129,10 @@
     {
      "text": "Jos 3,10–17",
      "usfm": "JOS.3.10-JOS.3.17"
+    },
+    {
+     "text": "Jos 11,16–20",
+     "usfm": "JOS.11.16-JOS.11.20"
     },
     {
      "text": "Ri 2,16–18",
@@ -143,7 +147,7 @@
      "usfm": "RUT.4.13-RUT.4.17"
     }
    ],
-   "welt": "Um 1200 v. Chr. zerbrachen rund ums Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.",
+   "welt": "Um 1200 v. Chr. zerbrachen rund ums östliche Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.",
    "offen": "Wie Israel ins Land kam, ob auf einmal oder nach und nach, ist in der Forschung umstritten.",
    "einstieg": [
     "L-1MI2-03",
@@ -276,7 +280,7 @@
     "mauer",
     "rolle"
    ],
-   "text": "Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Man nennt sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk.",
+   "text": "Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Immer öfter nennt man sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk.",
    "stellen": [
     {
      "text": "Esra 1,1–4",
@@ -316,7 +320,7 @@
     "rolle",
     "oellampe"
    ],
-   "text": "In vielen Bibeln springt die Geschichte hier über rund 400 Jahre. Juden leben in vielen Ländern, und ihre Schriften werden ins Griechische übersetzt. Als der Tempel neu geweiht wird, entsteht das Fest Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie.",
+   "text": "In vielen Bibeln springt die Geschichte über rund 400 Jahre. Juden leben in vielen Ländern und übersetzen ihre Schriften ins Griechische. Ein fremder König entweiht den Tempel. Später weihen Juden ihn neu: So entsteht Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie.",
    "stellen": [
     {
      "text": "Joh 10,22–23",
@@ -348,7 +352,7 @@
     "boot",
     "brot"
    ],
-   "text": "Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Seine Jünger sagen: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf.",
+   "text": "Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Sein Jünger Petrus sagt: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf.",
    "stellen": [
     {
      "text": "Lk 2,1–21",
@@ -392,7 +396,7 @@
     "schiff",
     "brief"
    ],
-   "text": "An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich rund ums Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch sieht eine neue Welt ohne Tränen.",
+   "text": "An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich in vielen Städten am Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch der Bibel erzählt von einer Welt ohne Tränen.",
    "stellen": [
     {
      "text": "Apg 2,1–4",
@@ -502,7 +506,7 @@
    }
   },
   {
-   "schritt": "koenige",
+   "schritt": "richter",
    "text": "Der Junge Samuel hört nachts seinen Namen",
    "stelle": {
     "text": "1Sam 3,1–10",
@@ -527,15 +531,15 @@
   },
   {
    "schritt": "exil",
-   "text": "Daniel sitzt in der Löwengrube",
+   "text": "Eine Hand schreibt im Palast von Babylon an die Wand",
    "stelle": {
-    "text": "Dan 6,17–24",
-    "usfm": "DAN.6.16-DAN.6.23"
+    "text": "Dan 5,5",
+    "usfm": "DAN.5.5"
    }
   },
   {
    "schritt": "exil",
-   "text": "Drei Männer stehen im Feuerofen und verbrennen nicht",
+   "text": "Drei Männer gehen im Feuerofen umher und verbrennen nicht",
    "stelle": {
     "text": "Dan 3,19–27",
     "usfm": "DAN.3.19-DAN.3.27"
@@ -577,8 +581,8 @@
    "schritt": "jesus",
    "text": "Jesus macht mit fünf Broten und zwei Fischen alle satt",
    "stelle": {
-    "text": "Joh 6,9–11",
-    "usfm": "JHN.6.9-JHN.6.11"
+    "text": "Joh 6,9–13",
+    "usfm": "JHN.6.9-JHN.6.13"
    }
   },
   {
@@ -609,8 +613,8 @@
    "schritt": "rueckkehr",
    "text": "Viele kommen aus Babylon nach Hause",
    "stelle": {
-    "text": "Esra 1,2–5",
-    "usfm": "EZR.1.2-EZR.1.5"
+    "text": "Esra 2,1",
+    "usfm": "EZR.2.1"
    }
   },
   {

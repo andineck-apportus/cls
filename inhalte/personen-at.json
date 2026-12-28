@@ -208,15 +208,15 @@
    "name": "Die Frau von Lot",
    "amt": "flieht mit ihm aus Sodom",
    "zeit": "Väter",
-   "text": "Engel führen sie, Lot und die zwei Töchter an der Hand aus der Stadt. Schaut nicht zurück, heisst es. Sie schaut zurück und wird zur Salzsäule.",
+   "text": "Gott will die Stadt Sodom zerstören. Engel führen Lot, seine Frau und die zwei Töchter an der Hand hinaus. Niemand soll zurückschauen. Die Frau schaut zurück und wird zur Salzsäule.",
    "stellen": [
     {
-     "text": "1Mo 19,15–17",
-     "usfm": "GEN.19.15-GEN.19.17"
+     "text": "1Mo 19,12–17",
+     "usfm": "GEN.19.12-GEN.19.17"
     },
     {
-     "text": "1Mo 19,26",
-     "usfm": "GEN.19.26"
+     "text": "1Mo 19,24–26",
+     "usfm": "GEN.19.24-GEN.19.26"
     }
    ],
    "wer_bin_ich": {
@@ -924,7 +924,7 @@
    "name": "Hur",
    "amt": "hilft Mose auf dem Hügel",
    "zeit": "Auszug",
-   "text": "Israel kämpft gegen Amalek. Mose hält auf dem Hügel die Hände hoch, bis sie schwer werden. Hur und Aaron stützen sie, einer auf jeder Seite, bis die Sonne untergeht.",
+   "text": "Das Volk Amalek greift Israel an. Mose hält auf dem Hügel die Hände hoch, bis sie schwer werden. Hur und Aaron stützen sie, einer auf jeder Seite, bis die Sonne untergeht.",
    "stellen": [
     {
      "text": "2Mo 17,8–13",
@@ -1138,8 +1138,17 @@
    "name": "Die Mutter von Sisera",
    "amt": "wartet am Fenster",
    "zeit": "Richterzeit",
-   "text": "Debora singt von ihr: Sie schaut durchs Gitter und fragt, warum sein Wagen so lange nicht kommt. Ihre Frauen reden von Beute. Sie weiss noch nicht, dass er tot ist.",
+   "text": "Ihr Sohn Sisera zieht mit einem Heer gegen Israel. Debora singt: Die Mutter schaut durchs Gitter und fragt, warum sein Wagen nicht kommt. Sie weiss noch nicht, dass er tot ist.",
+   "hinweis": "Ihre Frauen trösten sie mit der Beute. In Vers 30 zählen sie auch gefangene Frauen dazu.",
    "stellen": [
+    {
+     "text": "Ri 4,2",
+     "usfm": "JDG.4.2"
+    },
+    {
+     "text": "Ri 5,1",
+     "usfm": "JDG.5.1"
+    },
     {
      "text": "Ri 5,24–30",
      "usfm": "JDG.5.24-JDG.5.30"
@@ -1159,7 +1168,7 @@
    "name": "Joasch, Vater von Gideon",
    "amt": "schützt seinen Sohn",
    "zeit": "Richterzeit",
-   "text": "Gideon hat nachts den Altar von Baal eingerissen, und die Leute wollen ihn töten. Joasch hält zu ihm: Wenn Baal ein Gott ist, soll er sich selber wehren.",
+   "text": "Der Altar für den Gott Baal gehört ihm. Sein Sohn Gideon reisst ihn nachts ein, und die Leute wollen Gideon töten. Joasch sagt: Ist Baal ein Gott, soll er sich selber wehren.",
    "stellen": [
     {
      "text": "Ri 6,25–32",
@@ -1246,8 +1255,8 @@
      "usfm": "JDG.14.1-JDG.14.2"
     },
     {
-     "text": "Ri 14,12–18",
-     "usfm": "JDG.14.12-JDG.14.18"
+     "text": "Ri 14,10–18",
+     "usfm": "JDG.14.10-JDG.14.18"
     },
     {
      "text": "Ri 15,6",
@@ -1633,7 +1642,7 @@
    "name": "Usa und Obed-Edom",
    "amt": "zwei Männer bei der Lade",
    "zeit": "David",
-   "text": "Die Rinder stolpern, und Usa hält die Lade fest. Gott lässt ihn im Zorn sterben, und David bekommt Angst. Drei Monate steht die Lade bei Obed-Edom, und Gott segnet sein Haus.",
+   "text": "Rinder ziehen die Lade, Gottes heiligen Kasten. Sie stolpern, Usa hält die Lade fest. Gott lässt ihn im Zorn sterben. Drei Monate steht die Lade bei Obed-Edom, und Gott segnet sein Haus.",
    "stellen": [
     {
      "text": "2Sam 6,3–12",
@@ -1762,6 +1771,7 @@
    "amt": "Verwandter von Saul",
    "zeit": "David",
    "text": "Als David flieht, wirft er mit Steinen und verflucht ihn. David lässt nicht zu, dass Abischai ihn tötet. Später bittet Schimi um Verzeihung. Erst König Salomo lässt ihn töten.",
+   "hinweis": "Vor seinem Tod verlangt David von Salomo, Schimi nicht ungestraft zu lassen (1Kön 2,8–9).",
    "stellen": [
     {
      "text": "2Sam 16,5–13",
@@ -1770,6 +1780,10 @@
     {
      "text": "2Sam 19,17–24",
      "usfm": "2SA.19.16-2SA.19.23"
+    },
+    {
+     "text": "1Kön 2,8–9",
+     "usfm": "1KI.2.8-1KI.2.9"
     },
     {
      "text": "1Kön 2,36–46",
@@ -1863,7 +1877,7 @@
    "name": "Ziba",
    "amt": "Diener der Familie von Saul",
    "zeit": "David",
-   "text": "Er sagt David, wo Mefi-Boschet lebt. Als David flieht, bringt er ihm Esel und Brot und klagt Mefi-Boschet an. Der sagt später: Er hat mich betrogen. David teilt das Land auf.",
+   "text": "Er sagt David, wo Jonatans Sohn Mefi-Boschet lebt. Als David flieht, behauptet er, Mefi-Boschet wolle König werden. Der sagt später: Er hat mich betrogen. David teilt das Land zwischen beiden auf.",
    "stellen": [
     {
      "text": "2Sam 9,1–11",
@@ -2378,9 +2392,9 @@
      "usfm": "2KI.19.32-2KI.19.36"
     }
    ],
-   "hinweis": "Rabschake ist kein Name, sondern ein Titel am Hof von Assyrien.",
+   "hinweis": "Rabschake ist kein Name, sondern ein Titel am Hof von Assyrien. In 2Kön 19,35 tötet ein Engel in einer Nacht das Heer der Assyrer.",
    "wer_bin_ich": {
-    "text": "Redet doch aramäisch mit uns, bitten sie mich. Ich rufe erst recht so, dass alle auf der Mauer es verstehen.",
+    "text": "Rede doch aramäisch mit uns, bitten sie mich. Ich rufe erst recht so, dass alle auf der Mauer es verstehen.",
     "stelle": {
      "text": "2Kön 18,26–28",
      "usfm": "2KI.18.26-2KI.18.28"
@@ -2645,7 +2659,7 @@
    "name": "Jemima, Kezia und Keren-Happuch",
    "amt": "Töchter von Hiob",
    "zeit": "Zeit offen",
-   "text": "Sie kommen nach der schweren Zeit zur Welt. Im ganzen Land gibt es keine schöneren Frauen. Ihr Vater gibt ihnen ein Erbe wie ihren Brüdern.",
+   "text": "Sie kommen nach der schweren Zeit ihres Vaters Hiob zur Welt. Im ganzen Land gibt es keine schöneren Frauen. Er gibt ihnen ein Erbe wie ihren Brüdern.",
    "stellen": [
     {
      "text": "Hiob 42,13–15",

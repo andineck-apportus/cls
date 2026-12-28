@@ -29,7 +29,7 @@ def bauen(R, G, ALTER, stufen, o):
         for i, r in enumerate(RA):
             t += f'<section class="reihe t{i % 4 + 1}" id="{r["id"]}"><div class="rk"><h2>{h(r["titel"])}</h2><p class="zahl">{len(r["abschnitte"])} Abschnitte</p></div><ul class="karten">{"".join(karte(x) for x in r["abschnitte"])}</ul></section>'
         abend = {x['id']: x for r in RA for x in r['abschnitte']}; abend = [abend[i] for i in o['abend'].get(str(a), [])]
-        if abend: t = f'<section class="abend"><h2>Für heute Abend</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{a % 4 + 1}">{"".join(tuer(x, "../../") for x in abend)}</ul></section>' + t
+        if abend: t = f'<section class="abend"><h2>Für heute Abend</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{(1, 2, 4)[a % 3]}">{"".join(tuer(x, "../../") for x in abend)}</ul></section>' + t
         haken = 'Was ihr abhakt, bleibt auf diesem Gerät: <a href="../abdeckung/?sicht=gelesen">Das haben wir schon gelesen</a>.' if a < 10 else 'Was du abhakst, bleibt auf diesem Gerät: <a href="../abdeckung/?sicht=gelesen">Das habe ich schon gelesen</a>.'
         seite(f'leseplan/{a}/', f'Leseplan, Alter {a} · CLS', band(f'<div class="vorspann"><p class="vor">{ton(a)} {haken}</p><button class="kn tanne nurjs" id="zufall" type="button" hidden>Überrasch {"uns" if a < 10 else "mich"}</button></div>{t}'), 'leseplan', f'Bibelabschnitte für Alter {a}',
               titel('<a class="ort" href="../">Leseplan</a>', f'Alter {a}', '', f'<div class="alter">{stufen("../", a)}</div>', 'mit'))

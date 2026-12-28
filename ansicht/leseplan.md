@@ -6591,7 +6591,7 @@ Mt 5,38–48 · `L-1PT1-09`
 
 Jesus nimmt zwei bekannte Sätze auf, «Auge um Auge» und die Liebe zum Nächsten, und führt sie weiter: nicht zurückschlagen, mehr geben als verlangt, Feinde lieben, für Verfolger beten.
 
-> **Bevor du liest:** In Mt 5,39 sagt Jesus, man solle auch die andere Wange hinhalten. Das heisst nicht, dass du Gewalt aushalten musst. Wirst du geplagt oder geschlagen, sprich mit einem Erwachsenen, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht). Auch Jesus wehrt sich mit Worten, als ihn einer schlägt (Joh 18,23).
+> **Bevor du liest:** In Mt 5,39 sagt Jesus, man solle auch die andere Wange hinhalten. Das heisst nicht, dass du Gewalt aushalten musst. Wirst du geplagt oder geschlagen, sprich mit einem Erwachsenen, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Auch Jesus wehrt sich mit Worten, als ihn einer schlägt (Joh 18,23).
 
 - **Damals:** «Auge um Auge» (2Mo 21,24) setzte der Rache eine Grenze: nicht mehr als der Schaden. Ein Gebot, den Feind zu hassen, steht nicht im Alten Testament. Dort soll man sogar den verirrten Esel des Feindes zurückbringen (2Mo 23,4).
 - **Heute:** Nach einem Streit wünscht man dem anderen oft, dass es ihm genauso weh tut. Ob man sich mit Gewalt wehren darf, sehen Christen verschieden. Klar ist: Wer geschlagen oder bedroht wird, muss das nicht aushalten und darf sich Hilfe holen.
@@ -6765,7 +6765,7 @@ In der Synagoge stösst Paulus auf Widerspruch, doch ihr Vorsteher Krispus kommt
 
 Ein Mann bringt David Sauls Krone und sagt, er habe den König getötet. Dafür lässt David ihn umbringen. Dann singt er ein Klagelied über Saul, der ihn verfolgt hat, und über seinen Freund Jonatan.
 
-> **Bevor du liest:** Der Bote sagt, Saul habe ihn gebeten, ihn zu töten (2Sam 1,9). Möchtest du selbst manchmal nicht mehr leben, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht). David trauert nicht allein: Alle, die bei ihm sind, weinen mit (2Sam 1,11–12).
+> **Bevor du liest:** Der Bote sagt, Saul habe ihn gebeten, ihn zu töten (2Sam 1,9). Möchtest du selbst manchmal nicht mehr leben, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. David trauert nicht allein: Alle, die bei ihm sind, weinen mit (2Sam 1,11–12).
 
 - **Damals:** In 1Sam 31,4 wird Sauls Tod anders erzählt als vom Boten: Dort nimmt sich Saul selbst das Leben. Wer trauerte, riss seine Kleider ein, weinte und fastete, ass also nichts (2Sam 1,11–12).
 - **Heute:** Bei Beerdigungen wird oft nur Gutes gesagt. Auch David erwähnt in seinem Lied nicht, dass Saul ihn töten wollte. Ob das Respekt ist, Höflichkeit oder etwas anderes, bleibt offen.
@@ -7009,7 +7009,7 @@ Spr 3,1–12; Spr 3,27–32 · `L-E11B-01` · 2026 ergänzt
 
 Ein Vater rät seinem Sohn, dem Herrn von ganzem Herzen zu vertrauen und ihm von der Ernte zu geben. Dann heisst es: Wer helfen kann, soll es gleich tun und niemanden auf morgen vertrösten.
 
-> **Bevor du liest:** In Spr 3,11–12 weist Gott zurecht wie ein Vater, der sein Kind gernhat. Mit solchen Versen haben Erwachsene früher Schläge begründet. Davon steht hier nichts, und niemand darf dich schlagen. Geschieht es doch, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In Spr 3,11–12 weist Gott zurecht wie ein Vater, der sein Kind gernhat. Mit solchen Versen haben Erwachsene früher Schläge begründet. Davon steht hier nichts, und niemand darf dich schlagen. Geschieht es doch, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Die ersten Früchte der Ernte hiessen Erstlinge. Man legte sie in einen Korb und brachte sie zum Heiligtum, als Dank für das Land (5Mo 26,1–11). Spr 3,10 redet dabei von vollen Scheunen. Sprüche fassen Erfahrungen zusammen; Hiob erlebt es anders (Hiob 1,13–19).
 - **Heute:** «Morgen dann» ist schnell gesagt, wenn man etwas zurückgeben müsste oder jemand auf Antwort wartet. Fast genau diesen Satz zitiert schon Spr 3,28.
@@ -7113,7 +7113,7 @@ Spr 23,29–35 · `L-1PT2-11`
 
 Sechs Fragen und eine Antwort beschreiben Leute, die zu lange beim Wein sitzen: Streit, Wunden, trübe Augen. Alles schwankt wie auf dem Meer, und kaum wach, wollen sie wieder trinken.
 
-> **Bevor du liest:** Der Text beschreibt Betrunkene sehr genau, mit Streit, Wunden und wirrem Reden. Kennst du das von zuhause, bist du nicht schuld daran, und du musst es nicht geheim halten. Sprich mit einem Erwachsenen, bei dem du dich sicher fühlst, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Der Text beschreibt Betrunkene sehr genau, mit Streit, Wunden und wirrem Reden. Kennst du das von zuhause, bist du nicht schuld daran, und du musst es nicht geheim halten. Sprich mit einem Erwachsenen, bei dem du dich sicher fühlst, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Wein gehörte zu Mahlzeiten und Festen. Ps 104,15 nennt ihn sogar eine Gabe, die das Herz erfreut. Hier geht es um Menschen, die nicht mehr aufhören können.
 - **Heute:** Alkohol kann abhängig machen, und darunter leiden oft auch die Angehörigen. Beratungsstellen sind auch für Kinder da, wenn zuhause jemand zu viel trinkt.
@@ -7471,7 +7471,7 @@ Pred 2,1–26 · `L-2PT2-04`
 
 Der Prediger probiert alles aus: Vergnügen, Wein, Häuser, Gärten, Gold, viele Sklaven, Weisheit. Am Ende nennt er es Hauch. Gut findet er, zu essen, zu trinken und sich zu freuen. Das kommt aus Gottes Hand, sagt er.
 
-> **Bevor du liest:** In Pred 2,17 schreibt der Prediger, dass er das Leben hasst. Ein paar Verse später findet er wieder etwas Gutes (Pred 2,24). Kennst du solche Gedanken von dir selbst, sprich mit einer Person deines Vertrauens oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In Pred 2,17 schreibt der Prediger, dass er das Leben hasst. Ein paar Verse später findet er wieder etwas Gutes (Pred 2,24). Kennst du solche Gedanken von dir selbst, sprich mit einer Person deines Vertrauens oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Das hebräische Wort hevel heisst Hauch oder Dunst: etwas, das man sieht und nicht festhalten kann. In diesem kurzen Buch kommt es mehr als dreissigmal vor.
 - **Heute:** Ein Ziel erreichen und danach denken «Und jetzt?», das kennen Leute nach einem Sieg, einem Kauf oder dem letzten Level. Der Prediger schreibt dieses Gefühl offen auf.
@@ -7887,7 +7887,7 @@ Phil 1,1–30 · `L-E12A-01` · 2026 ergänzt
 
 Aus der Haft schreibt Paulus von Freude: Alle im Prätorium wissen nun, dass er wegen Christus gefangen ist. Ob er leben oder sterben wird, ist offen. Sterben nennt er Gewinn, doch er rechnet damit, zu bleiben, weil die Philipper ihn brauchen.
 
-> **Bevor du liest:** In Phil 1,21–23 nennt Paulus das Sterben einen Gewinn. Er sitzt in Haft und muss mit dem Tod rechnen. Wärst du selbst manchmal lieber tot, dann sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht). Paulus ist überzeugt, dass er bleibt, weil andere ihn brauchen (Phil 1,24–25).
+> **Bevor du liest:** In Phil 1,21–23 nennt Paulus das Sterben einen Gewinn. Er sitzt in Haft und muss mit dem Tod rechnen. Wärst du selbst manchmal lieber tot, dann sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Paulus ist überzeugt, dass er bleibt, weil andere ihn brauchen (Phil 1,24–25).
 
 - **Damals:** Haft war meist nicht die Strafe, sondern das Warten auf das Urteil. Essen und Kleidung mussten oft Freunde bringen. Prätorium hiess die Garde des Kaisers oder der Amtssitz eines Statthalters; was hier gemeint ist, bleibt offen.
 - **Heute:** Post aus dem Gefängnis gibt es noch immer, und Post dorthin auch. Einige Organisationen vermitteln Briefe an Menschen, die wegen ihrer Meinung oder ihres Glaubens eingesperrt sind.
@@ -8767,7 +8767,7 @@ Hiob 3,1–26 · `L-E13A-02` · 2026 ergänzt
 
 Nach sieben Tagen bricht Hiob das Schweigen. Er verflucht den Tag, an dem er geboren wurde, und fragt, warum er nicht gleich gestorben ist. Gott verflucht er nicht.
 
-> **Bevor du liest:** Hiob wünscht sich, er wäre bei der Geburt gestorben (Hiob 3,11). Das Kapitel bleibt dunkel bis zum letzten Vers, seine Geschichte aber geht weiter. Kennst du solche Gedanken, von dir oder von anderen? Behalte sie nicht für dich. Sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hiob wünscht sich, er wäre bei der Geburt gestorben (Hiob 3,11). Das Kapitel bleibt dunkel bis zum letzten Vers, seine Geschichte aber geht weiter. Kennst du solche Gedanken, von dir oder von anderen? Behalte sie nicht für dich. Sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Hiob ist damit in der Bibel nicht allein: Auch Jeremia verflucht den Tag seiner Geburt (Jer 20,14–18), und viele Psalmen sind Klagen. Von hier an ist das Buch fast ganz in Versen geschrieben.
 - **Heute:** Es gibt Menschen, auch junge, die nicht mehr leben mögen. Vielen hilft es, wenn jemand zuhört. Hiobs Freunde lassen ihn ganz ausreden; erst danach antwortet Elifas (Hiob 4,1).
@@ -9134,7 +9134,7 @@ Das Grab wird bewacht. Zwei Frauen hören dort von einem Engel, Jesus sei auferw
 
 Das Volk hat das Manna satt und weint nach Fleisch, Fisch, Gurken und Melonen. Mose hält die Last nicht mehr aus. Er beklagt sich bei Gott und möchte lieber sterben als so weitermachen.
 
-> **Bevor du liest:** In 4Mo 11,15 bittet Mose Gott, ihn sterben zu lassen, so schwer ist ihm alles geworden. Gott macht ihm daraus keinen Vorwurf. Er gibt ihm siebzig Leute zum Mittragen (4Mo 11,16–17). Kennst du solche Gedanken, dann sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In 4Mo 11,15 bittet Mose Gott, ihn sterben zu lassen, so schwer ist ihm alles geworden. Gott macht ihm daraus keinen Vorwurf. Er gibt ihm siebzig Leute zum Mittragen (4Mo 11,16–17). Kennst du solche Gedanken, dann sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Die Leute sagen, den Fisch hätten sie in Ägypten umsonst gegessen (4Mo 11,5). Dass sie dort Zwangsarbeit leisten mussten, erwähnen sie nicht (2Mo 1,13–14).
 - **Heute:** In der Erinnerung wird manches schöner, als es war. Und wie Mose können Menschen so überlastet sein, dass sie nicht mehr weiterwissen. Mose sagt es laut: Allein kann er das nicht tragen (4Mo 11,14).
@@ -9153,7 +9153,7 @@ Das Volk hat das Manna satt und weint nach Fleisch, Fisch, Gurken und Melonen. M
 
 Mose soll zum Felsen reden und schlägt ihn. Wasser kommt, aber Gott lässt ihn und Aaron nicht ins Land. Mirjam und Aaron sterben. Als das Volk wieder klagt, schickt Gott Schlangen, und viele sterben. Wer zur Schlange aus Bronze aufschaut, überlebt.
 
-> **Bevor du liest:** Vor Durst ruft das Volk, es wäre lieber schon tot (4Mo 20,3). Gott gibt ihm Wasser. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht). Später schickt Gott Schlangen, und viele sterben (4Mo 21,6). Lies dort weiter bis 4Mo 21,9: Von Gott kommt auch, was die Gebissenen rettet.
+> **Bevor du liest:** Vor Durst ruft das Volk, es wäre lieber schon tot (4Mo 20,3). Gott gibt ihm Wasser. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Später schickt Gott Schlangen, und viele sterben (4Mo 21,6). Lies dort weiter bis 4Mo 21,9: Von Gott kommt auch, was die Gebissenen rettet.
 
 - **Damals:** Worin Moses Fehler liegt, sagt Gott nur knapp: Er und Aaron hätten ihm nicht vertraut (4Mo 20,12). Manche denken an das Schlagen, andere an das Wort «wir» (4Mo 20,10). Die Bronzeschlange zerschlug später König Hiskija, weil man ihr opferte (2Kön 18,4). Übersprungen ist 4Mo 21,1–3, ein Krieg, in dem Israel Städte vernichtet.
 - **Heute:** Einmal die Nerven verlieren, nach langer Geduld: Das kennen Geschwister, Eltern und Lehrpersonen. Bei Mose hat es Folgen, die viele zu hart finden. Er bittet Gott später, sie zurückzunehmen, und bekommt ein Nein (5Mo 3,23–27).
@@ -9294,7 +9294,7 @@ Jer 15,10–21; Jer 38,1–13; Jer 39,15–18 · `L-2YT1-05`
 
 Jeremia klagt vor Gott, dass er überhaupt geboren wurde. Weil er zur Übergabe rät, lassen Beamte ihn in eine schlammige Zisterne hinab. Der Kuschit Ebed-Melech holt ihn heraus. Gott lässt dem Retter sagen, dass er überleben wird.
 
-> **Bevor du liest:** Jeremia leidet so sehr, dass er seine Geburt beklagt (Jer 15,10). Später soll er in einer Zisterne verhungern (Jer 38,6–9). Beide Male bleibt er nicht allein: Gott steht zu ihm (Jer 15,20), und Ebed-Melech holt Hilfe. Geht es dir ähnlich wie ihm? Dann rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Jeremia leidet so sehr, dass er seine Geburt beklagt (Jer 15,10). Später soll er in einer Zisterne verhungern (Jer 38,6–9). Beide Male bleibt er nicht allein: Gott steht zu ihm (Jer 15,20), und Ebed-Melech holt Hilfe. Geht es dir ähnlich wie ihm? Dann rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Babylon belagert Jerusalem, und das Brot geht aus (Jer 38,9). Ebed-Melech stammt aus Kusch, im heutigen Sudan, und dient am Königshof. Er geht zum König und setzt sich für Jeremia ein.
 - **Heute:** Darf man im Krieg zum Aufgeben raten? Für die Beamten schwächt das die Soldaten, für Jeremia rettet es Leben (Jer 38,2–4). Über solche Fragen wird in Kriegen bis heute gestritten.
@@ -9851,7 +9851,7 @@ Petrus schreibt an Menschen, die zerstreut und als Fremde leben. Weil Jesus aufe
 
 Menschen haben den Stein verworfen, Gott hat ihn erwählt: So spricht Petrus von Jesus. Die Glaubenden seien lebendige Steine. Sie sollen Behörden achten, Böses nicht vergelten und ihre Hoffnung freundlich erklären.
 
-> **Bevor du liest:** In 1Petr 2,18–20 sollen Sklaven sogar Schläge harter Herren ertragen. Der Brief nennt das selbst ungerecht. Auch aus dem Satz, Böses nicht zu vergelten (1Petr 3,9), folgt nicht, dass du Gewalt aushalten musst, zu Hause oder anderswo. Wirst du geschlagen oder bedroht, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In 1Petr 2,18–20 sollen Sklaven sogar Schläge harter Herren ertragen. Der Brief nennt das selbst ungerecht. Auch aus dem Satz, Böses nicht zu vergelten (1Petr 3,9), folgt nicht, dass du Gewalt aushalten musst, zu Hause oder anderswo. Wirst du geschlagen oder bedroht, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Das Bild vom verworfenen Stein stammt aus Ps 118,22. In 1Petr 2,18 werden Sklaven aufgefordert, sich auch harten Herren zu fügen. Selbst entscheiden konnten sie kaum. Der Brief verweist sie auf Christus, der unschuldig litt (1Petr 2,21–23).
 - **Heute:** Mit Sätzen wie 1Petr 2,18 wurde später Sklaverei gerechtfertigt. Viele Kirchen betonen heute, dass daraus keine Pflicht folgt, Misshandlung zu ertragen. Nicht in der Auswahl steht 1Petr 3,1–7: Dort sollen sich Frauen ihren Männern unterordnen, auch darüber wird gestritten.
@@ -9910,7 +9910,7 @@ Judas wollte über die gemeinsame Rettung schreiben, nun muss er warnen: Leute h
 
 Abraham soll alles Männliche in seinem Haus beschneiden, als Zeichen des Bundes. Mose und Jeremia reden von der Beschneidung des Herzens. In Jerusalem entscheiden Apostel und Älteste, dass Nichtjuden nicht beschnitten werden müssen.
 
-> **Bevor du liest:** In 1Mo 17,9–14 geht es um einen Schnitt am Körper von Jungen und Männern. Eine Beschneidung von Mädchen kommt in der Bibel nicht vor; sie ist Verstümmelung und in der Schweiz verboten. Betrifft dich das oder jemanden, den du kennst? Sprich mit einer Person, der du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In 1Mo 17,9–14 geht es um einen Schnitt am Körper von Jungen und Männern. Eine Beschneidung von Mädchen kommt in der Bibel nicht vor; sie ist Verstümmelung und in der Schweiz verboten. Betrifft dich das oder jemanden, den du kennst? Sprich mit einer Person, der du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Bei der Beschneidung wird die Vorhaut des Penis entfernt. Auch andere Völker kannten sie (Jer 9,24–25). In Israel geschieht sie am achten Tag (1Mo 17,12), so auch bei Jesus (Lk 2,21).
 - **Heute:** Viele jüdische und muslimische Familien lassen ihre Söhne bis heute beschneiden. Darüber wird gestritten: Es geht um Religionsfreiheit, um die Rechte des Kindes und um Zugehörigkeit.
@@ -10086,7 +10086,7 @@ Apg 2,37–41; Apg 8,12–17; Apg 8,26–40; Apg 10,44–48; Apg 16,25–34; Apg
 
 Getauft werden dreitausend in Jerusalem, Leute in Samarien, ein Beamter aus Äthiopien, das Haus des Kornelius, ein Gefängniswärter und Männer in Ephesus. Die Reihenfolge von Taufe, Geist und Handauflegung wechselt.
 
-> **Bevor du liest:** In Apg 16,27 will sich ein Gefängniswärter mit dem Schwert töten, weil er glaubt, alle Gefangenen seien geflohen. Paulus ruft laut dazwischen, und noch in derselben Nacht sitzen sie zusammen am Tisch (Apg 16,28–34). Denkst du manchmal daran, dir etwas anzutun? Sag es jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In Apg 16,27 will sich ein Gefängniswärter mit dem Schwert töten, weil er glaubt, alle Gefangenen seien geflohen. Paulus ruft laut dazwischen, und noch in derselben Nacht sitzen sie zusammen am Tisch (Apg 16,28–34). Denkst du manchmal daran, dir etwas anzutun? Sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Johannes der Täufer taufte am Jordan als Zeichen der Umkehr (Mk 1,4–5). Jahre später trifft Paulus weit weg davon in Ephesus noch Männer, die nur diese Taufe kennen (Apg 19,3).
 - **Heute:** In manchen Kirchen werden schon Säuglinge getauft, in anderen nur Menschen, die selbst darum bitten. Beide Seiten lesen diese Berichte: Die einen verweisen auf die Taufe ganzer Hausgemeinschaften, die anderen auf Umkehr und Glauben, die vorausgehen.
@@ -10228,7 +10228,7 @@ Mal 1,1–8; Mal 2,1–17; Mal 3,1–24 · `L-3YT3-09`
 
 Ein Streitgespräch: Gott wirft Priestern und Volk kranke Opfertiere, Untreue in der Ehe und betrogene Arbeiter vor, und sie fragen zurück. Er kündigt einen Boten, den Propheten Elija und einen Tag des Gerichts an.
 
-> **Bevor du liest:** In manchen Bibeln steht in Mal 2,16, Gott hasse Scheidung. Der hebräische Satz wird verschieden übersetzt. Angeredet sind Männer, die ihrer Frau untreu sind, nicht Kinder getrennter Eltern. Dass jemand Gewalt in der Familie aushalten muss, steht da nicht. Erlebst du sie, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In manchen Bibeln steht in Mal 2,16, Gott hasse Scheidung. Der hebräische Satz wird verschieden übersetzt. Angeredet sind Männer, die ihrer Frau untreu sind, nicht Kinder getrennter Eltern. Dass jemand Gewalt in der Familie aushalten muss, steht da nicht. Erlebst du sie, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Der Tempel stand wieder, Juda gehörte zum Perserreich. Fehlerhafte Tiere durfte man nicht opfern (5Mo 15,21). Hart klingt der Anfang: Gott habe Jakob geliebt und Esau gehasst (Mal 1,2–3). Die Brüder stehen dort für zwei Völker, Israel und Edom.
 - **Heute:** Mt 11,10–14 verbindet Boten und Elija mit Johannes dem Täufer. Beim jüdischen Passamahl steht ein Becher für Elija bereit. Ob der Zehnte aus Mal 3,10 noch gilt, sehen Kirchen verschieden.

@@ -27,6 +27,7 @@
    "amt": "baut die Arche",
    "zeit": "Urzeit",
    "text": "Gott kündigt ihm eine grosse Flut an. Er baut die Arche für seine Familie und für Tiere aller Art. Danach setzt Gott den Regenbogen: Nie wieder soll eine solche Flut kommen.",
+   "hinweis": "In der Flut sterben alle anderen Menschen und Tiere auf dem Land (1Mo 7,21–23). Das ist schwer zu verstehen.",
    "stellen": [
     {
      "text": "1Mo 6,13–22",
@@ -127,6 +128,7 @@
    "amt": "Sohn von Abraham und Sara",
    "zeit": "Väter",
    "text": "Sein Name heisst «er lacht». Als Junge liegt er schon auf dem Altar, da hält ein Engel Abraham zurück. Später heiratet er Rebekka. Als andere um seine Brunnen streiten, gräbt er neue.",
+   "hinweis": "In 1Mo 22 soll Abraham ihn opfern. Warum Gott das verlangt, ist schwer zu verstehen.",
    "stellen": [
     {
      "text": "1Mo 21,3–6",
@@ -155,7 +157,7 @@
    "name": "Jakob",
    "amt": "Sohn von Isaak und Rebekka",
    "zeit": "Väter",
-   "text": "Er nimmt seinem Bruder Esau den Segen weg und flieht. Im Traum sieht er eine Treppe zum Himmel. Zwanzig Jahre später fallen sich die Brüder um den Hals. Gott nennt ihn Israel.",
+   "text": "Er nimmt seinem Bruder Esau den Segen weg und flieht. Im Traum sieht er eine Treppe zum Himmel. Zwanzig Jahre später läuft Esau ihm entgegen und umarmt ihn. Gott nennt Jakob Israel.",
    "stellen": [
     {
      "text": "1Mo 27,18–45",
@@ -258,7 +260,7 @@
    "name": "Mose",
    "amt": "Prophet, Anführer",
    "zeit": "Auszug",
-   "text": "Als Baby liegt er in einem Körbchen im Nil. Aus einem brennenden Dornbusch schickt Gott ihn zum Pharao. Durch ihn führt Gott Israel aus Ägypten und gibt dem Volk die Zehn Gebote.",
+   "text": "Als Baby liegt er in einem Körbchen im Schilf am Nil. Aus einem brennenden Dornbusch schickt Gott ihn zum Pharao. Durch ihn führt Gott Israel aus Ägypten und gibt die Zehn Gebote.",
    "stellen": [
     {
      "text": "2Mo 2,1–10",
@@ -784,7 +786,7 @@
      "usfm": "JDG.16.23-JDG.16.31"
     }
    ],
-   "hinweis": "In Ri 16,21 sticht man ihm die Augen aus, in Ri 16,30 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).",
+   "hinweis": "In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
    "wer_bin_ich": {
     "text": "An meinem Fest gebe ich den Gästen ein Rätsel auf: Vom Starken kam Süsses. Drei Tage lang kommt niemand darauf.",
     "stelle": {
@@ -818,7 +820,7 @@
      "usfm": "1SA.4.12-1SA.4.18"
     }
    ],
-   "hinweis": "Seine Söhne missbrauchen ihr Amt, und er wehrt ihnen nicht (1Sam 3,13)."
+   "hinweis": "Seine Söhne missbrauchen ihr Amt. Er redet mit ihnen, hält sie aber nicht auf (1Sam 2,22–25; 3,13). In 1Sam 4,17–18 sterben alle drei."
   },
   {
    "id": "P-034",
@@ -924,7 +926,7 @@
      "usfm": "1SA.31.1-1SA.31.6"
     }
    ],
-   "hinweis": "In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).",
+   "hinweis": "In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
    "wer_bin_ich": {
     "text": "Ich suche überall die Eselinnen meines Vaters. Statt Eselinnen finde ich einen Propheten, und der giesst mir Öl auf den Kopf.",
     "stelle": {
@@ -1569,7 +1571,7 @@
    "name": "Elija",
    "amt": "Prophet",
    "zeit": "Geteiltes Reich",
-   "text": "Raben bringen ihm Brot und Fleisch. Auf dem Karmel lässt Gott Feuer fallen. Später mag er nicht mehr. Da begegnet ihm Gott, ganz leise. Im Sturm fährt er zum Himmel.",
+   "text": "Raben bringen ihm Brot und Fleisch. Auf dem Berg Karmel lässt Gott Feuer fallen. Später mag Elija nicht mehr. Da begegnet ihm Gott, ganz leise. Zuletzt fährt er im Sturm zum Himmel.",
    "stellen": [
     {
      "text": "1Kön 17,1–6",
@@ -1592,7 +1594,7 @@
      "usfm": "2KI.2.1-2KI.2.12"
     }
    ],
-   "hinweis": "In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 an (Schweiz, Tag und Nacht).",
+   "hinweis": "In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
    "wer_bin_ich": {
     "text": "Siebenmal muss mein Diener zum Meer hinausschauen. Endlich steigt dort eine Wolke auf, klein wie eine Hand.",
     "stelle": {
@@ -1846,7 +1848,7 @@
    "name": "Joasch, Sohn Ahasjas",
    "amt": "König (Juda)",
    "zeit": "Geteiltes Reich",
-   "text": "Als Baby rettet ihn seine Tante Joscheba. Sechs Jahre bleibt er im Tempel versteckt. Mit sieben wird er König, und später lässt er den Tempel reparieren.",
+   "text": "Seine Grossmutter Atalja lässt die Königsfamilie töten. Seine Tante Joscheba rettet ihn als Baby. Sechs Jahre bleibt er im Tempel versteckt. Mit sieben wird er König, später lässt er den Tempel reparieren.",
    "stellen": [
     {
      "text": "2Kön 11,1–12",
@@ -1861,7 +1863,7 @@
      "usfm": "2CH.24.1-2CH.24.14"
     }
    ],
-   "hinweis": "In 2Chr 24,20–22 lässt er Secharja töten, den Sohn des Priesters, der ihn gerettet hat.",
+   "hinweis": "In 2Chr 24,20–22 lässt er Secharja töten, den Sohn des Priesters Jojada. Dabei hat Jojada ihn beschützt und zum König gemacht.",
    "wer_bin_ich": {
     "text": "Sechs Jahre lang bin ich im Tempel versteckt. Mit sieben setzt man mir die Krone auf.",
     "stelle": {
@@ -1967,6 +1969,7 @@
    "amt": "Prophet",
    "zeit": "Geteiltes Reich",
    "text": "Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend.",
+   "hinweis": "Am Schluss möchte er vor Wut lieber sterben (Jona 4,3). Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
    "stellen": [
     {
      "text": "2Kön 14,25",
@@ -2058,7 +2061,7 @@
    "name": "Usija (Asarja)",
    "amt": "König (Juda)",
    "zeit": "Geteiltes Reich",
-   "text": "Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme und gräbt Brunnen, denn er liebt das Land. Im Tempel tut er, was nur Priester dürfen, und wird krank.",
+   "text": "Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme, gräbt Brunnen und liebt den Ackerbau. Im Tempel tut er, was nur Priester dürfen, und Gott macht ihn krank.",
    "stellen": [
     {
      "text": "2Kön 15,1–7",
@@ -2438,6 +2441,7 @@
    "amt": "König (Juda)",
    "zeit": "Juda allein",
    "text": "Mit acht Jahren wird er König. Später findet man im Tempel das Buch der Weisung (Tora). Er erschrickt, liest es allen vor und lässt wegräumen, was für andere Götter dasteht.",
+   "hinweis": "In 2Kön 23,20 tötet er im Norden Priester, die an anderen Altären opfern.",
    "stellen": [
     {
      "text": "2Kön 22,1–13",
@@ -2594,7 +2598,7 @@
    "name": "Jeremia",
    "amt": "Prophet",
    "zeit": "Juda allein",
-   "text": "Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon, und man wirft ihn in eine Zisterne, eine tiefe Grube. Er sagt auch: Gott schliesst einen neuen Bund.",
+   "text": "Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine tiefe Grube, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund.",
    "stellen": [
     {
      "text": "Jer 1,1–10",
@@ -2832,6 +2836,7 @@
    "amt": "am Hof in Babel",
    "zeit": "Exil",
    "text": "Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn.",
+   "hinweis": "In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern.",
    "stellen": [
     {
      "text": "Dan 1,1–7",
@@ -2885,7 +2890,7 @@
    "name": "Serubbabel",
    "amt": "Statthalter",
    "zeit": "Rückkehr",
-   "text": "Er kommt mit vielen aus Babylon zurück und beginnt mit ihnen den neuen Tempel. Als der Grund gelegt ist, jubeln die einen, und die Alten weinen laut.",
+   "text": "Er kommt mit vielen aus Babylon zurück und beginnt mit ihnen den neuen Tempel. Als der Grund gelegt ist, jubeln viele. Viele Alte, die den ersten Tempel noch kannten, weinen laut.",
    "stellen": [
     {
      "text": "Esra 2,1–2",
@@ -3005,7 +3010,7 @@
    "name": "Ester",
    "amt": "Königin (Persien)",
    "zeit": "Rückkehr",
-   "text": "Ihre Eltern sind tot, ihr Cousin Mordechai zieht sie auf. Sie wird Königin. Als Haman alle Juden töten will, wagt sie ihr Leben und bittet den König für ihr Volk.",
+   "text": "Ihre Eltern sind tot, ihr Cousin Mordechai zieht sie auf. Sie wird Königin. Als Haman alle Juden töten will, wagt sie ihr Leben und bittet den König für sie. Ihr Volk überlebt.",
    "stellen": [
     {
      "text": "Est 2,5–7",
@@ -3026,9 +3031,17 @@
     {
      "text": "Est 7,1–6",
      "usfm": "EST.7.1-EST.7.6"
+    },
+    {
+     "text": "Est 8,3–8",
+     "usfm": "EST.8.3-EST.8.8"
+    },
+    {
+     "text": "Est 9,20–22",
+     "usfm": "EST.9.20-EST.9.22"
     }
    ],
-   "hinweis": "Beim Fest Purim wird ihre Geschichte bis heute vorgelesen.",
+   "hinweis": "Am jüdischen Fest Purim wird ihre Geschichte bis heute vorgelesen.",
    "wer_bin_ich": {
     "text": "Niemand darf ungerufen zum König. Ich ziehe mein königliches Kleid an und gehe trotzdem, denn mein Volk ist in Gefahr.",
     "stelle": {
@@ -3101,7 +3114,7 @@
    "name": "Nehemia",
    "amt": "Statthalter",
    "zeit": "Rückkehr",
-   "text": "Er schenkt dem König von Persien den Wein ein. Als er hört, dass Jerusalems Mauer kaputt ist, weint er. Er reist hin und baut sie mit allen in 52 Tagen wieder auf.",
+   "text": "Er schenkt dem König von Persien den Wein ein. Als er hört, dass Jerusalems Mauer kaputt ist, weint er. Er reist hin und baut sie mit vielen in 52 Tagen wieder auf.",
    "stellen": [
     {
      "text": "Neh 1,1–2,8",
