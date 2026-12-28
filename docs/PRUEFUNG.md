@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.7, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.7, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -195,6 +195,9 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 46. **Ein Rätsel hat eigene Stellen.** Die Stellen belegen jede Aussage des Rätsels, nicht nur die Lösung.
 47. **Einladen, ohne zu verraten.** Der Satz, der zu einem Buch einlädt, verrät nicht die Antwort der Rate-Frage, zu der er führt.
 48. **Ein Ausschnitt beginnt sauber.** Steht der Bibeltext auf der Seite und beginnt er mitten in einer Rede, stimmen die Anführungszeichen, und fehlende Verse sind erklärt.
+49. **Die Hauptperson zuerst.** Ein Verweis auf Personen nennt, um wen es geht. Wer nur im selben Kapitel vorkommt, steht nicht da. Bei gleichen Namen ist es die richtige Person.
+50. **Was aufklappt, erzählt etwas.** Hinter jedem Titel steht mehr als eine Stellenangabe. Sonst fehlt der Eintrag besser.
+51. **Vorher sagen, was kommt.** Bevor jemand einen Bibeltext öffnet, sieht er, wie lang er ist und wo er sich öffnet.
 
 ## Ergebnis der ersten Prüfung
 
@@ -245,6 +248,19 @@ Drei KI-Instanzen haben die 150 neu geschriebenen Einträge zum Neuen Testament 
 - **Personen fehlten:** Elf kamen dazu, zum Beispiel die Hirten von Betlehem und die Frau, die den Mantel berührt.
 
 Die Apostelgeschichte und die meisten Briefe lagen beim Gegenlesen auf Griechisch und als englische Wort-für-Wort-Hilfe vor, noch nicht in unserer Übersetzung.
+
+## Ergebnis der fünften Prüfung
+
+Geprüft wurde alles Neue in der «Welt der Bibel»: 15 Wege, 106 Personen aus dem Alten Testament, 39 neu geschriebene Hauptfiguren, die elf Schritte und die 66 Bücher. KI-Instanzen, die nicht mitgeschrieben hatten, haben jeden Eintrag mit den Versen verglichen und 578 Befunde gemeldet. Danach folgte eine Schlusskontrolle an der fertigen Website mit drei weiteren Instanzen, eine davon als Gast, Mutter und Jugendliche, mit nochmals 166 Befunden. Alle hat die Instanz gelesen, die sie eingebaut hat; einzelne sind mit Begründung nicht übernommen. Deutlich wurde:
+
+- **Schweres war nicht angekündigt,** etwa bei der Flut, bei Jona, bei Jiftachs Tochter und in den Klageliedern.
+- **Tötungen waren verschwiegen,** vor allem bei der Landnahme.
+- **Der gute Ausgang fehlte** auch hier, zum Beispiel bei Jeremia und Ester.
+- **Der Kasten «Wer?» zeigte Nebenfiguren** oder eine andere Person mit gleichem Namen. Daraus wurde Regel 49.
+- **Vorwissen war vorausgesetzt:** «Evangelium» als erstes Wort für Neulinge, leere Karten, ein Text ohne Angabe der Länge. Daraus wurden die Regeln 50 und 51.
+- **Nachschlagen führte nicht zurück.** Jetzt geht es von jedem Kasten hin und mit einem Knopf zurück.
+
+Das Alte Testament lag beim Gegenlesen meist nur als englische Wort-für-Wort-Übersetzung vor, noch nicht in unserer eigenen. Dort lohnt sich ein zweiter Blick besonders.
 
 Was diese Prüfungen nicht ersetzen, steht im nächsten Abschnitt unter Schritt 6.
 

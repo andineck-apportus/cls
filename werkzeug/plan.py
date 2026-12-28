@@ -44,7 +44,7 @@ def abschnitt(x, a, vor, nach, o):
     hier, rest = o['hier'](x); ort = lambda s: 'in Level Bible' if 'Level' in link(s)[1] else 'in der Lutherbibel auf bibleserver.com'
     lies = '<div class="knopfreihe">' + ''.join(f'<a class="kn voll" href="{h(link(s)[0])}">{h(voll(s))} öffnen&nbsp;<span aria-hidden="true">↗︎</span></a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.</p>' if rest else ''
     aussen = [s for s in x['stellen'] if s not in rest]
-    if aussen: hier += '<p class="wohin">Oder öffne ' + ' und '.join(f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in aussen) + f' {ort(aussen[0])}.</p>'
+    if aussen: A = [f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in aussen]; hier += f'<p class="wohin">{"Eine Stelle genügt. " if len(x["stellen"]) > 1 else ""}Oder öffne {", ".join(A[:-1])}{" oder " if A[1:] else ""}{A[-1]} {ort(aussen[0])}.</p>'
     vorher = f'<div class="vorher"><h2>{"Vor dem Vorlesen" if ihr else "Bevor du liest"}</h2><p>{ht(x["hinweis"])}</p></div>' if 'hinweis' in x else ''
     kurz = f'<h2 class="kurz">{"Kurz erzählt" if ihr else "Darum geht es"}</h2><p>{ht(x["inhalt"])}</p>'   # bei den Kleinen zuerst: Am Abend genügt das
     klein = f'<section class="lesen">{kurz}<p class="wohin">Für kleine Kinder genügt das. Wer mag, liest danach den Bibeltext.</p></section>' if a < 6 else ''
