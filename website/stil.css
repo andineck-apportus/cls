@@ -192,7 +192,7 @@ summary .zeig::after{content:"Antwort zeigen"}[open] summary .zeig::after{conten
 .klein,.schluss{max-width:44rem}.lese{margin-top:16px;font:clamp(21px,2.1vw,25px)/1.5 var(--lese);text-wrap:pretty}.klein .lese+p:not(.lese){margin-top:18px;font-size:16px}
 .lesarten{display:grid;gap:36px 56px}.lesarten h3{font-size:21px;margin-bottom:8px}.lesarten p{font:18px/1.55 var(--lese);text-wrap:pretty}.lesarten .q{margin-top:10px;font:15px/1.55 var(--ui);color:var(--ink2);overflow-wrap:anywhere}.lesarten .q a{text-underline-offset:3px}@media(min-width:860px){.lesarten{grid-template-columns:1fr 1fr}}.zq{margin-top:26px;font-size:15px;color:var(--ink2)}
 
-.text{max-width:42rem}.text h2{font-size:26px;margin:40px 0 10px}.text h2:first-child{margin-top:0}.text p+p{margin-top:12px}.text li{padding:5px 0 5px 22px;position:relative}.text li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--marke)}.text a{color:var(--link);text-underline-offset:4px}
+.text{max-width:42rem}.text h2{font-size:26px;margin:40px 0 10px}.text h2:first-child{margin-top:0}.text p+p,.text ul+p{margin-top:12px}.text .fach>p:last-child{padding-bottom:22px}.text li{padding:5px 0 5px 22px;position:relative}.text li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--marke)}.text a{color:var(--link);text-underline-offset:4px}
 
 .fuss{padding:38px var(--rand) 48px;font-size:16px}.fuss .innen{display:flex;flex-wrap:wrap;gap:20px 56px}.fuss svg{width:120px;height:43px;display:block;margin-bottom:12px}.fuss path{fill:#fff}.fuss .innen>div{flex:1 1 280px}.fuss a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px;font-weight:600}
 /* Startseite: drei Türen */

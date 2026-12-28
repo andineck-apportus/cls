@@ -73,7 +73,8 @@ npx --yes wrangler@4 deploy
 - **Welt** (`welt/`): vier Fragen, die beim Lesen auftauchen. Wann? Die Bibel in elf Schritten. Wo? Karten, auf denen man mit «Losgehen» von Station zu Station geht. Wer? 443 Menschen mit Suche und Ratespiel. Welches Buch? Alle 66 mit vier Einstiegen. Dazu der Jahreskreis der Feste und das Bogenbild zum Alten Testament im Neuen. Jeder Abschnitt im Leseplan führt dorthin und zurück; die Verknüpfungen rechnet `werkzeug/kompass.py` beim Bauen aus den Bibelstellen und Namen. Gebaut in `werkzeug/sammlungen.py`, `werkzeug/kompass.py` und `werkzeug/karte.py`, die Umrisse der Küsten, Flüsse und Seen liegen in `werkzeug/karte-grund.json`.
 - **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
-- **Vor dem Aufschalten nötig:** Kontakt und Impressum, die Sperre für Suchmaschinen (`noindex`) entfernen.
+- **Über uns** (`ueber/`) und **Impressum und Datenschutz** (`impressum/`): stehen in `werkzeug/website.py`, die Mailadresse einmal in `POST`.
+- **Vor dem Aufschalten nötig:** Der Vorstand bestätigt die Angaben im Impressum, Mails an die Kontaktadresse kommen an, die Sperre für Suchmaschinen (`noindex`) ist entfernt, der Satz zum Entwurf im Fuss ist angepasst.
 
 ## Was die Prüfung leistet
 
