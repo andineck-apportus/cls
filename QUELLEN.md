@@ -14,7 +14,7 @@
 
 Wer die Karten zeigt, nennt OpenBible.info als Quelle der Koordinaten.
 
-Bibeltext aus gedruckten Bibeln ist nicht enthalten, nur Stellenangaben und eigene Umschreibungen. Kurze Zitate in den Lesepfaden stammen aus der eigenen Übersetzung von Level Bible (CC0). Die Verse zum Mitnehmen (`merkvers`) sind eigene Übertragungen aus dem Hebräischen und Griechischen; wo es die Übersetzung von Level Bible schon gibt, gilt ihr Wortlaut.
+Bibeltext aus gedruckten Bibeln ist nicht enthalten, nur Stellenangaben, eigene Umschreibungen und Verse aus unserer eigenen Übersetzung in Level Bible (CC0, `inhalte/bibeltext.json`, Stand der Übernahme steht in der Datei). Sie ist aus dem Urtext übersetzt, noch nicht von einer Fachperson geprüft und hier an drei Stellen angepasst: «der HERR» statt JHWH, fünf ergänzte Anführungszeichen und ohne den späteren kurzen Schluss nach Mk 16,8. Kurze Zitate in den Lesepfaden stammen aus der eigenen Übersetzung von Level Bible (CC0). Die Verse zum Mitnehmen (`merkvers`) sind eigene Übertragungen aus dem Hebräischen und Griechischen; wo es die Übersetzung von Level Bible schon gibt, gilt ihr Wortlaut.
 
 Für die Lesarten und einzelne Angaben zum Hintergrund in den Lesepfaden stehen die Quellen mit Link in `inhalte/lesepfade.json`. Sie sind nur zusammengefasst, nicht übernommen.
 

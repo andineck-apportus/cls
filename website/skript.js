@@ -26,9 +26,9 @@ if(F){
 const S=$('#suche');
 if(S){
   const G=$$('.gruppe'),K=$$('.wahl button'),norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),anfang=S.dataset.anfang?' ':'',glatt=t=>anfang?norm(t).replace(/[^a-z0-9]+/g,' '):norm(t);   // bei Personen zählt nur der Wortanfang: «Maria» findet nicht «Samaria»
-  const E=G.flatMap(g=>$$('li[data-t]',g).map(li=>({li,g,t:anfang+glatt(li.dataset.t),n:li.dataset.n?' '+glatt(li.dataset.n):''}))),AB=$('#auchbei');let auch=false;let teil=new URLSearchParams(location.search).get('teil')||'';
+  const E=G.flatMap(g=>$$('li[data-t]',g).map(li=>({li,g,t:anfang+glatt(li.dataset.t),n:li.dataset.n?' '+glatt(li.dataset.n).replace(/[^a-z0-9]+/g,' ')+' ':''}))),AB=$('#auchbei');let auch=false;let teil=new URLSearchParams(location.search).get('teil')||'';
   const los=()=>{
-    const w=glatt(S.value).split(/\s+/).filter(Boolean);let z=0,rest=0;const ja=e=>(!teil||e.g.id===teil||(e.li.dataset.g||'').split(' ').includes(teil))&&w.every(x=>e.t.includes(anfang+x)),heisst=e=>w.every(x=>e.n.includes(' '+x)),nurName=AB&&w.length&&!auch&&E.some(e=>ja(e)&&heisst(e));
+    const w=glatt(S.value).split(/\s+/).filter(Boolean);let z=0,rest=0;const ja=e=>(!teil||e.g.id===teil||(e.li.dataset.g||'').split(' ').includes(teil))&&w.every(x=>e.t.includes(anfang+x)),heisst=e=>w.every(x=>e.n.includes(' '+x+' ')),nurName=AB&&w.length&&!auch&&E.some(e=>ja(e)&&heisst(e));
     for(const e of E){const j=ja(e),zeig=j&&(!nurName||heisst(e));e.li.hidden=!zeig;z+=zeig;rest+=j&&!zeig;}
     if(AB){AB.hidden=!rest;AB.textContent=`Kommt auch bei ${rest} anderen vor`;}
     for(const g of G)g.hidden=!$$('li',g).some(li=>!li.hidden);
@@ -52,17 +52,27 @@ if(RE&&$('#vor',RE)){
     vor.textContent=!k?'Losgehen':k<L.length?'Weiter':'Nochmals von vorn';rueck.hidden=!k;};
   vor.onclick=()=>geh(k<L.length?k+1:0);rueck.onclick=()=>geh(k-1);$('.gang',RE).hidden=false;
   for(const e of T)e.addEventListener('click',()=>{const z=N(e);geh(z.find(x=>x>k)||z[0]);});
-  const m=location.hash.match(/^#s(\d+)$/);if(m&&+m[1]<=L.length){geh(+m[1]);const da=()=>($('figure.jetzt',RE)||$('.kf',RE)).scrollIntoView();requestAnimationFrame(da);addEventListener('load',()=>requestAnimationFrame(da));}
+  const m=location.hash.match(/^#s(\d+)$/);if(m&&+m[1]<=L.length)geh(+m[1]);   // die Sprungmarken stehen über der Karte
 }
 // Leseplan: suchen über alle Abschnitte von 0 bis 15
 const PS=$('#plansuche');
-if(PS)fetch(WURZEL+'leseplan.json').then(r=>r.json()).then(D=>{
-  const norm=t=>' '+t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' '),X=D.map(d=>({d,t:norm(d[0]),x:norm(d[0]+' '+d[1]+' '+d[4])})),f=$('input',PS),st=$('.stand',PS),L=$('.treffer',PS);
-  const los=()=>{const w=norm(f.value).split(' ').filter(Boolean),alle=w.length?X.filter(e=>w.every(q=>e.x.includes(' '+q))):[],T=[...alle.filter(e=>w.every(q=>e.t.includes(' '+q))),...alle.filter(e=>!w.every(q=>e.t.includes(' '+q)))];
-    $('#alle').hidden=!!w.length;st.textContent=!w.length?'':T.length?`${T.length} ${T.length===1?'Abschnitt':'Abschnitte'}${T.length>60?', die ersten 60 stehen hier':''}`:'Nichts gefunden. Versuch es mit einem Namen, einem Ort oder einem Buch der Bibel.';
-    L.replaceChildren(...T.slice(0,60).map(({d})=>{const l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');a.href=d[3];b.textContent=d[0];s.textContent=`${d[1]} · Alter ${d[2]}`;a.append(b,s);l.append(a);return l;}));};
-  f.oninput=los;PS.hidden=false;los();
-}).catch(()=>{});
+if(PS){
+  // «1. Mose» wird zu einem Wort, «Psalm 23» sucht Buch und Kapitel zusammen
+  const norm=t=>' '+t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9|]+/g,' ').trim()+' ',buch=t=>norm(t).replace(/ (\d) (?=mo|sam|kon|chr|kor|the|tim|pet|joh)/g,' $1'),f=$('input',PS),st=$('.stand',PS),L=$('.treffer',PS);let X;
+  const holen=()=>X||=fetch(WURZEL+'leseplan.json').then(r=>r.json()).then(D=>D.map(d=>({d,t:norm(d[0]),n:buch(d[3]),i:norm(d[4])})));
+  const hat=(t,w,ganz)=>w instanceof RegExp?w.test(t):t.includes(ganz?w+' ':w);
+  // Rang: ganzes Wort im Titel, ganzer Name, Wortanfang im Titel, Wortanfang im Namen, im Inhalt
+  const RANG=[(e,w)=>hat(e.t,w,1),(e,w)=>hat(e.t,w,1)||hat(e.n,w,1),(e,w)=>hat(e.t,w),(e,w)=>hat(e.t,w)||hat(e.n,w),(e,w)=>hat(e.t,w)||hat(e.n,w)||hat(e.i,w)];
+  const los=async()=>{
+    const q=buch(f.value),W=(q.match(/ \d?[a-z]+ \d+(?= )| \S+/g)||[]).map(w=>{const m=w.match(/^( \d?[a-z]+) (\d+)$/);return m?new RegExp(m[1].replace(/psalmen$/,'psalm')+'[a-z]* '+m[2]+' '):w;});
+    $('#alle').hidden=!!W.length;if(!W.length){st.textContent='';L.replaceChildren();return;}
+    let D;try{D=await holen();}catch{X=null;st.textContent='Die Suche braucht gerade eine Verbindung zum Internet.';return;}
+    if(q!==buch(f.value))return;
+    const T=D.map(e=>[RANG.findIndex(g=>W.every(w=>g(e,w))),e.d]).filter(e=>e[0]>=0).sort((a,b)=>a[0]-b[0]);
+    st.textContent=T.length?`${T.length} Treffer${T.length>60?', die ersten 60 stehen hier':''}`:'Nichts gefunden. Versuch es mit einem Namen, einem Ort oder einem Buch der Bibel.';
+    L.replaceChildren(...T.slice(0,60).map(([,d])=>{const l=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');a.href=d[2];b.textContent=d[0];s.textContent=d[1];a.append(b,s);l.append(a);return l;}));};
+  f.oninput=los;f.onfocus=()=>holen().catch(()=>X=null);PS.hidden=false;if(f.value)los();
+}
 // Vom Leseplan in die Welt der Bibel und wieder zurück: Das Fenster merkt sich die letzte Geschichte
 try{
   const wo=location.href.slice(WURZEL.length);

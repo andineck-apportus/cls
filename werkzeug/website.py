@@ -99,8 +99,8 @@ def bauen():
         for n, x in enumerate(k['stationen'], 1): fr.append({'i': f"{k['id']}-{n}", 'f': x['frage'], 'a': x['antwort'], 's': x['fragestelle']['text'], 't': k['titel'], 'u': f"lesepfade/{k['slug']}/#s{n}", 'g': 'g'})
     fr += WT.fragen(); q = next(x for x in fr if x['i'] == START); (Z / 'fragen.json').write_text(json.dumps(fr, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     kopf = f'''<div class="buehne"><div class="innen"><div class="frage" id="fragen"><p class="wozu">Geschichten der Bibel zum Lesen, Raten und Weiterdenken. Für jedes Alter, auch wenn du die Bibel nicht kennst.</p><h1>Rate mal</h1><p class="gross" id="frage">{h(q['f'])}</p><span class="bild" id="drei"></span>
-<div class="knoepfe"><button class="kn nurjs" id="zeig" aria-expanded="false" aria-controls="antwort" hidden>Antwort zeigen</button><button class="kn leise nurjs" id="naechste" hidden>Andere Frage</button></div>
-<div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">{h(q['s'])} · {h(q['t'])}</a></div></div><p class="mehrr"><a href="raten/">Rätselrunde für den Familientisch</a></p></div>
+<div class="knoepfe"><button class="kn nurjs" id="zeig" aria-expanded="false" aria-controls="antwort" hidden>Antwort zeigen</button><button class="kn leise nurjs" id="naechste" hidden>Andere Frage</button><a class="mehrr" href="raten/">Rätselrunde spielen</a></div>
+<div class="antwort" aria-live="polite"><div id="antwort"><p id="loesung">{h(q['a'])}</p><a id="mehr" href="{q['u']}">{h(q['s'])} · {h(q['t'])}</a></div></div></div>
 <div class="treppe"><div class="txt"><h2>Leseplan nach Alter</h2><p>Raten, vorlesen, etwas daraus machen. Ab 10 Jahren auch zum Selberlesen. Tippe auf dein Alter.</p></div>{stufen('leseplan/')}</div></div></div>'''
     felder = ''
     for (g, (t, frage), f) in zip(GRUPPEN, FELDER, (1, 2, 3, 4, 1, 2)):
@@ -139,13 +139,16 @@ def bauen():
     # Leseplan: Übersicht
     zahl = sum(len(r['abschnitte']) for r in R)
     ueb = ''.join(f'<div class="zeile"><div><h3><a href="{a}/">{"Alter " + str(a)}</a></h3><p>{sum(len(r["abschnitte"]) for r in R if r["alter"] == a)} Abschnitte</p></div><ul>' + ''.join(f'<li><a href="{a}/#{r["id"]}">{h(r["titel"])}</a></li>' for r in R if r['alter'] == a) + '</ul></div>' for a in ALTER)
-    seite('leseplan/', 'Leseplan · CLS', band(f'<div id="plansuche" hidden><input type="search" placeholder="Suchen: Name, Ort oder Bibelbuch" aria-label="Leseplan durchsuchen"><p class="stand" aria-live="polite"></p><ul class="treffer"></ul></div><div id="alle">{ueb}</div>') + band(f'''<div class="bibel">{AB.kasten_text(G, '')}{AB.feld(G)}</div>''', 'minze'), 'leseplan',
+    seite('leseplan/', 'Leseplan · CLS', band(f'<div id="plansuche" hidden><input type="search" placeholder="Suchen: Name, Ort, Thema" aria-label="Leseplan durchsuchen"><p class="stand" aria-live="polite"></p><ul class="treffer"></ul></div><div id="alle">{ueb}</div>') + band(f'''<div class="bibel">{AB.kasten_text(G, '')}{AB.feld(G)}</div>''', 'minze'), 'leseplan',
           kopf=titel('', 'Leseplan', f'{zahl} Bibelabschnitte in {len(R)} Reihen, jeder mit einem Rätsel, einem Vers zum Mitnehmen und einer Idee, was man daraus machen kann. Das Alter ist ein Vorschlag.', f'<div class="alter">{stufen("")}</div>', 'mit'))
     # Leseplan: jedes Alter und jeder Abschnitt, Rätselrunde
     WZ = dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht, TEIL=TEIL, streifen=WT.KO.streifen)
     PL.bauen(R, G, ALTER, stufen, {**WZ, 'abend': lade('leseplan')['heute_abend'], 'hier': lambda x, T=BT.lade(): BT.hier(x, T, verse, voll)}); PL.raten(fr, R, WZ)
-    # Suche über alle Abschnitte: Titel, Stellen, Alter, Adresse und die Personen, die vorkommen
-    (Z / 'leseplan.json').write_text(json.dumps([[x['titel'], '; '.join(s['text'] for s in x['stellen'][:2]) + (' …' if len(x['stellen']) > 2 else ''), x['reihe']['alter'], x['adr'][len('leseplan/'):], ' '.join(dict.fromkeys([*(NAME[buch(s)] for s in x['stellen']), *(p['name'] for p in x['wer']), *(o for o, *_ in x['wo'])]))] for x in alle], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # Suche über alle Abschnitte und Lesepfade: Titel, Unterzeile, Adresse, Namen mit Kapiteln («Psalmen 23»), Inhalt
+    def kapitel(s):
+        t = s['text'].split(' ', 1)[1]; n = NAME[buch(s)]; return [n, *(f'{n} {k}' for k in dict.fromkeys(re.findall(r'(\d+),', t) if ',' in t else re.findall(r'\d+', t) if len(BUCH[buch(s)]['verse']) > 1 else ['1']))]
+    def zeile(x): return [x['titel'], '; '.join(s['text'] for s in x['stellen'][:2]) + (' …' if len(x['stellen']) > 2 else '') + f" · Alter {x['reihe']['alter']}", x['adr'][len('leseplan/'):], ' | '.join(dict.fromkeys([*(k for s in x['stellen'] for k in kapitel(s)), *(p['name'] for p in x['wer']), *(o for o, *_ in x['wo'])])), re.sub(r'\[\[.*?\]\]', '', x['inhalt'])]
+    (Z / 'leseplan.json').write_text(json.dumps([*map(zeile, alle), *([k['titel'], 'Lesepfad · ' + k['kurz'], f"../lesepfade/{k['slug']}/", '', k['kurz']] for k in KP)], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # Leseplan: Abdeckung der Bibel
     seite('leseplan/abdeckung/', 'Abdeckung der Bibel · CLS', AB.seite(R, G, NAME, [g[:4] for g in GRUPPEN], band, WT.KO.B), 'leseplan', 'Welche Kapitel der Bibel der CLS-Leseplan von 0 bis 15 Jahren abdeckt',
           titel('<a class="ort" href="../">Leseplan</a>', 'Wie viel Bibel ist das?', '', AB.regler(R), 'mit'))

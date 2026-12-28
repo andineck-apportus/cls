@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.6, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.7, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -188,6 +188,13 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 39. **Niemand bleibt beim Schlimmsten stehen.** Erzählt der Text weiter, erzählt der Eintrag weiter: Der Diener wird gesund, Jesus ist schon in Sicherheit, Petrus wird gefragt, ob er Jesus lieb hat.
 40. **Gleiche Namen werden unterschieden.** Heissen mehrere Personen gleich, sagt ein Hinweis, wer hier gemeint ist und wer nicht.
 41. **Schuld genau benennen.** Wer befiehlt, wer ausführt und wer dagegen ist, steht so da wie im Text. Nie heisst es «die Juden» oder «alle», wo der Text einzelne nennt.
+42. **Vom Nachschlagen zurück zum Lesen.** Jeder Eintrag in der «Welt» führt zu einer Geschichte im Leseplan, wenn es dort eine gibt. Ein Eintrag, der nirgends hinführt, braucht einen guten Grund.
+43. **Wenig zeigen, mehr aufklappen.** Zuoberst steht höchstens ein Dutzend Dinge zur Auswahl. Der Rest kommt auf Antippen.
+44. **Ein Weg erzählt.** Jede Station sagt, was dort geschieht, nicht nur, wer dort war. Ein Ort ohne Geschichte fällt weg.
+45. **Zeit ehrlich angeben.** Eine Jahreszahl steht nur, wo sie breit vertreten ist. Sonst steht da, dass man es nicht weiss.
+46. **Ein Rätsel hat eigene Stellen.** Die Stellen belegen jede Aussage des Rätsels, nicht nur die Lösung.
+47. **Einladen, ohne zu verraten.** Der Satz, der zu einem Buch einlädt, verrät nicht die Antwort der Rate-Frage, zu der er führt.
+48. **Ein Ausschnitt beginnt sauber.** Steht der Bibeltext auf der Seite und beginnt er mitten in einer Rede, stimmen die Anführungszeichen, und fehlende Verse sind erklärt.
 
 ## Ergebnis der ersten Prüfung
 
