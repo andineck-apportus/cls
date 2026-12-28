@@ -11,7 +11,7 @@ FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # wa
 RAETSEL = ('frage', 'antwort', 'fragestelle')   # in den vier Sammlungen, wo sich etwas zum Raten anbietet
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
 FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
-          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'},
+          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}, 'personen-nt': {'id', 'name', 'amt', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'},
           'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
           'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
@@ -157,10 +157,15 @@ for n, X, eigene in (('at-im-nt', D['at-im-nt']['eintraege'], lambda x: x['at'] 
         if 'frage' in x: raetsel(x['id'], x, eigene(x) if n == 'at-im-nt' else [x['fragestelle']])
         elif n != 'at-im-nt': f(x['id'], 'ohne Rate-Frage')
         if n != 'at-im-nt' and 'zeichen' not in x: f(x['id'], 'ohne Zeichen')
-namen = [p['name'] for p in D['aemter']['personen'] + D['aemter']['herrscher']]
-for p in D['aemter']['personen'] + D['aemter']['herrscher']:
+for p in D['personen-nt']['personen']:
+    if len(p['text'].split()) > 32 or not p['stellen'] or any(s['usfm'][:3] not in NT for s in p['stellen']): f(p['id'], 'Text zu lang, ohne Stelle oder Stelle nicht im Neuen Testament')
+    if '147' in p.get('hinweis', '') and 'die Nummer 147 (Schweiz, Tag und Nacht)' not in p['hinweis'].replace('der Nummer', 'die Nummer'): f(p['id'], 'Nummer 147 nicht in der festen Form')
+for x in ('personen-nt',):
+    n = [p['name'] for p in D[x]['personen']]
+    if len(n) != len(set(n)): f(x, 'Name doppelt')
+for p in D['aemter']['personen'] + D['aemter']['herrscher'] + D['personen-nt']['personen']:
     if 'wer_bin_ich' in p:
-        w = p['wer_bin_ich']; vorname = re.split(r'[ ,]', p['name'])[0]
+        w = p['wer_bin_ich']; vorname = re.search(r'[A-ZÄÖÜ][\w-]+', re.sub(r'^(Der|Die|Das) ', '', p['name']))[0]
         if set(w) != {'text', 'stelle', 'stufe'} or w['stufe'] not in ('leicht', 'mittel', 'knifflig') or len(w['text'].split()) > 24 or vorname in w['text']: f(p['id'], f"Wer bin ich: {w['text'][:60]}")
         if not verse(w['stelle']): f(p['id'], 'Wer bin ich ohne Stelle')
 for n in ansicht.ANSICHTEN:

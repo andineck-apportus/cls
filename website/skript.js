@@ -25,11 +25,11 @@ if(F){
 // Entdecken: suchen und nach Teil der Bibel filtern
 const S=$('#suche');
 if(S){
-  const G=$$('.gruppe'),K=$$('.wahl button'),norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  const E=G.flatMap(g=>$$('li',g).map(li=>({li,g,t:norm(li.dataset.t)})));let teil=new URLSearchParams(location.search).get('teil')||'';
+  const G=$$('.gruppe'),K=$$('.wahl button'),norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),anfang=S.dataset.anfang?' ':'',glatt=t=>anfang?norm(t).replace(/[^a-z0-9]+/g,' '):norm(t);   // bei Personen zählt nur der Wortanfang: «Maria» findet nicht «Samaria»
+  const E=G.flatMap(g=>$$('li',g).map(li=>({li,g,t:anfang+glatt(li.dataset.t)})));let teil=new URLSearchParams(location.search).get('teil')||'';
   const los=()=>{
-    const w=norm(S.value).split(/\s+/).filter(Boolean);let z=0;
-    for(const e of E){const ja=(!teil||e.g.id===teil||(e.li.dataset.g||'').split(' ').includes(teil))&&w.every(x=>e.t.includes(x));e.li.hidden=!ja;z+=ja;}
+    const w=glatt(S.value).split(/\s+/).filter(Boolean);let z=0;
+    for(const e of E){const ja=(!teil||e.g.id===teil||(e.li.dataset.g||'').split(' ').includes(teil))&&w.every(x=>e.t.includes(anfang+x));e.li.hidden=!ja;z+=ja;}
     for(const g of G)g.hidden=!$$('li',g).some(li=>!li.hidden);
     for(const k of K)k.setAttribute('aria-pressed',k.dataset.g===teil);
     const bf=$('.bogenfeld');if(bf){teil?bf.dataset.teil=teil:delete bf.dataset.teil;$$('.bo',bf).forEach(b=>b.classList.toggle('an',b.dataset.g===teil));}
@@ -105,7 +105,7 @@ if(ZR)fetch('fragen.json').then(r=>r.json()).then(A=>{
   const zeige=()=>{male3($('.bild',ZR),L[n%L.length].z,'');o.textContent='';auf.hidden=false;};
   auf.onclick=()=>{loese(o,L[n%L.length],'');auf.hidden=true;};$('.neu',ZR).onclick=()=>{n++;zeige();};$$('.nurjs',ZR).forEach(e=>e.hidden=false);zeige();
 }).catch(()=>{});
-// Abdeckung: bis zu welchem Alter, im Plan oder nur, was abgehakt ist
+// Abdeckung: bis zu welchem Alter, im Plan oder nur, was auf diesem Gerät als gelesen abgehakt ist
 const T=$('#abdeckung');
 if(T){
   const {v:V,n:N,a:P}=JSON.parse(T.textContent),K=Object.keys(V),gesamt=K.reduce((s,k)=>s+V[k].reduce((a,b)=>a+b),0),tsd=n=>n<1e4?String(n):String(n).replace(/\B(?=(\d{3})+$)/g,'’');
@@ -127,7 +127,8 @@ if(T){
     for(const k of K){const {i,s}=Z.get(k),L=V[k];let m=0,kap=0;L.forEach((g,c)=>{const e=wo.get(k+'.'+(c+1)),x=e?e.v.size:0,l=e?e.l.size:0,z=n=>!n?0:n===g?10:Math.min(9,Math.max(1,Math.round(10*n/g)));m+=x;kap+=!!x;const p=x>l?Math.min(9,z(l)):z(l);i[c].style.setProperty('--p',p);i[c].style.setProperty('--q',x>l?Math.min(10,Math.max(z(x),p+1)):p);});
       const g=L.reduce((a,b)=>a+b);s.textContent=pro(m,g);const r=R.get(k);r[1].textContent=tsd(m);r[3].textContent=`${kap} von ${L.length}`;}
     for(const x of B){x.classList.toggle('an',+x.dataset.a<=bis);x.setAttribute('aria-pressed',+x.dataset.a===bis);}
-    for(const x of S)x.setAttribute('aria-pressed',x.dataset.s===sicht);$('#l-mehr').hidden=sicht!=='mehr';};
+    for(const x of S)x.setAttribute('aria-pressed',x.dataset.s===sicht);$('#l-mehr').hidden=sicht!=='mehr';$('#l-voll').textContent=sicht==='gelesen'?'gelesen':'Lesetext';$('#l-leer').textContent=sicht==='gelesen'?'noch nicht gelesen':'kommt nicht vor';
+    const E=$('#z-s'),h=P.filter(p=>da.has(p[1])&&p[0]<=bis).length;E.hidden=false;E.innerHTML=sicht==='mehr'?'Alles, was im Leseplan vorkommt, samt den Stellen unter «Mehr dazu».':sicht==='plan'?'Nur die Abschnitte, die der Leseplan zum Lesen vorschlägt.':(h?`Ihr habt im <a href="../">Leseplan</a> ${h===1?'einen Abschnitt':h+' Abschnitte'} abgehakt.`:P.some(p=>da.has(p[1]))?`Bis Alter ${bis} ist noch nichts abgehakt.`:'Hier ist noch nichts abgehakt. Setzt im <a href="../">Leseplan</a> bei einem Abschnitt den Haken, dann füllt sich hier eure Bibel.')+' Die Haken sind nur auf diesem Gerät gespeichert.';};
   for(const b of B)b.onclick=()=>{bis=+b.dataset.a;weg();male();};
   for(const b of S)b.onclick=()=>{sicht=b.dataset.s;weg();male();};
   $('.sicht').hidden=false;
@@ -136,7 +137,7 @@ if(T){
   const weg=()=>{O.hidden=true;fest=null;$$('.kap i.da').forEach(i=>i.classList.remove('da'));};
   const zeigK=(i,halt)=>{
     const li=i.closest('li'),k=li.dataset.b,c=[...i.parentNode.children].indexOf(i)+1,e=wo.get(k+'.'+c),g=V[k][c-1];O.textContent='';
-    const b=document.createElement('b');b.textContent=`${N[k]} ${c}`;O.append(b,e?`${e.v.size} von ${g} Versen${e.v.size>e.l.size?e.l.size?`, davon ${e.v.size-e.l.size} unter «Mehr dazu»`:' unter «Mehr dazu»':''}`:sicht==='gelesen'?'Noch nicht abgehakt':bis<+B.at(-1).dataset.a?`Kommt bis Alter ${bis} nicht vor`:'Kommt im Leseplan nicht vor');
+    const b=document.createElement('b');b.textContent=`${N[k]} ${c}`;O.append(b,e?`${e.v.size} von ${g} Versen${e.v.size>e.l.size?e.l.size?`, davon ${e.v.size-e.l.size} unter «Mehr dazu»`:' unter «Mehr dazu»':''}`:sicht==='gelesen'?'Noch nicht gelesen':bis<+B.at(-1).dataset.a?`Kommt bis Alter ${bis} nicht vor`:'Kommt im Leseplan nicht vor');
     if(e){const u=document.createElement('ul'),T=[...e.t];for(const [id,[a,t,s]] of T.slice(0,6)){const l=document.createElement('li'),x=document.createElement('a');x.href=`../${a}/${s}/`;x.textContent=`Alter ${a}: ${t}`;l.append(x);u.append(l);}if(T.length>6){const l=document.createElement('li');l.textContent=`und ${T.length-6} weitere`;u.append(l);}O.append(u);}
     O.hidden=false;O.style.pointerEvents=halt?'auto':'none';const r=i.getBoundingClientRect(),w=O.offsetWidth,hh=O.offsetHeight,D=document.documentElement;
     O.style.left=Math.max(16,Math.min(D.clientWidth-w-16,r.left+r.width/2-w/2))+scrollX+'px';O.style.top=(r.top>hh+14?r.top-hh-10:r.bottom+10)+scrollY+'px';

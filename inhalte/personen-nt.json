@@ -1,0 +1,3612 @@
+{
+ "titel": "Personen im Neuen Testament",
+ "zweck": "Wer im Neuen Testament vorkommt, der Reihe nach, mit Hilfe bei gleichen Namen.",
+ "stand": "2026-12-28",
+ "personen": [
+  {
+   "id": "N-001",
+   "name": "Jesus",
+   "amt": "Christus, auf Hebräisch Messias",
+   "zeit": "Geburt Jesu",
+   "text": "Um ihn geht es im ganzen Neuen Testament. Er ist Jude, kommt in Betlehem zur Welt, erzählt vom Reich Gottes, heilt Kranke und stirbt am Kreuz. Gott weckt ihn vom Tod auf.",
+   "stellen": [
+    {
+     "text": "Mk 1,1",
+     "usfm": "MRK.1.1"
+    },
+    {
+     "text": "Joh 1,41",
+     "usfm": "JHN.1.41"
+    },
+    {
+     "text": "Lk 2,1–7",
+     "usfm": "LUK.2.1-LUK.2.7"
+    },
+    {
+     "text": "Joh 4,9",
+     "usfm": "JHN.4.9"
+    },
+    {
+     "text": "Mk 1,9–15",
+     "usfm": "MRK.1.9-MRK.1.15"
+    },
+    {
+     "text": "Mk 1,32–34",
+     "usfm": "MRK.1.32-MRK.1.34"
+    },
+    {
+     "text": "Mk 15,33–37",
+     "usfm": "MRK.15.33-MRK.15.37"
+    },
+    {
+     "text": "Apg 2,22–24",
+     "usfm": "ACT.2.22-ACT.2.24"
+    }
+   ],
+   "hinweis": "Christus und Messias heissen beide «der Gesalbte». So nannte man in Israel vor allem den König. Bei der Taufe sagt eine Stimme vom Himmel zu ihm: Du bist mein geliebter Sohn."
+  },
+  {
+   "id": "N-002",
+   "name": "Zacharias",
+   "amt": "Priester",
+   "zeit": "Geburt Jesu",
+   "text": "Im Tempel kündigt ihm der Engel Gabriel einen Sohn an, Johannes den Täufer. Er glaubt es nicht und bleibt stumm, bis das Kind seinen Namen bekommt.",
+   "stellen": [
+    {
+     "text": "Lk 1,5–22",
+     "usfm": "LUK.1.5-LUK.1.22"
+    },
+    {
+     "text": "Lk 1,57–66",
+     "usfm": "LUK.1.57-LUK.1.66"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich kann nicht reden und schreibe den Namen meines Sohnes auf ein Täfelchen. Plötzlich habe ich meine Stimme wieder!",
+    "stelle": {
+     "text": "Lk 1,62–64",
+     "usfm": "LUK.1.62-LUK.1.64"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-003",
+   "name": "Elisabet",
+   "amt": "Mutter von Johannes dem Täufer",
+   "zeit": "Geburt Jesu",
+   "text": "Sie ist schon alt und erwartet ihr erstes Kind. Ihre Verwandte Maria bleibt etwa drei Monate bei ihr. Andere wollen das Kind Zacharias nennen. Sie sagt: Nein, es heisst Johannes!",
+   "stellen": [
+    {
+     "text": "Lk 1,5–7",
+     "usfm": "LUK.1.5-LUK.1.7"
+    },
+    {
+     "text": "Lk 1,24–25",
+     "usfm": "LUK.1.24-LUK.1.25"
+    },
+    {
+     "text": "Lk 1,36",
+     "usfm": "LUK.1.36"
+    },
+    {
+     "text": "Lk 1,39–45",
+     "usfm": "LUK.1.39-LUK.1.45"
+    },
+    {
+     "text": "Lk 1,56–60",
+     "usfm": "LUK.1.56-LUK.1.60"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Maria kommt zur Tür herein und grüsst. Da hüpft das Kind in meinem Bauch vor Freude.",
+    "stelle": {
+     "text": "Lk 1,40–44",
+     "usfm": "LUK.1.40-LUK.1.44"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-004",
+   "name": "Maria, die Mutter Jesu",
+   "amt": "aus Nazaret",
+   "zeit": "Geburt Jesu",
+   "text": "Der Engel Gabriel kündigt ihr Jesus an, und sie sagt: Es soll geschehen, wie du sagst. Sie lobt Gott, steht später beim Kreuz und betet nach Ostern mit den Jüngern.",
+   "stellen": [
+    {
+     "text": "Lk 1,26–38",
+     "usfm": "LUK.1.26-LUK.1.38"
+    },
+    {
+     "text": "Lk 1,46–55",
+     "usfm": "LUK.1.46-LUK.1.55"
+    },
+    {
+     "text": "Lk 2,1–19",
+     "usfm": "LUK.2.1-LUK.2.19"
+    },
+    {
+     "text": "Joh 19,25–27",
+     "usfm": "JHN.19.25-JHN.19.27"
+    },
+    {
+     "text": "Apg 1,14",
+     "usfm": "ACT.1.14"
+    }
+   ],
+   "hinweis": "Maria war ein häufiger Name. In dieser Liste heissen sieben Frauen so. Zwei davon sind vielleicht dieselbe.",
+   "wer_bin_ich": {
+    "text": "Hirten kommen herein und erzählen von Engeln. Ich behalte alles, was sie sagen, in meinem Herzen.",
+    "stelle": {
+     "text": "Lk 2,16–19",
+     "usfm": "LUK.2.16-LUK.2.19"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-005",
+   "name": "Josef, der Mann von Maria",
+   "amt": "Zimmermann",
+   "zeit": "Geburt Jesu",
+   "text": "Er kommt aus der Familie Davids. Viermal hört er im Traum, was er tun soll, und jedes Mal tut er es. Kein Wort von ihm steht in der Bibel.",
+   "stellen": [
+    {
+     "text": "Mt 1,18–25",
+     "usfm": "MAT.1.18-MAT.1.25"
+    },
+    {
+     "text": "Mt 2,13–15",
+     "usfm": "MAT.2.13-MAT.2.15"
+    },
+    {
+     "text": "Mt 2,19–23",
+     "usfm": "MAT.2.19-MAT.2.23"
+    },
+    {
+     "text": "Mt 13,55",
+     "usfm": "MAT.13.55"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Im Traum warnt mich ein Engel. Noch in der Nacht nehme ich das Kind und seine Mutter und fliehe nach Ägypten.",
+    "stelle": {
+     "text": "Mt 2,13–14",
+     "usfm": "MAT.2.13-MAT.2.14"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-159",
+   "name": "Die Hirten von Betlehem",
+   "amt": "hüten in der Nacht ihre Herde",
+   "zeit": "Geburt Jesu",
+   "text": "Ein Engel sagt ihnen, dass der Retter geboren ist. Sie laufen los, finden das Kind in der Futterkrippe und erzählen allen davon.",
+   "stellen": [
+    {
+     "text": "Lk 2,8–20",
+     "usfm": "LUK.2.8-LUK.2.20"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mitten in der Nacht wird es hell um uns, und wir erschrecken. Kurz darauf laufen wir los und suchen ein Kind in einer Futterkrippe.",
+    "stelle": {
+     "text": "Lk 2,8–16",
+     "usfm": "LUK.2.8-LUK.2.16"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-006",
+   "name": "Die Sterndeuter",
+   "amt": "Gelehrte aus dem Osten",
+   "zeit": "Geburt Jesu",
+   "text": "Sie sehen einen Stern, reisen nach Jerusalem und fragen nach dem neugeborenen König der Juden. In Betlehem bringen sie dem Kind Gold, Weihrauch und Myrrhe, ein duftendes Harz.",
+   "stellen": [
+    {
+     "text": "Mt 2,1–12",
+     "usfm": "MAT.2.1-MAT.2.12"
+    }
+   ],
+   "hinweis": "Viele nennen sie die Heiligen Drei Könige. Die Bibel sagt aber weder, dass sie Könige sind, noch wie viele es sind.",
+   "wer_bin_ich": {
+    "text": "Wir kommen von weit her. Als der Stern über dem Kind stehen bleibt, ist unsere Freude riesig.",
+    "stelle": {
+     "text": "Mt 2,1–10",
+     "usfm": "MAT.2.1-MAT.2.10"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-007",
+   "name": "Simeon",
+   "amt": "wartet auf den Messias",
+   "zeit": "Geburt Jesu",
+   "text": "Der Heilige Geist hat ihm gesagt: Bevor du stirbst, wirst du den Christus sehen. Im Tempel nimmt er das Kind Jesus auf die Arme und lobt Gott.",
+   "stellen": [
+    {
+     "text": "Lk 2,25–35",
+     "usfm": "LUK.2.25-LUK.2.35"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Der Heilige Geist hat mir gesagt: Du wirst den Christus noch sehen. Heute halte ich ihn im Tempel auf den Armen!",
+    "stelle": {
+     "text": "Lk 2,26–28",
+     "usfm": "LUK.2.26-LUK.2.28"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-008",
+   "name": "Hanna, Tochter von Penuël",
+   "amt": "Prophetin",
+   "zeit": "Geburt Jesu",
+   "text": "Sie ist sehr alt, seit vielen Jahren Witwe und Tag und Nacht im Tempel. Sie sieht das Kind Jesus, dankt Gott und erzählt allen von ihm, die auf Rettung für Jerusalem warten.",
+   "stellen": [
+    {
+     "text": "Lk 2,36–38",
+     "usfm": "LUK.2.36-LUK.2.38"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin eine alte Prophetin und Tag und Nacht im Tempel. Da sehe ich ein Kind, danke Gott und erzähle von ihm.",
+    "stelle": {
+     "text": "Lk 2,36–38",
+     "usfm": "LUK.2.36-LUK.2.38"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-009",
+   "name": "Herodes der Grosse",
+   "amt": "König von Judäa",
+   "zeit": "Geburt Jesu",
+   "text": "Er regiert, als Jesus zur Welt kommt. Er hört von einem neugeborenen König, erschrickt und lässt in Betlehem kleine Jungen töten. Josef ist mit Maria und Jesus schon geflohen.",
+   "stellen": [
+    {
+     "text": "Mt 2,1–18",
+     "usfm": "MAT.2.1-MAT.2.18"
+    },
+    {
+     "text": "Lk 1,5",
+     "usfm": "LUK.1.5"
+    }
+   ],
+   "hinweis": "In der Bibel heissen mehrere Herrscher Herodes. Er ist der erste. Herodes Antipas ist sein Sohn, Herodes Agrippa I. sein Enkel."
+  },
+  {
+   "id": "N-010",
+   "name": "Augustus",
+   "amt": "Kaiser in Rom",
+   "zeit": "Geburt Jesu",
+   "text": "Er befiehlt, dass sich alle in Listen eintragen lassen. Darum gehen Josef und Maria nach Betlehem.",
+   "stellen": [
+    {
+     "text": "Lk 2,1–5",
+     "usfm": "LUK.2.1-LUK.2.5"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin Kaiser. Auf meinen Befehl lassen sich alle in Listen eintragen, jeder in seiner Stadt. Auch Josef aus Nazaret macht sich auf.",
+    "stelle": {
+     "text": "Lk 2,1–4",
+     "usfm": "LUK.2.1-LUK.2.4"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-011",
+   "name": "Quirinius",
+   "amt": "Statthalter von Syrien",
+   "zeit": "Geburt Jesu",
+   "text": "Er regiert in Syrien für den Kaiser. Lukas nennt ihn, damit man weiss, wann sich Josef und Maria in die Listen eintragen liessen.",
+   "stellen": [
+    {
+     "text": "Lk 2,1–5",
+     "usfm": "LUK.2.1-LUK.2.5"
+    }
+   ]
+  },
+  {
+   "id": "N-012",
+   "name": "Archelaus",
+   "amt": "Herrscher über Judäa",
+   "zeit": "Geburt Jesu",
+   "text": "Sohn und Nachfolger von Herodes dem Grossen. Josef hat Angst, in sein Gebiet zu ziehen. Im Traum erfährt er, was er tun soll, und zieht nach Nazaret.",
+   "stellen": [
+    {
+     "text": "Mt 2,22–23",
+     "usfm": "MAT.2.22-MAT.2.23"
+    }
+   ]
+  },
+  {
+   "id": "N-013",
+   "name": "Johannes der Täufer",
+   "amt": "Prophet, Sohn von Zacharias und Elisabet",
+   "zeit": "Jesus unterwegs",
+   "text": "In der Wüste ruft er die Menschen zur Umkehr und tauft sie im Jordan, auch Jesus. Er sagt: Nach mir kommt einer, der stärker ist. Herodes Antipas lässt ihn töten.",
+   "stellen": [
+    {
+     "text": "Lk 1,13–17",
+     "usfm": "LUK.1.13-LUK.1.17"
+    },
+    {
+     "text": "Mk 1,2–11",
+     "usfm": "MRK.1.2-MRK.1.11"
+    },
+    {
+     "text": "Lk 7,24–28",
+     "usfm": "LUK.7.24-LUK.7.28"
+    },
+    {
+     "text": "Mk 6,17–29",
+     "usfm": "MRK.6.17-MRK.6.29"
+    }
+   ],
+   "hinweis": "Johannes, der Sohn des Zebedäus, ist ein anderer. Er gehört zu den Zwölf.",
+   "wer_bin_ich": {
+    "text": "Ich trage Kamelhaar und einen Ledergürtel. Zum Essen gibt es Heuschrecken und wilden Honig.",
+    "stelle": {
+     "text": "Mk 1,6",
+     "usfm": "MRK.1.6"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-014",
+   "name": "Tiberius",
+   "amt": "Kaiser in Rom",
+   "zeit": "Jesus unterwegs",
+   "text": "Er ist Kaiser, als Johannes der Täufer zu predigen beginnt und Jesus durchs Land zieht. Über den Kaiser sagt Jesus: Gebt ihm, was ihm gehört, und Gott, was Gott gehört.",
+   "stellen": [
+    {
+     "text": "Lk 3,1–3",
+     "usfm": "LUK.3.1-LUK.3.3"
+    },
+    {
+     "text": "Mk 12,13–17",
+     "usfm": "MRK.12.13-MRK.12.17"
+    }
+   ]
+  },
+  {
+   "id": "N-015",
+   "name": "Herodes Antipas",
+   "amt": "Herrscher über Galiläa",
+   "zeit": "Jesus unterwegs",
+   "text": "Ein Sohn von Herodes dem Grossen. Er hört Johannes dem Täufer gern zu und lässt ihn doch töten. Jesus nennt ihn einen Fuchs. Pilatus schickt Jesus zu ihm.",
+   "stellen": [
+    {
+     "text": "Lk 3,1",
+     "usfm": "LUK.3.1"
+    },
+    {
+     "text": "Mk 6,14–29",
+     "usfm": "MRK.6.14-MRK.6.29"
+    },
+    {
+     "text": "Lk 13,31–32",
+     "usfm": "LUK.13.31-LUK.13.32"
+    },
+    {
+     "text": "Lk 23,6–12",
+     "usfm": "LUK.23.6-LUK.23.12"
+    }
+   ],
+   "hinweis": "Die Bibel nennt ihn nur Herodes.",
+   "wer_bin_ich": {
+    "text": "Endlich sehe ich Jesus! Ich hoffe auf ein Wunder und stelle viele Fragen. Er gibt mir keine einzige Antwort.",
+    "stelle": {
+     "text": "Lk 23,8–9",
+     "usfm": "LUK.23.8-LUK.23.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-016",
+   "name": "Herodias",
+   "amt": "Frau von Herodes Antipas",
+   "zeit": "Jesus unterwegs",
+   "text": "Früher war ein Bruder von Herodes ihr Mann. Johannes der Täufer sagt darum, ihre Heirat mit Herodes sei nicht erlaubt. Das trägt sie Johannes nach. Auf ihren Wunsch lässt Herodes ihn töten.",
+   "stellen": [
+    {
+     "text": "Mk 6,17–28",
+     "usfm": "MRK.6.17-MRK.6.28"
+    }
+   ],
+   "hinweis": "Wie ihre Tochter heisst, die vor Herodes tanzt, sagt die Bibel nicht."
+  },
+  {
+   "id": "N-017",
+   "name": "Philippus, Bruder von Herodes Antipas",
+   "amt": "Herrscher im Nordosten",
+   "zeit": "Jesus unterwegs",
+   "text": "Er herrscht über Gebiete nordöstlich vom See Gennesaret. Nach ihm heisst die Stadt Cäsarea Philippi. In dieser Gegend fragt Jesus die Jünger, für wen sie ihn halten.",
+   "stellen": [
+    {
+     "text": "Lk 3,1",
+     "usfm": "LUK.3.1"
+    },
+    {
+     "text": "Mt 16,13–16",
+     "usfm": "MAT.16.13-MAT.16.16"
+    },
+    {
+     "text": "Mk 6,17",
+     "usfm": "MRK.6.17"
+    }
+   ],
+   "hinweis": "Auch der erste Mann von Herodias heisst bei Markus Philippus. Ob er derselbe ist, ist nicht sicher."
+  },
+  {
+   "id": "N-018",
+   "name": "Joses, Judas und Simon",
+   "amt": "Brüder Jesu",
+   "zeit": "Jesus unterwegs",
+   "text": "Markus nennt vier Brüder Jesu: Jakobus und diese drei. Er erwähnt auch Schwestern. Zuerst glauben die Brüder nicht an Jesus. Nach Ostern beten sie mit Maria und den Jüngern.",
+   "stellen": [
+    {
+     "text": "Mk 6,3",
+     "usfm": "MRK.6.3"
+    },
+    {
+     "text": "Mt 13,55–56",
+     "usfm": "MAT.13.55-MAT.13.56"
+    },
+    {
+     "text": "Joh 7,3–5",
+     "usfm": "JHN.7.3-JHN.7.5"
+    },
+    {
+     "text": "Apg 1,14",
+     "usfm": "ACT.1.14"
+    },
+    {
+     "text": "1Kor 9,5",
+     "usfm": "1CO.9.5"
+    }
+   ],
+   "hinweis": "Ob sie Kinder von Maria und Josef sind, Kinder von Josef aus einer früheren Ehe oder nahe Verwandte wie Cousins, sehen die Kirchen verschieden. Joses heisst bei Matthäus Josef."
+  },
+  {
+   "id": "N-019",
+   "name": "Maria aus Magdala",
+   "amt": "Jüngerin",
+   "zeit": "Jesus unterwegs",
+   "text": "Sie ist von sieben bösen Geistern frei geworden und zieht mit Jesus durchs Land. Sie steht beim Kreuz. Am Ostermorgen begegnet ihr Jesus und schickt sie zu den Jüngern.",
+   "stellen": [
+    {
+     "text": "Lk 8,1–3",
+     "usfm": "LUK.8.1-LUK.8.3"
+    },
+    {
+     "text": "Joh 19,25",
+     "usfm": "JHN.19.25"
+    },
+    {
+     "text": "Joh 20,1–18",
+     "usfm": "JHN.20.1-JHN.20.18"
+    }
+   ],
+   "hinweis": "Manche halten sie für die Frau, die Jesus in Lk 7,37–50 die Füsse salbt. Dort steht aber kein Name.",
+   "wer_bin_ich": {
+    "text": "Ich halte ihn für den Gärtner. Da sagt er meinen Namen, und ich weiss, wer er ist!",
+    "stelle": {
+     "text": "Joh 20,15–16",
+     "usfm": "JHN.20.15-JHN.20.16"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-020",
+   "name": "Johanna",
+   "amt": "Jüngerin",
+   "zeit": "Jesus unterwegs",
+   "text": "Ihr Mann Chuzas ist Verwalter bei Herodes Antipas. Sie zieht mit Jesus durchs Land. Am Ostermorgen findet sie mit anderen Frauen das Grab leer, und die Apostel glauben ihnen nicht.",
+   "stellen": [
+    {
+     "text": "Lk 8,1–3",
+     "usfm": "LUK.8.1-LUK.8.3"
+    },
+    {
+     "text": "Lk 24,1–11",
+     "usfm": "LUK.24.1-LUK.24.11"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Mann arbeitet für Herodes. Ich bin mit Jesus unterwegs und helfe mit dem, was mir gehört.",
+    "stelle": {
+     "text": "Lk 8,1–3",
+     "usfm": "LUK.8.1-LUK.8.3"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-021",
+   "name": "Susanna",
+   "amt": "Jüngerin",
+   "zeit": "Jesus unterwegs",
+   "text": "Sie zieht mit Jesus und den Zwölf durchs Land und hilft mit dem, was ihr gehört. Mehr erzählt die Bibel nicht von ihr.",
+   "stellen": [
+    {
+     "text": "Lk 8,1–3",
+     "usfm": "LUK.8.1-LUK.8.3"
+    }
+   ]
+  },
+  {
+   "id": "N-022",
+   "name": "Natanaël",
+   "amt": "Jünger aus Kana",
+   "zeit": "Jesus unterwegs",
+   "text": "Philippus erzählt ihm von Jesus. Er fragt: Kann aus Nazaret etwas Gutes kommen? Dann begegnet er Jesus und sagt: Du bist der Sohn Gottes!",
+   "stellen": [
+    {
+     "text": "Joh 1,45–51",
+     "usfm": "JHN.1.45-JHN.1.51"
+    },
+    {
+     "text": "Joh 21,2",
+     "usfm": "JHN.21.2"
+    }
+   ],
+   "hinweis": "Manche denken, er sei der Apostel Bartholomäus. Sicher ist das nicht.",
+   "wer_bin_ich": {
+    "text": "Jesus sagt zu mir: Ich habe dich schon vorher gesehen, unter dem Feigenbaum. Woher kennt er mich?",
+    "stelle": {
+     "text": "Joh 1,48",
+     "usfm": "JHN.1.48"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-023",
+   "name": "Nikodemus",
+   "amt": "Pharisäer und Ratsherr",
+   "zeit": "Jesus unterwegs",
+   "text": "In der Nacht kommt er zu Jesus und stellt Fragen. Später verlangt er, dass man Jesus anhört, bevor man urteilt. Zum Begräbnis bringt er Myrrhe und Aloe, etwa hundert Pfund.",
+   "stellen": [
+    {
+     "text": "Joh 3,1–10",
+     "usfm": "JHN.3.1-JHN.3.10"
+    },
+    {
+     "text": "Joh 7,50–51",
+     "usfm": "JHN.7.50-JHN.7.51"
+    },
+    {
+     "text": "Joh 19,39–42",
+     "usfm": "JHN.19.39-JHN.19.42"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Es ist Nacht, und ich frage Jesus: Wie kann jemand noch einmal geboren werden, der schon alt ist?",
+    "stelle": {
+     "text": "Joh 3,2–4",
+     "usfm": "JHN.3.2-JHN.3.4"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-024",
+   "name": "Die Frau am Jakobsbrunnen",
+   "amt": "aus Samarien",
+   "zeit": "Jesus unterwegs",
+   "text": "Jesus bittet sie um Wasser, obwohl Juden und Samariter einander sonst meiden. Die beiden reden lange. Dann holt sie die Leute aus der Stadt, und viele glauben an ihn.",
+   "stellen": [
+    {
+     "text": "Joh 4,5–30",
+     "usfm": "JHN.4.5-JHN.4.30"
+    },
+    {
+     "text": "Joh 4,39–42",
+     "usfm": "JHN.4.39-JHN.4.42"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich lasse meinen Wasserkrug stehen, laufe in die Stadt und rufe: Kommt und seht!",
+    "stelle": {
+     "text": "Joh 4,28–29",
+     "usfm": "JHN.4.28-JHN.4.29"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-161",
+   "name": "Der Gelähmte und seine vier Träger",
+   "amt": "kommen durchs Dach",
+   "zeit": "Jesus unterwegs",
+   "text": "Das Haus ist voll. Da decken die vier das Dach ab und lassen ihn auf seiner Matte hinunter. Jesus vergibt ihm und heilt ihn.",
+   "stellen": [
+    {
+     "text": "Mk 2,1–12",
+     "usfm": "MRK.2.1-MRK.2.12"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Vor lauter Leuten kommen wir nicht zu Jesus hinein. Also steigen wir aufs Dach und machen ein Loch!",
+    "stelle": {
+     "text": "Mk 2,2–4",
+     "usfm": "MRK.2.2-MRK.2.4"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-025",
+   "name": "Der Hauptmann von Kafarnaum",
+   "amt": "Offizier",
+   "zeit": "Jesus unterwegs",
+   "text": "Er ist kein Jude, hat aber eine Synagoge gebaut. Sein Diener ist schwer krank. Der Hauptmann sagt: Ein Wort von Jesus genügt. Jesus staunt über seinen Glauben, und der Diener wird gesund.",
+   "stellen": [
+    {
+     "text": "Mt 8,5–13",
+     "usfm": "MAT.8.5-MAT.8.13"
+    },
+    {
+     "text": "Lk 7,1–10",
+     "usfm": "LUK.7.1-LUK.7.10"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Jesus muss nicht einmal in mein Haus kommen. Ein Wort genügt, dann wird mein Diener gesund.",
+    "stelle": {
+     "text": "Mt 8,8",
+     "usfm": "MAT.8.8"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-026",
+   "name": "Simon, der Pharisäer",
+   "amt": "Gastgeber",
+   "zeit": "Jesus unterwegs",
+   "text": "Er lädt Jesus zum Essen ein. Eine Frau weint über den Füssen von Jesus und salbt sie. Simon denkt schlecht über sie, aber Jesus nimmt sie in Schutz.",
+   "stellen": [
+    {
+     "text": "Lk 7,36–50",
+     "usfm": "LUK.7.36-LUK.7.50"
+    }
+   ],
+   "hinweis": "Eine ähnliche Geschichte spielt in Betanien, im Haus von Simon, dem Aussätzigen (Mk 14,3–9).",
+   "wer_bin_ich": {
+    "text": "Ich bin Pharisäer, und Jesus isst bei mir. Er fragt: Zweien werden die Schulden geschenkt, einem viel, einem wenig. Wer liebt mehr?",
+    "stelle": {
+     "text": "Lk 7,36–43",
+     "usfm": "LUK.7.36-LUK.7.43"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-027",
+   "name": "Jairus",
+   "amt": "Vorsteher einer Synagoge",
+   "zeit": "Jesus unterwegs",
+   "text": "Seine zwölfjährige Tochter ist todkrank, und er holt Jesus. Unterwegs heisst es, sie sei tot. Jesus geht trotzdem weiter, nimmt sie bei der Hand, und sie steht auf.",
+   "stellen": [
+    {
+     "text": "Mk 5,22–24",
+     "usfm": "MRK.5.22-MRK.5.24"
+    },
+    {
+     "text": "Mk 5,35–43",
+     "usfm": "MRK.5.35-MRK.5.43"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich leite die Synagoge. Jesus nimmt meine Tochter bei der Hand. Sie steht auf, geht herum und soll etwas zu essen bekommen!",
+    "stelle": {
+     "text": "Mk 5,35–43",
+     "usfm": "MRK.5.35-MRK.5.43"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-160",
+   "name": "Die Frau, die den Mantel berührt",
+   "amt": "seit zwölf Jahren krank",
+   "zeit": "Jesus unterwegs",
+   "text": "Kein Arzt kann ihr helfen. Von hinten berührt sie den Mantel von Jesus und wird gesund. Er sagt zu ihr: Tochter, dein Glaube hat dich gerettet.",
+   "stellen": [
+    {
+     "text": "Mk 5,25–34",
+     "usfm": "MRK.5.25-MRK.5.34"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Im Gedränge berühre ich von hinten einen Mantel. Sofort dreht sich Jesus um und fragt, wer das war.",
+    "stelle": {
+     "text": "Mk 5,27–30",
+     "usfm": "MRK.5.27-MRK.5.30"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-028",
+   "name": "Der Junge mit den Broten",
+   "amt": "hat etwas zu essen dabei",
+   "zeit": "Jesus unterwegs",
+   "text": "Fünf Gerstenbrote und zwei Fische hat er. Jesus dankt, teilt aus, und über fünftausend Menschen werden satt.",
+   "stellen": [
+    {
+     "text": "Joh 6,5–13",
+     "usfm": "JHN.6.5-JHN.6.13"
+    },
+    {
+     "text": "Mt 14,21",
+     "usfm": "MAT.14.21"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Fünf Brote und zwei Fische habe ich dabei. Am Schluss sind alle satt, und zwölf Körbe bleiben übrig!",
+    "stelle": {
+     "text": "Joh 6,9–13",
+     "usfm": "JHN.6.9-JHN.6.13"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-029",
+   "name": "Die Frau aus Syrophönizien",
+   "amt": "Mutter aus der Gegend von Tyrus",
+   "zeit": "Jesus unterwegs",
+   "text": "Ein böser Geist plagt ihre Tochter. Jesus sagt, zuerst sei Israel an der Reihe. Sie gibt nicht auf und antwortet ihm. Wegen dieser Antwort wird das Kind gesund.",
+   "stellen": [
+    {
+     "text": "Mk 7,24–30",
+     "usfm": "MRK.7.24-MRK.7.30"
+    },
+    {
+     "text": "Mt 15,21–28",
+     "usfm": "MAT.15.21-MAT.15.28"
+    }
+   ],
+   "hinweis": "Matthäus nennt sie eine Kanaaniterin.",
+   "wer_bin_ich": {
+    "text": "Ich sage zu Jesus: Aber auch die Hunde unter dem Tisch fressen von den Krümeln der Kinder!",
+    "stelle": {
+     "text": "Mk 7,28",
+     "usfm": "MRK.7.28"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-030",
+   "name": "Der Mann, der blind geboren wurde",
+   "amt": "Bettler in Jerusalem",
+   "zeit": "Jesus unterwegs",
+   "text": "Jesus sagt: Weder er noch seine Eltern sind an der Blindheit schuld. Dann heilt er ihn. Viele fragen ihn aus, und er bleibt dabei: Ich war blind, und jetzt sehe ich.",
+   "stellen": [
+    {
+     "text": "Joh 9,1–38",
+     "usfm": "JHN.9.1-JHN.9.38"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Jesus streicht mir Teig aus Erde und Spucke auf die Augen. Ich wasche mich im Teich, und jetzt sehe ich!",
+    "stelle": {
+     "text": "Joh 9,6–7",
+     "usfm": "JHN.9.6-JHN.9.7"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-031",
+   "name": "Marta",
+   "amt": "Schwester von Maria und Lazarus",
+   "zeit": "Jesus unterwegs",
+   "text": "Sie nimmt Jesus in ihr Haus auf. Als ihr Bruder gestorben ist, sagt sie zu Jesus: Ich glaube, dass du der Christus bist.",
+   "stellen": [
+    {
+     "text": "Lk 10,38–42",
+     "usfm": "LUK.10.38-LUK.10.42"
+    },
+    {
+     "text": "Joh 11,17–27",
+     "usfm": "JHN.11.17-JHN.11.27"
+    },
+    {
+     "text": "Joh 12,1–2",
+     "usfm": "JHN.12.1-JHN.12.2"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich habe alle Hände voll zu tun, und meine Schwester sitzt einfach da und hört zu!",
+    "stelle": {
+     "text": "Lk 10,39–40",
+     "usfm": "LUK.10.39-LUK.10.40"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-032",
+   "name": "Maria aus Betanien",
+   "amt": "Schwester von Marta und Lazarus",
+   "zeit": "Jesus unterwegs",
+   "text": "Sie setzt sich zu Jesus und hört zu. Als sie um ihren Bruder weint, weint auch Jesus. Später salbt sie seine Füsse mit teurem Öl.",
+   "stellen": [
+    {
+     "text": "Lk 10,38–42",
+     "usfm": "LUK.10.38-LUK.10.42"
+    },
+    {
+     "text": "Joh 11,28–35",
+     "usfm": "JHN.11.28-JHN.11.35"
+    },
+    {
+     "text": "Joh 12,1–8",
+     "usfm": "JHN.12.1-JHN.12.8"
+    }
+   ],
+   "hinweis": "Früher hielten manche sie und Maria aus Magdala für dieselbe Frau. Die Bibel sagt das nicht.",
+   "wer_bin_ich": {
+    "text": "Das ganze Haus duftet nach dem Öl, mit dem ich Jesus die Füsse gesalbt habe.",
+    "stelle": {
+     "text": "Joh 12,3",
+     "usfm": "JHN.12.3"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-033",
+   "name": "Lazarus aus Betanien",
+   "amt": "Bruder von Marta und Maria, Freund von Jesus",
+   "zeit": "Jesus unterwegs",
+   "text": "Er ist schon vier Tage tot, da ruft Jesus ihn aus dem Grab, und er lebt.",
+   "stellen": [
+    {
+     "text": "Joh 11,1–44",
+     "usfm": "JHN.11.1-JHN.11.44"
+    },
+    {
+     "text": "Joh 12,1–2",
+     "usfm": "JHN.12.1-JHN.12.2"
+    }
+   ],
+   "hinweis": "Der arme Lazarus in Lk 16,19–31 ist ein anderer. Er kommt in einer Geschichte vor, die Jesus erzählt.",
+   "wer_bin_ich": {
+    "text": "Jesus ruft laut: Komm heraus! Und ich komme, noch ganz in Tücher gewickelt.",
+    "stelle": {
+     "text": "Joh 11,43–44",
+     "usfm": "JHN.11.43-JHN.11.44"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-034",
+   "name": "Bartimäus",
+   "amt": "blinder Bettler in Jericho",
+   "zeit": "Jesus unterwegs",
+   "text": "Viele wollen, dass er still ist. Er ruft weiter nach Jesus. Jesus heilt ihn, und er geht mit ihm.",
+   "stellen": [
+    {
+     "text": "Mk 10,46–52",
+     "usfm": "MRK.10.46-MRK.10.52"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Sei still, sagen viele. Ich rufe noch lauter! Dann werfe ich meinen Mantel weg und springe auf.",
+    "stelle": {
+     "text": "Mk 10,48–50",
+     "usfm": "MRK.10.48-MRK.10.50"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-035",
+   "name": "Zachäus",
+   "amt": "oberster Zöllner in Jericho",
+   "zeit": "Jesus unterwegs",
+   "text": "Jesus will bei ihm zu Gast sein, und viele ärgern sich. Zachäus sagt: Die Hälfte gebe ich den Armen. Habe ich jemandem zu viel abgenommen, gebe ich es vierfach zurück.",
+   "stellen": [
+    {
+     "text": "Lk 19,1–10",
+     "usfm": "LUK.19.1-LUK.19.10"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin zu klein und sehe nichts. Also renne ich voraus und klettere auf einen Baum.",
+    "stelle": {
+     "text": "Lk 19,3–4",
+     "usfm": "LUK.19.3-LUK.19.4"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-036",
+   "name": "Simon, der Aussätzige",
+   "amt": "Gastgeber in Betanien",
+   "zeit": "Jesus unterwegs",
+   "text": "In seinem Haus giesst eine Frau kostbares Öl über den Kopf von Jesus. Einige schimpfen, aber Jesus sagt: Von ihr wird man in der ganzen Welt erzählen.",
+   "stellen": [
+    {
+     "text": "Mk 14,3–9",
+     "usfm": "MRK.14.3-MRK.14.9"
+    }
+   ],
+   "hinweis": "Aussatz ist ein altes Wort für schwere Hautkrankheiten. Eine ähnliche Geschichte spielt im Haus von Simon, dem Pharisäer (Lk 7,36–50)."
+  },
+  {
+   "id": "N-037",
+   "name": "Die arme Witwe im Tempel",
+   "amt": "gibt alles",
+   "zeit": "Jesus unterwegs",
+   "text": "Reiche geben viel, sie gibt zwei kleine Münzen. Mehr hat sie nicht. Jesus sagt: Sie hat mehr gegeben als alle.",
+   "stellen": [
+    {
+     "text": "Mk 12,41–44",
+     "usfm": "MRK.12.41-MRK.12.44"
+    },
+    {
+     "text": "Lk 21,1–4",
+     "usfm": "LUK.21.1-LUK.21.4"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich werfe zwei winzige Münzen ein. Jesus sagt, das sei mehr als alles, was die anderen gegeben haben.",
+    "stelle": {
+     "text": "Mk 12,42–44",
+     "usfm": "MRK.12.42-MRK.12.44"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-038",
+   "name": "Simon Petrus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Ein Fischer. Jesus nennt ihn Petrus, das heisst «Fels». Dreimal sagt er, dass er Jesus nicht kennt. Nach Ostern fragt Jesus dreimal: Hast du mich lieb? An Pfingsten erzählt er von Jesus.",
+   "stellen": [
+    {
+     "text": "Mk 1,16–18",
+     "usfm": "MRK.1.16-MRK.1.18"
+    },
+    {
+     "text": "Joh 1,42",
+     "usfm": "JHN.1.42"
+    },
+    {
+     "text": "Mt 16,15–18",
+     "usfm": "MAT.16.15-MAT.16.18"
+    },
+    {
+     "text": "Lk 22,54–62",
+     "usfm": "LUK.22.54-LUK.22.62"
+    },
+    {
+     "text": "Joh 21,15–17",
+     "usfm": "JHN.21.15-JHN.21.17"
+    },
+    {
+     "text": "Apg 2,14–24",
+     "usfm": "ACT.2.14-ACT.2.24"
+    },
+    {
+     "text": "Gal 2,9",
+     "usfm": "GAL.2.9"
+    }
+   ],
+   "hinweis": "Paulus nennt ihn meist Kephas. Das ist derselbe Name auf Aramäisch.",
+   "wer_bin_ich": {
+    "text": "Ich steige aus dem Boot und gehe auf dem Wasser! Dann sehe ich den Wind, bekomme Angst und sinke.",
+    "stelle": {
+     "text": "Mt 14,29–30",
+     "usfm": "MAT.14.29-MAT.14.30"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-039",
+   "name": "Andreas",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Ein Fischer und der Bruder von Simon Petrus. Zuerst ist er ein Jünger von Johannes dem Täufer. Dann lernt er Jesus kennen und bringt seinen Bruder zu ihm.",
+   "stellen": [
+    {
+     "text": "Joh 1,35–42",
+     "usfm": "JHN.1.35-JHN.1.42"
+    },
+    {
+     "text": "Mk 1,16–18",
+     "usfm": "MRK.1.16-MRK.1.18"
+    },
+    {
+     "text": "Joh 6,8–9",
+     "usfm": "JHN.6.8-JHN.6.9"
+    },
+    {
+     "text": "Joh 12,20–22",
+     "usfm": "JHN.12.20-JHN.12.22"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich sage zu Jesus: Da ist ein Junge mit fünf Broten und zwei Fischen. Aber was ist das für so viele?",
+    "stelle": {
+     "text": "Joh 6,8–9",
+     "usfm": "JHN.6.8-JHN.6.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-040",
+   "name": "Jakobus, Sohn des Zebedäus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Ein Fischer und der Bruder von Johannes. Jesus nennt die beiden «Donnersöhne». Sie bitten um die Plätze gleich neben ihm. Später lässt König Herodes Agrippa Jakobus töten.",
+   "stellen": [
+    {
+     "text": "Mk 1,19–20",
+     "usfm": "MRK.1.19-MRK.1.20"
+    },
+    {
+     "text": "Mk 3,17",
+     "usfm": "MRK.3.17"
+    },
+    {
+     "text": "Mk 10,35–41",
+     "usfm": "MRK.10.35-MRK.10.41"
+    },
+    {
+     "text": "Apg 12,1–2",
+     "usfm": "ACT.12.1-ACT.12.2"
+    }
+   ],
+   "hinweis": "Jakobus, der Bruder Jesu, ist ein anderer. Er leitet später die Gemeinde in Jerusalem."
+  },
+  {
+   "id": "N-041",
+   "name": "Johannes, Sohn des Zebedäus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Ein Fischer und der Bruder von Jakobus. Die beiden und Petrus sind dabei, wenn Jesus nur drei mitnimmt. Paulus zählt Johannes zu den «Säulen» der Gemeinde in Jerusalem.",
+   "stellen": [
+    {
+     "text": "Mk 1,19–20",
+     "usfm": "MRK.1.19-MRK.1.20"
+    },
+    {
+     "text": "Mk 5,37",
+     "usfm": "MRK.5.37"
+    },
+    {
+     "text": "Mk 9,2",
+     "usfm": "MRK.9.2"
+    },
+    {
+     "text": "Mk 14,33",
+     "usfm": "MRK.14.33"
+    },
+    {
+     "text": "Apg 3,1–8",
+     "usfm": "ACT.3.1-ACT.3.8"
+    },
+    {
+     "text": "Gal 2,9",
+     "usfm": "GAL.2.9"
+    }
+   ],
+   "hinweis": "Die alte Kirche hielt ihn für den Jünger, den Jesus liebte, und für den Verfasser des Johannesevangeliums. Das Evangelium selbst nennt keinen Namen."
+  },
+  {
+   "id": "N-042",
+   "name": "Philippus, der Apostel",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er kommt aus Betsaida, wie Petrus und Andreas. Er erzählt Natanaël von Jesus. Als Natanaël zweifelt, sagt Philippus: Komm und sieh!",
+   "stellen": [
+    {
+     "text": "Joh 1,43–46",
+     "usfm": "JHN.1.43-JHN.1.46"
+    },
+    {
+     "text": "Joh 6,5–7",
+     "usfm": "JHN.6.5-JHN.6.7"
+    },
+    {
+     "text": "Joh 12,20–22",
+     "usfm": "JHN.12.20-JHN.12.22"
+    },
+    {
+     "text": "Joh 14,8–9",
+     "usfm": "JHN.14.8-JHN.14.9"
+    }
+   ],
+   "hinweis": "Philippus, der dem Mann aus Äthiopien begegnet, ist ein anderer. Er gehört zu den Sieben (Apg 6,5).",
+   "wer_bin_ich": {
+    "text": "Jesus fragt mich, wo wir Brot kaufen sollen. Ich rechne: Sogar Brot für zweihundert Silbermünzen reicht nicht für so viele!",
+    "stelle": {
+     "text": "Joh 6,5–7",
+     "usfm": "JHN.6.5-JHN.6.7"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-043",
+   "name": "Bartholomäus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er steht in allen vier Listen der Zwölf. Jesus schickt ihn mit den anderen los, um Kranke zu heilen. Mehr erzählt die Bibel nicht von ihm.",
+   "stellen": [
+    {
+     "text": "Mt 10,1–8",
+     "usfm": "MAT.10.1-MAT.10.8"
+    },
+    {
+     "text": "Mk 3,18",
+     "usfm": "MRK.3.18"
+    },
+    {
+     "text": "Lk 6,14",
+     "usfm": "LUK.6.14"
+    },
+    {
+     "text": "Apg 1,13",
+     "usfm": "ACT.1.13"
+    }
+   ],
+   "hinweis": "Manche denken, er sei Natanaël, weil beide zusammen mit Philippus genannt werden. Sicher ist das nicht."
+  },
+  {
+   "id": "N-044",
+   "name": "Matthäus",
+   "amt": "Zöllner und Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er sitzt am Zoll und nimmt Abgaben ein. Jesus ruft ihn, und er geht mit. Danach essen viele Zöllner mit Jesus, und einige finden das falsch.",
+   "stellen": [
+    {
+     "text": "Mt 9,9–13",
+     "usfm": "MAT.9.9-MAT.9.13"
+    },
+    {
+     "text": "Mt 10,3",
+     "usfm": "MAT.10.3"
+    },
+    {
+     "text": "Mk 2,13–17",
+     "usfm": "MRK.2.13-MRK.2.17"
+    },
+    {
+     "text": "Lk 5,27–32",
+     "usfm": "LUK.5.27-LUK.5.32"
+    }
+   ],
+   "hinweis": "Bei Markus und Lukas heisst der Zöllner in dieser Geschichte Levi. Viele denken, dass beide derselbe sind. Ausdrücklich sagt es die Bibel nicht.",
+   "wer_bin_ich": {
+    "text": "Ich sitze am Zoll. Jesus sagt: Folge mir! Ich stehe auf und gehe mit.",
+    "stelle": {
+     "text": "Mt 9,9",
+     "usfm": "MAT.9.9"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-045",
+   "name": "Thomas",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er heisst auch «Zwilling». Er will erst glauben, wenn er Jesus selbst sieht. Acht Tage später steht Jesus vor ihm, und Thomas sagt: Mein Herr und mein Gott!",
+   "stellen": [
+    {
+     "text": "Joh 11,16",
+     "usfm": "JHN.11.16"
+    },
+    {
+     "text": "Joh 14,5–6",
+     "usfm": "JHN.14.5-JHN.14.6"
+    },
+    {
+     "text": "Joh 20,24–29",
+     "usfm": "JHN.20.24-JHN.20.29"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Die anderen haben Jesus gesehen, nur ich war nicht da. Das glaube ich erst, wenn ich es selber sehe!",
+    "stelle": {
+     "text": "Joh 20,24–25",
+     "usfm": "JHN.20.24-JHN.20.25"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-046",
+   "name": "Jakobus, Sohn des Alphäus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er steht in allen vier Listen der Zwölf. Mehr weiss man nicht sicher von ihm.",
+   "stellen": [
+    {
+     "text": "Mt 10,3",
+     "usfm": "MAT.10.3"
+    },
+    {
+     "text": "Mk 3,18",
+     "usfm": "MRK.3.18"
+    },
+    {
+     "text": "Lk 6,15",
+     "usfm": "LUK.6.15"
+    },
+    {
+     "text": "Apg 1,13",
+     "usfm": "ACT.1.13"
+    }
+   ],
+   "hinweis": "Manche denken, er sei Jakobus der Kleine (Mk 15,40) oder Jakobus, der Bruder Jesu. Sicher ist das nicht."
+  },
+  {
+   "id": "N-047",
+   "name": "Thaddäus",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "So nennen ihn Matthäus und Markus. Bei Lukas steht an seiner Stelle Judas, der Sohn des Jakobus. Viele denken, dass beide derselbe sind.",
+   "stellen": [
+    {
+     "text": "Mt 10,3",
+     "usfm": "MAT.10.3"
+    },
+    {
+     "text": "Mk 3,18",
+     "usfm": "MRK.3.18"
+    },
+    {
+     "text": "Lk 6,16",
+     "usfm": "LUK.6.16"
+    },
+    {
+     "text": "Joh 14,22",
+     "usfm": "JHN.14.22"
+    },
+    {
+     "text": "Apg 1,13",
+     "usfm": "ACT.1.13"
+    }
+   ],
+   "hinweis": "Im Johannesevangelium stellt ein Judas, «nicht der Iskariot», Jesus eine Frage. Vielleicht ist er es."
+  },
+  {
+   "id": "N-048",
+   "name": "Simon, der Zelot",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "«Zelot» heisst Eiferer: jemand, der sich mit ganzer Kraft für etwas einsetzt. Mehr erzählt die Bibel nicht von ihm.",
+   "stellen": [
+    {
+     "text": "Mt 10,4",
+     "usfm": "MAT.10.4"
+    },
+    {
+     "text": "Mk 3,18",
+     "usfm": "MRK.3.18"
+    },
+    {
+     "text": "Lk 6,15",
+     "usfm": "LUK.6.15"
+    },
+    {
+     "text": "Apg 1,13",
+     "usfm": "ACT.1.13"
+    }
+   ],
+   "hinweis": "Matthäus und Markus nennen ihn «Kananäer». Das ist dasselbe Wort auf Aramäisch."
+  },
+  {
+   "id": "N-049",
+   "name": "Judas Iskariot",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er gehört zu den Zwölf und verwaltet die Kasse. Für dreissig Silberstücke verrät er Jesus. Jesus sagt bei der Verhaftung «Freund» zu ihm. Judas bereut es danach und bringt das Geld zurück.",
+   "stellen": [
+    {
+     "text": "Joh 12,4–6",
+     "usfm": "JHN.12.4-JHN.12.6"
+    },
+    {
+     "text": "Mt 26,14–16",
+     "usfm": "MAT.26.14-MAT.26.16"
+    },
+    {
+     "text": "Mt 26,47–50",
+     "usfm": "MAT.26.47-MAT.26.50"
+    },
+    {
+     "text": "Mt 27,3–4",
+     "usfm": "MAT.27.3-MAT.27.4"
+    }
+   ],
+   "hinweis": "In Mt 27,5 nimmt er sich das Leben. Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "N-050",
+   "name": "Matthias",
+   "amt": "Apostel",
+   "zeit": "Die Zwölf",
+   "text": "Er war bei Jesus, seit Johannes der Täufer taufte. Nach Ostern kommt er für Judas Iskariot zu den Zwölf. Die anderen beten: Herr, zeig uns, wen du gewählt hast! Dann losen sie.",
+   "stellen": [
+    {
+     "text": "Apg 1,21–26",
+     "usfm": "ACT.1.21-ACT.1.26"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Zwei Namen stehen zur Wahl. Die anderen beten und werfen das Los, und es fällt auf mich!",
+    "stelle": {
+     "text": "Apg 1,23–26",
+     "usfm": "ACT.1.23-ACT.1.26"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-051",
+   "name": "Hannas",
+   "amt": "Hohepriester",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er war früher Hohepriester und ist der Schwiegervater von Kajafas. Nach der Verhaftung wird Jesus zuerst zu ihm gebracht. Er schickt ihn gefesselt zu Kajafas.",
+   "stellen": [
+    {
+     "text": "Lk 3,2",
+     "usfm": "LUK.3.2"
+    },
+    {
+     "text": "Joh 18,12–24",
+     "usfm": "JHN.18.12-JHN.18.24"
+    },
+    {
+     "text": "Apg 4,6",
+     "usfm": "ACT.4.6"
+    }
+   ]
+  },
+  {
+   "id": "N-052",
+   "name": "Kajafas",
+   "amt": "Hohepriester",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er leitet den Hohen Rat, das oberste Gericht in Jerusalem. Dort hat man Angst vor den Römern. Er sagt: Besser stirbt einer als das ganze Volk. Bei ihm wird Jesus verurteilt.",
+   "stellen": [
+    {
+     "text": "Joh 11,47–53",
+     "usfm": "JHN.11.47-JHN.11.53"
+    },
+    {
+     "text": "Mt 26,57–66",
+     "usfm": "MAT.26.57-MAT.26.66"
+    },
+    {
+     "text": "Joh 18,24",
+     "usfm": "JHN.18.24"
+    }
+   ],
+   "hinweis": "Nicht alle im Rat sind dafür: Josef von Arimatäa stimmt nicht zu (Lk 23,50–51)."
+  },
+  {
+   "id": "N-053",
+   "name": "Malchus",
+   "amt": "Knecht des Hohepriesters",
+   "zeit": "Kreuz und Ostern",
+   "text": "Bei der Verhaftung schlägt Petrus ihm das rechte Ohr ab. Lukas erzählt, dass Jesus ihn heilt, nennt aber keinen Namen.",
+   "stellen": [
+    {
+     "text": "Joh 18,10–11",
+     "usfm": "JHN.18.10-JHN.18.11"
+    },
+    {
+     "text": "Lk 22,50–51",
+     "usfm": "LUK.22.50-LUK.22.51"
+    }
+   ]
+  },
+  {
+   "id": "N-156",
+   "name": "Der junge Mann im Leinentuch",
+   "amt": "geht Jesus nach",
+   "zeit": "Kreuz und Ostern",
+   "text": "Als Jesus verhaftet wird, packt man auch ihn. Er lässt das Tuch zurück und rennt nackt davon. Wie er heisst, sagt Markus nicht.",
+   "stellen": [
+    {
+     "text": "Mk 14,51–52",
+     "usfm": "MRK.14.51-MRK.14.52"
+    }
+   ]
+  },
+  {
+   "id": "N-054",
+   "name": "Pontius Pilatus",
+   "amt": "Statthalter von Judäa",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er regiert Judäa für den Kaiser in Rom. Dreimal sagt er, dass Jesus unschuldig ist. Trotzdem lässt er ihn kreuzigen, weil er die Menge zufriedenstellen will.",
+   "stellen": [
+    {
+     "text": "Lk 23,1–25",
+     "usfm": "LUK.23.1-LUK.23.25"
+    },
+    {
+     "text": "Mk 15,15",
+     "usfm": "MRK.15.15"
+    },
+    {
+     "text": "Mt 27,11–26",
+     "usfm": "MAT.27.11-MAT.27.26"
+    },
+    {
+     "text": "Joh 18,28–19,16",
+     "usfm": "JHN.18.28-JHN.19.16"
+    }
+   ],
+   "hinweis": "Kreuzigen ist eine römische Strafe. Den Befehl dazu gibt Pilatus (Joh 19,10; Mk 15,15).",
+   "wer_bin_ich": {
+    "text": "Vor allen Leuten wasche ich mir die Hände und sage: Ich bin nicht schuld daran!",
+    "stelle": {
+     "text": "Mt 27,24",
+     "usfm": "MAT.27.24"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-055",
+   "name": "Die Frau von Pilatus",
+   "amt": "hat geträumt",
+   "zeit": "Kreuz und Ostern",
+   "text": "Sie hat schlimm von Jesus geträumt. Während ihr Mann über ihn zu Gericht sitzt, lässt sie ihm sagen: Lass diesen gerechten Mann in Ruhe!",
+   "stellen": [
+    {
+     "text": "Mt 27,19",
+     "usfm": "MAT.27.19"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Mann sitzt gerade zu Gericht. Ich lasse ihm sagen: Heute habe ich schlimm geträumt, und es ging um diesen Jesus!",
+    "stelle": {
+     "text": "Mt 27,19",
+     "usfm": "MAT.27.19"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-056",
+   "name": "Barabbas",
+   "amt": "Gefangener",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er sitzt im Gefängnis, wegen eines Aufstands, bei dem jemand getötet wurde. Führende Priester bringen eine Menge dazu, ihn freizuverlangen. Pilatus lässt ihn frei und Jesus kreuzigen.",
+   "stellen": [
+    {
+     "text": "Mk 15,6–15",
+     "usfm": "MRK.15.6-MRK.15.15"
+    },
+    {
+     "text": "Lk 23,18–25",
+     "usfm": "LUK.23.18-LUK.23.25"
+    }
+   ]
+  },
+  {
+   "id": "N-057",
+   "name": "Simon von Kyrene",
+   "amt": "trägt das Kreuz",
+   "zeit": "Kreuz und Ostern",
+   "text": "Soldaten zwingen ihn, das Kreuz von Jesus zu tragen. Er ist der Vater von Alexander und Rufus.",
+   "stellen": [
+    {
+     "text": "Mk 15,16–21",
+     "usfm": "MRK.15.16-MRK.15.21"
+    },
+    {
+     "text": "Lk 23,26",
+     "usfm": "LUK.23.26"
+    }
+   ],
+   "hinweis": "Kyrene lag im heutigen Libyen.",
+   "wer_bin_ich": {
+    "text": "Ich komme vom Feld und will nur vorbei. Da zwingen sie mich, ein Kreuz zu tragen, das nicht meines ist.",
+    "stelle": {
+     "text": "Mk 15,21",
+     "usfm": "MRK.15.21"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-155",
+   "name": "Der Verbrecher neben Jesus",
+   "amt": "wird auch gekreuzigt",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er sagt, dass Jesus nichts Unrechtes getan hat, und bittet: Denk an mich! Jesus verspricht ihm: Heute wirst du mit mir im Paradies sein.",
+   "stellen": [
+    {
+     "text": "Lk 23,39–43",
+     "usfm": "LUK.23.39-LUK.23.43"
+    }
+   ]
+  },
+  {
+   "id": "N-058",
+   "name": "Maria, Frau des Klopas",
+   "amt": "steht beim Kreuz",
+   "zeit": "Kreuz und Ostern",
+   "text": "Beim Kreuz stehen drei Frauen, die Maria heissen: die Mutter von Jesus, Maria aus Magdala und sie.",
+   "stellen": [
+    {
+     "text": "Joh 19,25",
+     "usfm": "JHN.19.25"
+    }
+   ],
+   "hinweis": "Joh 19,25 nennt auch eine Schwester von Jesu Mutter. Ob sie das ist oder eine vierte Frau, ist offen. Vielleicht ist sie auch die Mutter von Jakobus und Joses."
+  },
+  {
+   "id": "N-059",
+   "name": "Maria, Mutter von Jakobus und Joses",
+   "amt": "Jüngerin",
+   "zeit": "Kreuz und Ostern",
+   "text": "Sie sieht, wo Jesus begraben wird. Am Ostermorgen geht sie mit wohlriechendem Öl zum Grab. Dort hört sie, dass er lebt, und erzählt es den Aposteln.",
+   "stellen": [
+    {
+     "text": "Mk 15,40–41",
+     "usfm": "MRK.15.40-MRK.15.41"
+    },
+    {
+     "text": "Mk 15,47",
+     "usfm": "MRK.15.47"
+    },
+    {
+     "text": "Mk 16,1–8",
+     "usfm": "MRK.16.1-MRK.16.8"
+    },
+    {
+     "text": "Lk 24,1–10",
+     "usfm": "LUK.24.1-LUK.24.10"
+    }
+   ],
+   "hinweis": "Auch zwei Brüder Jesu heissen Jakobus und Joses (Mk 6,3). Ob es dieselben sind, wird verschieden gesehen."
+  },
+  {
+   "id": "N-060",
+   "name": "Salome",
+   "amt": "Jüngerin",
+   "zeit": "Kreuz und Ostern",
+   "text": "In Galiläa ist sie mit Jesus unterwegs. Sie sieht von weitem das Kreuz. Am Ostermorgen fragt sie mit zwei anderen Frauen: Wer wälzt uns den grossen Stein weg? Er ist schon weg.",
+   "stellen": [
+    {
+     "text": "Mk 15,40–41",
+     "usfm": "MRK.15.40-MRK.15.41"
+    },
+    {
+     "text": "Mk 16,1–8",
+     "usfm": "MRK.16.1-MRK.16.8"
+    }
+   ],
+   "hinweis": "Auch die Tochter von Herodias heisst in anderen alten Schriften Salome. Das ist eine andere Frau."
+  },
+  {
+   "id": "N-061",
+   "name": "Der Hauptmann beim Kreuz",
+   "amt": "römischer Offizier",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er sieht, wie Jesus stirbt, und sagt: Dieser Mensch war wirklich Gottes Sohn.",
+   "stellen": [
+    {
+     "text": "Mk 15,39",
+     "usfm": "MRK.15.39"
+    },
+    {
+     "text": "Mt 27,54",
+     "usfm": "MAT.27.54"
+    },
+    {
+     "text": "Lk 23,47",
+     "usfm": "LUK.23.47"
+    }
+   ]
+  },
+  {
+   "id": "N-062",
+   "name": "Josef von Arimatäa",
+   "amt": "Ratsherr",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er sitzt im Hohen Rat und stimmt dem Beschluss gegen Jesus nicht zu. Heimlich ist er sein Jünger. Er legt den toten Jesus in sein eigenes neues Grab.",
+   "stellen": [
+    {
+     "text": "Mk 15,42–46",
+     "usfm": "MRK.15.42-MRK.15.46"
+    },
+    {
+     "text": "Mt 27,57–60",
+     "usfm": "MAT.27.57-MAT.27.60"
+    },
+    {
+     "text": "Lk 23,50–53",
+     "usfm": "LUK.23.50-LUK.23.53"
+    },
+    {
+     "text": "Joh 19,38",
+     "usfm": "JHN.19.38"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich nehme meinen Mut zusammen, gehe zu Pilatus und bitte ihn, dass ich Jesus begraben darf.",
+    "stelle": {
+     "text": "Mk 15,43",
+     "usfm": "MRK.15.43"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-063",
+   "name": "Der Jünger, den Jesus liebte",
+   "amt": "Jünger",
+   "zeit": "Kreuz und Ostern",
+   "text": "Beim letzten Essen hat er den Platz gleich neben Jesus. Beim Kreuz vertraut Jesus ihm seine Mutter an. Später am See erkennt er Jesus als Erster.",
+   "stellen": [
+    {
+     "text": "Joh 13,23–25",
+     "usfm": "JHN.13.23-JHN.13.25"
+    },
+    {
+     "text": "Joh 19,26–27",
+     "usfm": "JHN.19.26-JHN.19.27"
+    },
+    {
+     "text": "Joh 20,2–8",
+     "usfm": "JHN.20.2-JHN.20.8"
+    },
+    {
+     "text": "Joh 21,7",
+     "usfm": "JHN.21.7"
+    },
+    {
+     "text": "Joh 21,20–24",
+     "usfm": "JHN.21.20-JHN.21.24"
+    }
+   ],
+   "hinweis": "Das Johannesevangelium sagt nicht, wie er heisst. Schon die alte Kirche dachte an Johannes, den Sohn des Zebedäus. Andere lassen es offen.",
+   "wer_bin_ich": {
+    "text": "Petrus und ich rennen zum Grab. Ich bin schneller, aber ich gehe nicht als Erster hinein.",
+    "stelle": {
+     "text": "Joh 20,3–6",
+     "usfm": "JHN.20.3-JHN.20.6"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-064",
+   "name": "Kleopas",
+   "amt": "Jünger",
+   "zeit": "Kreuz und Ostern",
+   "text": "Er geht mit jemandem nach Emmaus, und Jesus geht mit. Erst am Tisch, als Jesus das Brot bricht, erkennen sie ihn. Sofort laufen sie zurück nach Jerusalem und erzählen es.",
+   "stellen": [
+    {
+     "text": "Lk 24,13–35",
+     "usfm": "LUK.24.13-LUK.24.35"
+    }
+   ],
+   "hinweis": "Wer mit ihm geht, sagt Lukas nicht. Auch ob er der Klopas aus Joh 19,25 ist, weiss man nicht.",
+   "wer_bin_ich": {
+    "text": "Ich erkläre einem Fremden, was in Jerusalem geschehen ist. Am Abend merke ich: Er war selbst dabei!",
+    "stelle": {
+     "text": "Lk 24,18–31",
+     "usfm": "LUK.24.18-LUK.24.31"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-065",
+   "name": "Josef Barsabbas",
+   "amt": "Jünger",
+   "zeit": "Erste Gemeinden",
+   "text": "Er heisst auch Justus und war von Anfang an mit Jesus unterwegs. Für Judas Iskariot wird ein Nachfolger gesucht. Er und Matthias stehen zur Wahl, und das Los fällt auf Matthias.",
+   "stellen": [
+    {
+     "text": "Apg 1,21–26",
+     "usfm": "ACT.1.21-ACT.1.26"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Zwei von uns stehen zur Wahl. Alle beten, dann fällt das Los. Matthias gehört jetzt zu den Aposteln, ich nicht.",
+    "stelle": {
+     "text": "Apg 1,23–26",
+     "usfm": "ACT.1.23-ACT.1.26"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-066",
+   "name": "Barnabas",
+   "amt": "Apostel",
+   "zeit": "Erste Gemeinden",
+   "text": "Er heisst eigentlich Josef und kommt aus Zypern. Die Apostel nennen ihn Barnabas, «Sohn des Trostes». Er verkauft ein Feld und gibt das Geld für die Armen. Er reist mit Paulus.",
+   "stellen": [
+    {
+     "text": "Apg 4,34–37",
+     "usfm": "ACT.4.34-ACT.4.37"
+    },
+    {
+     "text": "Apg 9,26–27",
+     "usfm": "ACT.9.26-ACT.9.27"
+    },
+    {
+     "text": "Apg 11,22–26",
+     "usfm": "ACT.11.22-ACT.11.26"
+    },
+    {
+     "text": "Apg 13,1–4",
+     "usfm": "ACT.13.1-ACT.13.4"
+    },
+    {
+     "text": "Apg 14,14",
+     "usfm": "ACT.14.14"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Alle haben Angst vor Saulus. Ich nehme ihn mit zu den Aposteln und erzähle, was er erlebt hat.",
+    "stelle": {
+     "text": "Apg 9,26–27",
+     "usfm": "ACT.9.26-ACT.9.27"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-157",
+   "name": "Der Mann am Schönen Tor",
+   "amt": "bettelt beim Tempel",
+   "zeit": "Erste Gemeinden",
+   "text": "Er konnte noch nie gehen. Petrus sagt: Geld habe ich nicht. Im Namen von Jesus: Geh! Da springt er in den Tempel und lobt Gott.",
+   "stellen": [
+    {
+     "text": "Apg 3,1–10",
+     "usfm": "ACT.3.1-ACT.3.10"
+    }
+   ]
+  },
+  {
+   "id": "N-067",
+   "name": "Hananias und Saphira",
+   "amt": "Ehepaar in Jerusalem",
+   "zeit": "Erste Gemeinden",
+   "text": "Sie verkaufen Land, behalten heimlich einen Teil vom Geld und tun so, als gäben sie alles. Beide sterben ganz plötzlich.",
+   "stellen": [
+    {
+     "text": "Apg 5,1–11",
+     "usfm": "ACT.5.1-ACT.5.11"
+    }
+   ],
+   "hinweis": "Eine schwere Geschichte. Petrus sagt: Das Geld hätten sie behalten dürfen, aber sie haben Gott belogen (Apg 5,4). Viele lesen ihren Tod als Strafe Gottes, ausdrücklich steht es nicht da. Fragt ein Kind, ob ihm das beim Lügen auch passiert: Petrus selbst hat dreimal gelogen, und Jesus gab ihn nicht auf (Lk 22,54–62; Joh 21,15–17)."
+  },
+  {
+   "id": "N-068",
+   "name": "Gamaliel",
+   "amt": "Pharisäer und Lehrer der Tora",
+   "zeit": "Erste Gemeinden",
+   "text": "Er sitzt im Hohen Rat, und alle achten ihn. Dort will man die Apostel töten, und er rät davon ab. Sie werden geschlagen und kommen frei. Paulus war sein Schüler.",
+   "stellen": [
+    {
+     "text": "Apg 5,33–40",
+     "usfm": "ACT.5.33-ACT.5.40"
+    },
+    {
+     "text": "Apg 22,3",
+     "usfm": "ACT.22.3"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Lasst diese Leute in Ruhe, sage ich im Hohen Rat. Kommt es von Gott, könnt ihr sie nicht aufhalten.",
+    "stelle": {
+     "text": "Apg 5,38–39",
+     "usfm": "ACT.5.38-ACT.5.39"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-069",
+   "name": "Stephanus",
+   "amt": "einer der Sieben",
+   "zeit": "Erste Gemeinden",
+   "text": "Er sorgt mit sechs anderen dafür, dass beim Essen niemand vergessen geht. Weil er von Jesus redet, wird er getötet. Er sieht den Himmel offen und betet für die, die es tun.",
+   "stellen": [
+    {
+     "text": "Apg 6,1–15",
+     "usfm": "ACT.6.1-ACT.6.15"
+    },
+    {
+     "text": "Apg 7,54–60",
+     "usfm": "ACT.7.54-ACT.7.60"
+    },
+    {
+     "text": "Apg 8,2",
+     "usfm": "ACT.8.2"
+    }
+   ],
+   "hinweis": "In Apg 7,57–60 werfen aufgebrachte Menschen Steine auf ihn, bis er stirbt. Es ist ein Streit unter jüdischen Menschen, auch Stephanus ist Jude. Fromme Männer begraben ihn und trauern laut um ihn (Apg 8,2)."
+  },
+  {
+   "id": "N-070",
+   "name": "Philippus, einer der Sieben",
+   "amt": "erzählt von Jesus",
+   "zeit": "Erste Gemeinden",
+   "text": "In Samarien hören ihm viele zu. Dann schickt ihn ein Engel auf die Strasse nach Gaza. Dort erklärt er einem Mann aus Äthiopien das Buch Jesaja und tauft ihn.",
+   "stellen": [
+    {
+     "text": "Apg 6,5",
+     "usfm": "ACT.6.5"
+    },
+    {
+     "text": "Apg 8,4–8",
+     "usfm": "ACT.8.4-ACT.8.8"
+    },
+    {
+     "text": "Apg 8,26–40",
+     "usfm": "ACT.8.26-ACT.8.40"
+    },
+    {
+     "text": "Apg 21,8",
+     "usfm": "ACT.21.8"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich laufe zu einem Wagen, höre den Mann darin laut lesen und frage: Verstehst du auch, was du liest?",
+    "stelle": {
+     "text": "Apg 8,30",
+     "usfm": "ACT.8.30"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-071",
+   "name": "Prochorus, Nikanor, Timon, Parmenas und Nikolaus",
+   "amt": "fünf der Sieben",
+   "zeit": "Erste Gemeinden",
+   "text": "Mit Stephanus und Philippus sorgen sie dafür, dass keine Witwe beim Essen vergessen geht. Nikolaus kommt aus Antiochia und ist zum Judentum übergetreten.",
+   "stellen": [
+    {
+     "text": "Apg 6,1–6",
+     "usfm": "ACT.6.1-ACT.6.6"
+    }
+   ]
+  },
+  {
+   "id": "N-072",
+   "name": "Die vier Töchter von Philippus",
+   "amt": "Prophetinnen",
+   "zeit": "Erste Gemeinden",
+   "text": "Paulus ist bei ihrem Vater in Cäsarea zu Gast. Alle vier sind unverheiratet und geben als Prophetinnen weiter, was Gott ihnen sagt.",
+   "stellen": [
+    {
+     "text": "Apg 21,8–9",
+     "usfm": "ACT.21.8-ACT.21.9"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir sind vier Schwestern und geben weiter, was Gott uns sagt. Eines Tages ist Paulus bei unserem Vater zu Gast.",
+    "stelle": {
+     "text": "Apg 21,8–9",
+     "usfm": "ACT.21.8-ACT.21.9"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-073",
+   "name": "Simon, der Zauberer",
+   "amt": "in Samarien",
+   "zeit": "Erste Gemeinden",
+   "text": "Alle staunen über seine Zauberei. Er lässt sich taufen. Dann will er den Aposteln die Macht abkaufen, den Heiligen Geist weiterzugeben. Petrus sagt: Gottes Geschenk kann man nicht kaufen.",
+   "stellen": [
+    {
+     "text": "Apg 8,9–24",
+     "usfm": "ACT.8.9-ACT.8.24"
+    }
+   ]
+  },
+  {
+   "id": "N-074",
+   "name": "Der Beamte aus Äthiopien",
+   "amt": "verwaltet das Geld der Königin",
+   "zeit": "Erste Gemeinden",
+   "text": "Er war zum Beten in Jerusalem und liest auf der Heimreise im Buch Jesaja. Philippus erklärt es ihm und tauft ihn. Voller Freude reist er weiter.",
+   "stellen": [
+    {
+     "text": "Apg 8,26–39",
+     "usfm": "ACT.8.26-ACT.8.39"
+    }
+   ],
+   "hinweis": "Die Bibel nennt ihn einen Eunuchen. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.",
+   "wer_bin_ich": {
+    "text": "Ich sehe Wasser am Weg und lasse den Wagen anhalten. Jetzt will ich getauft werden!",
+    "stelle": {
+     "text": "Apg 8,36–38",
+     "usfm": "ACT.8.36-ACT.8.38"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-075",
+   "name": "Die Kandake",
+   "amt": "Königin von Äthiopien",
+   "zeit": "Erste Gemeinden",
+   "text": "Ihr Beamter lässt sich von Philippus taufen. «Kandake» ist ihr Titel, kein Name.",
+   "stellen": [
+    {
+     "text": "Apg 8,27",
+     "usfm": "ACT.8.27"
+    },
+    {
+     "text": "Apg 8,38",
+     "usfm": "ACT.8.38"
+    }
+   ],
+   "hinweis": "Gemeint ist das Land am Nil südlich von Ägypten. Heute liegt es im Sudan."
+  },
+  {
+   "id": "N-076",
+   "name": "Hananias aus Damaskus",
+   "amt": "Jünger",
+   "zeit": "Erste Gemeinden",
+   "text": "Jesus schickt ihn zu Saulus, der nichts mehr sieht. Er legt ihm die Hände auf, und Saulus sieht wieder.",
+   "stellen": [
+    {
+     "text": "Apg 9,10–19",
+     "usfm": "ACT.9.10-ACT.9.19"
+    },
+    {
+     "text": "Apg 22,12–16",
+     "usfm": "ACT.22.12-ACT.22.16"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ausgerechnet zu Saulus soll ich gehen, der so viel Böses getan hat? Ich gehe hin und nenne ihn Bruder.",
+    "stelle": {
+     "text": "Apg 9,13–17",
+     "usfm": "ACT.9.13-ACT.9.17"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-077",
+   "name": "Äneas",
+   "amt": "Kranker in Lydda",
+   "zeit": "Erste Gemeinden",
+   "text": "Seit acht Jahren liegt er gelähmt im Bett. Petrus sagt: Jesus Christus heilt dich. Steh auf und mach dein Bett! Und sofort steht er auf.",
+   "stellen": [
+    {
+     "text": "Apg 9,32–35",
+     "usfm": "ACT.9.32-ACT.9.35"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Acht Jahre lang kann ich nicht aufstehen. Da sagt Petrus zu mir: Jesus heilt dich. Steh auf und mach dein Bett!",
+    "stelle": {
+     "text": "Apg 9,33–34",
+     "usfm": "ACT.9.33-ACT.9.34"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-078",
+   "name": "Tabita",
+   "amt": "Jüngerin in Joppe",
+   "zeit": "Erste Gemeinden",
+   "text": "Sie tut viel Gutes und näht Kleider. Als sie gestorben ist, betet Petrus, und sie lebt wieder.",
+   "stellen": [
+    {
+     "text": "Apg 9,36–42",
+     "usfm": "ACT.9.36-ACT.9.42"
+    }
+   ],
+   "hinweis": "Auf Griechisch heisst sie Dorkas. Beides bedeutet «Gazelle».",
+   "wer_bin_ich": {
+    "text": "Mein Name heisst «Gazelle». Die Witwen zeigen Petrus die Kleider, die ich genäht habe.",
+    "stelle": {
+     "text": "Apg 9,36–39",
+     "usfm": "ACT.9.36-ACT.9.39"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-079",
+   "name": "Simon, der Gerber",
+   "amt": "in Joppe",
+   "zeit": "Erste Gemeinden",
+   "text": "Petrus wohnt lange bei ihm, in einem Haus am Meer. Dort holen ihn die Boten von Kornelius ab.",
+   "stellen": [
+    {
+     "text": "Apg 9,43",
+     "usfm": "ACT.9.43"
+    },
+    {
+     "text": "Apg 10,5–6",
+     "usfm": "ACT.10.5-ACT.10.6"
+    },
+    {
+     "text": "Apg 10,17–23",
+     "usfm": "ACT.10.17-ACT.10.23"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Petrus wohnt bei mir am Meer. Auf dem Dach betet er, bekommt Hunger und sieht ein riesiges Tuch voller Tiere.",
+    "stelle": {
+     "text": "Apg 10,5–12",
+     "usfm": "ACT.10.5-ACT.10.12"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-080",
+   "name": "Kornelius",
+   "amt": "römischer Hauptmann",
+   "zeit": "Erste Gemeinden",
+   "text": "Er ist kein Jude, betet aber zum Gott Israels. Petrus besucht ihn und merkt: Menschen aus jedem Volk sind Gott willkommen. Alle, die zuhören, bekommen den Heiligen Geist und werden getauft.",
+   "stellen": [
+    {
+     "text": "Apg 10,1–48",
+     "usfm": "ACT.10.1-ACT.10.48"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ein Engel sagt mir, ich soll Petrus holen lassen. Bis er kommt, ist mein Haus voll mit Verwandten und Freunden.",
+    "stelle": {
+     "text": "Apg 10,3–24",
+     "usfm": "ACT.10.3-ACT.10.24"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-081",
+   "name": "Agabus",
+   "amt": "Prophet",
+   "zeit": "Erste Gemeinden",
+   "text": "Er sagt eine Hungersnot voraus, und die Gemeinde in Antiochia schickt Hilfe. Jahre später warnt er Paulus vor der Verhaftung.",
+   "stellen": [
+    {
+     "text": "Apg 11,27–30",
+     "usfm": "ACT.11.27-ACT.11.30"
+    },
+    {
+     "text": "Apg 21,10–14",
+     "usfm": "ACT.21.10-ACT.21.14"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich nehme den Gürtel von Paulus und fessle mir damit die Füsse und die Hände.",
+    "stelle": {
+     "text": "Apg 21,11",
+     "usfm": "ACT.21.11"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-082",
+   "name": "Klaudius",
+   "amt": "Kaiser in Rom",
+   "zeit": "Erste Gemeinden",
+   "text": "Zu seiner Zeit gibt es eine grosse Hungersnot. Er befiehlt, dass alle jüdischen Menschen Rom verlassen müssen. So kommen Priszilla und Aquila nach Korinth.",
+   "stellen": [
+    {
+     "text": "Apg 11,28",
+     "usfm": "ACT.11.28"
+    },
+    {
+     "text": "Apg 18,1–2",
+     "usfm": "ACT.18.1-ACT.18.2"
+    }
+   ]
+  },
+  {
+   "id": "N-083",
+   "name": "Herodes Agrippa I.",
+   "amt": "König von Judäa",
+   "zeit": "Erste Gemeinden",
+   "text": "Ein Enkel von Herodes dem Grossen. Er lässt Jakobus, den Bruder von Johannes, töten und Petrus einsperren. In der Nacht holt ein Engel Petrus heraus.",
+   "stellen": [
+    {
+     "text": "Apg 12,1–11",
+     "usfm": "ACT.12.1-ACT.12.11"
+    },
+    {
+     "text": "Apg 12,20–23",
+     "usfm": "ACT.12.20-ACT.12.23"
+    }
+   ],
+   "hinweis": "Die Bibel nennt ihn nur Herodes. In Apg 12,20–23 lässt er sich wie ein Gott feiern. Ein Engel schlägt ihn, und er stirbt."
+  },
+  {
+   "id": "N-084",
+   "name": "Maria, Mutter von Johannes Markus",
+   "amt": "Gastgeberin in Jerusalem",
+   "zeit": "Erste Gemeinden",
+   "text": "In ihrem Haus sind viele zum Beten zusammen, als Petrus aus dem Gefängnis kommt.",
+   "stellen": [
+    {
+     "text": "Apg 12,12",
+     "usfm": "ACT.12.12"
+    }
+   ]
+  },
+  {
+   "id": "N-085",
+   "name": "Rhode",
+   "amt": "Magd in Jerusalem",
+   "zeit": "Erste Gemeinden",
+   "text": "Sie rennt hinein und ruft, dass Petrus draussen steht. Die anderen sagen: Du spinnst! Aber sie bleibt dabei, und sie hat recht.",
+   "stellen": [
+    {
+     "text": "Apg 12,13–16",
+     "usfm": "ACT.12.13-ACT.12.16"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich höre die Stimme von Petrus vor dem Tor. Vor lauter Freude vergesse ich, ihm aufzumachen!",
+    "stelle": {
+     "text": "Apg 12,13–14",
+     "usfm": "ACT.12.13-ACT.12.14"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-086",
+   "name": "Jakobus, der Bruder Jesu",
+   "amt": "leitet die Gemeinde in Jerusalem",
+   "zeit": "Erste Gemeinden",
+   "text": "Zuerst glauben die Brüder von Jesus nicht an ihn. Nach Ostern sieht Jakobus den auferstandenen Jesus. Später hat sein Wort in der Gemeinde in Jerusalem viel Gewicht.",
+   "stellen": [
+    {
+     "text": "Mk 6,3",
+     "usfm": "MRK.6.3"
+    },
+    {
+     "text": "Joh 7,5",
+     "usfm": "JHN.7.5"
+    },
+    {
+     "text": "1Kor 15,7",
+     "usfm": "1CO.15.7"
+    },
+    {
+     "text": "Gal 1,19",
+     "usfm": "GAL.1.19"
+    },
+    {
+     "text": "Apg 15,13–21",
+     "usfm": "ACT.15.13-ACT.15.21"
+    },
+    {
+     "text": "Apg 21,18",
+     "usfm": "ACT.21.18"
+    }
+   ],
+   "hinweis": "Wie die Kirchen «Bruder» verstehen, steht bei Joses, Judas und Simon."
+  },
+  {
+   "id": "N-087",
+   "name": "Judas Barsabbas",
+   "amt": "Prophet",
+   "zeit": "Erste Gemeinden",
+   "text": "Mit Silas bringt er einen Brief aus Jerusalem nach Antiochia: Menschen aus anderen Völkern müssen nicht zuerst jüdisch werden, um dazuzugehören. Alle freuen sich.",
+   "stellen": [
+    {
+     "text": "Apg 15,1–5",
+     "usfm": "ACT.15.1-ACT.15.5"
+    },
+    {
+     "text": "Apg 15,19–32",
+     "usfm": "ACT.15.19-ACT.15.32"
+    }
+   ]
+  },
+  {
+   "id": "N-088",
+   "name": "Simeon Niger, Luzius und Manaën",
+   "amt": "Propheten und Lehrer",
+   "zeit": "Erste Gemeinden",
+   "text": "Sie gehören zur Gemeinde in Antiochia. Manaën ist mit Herodes Antipas aufgewachsen. Der Heilige Geist schickt Barnabas und Saulus auf die Reise. Sie beten für beide und lassen sie ziehen.",
+   "stellen": [
+    {
+     "text": "Apg 13,1–3",
+     "usfm": "ACT.13.1-ACT.13.3"
+    }
+   ]
+  },
+  {
+   "id": "N-089",
+   "name": "Paulus",
+   "amt": "Apostel",
+   "zeit": "Mit Paulus",
+   "text": "Er ist Jude und heisst auch Saulus. Zuerst lässt er Menschen einsperren, die an Jesus glauben. Vor Damaskus begegnet ihm Jesus. Danach erzählt er in vielen Ländern von ihm und schreibt Briefe.",
+   "stellen": [
+    {
+     "text": "Apg 8,3",
+     "usfm": "ACT.8.3"
+    },
+    {
+     "text": "Apg 9,1–19",
+     "usfm": "ACT.9.1-ACT.9.19"
+    },
+    {
+     "text": "Apg 13,9",
+     "usfm": "ACT.13.9"
+    },
+    {
+     "text": "Apg 22,3",
+     "usfm": "ACT.22.3"
+    },
+    {
+     "text": "Gal 1,13–16",
+     "usfm": "GAL.1.13-GAL.1.16"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "In der Nacht lassen mich Freunde in einem Korb die Stadtmauer hinunter.",
+    "stelle": {
+     "text": "Apg 9,25",
+     "usfm": "ACT.9.25"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-090",
+   "name": "Aretas",
+   "amt": "König der Nabatäer",
+   "zeit": "Mit Paulus",
+   "text": "Sein Beamter lässt Damaskus bewachen, um Paulus zu fangen. Paulus entkommt in einem Korb.",
+   "stellen": [
+    {
+     "text": "2Kor 11,32–33",
+     "usfm": "2CO.11.32-2CO.11.33"
+    }
+   ],
+   "hinweis": "Die Nabatäer sind das Volk, das die Felsenstadt Petra im heutigen Jordanien gebaut hat."
+  },
+  {
+   "id": "N-091",
+   "name": "Johannes Markus",
+   "amt": "Begleiter von Barnabas und Paulus",
+   "zeit": "Mit Paulus",
+   "text": "Auf der ersten Reise kehrt er früh um. Paulus will ihn nicht mehr dabeihaben, aber Barnabas nimmt ihn mit. Später schreibt Paulus: Er ist mir eine Hilfe.",
+   "stellen": [
+    {
+     "text": "Apg 12,25",
+     "usfm": "ACT.12.25"
+    },
+    {
+     "text": "Apg 13,13",
+     "usfm": "ACT.13.13"
+    },
+    {
+     "text": "Apg 15,37–39",
+     "usfm": "ACT.15.37-ACT.15.39"
+    },
+    {
+     "text": "Kol 4,10",
+     "usfm": "COL.4.10"
+    },
+    {
+     "text": "2Tim 4,11",
+     "usfm": "2TI.4.11"
+    }
+   ],
+   "hinweis": "Er ist ein Cousin von Barnabas (Kol 4,10). Die alte Kirche sagt, er habe das Markusevangelium geschrieben.",
+   "wer_bin_ich": {
+    "text": "Paulus will mich nicht noch einmal mitnehmen. Barnabas schon! Mit ihm fahre ich übers Meer nach Zypern.",
+    "stelle": {
+     "text": "Apg 15,37–39",
+     "usfm": "ACT.15.37-ACT.15.39"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-092",
+   "name": "Sergius Paulus",
+   "amt": "Statthalter von Zypern",
+   "zeit": "Mit Paulus",
+   "text": "Er will hören, was Barnabas und Saulus erzählen, und kommt zum Glauben.",
+   "stellen": [
+    {
+     "text": "Apg 13,6–12",
+     "usfm": "ACT.13.6-ACT.13.12"
+    }
+   ]
+  },
+  {
+   "id": "N-093",
+   "name": "Elymas",
+   "amt": "Zauberer auf Zypern",
+   "zeit": "Mit Paulus",
+   "text": "Er will den Statthalter vom Glauben abhalten. Paulus sagt ihm, dass Gott ihn eine Zeit lang blind macht. Sofort sieht er nichts mehr.",
+   "stellen": [
+    {
+     "text": "Apg 13,6–12",
+     "usfm": "ACT.13.6-ACT.13.12"
+    }
+   ],
+   "hinweis": "Er heisst auch Barjesus, «Sohn von Jesus». Gemeint ist ein anderer Jesus. Der Name war damals häufig."
+  },
+  {
+   "id": "N-094",
+   "name": "Silas",
+   "amt": "Prophet",
+   "zeit": "Mit Paulus",
+   "text": "Er reist mit Paulus. In Philippi werden beide geschlagen und eingesperrt. In der Nacht öffnet ein Erdbeben alle Türen, und am Morgen sind sie frei.",
+   "stellen": [
+    {
+     "text": "Apg 15,32",
+     "usfm": "ACT.15.32"
+    },
+    {
+     "text": "Apg 15,40",
+     "usfm": "ACT.15.40"
+    },
+    {
+     "text": "Apg 16,19–40",
+     "usfm": "ACT.16.19-ACT.16.40"
+    }
+   ],
+   "hinweis": "In den Briefen heisst er Silvanus.",
+   "wer_bin_ich": {
+    "text": "Ich sitze mit Paulus im Gefängnis, die Füsse im Holzblock. Und was machen wir um Mitternacht? Singen!",
+    "stelle": {
+     "text": "Apg 16,24–25",
+     "usfm": "ACT.16.24-ACT.16.25"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-095",
+   "name": "Timotheus",
+   "amt": "Mitarbeiter von Paulus",
+   "zeit": "Mit Paulus",
+   "text": "Seine Mutter ist Jüdin, sein Vater Grieche. Paulus schickt ihn oft zu Gemeinden, die Hilfe brauchen.",
+   "stellen": [
+    {
+     "text": "Apg 16,1–2",
+     "usfm": "ACT.16.1-ACT.16.2"
+    },
+    {
+     "text": "1Kor 4,17",
+     "usfm": "1CO.4.17"
+    },
+    {
+     "text": "Phil 2,19–22",
+     "usfm": "PHP.2.19-PHP.2.22"
+    },
+    {
+     "text": "1Thess 3,1–3",
+     "usfm": "1TH.3.1-1TH.3.3"
+    },
+    {
+     "text": "1Tim 1,2",
+     "usfm": "1TI.1.2"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Meine Grossmutter heisst Loïs, meine Mutter Eunike, und Paulus nennt mich sein liebes Kind.",
+    "stelle": {
+     "text": "2Tim 1,2–5",
+     "usfm": "2TI.1.2-2TI.1.5"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-096",
+   "name": "Loïs und Eunike",
+   "amt": "Grossmutter und Mutter von Timotheus",
+   "zeit": "Mit Paulus",
+   "text": "Paulus schreibt: Ihr Glaube lebt jetzt auch in Timotheus. Schon als kleines Kind kennt er die heiligen Schriften.",
+   "stellen": [
+    {
+     "text": "2Tim 1,5",
+     "usfm": "2TI.1.5"
+    },
+    {
+     "text": "2Tim 3,15",
+     "usfm": "2TI.3.15"
+    },
+    {
+     "text": "Apg 16,1",
+     "usfm": "ACT.16.1"
+    }
+   ]
+  },
+  {
+   "id": "N-097",
+   "name": "Lydia",
+   "amt": "Händlerin in Philippi",
+   "zeit": "Mit Paulus",
+   "text": "Sie glaubt an Gott, und Gott öffnet ihr das Herz. Sie lässt sich taufen, mit allen in ihrem Haus. Nach dem Gefängnis kommen Paulus und Silas wieder zu ihr.",
+   "stellen": [
+    {
+     "text": "Apg 16,13–15",
+     "usfm": "ACT.16.13-ACT.16.15"
+    },
+    {
+     "text": "Apg 16,40",
+     "usfm": "ACT.16.40"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich verkaufe Stoffe in teurem Purpur. Am Fluss höre ich Paulus zu, und danach lade ich ihn zu mir ein.",
+    "stelle": {
+     "text": "Apg 16,13–15",
+     "usfm": "ACT.16.13-ACT.16.15"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-158",
+   "name": "Die Sklavin in Philippi",
+   "amt": "muss wahrsagen",
+   "zeit": "Mit Paulus",
+   "text": "Ihre Besitzer verdienen viel Geld mit ihr. Paulus befreit sie von dem Geist, der aus ihr redet. Wie es mit ihr weitergeht, erzählt die Bibel nicht.",
+   "stellen": [
+    {
+     "text": "Apg 16,16–19",
+     "usfm": "ACT.16.16-ACT.16.19"
+    }
+   ]
+  },
+  {
+   "id": "N-098",
+   "name": "Der Gefängniswärter von Philippi",
+   "amt": "bewacht Paulus und Silas",
+   "zeit": "Mit Paulus",
+   "text": "Ein Erdbeben öffnet alle Türen, aber niemand läuft weg. In derselben Nacht wäscht er den beiden die Wunden und lässt sich taufen.",
+   "stellen": [
+    {
+     "text": "Apg 16,23–34",
+     "usfm": "ACT.16.23-ACT.16.34"
+    }
+   ],
+   "hinweis": "In Apg 16,27 will er sich das Leben nehmen. Paulus ruft: Tu dir nichts an, wir sind alle hier! Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht).",
+   "wer_bin_ich": {
+    "text": "Mitten in der Nacht decke ich für zwei Gefangene den Tisch, und mein ganzes Haus freut sich.",
+    "stelle": {
+     "text": "Apg 16,33–34",
+     "usfm": "ACT.16.33-ACT.16.34"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-099",
+   "name": "Jason",
+   "amt": "Gastgeber in Thessalonich",
+   "zeit": "Mit Paulus",
+   "text": "Paulus und Silas wohnen bei ihm. Eine wütende Menge schleppt ihn dafür vor die Stadtbehörde. Er muss Geld hinterlegen und kommt frei.",
+   "stellen": [
+    {
+     "text": "Apg 17,5–9",
+     "usfm": "ACT.17.5-ACT.17.9"
+    }
+   ]
+  },
+  {
+   "id": "N-100",
+   "name": "Dionysius und Damaris",
+   "amt": "in Athen",
+   "zeit": "Mit Paulus",
+   "text": "Auf dem Areopag, einem Hügel in Athen, redet Paulus von Gott, der die Welt gemacht hat. Manche lachen ihn aus. Die beiden schliessen sich ihm an und glauben.",
+   "stellen": [
+    {
+     "text": "Apg 17,22–34",
+     "usfm": "ACT.17.22-ACT.17.34"
+    }
+   ]
+  },
+  {
+   "id": "N-101",
+   "name": "Priszilla und Aquila",
+   "amt": "Ehepaar, machen Zelte",
+   "zeit": "Mit Paulus",
+   "text": "Der Kaiser schickt alle jüdischen Menschen aus Rom weg, auch sie. Bei ihnen trifft sich eine Gemeinde. Apollos erklären sie den Weg Gottes genauer. Für Paulus riskieren sie ihr Leben.",
+   "stellen": [
+    {
+     "text": "Apg 18,1–3",
+     "usfm": "ACT.18.1-ACT.18.3"
+    },
+    {
+     "text": "Apg 18,24–26",
+     "usfm": "ACT.18.24-ACT.18.26"
+    },
+    {
+     "text": "Röm 16,3–5",
+     "usfm": "ROM.16.3-ROM.16.5"
+    }
+   ],
+   "hinweis": "In den Briefen heisst Priszilla kurz Priska.",
+   "wer_bin_ich": {
+    "text": "Paulus wohnt in Korinth bei uns und arbeitet mit, denn wir haben denselben Beruf: Zelte machen.",
+    "stelle": {
+     "text": "Apg 18,2–3",
+     "usfm": "ACT.18.2-ACT.18.3"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-102",
+   "name": "Titius Justus",
+   "amt": "in Korinth",
+   "zeit": "Mit Paulus",
+   "text": "Er verehrt den Gott Israels, und sein Haus steht gleich neben der Synagoge. Als es dort Streit gibt, geht Paulus zu ihm hinüber.",
+   "stellen": [
+    {
+     "text": "Apg 18,5–7",
+     "usfm": "ACT.18.5-ACT.18.7"
+    }
+   ]
+  },
+  {
+   "id": "N-103",
+   "name": "Krispus",
+   "amt": "Vorsteher der Synagoge in Korinth",
+   "zeit": "Mit Paulus",
+   "text": "Er glaubt jetzt an Jesus, und alle in seinem Haus auch. Paulus tauft ihn selbst. Das tut er in Korinth nur bei wenigen.",
+   "stellen": [
+    {
+     "text": "Apg 18,8",
+     "usfm": "ACT.18.8"
+    },
+    {
+     "text": "1Kor 1,14–16",
+     "usfm": "1CO.1.14-1CO.1.16"
+    }
+   ]
+  },
+  {
+   "id": "N-104",
+   "name": "Gallio",
+   "amt": "Statthalter von Achaia",
+   "zeit": "Mit Paulus",
+   "text": "Paulus ist angeklagt und will gerade reden. Da sagt Gallio: Streit um euer Gesetz müsst ihr selbst lösen! Und er schickt alle weg.",
+   "stellen": [
+    {
+     "text": "Apg 18,12–17",
+     "usfm": "ACT.18.12-ACT.18.17"
+    }
+   ],
+   "hinweis": "Sein Name steht auch auf einem alten Stein in Delphi. Darum weiss man ungefähr, wann Paulus in Korinth war: um das Jahr 51."
+  },
+  {
+   "id": "N-105",
+   "name": "Sosthenes",
+   "amt": "Vorsteher der Synagoge in Korinth",
+   "zeit": "Mit Paulus",
+   "text": "Vor dem Gericht wird er verprügelt. Warum, erklärt die Bibel nicht. Der Statthalter Gallio kümmert sich nicht darum.",
+   "stellen": [
+    {
+     "text": "Apg 18,17",
+     "usfm": "ACT.18.17"
+    },
+    {
+     "text": "1Kor 1,1",
+     "usfm": "1CO.1.1"
+    }
+   ],
+   "hinweis": "In 1Kor 1,1 schreibt ein Sosthenes zusammen mit Paulus. Vielleicht ist es derselbe."
+  },
+  {
+   "id": "N-106",
+   "name": "Apollos",
+   "amt": "Lehrer aus Alexandria",
+   "zeit": "Mit Paulus",
+   "text": "Er ist Jude, kennt die heiligen Schriften gut und redet voller Begeisterung von Jesus. Priszilla und Aquila erklären ihm den Weg Gottes noch genauer.",
+   "stellen": [
+    {
+     "text": "Apg 18,24–28",
+     "usfm": "ACT.18.24-ACT.18.28"
+    },
+    {
+     "text": "1Kor 3,4–9",
+     "usfm": "1CO.3.4-1CO.3.9"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Paulus schreibt über uns beide: Er hat gepflanzt, ich habe gegossen, und Gott hat es wachsen lassen.",
+    "stelle": {
+     "text": "1Kor 3,6",
+     "usfm": "1CO.3.6"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-107",
+   "name": "Die sieben Söhne von Skeuas",
+   "amt": "in Ephesus",
+   "zeit": "Mit Paulus",
+   "text": "Sie wollen böse Geister vertreiben und benutzen den Namen von Jesus wie einen Zauberspruch. Ein Mann mit so einem Geist fällt über sie her. Sie fliehen, verletzt und ohne Kleider.",
+   "stellen": [
+    {
+     "text": "Apg 19,13–17",
+     "usfm": "ACT.19.13-ACT.19.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir sind sieben Brüder. Ein böser Geist sagt zu uns: Jesus kenne ich, von Paulus weiss ich, aber wer seid ihr?",
+    "stelle": {
+     "text": "Apg 19,14–15",
+     "usfm": "ACT.19.14-ACT.19.15"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-108",
+   "name": "Demetrius, der Silberschmied",
+   "amt": "in Ephesus",
+   "zeit": "Mit Paulus",
+   "text": "Er verdient an kleinen Tempeln für die Göttin Artemis und bringt die Stadt gegen Paulus auf. Zwei Stunden lang rufen alle: Gross ist die Artemis von Ephesus!",
+   "stellen": [
+    {
+     "text": "Apg 19,23–40",
+     "usfm": "ACT.19.23-ACT.19.40"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich mache kleine Tempel aus Silber. Seit Paulus in der Stadt ist, fürchte ich um mein Geschäft.",
+    "stelle": {
+     "text": "Apg 19,24–27",
+     "usfm": "ACT.19.24-ACT.19.27"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-154",
+   "name": "Der Stadtschreiber von Ephesus",
+   "amt": "Beamter",
+   "zeit": "Mit Paulus",
+   "text": "Zwei Stunden lang schreit die Menge im Theater. Er beruhigt sie und sagt: Wer klagen will, soll vor Gericht gehen. Dann schickt er alle heim.",
+   "stellen": [
+    {
+     "text": "Apg 19,29–40",
+     "usfm": "ACT.19.29-ACT.19.40"
+    }
+   ]
+  },
+  {
+   "id": "N-109",
+   "name": "Aristarchus",
+   "amt": "Begleiter von Paulus",
+   "zeit": "Mit Paulus",
+   "text": "Er kommt aus Thessalonich. In Ephesus packt ihn die wütende Menge. Später fährt er mit Paulus übers Meer und ist mit ihm gefangen.",
+   "stellen": [
+    {
+     "text": "Apg 19,29",
+     "usfm": "ACT.19.29"
+    },
+    {
+     "text": "Apg 20,4",
+     "usfm": "ACT.20.4"
+    },
+    {
+     "text": "Apg 27,2",
+     "usfm": "ACT.27.2"
+    },
+    {
+     "text": "Kol 4,10",
+     "usfm": "COL.4.10"
+    }
+   ]
+  },
+  {
+   "id": "N-110",
+   "name": "Eutychus",
+   "amt": "junger Mann in Troas",
+   "zeit": "Mit Paulus",
+   "text": "Er schläft ein und fällt aus dem dritten Stock. Sie heben ihn tot auf. Paulus legt die Arme um ihn und sagt: Habt keine Angst, er lebt! Alle sind getröstet.",
+   "stellen": [
+    {
+     "text": "Apg 20,7–12",
+     "usfm": "ACT.20.7-ACT.20.12"
+    }
+   ],
+   "hinweis": "Sein Name heisst auf Griechisch etwa «Glückspilz».",
+   "wer_bin_ich": {
+    "text": "Ich sitze im Fenster, und Paulus redet und redet. Da fallen mir die Augen zu.",
+    "stelle": {
+     "text": "Apg 20,9",
+     "usfm": "ACT.20.9"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-111",
+   "name": "Trophimus",
+   "amt": "Begleiter von Paulus",
+   "zeit": "Mit Paulus",
+   "text": "Er kommt aus Ephesus und reist mit Paulus nach Jerusalem. Dort meinen einige, Paulus habe ihn in den Tempel gebracht, und es gibt einen Aufruhr. Einmal bleibt er krank in Milet zurück.",
+   "stellen": [
+    {
+     "text": "Apg 20,4",
+     "usfm": "ACT.20.4"
+    },
+    {
+     "text": "Apg 21,27–30",
+     "usfm": "ACT.21.27-ACT.21.30"
+    },
+    {
+     "text": "2Tim 4,20",
+     "usfm": "2TI.4.20"
+    }
+   ],
+   "hinweis": "Wer nicht jüdisch war, durfte nur in den äusseren Hof des Tempels."
+  },
+  {
+   "id": "N-112",
+   "name": "Tychikus",
+   "amt": "Bote von Paulus",
+   "zeit": "Mit Paulus",
+   "text": "Paulus schickt ihn zu den Gemeinden. Dort erzählt er, wie es Paulus geht, und macht den Leuten Mut. Nach Kolossä geht Onesimus mit ihm.",
+   "stellen": [
+    {
+     "text": "Apg 20,4",
+     "usfm": "ACT.20.4"
+    },
+    {
+     "text": "Eph 6,21–22",
+     "usfm": "EPH.6.21-EPH.6.22"
+    },
+    {
+     "text": "Kol 4,7–9",
+     "usfm": "COL.4.7-COL.4.9"
+    }
+   ]
+  },
+  {
+   "id": "N-113",
+   "name": "Klaudius Lysias",
+   "amt": "römischer Kommandant in Jerusalem",
+   "zeit": "Mit Paulus",
+   "text": "Er holt Paulus aus einer wütenden Menge heraus. Fast lässt er ihn auspeitschen, da sagt Paulus, dass er römischer Bürger ist. Nachts schickt er ihn zum Schutz nach Cäsarea.",
+   "stellen": [
+    {
+     "text": "Apg 21,31–36",
+     "usfm": "ACT.21.31-ACT.21.36"
+    },
+    {
+     "text": "Apg 22,24–29",
+     "usfm": "ACT.22.24-ACT.22.29"
+    },
+    {
+     "text": "Apg 23,16–30",
+     "usfm": "ACT.23.16-ACT.23.30"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich habe viel Geld bezahlt, um römischer Bürger zu werden. Mein Gefangener Paulus sagt: Ich bin es von Geburt an!",
+    "stelle": {
+     "text": "Apg 22,28",
+     "usfm": "ACT.22.28"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-114",
+   "name": "Der Neffe von Paulus",
+   "amt": "Sohn seiner Schwester",
+   "zeit": "Mit Paulus",
+   "text": "Mehr als vierzig Männer schwören, Paulus zu töten. Der junge Mann hört davon, geht in die Kaserne und erzählt es. So kommt Paulus in Sicherheit.",
+   "stellen": [
+    {
+     "text": "Apg 23,12–24",
+     "usfm": "ACT.23.12-ACT.23.24"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich kenne einen geheimen Plan. Der Kommandant nimmt mich an der Hand und hört mir zu.",
+    "stelle": {
+     "text": "Apg 23,16–21",
+     "usfm": "ACT.23.16-ACT.23.21"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-115",
+   "name": "Hananias, der Hohepriester",
+   "amt": "Hohepriester",
+   "zeit": "Mit Paulus",
+   "text": "Vor dem Hohen Rat, dem obersten Gericht in Jerusalem, lässt er Paulus auf den Mund schlagen. Später klagt er ihn beim Statthalter Felix an.",
+   "stellen": [
+    {
+     "text": "Apg 23,1–5",
+     "usfm": "ACT.23.1-ACT.23.5"
+    },
+    {
+     "text": "Apg 24,1",
+     "usfm": "ACT.24.1"
+    }
+   ],
+   "hinweis": "Hananias aus Damaskus und Hananias, der Mann von Saphira, sind andere."
+  },
+  {
+   "id": "N-116",
+   "name": "Tertullus",
+   "amt": "Anwalt",
+   "zeit": "Mit Paulus",
+   "text": "Zuerst lobt er den Statthalter Felix in den höchsten Tönen. Dann klagt er Paulus an und nennt ihn eine Pest.",
+   "stellen": [
+    {
+     "text": "Apg 24,1–9",
+     "usfm": "ACT.24.1-ACT.24.9"
+    }
+   ]
+  },
+  {
+   "id": "N-117",
+   "name": "Felix",
+   "amt": "Statthalter von Judäa",
+   "zeit": "Mit Paulus",
+   "text": "Er lässt Paulus oft holen und hofft auf Geld von ihm. Als Paulus von Gerechtigkeit und vom kommenden Gericht redet, bekommt Felix Angst. Zwei Jahre lang hält er ihn gefangen.",
+   "stellen": [
+    {
+     "text": "Apg 24,1–27",
+     "usfm": "ACT.24.1-ACT.24.27"
+    }
+   ]
+  },
+  {
+   "id": "N-118",
+   "name": "Drusilla",
+   "amt": "Frau von Felix",
+   "zeit": "Mit Paulus",
+   "text": "Sie ist Jüdin. Zusammen mit ihrem Mann hört sie zu, wie Paulus vom Glauben an Jesus Christus redet.",
+   "stellen": [
+    {
+     "text": "Apg 24,24",
+     "usfm": "ACT.24.24"
+    }
+   ],
+   "hinweis": "Aus anderen alten Büchern weiss man: König Agrippa und Berenike sind ihre Geschwister."
+  },
+  {
+   "id": "N-119",
+   "name": "Porzius Festus",
+   "amt": "Statthalter von Judäa",
+   "zeit": "Mit Paulus",
+   "text": "Er ist der Nachfolger von Felix. Paulus verlangt vor ihm, dass der Kaiser selbst entscheidet. Festus findet nichts, was den Tod verdient, und schickt ihn nach Rom.",
+   "stellen": [
+    {
+     "text": "Apg 24,27",
+     "usfm": "ACT.24.27"
+    },
+    {
+     "text": "Apg 25,1–12",
+     "usfm": "ACT.25.1-ACT.25.12"
+    },
+    {
+     "text": "Apg 25,24–27",
+     "usfm": "ACT.25.24-ACT.25.27"
+    },
+    {
+     "text": "Apg 26,24–32",
+     "usfm": "ACT.26.24-ACT.26.32"
+    }
+   ],
+   "hinweis": "Der Kaiser hiess damals Nero. Die Bibel nennt seinen Namen nicht.",
+   "wer_bin_ich": {
+    "text": "Ich rufe laut dazwischen: Paulus, du spinnst! Das viele Studieren macht dich verrückt!",
+    "stelle": {
+     "text": "Apg 26,24",
+     "usfm": "ACT.26.24"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-120",
+   "name": "Herodes Agrippa II.",
+   "amt": "König",
+   "zeit": "Mit Paulus",
+   "text": "Ein Urenkel von Herodes dem Grossen. Paulus erzählt ihm sein Leben. Agrippa meint: Man hätte ihn freilassen können, hätte er nicht den Kaiser verlangt.",
+   "stellen": [
+    {
+     "text": "Apg 25,13–27",
+     "usfm": "ACT.25.13-ACT.25.27"
+    },
+    {
+     "text": "Apg 26,1–32",
+     "usfm": "ACT.26.1-ACT.26.32"
+    }
+   ],
+   "hinweis": "Die Bibel nennt ihn nur Agrippa. Sein Vater war Herodes Agrippa I."
+  },
+  {
+   "id": "N-121",
+   "name": "Berenike",
+   "amt": "Schwester von König Agrippa",
+   "zeit": "Mit Paulus",
+   "text": "Mit viel Prunk kommt sie in den Saal, wo Paulus reden darf. Auch sie findet, dass er nichts Schlimmes getan hat.",
+   "stellen": [
+    {
+     "text": "Apg 25,13",
+     "usfm": "ACT.25.13"
+    },
+    {
+     "text": "Apg 25,23",
+     "usfm": "ACT.25.23"
+    },
+    {
+     "text": "Apg 26,30–31",
+     "usfm": "ACT.26.30-ACT.26.31"
+    }
+   ],
+   "hinweis": "Dass sie Geschwister sind, steht nicht in der Bibel. Man weiss es aus anderen alten Büchern."
+  },
+  {
+   "id": "N-122",
+   "name": "Julius",
+   "amt": "römischer Hauptmann",
+   "zeit": "Mit Paulus",
+   "text": "Er bringt Paulus mit dem Schiff nach Rom. Beim Schiffbruch wollen Soldaten die Gefangenen töten. Er verbietet es, weil er Paulus retten will. Alle kommen lebend an Land.",
+   "stellen": [
+    {
+     "text": "Apg 27,1–3",
+     "usfm": "ACT.27.1-ACT.27.3"
+    },
+    {
+     "text": "Apg 27,42–44",
+     "usfm": "ACT.27.42-ACT.27.44"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Gefangener heisst Paulus. In Sidon erlaube ich ihm, seine Freunde zu besuchen.",
+    "stelle": {
+     "text": "Apg 27,3",
+     "usfm": "ACT.27.3"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-123",
+   "name": "Publius",
+   "amt": "der wichtigste Mann auf Malta",
+   "zeit": "Mit Paulus",
+   "text": "Drei Tage lang sind Paulus und die anderen Schiffbrüchigen seine Gäste. Der Vater von Publius ist krank. Paulus betet für ihn, und er wird gesund.",
+   "stellen": [
+    {
+     "text": "Apg 28,7–8",
+     "usfm": "ACT.28.7-ACT.28.8"
+    }
+   ]
+  },
+  {
+   "id": "N-124",
+   "name": "Lukas",
+   "amt": "Arzt",
+   "zeit": "Mit Paulus",
+   "text": "Er arbeitet mit Paulus zusammen. Als andere weggehen, schreibt Paulus: Nur Lukas ist bei mir.",
+   "stellen": [
+    {
+     "text": "Kol 4,14",
+     "usfm": "COL.4.14"
+    },
+    {
+     "text": "Phlm 24",
+     "usfm": "PHM.1.24"
+    },
+    {
+     "text": "2Tim 4,10–11",
+     "usfm": "2TI.4.10-2TI.4.11"
+    }
+   ],
+   "hinweis": "Die alte Kirche sagt, er habe das Lukasevangelium und die Apostelgeschichte geschrieben.",
+   "wer_bin_ich": {
+    "text": "Paulus nennt mich den lieben Arzt. In Kolossä bekommen sie einen Gruss von mir.",
+    "stelle": {
+     "text": "Kol 4,14",
+     "usfm": "COL.4.14"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "N-125",
+   "name": "Titus",
+   "amt": "Mitarbeiter von Paulus",
+   "zeit": "In den Briefen",
+   "text": "Ein Grieche, der Paulus bei schwierigen Aufgaben hilft. Auf Kreta soll er in jeder Stadt Leute einsetzen, die die Gemeinde leiten.",
+   "stellen": [
+    {
+     "text": "Gal 2,1–3",
+     "usfm": "GAL.2.1-GAL.2.3"
+    },
+    {
+     "text": "2Kor 7,5–7",
+     "usfm": "2CO.7.5-2CO.7.7"
+    },
+    {
+     "text": "2Kor 8,16–17",
+     "usfm": "2CO.8.16-2CO.8.17"
+    },
+    {
+     "text": "Tit 1,4–5",
+     "usfm": "TIT.1.4-TIT.1.5"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Paulus war voller Sorgen. Dann kam ich mit guten Nachrichten aus Korinth, und er freute sich.",
+    "stelle": {
+     "text": "2Kor 7,5–7",
+     "usfm": "2CO.7.5-2CO.7.7"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-126",
+   "name": "Phöbe",
+   "amt": "aus Kenchreä, einem Hafen von Korinth",
+   "zeit": "In den Briefen",
+   "text": "Sie hat vielen geholfen, auch Paulus. Er bittet die Gemeinde in Rom: Nehmt sie gut auf und helft ihr, wo sie euch braucht!",
+   "stellen": [
+    {
+     "text": "Röm 16,1–2",
+     "usfm": "ROM.16.1-ROM.16.2"
+    }
+   ],
+   "hinweis": "Paulus nennt sie «diakonos» der Gemeinde. Das kann Dienerin heissen oder Diakonin. Die Kirchen verstehen es verschieden. Wahrscheinlich brachte sie den Brief nach Rom.",
+   "wer_bin_ich": {
+    "text": "Ich komme nach Rom. Paulus hat dorthin geschrieben: Nehmt sie gut auf! Ich habe nämlich vielen geholfen, auch ihm.",
+    "stelle": {
+     "text": "Röm 16,1–2",
+     "usfm": "ROM.16.1-ROM.16.2"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-127",
+   "name": "Tertius",
+   "amt": "Schreiber",
+   "zeit": "In den Briefen",
+   "text": "Paulus sagt ihm den Römerbrief vor, und er schreibt ihn auf.",
+   "stellen": [
+    {
+     "text": "Röm 16,22",
+     "usfm": "ROM.16.22"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Paulus redet, ich schreibe. Und ganz am Schluss grüsse ich auch noch selbst.",
+    "stelle": {
+     "text": "Röm 16,22",
+     "usfm": "ROM.16.22"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-128",
+   "name": "Andronikus und Junia",
+   "amt": "in Rom",
+   "zeit": "In den Briefen",
+   "text": "Sie sind jüdisch wie Paulus. Sie waren mit ihm im Gefängnis und glaubten schon vor ihm an Christus.",
+   "stellen": [
+    {
+     "text": "Röm 16,7",
+     "usfm": "ROM.16.7"
+    }
+   ],
+   "hinweis": "Paulus nennt sie angesehen «unter den Aposteln» oder «bei den Aposteln», beides ist möglich. Darum wird verschieden verstanden, ob sie selbst Apostel waren. In manchen älteren Bibeln steht statt Junia der Männername Junias."
+  },
+  {
+   "id": "N-129",
+   "name": "Maria in Rom",
+   "amt": "arbeitet für die Gemeinde",
+   "zeit": "In den Briefen",
+   "text": "Paulus grüsst sie und schreibt, wie viel Mühe sie sich gegeben hat.",
+   "stellen": [
+    {
+     "text": "Röm 16,6",
+     "usfm": "ROM.16.6"
+    }
+   ],
+   "hinweis": "Im Neuen Testament heissen mehrere Frauen Maria. Von dieser steht nur ein einziger Satz da."
+  },
+  {
+   "id": "N-130",
+   "name": "Tryphäna, Tryphosa und Persis",
+   "amt": "arbeiten für die Gemeinde in Rom",
+   "zeit": "In den Briefen",
+   "text": "Paulus grüsst die drei Frauen und lobt ihre Arbeit.",
+   "stellen": [
+    {
+     "text": "Röm 16,12",
+     "usfm": "ROM.16.12"
+    }
+   ]
+  },
+  {
+   "id": "N-131",
+   "name": "Rufus und seine Mutter",
+   "amt": "in Rom",
+   "zeit": "In den Briefen",
+   "text": "Paulus grüsst beide und schreibt: Sie ist auch für mich eine Mutter.",
+   "stellen": [
+    {
+     "text": "Röm 16,13",
+     "usfm": "ROM.16.13"
+    }
+   ],
+   "hinweis": "Markus nennt einen Rufus, den Sohn von Simon von Kyrene (Mk 15,21). Vielleicht ist es derselbe.",
+   "wer_bin_ich": {
+    "text": "Paulus grüsst uns beide in Rom. Er schreibt, meine Mutter sei auch für ihn eine Mutter.",
+    "stelle": {
+     "text": "Röm 16,13",
+     "usfm": "ROM.16.13"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-132",
+   "name": "Gaius in Korinth",
+   "amt": "Gastgeber",
+   "zeit": "In den Briefen",
+   "text": "Bei ihm wohnt Paulus, und die ganze Gemeinde ist bei ihm zu Gast.",
+   "stellen": [
+    {
+     "text": "Röm 16,23",
+     "usfm": "ROM.16.23"
+    }
+   ],
+   "hinweis": "In der Bibel heissen mehrere Männer Gaius. Wahrscheinlich ist er der Gaius, den Paulus in Korinth selbst getauft hat (1Kor 1,14)."
+  },
+  {
+   "id": "N-133",
+   "name": "Erastus",
+   "amt": "verwaltet das Geld der Stadt, wohl in Korinth",
+   "zeit": "In den Briefen",
+   "text": "Er lässt die Gemeinde in Rom grüssen.",
+   "stellen": [
+    {
+     "text": "Röm 16,23",
+     "usfm": "ROM.16.23"
+    }
+   ],
+   "hinweis": "Ein Erastus kommt auch in Apg 19,22 und 2Tim 4,20 vor. Vielleicht ist es derselbe."
+  },
+  {
+   "id": "N-134",
+   "name": "Chloë",
+   "amt": "in Korinth bekannt",
+   "zeit": "In den Briefen",
+   "text": "Leute von ihr erzählen Paulus, dass es in der Gemeinde in Korinth Streit gibt. Wo Chloë wohnt, sagt die Bibel nicht.",
+   "stellen": [
+    {
+     "text": "1Kor 1,11",
+     "usfm": "1CO.1.11"
+    }
+   ]
+  },
+  {
+   "id": "N-135",
+   "name": "Stephanas",
+   "amt": "in Korinth",
+   "zeit": "In den Briefen",
+   "text": "Alle in seinem Haus sind von Paulus getauft worden, und sie helfen in der Gemeinde. Mit zwei anderen besucht er Paulus und macht ihm Freude.",
+   "stellen": [
+    {
+     "text": "1Kor 1,16",
+     "usfm": "1CO.1.16"
+    },
+    {
+     "text": "1Kor 16,15–18",
+     "usfm": "1CO.16.15-1CO.16.18"
+    }
+   ]
+  },
+  {
+   "id": "N-136",
+   "name": "Epaphroditus",
+   "amt": "Bote aus Philippi",
+   "zeit": "In den Briefen",
+   "text": "Die Gemeinde schickt ihn mit Geschenken zu Paulus, der gefangen ist. Epaphroditus wird todkrank, aber Gott hat Erbarmen mit ihm. Jetzt schickt Paulus ihn wieder heim.",
+   "stellen": [
+    {
+     "text": "Phil 1,13",
+     "usfm": "PHP.1.13"
+    },
+    {
+     "text": "Phil 2,25–30",
+     "usfm": "PHP.2.25-PHP.2.30"
+    },
+    {
+     "text": "Phil 4,18",
+     "usfm": "PHP.4.18"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich war todkrank. Und was macht mir Sorgen? Dass meine Freunde daheim davon gehört haben!",
+    "stelle": {
+     "text": "Phil 2,26–27",
+     "usfm": "PHP.2.26-PHP.2.27"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-137",
+   "name": "Euodia und Syntyche",
+   "amt": "in Philippi",
+   "zeit": "In den Briefen",
+   "text": "Zwei Frauen, die mit Paulus viel für die gute Nachricht getan haben. Jetzt sind sie sich nicht einig. Paulus bittet einen Gefährten: Hilf ihnen!",
+   "stellen": [
+    {
+     "text": "Phil 4,2–3",
+     "usfm": "PHP.4.2-PHP.4.3"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir haben mit Paulus zusammengearbeitet. Jetzt sind wir uns nicht einig, und er bittet uns: Vertragt euch!",
+    "stelle": {
+     "text": "Phil 4,2–3",
+     "usfm": "PHP.4.2-PHP.4.3"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-138",
+   "name": "Epaphras",
+   "amt": "aus Kolossä",
+   "zeit": "In den Briefen",
+   "text": "Von ihm hat die Gemeinde in Kolossä die gute Nachricht gehört. Er betet viel für sie.",
+   "stellen": [
+    {
+     "text": "Kol 1,7–8",
+     "usfm": "COL.1.7-COL.1.8"
+    },
+    {
+     "text": "Kol 4,12–13",
+     "usfm": "COL.4.12-COL.4.13"
+    }
+   ],
+   "hinweis": "Epaphroditus aus Philippi ist ein anderer."
+  },
+  {
+   "id": "N-152",
+   "name": "Jesus Justus",
+   "amt": "Mitarbeiter von Paulus",
+   "zeit": "In den Briefen",
+   "text": "Er heisst Jesus, wie andere jüdische Männer damals auch. Er arbeitet mit Paulus für Gottes Reich und ist ihm ein Trost, als Paulus gefangen ist.",
+   "stellen": [
+    {
+     "text": "Kol 4,10–11",
+     "usfm": "COL.4.10-COL.4.11"
+    },
+    {
+     "text": "Kol 4,18",
+     "usfm": "COL.4.18"
+    }
+   ]
+  },
+  {
+   "id": "N-139",
+   "name": "Nympha",
+   "amt": "in Laodizea",
+   "zeit": "In den Briefen",
+   "text": "In ihrem Haus trifft sich eine Gemeinde.",
+   "stellen": [
+    {
+     "text": "Kol 4,15",
+     "usfm": "COL.4.15"
+    }
+   ]
+  },
+  {
+   "id": "N-140",
+   "name": "Philemon",
+   "amt": "in Kolossä",
+   "zeit": "In den Briefen",
+   "text": "In seinem Haus trifft sich eine Gemeinde, und ihm gehört ein Sklave: Onesimus. Paulus bittet ihn, Onesimus nicht mehr als Sklaven aufzunehmen, sondern als geliebten Bruder.",
+   "stellen": [
+    {
+     "text": "Phlm 1–2",
+     "usfm": "PHM.1.1-PHM.1.2"
+    },
+    {
+     "text": "Phlm 8–21",
+     "usfm": "PHM.1.8-PHM.1.21"
+    }
+   ],
+   "hinweis": "Ob Philemon es getan hat, erzählt die Bibel nicht.",
+   "wer_bin_ich": {
+    "text": "Paulus schickt mir einen Brief. Am Schluss bittet er: Mach schon ein Zimmer für mich bereit! Er hofft, dass er kommen darf.",
+    "stelle": {
+     "text": "Phlm 22",
+     "usfm": "PHM.1.22"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-141",
+   "name": "Aphia und Archippus",
+   "amt": "in Kolossä",
+   "zeit": "In den Briefen",
+   "text": "Paulus grüsst beide im Brief an Philemon. Aphia nennt er Schwester. Archippus hat eine Aufgabe in der Gemeinde, und Paulus lässt ihm sagen: Führe sie zu Ende!",
+   "stellen": [
+    {
+     "text": "Phlm 1–2",
+     "usfm": "PHM.1.1-PHM.1.2"
+    },
+    {
+     "text": "Kol 4,17",
+     "usfm": "COL.4.17"
+    }
+   ]
+  },
+  {
+   "id": "N-142",
+   "name": "Onesimus",
+   "amt": "Sklave von Philemon",
+   "zeit": "In den Briefen",
+   "text": "Er ist von seinem Herrn weg und kommt beim gefangenen Paulus zum Glauben. Paulus schickt ihn zurück und schreibt: Nimm ihn auf wie mich, nicht mehr als Sklaven, sondern als geliebten Bruder!",
+   "stellen": [
+    {
+     "text": "Phlm 8–21",
+     "usfm": "PHM.1.8-PHM.1.21"
+    },
+    {
+     "text": "Kol 4,9",
+     "usfm": "COL.4.9"
+    }
+   ],
+   "hinweis": "Ein Sklave gehörte damals einem anderen Menschen und durfte nicht weggehen. Heute gilt weltweit: Kein Mensch darf einem anderen gehören. Ob Onesimus frei wurde, sagt die Bibel nicht.",
+   "wer_bin_ich": {
+    "text": "Paulus schickt mich zu Philemon zurück und schreibt ihm: Nimm ihn auf wie mich! Schuldet er dir etwas, dann bezahle ich es.",
+    "stelle": {
+     "text": "Phlm 12–19",
+     "usfm": "PHM.1.12-PHM.1.19"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-143",
+   "name": "Demas",
+   "amt": "Mitarbeiter von Paulus",
+   "zeit": "In den Briefen",
+   "text": "Er arbeitet mit Paulus. Später verlässt er ihn und geht nach Thessalonich.",
+   "stellen": [
+    {
+     "text": "Kol 4,14",
+     "usfm": "COL.4.14"
+    },
+    {
+     "text": "Phlm 24",
+     "usfm": "PHM.1.24"
+    },
+    {
+     "text": "2Tim 4,10",
+     "usfm": "2TI.4.10"
+    }
+   ]
+  },
+  {
+   "id": "N-144",
+   "name": "Onesiphorus",
+   "amt": "in Ephesus",
+   "zeit": "In den Briefen",
+   "text": "Er hat Paulus oft geholfen und schämt sich nicht, dass Paulus gefangen ist.",
+   "stellen": [
+    {
+     "text": "2Tim 1,16–18",
+     "usfm": "2TI.1.16-2TI.1.18"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich suche Paulus in ganz Rom, bis ich ihn finde. Er liegt in Ketten, aber ich schäme mich nicht für ihn.",
+    "stelle": {
+     "text": "2Tim 1,16–17",
+     "usfm": "2TI.1.16-2TI.1.17"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "N-153",
+   "name": "Karpus",
+   "amt": "in Troas",
+   "zeit": "In den Briefen",
+   "text": "Paulus hat seinen Mantel bei ihm gelassen. Timotheus soll den Mantel mitbringen, dazu die Bücher.",
+   "stellen": [
+    {
+     "text": "2Tim 4,13",
+     "usfm": "2TI.4.13"
+    }
+   ]
+  },
+  {
+   "id": "N-145",
+   "name": "Alexander, der Schmied",
+   "amt": "Gegner von Paulus",
+   "zeit": "In den Briefen",
+   "text": "Paulus schreibt, Alexander habe ihm viel Böses getan und sich gegen seine Worte gestellt.",
+   "stellen": [
+    {
+     "text": "2Tim 4,14–15",
+     "usfm": "2TI.4.14-2TI.4.15"
+    }
+   ],
+   "hinweis": "Im Neuen Testament heissen mehrere Männer Alexander. Ob der in 1Tim 1,20 derselbe ist, weiss man nicht."
+  },
+  {
+   "id": "N-146",
+   "name": "Theophilus",
+   "amt": "Leser",
+   "zeit": "In den Briefen",
+   "text": "Für ihn sind das Lukasevangelium und die Apostelgeschichte geschrieben. Wer er war, weiss man nicht.",
+   "stellen": [
+    {
+     "text": "Lk 1,1–4",
+     "usfm": "LUK.1.1-LUK.1.4"
+    },
+    {
+     "text": "Apg 1,1",
+     "usfm": "ACT.1.1"
+    }
+   ],
+   "hinweis": "Sein Name heisst auf Griechisch «Freund Gottes».",
+   "wer_bin_ich": {
+    "text": "Gleich im ersten Satz der Apostelgeschichte steht mein Name. Für mich ist sie geschrieben, und ein Buch davor auch.",
+    "stelle": {
+     "text": "Apg 1,1",
+     "usfm": "ACT.1.1"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-147",
+   "name": "Gaius im dritten Johannesbrief",
+   "amt": "Gastgeber",
+   "zeit": "In den Briefen",
+   "text": "Er nimmt Leute auf, die unterwegs sind, auch wenn er sie nicht kennt. Der Brief lobt ihn dafür.",
+   "stellen": [
+    {
+     "text": "3Joh 1–8",
+     "usfm": "3JN.1.1-3JN.1.8"
+    }
+   ]
+  },
+  {
+   "id": "N-148",
+   "name": "Diotrephes und Demetrius",
+   "amt": "im dritten Johannesbrief",
+   "zeit": "In den Briefen",
+   "text": "Diotrephes will der Erste sein. Er nimmt keine Gäste auf und wirft alle aus der Gemeinde, die es tun wollen. Von Demetrius reden alle gut.",
+   "stellen": [
+    {
+     "text": "3Joh 9–12",
+     "usfm": "3JN.1.9-3JN.1.12"
+    }
+   ],
+   "hinweis": "Auch ein Silberschmied in Ephesus heisst Demetrius (Apg 19,24)."
+  },
+  {
+   "id": "N-149",
+   "name": "Johannes auf Patmos",
+   "amt": "Prophet",
+   "zeit": "In den Briefen",
+   "text": "Auf der Insel Patmos zeigt ihm Jesus Bilder: von grosser Not und am Ende von Gottes neuer Welt ohne Tränen. Er schreibt sie für sieben Gemeinden auf.",
+   "stellen": [
+    {
+     "text": "Offb 1,1–11",
+     "usfm": "REV.1.1-REV.1.11"
+    },
+    {
+     "text": "Offb 7,13–17",
+     "usfm": "REV.7.13-REV.7.17"
+    },
+    {
+     "text": "Offb 21,1–5",
+     "usfm": "REV.21.1-REV.21.5"
+    },
+    {
+     "text": "Offb 22,8–9",
+     "usfm": "REV.22.8-REV.22.9"
+    }
+   ],
+   "hinweis": "Ob er der Apostel Johannes ist, wird verschieden beurteilt.",
+   "wer_bin_ich": {
+    "text": "Ich bin auf einer Insel. Hinter mir höre ich eine Stimme, laut wie eine Posaune: Schreib auf, was du siehst!",
+    "stelle": {
+     "text": "Offb 1,9–11",
+     "usfm": "REV.1.9-REV.1.11"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "N-150",
+   "name": "Antipas",
+   "amt": "Zeuge in Pergamon",
+   "zeit": "In den Briefen",
+   "text": "Er wird in Pergamon getötet, weil er zu Jesus hält. Jesus nennt ihn mit Namen: Antipas, mein treuer Zeuge.",
+   "stellen": [
+    {
+     "text": "Offb 2,13",
+     "usfm": "REV.2.13"
+    }
+   ],
+   "hinweis": "Herodes Antipas ist ein anderer."
+  },
+  {
+   "id": "N-151",
+   "name": "Judas im Judasbrief",
+   "amt": "Bruder von Jakobus",
+   "zeit": "In den Briefen",
+   "text": "Mit seinem Namen beginnt ein kurzer Brief. Er nennt sich Diener von Jesus Christus und Bruder von Jakobus.",
+   "stellen": [
+    {
+     "text": "Jud 1–3",
+     "usfm": "JUD.1.1-JUD.1.3"
+    },
+    {
+     "text": "Mk 6,3",
+     "usfm": "MRK.6.3"
+    }
+   ],
+   "hinweis": "Viele denken, dass er ein Bruder von Jesus ist. Judas Iskariot ist er nicht."
+  }
+ ]
+}

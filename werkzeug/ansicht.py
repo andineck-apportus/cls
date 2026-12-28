@@ -44,6 +44,11 @@ def aemter():
     for p in d['personen']: g.setdefault(p['zeit'], []).append(p)
     for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Name', 'Amt', 'Wer', 'Stellen'], [(p['name'], p['amt'], p['text'] + (f" _{p['hinweis']}_" if 'hinweis' in p else ''), st(p['stellen'])) for p in l])
     return o + ['## Herrscher anderer Völker', ''] + tabelle(['Name', 'Volk oder Ort', 'Zeit', 'Wer', 'Stellen', 'Hinweis'], [(h['name'], h['volk'], h['zeit'], h.get('text', ''), st(h['stellen']), h.get('hinweis', '')) for h in d['herrscher']]) + raetsel(d['personen'] + d['herrscher'])
+def personen_nt():
+    d = lade('personen-nt'); o = kopf(d); g = {}
+    for p in d['personen']: g.setdefault(p['zeit'], []).append(p)
+    for k, l in g.items(): o += [f'## {k}', ''] + tabelle(['Name', 'Wer', 'Was die Bibel erzählt', 'Stellen'], [(p['name'], p['amt'], p['text'] + (f" _{p['hinweis']}_" if 'hinweis' in p else ''), st(p['stellen'])) for p in l])
+    return o + raetsel(d['personen'])
 def karten():
     d = lade('karten'); o = kopf(d) + [f"Koordinaten: {d['koordinaten']}", '']
     lage = lambda s: f"{s['breite']}, {s['laenge']} ({s['lage']})" if 'breite' in s else s['lage']
@@ -73,7 +78,7 @@ def kurzpfade():
         for n, s in enumerate(k['stationen'], 1): o += [f"{n}. **{s['titel']}** ({s['stelle']['text']}): {s['satz']} {s['frage']} _{s['antwort']}_"]
         t = k['streit']; o += ['', f"- **Was meinst du?** {t['frage']} Einerseits: {t['a']} Andererseits: {t['b']}", f"- **Mach was draus:** {k['anregung']}", f"- **Zum Mitnehmen:** {k['merkvers']['text']} ({k['merkvers']['wer']}, {k['merkvers']['stelle']['text']})", '']
     return o
-ANSICHTEN = {'entdecken': entdecken, 'lesepfade': lesepfade, 'kurzpfade': kurzpfade, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'karten': karten}
+ANSICHTEN = {'entdecken': entdecken, 'lesepfade': lesepfade, 'kurzpfade': kurzpfade, 'leseplan': leseplan, 'at-im-nt': atnt, 'feste': feste, 'aemter': aemter, 'personen-nt': personen_nt, 'karten': karten}
 text = lambda n: '\n'.join(ANSICHTEN[n]()).rstrip() + '\n'
 if __name__ == '__main__':
     for n in ANSICHTEN: (W / 'ansicht' / f'{n}.md').write_text(text(n), encoding='utf-8'); print(f'ansicht/{n}.md')

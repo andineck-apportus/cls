@@ -1,32 +1,35 @@
 """Der Bereich «Welt»: Karten, Feste, Personen und das Alte Testament im Neuen. Aufgerufen von werkzeug/website.py"""
-import json
+import json, re
 from html import escape as h
 import karte as K, plan as PL
-AMT = [('propheten', 'Prophetinnen und Propheten', ('Prophet', 'Seher')), ('priester', 'Priester', ('Priester', 'priester', 'Levit')), ('koenige', 'Könige von Israel und Juda', ('König', 'Königin')), ('richter', 'Richterinnen und Richter', ('Richter',)), ('andere', 'Weitere', ()), ('herrscher', 'Herrscher anderer Völker', ())]
+AMT = [('propheten', 'Prophetinnen und Propheten', ('Prophet', 'Seher')), ('priester', 'Priester', ('Priester', 'priester', 'Levit')), ('koenige', 'Könige von Israel und Juda', ('König', 'Königin')), ('richter', 'Richterinnen und Richter', ('Richter',)), ('apostel', 'Apostel', ('Apostel',)), ('herrscher', 'Weitere Herrscher', ()), ('andere', 'Weitere Personen', ())]
 ZEIT = {'Urzeit': 'Ganz am Anfang', 'Väter': 'Von Abraham bis Josef', 'Auszug': 'Aus Ägypten durch die Wüste', 'Landnahme': 'Mit Josua ins Land', 'Richterzeit': 'Zur Zeit der Richter', 'Samuel und Saul': 'Samuel und Saul', 'David': 'Als David König war', 'Salomo': 'Als Salomo König war', 'Geteiltes Reich': 'Zwei Königreiche, Israel und Juda', 'Juda allein': 'Juda allein', 'Exil': 'In Babylon', 'Rückkehr': 'Zurück in Jerusalem', 'Zeit offen': 'Zeit unbekannt'}
+ZEITNT = {'Geburt Jesu': 'Als Jesus zur Welt kam', 'Jesus unterwegs': 'Unterwegs mit Jesus', 'Die Zwölf': 'Die Zwölf', 'Kreuz und Ostern': 'In Jerusalem: Kreuz und Ostern', 'Erste Gemeinden': 'Die ersten Gemeinden', 'Mit Paulus': 'Unterwegs mit Paulus', 'In den Briefen': 'Aus Briefen und anderen Büchern'}
 JAHR = {'Passa': (1, 14, 1), 'Fest der ungesäuerten Brote': (1, 15, 7), 'Wochenfest (Schawuot)': (3, 6, 1), 'Tag des Hörnerschalls': (7, 1, 1), 'Versöhnungstag (Jom Kippur)': (7, 10, 1), 'Laubhüttenfest (Sukkot)': (7, 15, 7), 'Schlussversammlung': (7, 22, 1), 'Tempelweihe (Chanukka)': (9, 25, 8), 'Purim': (12, 14, 2)}
 KURZ = {'Fest der ungesäuerten Brote': 'Ungesäuerte Brote', 'Wochenfest (Schawuot)': 'Wochenfest', 'Laubhüttenfest (Sukkot)': 'Laubhüttenfest', 'Tag des Hörnerschalls': 'Hörnerschall', 'Versöhnungstag (Jom Kippur)': 'Versöhnungstag', 'Schlussversammlung': 'Achter Tag', 'Tempelweihe (Chanukka)': 'Chanukka'}
 FEST = [('Im Frühling', ('Passa', 'Fest der ungesäuerten Brote', 'Erstlingsgarbe', 'Wochenfest (Schawuot)')), ('Im Herbst', ('Tag des Hörnerschalls', 'Versöhnungstag (Jom Kippur)', 'Laubhüttenfest (Sukkot)', 'Schlussversammlung')), ('Im Winter', ('Tempelweihe (Chanukka)', 'Purim')), ('Immer wieder', ('Sabbat', 'Neumond', 'Sabbatjahr', 'Erlassjahr (Jobeljahr)'))]
 OHNE_LINIE = {'W-elischa'}; BEINE = {'W-nordreich': [(1, 2), (1, 3), (1, 4), (5, 6)]}   # wo der Text keinen durchgehenden Weg erzählt
 REICH = {'Israel': 'i', 'Juda': 'j'}
 def gruppen(p):
-    if 'volk' in p: return ['herrscher']
-    if p['amt'] in ('Priester (Ägypten)',) or 'Persien' in p['amt']: return ['andere']
-    return [k for k, _, W in AMT if any(w in p['amt'] for w in W)] or ['andere']
+    if 'volk' in p: return ['at', 'herrscher']
+    if p['id'][0] == 'N': return ['nt'] + (['herrscher'] if p['amt'].startswith(('König', 'Kaiser', 'Statthalter', 'Herrscher')) else [k for k, _, W in AMT if k in ('propheten', 'priester', 'apostel') and any(p['amt'].startswith(w) for w in W + ('Hohepriester',) * (k == 'priester'))] or ['andere'] * (p['name'] != 'Jesus'))
+    if p['amt'] in ('Priester (Ägypten)',) or 'Persien' in p['amt']: return ['at', 'andere']
+    return ['at'] + ([k for k, _, W in AMT if any(w in p['amt'] for w in W)] or ['andere'])
 class Welt:
     def __init__(s, D, NAME, CODE, KAP, GRUPPEN, slug, o):
         s.D, s.NAME, s.CODE, s.KAP, s.GR, s.slug = D, NAME, CODE, KAP, GRUPPEN, slug; s.__dict__.update(o)
         for w in D['karten']['wege'] + D['karten']['ortsebenen']: w['slug'] = slug(w['titel'])
         for f in D['feste']['eintraege']: f['slug'] = slug(f['name'])
     def st(s, S, kurz=False): return ' '.join(f'<span class="nb"><a href="{h(s.link(x)[0])}">{h(x["text"] if kurz else s.voll(x))}</a>{"," if i < len(S) - 1 else ""}</span>' for i, x in enumerate(S))
+    def leute(s): return s.D['aemter']['personen'] + s.D['aemter']['herrscher'] + s.D['personen-nt']['personen']
     # ---- Fragen für Startseite und Rätselrunde
     def fragen(s):
         o = []; q = lambda i, x, t, u, g='g': o.append({'i': i, 'f': x['frage'], 'a': x['antwort'], 's': x['fragestelle']['text'], 't': t, 'u': u, 'g': g}) if 'frage' in x else None
         for x in s.D['at-im-nt']['eintraege']: q(x['id'], x, 'Altes Testament im Neuen', f'welt/alt-im-neuen/#{x["id"]}')
         for x in s.D['feste']['eintraege']: q('J' + x['id'][1:], x, x['name'], f'welt/feste/#{x["slug"]}', 'm')
         for x in s.D['karten']['wege'] + s.D['karten']['ortsebenen']: q(x['id'], x, x['titel'], f'welt/karten/{x["slug"]}/', 'm')
-        for x in s.D['aemter']['personen'] + s.D['aemter']['herrscher']:
-            if 'wer_bin_ich' in x: w = x['wer_bin_ich']; o.append({'i': x['id'], 'f': w['text'] + (' Wer sind wir?' if ' und ' in x['name'] else ' Wer bin ich?'), 'a': x['name'], 's': w['stelle']['text'], 't': 'Wer ist wer?', 'u': f'welt/personen/#{x["id"]}', 'g': 'm' if w['stufe'] == 'leicht' else 'g'})
+        for x in s.leute():
+            if 'wer_bin_ich' in x: w = x['wer_bin_ich']; o.append({'i': x['id'], 'f': w['text'] + (' Wer sind wir?' if ' und ' in x['name'] or (x['name'].startswith('Die ') and re.search(r'\b[Ww]ir\b', w['text'])) else ' Wer bin ich?'), 'a': x['name'], 's': w['stelle']['text'], 't': 'Wer ist wer?', 'u': f'welt/personen/#{x["id"]}', 'g': 'm' if w['stufe'] == 'leicht' else 'g'})
         return o
     def verweise(s, R, verse):
         """Karten und Feste, die zu einem Abschnitt im Leseplan passen"""
@@ -43,10 +46,10 @@ class Welt:
         return f'<div class="quiz" data-q="{vor}"><h2>{titel}</h2><p class="vor">{satz}</p><p class="gross">{h(erste["f"])}</p><details class="rate"><summary><span class="kn voll">Antwort zeigen</span></summary><p><b>{h(erste["a"])}</b> <small><a href="{s.r}{erste["u"]}">{h(erste["s"])}</a></small></p></details><button class="kn tanne nurjs" type="button" hidden>Nächstes Rätsel</button></div>'
     # ---- Bilder für Übersicht und Startseite
     def bilder(s):
-        w = next(x for x in s.D['karten']['wege'] if x['id'] == 'W-landnahme'); n = len(s.D['aemter']['personen']) + len(s.D['aemter']['herrscher'])
+        w = next(x for x in s.D['karten']['wege'] if x['id'] == 'W-landnahme'); n = len(s.leute())
         return [('karten', 'Karten', 'Mit Josua über den Jordan, mit Philippus nach Gaza: Geh den Weg Station für Station mit.', K.kleinkarte(w['stationen'])),
                 ('feste', 'Feste', 'Wann bläst das Horn, wann wohnt man in Hütten? Das Festjahr als Kreis.', K.jahr(s.jahrpunkte(), False)),
-                ('personen', 'Wer ist wer?', f'{n} Königinnen, Propheten, Richterinnen und Herrscher. Errätst du sie?', '<span class="bild">' + ''.join(f'<svg><use href="@zeichensatz.svg#{z}"/></svg>' for z in ('krone', 'rufen', 'waage')) + '</span>'),
+                ('personen', 'Wer ist wer?', f'{n} Menschen aus der Bibel, von Henoch bis Lydia. Errätst du sie?', '<span class="bild">' + ''.join(f'<svg><use href="@zeichensatz.svg#{z}"/></svg>' for z in ('krone', 'rufen', 'waage')) + '</span>'),
                 ('alt-im-neuen', 'Alte Worte, neu gehört', f'{len(s.D["at-im-nt"]["eintraege"])} Stellen, an denen das Neue Testament das Alte aufnimmt.', K.boegen(s.paare(), s.GR, s.KAP, True))]
     def kacheln(s, pfad, r): return '<ul class="welt">' + ''.join(f'<li><a href="{pfad}{u}/"><span class="wb w{i}">{b.replace("@", r)}</span><b>{h(t)}</b><span>{h(x)}</span></a></li>' for i, (u, t, x, b) in enumerate(s.bilder(), 1)) + '</ul>'
     def jahrpunkte(s): return [(f['slug'], KURZ.get(f['name'], f['name']), *JAHR[f['name']]) for f in s.D['feste']['eintraege'] if f['name'] in JAHR]
@@ -103,7 +106,7 @@ class Welt:
             o += '</ul></section>'
         s.seite('welt/feste/', 'Feste · CLS', s.band(f'<div class="kreis">{K.jahr(s.jahrpunkte())}<div><h2>Ein Jahr voller Feste</h2><p class="vor">Die Bibel zählt die Monate vom Frühling an. Jeder Monat beginnt mit dem neuen Mond, darum wandern die Feste in unserem Kalender ein wenig.</p><p>Jüdische Familien feiern viele davon bis heute.</p></div></div>', 'minze') + s.band(o), 'welt', 'Die Feste der Bibel im Jahreskreis', s.titel(s.ort, 'Feste', 'Singen, essen, fasten, Hütten bauen: Woran sich Israel beim Feiern erinnert.'))
     def personen(s):
-        P = s.D['aemter']['personen'] + s.D['aemter']['herrscher']; s.r = '../../'; Z = [z for z in ZEIT if any(p['zeit'] == z for p in P)]; assert {p['zeit'] for p in P} <= set(ZEIT)
+        P = s.leute(); s.r = '../../'; alle = {**ZEIT, **ZEITNT}; Z = [z for z in alle if any(p['zeit'] == z for p in P)]; assert {p['zeit'] for p in P} <= set(alle)
         def zeile(p):
             g = gruppen(p); amt = p.get('amt') or p['volk']; amt = amt[0].upper() + amt[1:]; t = ' '.join([p['name'], amt, p.get('text', ''), *(x['text'] + ' ' + s.voll(x) for x in p['stellen'])])
             return f'<li id="{p["id"]}" data-g="{" ".join(g)}" data-t="{h(t)}"><details><summary><b>{h(p["name"])}</b><span>{h(amt)}</span></summary><div>{"<p>" + s.ht(p["text"]) + "</p>" if p.get("text") else ""}<p class="st">{s.st(p["stellen"])}</p>{"<p class=fein>" + s.ht(p["hinweis"]) + "</p>" if p.get("hinweis") else ""}</div></details></li>'
@@ -115,10 +118,10 @@ class Welt:
                 i, j = [p for p in X if p.get('amt', '').startswith('König') and '(Israel)' in p['amt']], [p for p in X if p.get('amt', '').startswith('König') and '(Juda)' in p['amt']]; rest = [p for p in X if p not in i and p not in j]
                 teil = f'<div class="reiche"><div><h3>Könige von Israel</h3>{liste(i)}</div><div><h3>Könige von Juda</h3>{liste(j)}</div></div><h3>Und in derselben Zeit</h3>{liste(rest)}'
             else: teil = liste(X)
-            o += f'<section class="gruppe" id="{s.slug(z)}"><h2>{ZEIT[z]}</h2>{teil}</section>'
-        wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{k}" aria-pressed="false">{n}</button>' for k, n, _ in AMT)
-        q = next((x for x in s.F.values() if x['i'][:2] in ('P-', 'H-')), None)
-        s.seite('welt/personen/', 'Wer ist wer? · CLS', (s.band(s.quiz('P-,H-', 'Wer bin ich?', 'Aus dem ganzen Alten Testament, quer durcheinander.', q), 'minze') if q else '') + s.band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Amt oder Bibelbuch" aria-label="Personen durchsuchen"><div class="wahl" role="group" aria-label="Amt">{wahl}</div></div><p class="stand" id="stand" data-eins="Person" data-viele="Personen" aria-live="polite">{len(P)} Personen</p><p class="fein">Von vielen erzählt die Bibel auch Krieg und Gewalt. Mit jüngeren Kindern schaust du die Stellen am besten vorher an.</p>{o}'), 'welt', 'Propheten, Priester, Könige und Richterinnen des Alten Testaments', s.titel(s.ort, 'Wer ist wer?', f'{len(P)} Menschen aus dem Alten Testament, die ein Amt hatten oder über ein Volk herrschten, der Reihe nach.'))
+            o += f'<section class="gruppe" id="{s.slug(z)}"><h2>{alle[z]}</h2>{teil}</section>'
+        wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{k}" aria-pressed="false">{n}</button>' for k, n in [('at', 'Altes Testament'), ('nt', 'Neues Testament')] + [a[:2] for a in AMT if a[0] != 'andere'])
+        q = next((x for x in s.F.values() if x['i'][:2] in ('P-', 'H-', 'N-')), None)
+        s.seite('welt/personen/', 'Wer ist wer? · CLS', (s.band(s.quiz('P-,H-,N-', 'Wer bin ich?', 'Aus der ganzen Bibel, quer durcheinander.', q), 'minze') if q else '') + s.band(f'<div class="suche" hidden><input id="suche" type="search" data-anfang="1" placeholder="Suchen: Name, Amt oder Bibelbuch" aria-label="Personen durchsuchen"><div class="wahl" role="group" aria-label="Amt">{wahl}</div></div><p class="stand" id="stand" data-eins="Person" data-viele="Personen" aria-live="polite">{len(P)} Personen</p><p class="fein">Von vielen erzählt die Bibel auch Krieg und Gewalt. Mit jüngeren Kindern schaust du die Stellen am besten vorher an.</p>{o}'), 'welt', 'Menschen aus dem Alten und dem Neuen Testament, mit Rätseln', s.titel(s.ort, 'Wer ist wer?', f'{len(P)} Menschen, der Reihe nach. Aus dem Alten Testament sind es Menschen mit einem Amt oder einem Thron, aus dem Neuen auch viele andere.'))
     def altneu(s):
         E = s.D['at-im-nt']['eintraege']; s.r = '../../'; GR = []; [GR.append(e['gruppe']) for e in E if e['gruppe'] not in GR]; o = ''
         for g in GR:

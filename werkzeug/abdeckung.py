@@ -25,7 +25,7 @@ def kasten(p, m, n):
     a, b = zehntel(p, n), zehntel(m, n); a = min(a, 9) if m > p else a; b = min(10, max(b, a + 1)) if m > p else a
     return f'<i style="--p:{a};--q:{b}"></i>' if b else '<i></i>'
 def kaestchen(k, G): return ''.join(kasten(G['lese'].get((k, c), 0), G['je'].get((k, c), 0), n) for c, n in enumerate(BUCH[k]['verse'], 1))
-LEGENDE = '<p class="legende"><span><i style="--p:10;--q:10"></i>Lesetext</span><span id="l-mehr"><i style="--p:0;--q:10"></i>Mehr dazu</span><span><i></i>kommt nicht vor</span></p>'
+LEGENDE = '<p class="legende"><span><i style="--p:10;--q:10"></i><span id="l-voll">Lesetext</span></span><span id="l-mehr"><i style="--p:0;--q:10"></i>Mehr dazu</span><span><i></i><span id="l-leer">kommt nicht vor</span></span></p>'
 def feld(G): return f'<div><div class="kap" role="img" aria-label="{G["kapitel"]} von {KAPITEL} Kapiteln der Bibel kommen vor">{"".join(kaestchen(k, G) for k in BUCH)}</div>{LEGENDE}</div>'
 def zahlen(G, ids=False):
     '''Bücher, Kapitel, Verse, immer in dieser Reihenfolge und gleich gebaut: Anteil gross, Zahl darunter. Ein Kapitel zählt, sobald ein Vers daraus vorkommt.'''
@@ -57,7 +57,8 @@ def seite(R, G, NAME, GRUPPEN, band):
     ganz = [k for k in K if summe(k) == sum(BUCH[k]['verse'])]; T = lambda S: (sum(k in S for k, _ in G['je']), sum(len(BUCH[k]['verse']) for k in S)); (a, av), (n, nv) = T(K[:39]), T(K[39:])
     dicht = f'<h2>Ganz dabei</h2><p class="vor">{len(ganz)} Bücher kommen Vers für Vers vor: {", ".join(NAME[k] for k in ganz[:-1])} und {NAME[ganz[-1]]}. Vom Neuen Testament sind {n} von {nv} Kapiteln dabei, vom Alten {a} von {av}.</p>'
     return band(f'''{zahlen(G, True)}
-<div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="mehr" aria-pressed="true">Mit «Mehr dazu»</button><button type="button" data-s="plan" aria-pressed="false">Nur die Lesetexte</button><button type="button" data-s="gelesen" aria-pressed="false">Von uns abgehakt</button></div>
+<div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="mehr" aria-pressed="true">Mit «Mehr dazu»</button><button type="button" data-s="plan" aria-pressed="false">Nur die Lesetexte</button><button type="button" data-s="gelesen" aria-pressed="false">Das haben wir schon gelesen</button></div>
+<p class="vor nurjs" id="z-s" aria-live="polite" hidden></p>
 {LEGENDE}
 <div class="buecher" id="buecher">{b}</div>
 <details class="tab"><summary>Als Tabelle</summary><div><table><thead><tr><th scope="col">Buch</th><th scope="col">Verse, die vorkommen</th><th scope="col">Verse im Buch</th><th scope="col">Kapitel</th></tr></thead><tbody>{t}</tbody></table></div></details>

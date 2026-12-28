@@ -221,7 +221,7 @@ Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen
 
 Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit den Schultern, einer beneidet einen Baum, einer sieht ein Fest. Andere reden von Gottes Gericht, die fehlen hier. Du darfst alle nebeneinander stehen lassen.
 
-> **Bevor du liest:** Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut. Denkst du selber ans Sterben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut. Möchtest du selber nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
 
 1. **Vier Tage zu spät** (Joh 11,17–44): Lazarus ist tot. Seine Schwestern sagen: Wärst du doch hier gewesen. Jesus antwortet: «Ich bin die Auferstehung und das Leben.» Dann lässt er den Stein wegnehmen und ruft. Jesus steht bei zwei Schwestern, die um ihren Bruder trauern. Woran merken die Leute, wie lieb er ihn hatte? _Er weint._
 2. **Wer weiss das schon?** (Pred 3,18–22): Menschen und Tiere haben denselben Atem und werden wieder zu Staub, sagt der Prediger. Ob es für die Menschen danach hinaufgeht, lässt er offen. Der Prediger weiss nicht, was einmal kommt. Was hält er darum für das Beste, was ein Mensch tun kann? _Sich an dem freuen, was er gerade macht._

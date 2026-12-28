@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.5, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.6, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -173,6 +173,9 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 36. **Die Stelle trägt den ganzen Satz.** Die angegebenen Verse belegen alles, was der Satz sagt, nicht nur den Ort oder den Namen.
 37. **Auch Karten verschweigen nichts.** Geschieht an einer Station Gewalt, steht es schlicht da. Ist die Lage eines Ortes unsicher, steht auch das da.
 38. **Jüdische Feste leben.** Sie tragen auch den Namen, den jüdische Familien heute gebrauchen, und werden nicht nur als Vorstufe zum Neuen Testament erzählt.
+39. **Niemand bleibt beim Schlimmsten stehen.** Erzählt der Text weiter, erzählt der Eintrag weiter: Der Diener wird gesund, Jesus ist schon in Sicherheit, Petrus wird gefragt, ob er Jesus lieb hat.
+40. **Gleiche Namen werden unterschieden.** Heissen mehrere Personen gleich, sagt ein Hinweis, wer hier gemeint ist und wer nicht.
+41. **Schuld genau benennen.** Wer befiehlt, wer ausführt und wer dagegen ist, steht so da wie im Text. Nie heisst es «die Juden» oder «alle», wo der Text einzelne nennt.
 
 ## Ergebnis der ersten Prüfung
 
@@ -210,6 +213,19 @@ Vier KI-Instanzen haben Karten, Feste, Personen und das Alte Testament im Neuen 
 - **Gott fehlte, wo er handelt,** zum Beispiel am Jordan, beim Wasser aus dem Felsen und bei Mose auf dem Nebo.
 - **Frauen waren kleiner als im Text.** Hulda «prüfte» das Buch, statt Gottes Antwort zu geben, und die Töchter des Philippus fehlten.
 - **Feste waren zu schnell auf Jesus bezogen,** etwa mit dem Sauerteig der Pharisäer, der mit dem Fest nichts zu tun hat. Daraus wurde Regel 38.
+
+## Ergebnis der vierten Prüfung
+
+Drei KI-Instanzen haben die 150 neu geschriebenen Einträge zum Neuen Testament und 67 Rätsel mit den Versen verglichen. Alle Vorschläge hat danach die Instanz gelesen, die sie eingebaut hat, und zwei weitere Instanzen haben die überarbeitete Fassung nochmals mit den Versen verglichen (25 Befunde, alle behoben, meist ein «er», bei dem nicht klar war, wer gemeint ist). Aus 253 Befunden der ersten Runde (135 soll, 118 kann, kein muss) wurde Folgendes deutlich:
+
+- **Der gute Ausgang fehlte.** Beim Hauptmann von Kafarnaum stand nicht, dass der Diener gesund wird. Daraus wurde Regel 39.
+- **Schweres war geglättet:** Schläge für die Apostel, das Auspeitschen, die Sklaverei.
+- **Gott, der Heilige Geist oder ein Engel fehlte,** wo der Text sie handeln lässt.
+- **Gleiche Namen verwirrten:** Sieben Frauen heissen Maria, mehrere Männer Jakobus, Johannes, Philippus, Simon und Judas. Daraus wurde Regel 40.
+- **Verantwortung war ungenau,** etwa beim Hohen Rat, wo nicht alle zustimmen. Daraus wurde Regel 41.
+- **Personen fehlten:** Elf kamen dazu, zum Beispiel die Hirten von Betlehem und die Frau, die den Mantel berührt.
+
+Die Apostelgeschichte und die meisten Briefe lagen beim Gegenlesen auf Griechisch und als englische Wort-für-Wort-Hilfe vor, noch nicht in unserer Übersetzung.
 
 Was diese Prüfungen nicht ersetzen, steht im nächsten Abschnitt unter Schritt 6.
 

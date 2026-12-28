@@ -138,7 +138,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Stichwort | Art | Worin der Bezug besteht | Neues Testament | Altes Testament |
 |---|---|---|---|---|
 | Verraten von einem Freund | Zitat | In Psalm 41 klagt jemand: Sogar mein Freund, der mein Brot isst, ist gegen mich. Jesus zitiert das beim letzten Essen mit seinen Jüngern und meint den, der ihn verrät. | Lk 22,21; Joh 13,18 | Ps 41,10 |
-| Dreissig Silberstücke | Zitat | Bei Sacharja bekommt ein Hirte dreissig Silberstücke als Lohn und wirft sie im Haus Gottes dem Töpfer hin. Matthäus denkt daran, als Judas sein Geld in den Tempel wirft. _Matthäus nennt Jeremia; der Wortlaut steht vor allem bei Sacharja. In Mt 27,5 nimmt sich Judas das Leben. Denkst du oder denkt jemand, den du kennst, ans Sterben, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht)._ | Mt 26,14–16; Mt 27,3–10 | Sach 11,12–13; Jer 19,1–2; Jer 32,6–9 |
+| Dreissig Silberstücke | Zitat | Bei Sacharja bekommt ein Hirte dreissig Silberstücke als Lohn und wirft sie im Haus Gottes dem Töpfer hin. Matthäus denkt daran, als Judas sein Geld in den Tempel wirft. _Matthäus nennt Jeremia; der Wortlaut steht vor allem bei Sacharja. In Mt 27,5 nimmt sich Judas das Leben. Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht)._ | Mt 26,14–16; Mt 27,3–10 | Sach 11,12–13; Jer 19,1–2; Jer 32,6–9 |
 | Der Hirte wird geschlagen | Zitat | Bei Sacharja lässt Gott einen Hirten schlagen, und die Schafe laufen auseinander. Jesus zitiert das und sagt voraus, dass seine Jünger fliehen. | Mt 26,31; Mt 26,55–56; Mk 14,27; Mk 14,49–50 | Sach 13,7 |
 
 ## Kreuz und Tod

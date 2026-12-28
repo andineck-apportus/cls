@@ -6709,7 +6709,7 @@ Apg 16,16–40; Apg 17,1–15 · `L-1PT3-09`
 
 Paulus befreit eine Sklavin von einem Wahrsagegeist. Ihre Besitzer bringen ihn und Silas ins Gefängnis. Nach einem Erdbeben will der Wärter sich töten, Paulus hält ihn zurück. In Thessalonich gibt es Unruhen, in Beröa prüfen die Juden täglich die Schriften.
 
-> **Bevor du liest:** Paulus und Silas werden mit Stöcken geschlagen (Apg 16,22–23). In Apg 16,27 will der Gefängniswärter sich töten. Paulus ruft sofort dazwischen. Denkst du oder denkt jemand, den du kennst, ans Sterben, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Paulus und Silas werden mit Stöcken geschlagen (Apg 16,22–23). In Apg 16,27 will der Gefängniswärter sich töten. Paulus ruft sofort dazwischen. Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht).
 
 - **Damals:** Sklavinnen galten als Eigentum. Was diese Frau mit Wahrsagen verdiente, bekamen ihre Besitzer (Apg 16,16). Wie es mit ihr weiterging, erzählt der Text nicht. Mit «den Juden» in Apg 17,5 und Apg 17,13 sind Gegner aus Thessalonich gemeint. Auch Paulus und Silas waren Juden (Apg 16,20).
 - **Heute:** Sklaverei ist inzwischen fast überall gesetzlich verboten. Trotzdem werden Menschen weiter zu Arbeit gezwungen, an der andere verdienen. Wer das aufdeckt, stört ein Geschäft und bekommt oft Ärger.

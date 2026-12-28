@@ -83,7 +83,7 @@ def bauen():
             for x in PF['pfade']:
                 for i, st in enumerate(x['stationen'], 1):
                     if len(st['v'] & v) * 2 >= len(st['v']): st['plan'].append((r['alter'], a)); a['pfade'].append((x, i))
-    WT = SA.Welt({k: lade(k) for k in ('at-im-nt', 'feste', 'aemter', 'karten')}, NAME, CODE, {k: len(b['verse']) for k, b in BUCH.items()}, GRUPPEN, slug, dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht)); WT.verweise(R, verse)
+    WT = SA.Welt({k: lade(k) for k in ('at-im-nt', 'feste', 'aemter', 'personen-nt', 'karten')}, NAME, CODE, {k: len(b['verse']) for k, b in BUCH.items()}, GRUPPEN, slug, dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht)); WT.verweise(R, verse)
     gruppe = lambda g: [e for e in E if g[2] <= CODE.index(buch(e['stellen'][0])) < g[3]]
     def stufen(p, jetzt=None): return '<div class="stufen">' + ''.join(f'<a href="{p}{i}/" aria-label="Leseplan für Alter {i}" style="--i:{i};--h:{(i / 15) ** 1.6:.3f}"{" aria-current=page" if i == jetzt else ""}>{i}</a>' for i in ALTER) + '</div>'
 

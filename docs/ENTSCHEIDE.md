@@ -66,3 +66,18 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 49 | «Wer ist wer?» bleibt vorerst beim Alten Testament. | Die Vorlage enthält nur diese Personen. Das Neue Testament braucht eine eigene, neu geschriebene Liste. |
 | 50 | Die Abdeckung steht überall als drei Zahlen untereinander: Bücher, Kapitel, Verse. Die Überschrift heisst «Kein Buch der Bibel fehlt». Das ersetzt die Überschrift mit den Prozent der Verse. | 44 Prozent allein klingt nach weniger als der Hälfte. Bücher und Kapitel zeigen die Breite, die Verse bleiben daneben stehen, damit niemand 63 Prozent der Kapitel für 63 Prozent der Bibel hält. |
 | 51 | Ein Kapitel zählt, sobald ein Vers daraus vorkommt. Wie viel davon vorkommt, zeigt die Füllung des Kästchens. | Ganz enthalten sind 324 Kapitel, mindestens zur Hälfte 536 von 746. Die einfache Zählung ist verständlich, das Kästchen macht sie ehrlich. |
+
+## 2026-12-28: Personen aus dem Neuen Testament und ein klareres Etikett
+
+**Auftrag:** Die Personen aus dem Neuen Testament schreiben, mit Rätseln und Prüfung wie bisher, und für «Von uns abgehakt» etwas Verständlicheres vorschlagen.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 52 | Die Personen aus dem Neuen Testament sind neu geschrieben und stehen in einer eigenen Datei. Das ersetzt Entscheid 49. | Dafür gab es keine Vorlage. |
+| 53 | Aufgenommen sind auch Menschen ohne Namen, zum Beispiel der Junge mit den Broten und die Frau am Jakobsbrunnen. Engel sind nicht dabei. | Kinder kennen sie aus den Geschichten. Die Seite heisst «Menschen», darum bleiben Engel draussen. |
+| 54 | Jesus hat einen Eintrag, aber kein Rätsel. | Er gehört in die Liste. Ein Ratespiel in der Ich-Form legt ihm Worte in den Mund. |
+| 55 | Was Kirchen verschieden sehen, steht im Hinweis und wird nicht entschieden: die Geschwister von Jesus, Phöbes Aufgabe, Junia, der Jünger, den Jesus liebte. | So sieht es der [Massstab](MASSSTAB.md) vor. |
+| 56 | Bei Judas Iskariot und beim Gefängniswärter von Philippi steht im Hinweis die Nummer 147. Dort steht «nicht mehr leben möchte» statt «ans Sterben denkt», ebenso in den drei älteren Hinweisen, die noch so lauteten. | Der frühere Satz sprach vom «Denken ans Sterben». Das tun viele Kinder, ohne in Not zu sein. |
+| 57 | Die Suche bei den Personen findet nur Wortanfänge. Unter «Entdecken» sucht sie weiter auch mitten im Wort. | «Maria» fand auch «Samaria». |
+| 58 | «Von uns abgehakt» heisst neu «Das haben wir schon gelesen». Unter jeder Ansicht der Abdeckung steht ein Satz, was sie zeigt. | Das alte Etikett war ohne Erklärung nicht verständlich. Das neue nimmt den Wortlaut des Hakens «Haben wir gelesen» auf. |
+| 59 | Bei Rätseln für mehrere Personen heisst die Frage «Wer sind wir?». | Die Sterndeuter und die Hirten reden als Gruppe. |

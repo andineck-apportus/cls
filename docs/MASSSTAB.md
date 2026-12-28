@@ -32,6 +32,7 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - **Lesepfade:** ausführliche Fassung einzelner Themen aus «Entdecken». Jede Lesart unter «Verschieden verstanden» hat mindestens eine Quelle, die nachgelesen ist. Streitfragen werden dargestellt, nicht entschieden.
 - **Altes Testament im Neuen:** nur Zitate, Anspielungen und ausdrücklich genannte Personen oder Ereignisse. Die Erklärung sagt, was die Schreibenden des Neuen Testaments mit dem Text tun.
 - **Karten:** Jeder Ort hat eine Bibelstelle. Unsichere Lagen sind bezeichnet.
+- **Personen:** Ein bis vier Sätze, höchstens 32 Wörter, nur was in den genannten Versen steht. Auch Menschen ohne Namen gehören dazu. Wissen von ausserhalb der Bibel und offene Fragen stehen im Hinweis, nicht im Text. Ein Eintrag sagt, was jemand tut, nicht, was wir von ihm halten sollen.
 
 ## Ton
 
