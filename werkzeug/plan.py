@@ -46,7 +46,7 @@ def abschnitt(x, a, vor, nach, o):
     aussen = [s for s in x['stellen'] if s not in rest]
     if aussen: hier += '<p class="wohin">Oder öffne ' + ' und '.join(f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in aussen) + f' {ort(aussen[0])}.</p>'
     vorher = f'<div class="vorher"><h2>{"Vor dem Vorlesen" if ihr else "Bevor du liest"}</h2><p>{ht(x["hinweis"])}</p></div>' if 'hinweis' in x else ''
-    links = f'{vorher}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2>{hier}{lies}<p>{ht(x["inhalt"])}</p></section>'
+    links = f'{vorher}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2><p class="nurdruck">{" · ".join(h(voll(s)) for s in x["stellen"])}</p>{hier}{lies}<p>{ht(x["inhalt"])}</p></section>'
     links += f'<section class="tun"><h2>Macht was draus</h2><p>{ht(x["anregung"])}</p></section>' if ihr else f'<section class="tun"><h2>Mach was draus</h2><p>{ht(x["anregung"])}</p></section>'
     mv = x.get('merkvers'); rechts = vers(mv, voll) if mv else ''
     f = fach('Damals', f'<p>{ht(x["damals"])}</p>') + fach('Heute', f'<p>{ht(x["heute"])}</p>')

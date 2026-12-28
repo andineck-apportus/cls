@@ -78,6 +78,7 @@ try{
   const wo=location.href.slice(WURZEL.length);
   if(/^leseplan\/\d+\/[^/]+\//.test(wo))sessionStorage.setItem('cls-zurueck',JSON.stringify([location.href.split('#')[0],$('h1').textContent]));
   else if(wo.startsWith('welt/')){const z=JSON.parse(sessionStorage.getItem('cls-zurueck')||'null');if(z&&z[0].startsWith(WURZEL)){const p=document.createElement('p'),a=document.createElement('a');p.className='zurueck';a.href=z[0];a.textContent='Zurück zu: '+z[1];p.append(a);$('main').append(p);}}
+  else if(!/^(entdecken|lesepfade)\/./.test(wo))sessionStorage.removeItem('cls-zurueck');
 }catch{}
 // Elf Schritte: Was war zuerst?
 const ZU=$('#zuerst');
