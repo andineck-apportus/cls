@@ -40,7 +40,7 @@ def regler(R):
     for a in range(bis + 1): s += f'<button type="button" data-a="{a}" aria-label="Bis Alter {a}" aria-pressed="{str(a == bis).lower()}" class="an" style="--h:{bei(a) / voll:.3f}">{a}</button>'
     return f'<p class="vor">Tippe auf ein Alter: Die Stufen zeigen, wie viel bis dahin zusammenkommt.</p><div class="alter regler"><div class="stufen" role="group" aria-label="Bis zu welchem Alter">{s}</div></div>'
 LUECKEN = json.loads((W / 'werkzeug/luecken.json').read_text(encoding='utf-8'))
-def seite(R, G, NAME, GRUPPEN, band):
+def seite(R, G, NAME, GRUPPEN, band, buch):
     ps = sum(k == 'PSA' for k, _ in G['je'])
     for l in LUECKEN:   # jede Angabe unter «Zum Weiterlesen» am Plan prüfen
         for f in l['fehlt']:
@@ -50,7 +50,7 @@ def seite(R, G, NAME, GRUPPEN, band):
     K = list(BUCH); b = ''; t = ''
     summe = lambda k: sum(n for (x, _), n in G['je'].items() if x == k)
     for _, name, von, bis in GRUPPEN:
-        b += f'<h2>{name}</h2><ul>' + ''.join(f'<li data-b="{k}"><h3>{"Psalmen" if k == "PSA" else NAME[k]}<span>{prozent(summe(k), sum(BUCH[k]["verse"]))}</span></h3><div class="kap">{kaestchen(k, G)}</div></li>' for k in K[von:bis]) + '</ul>'
+        b += f'<h2>{name}</h2><ul>' + ''.join(f'<li data-b="{k}"><h3><a href="../../welt/buecher/#{buch[k]["slug"]}">{"Psalmen" if k == "PSA" else NAME[k]}</a><span>{prozent(summe(k), sum(BUCH[k]["verse"]))}</span></h3><div class="kap">{kaestchen(k, G)}</div></li>' for k in K[von:bis]) + '</ul>'
     for k in K: t += f'<tr data-b="{k}"><td>{"Psalmen" if k == "PSA" else NAME[k]}</td><td>{tausend(summe(k))}</td><td>{tausend(sum(BUCH[k]["verse"]))}</td><td>{sum(x == k for x, _ in G["je"])} von {len(BUCH[k]["verse"])}</td></tr>'
     daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']], x['slug'], [m['stelle']['usfm'] for m in x.get('mehr', [])]] for r in R for x in r['abschnitte']]}
     luecken = ''.join(f'<div><h3>{h(l["titel"])}</h3><p>{h(l["text"])}</p></div>' for l in LUECKEN)

@@ -1,0 +1,1760 @@
+{
+ "titel": "Die 66 Bücher",
+ "zweck": "Zu jedem Buch der Bibel: was es ist, worum es geht und wo man anfangen kann.",
+ "stand": "2026-12-28",
+ "buecher": [
+  {
+   "id": "B-GEN",
+   "buch": "GEN",
+   "art": "Erzählung",
+   "kern": "Wie alles anfängt: Welt, Menschen, grosse Flut. Dann eine Familie durch vier Generationen: Abraham, Isaak, Jakob und Josef mit seinen Brüdern.",
+   "fuer_wen": "Israel erzählt hier, woher es kommt.",
+   "anfangen": "L-1MI1-01",
+   "warum": "Licht, Meer, Sterne, Tiere, Menschen. Und dann ist zum ersten Mal Ruhe.",
+   "hinweis": "Die Überlieferung denkt an Mose, im Buch steht kein Name. Schwer: die Flut, Isaak auf dem Altar (Kapitel 22), Gewalt an Dina (Kapitel 34).",
+   "raetsel": "Mein erster Satz handelt vom Anfang, mein letzter von einem Sarg in Ägypten. Dazwischen passt sogar eine Flut.",
+   "raetselstellen": [
+    {
+     "text": "1Mo 1,1",
+     "usfm": "GEN.1.1"
+    },
+    {
+     "text": "1Mo 7,17",
+     "usfm": "GEN.7.17"
+    },
+    {
+     "text": "1Mo 50,26",
+     "usfm": "GEN.50.26"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "sterne",
+    "leiter",
+    "kleid"
+   ]
+  },
+  {
+   "id": "B-EXO",
+   "buch": "EXO",
+   "art": "Gesetz und Erzählung",
+   "kern": "Gott holt Israel aus der Sklaverei in Ägypten. Mose führt das Volk durchs Meer zum Berg Sinai, dort bekommt es die Zehn Gebote.",
+   "fuer_wen": "Israel erzählt, wie Gott es befreit hat.",
+   "anfangen": "L-1PR4-03",
+   "warum": "Ein Busch brennt und verbrennt nicht. Dann ruft jemand Mose beim Namen.",
+   "hinweis": "Schwer ist Kapitel 12: Gott lässt in Ägypten alle Erstgeborenen sterben. Ab Kapitel 25 geht es lange um Baupläne.",
+   "raetsel": "Dreizehn meiner vierzig Kapitel drehen sich um ein Zelt und alles, was dazugehört. Vorher geht ein ganzes Volk trocken durchs Meer.",
+   "raetselstellen": [
+    {
+     "text": "2Mo 14,22",
+     "usfm": "EXO.14.22"
+    },
+    {
+     "text": "2Mo 25,8–9",
+     "usfm": "EXO.25.8-EXO.25.9"
+    },
+    {
+     "text": "2Mo 40,33",
+     "usfm": "EXO.40.33"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "wolke",
+    "trommel",
+    "tafeln"
+   ]
+  },
+  {
+   "id": "B-LEV",
+   "buch": "LEV",
+   "art": "Gesetz und Erzählung",
+   "kern": "Regeln für Israel am Sinai: wie man Gott Opfer bringt, was man isst, welche Feste man feiert und wie man miteinander umgeht.",
+   "fuer_wen": "Gott redet mit Mose, Mose gibt es an Israel weiter.",
+   "anfangen": "L-E10B-03",
+   "warum": "Liegen lassen, was herunterfällt, Lohn pünktlich zahlen. Und mittendrin ein weltberühmter Satz.",
+   "hinweis": "Kapitel 1 bis 7 beschreiben Tieropfer sehr genau. In Kapitel 20 stehen harte Strafen, auch die Todesstrafe.",
+   "raetsel": "Ich verrate, welche Heuschrecken man essen darf. Kamel und Hase kommen nicht auf den Teller, und vor grauen Haaren steht man auf.",
+   "raetselstellen": [
+    {
+     "text": "3Mo 11,4–6",
+     "usfm": "LEV.11.4-LEV.11.6"
+    },
+    {
+     "text": "3Mo 11,21–22",
+     "usfm": "LEV.11.21-LEV.11.22"
+    },
+    {
+     "text": "3Mo 19,32",
+     "usfm": "LEV.19.32"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "aehre",
+    "waage",
+    "horn"
+   ]
+  },
+  {
+   "id": "B-NUM",
+   "buch": "NUM",
+   "art": "Gesetz und Erzählung",
+   "kern": "Weil Israel sich nicht ins versprochene Land traut, dauert der Weg durch die Wüste vierzig Jahre. Es murrt, Gott straft und geht trotzdem mit.",
+   "fuer_wen": "Israel erzählt von sich selbst, auch das Peinliche.",
+   "anfangen": "L-2PR2-10",
+   "warum": "Der Reiter sieht nichts, seine Eselin schon. Da lässt Gott sie reden.",
+   "hinweis": "Listen und Zahlen kann man überspringen. Schwer ist Kapitel 31: Nach dem Krieg gegen Midian lässt Mose auch Frauen und kleine Jungen töten.",
+   "raetsel": "In mir beschwert sich eine Eselin bei ihrem Reiter, und zweimal werden die Männer gezählt, die kämpfen können.",
+   "raetselstellen": [
+    {
+     "text": "4Mo 22,28–30",
+     "usfm": "NUM.22.28-NUM.22.30"
+    },
+    {
+     "text": "4Mo 1,1–3",
+     "usfm": "NUM.1.1-NUM.1.3"
+    },
+    {
+     "text": "4Mo 26,2",
+     "usfm": "NUM.26.2"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "traube",
+    "schlange",
+    "stab"
+   ]
+  },
+  {
+   "id": "B-DEU",
+   "buch": "DEU",
+   "art": "Gesetz und Erzählung",
+   "kern": "Am Jordan hält Mose seine Abschiedsreden: Vergesst nicht, wie Gott euch aus Ägypten geholt hat, und liebt ihn von ganzem Herzen. Dann stirbt er.",
+   "fuer_wen": "Mose redet zu ganz Israel, kurz vor dem Einzug ins Land.",
+   "anfangen": "L-E14C-01",
+   "warum": "Vierzig Jahre Wüste. Mose erinnert sich, was weh tat und was nie kaputtging.",
+   "hinweis": "Schwer sind Kapitel 7 und 20: Auf Gottes Befehl soll Israel ganze Völker vernichten. Auch Kapitel 28 mit seinen langen Flüchen ist hart.",
+   "raetsel": "Fast immer redet in mir derselbe Mann. Am Schluss begräbt ihn Gott, und bis heute weiss niemand, wo.",
+   "raetselstellen": [
+    {
+     "text": "5Mo 1,1",
+     "usfm": "DEU.1.1"
+    },
+    {
+     "text": "5Mo 34,5–6",
+     "usfm": "DEU.34.5-DEU.34.6"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "berg",
+    "tuer",
+    "ohr"
+   ]
+  },
+  {
+   "id": "B-JOS",
+   "buch": "JOS",
+   "art": "Erzählung",
+   "kern": "Nach Moses Tod führt Josua Israel über den Jordan nach Kanaan. Dort wohnen schon andere. Israel erobert Städte und verteilt das Land.",
+   "fuer_wen": "Am Anfang macht Gott Josua Mut: Ich lasse dich nicht allein.",
+   "anfangen": "L-1MI2-03",
+   "warum": "Der Fluss tritt über die Ufer. Trotzdem kommen alle trocken hinüber.",
+   "hinweis": "Schwer sind Kapitel 6 bis 11: Auf Gottes Befehl tötet Israel in vielen Städten alle, auch Kinder. Viele ringen damit. Ab Kapitel 13 kommen Ortslisten.",
+   "raetsel": "Bei mir fällt eine Mauer um, als alle schreien, und die Sonne bleibt fast einen Tag lang am Himmel stehen.",
+   "raetselstellen": [
+    {
+     "text": "Jos 6,20",
+     "usfm": "JOS.6.20"
+    },
+    {
+     "text": "Jos 10,13",
+     "usfm": "JOS.10.13"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "seil",
+    "stein",
+    "fenster"
+   ]
+  },
+  {
+   "id": "B-JDG",
+   "buch": "JDG",
+   "art": "Erzählung",
+   "kern": "Israel wohnt im Land, ohne König. Immer wieder vergisst es Gott, gerät in Not und schreit. Dann schickt Gott Retter: Debora, Gideon, Jiftach, Simson.",
+   "fuer_wen": "«Richter» heissen hier Leute, die Israel retten und führen.",
+   "anfangen": "L-1MI2-09",
+   "warum": "Gideon hat Angst. Gegen ein ganzes Heer bekommt er dreihundert Leute mit Krügen.",
+   "hinweis": "Grausam, nichts für Kinder: Jiftachs Gelübde trifft seine Tochter (Kapitel 11), eine Frau wird zu Tode misshandelt (19), ein Stamm fast ausgelöscht (20), Frauen geraubt (21).",
+   "raetsel": "Ich kenne siebenhundert Linkshänder, die mit der Schleuder ein Haar treffen. Einen König hat Israel noch nicht.",
+   "raetselstellen": [
+    {
+     "text": "Ri 20,16",
+     "usfm": "JDG.20.16"
+    },
+    {
+     "text": "Ri 21,25",
+     "usfm": "JDG.21.25"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "loewe",
+    "krug",
+    "palme"
+   ]
+  },
+  {
+   "id": "B-RUT",
+   "buch": "RUT",
+   "art": "Erzählung",
+   "kern": "Noomi verliert Mann und Söhne. Ihre Schwiegertochter Rut aus Moab geht mit ihr nach Betlehem, und dort fängt alles neu an.",
+   "fuer_wen": "Spielt in der Zeit, bevor Israel Könige hat.",
+   "anfangen": "L-1MI2-10",
+   "warum": "Geh heim, sagt Noomi. Rut bleibt trotzdem, und ihre Antwort ist berühmt geworden.",
+   "raetsel": "Ich bin eine Familiengeschichte zur Erntezeit, nur vier Kapitel lang. Mein allerletztes Wort ist ein Name: David.",
+   "raetselstellen": [
+    {
+     "text": "Rut 1,22",
+     "usfm": "RUT.1.22"
+    },
+    {
+     "text": "Rut 4,22",
+     "usfm": "RUT.4.22"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "aehre",
+    "weg",
+    "kind"
+   ]
+  },
+  {
+   "id": "B-1SA",
+   "buch": "1SA",
+   "art": "Erzählung",
+   "kern": "Der Prophet Samuel salbt Israels ersten König Saul. Dann taucht der junge David auf, besiegt Goliat und muss vor Saul fliehen.",
+   "fuer_wen": "Gehört mit dem zweiten Samuelbuch zusammen: eine einzige lange Geschichte.",
+   "anfangen": "L-1PR2-08",
+   "warum": "Er sucht nur die Eselinnen seines Vaters. Heim kommt er als künftiger König.",
+   "hinweis": "Schwer sind Kapitel 15, wo Saul auf Gottes Befehl ein ganzes Volk töten soll, und Kapitel 22, wo er Priester umbringen lässt.",
+   "raetsel": "Ich bin Band eins von zwei. In mir werden fünf goldene Mäuse verschickt, und ein Hirtenjunge wird zum König gesalbt.",
+   "raetselstellen": [
+    {
+     "text": "1Sam 6,4",
+     "usfm": "1SA.6.4"
+    },
+    {
+     "text": "1Sam 16,11–13",
+     "usfm": "1SA.16.11-1SA.16.13"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "oellampe",
+    "harfe",
+    "schleuder"
+   ]
+  },
+  {
+   "id": "B-2SA",
+   "buch": "2SA",
+   "art": "Erzählung",
+   "kern": "David ist König. Er macht Jerusalem zur Hauptstadt, nimmt Urija die Frau, lässt ihn töten und muss vor seinem Sohn Absalom fliehen.",
+   "fuer_wen": "Setzt genau dort ein, wo König Saul gestorben ist.",
+   "anfangen": "L-2MI2-06",
+   "warum": "David sucht jemanden aus Sauls Familie. Als der kommt, hat er Angst.",
+   "hinweis": "Schwer sind Kapitel 11 und 12, wo David schuldig wird, und Kapitel 13, wo Amnon seiner Halbschwester Tamar Gewalt antut.",
+   "raetsel": "Ich bin Band zwei von zwei. Ein Königssohn lässt sich nur einmal im Jahr die Haare schneiden. Dann wiegt er sie.",
+   "raetselstellen": [
+    {
+     "text": "2Sam 13,1",
+     "usfm": "2SA.13.1"
+    },
+    {
+     "text": "2Sam 14,25–26",
+     "usfm": "2SA.14.25-2SA.14.26"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "krone",
+    "essen",
+    "traene"
+   ]
+  },
+  {
+   "id": "B-1KI",
+   "buch": "1KI",
+   "art": "Erzählung",
+   "kern": "Salomo wird König und baut den Tempel. Danach zerbricht das Reich in zwei Teile, und der Prophet Elija tritt König Ahab entgegen.",
+   "fuer_wen": "Könige werden hier daran gemessen, wie sie zu Gott stehen.",
+   "anfangen": "L-1KI3-03",
+   "warum": "Ein junger König hat bei Gott einen Wunsch frei.",
+   "hinweis": "Schwer ist der Schluss von Kapitel 18: Elija lässt die Propheten des Gottes Baal töten.",
+   "raetsel": "Ich bin Band eins von zwei. Auf die Königstafel kommen täglich dreissig Rinder und hundert Schafe. Hirsche und Geflügel gibt es noch dazu.",
+   "raetselstellen": [
+    {
+     "text": "1Kön 5,2–3",
+     "usfm": "1KI.4.22-1KI.4.23"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "tempel",
+    "feuer",
+    "wind"
+   ]
+  },
+  {
+   "id": "B-2KI",
+   "buch": "2KI",
+   "art": "Erzählung",
+   "kern": "Elischa folgt auf Elija und tut Wunder. Zuletzt gehen beide Reiche unter, erst Israel, dann Juda, und Jerusalem wird zerstört.",
+   "fuer_wen": "Die Geschichte endet im fernen Babel, mit einem kleinen Lichtblick.",
+   "anfangen": "L-2PR4-10",
+   "warum": "Etwas Schweres fällt in den Fluss. Und ein ganzes Heer sieht nichts mehr.",
+   "hinweis": "Schwer: In Kapitel 2 zerreissen Bären Kinder, die Elischa verspotten, in 9 bis 11 wird viel gemordet. Viele Könige heissen ähnlich, da kommt jeder durcheinander.",
+   "raetsel": "Band zwei von zwei. Ein Prophet fährt im Sturm zum Himmel, und ein General rast so wild, dass man ihn von weitem erkennt.",
+   "raetselstellen": [
+    {
+     "text": "2Kön 2,11",
+     "usfm": "2KI.2.11"
+    },
+    {
+     "text": "2Kön 9,20",
+     "usfm": "2KI.9.20"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "axt",
+    "mantel",
+    "topf"
+   ]
+  },
+  {
+   "id": "B-1CH",
+   "buch": "1CH",
+   "art": "Erzählung",
+   "kern": "Erst lange Stammbäume, dann König David: Er holt Gottes heilige Truhe nach Jerusalem, teilt Sänger ein und sammelt alles für den Tempelbau.",
+   "fuer_wen": "Vieles davon steht ähnlich im zweiten Samuelbuch.",
+   "anfangen": "L-2KI4-03",
+   "warum": "Ein Umzug mit Hörnern und Harfen. König David tanzt, und nicht allen gefällt das.",
+   "hinweis": "Die Geschichte von David und Batseba fehlt hier. Kapitel 1 bis 9 bestehen fast nur aus Namen, da darf man springen.",
+   "raetsel": "Mein erstes Wort ist Adam. Danach kommen neun Kapitel lang fast nur Namen. Bin ich ein Telefonbuch? Nein, aber Band eins von zwei.",
+   "raetselstellen": [
+    {
+     "text": "1Chr 1,1",
+     "usfm": "1CH.1.1"
+    },
+    {
+     "text": "1Chr 9,44",
+     "usfm": "1CH.9.44"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "baum",
+    "musik",
+    "fest"
+   ]
+  },
+  {
+   "id": "B-2CH",
+   "buch": "2CH",
+   "art": "Erzählung",
+   "kern": "Die Könige in Jerusalem von Salomo bis zum Untergang der Stadt. Im Mittelpunkt steht der Tempel: gebaut, vernachlässigt, neu geöffnet, zerstört.",
+   "fuer_wen": "Erzählt die Königszeit noch einmal, diesmal fast nur vom Südreich Juda.",
+   "anfangen": "L-1YT3-04",
+   "warum": "Ein König lädt zum Fest. Manche lachen die Boten aus, andere kommen.",
+   "hinweis": "Vieles steht ähnlich in den beiden Königsbüchern, aber nicht alles. Vom Nordreich Israel ist nur am Rand die Rede.",
+   "raetsel": "Band zwei von zwei. Das Buch nach mir fängt fast mit denselben Worten an, mit denen ich aufhöre: Ein Perserkönig lässt den Tempel bauen.",
+   "raetselstellen": [
+    {
+     "text": "2Chr 36,22–23",
+     "usfm": "2CH.36.22-2CH.36.23"
+    },
+    {
+     "text": "Esra 1,1–3",
+     "usfm": "EZR.1.1-EZR.1.3"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "tempel",
+    "tuer",
+    "brief"
+   ]
+  },
+  {
+   "id": "B-EZR",
+   "buch": "EZR",
+   "art": "Erzählung",
+   "kern": "Perserkönig Kyrus lässt die Verschleppten aus Babel heimkehren. Sie bauen in Jerusalem den Tempel wieder auf, später kommt der Schriftkenner Esra dazu.",
+   "fuer_wen": "Esra erzählt einen Teil selbst, in der Ich-Form.",
+   "anfangen": "L-1PR2-10",
+   "warum": "Erst ein Altar, dann eine Grundmauer, und dann wird es richtig laut.",
+   "hinweis": "Schwer ist Kapitel 10: Männer müssen sich von ihren ausländischen Frauen trennen, auch wenn Kinder da sind. Viele ringen bis heute damit.",
+   "raetsel": "In mir suchen Beamte im Archiv, bis eine alte Rolle auftaucht. Darauf steht: Ja, der Tempel darf gebaut werden.",
+   "raetselstellen": [
+    {
+     "text": "Esra 6,1–3",
+     "usfm": "EZR.6.1-EZR.6.3"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "hammer",
+    "weg",
+    "freude"
+   ]
+  },
+  {
+   "id": "B-NEH",
+   "buch": "NEH",
+   "art": "Erzählung",
+   "kern": "Nehemia serviert dem Perserkönig den Wein. Er hört, dass Jerusalems Mauer in Trümmern liegt, reist hin und baut sie mit vielen auf.",
+   "fuer_wen": "Nehemia erzählt selbst, was er erlebt hat.",
+   "anfangen": "L-1PR2-11",
+   "warum": "Der König fragt: Was willst du? Nehemia hat Angst und antwortet trotzdem.",
+   "hinweis": "Namenslisten darf man überfliegen. In Kapitel 13 geht Nehemia hart gegen Ehen mit ausländischen Frauen vor, sogar mit Schlägen.",
+   "raetsel": "«Springt ein Fuchs hinauf, reisst er sie ein!», spottet einer über meine Baustelle. Nach 52 Tagen steht die Stadtmauer trotzdem.",
+   "raetselstellen": [
+    {
+     "text": "Neh 3,35",
+     "usfm": "NEH.4.3"
+    },
+    {
+     "text": "Neh 6,15",
+     "usfm": "NEH.6.15"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "kelch",
+    "schwert",
+    "gebet"
+   ]
+  },
+  {
+   "id": "B-EST",
+   "buch": "EST",
+   "art": "Erzählung",
+   "kern": "Die junge Jüdin Ester wird Königin von Persien. Als der mächtige Haman alle Juden umbringen will, setzt sie ihr Leben aufs Spiel.",
+   "fuer_wen": "Der Schluss erklärt, woher das jüdische Purimfest kommt.",
+   "anfangen": "L-2KI1-08",
+   "warum": "Eine Königin sagt Nein. Damit fängt alles an.",
+   "hinweis": "In Kapitel 2 lässt der König viele Mädchen in sein Frauenhaus bringen. In Kapitel 9 wehren sich die Juden, und Zehntausende ihrer Feinde sterben.",
+   "raetsel": "Das Wort «Gott» sucht man in mir vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss.",
+   "raetselstellen": [
+    {
+     "text": "Est 1,3",
+     "usfm": "EST.1.3"
+    },
+    {
+     "text": "Est 7,1",
+     "usfm": "EST.7.1"
+    },
+    {
+     "text": "Est 9,22",
+     "usfm": "EST.9.22"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "krone",
+    "wuerfel",
+    "fest"
+   ]
+  },
+  {
+   "id": "B-JOB",
+   "buch": "JOB",
+   "art": "Weisheit",
+   "kern": "Hiob verliert alles und versteht nicht, warum. Seine Freunde geben ihm die Schuld, er klagt Gott an, und Gott antwortet.",
+   "fuer_wen": "Hiob, seine Freunde und Gott reden, meist in Gedichtform.",
+   "anfangen": "L-E13A-06",
+   "warum": "Endlich antwortet Gott, und zwar mit lauter Fragen.",
+   "hinweis": "Am Anfang sterben Hiobs Kinder, in Kapitel 3 wünscht er, er wäre nie geboren. Warum er leiden muss, erfährt er auch am Schluss nicht.",
+   "raetsel": "In mir redet Gott aus dem Sturm und erzählt unter anderem vom Strauss, der das Pferd und seinen Reiter auslacht.",
+   "raetselstellen": [
+    {
+     "text": "Hiob 38,1",
+     "usfm": "JOB.38.1"
+    },
+    {
+     "text": "Hiob 39,13–18",
+     "usfm": "JOB.39.13-JOB.39.18"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "gewitter",
+    "frage",
+    "traene"
+   ]
+  },
+  {
+   "id": "B-PSA",
+   "buch": "PSA",
+   "art": "Lieder und Gebete",
+   "kern": "150 Lieder und Gebete: jubeln, klagen, danken, wütend sein, staunen. Alles darf vor Gott, oft im selben Lied.",
+   "fuer_wen": "Menschen singen und beten zu Gott. Über vielen steht Davids Name.",
+   "anfangen": "L-E05A-01",
+   "warum": "Sechs Verse. Darin ein Hirte, ein dunkles Tal und ein gedeckter Tisch.",
+   "hinweis": "Manchmal wünscht jemand seinen Feinden Schreckliches, zum Beispiel in Psalm 109 und 137. Auch das steht hier als Gebet.",
+   "raetsel": "In mir wohnen das kürzeste und das längste Kapitel der Bibel fast nebeneinander: eines mit zwei Versen, eines mit 176.",
+   "raetselstellen": [
+    {
+     "text": "Ps 117,1–2",
+     "usfm": "PSA.117.1-PSA.117.2"
+    },
+    {
+     "text": "Ps 119,176",
+     "usfm": "PSA.119.176"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "harfe",
+    "herz",
+    "gebet"
+   ]
+  },
+  {
+   "id": "B-PRO",
+   "buch": "PRO",
+   "art": "Weisheit",
+   "kern": "Kurze Sprüche für den Alltag: über Faule und Fleissige, Reden und Schweigen, Geld, Streit und Freundschaft. Weisheit beginnt damit, Gott ernst zu nehmen.",
+   "fuer_wen": "Ein Vater rät seinem Sohn, eine Mutter ihrem. Vieles trägt Salomos Namen.",
+   "anfangen": "L-1PT2-07",
+   "warum": "Ein winziges Tier zeigt einem Langschläfer, wie man es macht.",
+   "hinweis": "Einige Sprüche raten, Kinder mit der Rute zu strafen (Kapitel 13 und 23). Schläge schaden. Kein Kind muss sie aushalten, jedes darf Hilfe holen.",
+   "raetsel": "In mir jammert ein Fauler: «Draussen ist ein Löwe!» Dann dreht er sich im Bett wie eine Tür in der Angel.",
+   "raetselstellen": [
+    {
+     "text": "Spr 26,13–14",
+     "usfm": "PRO.26.13-PRO.26.14"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "edelstein",
+    "waage",
+    "reden"
+   ]
+  },
+  {
+   "id": "B-ECC",
+   "buch": "ECC",
+   "art": "Weisheit",
+   "kern": "Ein Nachdenklicher hat alles probiert: Arbeit, Reichtum, Vergnügen. Alles verweht wie ein Hauch, sagt er, und trotzdem: Iss, trink, freu dich.",
+   "fuer_wen": "Ein Lehrer spricht. Das Buch nennt ihn Sohn Davids, König in Jerusalem.",
+   "anfangen": "L-3YT4-03",
+   "warum": "Weinen und lachen, pflanzen und ausreissen: Für alles gibt es eine Zeit.",
+   "hinweis": "Die Überlieferung denkt an Salomo, sein Name steht nicht da. Manches klingt sehr dunkel: «Ich hasste das Leben» (Kapitel 2). Dabei bleibt er nicht stehen.",
+   "raetsel": "Im Urtext heisst mein Lieblingswort «Hauch». Und ich finde: Ein lebendiger Hund ist besser dran als ein toter Löwe.",
+   "raetselstellen": [
+    {
+     "text": "Pred 1,2",
+     "usfm": "ECC.1.2"
+    },
+    {
+     "text": "Pred 9,4",
+     "usfm": "ECC.9.4"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "sanduhr",
+    "wind",
+    "sonne"
+   ]
+  },
+  {
+   "id": "B-SNG",
+   "buch": "SNG",
+   "art": "Lieder und Gebete",
+   "kern": "Lieder von zwei Verliebten. Sie suchen einander, vermissen einander und bewundern einander von den Haaren bis zu den Füssen.",
+   "fuer_wen": "Eine Frau und ein Mann reden miteinander, dazwischen die Töchter Jerusalems.",
+   "anfangen": "L-E15C-01",
+   "warum": "Er springt über die Berge und schaut durchs Gitter ins Fenster.",
+   "hinweis": "Juden und Christen lesen es auch als Lied über Gott und sein Volk. Manche Verse sind zärtlich und körperlich.",
+   "raetsel": "«Deine Zähne sind wie frisch gewaschene Schafe, deine Haare wie eine Ziegenherde.» Bei mir sind das Komplimente.",
+   "raetselstellen": [
+    {
+     "text": "Hld 4,1–2",
+     "usfm": "SNG.4.1-SNG.4.2"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "blume",
+    "taube",
+    "herz"
+   ]
+  },
+  {
+   "id": "B-ISA",
+   "buch": "ISA",
+   "art": "Propheten",
+   "kern": "Jesaja warnt Jerusalem vor leerem Gottesdienst und Unrecht. Dann tröstet das Buch: Gott holt sein Volk heim und macht Frieden.",
+   "fuer_wen": "Der Prophet Jesaja redet zu Juda und Jerusalem.",
+   "anfangen": "L-E13C-01",
+   "warum": "Ein Kind kommt zur Welt, und wilde Tiere werden friedlich.",
+   "hinweis": "Viele Forscher hören ab Kapitel 40 spätere Stimmen, andere nur Jesaja. Wer der leidende Diener in Kapitel 53 ist, deuten Juden und Christen verschieden.",
+   "raetsel": "Ich habe 66 Kapitel, genau so viele, wie diese Bibel Bücher hat. Ein Baby bekommt bei mir einen Namen aus vier hebräischen Wörtern.",
+   "raetselstellen": [
+    {
+     "text": "Jes 8,1–3",
+     "usfm": "ISA.8.1-ISA.8.3"
+    },
+    {
+     "text": "Jes 66,24",
+     "usfm": "ISA.66.24"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "spross",
+    "loewe",
+    "vogel"
+   ]
+  },
+  {
+   "id": "B-JER",
+   "buch": "JER",
+   "art": "Propheten",
+   "kern": "Der junge Jeremia soll reden und will nicht. Rund vierzig Jahre warnt er Jerusalem, wird verspottet und eingesperrt und erlebt den Untergang der Stadt.",
+   "fuer_wen": "Gott spricht zu Jeremia, Jeremia zu Juda und vielen Völkern.",
+   "anfangen": "L-2MI4-07",
+   "warum": "Er findet sich viel zu jung. Gott sieht das anders.",
+   "hinweis": "Das Buch springt in der Zeit hin und her. Schwer sind die Berichte von Belagerung und Untergang, Kapitel 39 und 52.",
+   "raetsel": "Kein Buch hat im Urtext mehr Wörter als ich. Mein Prophet versteckt einen neuen Gürtel und holt ihn später verdorben wieder heraus.",
+   "raetselstellen": [
+    {
+     "text": "Jer 13,1–7",
+     "usfm": "JER.13.1-JER.13.7"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "krug",
+    "brunnen",
+    "traene"
+   ]
+  },
+  {
+   "id": "B-LAM",
+   "buch": "LAM",
+   "art": "Lieder und Gebete",
+   "kern": "Jerusalem ist zerstört, und fünf Lieder weinen darum. Mitten im Dunkel steht: Gottes Erbarmen ist jeden Morgen neu.",
+   "fuer_wen": "Kein Name steht dabei. Menschen klagen Gott ihr Leid.",
+   "anfangen": "L-E14B-02",
+   "warum": "Erst ist alles leer und still. Dann, in der Mitte, kommt Hoffnung.",
+   "hinweis": "Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der Stadt verhungern Kinder, und Schlimmeres geschieht (Klgl 4,10).",
+   "raetsel": "Ich bestehe aus fünf traurigen Liedern. Vier haben 22 Verse, so viele, wie das hebräische Alphabet Buchstaben hat. Das mittlere hat dreimal so viele.",
+   "raetselstellen": [
+    {
+     "text": "Klgl 1,22",
+     "usfm": "LAM.1.22"
+    },
+    {
+     "text": "Klgl 2,22",
+     "usfm": "LAM.2.22"
+    },
+    {
+     "text": "Klgl 3,66",
+     "usfm": "LAM.3.66"
+    },
+    {
+     "text": "Klgl 4,22",
+     "usfm": "LAM.4.22"
+    },
+    {
+     "text": "Klgl 5,22",
+     "usfm": "LAM.5.22"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "trauer",
+    "morgen",
+    "mauer"
+   ]
+  },
+  {
+   "id": "B-EZK",
+   "buch": "EZK",
+   "art": "Propheten",
+   "kern": "Hesekiel lebt verschleppt in Babylonien. Er sieht Gottes Thron mit Rädern, spielt Botschaften vor und hört: Gott gibt ein neues Herz.",
+   "fuer_wen": "Gott spricht zu Hesekiel, Hesekiel zu den Verschleppten aus Juda.",
+   "anfangen": "L-2YT3-10",
+   "warum": "Ein Tal voller Knochen. Und dann fängt es an zu rascheln.",
+   "hinweis": "Schwer sind die Gerichtsworte, besonders Kapitel 16 und 23 mit drastischen Bildern von Untreue und Gewalt. Nichts für Kinder.",
+   "raetsel": "Mein Prophet liegt 390 Tage lang auf der linken Seite, danach vierzig auf der rechten. Nicht aus Faulheit: Es ist ein Auftrag.",
+   "raetselstellen": [
+    {
+     "text": "Hes 4,4–6",
+     "usfm": "EZK.4.4-EZK.4.6"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "knochen",
+    "auge",
+    "herz"
+   ]
+  },
+  {
+   "id": "B-DAN",
+   "buch": "DAN",
+   "art": "Bilder und Visionen",
+   "kern": "Daniel und seine Freunde leben am Hof fremder Könige und bleiben Gott treu. In der zweiten Hälfte sieht Daniel rätselhafte Traumbilder.",
+   "fuer_wen": "Erst wird von Daniel erzählt, ab Kapitel 7 erzählt er meist selbst.",
+   "anfangen": "L-1KI1-08",
+   "warum": "Zehn Tage nur Gemüse und Wasser. Ob das gut geht?",
+   "hinweis": "Wann es entstand, ist umstritten: in Babylon oder erst Jahrhunderte später. Was die Tiere ab Kapitel 7 bedeuten, auch.",
+   "raetsel": "Sobald bei mir die Musik spielt, sollen sich alle hinwerfen. Drei Männer bleiben stehen und bekommen mächtig Ärger mit dem König.",
+   "raetselstellen": [
+    {
+     "text": "Dan 3,5–13",
+     "usfm": "DAN.3.5-DAN.3.13"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "loewe",
+    "schreiben",
+    "traum"
+   ]
+  },
+  {
+   "id": "B-HOS",
+   "buch": "HOS",
+   "art": "Propheten",
+   "kern": "Hosea erlebt eine Ehe voller Untreue. So geht es Gott mit Israel, sagt er, und trotzdem kann Gott nicht aufhören zu lieben.",
+   "fuer_wen": "Der Prophet Hosea redet zu Israel, dem nördlichen der zwei Reiche.",
+   "anfangen": "L-E13C-04",
+   "warum": "Gott ist enttäuscht und zornig. Aufgeben kann er sein Kind trotzdem nicht.",
+   "hinweis": "Die Bilder sind hart, auch gegen Frauen und Kinder, vor allem in Kapitel 2. Der Schluss verspricht Heilung.",
+   "raetsel": "Bei mir ist ein ganzer Volksstamm wie ein Fladenbrot, das beim Backen niemand gewendet hat. Guten Appetit.",
+   "raetselstellen": [
+    {
+     "text": "Hos 7,8",
+     "usfm": "HOS.7.8"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "seil",
+    "taube",
+    "regen"
+   ]
+  },
+  {
+   "id": "B-JOL",
+   "buch": "JOL",
+   "art": "Propheten",
+   "kern": "Heuschrecken haben alles kahl gefressen. Joel ruft zum Fasten auf, und Gott verspricht: Ich giesse meinen Geist aus über alle Menschen.",
+   "fuer_wen": "Joel ruft alle zusammen: Alte, Kinder, Priester, sogar Brautpaare.",
+   "anfangen": "L-1YT3-09",
+   "warum": "Nach der Plage verspricht Gott etwas für Junge und Alte.",
+   "hinweis": "Wann Joel lebte, sagt das Buch nicht. Die Kapitel sind je nach Bibel verschieden gezählt: drei oder vier.",
+   "raetsel": "Was die erste Heuschrecke übrig lässt, frisst die zweite. Was die zweite übrig lässt, die dritte. Und dann kommt noch eine vierte.",
+   "raetselstellen": [
+    {
+     "text": "Joel 1,4",
+     "usfm": "JOL.1.4"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "horn",
+    "traum",
+    "baum"
+   ]
+  },
+  {
+   "id": "B-AMO",
+   "buch": "AMO",
+   "art": "Propheten",
+   "kern": "Ein Viehhirte legt sich mit den Reichen an: Ihr betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.",
+   "fuer_wen": "Amos aus Tekoa in Juda redet zum Nordreich Israel.",
+   "anfangen": "L-1YT1-01",
+   "warum": "Ein Hirte sagt den Mächtigen die Meinung. Der Priester will ihn loswerden.",
+   "hinweis": "Fast alles sind Drohworte. Erst die letzten Verse reden vom Neuanfang.",
+   "raetsel": "In mir flieht einer vor dem Löwen, trifft den Bären, rettet sich nach Hause, und dort beisst ihn eine Schlange.",
+   "raetselstellen": [
+    {
+     "text": "Am 5,19",
+     "usfm": "AMO.5.19"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "waage",
+    "korb",
+    "wasser"
+   ]
+  },
+  {
+   "id": "B-OBA",
+   "buch": "OBA",
+   "art": "Propheten",
+   "kern": "Edom, das Nachbarvolk, stammt von Jakobs Bruder Esau ab. Als Jerusalem überfallen wird, schaut es schadenfroh zu und plündert mit. Gott vergisst das nicht.",
+   "fuer_wen": "Obadja richtet Edom aus, was Gott sagt.",
+   "anfangen": "L-E14B-11",
+   "warum": "Ein Buch auf einer Seite: Einer schaut zu, statt dem Bruder zu helfen.",
+   "hinweis": "Wann Obadja lebte, ist offen. Vers 18 droht: Vom Nachbarvolk bleibt niemand übrig. Der Leseabschnitt nimmt Nahum dazu, der über Ninive redet.",
+   "raetsel": "Kein Buch im Alten Testament ist kürzer als ich. Es geht um ein Volk, das hoch oben wohnt wie ein Adler.",
+   "raetselstellen": [
+    {
+     "text": "Obd 3–4",
+     "usfm": "OBA.1.3-OBA.1.4"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "berg",
+    "vogel",
+    "traube"
+   ]
+  },
+  {
+   "id": "B-JON",
+   "buch": "JON",
+   "art": "Erzählung",
+   "kern": "Gott schickt Jona in die grosse Stadt Ninive. Er fährt lieber in die andere Richtung, landet im Fischbauch und geht dann doch.",
+   "fuer_wen": "Gott hat das letzte Wort, und das ist eine Frage.",
+   "anfangen": "L-2KI1-01",
+   "warum": "Ein Prophet läuft Gott davon, und ein ganzes Schiff gerät seinetwegen in Not.",
+   "hinweis": "Steht bei den Propheten, erzählt aber eine Geschichte. Ob sie so geschah oder ein Gleichnis ist, sehen Christen verschieden.",
+   "raetsel": "Wind, Fisch, Pflanze und Wurm tun sofort, was Gott will. Nur mein Prophet hat andere Pläne.",
+   "raetselstellen": [
+    {
+     "text": "Jona 1,3–4",
+     "usfm": "JON.1.3-JON.1.4"
+    },
+    {
+     "text": "Jona 2,1",
+     "usfm": "JON.1.17"
+    },
+    {
+     "text": "Jona 4,6–7",
+     "usfm": "JON.4.6-JON.4.7"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "schiff",
+    "sonne",
+    "haeuser"
+   ]
+  },
+  {
+   "id": "B-MIC",
+   "buch": "MIC",
+   "art": "Propheten",
+   "kern": "Micha klagt Fürsten, Priester und Propheten an, die sich kaufen lassen. Dann sieht er Frieden und einen Herrscher aus Betlehem.",
+   "fuer_wen": "Micha aus Moreschet redet über die zwei Hauptstädte, Samaria und Jerusalem.",
+   "anfangen": "L-E13C-08",
+   "warum": "Was macht man mit einem Schwert, das niemand mehr braucht?",
+   "hinweis": "Kapitel 1 bis 3 drohen hart, mit grausamen Bildern in Kapitel 3. Danach wechseln Drohung und Hoffnung ab.",
+   "raetsel": "Tausend Widder? Zehntausend Bäche Öl? In mir fragt jemand, was Gott haben will. Die Antwort kostet kein Geld.",
+   "raetselstellen": [
+    {
+     "text": "Mi 6,6–8",
+     "usfm": "MIC.6.6-MIC.6.8"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "schwert",
+    "schaf",
+    "berg"
+   ]
+  },
+  {
+   "id": "B-NAM",
+   "buch": "NAM",
+   "art": "Propheten",
+   "kern": "Ninive, die Hauptstadt der Assyrer, hat viele Völker gequält. Nahum kündigt an: Gott macht damit Schluss, die Stadt fällt.",
+   "fuer_wen": "Nahum aus Elkosch redet über Ninive und tröstet Juda.",
+   "anfangen": "L-E14B-11",
+   "warum": "Gott kommt im Sturm, und trotzdem ist er eine Zuflucht.",
+   "hinweis": "Kapitel 2 und 3 beschreiben den Untergang der Stadt sehr hart. Der Leseabschnitt beginnt beim Buch Obadja.",
+   "raetsel": "Schüttelt man meine Festungen, fallen sie wie reife Feigen in den Mund. Es geht um die Stadt, in die Jona nicht wollte.",
+   "raetselstellen": [
+    {
+     "text": "Nah 1,1",
+     "usfm": "NAM.1.1"
+    },
+    {
+     "text": "Nah 3,12",
+     "usfm": "NAM.3.12"
+    },
+    {
+     "text": "Jona 1,2–3",
+     "usfm": "JON.1.2-JON.1.3"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "gewitter",
+    "loewe",
+    "schild"
+   ]
+  },
+  {
+   "id": "B-HAB",
+   "buch": "HAB",
+   "art": "Propheten",
+   "kern": "Habakuk beschwert sich bei Gott: Warum siehst du dem Unrecht zu? Er wartet auf Antwort und findet am Ende zum Jubeln.",
+   "fuer_wen": "Ein Prophet streitet mit Gott, und Gott antwortet ihm.",
+   "anfangen": "L-2YT1-03",
+   "warum": "Einer fragt Gott genau das, was sich viele nicht zu fragen trauen.",
+   "hinweis": "Wann Habakuk lebte, steht nicht da. Er redet von den Chaldäern, den Herren von Babylon.",
+   "raetsel": "Keine Feigen, keine Trauben, kein Schaf im Stall und kein Rind. Trotzdem wird in meinem letzten Kapitel gejubelt.",
+   "raetselstellen": [
+    {
+     "text": "Hab 3,17–18",
+     "usfm": "HAB.3.17-HAB.3.18"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "frage",
+    "burg",
+    "schreiben"
+   ]
+  },
+  {
+   "id": "B-ZEP",
+   "buch": "ZEP",
+   "art": "Propheten",
+   "kern": "Zefanja warnt Jerusalem vor einem dunklen Tag, an dem Gott abrechnet. Am Schluss bleiben die Armen und Bescheidenen, und Gott freut sich.",
+   "fuer_wen": "Zefanja redet zur Zeit von König Joschija in Juda.",
+   "anfangen": "L-2YT1-01",
+   "warum": "Es fängt sehr finster an. Umso schöner ist der Schluss.",
+   "hinweis": "Kapitel 1 droht, dass alles weggerafft wird. Das ist harte Kost. Hell wird es erst in Kapitel 3.",
+   "raetsel": "Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach kündigt Gott an, Jerusalem mit Lampen zu durchsuchen.",
+   "raetselstellen": [
+    {
+     "text": "Zef 1,1",
+     "usfm": "ZEP.1.1"
+    },
+    {
+     "text": "Zef 1,12",
+     "usfm": "ZEP.1.12"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "wolke",
+    "hand",
+    "freude"
+   ]
+  },
+  {
+   "id": "B-HAG",
+   "buch": "HAG",
+   "art": "Propheten",
+   "kern": "Die Heimkehrer haben eigene Häuser, aber der Tempel liegt in Trümmern. Haggai sagt: Baut ihn wieder auf. Und sie tun es.",
+   "fuer_wen": "Haggai redet zum Statthalter, zum obersten Priester und zum ganzen Volk.",
+   "anfangen": "L-3YT3-07",
+   "warum": "Eine Baustelle steht seit Jahren still. Dann kommt Haggai.",
+   "hinweis": "Der Leseabschnitt beginnt im Buch Esra, weil dort die Vorgeschichte steht. Haggai kommt gleich danach.",
+   "raetsel": "Nur zwei Kapitel, aber viermal steht auf den Tag genau da, wann Gott geredet hat. Es geht um eine Baustelle.",
+   "raetselstellen": [
+    {
+     "text": "Hag 1,1",
+     "usfm": "HAG.1.1"
+    },
+    {
+     "text": "Hag 2,1",
+     "usfm": "HAG.2.1"
+    },
+    {
+     "text": "Hag 2,10",
+     "usfm": "HAG.2.10"
+    },
+    {
+     "text": "Hag 2,20",
+     "usfm": "HAG.2.20"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "hammer",
+    "haus",
+    "axt"
+   ]
+  },
+  {
+   "id": "B-ZEC",
+   "buch": "ZEC",
+   "art": "Propheten",
+   "kern": "Sacharja sieht nachts seltsame Bilder von Pferden, Hörnern und einem Leuchter. Gott kehrt nach Jerusalem zurück, und ein König kommt auf einem Esel.",
+   "fuer_wen": "Sacharja macht den Heimkehrern Mut, die den Tempel bauen.",
+   "anfangen": "L-E15C-04",
+   "warum": "Spielende Kinder statt Streitwagen: So soll Jerusalem einmal aussehen, sagt Gott.",
+   "hinweis": "Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 hören viele Forscher eine andere, spätere Stimme.",
+   "raetsel": "Zehn Männer packen bei mir einen Juden am Gewandzipfel: «Wir wollen mit euch gehen!» Und sogar auf Pferdeglöckchen steht «heilig».",
+   "raetselstellen": [
+    {
+     "text": "Sach 8,23",
+     "usfm": "ZEC.8.23"
+    },
+    {
+     "text": "Sach 14,20",
+     "usfm": "ZEC.14.20"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "esel",
+    "oellampe",
+    "kind"
+   ]
+  },
+  {
+   "id": "B-MAL",
+   "buch": "MAL",
+   "art": "Propheten",
+   "kern": "Gott und sein Volk im Streitgespräch. Er sagt: Ich habe euch lieb. Sie fragen zurück: Woran merken wir das?",
+   "fuer_wen": "Gott redet durch Maleachi zu Israel.",
+   "anfangen": "L-3YT3-09",
+   "warum": "Das Volk fragt frech zurück, und Gott weicht nicht aus.",
+   "hinweis": "Maleachi bedeutet «mein Bote». Ob es ein Name ist, bleibt offen. Im Leseabschnitt geht es auch um Scheidung und Strafe.",
+   "raetsel": "In christlichen Bibeln blättert man nach mir zu Matthäus um. Vorher verspreche ich noch, dass Elija kommt.",
+   "raetselstellen": [
+    {
+     "text": "Mal 3,23",
+     "usfm": "MAL.4.5"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "sonne",
+    "feuer",
+    "gespraech"
+   ]
+  },
+  {
+   "id": "B-MAT",
+   "buch": "MAT",
+   "art": "Evangelium",
+   "kern": "Jesus von der Geburt bis Ostern, mit Sterndeutern und der grossen Rede auf dem Berg. Immer wieder heisst es: Das haben Propheten angekündigt.",
+   "fuer_wen": "Beginnt mit Abraham und David: Jesus gehört zu Israel.",
+   "anfangen": "L-1MI3-06",
+   "warum": "Vögel haben keine Vorräte und werden trotzdem satt. Wie geht das?",
+   "hinweis": "Die Überlieferung nennt Matthäus als Verfasser. Schwer: Herodes lässt kleine Jungen töten (Kapitel 2). Sätze aus Kapitel 23 und 27 hat man später gegen Juden missbraucht.",
+   "raetsel": "In mir steckt das Geld für die Tempelsteuer im Maul eines Fisches. Und Sterndeuter fragen nach einem neugeborenen König.",
+   "raetselstellen": [
+    {
+     "text": "Mt 2,1–2",
+     "usfm": "MAT.2.1-MAT.2.2"
+    },
+    {
+     "text": "Mt 17,24–27",
+     "usfm": "MAT.17.24-MAT.17.27"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "stern",
+    "berg",
+    "vogel"
+   ]
+  },
+  {
+   "id": "B-MRK",
+   "buch": "MRK",
+   "art": "Evangelium",
+   "kern": "Keine Geburt, gleich mittendrin: Jesus zieht umher, heilt und wird missverstanden, bis zum Kreuz und zum leeren Grab. Kurz und schnell erzählt.",
+   "fuer_wen": "Erklärt jüdische Bräuche, wohl für Leute, die sie nicht kennen.",
+   "anfangen": "L-1KI2-03",
+   "warum": "Wellen schlagen ins Boot, und Jesus schläft. Dann steht er auf.",
+   "hinweis": "Im Text steht kein Verfasser, die Überlieferung nennt Markus. Die Verse 16,9 bis 20 fehlen in sehr alten Handschriften.",
+   "raetsel": "Wir sind vier Geschwister, ich bin das kürzeste und habe es eilig: Über vierzigmal steht in meinem Urtext «sofort».",
+   "raetselstellen": [
+    {
+     "text": "Mk 1,18–20",
+     "usfm": "MRK.1.18-MRK.1.20"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "boot",
+    "netz",
+    "hand"
+   ]
+  },
+  {
+   "id": "B-LUK",
+   "buch": "LUK",
+   "art": "Evangelium",
+   "kern": "Jesus bei Armen, Kranken, Frauen und Aussenseitern. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.",
+   "fuer_wen": "Geschrieben für einen Mann namens Theophilus, nach gründlicher Nachforschung.",
+   "anfangen": "L-2KI3-04",
+   "warum": "Ein Sohn nimmt sein Geld und haut ab. Zu Hause wartet jemand.",
+   "hinweis": "Im Text steht kein Verfasser, die Überlieferung nennt Lukas. Die Fortsetzung heisst Apostelgeschichte und geht auch an Theophilus.",
+   "raetsel": "Kein Buch im Neuen Testament hat im Urtext mehr Wörter als ich. Nur bei mir klettert ein reicher Zöllner auf einen Baum.",
+   "raetselstellen": [
+    {
+     "text": "Lk 19,1–4",
+     "usfm": "LUK.19.1-LUK.19.4"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "schaf",
+    "brot",
+    "muenzen"
+   ]
+  },
+  {
+   "id": "B-JHN",
+   "buch": "JHN",
+   "art": "Evangelium",
+   "kern": "Jesus sagt, wer er ist: Brot, Licht, guter Hirte. Wenige Wunder, dafür lange Gespräche, mitten in der Nacht oder am Brunnen.",
+   "fuer_wen": "«Damit ihr glaubt», steht in Kapitel 20 als Grund fürs Schreiben.",
+   "anfangen": "L-2PR1-09",
+   "warum": "Ein Mann mit Durst, eine Frau mit Krug und ein überraschendes Gespräch.",
+   "hinweis": "Im Text steht nur «der Jünger, den Jesus liebte», die Überlieferung nennt Johannes. «Die Juden» meint hier oft führende Leute in Jerusalem.",
+   "raetsel": "Nur bei mir zählt jemand nach: 153 grosse Fische im Netz. Und auf einer Hochzeit wird Wasser zu Wein.",
+   "raetselstellen": [
+    {
+     "text": "Joh 2,9",
+     "usfm": "JHN.2.9"
+    },
+    {
+     "text": "Joh 21,11",
+     "usfm": "JHN.21.11"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "brunnen",
+    "brot",
+    "schaf"
+   ]
+  },
+  {
+   "id": "B-ACT",
+   "buch": "ACT",
+   "art": "Erzählung",
+   "kern": "Jesus ist zurück beim Vater. Seine Leute bekommen Gottes Geist und erzählen von ihm, von Jerusalem bis Rom, vor allem Petrus und Paulus.",
+   "fuer_wen": "Geschrieben für Theophilus, als Fortsetzung des Lukasevangeliums.",
+   "anfangen": "L-2KI4-07",
+   "warum": "Ein Reisewagen, ein schwieriges Buch und einer, der nebenher rennt.",
+   "hinweis": "Die Überlieferung nennt Lukas als Verfasser. In Kapitel 7 wird Stephanus gesteinigt. Am Schluss bleibt offen, wie es mit Paulus weitergeht.",
+   "raetsel": "Am Anfang verschwindet Jesus in einer Wolke. Gegen Ende gibt es Schiffbruch, und alle 276 Leute kommen heil an Land.",
+   "raetselstellen": [
+    {
+     "text": "Apg 1,9",
+     "usfm": "ACT.1.9"
+    },
+    {
+     "text": "Apg 27,37–44",
+     "usfm": "ACT.27.37-ACT.27.44"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "schiff",
+    "feuer",
+    "sprachen"
+   ]
+  },
+  {
+   "id": "B-ROM",
+   "buch": "ROM",
+   "art": "Brief",
+   "kern": "Paulus erklärt, was er glaubt: Gott nimmt jeden an, der Jesus vertraut, ob Jude oder nicht. Verdienen kann man das nicht, nur geschenkt bekommen.",
+   "fuer_wen": "Paulus schreibt an Christen in Rom, die er noch besuchen will.",
+   "anfangen": "L-E15A-09",
+   "warum": "Freundlich sein, sogar zu Feinden: Hier wird es ganz praktisch.",
+   "hinweis": "Kapitel 1 bis 11 sind dicht, und was Kapitel 1 über Sexualität sagt, legen Christen verschieden aus. Über Israel: Gott hat sein Volk nicht verstossen.",
+   "raetsel": "Ich bin der längste Brief der Bibel. Paulus war noch nie in meiner Stadt, grüsst aber über zwanzig Leute dort mit Namen.",
+   "raetselstellen": [
+    {
+     "text": "Röm 1,13",
+     "usfm": "ROM.1.13"
+    },
+    {
+     "text": "Röm 16,3–15",
+     "usfm": "ROM.16.3-ROM.16.15"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "geschenk",
+    "baum",
+    "helfen"
+   ]
+  },
+  {
+   "id": "B-1CO",
+   "buch": "1CO",
+   "art": "Brief",
+   "kern": "In Korinth gibt es Streit: um Anführer, Essen, Gottesdienst und die Auferstehung. Paulus antwortet Punkt für Punkt, am schönsten über die Liebe.",
+   "fuer_wen": "Paulus und Sosthenes schreiben an die Gemeinde in Korinth.",
+   "anfangen": "L-E13D-03",
+   "warum": "Berge versetzen können und trotzdem nichts sein? Paulus sagt, was fehlt.",
+   "hinweis": "Einige Sätze über Frauen (Kapitel 11 und 14) und über Sexualität (Kapitel 5 bis 7) werden bis heute verschieden ausgelegt.",
+   "raetsel": "In mir rennt Paulus um die Wette und boxt, aber nicht in die Luft. Später widmet er der Liebe ein ganzes Kapitel.",
+   "raetselstellen": [
+    {
+     "text": "1Kor 9,24–26",
+     "usfm": "1CO.9.24-1CO.9.26"
+    },
+    {
+     "text": "1Kor 13,1–13",
+     "usfm": "1CO.13.1-1CO.13.13"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "brot",
+    "ohr",
+    "horn"
+   ]
+  },
+  {
+   "id": "B-2CO",
+   "buch": "2CO",
+   "art": "Brief",
+   "kern": "Paulus verteidigt sich: Er hat viel durchgemacht und ist alles andere als stark. Gerade da, sagt er, wirkt Gottes Kraft.",
+   "fuer_wen": "Paulus und Timotheus schreiben noch einmal an die Gemeinde in Korinth.",
+   "anfangen": "L-E15B-03",
+   "warum": "Schiffbruch, Schläge, Flucht und ein Dorn: Paulus gibt mit seinen Schwächen an.",
+   "hinweis": "Der Ton wechselt stark. Viele Forscher halten es für möglich, dass hier mehrere Briefe zusammengekommen sind.",
+   "raetsel": "Ich bin der zweite Brief an dieselbe Stadt. In mir steht: Unser Brief seid ihr selbst, geschrieben ganz ohne Tinte.",
+   "raetselstellen": [
+    {
+     "text": "2Kor 1,1",
+     "usfm": "2CO.1.1"
+    },
+    {
+     "text": "2Kor 3,2–3",
+     "usfm": "2CO.3.2-2CO.3.3"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "krug",
+    "schiff",
+    "zelt"
+   ]
+  },
+  {
+   "id": "B-GAL",
+   "buch": "GAL",
+   "art": "Brief",
+   "kern": "Paulus ist aufgebracht. Müssen Nichtjuden zuerst Israels Gesetz übernehmen? Nein, sagt er: Ihr seid frei, und es zählt Glaube, der liebt.",
+   "fuer_wen": "Paulus schreibt an mehrere Gemeinden in Galatien.",
+   "anfangen": "L-E12A-10",
+   "warum": "Paulus sagt Petrus vor allen Leuten die Meinung. Worüber streiten die zwei?",
+   "hinweis": "Paulus schreibt sehr scharf. Er ist selbst Jude; gestritten wird darum, was für Christen aus anderen Völkern gilt.",
+   "raetsel": "Am Schluss nimmt Paulus bei mir selbst die Feder: «Seht, mit wie grossen Buchstaben ich euch schreibe!»",
+   "raetselstellen": [
+    {
+     "text": "Gal 6,11",
+     "usfm": "GAL.6.11"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "frucht",
+    "wut",
+    "schluessel"
+   ]
+  },
+  {
+   "id": "B-EPH",
+   "buch": "EPH",
+   "art": "Brief",
+   "kern": "Fremde werden Familie: Juden und Menschen aus anderen Völkern gehören durch Jesus zusammen. Danach geht es darum, wie man so miteinander lebt.",
+   "fuer_wen": "Paulus schreibt als Gefangener an Christen in Ephesus.",
+   "anfangen": "L-E12A-04",
+   "warum": "Zwei Gruppen, die nichts miteinander zu tun hatten, wohnen plötzlich im selben Haus.",
+   "hinweis": "«In Ephesus» fehlt in sehr alten Handschriften. Ob Paulus selbst schrieb, ist umstritten. Kapitel 5 und 6 verlangen von Frauen und Sklaven, sich unterzuordnen.",
+   "raetsel": "Bei mir bekommt man eine ganze Rüstung, vom Helm bis zu den Schuhen. Gekämpft wird ausdrücklich nicht gegen Menschen.",
+   "raetselstellen": [
+    {
+     "text": "Eph 6,12–17",
+     "usfm": "EPH.6.12-EPH.6.17"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "schild",
+    "haus",
+    "gebet"
+   ]
+  },
+  {
+   "id": "B-PHP",
+   "buch": "PHP",
+   "art": "Brief",
+   "kern": "Paulus sitzt gefangen und schreibt trotzdem fröhlich: Er dankt für ein Geschenk und erzählt von Jesus, der sich ganz klein machte.",
+   "fuer_wen": "Paulus schreibt aus dem Gefängnis an Freunde in Philippi.",
+   "anfangen": "L-E12A-03",
+   "warum": "Ein Rat gegen Sorgen, ein Geschenk und zwei Frauen, die sich vertragen sollen.",
+   "hinweis": "Wo Paulus gefangen ist, schreibt er nicht genau. Viele denken an Rom, manche an Ephesus.",
+   "raetsel": "Ich komme aus der Haft und habe nur vier Kapitel. Trotzdem steht in meinem Urtext sechzehnmal «Freude» oder «freuen».",
+   "raetselstellen": [
+    {
+     "text": "Phil 1,7",
+     "usfm": "PHP.1.7"
+    },
+    {
+     "text": "Phil 4,4",
+     "usfm": "PHP.4.4"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "lachen",
+    "geschenk",
+    "schloss"
+   ]
+  },
+  {
+   "id": "B-COL",
+   "buch": "COL",
+   "art": "Brief",
+   "kern": "In Jesus hält alles zusammen, heisst es am Anfang. Darum soll euch niemand wegen Essen oder Festtagen ein schlechtes Gewissen machen, schreibt Paulus.",
+   "fuer_wen": "Paulus und Timotheus schreiben an Christen, die Paulus nie gesehen haben.",
+   "anfangen": "L-E12A-07",
+   "warum": "Wie sieht ein Gott aus, den niemand sehen kann? Paulus hat eine Antwort.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 3 verlangt von Frauen und Sklaven, sich unterzuordnen, und von Männern Liebe.",
+   "raetsel": "«Nicht anfassen! Nicht probieren! Nicht berühren!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben?",
+   "raetselstellen": [
+    {
+     "text": "Kol 2,20–21",
+     "usfm": "COL.2.20-COL.2.21"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "kreuz",
+    "kleid",
+    "mond"
+   ]
+  },
+  {
+   "id": "B-1TH",
+   "buch": "1TH",
+   "art": "Brief",
+   "kern": "Paulus vermisst die Christen in Thessalonich. Timotheus bringt gute Nachricht: Sie halten durch. Und Paulus tröstet sie wegen ihrer Verstorbenen.",
+   "fuer_wen": "Paulus, Silvanus und Timotheus schreiben an die Gemeinde in Thessalonich.",
+   "anfangen": "L-E12A-09",
+   "warum": "Paulus wird richtig herzlich: So lieb hat er die Leute dort gewonnen.",
+   "hinweis": "Wahrscheinlich einer der ältesten Texte im Neuen Testament. In Kapitel 2 stehen harte Worte über Juden, die man später missbraucht hat. Paulus ist selbst Jude.",
+   "raetsel": "Zwei meiner Verse haben im griechischen Urtext nur zwei Wörter. Kürzer geht es im Neuen Testament nicht. Einer heisst: Freut euch immer!",
+   "raetselstellen": [
+    {
+     "text": "1Thess 5,16–17",
+     "usfm": "1TH.5.16-1TH.5.17"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "brief",
+    "mond",
+    "wolke"
+   ]
+  },
+  {
+   "id": "B-2TH",
+   "buch": "2TH",
+   "art": "Brief",
+   "kern": "Ein Gerücht macht Angst: Der Tag, an dem Jesus wiederkommt, sei schon da. Paulus beruhigt. Und wer nicht arbeiten will, soll anpacken.",
+   "fuer_wen": "Paulus, Silvanus und Timotheus schreiben noch einmal nach Thessalonich.",
+   "anfangen": "L-2PT3-11",
+   "warum": "Zuerst Trost aus dem ersten Brief, dann ein Gerücht, das Angst macht.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Wer der gesetzlose Mensch in Kapitel 2 ist, weiss niemand sicher.",
+   "raetsel": "Ich bin ein zweiter Brief und sage: Keine Panik, jener Tag ist noch nicht da! Am Schluss grüsst Paulus eigenhändig, als Echtheitszeichen.",
+   "raetselstellen": [
+    {
+     "text": "2Thess 2,2",
+     "usfm": "2TH.2.2"
+    },
+    {
+     "text": "2Thess 3,17",
+     "usfm": "2TH.3.17"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "uhr",
+    "feder",
+    "brot"
+   ]
+  },
+  {
+   "id": "B-1TI",
+   "buch": "1TI",
+   "art": "Brief",
+   "kern": "Timotheus soll in Ephesus eine Gemeinde leiten. Er bekommt Rat: wer Verantwortung tragen kann, wie man betet und warum Geldgier gefährlich ist.",
+   "fuer_wen": "Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.",
+   "anfangen": "L-E15B-04",
+   "warum": "Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verbietet Frauen das Lehren; wie das gemeint ist, darüber streiten Christen bis heute.",
+   "raetsel": "In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn.",
+   "raetselstellen": [
+    {
+     "text": "1Tim 1,2",
+     "usfm": "1TI.1.2"
+    },
+    {
+     "text": "1Tim 4,12",
+     "usfm": "1TI.4.12"
+    },
+    {
+     "text": "1Tim 5,23",
+     "usfm": "1TI.5.23"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "muenzen",
+    "gebet",
+    "haus"
+   ]
+  },
+  {
+   "id": "B-2TI",
+   "buch": "2TI",
+   "art": "Brief",
+   "kern": "Es klingt wie ein Abschied: Paulus ist gefangen, fast alle sind weg, sein Lauf ist zu Ende. Er macht Timotheus Mut.",
+   "fuer_wen": "Paulus schreibt aus der Haft an Timotheus, sein geliebtes Kind.",
+   "anfangen": "L-E15B-05",
+   "warum": "Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten.",
+   "raetsel": "«Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann.",
+   "raetselstellen": [
+    {
+     "text": "2Tim 1,2",
+     "usfm": "2TI.1.2"
+    },
+    {
+     "text": "2Tim 1,8",
+     "usfm": "2TI.1.8"
+    },
+    {
+     "text": "2Tim 4,21",
+     "usfm": "2TI.4.21"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "mantel",
+    "buch",
+    "krone"
+   ]
+  },
+  {
+   "id": "B-TIT",
+   "buch": "TIT",
+   "art": "Brief",
+   "kern": "Titus soll auf Kreta Ordnung in die jungen Gemeinden bringen: verlässliche Leute suchen und zeigen, dass Gottes Güte den Alltag verändert.",
+   "fuer_wen": "Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.",
+   "anfangen": "L-E15B-06",
+   "warum": "Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.",
+   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
+   "raetsel": "In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben?",
+   "raetselstellen": [
+    {
+     "text": "Tit 1,12",
+     "usfm": "TIT.1.12"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "wegweiser",
+    "wasser",
+    "handschlag"
+   ]
+  },
+  {
+   "id": "B-PHM",
+   "buch": "PHM",
+   "art": "Brief",
+   "kern": "Onesimus gehört Philemon als Sklave und ist weg. Nun schickt Paulus ihn zurück mit der Bitte: Nimm ihn auf wie einen Bruder.",
+   "fuer_wen": "Paulus schreibt aus der Haft an Philemon und seine Hausgemeinde.",
+   "anfangen": "L-2PT3-06",
+   "warum": "Ein kurzer Brief, eine heikle Bitte. Was Philemon tut, bleibt offen.",
+   "hinweis": "Paulus fordert hier nicht, die Sklaverei abzuschaffen. Ob Onesimus freikommt, steht nicht da.",
+   "raetsel": "Ich bin der kürzeste Brief von Paulus und enthalte ein Wortspiel: Einer heisst «nützlich», war aber eine Weile zu nichts nütze.",
+   "raetselstellen": [
+    {
+     "text": "Phlm 10–11",
+     "usfm": "PHM.1.10-PHM.1.11"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "handschlag",
+    "herz",
+    "tuer"
+   ]
+  },
+  {
+   "id": "B-HEB",
+   "buch": "HEB",
+   "art": "Brief",
+   "kern": "Jesus, höher als die Engel und zugleich ein Priester, der uns versteht. Müde Christen hören von Abraham, Mose und Rahab: Gebt nicht auf.",
+   "fuer_wen": "Ohne Absender. Die Leser kennen Israels Bibel gut und werden müde.",
+   "anfangen": "L-E14A-05",
+   "warum": "Das Leben als Rennen, und ringsum eine Wolke von Zeugen.",
+   "hinweis": "Wer schrieb, ist offen. Das Buch setzt viel über Opfer und Priester in Israel voraus, vor allem in Kapitel 5 bis 10.",
+   "raetsel": "In einem einzigen Kapitel steht bei mir achtzehnmal «Durch Glauben». Nur wer mich geschrieben hat, das weiss niemand sicher.",
+   "raetselstellen": [
+    {
+     "text": "Hebr 11,3–31",
+     "usfm": "HEB.11.3-HEB.11.31"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "anker",
+    "wolke",
+    "zelt"
+   ]
+  },
+  {
+   "id": "B-JAS",
+   "buch": "JAS",
+   "art": "Brief",
+   "kern": "Glaube ohne Taten ist tot, sagt Jakobus. Er redet über Reiche und Arme, über die Zunge, über Streit und übers Beten.",
+   "fuer_wen": "Jakobus schreibt an «die zwölf Stämme», die überall verstreut leben.",
+   "anfangen": "L-1PT1-10",
+   "warum": "Das hat jeder im Mund, und niemand bekommt es ganz gezähmt.",
+   "hinweis": "Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an den Bruder von Jesus.",
+   "raetsel": "Bei mir schaut einer in den Spiegel, geht weg und weiss sofort nicht mehr, wie er aussieht.",
+   "raetselstellen": [
+    {
+     "text": "Jak 1,23–24",
+     "usfm": "JAS.1.23-JAS.1.24"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "feuer",
+    "schiff",
+    "reden"
+   ]
+  },
+  {
+   "id": "B-1PE",
+   "buch": "1PE",
+   "art": "Brief",
+   "kern": "Trost für Christen, die verspottet werden und sich fremd fühlen: Ihr seid Gottes Volk, eure Hoffnung lebt. Bleibt freundlich und habt keine Angst.",
+   "fuer_wen": "Petrus schreibt an verstreut lebende Christen in der heutigen Türkei.",
+   "anfangen": "L-E14A-06",
+   "warum": "Hier geht es um etwas, das sogar Engel neugierig macht.",
+   "hinweis": "Ob Petrus selbst schrieb, ist umstritten. Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen, Kapitel 3 ordnet Frauen unter. Niemand muss Gewalt aushalten.",
+   "raetsel": "Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins.",
+   "raetselstellen": [
+    {
+     "text": "1Petr 1,1",
+     "usfm": "1PE.1.1"
+    },
+    {
+     "text": "1Petr 2,5",
+     "usfm": "1PE.2.5"
+    },
+    {
+     "text": "Mt 16,18",
+     "usfm": "MAT.16.18"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "loewe",
+    "schaf",
+    "spross"
+   ]
+  },
+  {
+   "id": "B-2PE",
+   "buch": "2PE",
+   "art": "Brief",
+   "kern": "Petrus weiss, dass er bald stirbt, und schreibt: Vergesst nichts. Manche spotten, Jesus komme nie wieder. Gott hat Geduld, antwortet er.",
+   "fuer_wen": "Petrus schreibt zum zweiten Mal, an alle, die denselben Glauben haben.",
+   "anfangen": "L-E14A-08",
+   "warum": "Einer weiss, dass er bald geht. Was ist ihm jetzt noch wichtig?",
+   "hinweis": "Ob Petrus selbst schrieb, ist stark umstritten. Kapitel 2 ist eine harte Strafrede und steht ähnlich im Judasbrief.",
+   "raetsel": "Ich bin Brief zwei. Bei mir ist für Gott ein Tag wie tausend Jahre, und ein Esel aus einer alten Geschichte redet noch einmal.",
+   "raetselstellen": [
+    {
+     "text": "2Petr 2,16",
+     "usfm": "2PE.2.16"
+    },
+    {
+     "text": "2Petr 3,8",
+     "usfm": "2PE.3.8"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "sanduhr",
+    "morgen",
+    "berg"
+   ]
+  },
+  {
+   "id": "B-1JN",
+   "buch": "1JN",
+   "art": "Brief",
+   "kern": "Gott ist Licht, Gott ist Liebe. Wer sagt, er liebe Gott, und hasst seine Geschwister, lügt. Darum kreist alles.",
+   "fuer_wen": "Kein Absender, kein Gruss. Angesprochen sind «meine Kinder».",
+   "anfangen": "L-E13B-06",
+   "warum": "Drei Wörter über Gott, und alles andere folgt daraus.",
+   "hinweis": "Die Überlieferung nennt Johannes, im Text steht kein Name.",
+   "raetsel": "Man nennt mich Brief, aber ich habe weder Absender noch Gruss. Dafür steht nur bei mir wörtlich: Gott ist Liebe.",
+   "raetselstellen": [
+    {
+     "text": "1Joh 1,1–4",
+     "usfm": "1JN.1.1-1JN.1.4"
+    },
+    {
+     "text": "1Joh 4,8",
+     "usfm": "1JN.4.8"
+    },
+    {
+     "text": "1Joh 4,16",
+     "usfm": "1JN.4.16"
+    }
+   ],
+   "stufe": "mittel",
+   "zeichen": [
+    "sonne",
+    "teilen",
+    "kind"
+   ]
+  },
+  {
+   "id": "B-2JN",
+   "buch": "2JN",
+   "art": "Brief",
+   "kern": "Ein kurzer Gruss an eine Gemeinde oder eine Frau: Liebt einander, bleibt bei der Wahrheit und passt auf, wen ihr ins Haus lasst.",
+   "fuer_wen": "«Der Älteste» schreibt an eine «Herrin» und ihre Kinder.",
+   "anfangen": "L-E13B-07",
+   "warum": "Zwei ganze Bibelbücher, gelesen in fünf Minuten.",
+   "hinweis": "Ob die «Herrin» eine Frau ist oder eine ganze Gemeinde, ist offen. Die Überlieferung nennt Johannes als Absender.",
+   "raetsel": "Ich habe nur dreizehn Verse, weniger hat kein anderes Buch. Geschrieben bin ich an eine Herrin und ihre Kinder.",
+   "raetselstellen": [
+    {
+     "text": "2Joh 1",
+     "usfm": "2JN.1.1"
+    },
+    {
+     "text": "2Joh 13",
+     "usfm": "2JN.1.13"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "haus",
+    "kind",
+    "tuer"
+   ]
+  },
+  {
+   "id": "B-3JN",
+   "buch": "3JN",
+   "art": "Brief",
+   "kern": "Gaius nimmt durchreisende Christen freundlich auf. Diotrephes will der Erste sein und weist sie ab. Der Brief lobt Gaius und warnt vor dem anderen.",
+   "fuer_wen": "«Der Älteste» schreibt an seinen lieben Freund Gaius.",
+   "anfangen": "L-E13B-07",
+   "warum": "Drei Männer, eine Frage: Wer macht Gästen die Tür auf?",
+   "hinweis": "Der Leseabschnitt beginnt mit dem zweiten Johannesbrief. Die Überlieferung nennt Johannes als Absender, im Text steht kein Name.",
+   "raetsel": "Im Urtext hat kein Buch der Bibel weniger Wörter als ich. Trotzdem haben Gaius, Diotrephes und Demetrius darin Platz.",
+   "raetselstellen": [
+    {
+     "text": "3Joh 1",
+     "usfm": "3JN.1.1"
+    },
+    {
+     "text": "3Joh 9",
+     "usfm": "3JN.1.9"
+    },
+    {
+     "text": "3Joh 12",
+     "usfm": "3JN.1.12"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "handschlag",
+    "weg",
+    "feder"
+   ]
+  },
+  {
+   "id": "B-JUD",
+   "buch": "JUD",
+   "art": "Brief",
+   "kern": "Warnung vor Leuten, die sich einschleichen und nur für sich selbst sorgen. Am Schluss steht ein Lob auf Gott, der vor dem Stolpern bewahrt.",
+   "fuer_wen": "Judas, der Bruder des Jakobus, schreibt an alle Berufenen.",
+   "anfangen": "L-E14A-09",
+   "warum": "Bäume ohne Früchte, wilde Wellen, Irrsterne: Judas schimpft in starken Bildern.",
+   "hinweis": "Nicht der Judas, der Jesus verriet. Der Ton ist hart. Manches stammt aus Schriften, die nicht in der Bibel stehen.",
+   "raetsel": "Bei mir streitet ein Erzengel mit dem Teufel. Worum? Um den Leichnam von Mose.",
+   "raetselstellen": [
+    {
+     "text": "Jud 9",
+     "usfm": "JUD.1.9"
+    }
+   ],
+   "stufe": "knifflig",
+   "zeichen": [
+    "sterne",
+    "wolke",
+    "baum"
+   ]
+  },
+  {
+   "id": "B-REV",
+   "buch": "REV",
+   "art": "Bilder und Visionen",
+   "kern": "Johannes sieht in gewaltigen Bildern, wie das Böse tobt und verliert. Am Ende wohnt Gott bei den Menschen und wischt Tränen ab.",
+   "fuer_wen": "Johannes schreibt von der Insel Patmos an sieben Gemeinden.",
+   "anfangen": "L-E15C-06",
+   "warum": "So viele Menschen, dass niemand sie zählen kann. Woher kommen sie alle?",
+   "hinweis": "Kapitel 6 bis 20 machen Angst: Gott lässt Plagen kommen, Menschen sterben. Halt gibt der Schluss, Kapitel 21. Wie man die Bilder deutet, ist umstritten.",
+   "raetsel": "In mir donnert, posaunt und brüllt es fast ohne Pause. Nur einmal ist es im Himmel eine halbe Stunde lang still.",
+   "raetselstellen": [
+    {
+     "text": "Offb 8,1",
+     "usfm": "REV.8.1"
+    },
+    {
+     "text": "Offb 8,5–7",
+     "usfm": "REV.8.5-REV.8.7"
+    },
+    {
+     "text": "Offb 10,3",
+     "usfm": "REV.10.3"
+    }
+   ],
+   "stufe": "leicht",
+   "zeichen": [
+    "schaf",
+    "regenbogen",
+    "edelstein"
+   ]
+  }
+ ]
+}

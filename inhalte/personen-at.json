@@ -1,0 +1,2679 @@
+{
+ "titel": "Weitere Personen im Alten Testament",
+ "zweck": "Menschen im Alten Testament, die kein Amt und keinen Thron haben, der Reihe nach.",
+ "stand": "2026-12-28",
+ "personen": [
+  {
+   "id": "M-001",
+   "name": "Adam",
+   "amt": "der erste Mensch",
+   "zeit": "Urzeit",
+   "text": "Gott formt ihn aus Erde. Im Garten Eden gibt der Mensch allen Tieren Namen. Mit Eva isst er vom verbotenen Baum. Gott macht ihnen Kleider und schickt sie aus dem Garten.",
+   "stellen": [
+    {
+     "text": "1Mo 2,7",
+     "usfm": "GEN.2.7"
+    },
+    {
+     "text": "1Mo 2,15–20",
+     "usfm": "GEN.2.15-GEN.2.20"
+    },
+    {
+     "text": "1Mo 3,6",
+     "usfm": "GEN.3.6"
+    },
+    {
+     "text": "1Mo 3,17–24",
+     "usfm": "GEN.3.17-GEN.3.24"
+    }
+   ],
+   "hinweis": "«Adam» heisst auf Hebräisch «Mensch» und klingt fast wie «adama», der Erdboden.",
+   "wer_bin_ich": {
+    "text": "Ich wache aus tiefem Schlaf auf und bin nicht mehr allein. Ich rufe: Endlich jemand wie ich!",
+    "stelle": {
+     "text": "1Mo 2,21–23",
+     "usfm": "GEN.2.21-GEN.2.23"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-002",
+   "name": "Eva",
+   "amt": "die erste Frau",
+   "zeit": "Urzeit",
+   "text": "Adam nennt sie Eva, denn sie wird die Mutter aller Lebenden. Die Schlange überredet sie, vom verbotenen Baum zu essen. Auch Adam isst. Kain, Abel und Set sind ihre Söhne.",
+   "stellen": [
+    {
+     "text": "1Mo 3,1–6",
+     "usfm": "GEN.3.1-GEN.3.6"
+    },
+    {
+     "text": "1Mo 3,20",
+     "usfm": "GEN.3.20"
+    },
+    {
+     "text": "1Mo 4,1–2",
+     "usfm": "GEN.4.1-GEN.4.2"
+    },
+    {
+     "text": "1Mo 4,25",
+     "usfm": "GEN.4.25"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Mann gibt mir einen Namen, der nach Leben klingt. Denn alle Menschen stammen von mir ab.",
+    "stelle": {
+     "text": "1Mo 3,20",
+     "usfm": "GEN.3.20"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-003",
+   "name": "Kain",
+   "amt": "Bauer, ältester Sohn von Eva",
+   "zeit": "Urzeit",
+   "text": "Gott schaut auf Abels Gabe, nicht auf seine. Kain wird wütend. Gott warnt ihn, doch er tötet seinen Bruder. Gott schickt ihn fort und schützt ihn mit einem Zeichen.",
+   "stellen": [
+    {
+     "text": "1Mo 4,1–16",
+     "usfm": "GEN.4.1-GEN.4.16"
+    }
+   ],
+   "hinweis": "Warum Gott nur auf Abels Gabe schaut, sagt die Geschichte nicht."
+  },
+  {
+   "id": "M-004",
+   "name": "Abel",
+   "amt": "Hirte, Bruder von Kain",
+   "zeit": "Urzeit",
+   "text": "Er bringt Gott von den ersten Tieren seiner Herde, und Gott schaut seine Gabe an. Sein Bruder Kain tötet ihn. Gott sagt zu Kain: Das Blut deines Bruders schreit zu mir.",
+   "stellen": [
+    {
+     "text": "1Mo 4,2–10",
+     "usfm": "GEN.4.2-GEN.4.10"
+    }
+   ]
+  },
+  {
+   "id": "M-005",
+   "name": "Set",
+   "amt": "Sohn von Adam und Eva",
+   "zeit": "Urzeit",
+   "text": "Nach Abels Tod kommt er zur Welt. Eva sagt: Gott hat mir wieder ein Kind gegeben. Sein Sohn heisst Enosch. Zu dieser Zeit beginnen Menschen, Gottes Namen anzurufen.",
+   "stellen": [
+    {
+     "text": "1Mo 4,25–26",
+     "usfm": "GEN.4.25-GEN.4.26"
+    },
+    {
+     "text": "1Mo 5,3",
+     "usfm": "GEN.5.3"
+    }
+   ]
+  },
+  {
+   "id": "M-006",
+   "name": "Metuschelach",
+   "amt": "wird 969 Jahre alt",
+   "zeit": "Urzeit",
+   "text": "Sein Vater Henoch lebt mit Gott. Sein Enkel Noah baut die Arche. Er selbst wird 969 Jahre alt, so alt wie sonst kein Mensch in der Bibel.",
+   "stellen": [
+    {
+     "text": "1Mo 5,21–29",
+     "usfm": "GEN.5.21-GEN.5.29"
+    },
+    {
+     "text": "1Mo 6,13–22",
+     "usfm": "GEN.6.13-GEN.6.22"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Enkel heisst Noah. Ich werde so alt wie sonst niemand in der Bibel: 969 Jahre.",
+    "stelle": {
+     "text": "1Mo 5,25–29",
+     "usfm": "GEN.5.25-GEN.5.29"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-007",
+   "name": "Noahs Frau, Sem, Ham und Jafet",
+   "amt": "Familie in der Arche",
+   "zeit": "Urzeit",
+   "text": "Noahs Frau, seine drei Söhne und deren Frauen gehen mit in die Arche, und Gott schliesst hinter ihnen zu. Von den drei Söhnen stammen alle Menschen nach der Flut ab.",
+   "stellen": [
+    {
+     "text": "1Mo 7,13–16",
+     "usfm": "GEN.7.13-GEN.7.16"
+    },
+    {
+     "text": "1Mo 8,15–18",
+     "usfm": "GEN.8.15-GEN.8.18"
+    },
+    {
+     "text": "1Mo 9,18–19",
+     "usfm": "GEN.9.18-GEN.9.19"
+    }
+   ],
+   "hinweis": "Wie die vier Frauen heissen, steht nicht da.",
+   "wer_bin_ich": {
+    "text": "Unser Vater baut ein riesiges Schiff. Wir sind drei Brüder und ziehen mit unseren Frauen und vielen Tieren ein.",
+    "stelle": {
+     "text": "1Mo 7,13–14",
+     "usfm": "GEN.7.13-GEN.7.14"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-008",
+   "name": "Lot",
+   "amt": "Neffe von Abraham",
+   "zeit": "Väter",
+   "text": "Er darf zuerst wählen und nimmt das wasserreiche Land am Jordan. In Sodom nimmt er zwei Engel auf. Bevor Gott die Stadt zerstört, führen sie ihn an der Hand hinaus.",
+   "stellen": [
+    {
+     "text": "1Mo 13,8–12",
+     "usfm": "GEN.13.8-GEN.13.12"
+    },
+    {
+     "text": "1Mo 19,1–3",
+     "usfm": "GEN.19.1-GEN.19.3"
+    },
+    {
+     "text": "1Mo 19,15–17",
+     "usfm": "GEN.19.15-GEN.19.17"
+    },
+    {
+     "text": "1Mo 19,24–25",
+     "usfm": "GEN.19.24-GEN.19.25"
+    }
+   ],
+   "hinweis": "Seine Frau schaut zurück und wird zur Salzsäule. In 1Mo 19,4–11 wollen Männer den Gästen Gewalt antun, und Lot bietet ihnen seine Töchter an. Die Engel verhindern es. Für Kinder genügen die Verse 1–3 und 15–17.",
+   "wer_bin_ich": {
+    "text": "Zwei Fremde kommen am Abend in meine Stadt. Ich lasse nicht locker, bis sie bei mir essen. Es sind Engel.",
+    "stelle": {
+     "text": "1Mo 19,1–3",
+     "usfm": "GEN.19.1-GEN.19.3"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-098",
+   "name": "Die Frau von Lot",
+   "amt": "flieht mit ihm aus Sodom",
+   "zeit": "Väter",
+   "text": "Gott will die Stadt Sodom zerstören. Engel führen Lot, seine Frau und die zwei Töchter an der Hand hinaus. Niemand soll zurückschauen. Die Frau schaut zurück und wird zur Salzsäule.",
+   "stellen": [
+    {
+     "text": "1Mo 19,12–17",
+     "usfm": "GEN.19.12-GEN.19.17"
+    },
+    {
+     "text": "1Mo 19,24–26",
+     "usfm": "GEN.19.24-GEN.19.26"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Schau nicht zurück, heisst es. Ich schaue zurück.",
+    "stelle": {
+     "text": "1Mo 19,17–26",
+     "usfm": "GEN.19.17-GEN.19.26"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-009",
+   "name": "Sara",
+   "amt": "Frau von Abraham, Mutter von Isaak",
+   "zeit": "Väter",
+   "text": "Sie hört hinter dem Zelteingang, dass sie noch ein Kind bekommen soll, und lacht. Gott hält sein Versprechen. Als Isaak da ist, sagt sie: Gott hat mir ein Lachen geschenkt.",
+   "stellen": [
+    {
+     "text": "1Mo 17,15–16",
+     "usfm": "GEN.17.15-GEN.17.16"
+    },
+    {
+     "text": "1Mo 18,9–15",
+     "usfm": "GEN.18.9-GEN.18.15"
+    },
+    {
+     "text": "1Mo 21,1–7",
+     "usfm": "GEN.21.1-GEN.21.7"
+    }
+   ],
+   "hinweis": "Zuerst heisst sie Sarai. Wie sie mit Hagar umgeht, steht bei Hagar.",
+   "wer_bin_ich": {
+    "text": "Ich bin alt und höre hinter dem Zelteingang: Nächstes Jahr hast du einen Sohn. Da muss ich lachen.",
+    "stelle": {
+     "text": "1Mo 18,10–12",
+     "usfm": "GEN.18.10-GEN.18.12"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-010",
+   "name": "Hagar",
+   "amt": "Sklavin aus Ägypten, Mutter von Ismael",
+   "zeit": "Väter",
+   "text": "Sara behandelt sie hart, und sie flieht. In der Wüste schickt ein Engel sie zurück. Sie nennt Gott «der mich sieht». Später schickt Abraham sie fort, und Gott zeigt ihr einen Brunnen.",
+   "stellen": [
+    {
+     "text": "1Mo 16,1–14",
+     "usfm": "GEN.16.1-GEN.16.14"
+    },
+    {
+     "text": "1Mo 21,9–19",
+     "usfm": "GEN.21.9-GEN.21.19"
+    }
+   ],
+   "hinweis": "Sara hat sie Abraham gegeben, um durch sie ein Kind zu bekommen. Gefragt wird Hagar nicht. Dass der Engel sie zurückschickt, ist schwer zu verstehen: Niemand muss Gewalt aushalten.",
+   "wer_bin_ich": {
+    "text": "In der Wüste gebe ich Gott einen Namen: Du bist der Gott, der mich sieht.",
+    "stelle": {
+     "text": "1Mo 16,13",
+     "usfm": "GEN.16.13"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-011",
+   "name": "Ismael",
+   "amt": "Sohn von Hagar und Abraham",
+   "zeit": "Väter",
+   "text": "Sein Name heisst: Gott hört. Abraham schickt ihn mit Hagar fort. In der Wüste fehlt Wasser, und Gott hört ihn. Er wird Bogenschütze, bekommt zwölf Söhne und begräbt mit Isaak seinen Vater.",
+   "stellen": [
+    {
+     "text": "1Mo 16,11",
+     "usfm": "GEN.16.11"
+    },
+    {
+     "text": "1Mo 21,14–21",
+     "usfm": "GEN.21.14-GEN.21.21"
+    },
+    {
+     "text": "1Mo 25,9",
+     "usfm": "GEN.25.9"
+    },
+    {
+     "text": "1Mo 25,12–16",
+     "usfm": "GEN.25.12-GEN.25.16"
+    }
+   ],
+   "hinweis": "Dass er fortmuss, tut Abraham weh (1Mo 21,11). Im Islam heisst er Ismail und gilt als Prophet.",
+   "wer_bin_ich": {
+    "text": "Mein Name heisst: Gott hört. In der Wüste habe ich Durst, und Gott hört mich wirklich.",
+    "stelle": {
+     "text": "1Mo 21,15–17",
+     "usfm": "GEN.21.15-GEN.21.17"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-012",
+   "name": "Abrahams Knecht",
+   "amt": "sucht eine Frau für Isaak",
+   "zeit": "Väter",
+   "text": "Mit zehn Kamelen reist er in Abrahams Heimat. Am Brunnen bittet er Gott um ein Zeichen. Noch bevor er fertig gebetet hat, kommt Rebekka mit ihrem Krug.",
+   "stellen": [
+    {
+     "text": "1Mo 24,2–4",
+     "usfm": "GEN.24.2-GEN.24.4"
+    },
+    {
+     "text": "1Mo 24,10–21",
+     "usfm": "GEN.24.10-GEN.24.21"
+    }
+   ],
+   "hinweis": "Seinen Namen sagt die Geschichte nicht.",
+   "wer_bin_ich": {
+    "text": "Meine Kamele sind versorgt, und man stellt mir Essen hin. Ich sage: Ich esse nichts, bevor ich erzählt habe, warum ich komme.",
+    "stelle": {
+     "text": "1Mo 24,32–33",
+     "usfm": "GEN.24.32-GEN.24.33"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-013",
+   "name": "Rebekka",
+   "amt": "Frau von Isaak",
+   "zeit": "Väter",
+   "text": "Sie gibt einem Fremden und seinen zehn Kamelen Wasser und zieht mit ihm zu Isaak. Ihre Zwillinge heissen Esau und Jakob. Sie plant, wie Jakob seinem Bruder den Segen wegnimmt.",
+   "stellen": [
+    {
+     "text": "1Mo 24,10–20",
+     "usfm": "GEN.24.10-GEN.24.20"
+    },
+    {
+     "text": "1Mo 24,58–67",
+     "usfm": "GEN.24.58-GEN.24.67"
+    },
+    {
+     "text": "1Mo 25,21–26",
+     "usfm": "GEN.25.21-GEN.25.26"
+    },
+    {
+     "text": "1Mo 27,5–17",
+     "usfm": "GEN.27.5-GEN.27.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Meine Familie fragt: Willst du mit diesem Mann gehen? Ich sage nur: Ja. Dann steige ich aufs Kamel.",
+    "stelle": {
+     "text": "1Mo 24,58–61",
+     "usfm": "GEN.24.58-GEN.24.61"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-014",
+   "name": "Laban",
+   "amt": "Bruder von Rebekka",
+   "zeit": "Väter",
+   "text": "Jakob arbeitet sieben Jahre für ihn, um Rahel zu heiraten. Am Hochzeitsabend bringt Laban ihm Lea. Für Rahel verlangt er noch einmal sieben Jahre. Am Ende schliessen die beiden Frieden.",
+   "stellen": [
+    {
+     "text": "1Mo 24,29",
+     "usfm": "GEN.24.29"
+    },
+    {
+     "text": "1Mo 29,15–28",
+     "usfm": "GEN.29.15-GEN.29.28"
+    },
+    {
+     "text": "1Mo 31,44–54",
+     "usfm": "GEN.31.44-GEN.31.54"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Neffe hütet meine Schafe. Er beklagt sich: Zehnmal hast du meinen Lohn geändert.",
+    "stelle": {
+     "text": "1Mo 31,38–41",
+     "usfm": "GEN.31.38-GEN.31.41"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-015",
+   "name": "Esau",
+   "amt": "Zwillingsbruder von Jakob",
+   "zeit": "Väter",
+   "text": "Er ist Jäger. Für Linsensuppe gibt er Jakob sein Recht als Erstgeborener. Jakob nimmt ihm auch den Segen, und Esau will ihn töten. Jahre später rennt er ihm entgegen und umarmt ihn.",
+   "stellen": [
+    {
+     "text": "1Mo 25,24–34",
+     "usfm": "GEN.25.24-GEN.25.34"
+    },
+    {
+     "text": "1Mo 27,34–41",
+     "usfm": "GEN.27.34-GEN.27.41"
+    },
+    {
+     "text": "1Mo 33,4",
+     "usfm": "GEN.33.4"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir sind Zwillinge. Ich komme zuerst, und mein Bruder hält mich an der Ferse fest.",
+    "stelle": {
+     "text": "1Mo 25,24–26",
+     "usfm": "GEN.25.24-GEN.25.26"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-016",
+   "name": "Rahel",
+   "amt": "Hirtin, jüngere Schwester von Lea",
+   "zeit": "Väter",
+   "text": "Jakob liebt sie und arbeitet vierzehn Jahre für sie. Nach langem Warten schenkt Gott ihr Josef. Beim Wegziehen nimmt sie heimlich die Götterfiguren ihres Vaters mit. Bei Benjamins Geburt stirbt sie.",
+   "stellen": [
+    {
+     "text": "1Mo 29,9–30",
+     "usfm": "GEN.29.9-GEN.29.30"
+    },
+    {
+     "text": "1Mo 30,1",
+     "usfm": "GEN.30.1"
+    },
+    {
+     "text": "1Mo 30,22–24",
+     "usfm": "GEN.30.22-GEN.30.24"
+    },
+    {
+     "text": "1Mo 31,19",
+     "usfm": "GEN.31.19"
+    },
+    {
+     "text": "1Mo 35,16–20",
+     "usfm": "GEN.35.16-GEN.35.20"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich komme mit den Schafen zum Brunnen. Ein Fremder rollt den schweren Stein weg und weint. Es ist mein Cousin!",
+    "stelle": {
+     "text": "1Mo 29,9–12",
+     "usfm": "GEN.29.9-GEN.29.12"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-017",
+   "name": "Lea",
+   "amt": "ältere Schwester von Rahel",
+   "zeit": "Väter",
+   "text": "Ihr Vater gibt sie Jakob zur Frau, doch Jakob liebt Rahel mehr. Gott sieht das. Lea bekommt sechs Söhne und eine Tochter. Beim vierten sagt sie: Jetzt lobe ich Gott.",
+   "stellen": [
+    {
+     "text": "1Mo 29,16–35",
+     "usfm": "GEN.29.16-GEN.29.35"
+    },
+    {
+     "text": "1Mo 30,17–21",
+     "usfm": "GEN.30.17-GEN.30.21"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Juda, so nenne ich meinen vierten Sohn. Dabei sage ich: Diesmal lobe ich Gott!",
+    "stelle": {
+     "text": "1Mo 29,35",
+     "usfm": "GEN.29.35"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-018",
+   "name": "Bilha und Silpa",
+   "amt": "Mütter von vier Söhnen Jakobs",
+   "zeit": "Väter",
+   "text": "Sie sind Sklavinnen von Rahel und Lea. Die Schwestern geben sie Jakob zur Frau, um durch sie Kinder zu haben. Bilhas Söhne heissen Dan und Naftali, Silpas Söhne Gad und Ascher.",
+   "stellen": [
+    {
+     "text": "1Mo 29,24",
+     "usfm": "GEN.29.24"
+    },
+    {
+     "text": "1Mo 29,29",
+     "usfm": "GEN.29.29"
+    },
+    {
+     "text": "1Mo 30,3–13",
+     "usfm": "GEN.30.3-GEN.30.13"
+    },
+    {
+     "text": "1Mo 35,25–26",
+     "usfm": "GEN.35.25-GEN.35.26"
+    }
+   ],
+   "hinweis": "Im Hebräischen heissen sie gleich wie Hagar. Ob sie Jakobs Frauen werden wollen, fragt in der Geschichte niemand."
+  },
+  {
+   "id": "M-019",
+   "name": "Ruben",
+   "amt": "ältester Sohn von Jakob",
+   "zeit": "Väter",
+   "text": "Seine Brüder wollen Josef töten. Er sagt Nein und will ihn heimlich retten. Als er zurückkommt, ist Josef schon verkauft.",
+   "stellen": [
+    {
+     "text": "1Mo 29,32",
+     "usfm": "GEN.29.32"
+    },
+    {
+     "text": "1Mo 37,18–30",
+     "usfm": "GEN.37.18-GEN.37.30"
+    }
+   ],
+   "hinweis": "Später schläft er mit Bilha, einer Frau seines Vaters (1Mo 35,22). Darum verliert er den Vorrang des Ältesten (1Mo 49,3–4).",
+   "wer_bin_ich": {
+    "text": "Ich will meinen kleinen Bruder heimlich aus der Grube holen. Ich komme zurück, und er ist weg!",
+    "stelle": {
+     "text": "1Mo 37,22–29",
+     "usfm": "GEN.37.22-GEN.37.29"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-020",
+   "name": "Juda",
+   "amt": "Sohn von Jakob und Lea",
+   "zeit": "Väter",
+   "text": "Er schlägt vor, seinen Bruder Josef zu verkaufen. Jahre später soll Benjamin in Ägypten Sklave werden. Da sagt Juda: Nimm mich statt ihn. König David stammt von Juda ab.",
+   "stellen": [
+    {
+     "text": "1Mo 37,26–27",
+     "usfm": "GEN.37.26-GEN.37.27"
+    },
+    {
+     "text": "1Mo 44,17–34",
+     "usfm": "GEN.44.17-GEN.44.34"
+    },
+    {
+     "text": "Rut 4,12",
+     "usfm": "RUT.4.12"
+    },
+    {
+     "text": "Rut 4,18–22",
+     "usfm": "RUT.4.18-RUT.4.22"
+    }
+   ],
+   "hinweis": "Nach ihm heissen der Stamm und später das Land Juda. Was er Tamar antut, steht bei ihr.",
+   "wer_bin_ich": {
+    "text": "Mein Vater Jakob segnet uns zwölf Brüder. Mich nennt er einen jungen Löwen.",
+    "stelle": {
+     "text": "1Mo 49,9",
+     "usfm": "GEN.49.9"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-021",
+   "name": "Simeon, Levi, Dan, Naftali, Gad, Ascher, Issachar und Sebulon",
+   "amt": "acht Brüder von Josef",
+   "zeit": "Väter",
+   "text": "Sie hassen Josef, weil der Vater ihn am liebsten hat, und verkaufen ihn. Später haben sie Angst vor ihm, aber er tröstet sie. Nach ihnen heissen Stämme Israels.",
+   "stellen": [
+    {
+     "text": "1Mo 35,23–26",
+     "usfm": "GEN.35.23-GEN.35.26"
+    },
+    {
+     "text": "1Mo 37,3–4",
+     "usfm": "GEN.37.3-GEN.37.4"
+    },
+    {
+     "text": "1Mo 37,26–28",
+     "usfm": "GEN.37.26-GEN.37.28"
+    },
+    {
+     "text": "1Mo 45,4",
+     "usfm": "GEN.45.4"
+    },
+    {
+     "text": "1Mo 49,28",
+     "usfm": "GEN.49.28"
+    },
+    {
+     "text": "1Mo 50,15–21",
+     "usfm": "GEN.50.15-GEN.50.21"
+    }
+   ]
+  },
+  {
+   "id": "M-022",
+   "name": "Dina",
+   "amt": "Tochter von Lea und Jakob",
+   "zeit": "Väter",
+   "text": "Sie geht hinaus, um Frauen aus der Gegend zu treffen. Sichem, ein Fürstensohn, tut ihr Gewalt an. Ihre Brüder Simeon und Levi töten dafür alle Männer der Stadt und holen sie heraus.",
+   "stellen": [
+    {
+     "text": "1Mo 30,21",
+     "usfm": "GEN.30.21"
+    },
+    {
+     "text": "1Mo 34,1–7",
+     "usfm": "GEN.34.1-GEN.34.7"
+    },
+    {
+     "text": "1Mo 34,25–31",
+     "usfm": "GEN.34.25-GEN.34.31"
+    }
+   ],
+   "hinweis": "Schuld ist Sichem, nicht sie. Was Dina selbst dazu sagt, erzählt die Bibel nicht. Tut dir jemand Gewalt an, hilft dir die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "M-023",
+   "name": "Benjamin",
+   "amt": "jüngster Bruder von Josef",
+   "zeit": "Väter",
+   "text": "Seine Mutter Rahel stirbt bei seiner Geburt. Der Vater lässt ihn lange nicht mit nach Ägypten. Dort fällt Josef ihm schliesslich um den Hals, und beide weinen.",
+   "stellen": [
+    {
+     "text": "1Mo 35,16–18",
+     "usfm": "GEN.35.16-GEN.35.18"
+    },
+    {
+     "text": "1Mo 42,4",
+     "usfm": "GEN.42.4"
+    },
+    {
+     "text": "1Mo 43,11–15",
+     "usfm": "GEN.43.11-GEN.43.15"
+    },
+    {
+     "text": "1Mo 45,14",
+     "usfm": "GEN.45.14"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Der mächtige Mann in Ägypten lässt mir fünfmal so viel auftischen wie meinen Brüdern. Warum gerade mir?",
+    "stelle": {
+     "text": "1Mo 43,34",
+     "usfm": "GEN.43.34"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-024",
+   "name": "Tamar, Schwiegertochter von Juda",
+   "amt": "Mutter von Perez und Serach",
+   "zeit": "Väter",
+   "text": "Juda hält sein Versprechen nicht. Sie verkleidet sich und wird von ihm schwanger. Er will sie töten lassen. Sie zeigt ihm sein Siegel, und er sagt: Sie ist im Recht, nicht ich.",
+   "stellen": [
+    {
+     "text": "1Mo 38,6–30",
+     "usfm": "GEN.38.6-GEN.38.30"
+    }
+   ],
+   "hinweis": "Zwei Söhne von Juda waren ihre Männer und sind gestorben. Den dritten hat Juda ihr versprochen. In der Verkleidung hält er sie für eine Prostituierte. Eine andere Tamar ist die Tochter Davids."
+  },
+  {
+   "id": "M-025",
+   "name": "Potifar und seine Frau",
+   "amt": "Ägypter, bei denen Josef Sklave ist",
+   "zeit": "Väter",
+   "text": "Potifar vertraut Josef sein ganzes Haus an. Seine Frau bedrängt Josef, er sagt Nein und läuft davon. Sie lügt und gibt ihm die Schuld. Potifar bringt Josef ins Gefängnis.",
+   "stellen": [
+    {
+     "text": "1Mo 39,1–20",
+     "usfm": "GEN.39.1-GEN.39.20"
+    }
+   ],
+   "hinweis": "Sie will, dass Josef mit ihr schläft. Wer so bedrängt wird, ist nicht schuld. Hilfe gibt die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "M-026",
+   "name": "Der Mundschenk und der Bäcker",
+   "amt": "Diener des Pharaos",
+   "zeit": "Väter",
+   "text": "Sie sitzen mit Josef im Gefängnis, und er deutet ihre Träume. Der Pharao lässt den Bäcker hinrichten. Der Mundschenk kommt frei, vergisst Josef und erinnert sich erst, als der Pharao träumt.",
+   "stellen": [
+    {
+     "text": "1Mo 40,1–23",
+     "usfm": "GEN.40.1-GEN.40.23"
+    },
+    {
+     "text": "1Mo 41,1–13",
+     "usfm": "GEN.41.1-GEN.41.13"
+    }
+   ],
+   "hinweis": "Ein Mundschenk reicht dem König den Wein. Josef sagt: Träume zu deuten ist Gottes Sache (1Mo 40,8).",
+   "wer_bin_ich": {
+    "text": "Einer von uns reicht dem Pharao wieder den Becher. Zwei Jahre später fällt ihm ein, wen er vergessen hat.",
+    "stelle": {
+     "text": "1Mo 40,21–41,9",
+     "usfm": "GEN.40.21-GEN.41.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-027",
+   "name": "Asenat",
+   "amt": "Ägypterin, Frau von Josef",
+   "zeit": "Väter",
+   "text": "Der Pharao gibt sie Josef zur Frau. Sie ist die Tochter des Priesters Potifera aus der Stadt On. Ihre Söhne heissen Manasse und Efraim.",
+   "stellen": [
+    {
+     "text": "1Mo 41,45",
+     "usfm": "GEN.41.45"
+    },
+    {
+     "text": "1Mo 41,50–52",
+     "usfm": "GEN.41.50-GEN.41.52"
+    }
+   ],
+   "hinweis": "Potifera klingt fast wie Potifar, bei dem Josef Sklave war. Der eine ist Priester, der andere Hauptmann der Leibwache."
+  },
+  {
+   "id": "M-028",
+   "name": "Efraim und Manasse",
+   "amt": "Söhne von Josef und Asenat",
+   "zeit": "Väter",
+   "text": "Ihr Grossvater Jakob nimmt sie als eigene Söhne an und segnet sie. Die rechte Hand legt er auf Efraim, obwohl Manasse älter ist. Nach ihnen heissen zwei Stämme Israels.",
+   "stellen": [
+    {
+     "text": "1Mo 41,50–52",
+     "usfm": "GEN.41.50-GEN.41.52"
+    },
+    {
+     "text": "1Mo 48,5",
+     "usfm": "GEN.48.5"
+    },
+    {
+     "text": "1Mo 48,13–20",
+     "usfm": "GEN.48.13-GEN.48.20"
+    },
+    {
+     "text": "Jos 14,4",
+     "usfm": "JOS.14.4"
+    }
+   ],
+   "hinweis": "Viele jüdische Eltern segnen ihre Söhne noch heute mit diesen beiden Namen. Ein anderer Manasse ist König von Juda.",
+   "wer_bin_ich": {
+    "text": "Wir sind Brüder. Unser Grossvater sagt: Mit euren Namen soll man in Israel segnen.",
+    "stelle": {
+     "text": "1Mo 48,20",
+     "usfm": "GEN.48.20"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-029",
+   "name": "Schifra und Pua",
+   "amt": "Hebammen in Ägypten",
+   "zeit": "Auszug",
+   "text": "Der Pharao befiehlt ihnen, alle neugeborenen hebräischen Jungen zu töten. Sie ehren Gott und tun es nicht. Zum Pharao sagen sie: Die Kinder kommen, bevor wir da sind. Gott tut ihnen Gutes.",
+   "stellen": [
+    {
+     "text": "2Mo 1,15–21",
+     "usfm": "EXO.1.15-EXO.1.21"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir helfen Kindern auf die Welt. Der Pharao befiehlt uns etwas Schlimmes, und wir machen nicht mit.",
+    "stelle": {
+     "text": "2Mo 1,15–17",
+     "usfm": "EXO.1.15-EXO.1.17"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-030",
+   "name": "Jochebed und Amram",
+   "amt": "Eltern von Mirjam, Aaron und Mose",
+   "zeit": "Auszug",
+   "text": "Der Pharao lässt hebräische Jungen töten. Jochebed versteckt ihr Baby Mose drei Monate. Dann legt sie es im Körbchen ins Schilf. Die Tochter des Pharaos findet es und bezahlt Jochebed fürs Stillen.",
+   "stellen": [
+    {
+     "text": "2Mo 1,22",
+     "usfm": "EXO.1.22"
+    },
+    {
+     "text": "2Mo 2,1–9",
+     "usfm": "EXO.2.1-EXO.2.9"
+    },
+    {
+     "text": "2Mo 6,20",
+     "usfm": "EXO.6.20"
+    },
+    {
+     "text": "4Mo 26,59",
+     "usfm": "NUM.26.59"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Unser Baby ist zu gross zum Verstecken. Also dichte ich ein Körbchen mit Pech ab, damit es schwimmt.",
+    "stelle": {
+     "text": "2Mo 2,2–3",
+     "usfm": "EXO.2.2-EXO.2.3"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-031",
+   "name": "Die Tochter des Pharaos",
+   "amt": "Prinzessin in Ägypten",
+   "zeit": "Auszug",
+   "text": "Ihr Vater will, dass die hebräischen Jungen sterben. Sie findet einen von ihnen im Körbchen am Nil, hat Mitleid und nimmt ihn als Sohn an. Sie nennt ihn Mose.",
+   "stellen": [
+    {
+     "text": "2Mo 1,22",
+     "usfm": "EXO.1.22"
+    },
+    {
+     "text": "2Mo 2,5–10",
+     "usfm": "EXO.2.5-EXO.2.10"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ein fremdes Kind wird mein Sohn. Ich gebe ihm seinen Namen, denn ich habe ihn aus dem Wasser gezogen.",
+    "stelle": {
+     "text": "2Mo 2,10",
+     "usfm": "EXO.2.10"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-032",
+   "name": "Zippora",
+   "amt": "Frau von Mose",
+   "zeit": "Auszug",
+   "text": "Sie ist eine Tochter des Priesters Jitro in Midian. Mose hilft ihr am Brunnen gegen Hirten. Auf der Reise nach Ägypten wendet sie eine Todesgefahr ab. Ihre Söhne heissen Gerschom und Eliëser.",
+   "stellen": [
+    {
+     "text": "2Mo 2,16–22",
+     "usfm": "EXO.2.16-EXO.2.22"
+    },
+    {
+     "text": "2Mo 4,20–26",
+     "usfm": "EXO.4.20-EXO.4.26"
+    },
+    {
+     "text": "2Mo 18,2–4",
+     "usfm": "EXO.18.2-EXO.18.4"
+    }
+   ],
+   "hinweis": "Unterwegs will Gott jemanden töten, wohl Mose. Zippora beschneidet ihren Sohn, und Gott lässt ab (2Mo 4,24–26). Warum das geschieht, weiss niemand sicher.",
+   "wer_bin_ich": {
+    "text": "Meine Schwestern und ich wollen die Schafe tränken. Hirten jagen uns weg, aber ein Fremder hilft uns. Ihn heirate ich später.",
+    "stelle": {
+     "text": "2Mo 2,16–21",
+     "usfm": "EXO.2.16-EXO.2.21"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-033",
+   "name": "Kaleb",
+   "amt": "Kundschafter aus dem Stamm Juda",
+   "zeit": "Auszug",
+   "text": "Zehn Kundschafter haben Angst vor den Leuten im neuen Land. Er und Josua sagen: Gott ist mit uns. Mit 85 fühlt er sich wie mit 40 und bekommt die Stadt Hebron.",
+   "stellen": [
+    {
+     "text": "4Mo 13,2–16",
+     "usfm": "NUM.13.2-NUM.13.16"
+    },
+    {
+     "text": "4Mo 13,30–31",
+     "usfm": "NUM.13.30-NUM.13.31"
+    },
+    {
+     "text": "4Mo 14,6–9",
+     "usfm": "NUM.14.6-NUM.14.9"
+    },
+    {
+     "text": "Jos 14,6–14",
+     "usfm": "JOS.14.6-JOS.14.14"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Vierzig Tage schauen wir uns das neue Land an. Zehn von uns haben Angst, Josua und ich nicht.",
+    "stelle": {
+     "text": "4Mo 13,25–14,9",
+     "usfm": "NUM.13.25-NUM.14.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-099",
+   "name": "Hur",
+   "amt": "hilft Mose auf dem Hügel",
+   "zeit": "Auszug",
+   "text": "Das Volk Amalek greift Israel an. Mose hält auf dem Hügel die Hände hoch, bis sie schwer werden. Hur und Aaron stützen sie, einer auf jeder Seite, bis die Sonne untergeht.",
+   "stellen": [
+    {
+     "text": "2Mo 17,8–13",
+     "usfm": "EXO.17.8-EXO.17.13"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mose werden die Arme schwer. Aaron stützt die eine Seite, ich die andere, bis die Sonne untergeht.",
+    "stelle": {
+     "text": "2Mo 17,10–12",
+     "usfm": "EXO.17.10-EXO.17.12"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-034",
+   "name": "Korach",
+   "amt": "Levit, stellt sich gegen Mose",
+   "zeit": "Auszug",
+   "text": "Mit 250 Männern sagt er zu Mose und Aaron: Alle sind heilig, warum stellt ihr euch über uns? Gott lässt die Erde Korach verschlingen, und Feuer tötet die 250. Seine Söhne überleben.",
+   "stellen": [
+    {
+     "text": "4Mo 16,1–11",
+     "usfm": "NUM.16.1-NUM.16.11"
+    },
+    {
+     "text": "4Mo 16,31–35",
+     "usfm": "NUM.16.31-NUM.16.35"
+    },
+    {
+     "text": "4Mo 26,9–11",
+     "usfm": "NUM.26.9-NUM.26.11"
+    }
+   ],
+   "hinweis": "Auch seine Verbündeten Datan und Abiram sterben, mit ihren Familien (4Mo 16,27–33): zuerst allein lesen. Nach Korachs Söhnen sind mehrere Psalmen benannt, zum Beispiel Psalm 42."
+  },
+  {
+   "id": "M-035",
+   "name": "Machla, Noa, Hogla, Milka und Tirza",
+   "amt": "die fünf Töchter von Zelofhad",
+   "zeit": "Auszug",
+   "text": "Ihr Vater ist tot, und einen Bruder haben sie nicht. Sie gehen zu Mose und verlangen Land. Gott sagt: Sie haben recht! Von da an erben Töchter, wenn ein Sohn fehlt.",
+   "stellen": [
+    {
+     "text": "4Mo 26,33",
+     "usfm": "NUM.26.33"
+    },
+    {
+     "text": "4Mo 27,1–8",
+     "usfm": "NUM.27.1-NUM.27.8"
+    },
+    {
+     "text": "Jos 17,3–4",
+     "usfm": "JOS.17.3-JOS.17.4"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir sind fünf Schwestern ohne Bruder und wollen Land erben. Mose fragt Gott, und Gott sagt: Sie haben recht!",
+    "stelle": {
+     "text": "4Mo 27,1–7",
+     "usfm": "NUM.27.1-NUM.27.7"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-036",
+   "name": "Rahab",
+   "amt": "wohnt in der Stadtmauer von Jericho",
+   "zeit": "Landnahme",
+   "text": "Sie versteckt zwei Kundschafter aus Israel auf ihrem Dach und lässt sie am Seil aus dem Fenster hinunter. Israel tötet die Menschen in Jericho, doch sie und ihre Familie bleiben am Leben.",
+   "stellen": [
+    {
+     "text": "Jos 2,1–21",
+     "usfm": "JOS.2.1-JOS.2.21"
+    },
+    {
+     "text": "Jos 6,20–25",
+     "usfm": "JOS.6.20-JOS.6.25"
+    }
+   ],
+   "hinweis": "Die Bibel sagt offen, dass sie Prostituierte ist: Männer bezahlen sie für Sex. Matthäus nennt eine Rahab unter den Vorfahren von Jesus (Mt 1,5).",
+   "wer_bin_ich": {
+    "text": "Mein Haus steht in der Stadtmauer. An meinem Fenster hängt eine rote Schnur, und die ist ein Zeichen.",
+    "stelle": {
+     "text": "Jos 2,15–21",
+     "usfm": "JOS.2.15-JOS.2.21"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-037",
+   "name": "Achan",
+   "amt": "aus dem Stamm Juda",
+   "zeit": "Landnahme",
+   "text": "Aus Jericho darf niemand etwas behalten. Er vergräbt Mantel, Silber und Gold im Zelt. Darum hilft Gott Israel im Kampf nicht. Achan gibt es zu, und das Volk tötet ihn.",
+   "stellen": [
+    {
+     "text": "Jos 6,18–19",
+     "usfm": "JOS.6.18-JOS.6.19"
+    },
+    {
+     "text": "Jos 7,1–12",
+     "usfm": "JOS.7.1-JOS.7.12"
+    },
+    {
+     "text": "Jos 7,19–26",
+     "usfm": "JOS.7.19-JOS.7.26"
+    }
+   ],
+   "hinweis": "Auch seine Söhne und Töchter werden hinausgeführt (Jos 7,24). Ob sie sterben, wird verschieden verstanden. Die Tora sagt: Kinder sollen nicht für die Schuld der Väter sterben (5Mo 24,16)."
+  },
+  {
+   "id": "M-038",
+   "name": "Die Leute von Gibeon",
+   "amt": "Nachbarn, die sich verkleiden",
+   "zeit": "Landnahme",
+   "text": "Aus Angst vor Josua tun sie mit geflickten Schuhen und altem Brot, als kämen sie von weit her. Er schliesst Frieden. Später müssen sie als Sklaven Holz und Wasser für Israel holen.",
+   "stellen": [
+    {
+     "text": "Jos 9,3–27",
+     "usfm": "JOS.9.3-JOS.9.27"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Weil wir geschwindelt haben, hacken wir jetzt Holz und schleppen Wasser. Aber wir leben!",
+    "stelle": {
+     "text": "Jos 9,22–27",
+     "usfm": "JOS.9.22-JOS.9.27"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-039",
+   "name": "Achsa",
+   "amt": "Tochter von Kaleb, Frau von Otniël",
+   "zeit": "Landnahme",
+   "text": "Ihr Vater gibt ihr trockenes Land im Süden. Sie steigt vom Esel und bittet ihn auch um Wasserquellen. Kaleb gibt ihr die oberen und die unteren.",
+   "stellen": [
+    {
+     "text": "Jos 15,16–19",
+     "usfm": "JOS.15.16-JOS.15.19"
+    },
+    {
+     "text": "Ri 1,12–15",
+     "usfm": "JDG.1.12-JDG.1.15"
+    }
+   ],
+   "hinweis": "Kaleb hat sie dem versprochen, der eine Stadt erobert. Das war Otniël, später der erste Richter (Ri 3,9–11).",
+   "wer_bin_ich": {
+    "text": "Ich steige vom Esel und sage zu meinem Vater: Trockenes Land habe ich schon. Gib mir auch Wasserquellen!",
+    "stelle": {
+     "text": "Jos 15,18–19",
+     "usfm": "JOS.15.18-JOS.15.19"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-040",
+   "name": "Sisera",
+   "amt": "Heerführer von König Jabin",
+   "zeit": "Richterzeit",
+   "text": "Zwanzig Jahre lang unterdrückt sein König Israel. Sisera hat 900 eiserne Wagen. Gott bringt sein Heer durcheinander, und er flieht zu Fuss. Jaël tötet ihn in ihrem Zelt.",
+   "stellen": [
+    {
+     "text": "Ri 4,2–3",
+     "usfm": "JDG.4.2-JDG.4.3"
+    },
+    {
+     "text": "Ri 4,13–21",
+     "usfm": "JDG.4.13-JDG.4.21"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Neunhundert eiserne Wagen gehören zu meinem Heer. Und jetzt? Jetzt laufe ich zu Fuss davon!",
+    "stelle": {
+     "text": "Ri 4,13–15",
+     "usfm": "JDG.4.13-JDG.4.15"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-041",
+   "name": "Jaël",
+   "amt": "Frau von Heber, dem Keniter",
+   "zeit": "Richterzeit",
+   "text": "Sie ruft den feindlichen Heerführer Sisera in ihr Zelt, gibt ihm Milch und deckt ihn zu. Als er schläft, tötet sie ihn. Debora besingt sie in ihrem Lied.",
+   "stellen": [
+    {
+     "text": "Ri 4,17–22",
+     "usfm": "JDG.4.17-JDG.4.22"
+    },
+    {
+     "text": "Ri 5,1",
+     "usfm": "JDG.5.1"
+    },
+    {
+     "text": "Ri 5,24–27",
+     "usfm": "JDG.5.24-JDG.5.27"
+    }
+   ],
+   "hinweis": "Ihr Mann lebt mit Siseras König in Frieden (Ri 4,17). Warum sie es trotzdem tut, sagt die Geschichte nicht."
+  },
+  {
+   "id": "M-102",
+   "name": "Die Mutter von Sisera",
+   "amt": "wartet am Fenster",
+   "zeit": "Richterzeit",
+   "text": "Ihr Sohn Sisera zieht mit einem Heer gegen Israel. Debora singt: Die Mutter schaut durchs Gitter und fragt, warum sein Wagen nicht kommt. Sie weiss noch nicht, dass er tot ist.",
+   "hinweis": "Ihre Frauen trösten sie mit der Beute. In Vers 30 zählen sie auch gefangene Frauen dazu.",
+   "stellen": [
+    {
+     "text": "Ri 4,2",
+     "usfm": "JDG.4.2"
+    },
+    {
+     "text": "Ri 5,1",
+     "usfm": "JDG.5.1"
+    },
+    {
+     "text": "Ri 5,24–30",
+     "usfm": "JDG.5.24-JDG.5.30"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich schaue durchs Gitter am Fenster und frage: Warum kommt sein Wagen so lange nicht?",
+    "stelle": {
+     "text": "Ri 5,28",
+     "usfm": "JDG.5.28"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-101",
+   "name": "Joasch, Vater von Gideon",
+   "amt": "schützt seinen Sohn",
+   "zeit": "Richterzeit",
+   "text": "Der Altar für den Gott Baal gehört ihm. Sein Sohn Gideon reisst ihn nachts ein, und die Leute wollen Gideon töten. Joasch sagt: Ist Baal ein Gott, soll er sich selber wehren.",
+   "stellen": [
+    {
+     "text": "Ri 6,25–32",
+     "usfm": "JDG.6.25-JDG.6.32"
+    }
+   ],
+   "hinweis": "Zwei Könige heissen auch Joasch.",
+   "wer_bin_ich": {
+    "text": "Mein Sohn hat den Altar von Baal eingerissen. Ich sage: Ist Baal ein Gott, soll er sich selber wehren.",
+    "stelle": {
+     "text": "Ri 6,30–31",
+     "usfm": "JDG.6.30-JDG.6.31"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-042",
+   "name": "Die Tochter von Jiftach",
+   "amt": "einziges Kind von Jiftach",
+   "zeit": "Richterzeit",
+   "text": "Ihr Vater verspricht Gott, zu opfern, was ihm daheim entgegenkommt. Tanzend kommt sie. Sie bittet um zwei Monate, trauert mit Freundinnen, und er hält sein Versprechen. Jedes Jahr denken Frauen an sie.",
+   "stellen": [
+    {
+     "text": "Ri 11,30–40",
+     "usfm": "JDG.11.30-JDG.11.40"
+    }
+   ],
+   "hinweis": "Die meisten verstehen: Jiftach opfert sie. Andere lesen, dass sie unverheiratet bleibt und Gott dient. Gott hat das Versprechen nicht verlangt. Die Tora verbietet es, Kinder zu opfern (5Mo 12,31)."
+  },
+  {
+   "id": "M-043",
+   "name": "Manoach und seine Frau",
+   "amt": "Eltern von Simson",
+   "zeit": "Richterzeit",
+   "text": "Ein Engel kündigt der Frau einen Sohn an und steigt später in der Flamme vom Altar zum Himmel. Manoach hat Angst zu sterben. Seine Frau beruhigt ihn: Gott hat unser Opfer angenommen.",
+   "stellen": [
+    {
+     "text": "Ri 13,2–24",
+     "usfm": "JDG.13.2-JDG.13.24"
+    }
+   ],
+   "hinweis": "Wie die Frau heisst, steht nicht da.",
+   "wer_bin_ich": {
+    "text": "Unser Besuch will nichts essen und seinen Namen nicht sagen. Dann steigt er in der Flamme zum Himmel.",
+    "stelle": {
+     "text": "Ri 13,15–20",
+     "usfm": "JDG.13.15-JDG.13.20"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-044",
+   "name": "Delila",
+   "amt": "Simson liebt sie",
+   "zeit": "Richterzeit",
+   "text": "Philisterfürsten versprechen ihr viel Silber, wenn sie herausfindet, woher Simsons Kraft kommt. Dreimal lügt er. Dann sagt er es ihr. Sie verrät ihn, und die Philister machen ihn blind.",
+   "stellen": [
+    {
+     "text": "Ri 16,4–21",
+     "usfm": "JDG.16.4-JDG.16.21"
+    }
+   ],
+   "hinweis": "Ob sie Simson auch liebt, sagt die Geschichte nicht.",
+   "wer_bin_ich": {
+    "text": "Dreimal lügt er mich an. Dann verrät er mir, was seine Haare mit seiner Kraft zu tun haben.",
+    "stelle": {
+     "text": "Ri 16,15–18",
+     "usfm": "JDG.16.15-JDG.16.18"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-100",
+   "name": "Die Frau von Simson",
+   "amt": "Philisterin aus Timna",
+   "zeit": "Richterzeit",
+   "text": "Dreissig Gäste drohen ihr mit dem Tod, wenn sie die Lösung von Simsons Rätsel nicht herausfindet. Sie weint, bis Simson nachgibt, und erzählt es den Gästen. Später töten Philister sie trotzdem.",
+   "stellen": [
+    {
+     "text": "Ri 14,1–2",
+     "usfm": "JDG.14.1-JDG.14.2"
+    },
+    {
+     "text": "Ri 14,10–18",
+     "usfm": "JDG.14.10-JDG.14.18"
+    },
+    {
+     "text": "Ri 15,6",
+     "usfm": "JDG.15.6"
+    }
+   ],
+   "hinweis": "Wie sie heisst, steht nicht da. Delila ist eine andere Frau."
+  },
+  {
+   "id": "M-045",
+   "name": "Noomi",
+   "amt": "Schwiegermutter von Rut",
+   "zeit": "Richterzeit",
+   "text": "In Moab sterben ihr Mann und beide Söhne. Sie geht heim nach Betlehem und nennt sich «die Bittere». Rut bleibt bei ihr. Am Ende hat sie den kleinen Obed auf dem Schoss.",
+   "stellen": [
+    {
+     "text": "Rut 1,1–6",
+     "usfm": "RUT.1.1-RUT.1.6"
+    },
+    {
+     "text": "Rut 1,16–22",
+     "usfm": "RUT.1.16-RUT.1.22"
+    },
+    {
+     "text": "Rut 4,13–17",
+     "usfm": "RUT.4.13-RUT.4.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Die Frauen sagen zu mir: Deine Schwiegertochter ist besser für dich als sieben Söhne!",
+    "stelle": {
+     "text": "Rut 4,14–15",
+     "usfm": "RUT.4.14-RUT.4.15"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-046",
+   "name": "Orpa",
+   "amt": "Schwiegertochter von Noomi",
+   "zeit": "Richterzeit",
+   "text": "Ihr Mann stirbt in Moab. Noomi lobt ihre Treue und bittet sie umzukehren. Zuerst will Orpa mitgehen. Dann weint sie, küsst Noomi und geht nach Hause zurück.",
+   "stellen": [
+    {
+     "text": "Rut 1,3–15",
+     "usfm": "RUT.1.3-RUT.1.15"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Rut geht mit. Ich weine, küsse meine Schwiegermutter und kehre um.",
+    "stelle": {
+     "text": "Rut 1,14–15",
+     "usfm": "RUT.1.14-RUT.1.15"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-047",
+   "name": "Rut",
+   "amt": "aus Moab, Urgrossmutter von David",
+   "zeit": "Richterzeit",
+   "text": "Sie sagt zu ihrer Schwiegermutter Noomi: Wohin du gehst, dahin gehe ich. Dein Gott ist mein Gott. In Betlehem sammelt sie Ähren bei Boas. Die beiden heiraten und bekommen Obed.",
+   "stellen": [
+    {
+     "text": "Rut 1,14–19",
+     "usfm": "RUT.1.14-RUT.1.19"
+    },
+    {
+     "text": "Rut 2,2–3",
+     "usfm": "RUT.2.2-RUT.2.3"
+    },
+    {
+     "text": "Rut 4,13–17",
+     "usfm": "RUT.4.13-RUT.4.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin fremd hier und sammle Ähren. Der Besitzer sagt: Wenn du Durst hast, trink von unserem Wasser.",
+    "stelle": {
+     "text": "Rut 2,8–10",
+     "usfm": "RUT.2.8-RUT.2.10"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-048",
+   "name": "Boas",
+   "amt": "reicher Bauer, verwandt mit Noomis Mann",
+   "zeit": "Richterzeit",
+   "text": "Er sorgt dafür, dass Rut auf seinem Feld genug Ähren findet. In der Nacht bittet sie ihn, sie zu heiraten. Vor zehn Ältesten am Stadttor erklärt er sie zu seiner Frau.",
+   "stellen": [
+    {
+     "text": "Rut 2,1",
+     "usfm": "RUT.2.1"
+    },
+    {
+     "text": "Rut 2,8–16",
+     "usfm": "RUT.2.8-RUT.2.16"
+    },
+    {
+     "text": "Rut 3,7–11",
+     "usfm": "RUT.3.7-RUT.3.11"
+    },
+    {
+     "text": "Rut 4,1–13",
+     "usfm": "RUT.4.1-RUT.4.13"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Es ist Mitternacht, und ich schlafe beim Kornhaufen. Plötzlich liegt jemand bei meinen Füssen. Ich frage: Wer bist du?",
+    "stelle": {
+     "text": "Rut 3,7–9",
+     "usfm": "RUT.3.7-RUT.3.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-049",
+   "name": "Obed",
+   "amt": "Sohn von Rut und Boas",
+   "zeit": "Richterzeit",
+   "text": "Die Nachbarinnen geben ihm seinen Namen, und Noomi passt auf ihn auf. Er wird der Grossvater von König David.",
+   "stellen": [
+    {
+     "text": "Rut 4,13–17",
+     "usfm": "RUT.4.13-RUT.4.17"
+    }
+   ]
+  },
+  {
+   "id": "M-050",
+   "name": "Elkana",
+   "amt": "Vater von Samuel",
+   "zeit": "Richterzeit",
+   "text": "Er hat zwei Frauen, Hanna und Peninna. Jedes Jahr geht er mit der Familie nach Schilo und bringt Gott ein Opfer. Er liebt Hanna und will sie trösten, als sie weint.",
+   "stellen": [
+    {
+     "text": "1Sam 1,1–8",
+     "usfm": "1SA.1.1-1SA.1.8"
+    },
+    {
+     "text": "1Sam 1,19–20",
+     "usfm": "1SA.1.19-1SA.1.20"
+    }
+   ],
+   "hinweis": "Dass ein Mann mehrere Frauen hatte, kam damals vor. Die Geschichte erzählt auch, wie weh das tun kann.",
+   "wer_bin_ich": {
+    "text": "Meine Frau weint und isst nichts. Ich frage sie: Bin ich dir nicht mehr wert als zehn Söhne?",
+    "stelle": {
+     "text": "1Sam 1,8",
+     "usfm": "1SA.1.8"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-051",
+   "name": "Peninna",
+   "amt": "zweite Frau von Elkana",
+   "zeit": "Richterzeit",
+   "text": "Elkana liebt Hanna, aber Hanna hat keine Kinder. Peninna hat Söhne und Töchter. Jahr für Jahr kränkt sie Hanna deswegen, bis Hanna weint und nichts mehr isst.",
+   "stellen": [
+    {
+     "text": "1Sam 1,2–7",
+     "usfm": "1SA.1.2-1SA.1.7"
+    }
+   ]
+  },
+  {
+   "id": "M-052",
+   "name": "Hanna, Mutter von Samuel",
+   "amt": "Frau von Elkana",
+   "zeit": "Richterzeit",
+   "text": "Sie wünscht sich ein Kind und betet so leise, dass Eli sie für betrunken hält. Gott denkt an sie. Samuel wächst im Heiligtum auf, und jedes Jahr näht sie ihm einen Mantel.",
+   "stellen": [
+    {
+     "text": "1Sam 1,9–28",
+     "usfm": "1SA.1.9-1SA.1.28"
+    },
+    {
+     "text": "1Sam 2,18–21",
+     "usfm": "1SA.2.18-1SA.2.21"
+    }
+   ],
+   "hinweis": "Sie hat Gott versprochen, ihm ihr Kind zu geben (1Sam 1,11). Fragt ein Kind, ob es auch fortmuss: Nein. Eine andere Hanna ist die Prophetin, die das Kind Jesus im Tempel sieht (Lukas 2).",
+   "wer_bin_ich": {
+    "text": "Mein Sohn bleibt jetzt bei Eli im Heiligtum. Ich bete voller Freude: Gott hebt die Armen aus dem Staub!",
+    "stelle": {
+     "text": "1Sam 1,25–2,8",
+     "usfm": "1SA.1.25-1SA.2.8"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-053",
+   "name": "Jonatan, Sohn Sauls",
+   "amt": "Freund von David",
+   "zeit": "Samuel und Saul",
+   "text": "Er liebt David wie sich selbst und warnt ihn vor König Saul, seinem Vater. Er macht ihm Mut: Du wirst König, ich werde der Zweite. Im Kampf gegen die Philister stirbt er.",
+   "stellen": [
+    {
+     "text": "1Sam 18,1–4",
+     "usfm": "1SA.18.1-1SA.18.4"
+    },
+    {
+     "text": "1Sam 19,1–5",
+     "usfm": "1SA.19.1-1SA.19.5"
+    },
+    {
+     "text": "1Sam 20,18–42",
+     "usfm": "1SA.20.18-1SA.20.42"
+    },
+    {
+     "text": "1Sam 23,16–18",
+     "usfm": "1SA.23.16-1SA.23.18"
+    },
+    {
+     "text": "1Sam 31,2",
+     "usfm": "1SA.31.2"
+    }
+   ],
+   "hinweis": "Ein anderer Jonatan, der Sohn Gerschoms, ist Priester in Dan.",
+   "wer_bin_ich": {
+    "text": "Ich ziehe meinen Mantel aus und schenke ihn meinem besten Freund, dazu Schwert, Bogen und Gürtel.",
+    "stelle": {
+     "text": "1Sam 18,3–4",
+     "usfm": "1SA.18.3-1SA.18.4"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-106",
+   "name": "Doeg",
+   "amt": "Aufseher über die Hirten von Saul",
+   "zeit": "Samuel und Saul",
+   "text": "Er verrät, dass der Priester Ahimelech David geholfen hat. Saul befiehlt, die Priester zu töten. Seine Leute weigern sich. Doeg tut es und tötet auch die Menschen in Nob.",
+   "stellen": [
+    {
+     "text": "1Sam 21,8",
+     "usfm": "1SA.21.7"
+    },
+    {
+     "text": "1Sam 22,9–19",
+     "usfm": "1SA.22.9-1SA.22.19"
+    }
+   ],
+   "hinweis": "Auch Kinder sterben. Ein Sohn von Ahimelech entkommt, und David beschützt ihn (1Sam 22,20–23)."
+  },
+  {
+   "id": "M-054",
+   "name": "Abner",
+   "amt": "Heerführer von Saul",
+   "zeit": "Samuel und Saul",
+   "text": "Nach Sauls Tod macht er dessen Sohn Isch-Boschet zum König. Später verbündet er sich mit David. Joab tötet ihn aus Rache für seinen Bruder Asahel. David weint an Abners Grab.",
+   "stellen": [
+    {
+     "text": "1Sam 14,50",
+     "usfm": "1SA.14.50"
+    },
+    {
+     "text": "1Sam 26,14–16",
+     "usfm": "1SA.26.14-1SA.26.16"
+    },
+    {
+     "text": "2Sam 2,8–9",
+     "usfm": "2SA.2.8-2SA.2.9"
+    },
+    {
+     "text": "2Sam 3,17–32",
+     "usfm": "2SA.3.17-2SA.3.32"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich soll den König bewachen. Da ruft David von weitem: Wo ist sein Speer, und wo ist sein Wasserkrug?",
+    "stelle": {
+     "text": "1Sam 26,14–16",
+     "usfm": "1SA.26.14-1SA.26.16"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-055",
+   "name": "Isai",
+   "amt": "Vater von David",
+   "zeit": "Samuel und Saul",
+   "text": "Er ist ein Enkel von Rut, wohnt in Betlehem und hat acht Söhne. Sieben stellt er Samuel vor. Erst als Samuel nachfragt, lässt er David von den Schafen holen.",
+   "stellen": [
+    {
+     "text": "Rut 4,17",
+     "usfm": "RUT.4.17"
+    },
+    {
+     "text": "1Sam 16,1",
+     "usfm": "1SA.16.1"
+    },
+    {
+     "text": "1Sam 16,10–13",
+     "usfm": "1SA.16.10-1SA.16.13"
+    },
+    {
+     "text": "1Sam 17,12",
+     "usfm": "1SA.17.12"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Mein Sohn hütet Schafe. Jetzt soll er dem König auf der Leier vorspielen. Ich gebe ihm Brot, Wein und ein Böcklein mit.",
+    "stelle": {
+     "text": "1Sam 16,16–20",
+     "usfm": "1SA.16.16-1SA.16.20"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-056",
+   "name": "Goliat",
+   "amt": "Kämpfer der Philister aus Gat",
+   "zeit": "Samuel und Saul",
+   "text": "Er ist riesig und trägt einen Panzer aus Bronze. Vierzig Tage lang verlangt er einen Gegner, und alle haben Angst. David besiegt ihn mit Schleuder und Stein und tötet ihn.",
+   "stellen": [
+    {
+     "text": "1Sam 17,4–11",
+     "usfm": "1SA.17.4-1SA.17.11"
+    },
+    {
+     "text": "1Sam 17,16",
+     "usfm": "1SA.17.16"
+    },
+    {
+     "text": "1Sam 17,45–51",
+     "usfm": "1SA.17.45-1SA.17.51"
+    }
+   ],
+   "hinweis": "In den meisten Bibeln ist er sechs Ellen und eine Spanne gross, fast drei Meter. Andere alte Handschriften sagen: vier Ellen und eine Spanne, rund zwei Meter.",
+   "wer_bin_ich": {
+    "text": "Vierzig Tage lang, morgens und abends, rufe ich: Schickt mir einen, der mit mir kämpft!",
+    "stelle": {
+     "text": "1Sam 17,8–16",
+     "usfm": "1SA.17.8-1SA.17.16"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-057",
+   "name": "Michal",
+   "amt": "Tochter Sauls, Frau von David",
+   "zeit": "Samuel und Saul",
+   "text": "Sie liebt David und rettet ihn vor ihrem Vater durchs Fenster. Saul gibt sie einem anderen Mann. Der weint, als David sie zurückholt. Als David vor Gott tanzt, verachtet sie ihn.",
+   "stellen": [
+    {
+     "text": "1Sam 18,20",
+     "usfm": "1SA.18.20"
+    },
+    {
+     "text": "1Sam 19,11–17",
+     "usfm": "1SA.19.11-1SA.19.17"
+    },
+    {
+     "text": "1Sam 25,44",
+     "usfm": "1SA.25.44"
+    },
+    {
+     "text": "2Sam 3,13–16",
+     "usfm": "2SA.3.13-2SA.3.16"
+    },
+    {
+     "text": "2Sam 6,16–23",
+     "usfm": "2SA.6.16-2SA.6.23"
+    }
+   ],
+   "hinweis": "Zweimal entscheiden andere, mit wem sie lebt. Was sie dazu sagt, steht nicht da."
+  },
+  {
+   "id": "M-105",
+   "name": "Usa und Obed-Edom",
+   "amt": "zwei Männer bei der Lade",
+   "zeit": "David",
+   "text": "Rinder ziehen die Lade, Gottes heiligen Kasten. Sie stolpern, Usa hält die Lade fest. Gott lässt ihn im Zorn sterben. Drei Monate steht die Lade bei Obed-Edom, und Gott segnet sein Haus.",
+   "stellen": [
+    {
+     "text": "2Sam 6,3–12",
+     "usfm": "2SA.6.3-2SA.6.12"
+    },
+    {
+     "text": "1Chr 13,7–14",
+     "usfm": "1CH.13.7-1CH.13.14"
+    }
+   ],
+   "hinweis": "Warum Usa sterben muss, versteht auch David nicht: Er wird zornig und bekommt Angst (2Sam 6,8–9)."
+  },
+  {
+   "id": "M-058",
+   "name": "Nabal",
+   "amt": "reicher Schafzüchter",
+   "zeit": "Samuel und Saul",
+   "text": "Davids Leute haben seine Hirten beschützt und bitten um Essen. Er schickt sie weg. David will ihn töten, doch Nabals Frau Abigajil verhindert es. Etwa zehn Tage später lässt Gott ihn sterben.",
+   "stellen": [
+    {
+     "text": "1Sam 25,2–17",
+     "usfm": "1SA.25.2-1SA.25.17"
+    },
+    {
+     "text": "1Sam 25,32–38",
+     "usfm": "1SA.25.32-1SA.25.38"
+    }
+   ],
+   "hinweis": "Sein Name klingt auf Hebräisch wie «Dummkopf». Das sagt Abigajil selbst (1Sam 25,25).",
+   "wer_bin_ich": {
+    "text": "Dreitausend Schafe habe ich. David bittet um etwas zu essen, und ich sage: Wer ist denn David?",
+    "stelle": {
+     "text": "1Sam 25,2–11",
+     "usfm": "1SA.25.2-1SA.25.11"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-059",
+   "name": "Abigajil",
+   "amt": "kluge Frau von Nabal",
+   "zeit": "Samuel und Saul",
+   "text": "Ihr Mann hat David beleidigt, und David kommt mit vierhundert Bewaffneten. Sie reitet ihm mit Essen entgegen und redet ihm die Rache aus. Nach Nabals Tod wird sie Davids Frau.",
+   "stellen": [
+    {
+     "text": "1Sam 25,3",
+     "usfm": "1SA.25.3"
+    },
+    {
+     "text": "1Sam 25,10–42",
+     "usfm": "1SA.25.10-1SA.25.42"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "David sagt zu mir: Gott sei Dank bist du gekommen! Du hast mich davon abgehalten, Blut zu vergiessen.",
+    "stelle": {
+     "text": "1Sam 25,32–33",
+     "usfm": "1SA.25.32-1SA.25.33"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-060",
+   "name": "Die Frau von En-Dor",
+   "amt": "befragt Tote",
+   "zeit": "Samuel und Saul",
+   "text": "Saul hat verboten, Tote zu befragen. Nachts kommt er verkleidet und will es selbst. Der tote Samuel erscheint und kündigt ihm den Tod an. Trotz ihrer Angst gibt sie Saul zu essen.",
+   "stellen": [
+    {
+     "text": "1Sam 28,3–25",
+     "usfm": "1SA.28.3-1SA.28.25"
+    }
+   ],
+   "hinweis": "Auch die Tora, Gottes Weisung, verbietet es, Tote zu befragen (5Mo 18,10–11). Wie Samuel erscheinen kann, erklärt der Text nicht.",
+   "wer_bin_ich": {
+    "text": "Nachts kommt ein verkleideter Mann zu mir. Es ist der König! Am Ende backe ich Brot für ihn.",
+    "stelle": {
+     "text": "1Sam 28,8–25",
+     "usfm": "1SA.28.8-1SA.28.25"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-061",
+   "name": "Abischai",
+   "amt": "Bruder von Joab",
+   "zeit": "David",
+   "text": "Nachts schleicht er mit David in Sauls Lager. Mehrmals will er Davids Feinde töten, doch David verbietet es. Mit Joab tötet er Abner. Als David im Kampf müde wird, rettet er ihn.",
+   "stellen": [
+    {
+     "text": "1Sam 26,6–9",
+     "usfm": "1SA.26.6-1SA.26.9"
+    },
+    {
+     "text": "2Sam 3,30",
+     "usfm": "2SA.3.30"
+    },
+    {
+     "text": "2Sam 16,9–11",
+     "usfm": "2SA.16.9-2SA.16.11"
+    },
+    {
+     "text": "2Sam 19,22–24",
+     "usfm": "2SA.19.21-2SA.19.23"
+    },
+    {
+     "text": "2Sam 21,15–17",
+     "usfm": "2SA.21.15-2SA.21.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "David fragt: Wer kommt mit mir ins Lager von Saul? Ich sage: Ich! Rundherum schlafen alle.",
+    "stelle": {
+     "text": "1Sam 26,6–7",
+     "usfm": "1SA.26.6-1SA.26.7"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-104",
+   "name": "Schimi",
+   "amt": "Verwandter von Saul",
+   "zeit": "David",
+   "text": "Als David flieht, wirft er mit Steinen und verflucht ihn. David lässt nicht zu, dass Abischai ihn tötet. Später bittet Schimi um Verzeihung. Erst König Salomo lässt ihn töten.",
+   "hinweis": "Vor seinem Tod verlangt David von Salomo, Schimi nicht ungestraft zu lassen (1Kön 2,8–9).",
+   "stellen": [
+    {
+     "text": "2Sam 16,5–13",
+     "usfm": "2SA.16.5-2SA.16.13"
+    },
+    {
+     "text": "2Sam 19,17–24",
+     "usfm": "2SA.19.16-2SA.19.23"
+    },
+    {
+     "text": "1Kön 2,8–9",
+     "usfm": "1KI.2.8-1KI.2.9"
+    },
+    {
+     "text": "1Kön 2,36–46",
+     "usfm": "1KI.2.36-1KI.2.46"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich werfe Steine nach dem König und schimpfe: Verschwinde! Er lässt nicht zu, dass man mich bestraft.",
+    "stelle": {
+     "text": "2Sam 16,5–13",
+     "usfm": "2SA.16.5-2SA.16.13"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-062",
+   "name": "Joab",
+   "amt": "Heerführer von David",
+   "zeit": "David",
+   "text": "Ohne Davids Wissen bringt er Abner um. Auf Davids Befehl schickt er Urija in den Tod. Gegen Davids Befehl tötet er mit seinen Leuten Absalom. König Salomo lässt ihn später töten.",
+   "stellen": [
+    {
+     "text": "2Sam 8,16",
+     "usfm": "2SA.8.16"
+    },
+    {
+     "text": "2Sam 3,26–30",
+     "usfm": "2SA.3.26-2SA.3.30"
+    },
+    {
+     "text": "2Sam 11,14–17",
+     "usfm": "2SA.11.14-2SA.11.17"
+    },
+    {
+     "text": "2Sam 18,5–15",
+     "usfm": "2SA.18.5-2SA.18.15"
+    },
+    {
+     "text": "1Kön 2,28–34",
+     "usfm": "1KI.2.28-1KI.2.34"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Der König weint um seinen Sohn. Ich sage: Steh auf und rede mit deinen Leuten, sie haben dein Leben gerettet!",
+    "stelle": {
+     "text": "2Sam 19,1–8",
+     "usfm": "2SA.18.33-2SA.19.7"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-063",
+   "name": "Rizpa",
+   "amt": "Nebenfrau von König Saul",
+   "zeit": "David",
+   "text": "David liefert ihre zwei Söhne aus, und die Leute von Gibeon richten sie hin. Rizpa bewacht die Toten Tag und Nacht, bis der Regen kommt. Da lässt David die Knochen einsammeln.",
+   "stellen": [
+    {
+     "text": "2Sam 3,7",
+     "usfm": "2SA.3.7"
+    },
+    {
+     "text": "2Sam 21,1–14",
+     "usfm": "2SA.21.1-2SA.21.14"
+    }
+   ],
+   "hinweis": "Auch fünf Enkel von Saul werden hingerichtet. Die Leute von Gibeon verlangen das, weil Saul Menschen aus Gibeon getötet hat."
+  },
+  {
+   "id": "M-064",
+   "name": "Mefi-Boschet",
+   "amt": "Sohn von Jonatan, Enkel von Saul",
+   "zeit": "David",
+   "text": "Mit fünf Jahren fällt er auf der Flucht hin. Seither sind seine Füsse gelähmt. David gibt ihm wegen Jonatan das Land seiner Familie zurück. Er isst immer am Tisch des Königs.",
+   "stellen": [
+    {
+     "text": "2Sam 4,4",
+     "usfm": "2SA.4.4"
+    },
+    {
+     "text": "2Sam 9,1–13",
+     "usfm": "2SA.9.1-2SA.9.13"
+    }
+   ],
+   "hinweis": "Auch ein Sohn von Rizpa heisst so (2Sam 21,8)."
+  },
+  {
+   "id": "M-103",
+   "name": "Ziba",
+   "amt": "Diener der Familie von Saul",
+   "zeit": "David",
+   "text": "Er sagt David, wo Jonatans Sohn Mefi-Boschet lebt. Als David flieht, behauptet er, Mefi-Boschet wolle König werden. Der sagt später: Er hat mich betrogen. David teilt das Land zwischen beiden auf.",
+   "stellen": [
+    {
+     "text": "2Sam 9,1–11",
+     "usfm": "2SA.9.1-2SA.9.11"
+    },
+    {
+     "text": "2Sam 16,1–4",
+     "usfm": "2SA.16.1-2SA.16.4"
+    },
+    {
+     "text": "2Sam 19,25–31",
+     "usfm": "2SA.19.24-2SA.19.30"
+    }
+   ],
+   "hinweis": "Wer von beiden recht hat, sagt die Geschichte nicht."
+  },
+  {
+   "id": "M-065",
+   "name": "Batseba",
+   "amt": "Mutter von König Salomo",
+   "zeit": "David",
+   "text": "David lässt sie holen und schläft mit ihr, obwohl sie Urijas Frau ist. Dann lässt er Urija töten. Ihr erstes Kind stirbt. Später erreicht sie, dass ihr Sohn Salomo König wird.",
+   "stellen": [
+    {
+     "text": "2Sam 11,2–5",
+     "usfm": "2SA.11.2-2SA.11.5"
+    },
+    {
+     "text": "2Sam 11,14–27",
+     "usfm": "2SA.11.14-2SA.11.27"
+    },
+    {
+     "text": "2Sam 12,15–25",
+     "usfm": "2SA.12.15-2SA.12.25"
+    },
+    {
+     "text": "1Kön 1,11–31",
+     "usfm": "1KI.1.11-1KI.1.31"
+    }
+   ],
+   "hinweis": "Die Schuld gibt Gott David (2Sam 12,9). Ob sie Nein sagen konnte, steht nicht da. Dass Gott das Kind sterben lässt (12,14–15), ist schwer zu verstehen. Bedrängt dich jemand, hilft die Nummer 147 (Schweiz, Tag und Nacht)."
+  },
+  {
+   "id": "M-066",
+   "name": "Urija der Hetiter",
+   "amt": "Soldat Davids, Mann von Batseba",
+   "zeit": "David",
+   "text": "Er schläft nicht daheim, solange seine Kameraden kämpfen. David will verbergen, was er mit Batseba getan hat. Er gibt Urija einen Brief mit: Urija soll im Kampf sterben. So geschieht es.",
+   "stellen": [
+    {
+     "text": "2Sam 11,3–17",
+     "usfm": "2SA.11.3-2SA.11.17"
+    }
+   ],
+   "hinweis": "Andere Männer mit diesem Namen sind ein Priester und ein Prophet."
+  },
+  {
+   "id": "M-067",
+   "name": "Tamar, Tochter Davids",
+   "amt": "Schwester von Absalom",
+   "zeit": "David",
+   "text": "Ihr Halbbruder Amnon stellt sich krank und lockt sie zu sich. Sie sagt Nein, und er zwingt sie zum Sex. Sie zerreisst ihr Kleid und schreit. Absalom nimmt sie bei sich auf.",
+   "stellen": [
+    {
+     "text": "2Sam 13,1–20",
+     "usfm": "2SA.13.1-2SA.13.20"
+    }
+   ],
+   "hinweis": "Schuld ist allein Amnon. Absalom sagt ihr, sie solle schweigen. Aber niemand muss über so etwas schweigen: Hilfe gibt die Nummer 147 (Schweiz, Tag und Nacht). Zwei andere Frauen heissen auch Tamar: Judas Schwiegertochter und Absaloms Tochter."
+  },
+  {
+   "id": "M-069",
+   "name": "Ahitofel",
+   "amt": "Ratgeber von David",
+   "zeit": "David",
+   "text": "Sein Rat gilt so viel, als hätte man Gott gefragt. Beim Aufstand von Absalom wechselt er die Seite. Als Absalom nicht auf ihn hört, nimmt er sich das Leben.",
+   "stellen": [
+    {
+     "text": "2Sam 15,12",
+     "usfm": "2SA.15.12"
+    },
+    {
+     "text": "2Sam 15,31",
+     "usfm": "2SA.15.31"
+    },
+    {
+     "text": "2Sam 16,23",
+     "usfm": "2SA.16.23"
+    },
+    {
+     "text": "2Sam 17,1–14",
+     "usfm": "2SA.17.1-2SA.17.14"
+    },
+    {
+     "text": "2Sam 17,23",
+     "usfm": "2SA.17.23"
+    }
+   ],
+   "hinweis": "Magst du selbst nicht mehr leben? Ruf an, die Nummer 147 (Schweiz, Tag und Nacht) ist für dich da."
+  },
+  {
+   "id": "M-070",
+   "name": "Huschai",
+   "amt": "Freund von David",
+   "zeit": "David",
+   "text": "David schickt ihn als Spion zu Absalom. Er rät ihm zu warten: David sei wütend wie eine Bärin, der man die Jungen genommen hat. So kann David über den Jordan entkommen.",
+   "stellen": [
+    {
+     "text": "2Sam 15,32–37",
+     "usfm": "2SA.15.32-2SA.15.37"
+    },
+    {
+     "text": "2Sam 17,5–22",
+     "usfm": "2SA.17.5-2SA.17.22"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich tue, als wäre ich für Absalom. Heimlich schicke ich David Nachrichten.",
+    "stelle": {
+     "text": "2Sam 15,34–36",
+     "usfm": "2SA.15.34-2SA.15.36"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-071",
+   "name": "Barsillai",
+   "amt": "achtzigjähriger Mann aus Gilead",
+   "zeit": "David",
+   "text": "Als David auf der Flucht ist, bringt er mit anderen Betten, Honig, Linsen und Käse. David will ihn an den Hof holen. Er bleibt lieber zu Hause.",
+   "stellen": [
+    {
+     "text": "2Sam 17,27–29",
+     "usfm": "2SA.17.27-2SA.17.29"
+    },
+    {
+     "text": "2Sam 19,32–40",
+     "usfm": "2SA.19.31-2SA.19.39"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ich bin achtzig. Am Königshof wohnen? Nein danke, ich schmecke ja nicht einmal mehr, was ich esse.",
+    "stelle": {
+     "text": "2Sam 19,34–38",
+     "usfm": "2SA.19.33-2SA.19.37"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-072",
+   "name": "Die kluge Frau von Abel-Bet-Maacha",
+   "amt": "rettet ihre Stadt",
+   "zeit": "David",
+   "text": "Joab belagert ihre Stadt, weil der Aufständische Scheba darin ist. Sie ruft Joab zu sich und verhandelt. Dann überzeugt sie die Stadt. Die Leute töten Scheba, und das Heer zieht ab.",
+   "stellen": [
+    {
+     "text": "2Sam 20,14–22",
+     "usfm": "2SA.20.14-2SA.20.22"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ein Heer will unsere Stadtmauer umwerfen. Ich rufe hinaus: Hört zu! Joab soll herkommen, ich will mit ihm reden.",
+    "stelle": {
+     "text": "2Sam 20,15–17",
+     "usfm": "2SA.20.15-2SA.20.17"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-073",
+   "name": "Die drei Helden mit dem Wasser",
+   "amt": "drei Kämpfer von David",
+   "zeit": "David",
+   "text": "David möchte Wasser aus Betlehem, aber dort lagern Philister. Die drei schlagen sich durch und holen es. David giesst es für Gott aus, weil sie ihr Leben gewagt haben.",
+   "stellen": [
+    {
+     "text": "2Sam 23,13–17",
+     "usfm": "2SA.23.13-2SA.23.17"
+    }
+   ]
+  },
+  {
+   "id": "M-074",
+   "name": "Die zwei Mütter vor Salomo",
+   "amt": "streiten um ein Kind",
+   "zeit": "Salomo",
+   "text": "Jede hat einen Sohn geboren, und einer ist gestorben. Jede sagt: Der lebende gehört mir! Salomo befiehlt, ihn zu teilen. Eine will lieber verzichten: Sie ist die Mutter und bekommt ihn.",
+   "stellen": [
+    {
+     "text": "1Kön 3,16–28",
+     "usfm": "1KI.3.16-1KI.3.28"
+    }
+   ],
+   "hinweis": "Dem Kind geschieht nichts. Die Bibel sagt offen, dass die zwei Frauen Prostituierte sind: Männer bezahlen sie für Sex. Der König hört beiden genau zu."
+  },
+  {
+   "id": "M-075",
+   "name": "Hiram, der Handwerker",
+   "amt": "Bronzegiesser aus Tyrus",
+   "zeit": "Salomo",
+   "text": "Seine Mutter kommt aus Israel, sein Vater aus Tyrus. Für Salomos Tempel giesst er aus Bronze zwei riesige Säulen mit Hunderten Granatäpfeln. Sein grosses Wasserbecken steht auf zwölf Rindern, auch aus Bronze.",
+   "stellen": [
+    {
+     "text": "1Kön 7,13–26",
+     "usfm": "1KI.7.13-1KI.7.26"
+    },
+    {
+     "text": "1Kön 7,40–45",
+     "usfm": "1KI.7.40-1KI.7.45"
+    }
+   ],
+   "hinweis": "Hiram, der König von Tyrus, ist ein anderer.",
+   "wer_bin_ich": {
+    "text": "Ich giesse zwei riesige Säulen aus Bronze. Die eine heisst Jachin, die andere Boas.",
+    "stelle": {
+     "text": "1Kön 7,15–21",
+     "usfm": "1KI.7.15-1KI.7.21"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-076",
+   "name": "Isebel",
+   "amt": "Königin, Frau von Ahab",
+   "zeit": "Geteiltes Reich",
+   "text": "Sie kommt aus Sidon, und mit ihr verehrt Ahab den Gott Baal. Sie lässt Propheten Gottes töten und droht Elija. Auch Nabot lässt sie umbringen. Später lässt König Jehu sie töten.",
+   "stellen": [
+    {
+     "text": "1Kön 16,31",
+     "usfm": "1KI.16.31"
+    },
+    {
+     "text": "1Kön 18,4",
+     "usfm": "1KI.18.4"
+    },
+    {
+     "text": "1Kön 19,1–2",
+     "usfm": "1KI.19.1-1KI.19.2"
+    },
+    {
+     "text": "1Kön 21,5–16",
+     "usfm": "1KI.21.5-1KI.21.16"
+    },
+    {
+     "text": "2Kön 9,30–33",
+     "usfm": "2KI.9.30-2KI.9.33"
+    }
+   ]
+  },
+  {
+   "id": "M-077",
+   "name": "Die Witwe von Zarpat",
+   "amt": "gibt Elija zu essen",
+   "zeit": "Geteiltes Reich",
+   "text": "Sie hat nur noch Mehl und Öl für ein letztes Essen und teilt mit Elija. Beides geht nicht aus. Als ihr Sohn stirbt, betet Elija, und Gott macht ihn wieder lebendig.",
+   "stellen": [
+    {
+     "text": "1Kön 17,8–24",
+     "usfm": "1KI.17.8-1KI.17.24"
+    }
+   ],
+   "hinweis": "Zarpat heisst auch Sarepta und liegt bei Sidon, ausserhalb von Israel. Aus Sidon kommt auch Königin Isebel. Jesus erzählt von der Witwe (Lk 4,25–26).",
+   "wer_bin_ich": {
+    "text": "Ich sammle gerade zwei Stücke Holz. Da bittet mich ein Prophet um Wasser und Brot, dabei habe ich fast nichts mehr.",
+    "stelle": {
+     "text": "1Kön 17,10–12",
+     "usfm": "1KI.17.10-1KI.17.12"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-078",
+   "name": "Obadja, Ahabs Hofmeister",
+   "amt": "verwaltet den Palast",
+   "zeit": "Geteiltes Reich",
+   "text": "Königin Isebel lässt Gottes Propheten töten. Er versteckt hundert von ihnen in Höhlen und bringt ihnen Brot und Wasser. Später schickt Elija ihn zu Ahab. Er hat Angst und geht trotzdem.",
+   "stellen": [
+    {
+     "text": "1Kön 18,3–16",
+     "usfm": "1KI.18.3-1KI.18.16"
+    }
+   ],
+   "hinweis": "Ein anderer Obadja ist Prophet. Nach ihm heisst ein Buch der Bibel.",
+   "wer_bin_ich": {
+    "text": "Ich arbeite für König Ahab. Heimlich verstecke ich hundert Propheten und bringe ihnen Brot und Wasser.",
+    "stelle": {
+     "text": "1Kön 18,3–4",
+     "usfm": "1KI.18.3-1KI.18.4"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-079",
+   "name": "Nabot",
+   "amt": "besitzt einen Weinberg in Jesreel",
+   "zeit": "Geteiltes Reich",
+   "text": "König Ahab will seinen Weinberg. Nabot gibt das Erbe seiner Vorfahren nicht her. Isebel lässt ihn mit falschen Zeugen verurteilen und töten. Gott schickt Elija zu Ahab und nennt es Mord.",
+   "stellen": [
+    {
+     "text": "1Kön 21,1–19",
+     "usfm": "1KI.21.1-1KI.21.19"
+    }
+   ]
+  },
+  {
+   "id": "M-080",
+   "name": "Die Witwe mit dem Ölkrug",
+   "amt": "Mutter von zwei Söhnen",
+   "zeit": "Geteiltes Reich",
+   "text": "Sie hat Schulden, und dafür sollen ihre zwei Söhne Sklaven werden. Elischa hilft: Aus ihrem einzigen Krug füllt sie viele Gefässe mit Öl. Sie verkauft es und bezahlt alles.",
+   "stellen": [
+    {
+     "text": "2Kön 4,1–7",
+     "usfm": "2KI.4.1-2KI.4.7"
+    }
+   ]
+  },
+  {
+   "id": "M-081",
+   "name": "Die Frau aus Schunem",
+   "amt": "nimmt Elischa auf",
+   "zeit": "Geteiltes Reich",
+   "text": "Für Elischa richtet sie ein Dachzimmer ein. Er kündigt ihr einen Sohn an. Das Kind stirbt, sie reitet zu Elischa, er betet, und es lebt wieder. Später bekommt sie ihr Land zurück.",
+   "stellen": [
+    {
+     "text": "2Kön 4,8–37",
+     "usfm": "2KI.4.8-2KI.4.37"
+    },
+    {
+     "text": "2Kön 8,1–6",
+     "usfm": "2KI.8.1-2KI.8.6"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Unser Gast bekommt ein eigenes Zimmer auf dem Dach: mit Bett, Tisch, Stuhl und Lampe.",
+    "stelle": {
+     "text": "2Kön 4,9–10",
+     "usfm": "2KI.4.9-2KI.4.10"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-082",
+   "name": "Gehasi",
+   "amt": "Diener von Elischa",
+   "zeit": "Geteiltes Reich",
+   "text": "Elischa will von Naaman kein Geschenk. Gehasi läuft Naaman nach, lügt und holt sich Silber und Kleider. Dafür bekommt er Naamans Krankheit. Später erzählt er dem König von Elischas grossen Taten.",
+   "stellen": [
+    {
+     "text": "2Kön 5,15–27",
+     "usfm": "2KI.5.15-2KI.5.27"
+    },
+    {
+     "text": "2Kön 8,4–5",
+     "usfm": "2KI.8.4-2KI.8.5"
+    }
+   ],
+   "hinweis": "Hier folgt die Krankheit auf eine Lüge. Wenn du krank wirst, ist das keine Strafe: Auch Hiob wird krank und hat nichts Böses getan (Hiob 1,1; 2,7).",
+   "wer_bin_ich": {
+    "text": "Mein Herr, der Prophet, fragt, woher ich komme. Nirgends war ich, sage ich. Er weiss es aber längst.",
+    "stelle": {
+     "text": "2Kön 5,25–26",
+     "usfm": "2KI.5.25-2KI.5.26"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-083",
+   "name": "Naaman",
+   "amt": "Heerführer von Aram (Syrien)",
+   "zeit": "Geteiltes Reich",
+   "text": "Er ist mächtig und hat eine schlimme Hautkrankheit. Elischa lässt ihm sagen: Wasch dich siebenmal im Jordan! Er wird wütend, tut es doch und wird gesund. Danach ehrt er Israels Gott.",
+   "stellen": [
+    {
+     "text": "2Kön 5,1–17",
+     "usfm": "2KI.5.1-2KI.5.17"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Siebenmal tauche ich im Jordan unter. Danach ist meine Haut wie die eines kleinen Jungen.",
+    "stelle": {
+     "text": "2Kön 5,14",
+     "usfm": "2KI.5.14"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-084",
+   "name": "Das Mädchen bei Naaman",
+   "amt": "aus Israel verschleppt",
+   "zeit": "Geteiltes Reich",
+   "text": "Soldaten aus Aram haben sie geraubt, und sie muss Naamans Frau dienen. Trotzdem sagt sie, wer Naaman gesund machen kann: der Prophet in Samaria. Naaman geht hin und wird gesund.",
+   "stellen": [
+    {
+     "text": "2Kön 5,1–5",
+     "usfm": "2KI.5.1-2KI.5.5"
+    },
+    {
+     "text": "2Kön 5,14",
+     "usfm": "2KI.5.14"
+    }
+   ],
+   "hinweis": "Wie sie heisst und ob sie wieder nach Hause kommt, steht nicht da."
+  },
+  {
+   "id": "M-085",
+   "name": "Die vier Männer am Tor von Samaria",
+   "amt": "aussätzig (schwer hautkrank) und hungrig",
+   "zeit": "Geteiltes Reich",
+   "text": "Feinde belagern Samaria, und alle hungern. Die vier wagen sich ins Lager: Gott hat die Feinde vertrieben, das Essen ist noch da. Schweigen ist nicht recht, sagen sie und erzählen es allen.",
+   "stellen": [
+    {
+     "text": "2Kön 7,1–11",
+     "usfm": "2KI.7.1-2KI.7.11"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir vier finden ein verlassenes Lager voller Essen. Dann sagen wir: Das dürfen wir nicht für uns behalten!",
+    "stelle": {
+     "text": "2Kön 7,8–9",
+     "usfm": "2KI.7.8-2KI.7.9"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-086",
+   "name": "Joscheba",
+   "amt": "Königstochter, Frau des Priesters Jojada",
+   "zeit": "Geteiltes Reich",
+   "text": "Königin Atalja lässt die Königsfamilie töten. Joscheba holt heimlich ihren kleinen Neffen Joasch heraus. Sechs Jahre bleibt er im Tempel versteckt. Dann wird er König.",
+   "stellen": [
+    {
+     "text": "2Kön 11,1–4",
+     "usfm": "2KI.11.1-2KI.11.4"
+    },
+    {
+     "text": "2Kön 11,12",
+     "usfm": "2KI.11.12"
+    },
+    {
+     "text": "2Chr 22,11–12",
+     "usfm": "2CH.22.11-2CH.22.12"
+    }
+   ]
+  },
+  {
+   "id": "M-087",
+   "name": "Gomer",
+   "amt": "Frau des Propheten Hosea",
+   "zeit": "Geteiltes Reich",
+   "text": "Hosea heiratet sie, weil Gott es sagt. Ihre drei Kinder bekommen von Gott traurige Namen wie «Kein Erbarmen». Damit redet er zu Israel. Später verspricht er neue Namen: «Erbarmen» und «Mein Volk».",
+   "stellen": [
+    {
+     "text": "Hos 1,2–9",
+     "usfm": "HOS.1.2-HOS.1.9"
+    },
+    {
+     "text": "Hos 2,1–3",
+     "usfm": "HOS.1.10-HOS.2.1"
+    },
+    {
+     "text": "Hos 2,25",
+     "usfm": "HOS.2.23"
+    }
+   ],
+   "hinweis": "Im Buch gilt sie als untreu, so wie Israel, das anderen Göttern nachläuft. Was sie selbst dazu sagt, steht nicht da."
+  },
+  {
+   "id": "M-088",
+   "name": "Schafan",
+   "amt": "Schreiber von König Joschija",
+   "zeit": "Juda allein",
+   "text": "Hilkija gibt ihm das Buch der Weisung, das im Tempel aufgetaucht ist. Schafan liest es vor, und der König zerreisst erschrocken seine Kleider. Schafans Sohn Ahikam beschützt später den Propheten Jeremia.",
+   "stellen": [
+    {
+     "text": "2Kön 22,3–14",
+     "usfm": "2KI.22.3-2KI.22.14"
+    },
+    {
+     "text": "2Chr 34,14–21",
+     "usfm": "2CH.34.14-2CH.34.21"
+    },
+    {
+     "text": "Jer 26,24",
+     "usfm": "JER.26.24"
+    }
+   ]
+  },
+  {
+   "id": "M-107",
+   "name": "Der Rabschake",
+   "amt": "Gesandter des Königs von Assyrien",
+   "zeit": "Juda allein",
+   "text": "Er droht vor der Mauer von Jerusalem, laut und in der Sprache der Leute, damit alle es verstehen. Niemand kann euch retten, ruft er. Alle schweigen. Gott rettet die Stadt.",
+   "stellen": [
+    {
+     "text": "2Kön 18,17–37",
+     "usfm": "2KI.18.17-2KI.18.37"
+    },
+    {
+     "text": "2Kön 19,32–36",
+     "usfm": "2KI.19.32-2KI.19.36"
+    }
+   ],
+   "hinweis": "Rabschake ist kein Name, sondern ein Titel am Hof von Assyrien. In 2Kön 19,35 tötet ein Engel in einer Nacht das Heer der Assyrer.",
+   "wer_bin_ich": {
+    "text": "Rede doch aramäisch mit uns, bitten sie mich. Ich rufe erst recht so, dass alle auf der Mauer es verstehen.",
+    "stelle": {
+     "text": "2Kön 18,26–28",
+     "usfm": "2KI.18.26-2KI.18.28"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-089",
+   "name": "Baruch",
+   "amt": "Schreiber des Propheten Jeremia",
+   "zeit": "Juda allein",
+   "text": "Er schreibt auf, was Jeremia sagt, und liest es im Tempel vor. Der König verbrennt die Rolle. Baruch schreibt alles noch einmal. Gott verspricht ihm, dass er am Leben bleibt.",
+   "stellen": [
+    {
+     "text": "Jer 32,12–14",
+     "usfm": "JER.32.12-JER.32.14"
+    },
+    {
+     "text": "Jer 36,4–10",
+     "usfm": "JER.36.4-JER.36.10"
+    },
+    {
+     "text": "Jer 36,23",
+     "usfm": "JER.36.23"
+    },
+    {
+     "text": "Jer 36,27–32",
+     "usfm": "JER.36.27-JER.36.32"
+    },
+    {
+     "text": "Jer 45,1–5",
+     "usfm": "JER.45.1-JER.45.5"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Jeremia redet, und ich schreibe alles mit Tinte auf eine Rolle. Der König verbrennt sie. Also fange ich von vorne an!",
+    "stelle": {
+     "text": "Jer 36,18–32",
+     "usfm": "JER.36.18-JER.36.32"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-090",
+   "name": "Die Rechabiter",
+   "amt": "Familie, die in Zelten wohnt",
+   "zeit": "Juda allein",
+   "text": "Ihr Vorfahr Jonadab hat gesagt: Trinkt keinen Wein und baut keine Häuser! Sie halten sich daran, sogar als Jeremia ihnen Wein hinstellt. Gott sagt: Sie gehorchen, aber Juda hört nicht auf mich.",
+   "stellen": [
+    {
+     "text": "Jer 35,1–19",
+     "usfm": "JER.35.1-JER.35.19"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Ein Prophet stellt uns Krüge voll Wein hin: Trinkt! Wir sagen Nein, unser Vorfahr hat es verboten.",
+    "stelle": {
+     "text": "Jer 35,5–6",
+     "usfm": "JER.35.5-JER.35.6"
+    },
+    "stufe": "knifflig"
+   }
+  },
+  {
+   "id": "M-091",
+   "name": "Schadrach, Meschach und Abed-Nego",
+   "amt": "Freunde von Daniel",
+   "zeit": "Exil",
+   "text": "Sie knien nicht vor dem goldenen Bild des Königs. Unser Gott kann uns retten, sagen sie, und wenn nicht, bleiben wir dabei. Der König lässt sie ins Feuer werfen, Gott beschützt sie.",
+   "stellen": [
+    {
+     "text": "Dan 1,6–7",
+     "usfm": "DAN.1.6-DAN.1.7"
+    },
+    {
+     "text": "Dan 3,12–28",
+     "usfm": "DAN.3.12-DAN.3.28"
+    }
+   ],
+   "hinweis": "Auf Hebräisch heissen sie Hananja, Mischaël und Asarja.",
+   "wer_bin_ich": {
+    "text": "Wir drei werden in den Feuerofen geworfen. Der König schaut hinein und zählt vier!",
+    "stelle": {
+     "text": "Dan 3,23–25",
+     "usfm": "DAN.3.23-DAN.3.25"
+    },
+    "stufe": "leicht"
+   }
+  },
+  {
+   "id": "M-092",
+   "name": "Sanballat und Tobija",
+   "amt": "Gegner von Nehemia",
+   "zeit": "Rückkehr",
+   "text": "Sie ärgern sich, dass Jerusalem wieder eine Mauer bekommt. Sie spotten, drohen und wollen Nehemia in eine Falle locken. Er baut weiter, und nach 52 Tagen steht die Mauer.",
+   "stellen": [
+    {
+     "text": "Neh 2,10",
+     "usfm": "NEH.2.10"
+    },
+    {
+     "text": "Neh 3,33–35",
+     "usfm": "NEH.4.1-NEH.4.3"
+    },
+    {
+     "text": "Neh 4,1–2",
+     "usfm": "NEH.4.7-NEH.4.8"
+    },
+    {
+     "text": "Neh 6,1–3",
+     "usfm": "NEH.6.1-NEH.6.3"
+    },
+    {
+     "text": "Neh 6,15",
+     "usfm": "NEH.6.15"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Jerusalem baut seine Mauer wieder auf, und wir spotten. Einer von uns sagt: Springt ein Fuchs hinauf, fällt sie um!",
+    "stelle": {
+     "text": "Neh 3,33–35",
+     "usfm": "NEH.4.1-NEH.4.3"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-093",
+   "name": "Waschti",
+   "amt": "Königin von Persien vor Ester",
+   "zeit": "Rückkehr",
+   "text": "Sie gibt ein Fest für die Frauen. König Ahasveros hat Wein getrunken und will allen zeigen, wie schön sie ist. Sie kommt nicht. Da setzt er sie als Königin ab.",
+   "stellen": [
+    {
+     "text": "Est 1,9–19",
+     "usfm": "EST.1.9-EST.1.19"
+    }
+   ],
+   "hinweis": "Warum sie nicht kommt, steht nicht da.",
+   "wer_bin_ich": {
+    "text": "Mein Mann, der König, will mich mit Krone seinen Gästen zeigen. Ich komme nicht!",
+    "stelle": {
+     "text": "Est 1,10–12",
+     "usfm": "EST.1.10-EST.1.12"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-094",
+   "name": "Haman",
+   "amt": "mächtigster Mann nach dem König",
+   "zeit": "Rückkehr",
+   "text": "Mordechai verneigt sich nicht vor ihm. Darum will er alle Juden töten lassen. Ester deckt den Plan auf, und der König lässt Haman hinrichten. Ihr Volk darf sich wehren und überlebt.",
+   "stellen": [
+    {
+     "text": "Est 3,1–11",
+     "usfm": "EST.3.1-EST.3.11"
+    },
+    {
+     "text": "Est 5,9–14",
+     "usfm": "EST.5.9-EST.5.14"
+    },
+    {
+     "text": "Est 6,6–12",
+     "usfm": "EST.6.6-EST.6.12"
+    },
+    {
+     "text": "Est 7,1–10",
+     "usfm": "EST.7.1-EST.7.10"
+    },
+    {
+     "text": "Est 8,11",
+     "usfm": "EST.8.11"
+    },
+    {
+     "text": "Est 9,16",
+     "usfm": "EST.9.16"
+    }
+   ],
+   "hinweis": "Im Kampf sterben auch viele, die das Volk hassten (Est 9,16). Am jüdischen Purimfest wird die Geschichte vorgelesen. Bei Hamans Namen machen alle Lärm."
+  },
+  {
+   "id": "M-095",
+   "name": "Hiob",
+   "amt": "reicher Mann aus Uz",
+   "zeit": "Zeit offen",
+   "text": "Er tut nichts Böses und verliert trotzdem alles: Seine zehn Kinder sterben, er wird krank. Er klagt und hofft auf Gott. Der antwortet ihm aus dem Sturm. Später bekommt er wieder Kinder.",
+   "stellen": [
+    {
+     "text": "Hiob 1,1–3",
+     "usfm": "JOB.1.1-JOB.1.3"
+    },
+    {
+     "text": "Hiob 1,13–22",
+     "usfm": "JOB.1.13-JOB.1.22"
+    },
+    {
+     "text": "Hiob 2,3–8",
+     "usfm": "JOB.2.3-JOB.2.8"
+    },
+    {
+     "text": "Hiob 3,1–11",
+     "usfm": "JOB.3.1-JOB.3.11"
+    },
+    {
+     "text": "Hiob 19,25–27",
+     "usfm": "JOB.19.25-JOB.19.27"
+    },
+    {
+     "text": "Hiob 38,1",
+     "usfm": "JOB.38.1"
+    },
+    {
+     "text": "Hiob 42,10–17",
+     "usfm": "JOB.42.10-JOB.42.17"
+    }
+   ],
+   "hinweis": "Warum er leiden muss, erfährt er nicht. Hiob wünscht sich, er wäre nie geboren. Geht es dir auch so, ruf an: die Nummer 147 (Schweiz, Tag und Nacht).",
+   "wer_bin_ich": {
+    "text": "Gott antwortet mir aus dem Sturm: Wo warst du, als ich die Erde gegründet habe?",
+    "stelle": {
+     "text": "Hiob 38,1–4",
+     "usfm": "JOB.38.1-JOB.38.4"
+    },
+    "stufe": "mittel"
+   }
+  },
+  {
+   "id": "M-096",
+   "name": "Elifas, Bildad und Zofar",
+   "amt": "Freunde von Hiob",
+   "zeit": "Zeit offen",
+   "text": "Sie wollen Hiob trösten. Sieben Tage und Nächte sitzen sie schweigend bei ihm. Dann reden sie und suchen die Schuld bei ihm. Gott gibt ihnen unrecht, und Hiob betet für sie.",
+   "stellen": [
+    {
+     "text": "Hiob 2,11–13",
+     "usfm": "JOB.2.11-JOB.2.13"
+    },
+    {
+     "text": "Hiob 4,7–8",
+     "usfm": "JOB.4.7-JOB.4.8"
+    },
+    {
+     "text": "Hiob 8,4–6",
+     "usfm": "JOB.8.4-JOB.8.6"
+    },
+    {
+     "text": "Hiob 11,5–6",
+     "usfm": "JOB.11.5-JOB.11.6"
+    },
+    {
+     "text": "Hiob 42,7–10",
+     "usfm": "JOB.42.7-JOB.42.10"
+    }
+   ]
+  },
+  {
+   "id": "M-108",
+   "name": "Jemima, Kezia und Keren-Happuch",
+   "amt": "Töchter von Hiob",
+   "zeit": "Zeit offen",
+   "text": "Sie kommen nach der schweren Zeit ihres Vaters Hiob zur Welt. Im ganzen Land gibt es keine schöneren Frauen. Er gibt ihnen ein Erbe wie ihren Brüdern.",
+   "stellen": [
+    {
+     "text": "Hiob 42,13–15",
+     "usfm": "JOB.42.13-JOB.42.15"
+    }
+   ],
+   "wer_bin_ich": {
+    "text": "Wir sind drei Schwestern. Unser Vater gibt uns ein Erbe, genau wie unseren Brüdern.",
+    "stelle": {
+     "text": "Hiob 42,13–15",
+     "usfm": "JOB.42.13-JOB.42.15"
+    },
+    "stufe": "mittel"
+   }
+  }
+ ]
+}

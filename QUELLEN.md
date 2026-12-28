@@ -14,13 +14,13 @@
 
 Wer die Karten zeigt, nennt OpenBible.info als Quelle der Koordinaten.
 
-Bibeltext aus gedruckten Bibeln ist nicht enthalten, nur Stellenangaben und eigene Umschreibungen. Kurze Zitate in den Lesepfaden stammen aus der eigenen Übersetzung von Level Bible (CC0). Die Verse zum Mitnehmen (`merkvers`) sind eigene Übertragungen aus dem Hebräischen und Griechischen; wo es die Übersetzung von Level Bible schon gibt, gilt ihr Wortlaut.
+Bibeltext aus gedruckten Bibeln ist nicht enthalten, nur Stellenangaben, eigene Umschreibungen und Verse aus unserer eigenen Übersetzung in Level Bible (CC0, `inhalte/bibeltext.json`, Stand der Übernahme steht in der Datei). Sie ist aus dem Urtext übersetzt, noch nicht von einer Fachperson geprüft und hier an drei Stellen angepasst: «der HERR» statt JHWH, fünf ergänzte Anführungszeichen und ohne den späteren kurzen Schluss nach Mk 16,8. Kurze Zitate in den Lesepfaden stammen aus der eigenen Übersetzung von Level Bible (CC0). Die Verse zum Mitnehmen (`merkvers`) sind eigene Übertragungen aus dem Hebräischen und Griechischen; wo es die Übersetzung von Level Bible schon gibt, gilt ihr Wortlaut.
 
 Für die Lesarten und einzelne Angaben zum Hintergrund in den Lesepfaden stehen die Quellen mit Link in `inhalte/lesepfade.json`. Sie sind nur zusammengefasst, nicht übernommen.
 
-## Nachgeschlagene Angaben im Leseplan
+## Nachgeschlagene Angaben
 
-Stand 28.12.2026. Geprüft ist, ob die Angabe unter «Damals» oder in der Anregung mit der Quelle übereinstimmt.
+Stand 28.12.2026. Geprüft ist, ob die Angabe mit der Quelle übereinstimmt. Kennungen mit «L-» stehen im Leseplan (unter «Damals» oder in der Anregung), die übrigen im Zeitstrahl (`inhalte/zeit.json`).
 
 | Abschnitt | Angabe | Quelle |
 |---|---|---|
@@ -33,5 +33,9 @@ Stand 28.12.2026. Geprüft ist, ob die Angabe unter «Damals» oder in der Anreg
 | L-2YT4-06 | Papyrusbrief um 407 v. Chr.: Sanballat, Statthalter von Samaria | [Elephantine papyri](https://en.wikipedia.org/wiki/Elephantine_papyri_and_ostraca), [Biblical Archaeology Society](https://library.biblicalarchaeology.org/sidebar/dear-jerusalem-priests-petition-to-rebuild-their-temple/) |
 | L-2PR2-11 | Bileams Satz steht am Anfang eines jüdischen Gebets beim Betreten der Synagoge | [Ma tovu](https://en.wikipedia.org/wiki/Ma_tovu), [My Jewish Learning](https://www.myjewishlearning.com/article/mah-tovu-seeking-the-good/) |
 | L-E13A-04 | «I know that my Redeemer liveth» in Händels «Messias» | [Messiah Part III](https://en.wikipedia.org/wiki/Messiah_Part_III) |
+| ur | Flutgeschichte im Gilgamesch-Epos, elfte Tafel | [British Museum](https://www.britishmuseum.org/collection/object/W_K-3375), [Gilgamesh flood myth](https://en.wikipedia.org/wiki/Gilgamesh_flood_myth) |
+| auszug | Stele des Pharao Merenptah, um 1208 v. Chr.: ältester bekannter Beleg für «Israel» ausserhalb der Bibel | [Merneptah Stele](https://en.wikipedia.org/wiki/Merneptah_Stele) |
+| koenige | Inschrift von Tel Dan, 9. Jahrhundert v. Chr.: nach verbreiteter Lesung «Haus Davids» | [Tel Dan stele](https://en.wikipedia.org/wiki/Tel_Dan_stele), [The Jewish Museum](https://thejewishmuseum.org/exhibitions/tel-dan-stele/) |
+| jesus | Jesus kommt vor dem Tod des Herodes zur Welt, also vor 4 v. Chr.; unsere Jahreszählung rechnet anders | [Biblical Archaeology Society](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/when-was-jesus-born-bc-or-ad/) |
 
-Nachgelesen ist jeweils nur die Stelle, um die es geht. Die Seiten der Biblical Archaeology Society, des Metropolitan Museum und des National Park Service lagen nur als Auszug einer Websuche vor.
+Nachgelesen ist jeweils nur die Stelle, um die es geht. Die Seiten der Biblical Archaeology Society, des Metropolitan Museum und des National Park Service lagen nur als Auszug einer Websuche vor, ebenso alle vier Zeilen zum Zeitstrahl.

@@ -3,6 +3,8 @@ import json, math, pathlib
 from html import escape as h
 G = json.loads((pathlib.Path(__file__).with_name('karte-grund.json')).read_text(encoding='utf-8')); B = 400   # Breite in Einheiten
 GEWAESSER = [('Mittelmeer', 34.3, 32.55), ('See Gennesaret', 35.59, 32.82), ('Totes Meer', 35.48, 31.45)]; WEIT = [('Mittelmeer', 18.5, 34.6), ('Schwarzes Meer', 34.5, 43.2), ('Rotes Meer', 36.8, 25.6)]
+SAHARA = [[(-13, 27.7), (33.9, 27.2), (35.5, 24), (37.2, 21), (37.4, 18.6), (39.4, 15.6), (43.2, 12.4), (43.2, 5), (-8, 5), (-13, 9), (-17.4, 14.7), (-16.3, 19), (-17, 21)],
+          [(38, 45.5), (38, 60), (56, 60), (56, 45.5), (53, 46.5), (49, 46), (47, 44.6)]]   # südlich von Algerien, Libyen und Ägypten und in Russland fehlen Länder in den Daten: hier von Hand grob ergänzt
 class Rahmen:
     """Ausschnitt in Grad, flächentreu genug für kleine Karten: Länge mit dem Kosinus der mittleren Breite gestaucht"""
     def __init__(s, w, o, u, n): s.w, s.o, s.u, s.n = w, o, u, n; s.k = math.cos(math.radians((u + n) / 2)); s.m = B / ((o - w) * s.k); s.h = round((n - u) * s.m)
@@ -30,8 +32,9 @@ def weg(P, r, zu=True):
         x, y = r.xy(l, b); q = (round(x, 1), round(y, 1))
         if vor is None or abs(q[0] - vor[0]) + abs(q[1] - vor[1]) >= 1.2: o.append(f'{q[0]:g} {q[1]:g}'); vor = q
     return 'M' + 'L'.join(o) + ('z' if zu else '') if len(o) > (2 if zu else 1) else ''
+OSTEN = Rahmen(44, 54, 22.5, 45)   # Persien steht nur in den feinen Daten
 def grund(r):
-    westen = r.w < 8; land = G['westen'] if westen else G['land']
+    westen = r.w < 8 or r.n > 46 or r.o > 54; land = G['westen'] + [q for p in G['land'] if (q := schneide([tuple(x) for x in p], OSTEN))] + SAHARA if westen else G['land']   # der feine Ausschnitt reicht von 8 bis 54 Grad Ost und bis 46 Grad Nord
     f = ''.join(weg(q, r) for p in land if (q := schneide([tuple(x) for x in p], r)))
     s = ''.join(weg(q, r) for p in G['seen'] if (q := schneide([tuple(x) for x in p], r)))
     drin = lambda p: r.w - .5 < p[0] < r.o + .5 and r.u - .5 < p[1] < r.n + .5
@@ -67,10 +70,24 @@ def schrift(P, W, g, klasse='name'):
         nr, _, rest = t.partition(' ') if n else ('', '', t)
         o += f'<text class="{klasse}" x="{tx:.1f}" y="{ty:.1f}" text-anchor="{a}"{n[0] if n else ""}>' + (f'<tspan class="nr">{nr}</tspan> ' if n else '') + f'{h(rest)}</text>'
     return o
-def karte(S, titel, reise=True, r=None, g=14.5, lage=True, beine=None):
-    """S = [{ort, breite, laenge}] in Reihenfolge. Gleicher Ort mehrmals: ein Punkt mit allen Nummern. beine = [(von, nach)], sonst der Reihe nach"""
-    r = r or rahmen([(s['laenge'], s['breite']) for s in S], spanne=.7); orte = {}; art = {(s['laenge'], s['breite']): s.get('art') for s in S}
-    for i, s in enumerate(S, 1): orte.setdefault((s['laenge'], s['breite']), []).append((i, s['ort']))
+def imland(S):
+    """Weite Wege, die auch im Land viele Stationen haben, brauchen zwei Karten: Nummern der Stationen im Land, sonst leer"""
+    L = [s['laenge'] for s in S]; N = {i for i, s in enumerate(S, 1) if 34 < s['laenge'] < 36.6 and 30.8 < s['breite'] < 33.7}
+    return N if max(max(L) - min(L), max(s["breite"] for s in S) - min(s["breite"] for s in S)) > 4 and len({S[i - 1]['ort'] for i in N}) >= 4 else set()
+def reihen(N):
+    """{3, 4, 5, 9} -> «3–5·9»"""
+    o = []
+    for i in sorted(N):
+        if o and o[-1][1] == i - 1: o[-1][1] = i
+        else: o.append([i, i])
+    return '·'.join(str(a) if a == b else f'{a}{"–" if b > a + 1 else "·"}{b}' for a, b in o)
+def karte(S, titel, reise=True, r=None, g=14.5, lage=True, beine=None, nur=None, still=(), haufen='Kanaan'):
+    """S = [{ort, breite, laenge}] in Reihenfolge. Gleicher Ort mehrmals: ein Punkt mit allen Nummern. beine = [(von, nach)], sonst der Reihe nach.
+    nur = Nummern, die auf diesem Ausschnitt stehen; still = Nummern ohne eigenen Namen, sie stehen zusammen unter «haufen»"""
+    nur = nur or set(range(1, len(S) + 1)); da = [s for i, s in enumerate(S, 1) if i in nur]
+    r = r or rahmen([(s['laenge'], s['breite']) for s in da], spanne=.7); orte = {}; art = {(s['laenge'], s['breite']): s.get('art') for s in da}
+    for i, s in enumerate(S, 1):
+        if i in nur: orte.setdefault((s['laenge'], s['breite']), []).append((i, s['ort']))
     P = []
     for (l, b), z in orte.items():
         x, y = r.xy(l, b); name = ' / '.join(dict.fromkeys(o for _, o in z)); nr = '·'.join(str(i) for i, _ in z)
@@ -80,10 +97,12 @@ def karte(S, titel, reise=True, r=None, g=14.5, lage=True, beine=None):
     if reise:
         for v, i in (beine if beine is not None else [(i, i + 1) for i in range(1, len(Q))]):
             (x1, y1), (x2, y2) = Q[v - 1], Q[i - 1]
-            if (x1, y1) == (x2, y2): continue
+            if (x1, y1) == (x2, y2) or not {v, i} & nur: continue
             mx, my = (x1 + x2) / 2 - (y2 - y1) * .13, (y1 + y2) / 2 + (x2 - x1) * .13; bein += f'<path class="bein" data-n="{i}" pathLength="1" d="M{x1:.1f} {y1:.1f}Q{mx:.1f} {my:.1f} {x2:.1f} {y2:.1f}"/>'; L += [(x1, y1, (x1 + 2 * mx + x2) / 4, (y1 + 2 * my + y2) / 4), ((x1 + 2 * mx + x2) / 4, (y1 + 2 * my + y2) / 4, x2, y2)]
     breit = r.o - r.w; wasser = [(n, *r.xy(l, b)) for n, l, b in (WEIT if breit > 7 else GEWAESSER) if r.w < l < r.o and r.u < b < r.n and (breit > 7 or n == 'Mittelmeer' or r.m > 120)]
-    W = namen([p[:3] for p in P], r, g, L); belegt = [w[4] for w in W] + [(x - 6, y - 6, x + 6, y + 6) for x, y in Q]
+    N = [p for p, z in zip(P, orte.values()) if not {i for i, _ in z} & set(still)]
+    if still: X = [p for p in P if p not in N]; N.append((sum(p[0] for p in X) / len(X), sum(p[1] for p in X) / len(X), f'{reihen(still)} {haufen}', f' data-n="{",".join(map(str, sorted(still)))}"'))
+    W = namen([p[:3] for p in N], r, g, L); belegt = [w[4] for w in W] + [(x - 6, y - 6, x + 6, y + 6) for x, y in Q]
     linie = [(x1 + (x2 - x1) * t / 20 - 2, y1 + (y2 - y1) * t / 20 - 2, x1 + (x2 - x1) * t / 20 + 2, y1 + (y2 - y1) * t / 20 + 2) for x1, y1, x2, y2 in L for t in range(21)]
     ws = ''
     for n, x, y in wasser:
@@ -98,7 +117,7 @@ def karte(S, titel, reise=True, r=None, g=14.5, lage=True, beine=None):
         R = Rahmen(34, 36.3, 31, 33.5); f = 62 / B; (a, b), (c, d) = R.xy(r.w, r.n), R.xy(r.o, r.u); hh = R.h * f
         ecken = [(8, 8), (B - 70, 8), (8, r.h - hh - 8), (B - 70, r.h - hh - 8)]; ex, ey = min(ecken, key=lambda e: sum(max(0, min(e[0] + 66, q[2]) - max(e[0] - 4, q[0])) * max(0, min(e[1] + hh + 4, q[3]) - max(e[1] - 4, q[1])) for q in belegt))
         klein = f'<g class="lage" transform="translate({ex:.0f} {ey:.0f}) scale({f:.4f})"><g>{grund(R)}</g><rect class="rand" width="{B}" height="{R.h}"/><rect class="hier" x="{a:.0f}" y="{b:.0f}" width="{c - a:.0f}" height="{d - b:.0f}"/></g>'
-    return f'<svg class="lk" viewBox="0 0 {B} {r.h}" role="img" aria-label="{h(titel)}"><g>{grund(r)}</g>{ws}{bein}{klein}{punkte}{schrift(P, W, g)}</svg>'
+    return f'<svg class="lk" viewBox="0 0 {B} {r.h}" role="img" aria-label="{h(titel)}"><g>{grund(r)}</g>{ws}{bein}{klein}{punkte}{schrift(N, W, g)}</svg>'
 def kleinkarte(S, r=None, reise=True):
     """Ohne Schrift, für die Bildkarten"""
     r = r or rahmen([(s['laenge'], s['breite']) for s in S], .2, hoch=(.5, .5)); Q = [r.xy(s['laenge'], s['breite']) for s in S]

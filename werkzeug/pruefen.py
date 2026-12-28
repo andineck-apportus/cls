@@ -8,15 +8,17 @@ def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
 ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
 FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # was neugierig macht und weiterführt: docs/PRUEFUNG.md, Regeln 22 bis 27
+SCHWER = re.compile(r'\b147\b|[Tt]odeswunsch|[Vv]ergewalt')   # nichts davon als Einstieg für Menschen, die neu anfangen
 RAETSEL = ('frage', 'antwort', 'fragestelle')   # in den vier Sammlungen, wo sich etwas zum Raten anbietet
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
 FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
-          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}, 'personen-nt': {'id', 'name', 'amt', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'},
-          'karten': {'id', 'titel', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
+          'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}, **dict.fromkeys(('personen-at', 'personen-nt'), {'id', 'name', 'amt', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}),
+          'zeit': {'id', 'titel', 'wann', 'zeichen', 'text', 'stellen', 'welt', 'offen', 'einstieg'}, 'buecher': {'id', 'buch', 'art', 'kern', 'fuer_wen', 'anfangen', 'warum', 'hinweis', 'raetsel', 'raetselstellen', 'stufe', 'zeichen'},
+          'karten': {'id', 'titel', 'zeit', 'herkunft', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
           'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
-SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bPessach': 'Passa', r'\bNoemi\b': 'Noomi', r'\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
+SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bPessach': 'Passa', r'\bNoemi\b': 'Noomi', r'(?<![A-Z])\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
 APPELL = re.compile(r'\b(ich|du|dich|dir|dein\w*|wir|uns|unser\w*|euch|euer|sollst|sollen|musst|müssen|darfst|immer|jeder|alle Menschen)\b', re.I)
 def stelle(s, wo):
     global zahl; zahl += 1
@@ -40,7 +42,7 @@ def gang(o, wo, art):
             ids.add(wo)
             if set(o) - FELDER[art]: f(wo, f'unbekannte Felder {set(o) - FELDER[art]}')
         for k, x in o.items():
-            if k not in ('id', 'openbible_id', 'link', 'zeichen'): gang(x, wo, art)
+            if k not in ('id', 'openbible_id', 'link', 'zeichen', 'zeit', 'schritt', 'einstieg', 'anfangen', 'buch'): gang(x, wo, art)
     elif isinstance(o, list):
         for x in o: gang(x, wo, art)
     elif isinstance(o, str):
@@ -157,17 +159,48 @@ for n, X, eigene in (('at-im-nt', D['at-im-nt']['eintraege'], lambda x: x['at'] 
         if 'frage' in x: raetsel(x['id'], x, eigene(x) if n == 'at-im-nt' else [x['fragestelle']])
         elif n != 'at-im-nt': f(x['id'], 'ohne Rate-Frage')
         if n != 'at-im-nt' and 'zeichen' not in x: f(x['id'], 'ohne Zeichen')
-for p in D['personen-nt']['personen']:
-    if len(p['text'].split()) > 32 or not p['stellen'] or any(s['usfm'][:3] not in NT for s in p['stellen']): f(p['id'], 'Text zu lang, ohne Stelle oder Stelle nicht im Neuen Testament')
+for p in D['personen-nt']['personen'] + D['personen-at']['personen']:
+    if len(p['text'].split()) > 32 or not p['stellen'] or any((s['usfm'][:3] in NT) != (p['id'][0] == 'N') for s in p['stellen']): f(p['id'], 'Text zu lang, ohne Stelle oder Stelle im falschen Testament')
     if '147' in p.get('hinweis', '') and 'die Nummer 147 (Schweiz, Tag und Nacht)' not in p['hinweis'].replace('der Nummer', 'die Nummer'): f(p['id'], 'Nummer 147 nicht in der festen Form')
-for x in ('personen-nt',):
+for x in ('personen-nt', 'personen-at'):
     n = [p['name'] for p in D[x]['personen']]
     if len(n) != len(set(n)): f(x, 'Name doppelt')
-for p in D['aemter']['personen'] + D['aemter']['herrscher'] + D['personen-nt']['personen']:
+n = [re.sub(r' \(.*', '', p['name']) for p in D['aemter']['personen'] + D['aemter']['herrscher']]
+for p in D['personen-at']['personen']:
+    if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
+for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
+    for m in re.findall(r'Nummer 147 an \([^)]*\)', json.dumps(d, ensure_ascii=False)): f(paket, f'Nummer 147 nicht in der festen Form: {m}')
+# Wege, Zeitstrahl und Bücher: docs/PRUEFUNG.md, Regeln 42 bis 47
+schritte = [z['id'] for z in D['zeit']['schritte']]; abschnitte = {a['id']: a for r in D['leseplan']['reihen'] for a in r['abschnitte']}; w = lambda t: len(t.split())
+for x in D['karten']['wege']:
+    if x.get('zeit') not in schritte: f(x['id'], 'ohne Schritt auf dem Zeitstrahl')
+    for s in x['stationen']:
+        if w(s['text']) > 32: f(x['id'], f"Station zu lang: {s['ort']}")
+    if '147' in x.get('hinweis', '') and 'die Nummer 147 (Schweiz, Tag und Nacht)' not in x['hinweis'].replace('der Nummer', 'die Nummer'): f(x['id'], 'Nummer 147 nicht in der festen Form')
+for z in D['zeit']['schritte']:
+    zeichen(z['id'], z['zeichen'], 3)
+    if w(z['text']) > 45 or w(z['welt']) > 30 or w(z['offen']) > 32 or REGEL.search(re.sub('«[^»]*»|Nie wieder!', '', z['text'])): f(z['id'], 'Text zu lang oder mit Appell')
+    if not set(z['einstieg']) <= set(abschnitte): f(z['id'], f"Einstieg gibt es nicht: {z['einstieg']}")
+    for e in z['einstieg']:
+        if SCHWER.search(abschnitte[e].get('hinweis', '')): f(z['id'], f'Einstieg {e} ist schwer')
+for x in D['zeit']['zuerst']:
+    if x['schritt'] not in schritte or w(x['text']) > 11: f('zuerst', x['text'])
+if [b['buch'] for b in D['buecher']['buecher']] != list(BUCH): f('buecher', 'nicht 66 Bücher in der Reihenfolge der Bibel')
+for b in D['buecher']['buecher']:
+    zeichen(b['id'], b['zeichen'], 3)
+    if b['art'] not in ('Erzählung', 'Gesetz und Erzählung', 'Lieder und Gebete', 'Weisheit', 'Propheten', 'Evangelium', 'Brief', 'Bilder und Visionen'): f(b['id'], f"Art {b['art']}")
+    if w(b['kern']) > 24 or w(b.get('fuer_wen', '')) > 12 or w(b['warum']) > 14 or w(b.get('hinweis', '')) > 26 or w(b['raetsel']) > 24 or b['stufe'] not in ('leicht', 'mittel', 'knifflig'): f(b['id'], 'Text zu lang oder Stufe falsch')
+    if not b.get('raetselstellen') or any(s['usfm'][:3] != b['buch'] for s in b['raetselstellen'][:1]): f(b['id'], 'Rätsel ohne Stelle aus diesem Buch')
+    if b['anfangen'] not in abschnitte or b['buch'] not in {s['usfm'][:3] for s in abschnitte[b['anfangen']]['stellen']}: f(b['id'], f"Hier anfangen: {b['anfangen']} liest nicht in diesem Buch")
+for p in D['aemter']['personen'] + D['aemter']['herrscher'] + D['personen-at']['personen'] + D['personen-nt']['personen']:
     if 'wer_bin_ich' in p:
         w = p['wer_bin_ich']; vorname = re.search(r'[A-ZÄÖÜ][\w-]+', re.sub(r'^(Der|Die|Das) ', '', p['name']))[0]
         if set(w) != {'text', 'stelle', 'stufe'} or w['stufe'] not in ('leicht', 'mittel', 'knifflig') or len(w['text'].split()) > 24 or vorname in w['text']: f(p['id'], f"Wer bin ich: {w['text'][:60]}")
         if not verse(w['stelle']): f(p['id'], 'Wer bin ich ohne Stelle')
+for alter, A in D['leseplan']['heute_abend'].items():   # «Für heute Abend»: drei je Alter, alle ohne Hinweis
+    da = {a['id']: a for r in D['leseplan']['reihen'] if r['alter'] == int(alter) for a in r['abschnitte']}
+    if len(set(A)) != 3 or any(a not in da or 'hinweis' in da[a] for a in A): f('heute_abend', f'Alter {alter}: {A}')
+if set(D['leseplan']['heute_abend']) != {str(r['alter']) for r in D['leseplan']['reihen'] if r['alter'] < 10}: f('heute_abend', 'fehlt für ein Alter unter 10')
 for n in ansicht.ANSICHTEN:
     p = W / 'ansicht' / f'{n}.md'
     if not p.exists() or p.read_text(encoding='utf-8') != ansicht.text(n): f(f'ansicht/{n}.md', 'veraltet, python3 werkzeug/ansicht.py ausführen')

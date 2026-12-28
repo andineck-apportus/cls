@@ -81,3 +81,38 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 57 | Die Suche bei den Personen findet nur Wortanfänge. Unter «Entdecken» sucht sie weiter auch mitten im Wort. | «Maria» fand auch «Samaria». |
 | 58 | «Von uns abgehakt» heisst neu «Das haben wir schon gelesen». Unter jeder Ansicht der Abdeckung steht ein Satz, was sie zeigt. | Das alte Etikett war ohne Erklärung nicht verständlich. Das neue nimmt den Wortlaut des Hakens «Haben wir gelesen» auf. |
 | 59 | Bei Rätseln für mehrere Personen heisst die Frage «Wer sind wir?». | Die Sterndeuter und die Hirten reden als Gruppe. |
+
+## 2026-12-28: Die Welt der Bibel hilft beim Lesen
+
+**Auftrag:** Die neuen Teile sollen nicht allein stehen und niemanden überfordern. Aufnehmen, was wirklich Mehrwert bietet und einen guten Zugang zur Bibel öffnet, und Prüfaufträge für Fachleute erstellen, die mitdenken.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 60 | «Welt» beantwortet vier Fragen, die beim Lesen auftauchen: Wann war das? Wo war das? Wer war das? Welches Buch ist das? Feste und «Alte Worte, neu gehört» stehen darunter zum Stöbern. | Aus einer Sammlung wird eine Hilfe. Was keine dieser Fragen beantwortet, kommt nicht dazu. |
+| 61 | Jeder Abschnitt im Leseplan führt zu Zeit, Ort, Menschen und Buch. Von dort bringt ein Knopf «Zurück zu: …» wieder zur Geschichte. | Wer nachschlägt, will danach weiterlesen. |
+| 62 | «Die Bibel in elf Schritten» ist der Einstieg für alle, die nichts von der Bibel wissen. Am Schluss stehen vier Türen zum Lesen. | Ohne den grossen Faden bleiben einzelne Geschichten Bruchstücke. |
+| 63 | Hiob, Joel, Psalmen, Weisheit und Jesaja 40 bis 66 haben keine Zeitangabe. | Wann sie spielen oder entstanden sind, sagt der Text nicht, oder es wird verschieden gesehen. |
+| 64 | Dazugekommen sind 15 Wege, darunter Abraham, der Auszug, David, Jesus, Paulus, Rut und Maria. Es sind jetzt 21. Reine Durchgangshäfen sind keine Stationen. | Es sind die Wege, die man kennt oder kennen möchte. Ein Hafen ohne Geschichte hält nur auf. |
+| 65 | Beim Weg von Jona gibt es keine Linie nach Tarschisch. | Er kommt nie dort an, und niemand weiss sicher, wo es lag. |
+| 66 | 106 Personen aus dem Alten Testament sind neu, 39 Hauptfiguren neu geschrieben. Aufgenommen ist, wer im Leseplan vorkommt oder eine eigene Geschichte hat. Alle stehen in der Reihenfolge der Erzählung. | Damit ist die Lücke bei Eva, Sara, Rut, Hanna, Hiob und Goliat geschlossen. Eine Liste nach dem Alphabet erzählt nichts. |
+| 67 | Hagar, Bilha und Silpa heissen «Sklavin», die zwei Mütter vor Salomo und Rahab «Prostituierte». | So steht es im Text. Mildere Wörter verdecken, was diesen Frauen geschieht. |
+| 68 | Bei Jiftachs Tochter stehen beide Lesarten im Hinweis: Opferung oder Leben ohne Mann. | Der Text legt das erste nahe, manche lesen das zweite. Entscheiden müssen wir es nicht. |
+| 69 | Wer ein Buch der Bibel geschrieben hat, steht nur da, wenn das Buch es selbst sagt. | Alles andere ist Überlieferung oder Forschung und gehört nicht auf eine kurze Karte. |
+| 70 | Bei den 66 Büchern steht zuoberst «Wo fange ich an?» mit vier Einstiegen, bei den Personen «Zwölf, denen du oft begegnest». Die ganzen Listen folgen darunter, eingeklappt. | 66 Karten und 443 Menschen erschlagen. Vier und zwölf nicht. |
+| 71 | Die Startseite sagt zuoberst, was es hier gibt und für wen. Das erste Rätsel zieht aus dem ganzen Fundus, auch aus den 325 Rätseln mit drei Zeichen. Der zweite Rätselblock ist weg. | Ein Rätsel ohne Erklärung verstand nicht jeder. Zwei Rätselblöcke auf einer Seite waren einer zu viel. |
+| 72 | Im Leseplan gibt es eine Suche über alle Abschnitte und Lesepfade, nach Name, Ort, Thema und Bibelstelle. | 636 Abschnitte findet niemand durch Blättern. |
+| 73 | Bis 9 Jahre steht zuoberst «Für heute Abend» mit drei Abschnitten ohne Hinweis. «Überrasch uns» wählt bis 9 Jahre nur Abschnitte ohne Hinweis. | Am Abend sucht niemand gern. Und niemand will zum Einschlafen unvorbereitet bei einem schweren Text landen. |
+| 74 | Wo unsere eigene Übersetzung vorliegt, steht der Bibeltext auf der Seite («Hier lesen»). Dabei steht, dass keine Fachperson ihn geprüft hat. | Der Weg zum Text ist ein Tippen statt ein Wechsel auf eine andere Website. Andere Übersetzungen dürfen wir nicht übernehmen. |
+| 75 | Im Bibeltext steht für Gottes Namen «der HERR», mit einer Erklärung darunter. In Level Bible steht JHWH. | So steht es überall auf dieser Website und in den meisten deutschen Bibeln, und es lässt sich vorlesen. |
+| 76 | Die Entfernungen ab Jerusalem stehen nicht mehr auf der Website, die Daten bleiben. | Sie beantworten keine Frage, die beim Lesen auftaucht. |
+| 77 | Neu gibt es die Rolle «Gast ohne Vorwissen» und [sieben Prüfaufträge für Menschen](PRUEFAUFTRAEGE.md). | Rollen finden viel, ersetzen aber keine Person. Der nächste Schritt soll leicht sein. |
+| 78 | Vorerst nicht dabei: Bauten und Pläne, Gottes Namen, fertige Gruppenstunden, eine Sammlung der Gleichnisse und Wunder, die acht Themenreihen. | Sie sind gut, aber alles auf einmal wäre das Sammelsurium, das wir nicht wollen. |
+| 79 | Nicht vorgesehen sind Endzeit, Grundlehren, Engel und Waffenrüstung. | Dazu gäbe es vor allem Stellensammlungen, die eine bestimmte Auslegung voraussetzen. |
+| 80 | Im Kasten «Wer?» steht die Hauptperson, danach nur, wer in unserer Zusammenfassung genannt ist. Wo das Werkzeug sie nicht erkennt, legt eine Liste in `werkzeug/kompass.py` sie fest. | Bei den Plagen fehlte Mose, bei den Evangelien oft Jesus, und beim armen Lazarus stand der falsche Lazarus. |
+| 81 | 16 Herrscher, zu denen wir nur eine Bibelstelle haben, erscheinen nicht auf der Website. Die Daten bleiben. Sechs andere bekamen einen Text. | Eine Karte ohne Geschichte enttäuscht mehr als eine, die fehlt. |
+| 82 | Beim allerersten Besuch beginnt die Startseite mit einer Frage, bei der man auswählen kann. Danach kommt wieder der ganze Fundus. | Wer die Bibel nicht kennt, soll beim ersten Rätsel mitraten können. |
+| 83 | Die Nacherzählung heisst «Kurz erzählt», ab 10 Jahren «Darum geht es». Bis 5 Jahre steht sie vor dem Bibeltext, mit dem Satz, dass das für kleine Kinder genügt. | Am Abend ist sie der hilfreichste Text und stand ohne Überschrift unter den Knöpfen. |
+| 84 | Jede Bibelstelle hat ihren eigenen Knopf, mit Zahl der Verse und ungefährer Lesezeit. Auch die Karten unter «Für heute Abend» sagen, wie lang der Text ist und wo er steht. | Am Abend entscheidet die Länge. Bei mehreren Stellen genügt eine. |
+| 85 | «Für heute Abend» hat bei 1, 3, 4 und 8 Jahren je einen anderen Abschnitt. | Die bisherigen setzten eine andere Geschichte voraus oder waren für den Abend zu lang. |
+| 86 | «Wo fange ich an?» führt direkt zum Abschnitt. Am Schluss von Karten, Personen, Festen und «Alte Worte» stehen dieselben vier Türen zum Lesen wie bei den elf Schritten. | Wer anfangen will, braucht keinen zweiten Klick. Und keine Seite hört einfach auf. |
+| 87 | Treppe und Abdeckung bleiben auf der Startseite, obwohl der Gast sie weglassen würde. | Beides ist ausdrücklich gewünscht und zeigt, was dieses Angebot von anderen unterscheidet. |
