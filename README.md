@@ -74,7 +74,7 @@ npx --yes wrangler@4 deploy
 - **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
 - **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
 - **Über uns** (`ueber/`) und **Impressum und Datenschutz** (`impressum/`): stehen in `werkzeug/website.py`, die Mailadresse einmal in `POST`.
-- **Vor dem Aufschalten nötig:** Der Vorstand bestätigt die Angaben im Impressum, Mails an die Kontaktadresse kommen an, die Sperre für Suchmaschinen (`noindex`) ist entfernt, der Satz zum Entwurf im Fuss ist angepasst.
+- **Vor dem Aufschalten nötig:** Mails an die Kontaktadresse kommen an, die Sperre für Suchmaschinen (`noindex`) ist entfernt, der Satz zum Entwurf im Fuss ist angepasst.
 
 ## Was die Prüfung leistet
 

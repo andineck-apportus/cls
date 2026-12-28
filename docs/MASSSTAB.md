@@ -42,6 +42,7 @@ Was in den Bereich «Welt» kommt, beantwortet eine Frage, die beim Lesen auftau
 
 - **Achtung vor der Arbeit anderer.** Die Website spricht mit Wertschätzung von dem, worauf sie aufbaut. Wer früher Lektionen geschrieben oder unterrichtet hat, soll die Seite gern lesen.
 - **Internes bleibt intern.** Was nicht übernommen ist, warum, und Zahlen dazu stehen in `docs/`, nie auf der Website. `werkzeug/website.py` prüft die eigenen Seitentexte auf solche Wendungen.
+- **Für Aussenstehende schreiben.** Wer die Website besucht, kennt die Vorgeschichte nicht. Dass viel Arbeit darin steckt, darf dastehen. Woraus etwas entstanden ist und wie es umgebaut wurde, interessiert nicht und steht in `docs/`.
 - **Einladen statt belehren.** Die Website sagt, was es gibt, nicht, was andere falsch machen.
 - **Ehrlich bleiben.** Freundlich heisst nicht ungenau: Was noch nicht geprüft ist, steht da.
 
