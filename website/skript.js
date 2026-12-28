@@ -123,8 +123,8 @@ if(T){
   const summe=w=>[...w.values()].reduce((s,e)=>s+e.v.size,0);
   const male=()=>{
     wo=sammle(bis,sicht);const n=summe(wo),b=new Set([...wo.keys()].map(s=>s.slice(0,3)));
-    $('#z-p').textContent=pro(n,gesamt);$('#z-v').textContent=`${tsd(n)} von ${tsd(gesamt)} Versen`;$('#z-k').textContent=wo.size;$('#z-b').textContent=b.size;
-    for(const k of K){const {i,s}=Z.get(k),L=V[k];let m=0,kap=0;L.forEach((g,c)=>{const e=wo.get(k+'.'+(c+1)),x=e?e.v.size:0;l=e?e.l.size:0,z=n=>!n?0:n===g?10:Math.min(9,Math.max(1,Math.round(10*n/g)));m+=x;kap+=!!x;const p=x>l?Math.min(9,z(l)):z(l);i[c].style.setProperty('--p',p);i[c].style.setProperty('--q',x>l?Math.min(10,Math.max(z(x),p+1)):p);});
+    for(const [z,x,m,t] of [['b',b.size,K.length,'Büchern'],['k',wo.size,K.reduce((s,k)=>s+V[k].length,0),'Kapiteln'],['v',n,gesamt,'Versen']]){$(`#z-${z}p`).textContent=pro(x,m);$('#z-'+z).textContent=`${tsd(x)} von ${tsd(m)} ${t}`;}
+    for(const k of K){const {i,s}=Z.get(k),L=V[k];let m=0,kap=0;L.forEach((g,c)=>{const e=wo.get(k+'.'+(c+1)),x=e?e.v.size:0,l=e?e.l.size:0,z=n=>!n?0:n===g?10:Math.min(9,Math.max(1,Math.round(10*n/g)));m+=x;kap+=!!x;const p=x>l?Math.min(9,z(l)):z(l);i[c].style.setProperty('--p',p);i[c].style.setProperty('--q',x>l?Math.min(10,Math.max(z(x),p+1)):p);});
       const g=L.reduce((a,b)=>a+b);s.textContent=pro(m,g);const r=R.get(k);r[1].textContent=tsd(m);r[3].textContent=`${kap} von ${L.length}`;}
     for(const x of B){x.classList.toggle('an',+x.dataset.a<=bis);x.setAttribute('aria-pressed',+x.dataset.a===bis);}
     for(const x of S)x.setAttribute('aria-pressed',x.dataset.s===sicht);$('#l-mehr').hidden=sicht!=='mehr';};

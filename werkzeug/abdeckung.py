@@ -27,9 +27,14 @@ def kasten(p, m, n):
 def kaestchen(k, G): return ''.join(kasten(G['lese'].get((k, c), 0), G['je'].get((k, c), 0), n) for c, n in enumerate(BUCH[k]['verse'], 1))
 LEGENDE = '<p class="legende"><span><i style="--p:10;--q:10"></i>Lesetext</span><span id="l-mehr"><i style="--p:0;--q:10"></i>Mehr dazu</span><span><i></i>kommt nicht vor</span></p>'
 def feld(G): return f'<div><div class="kap" role="img" aria-label="{G["kapitel"]} von {KAPITEL} Kapiteln der Bibel kommen vor">{"".join(kaestchen(k, G) for k in BUCH)}</div>{LEGENDE}</div>'
+def zahlen(G, ids=False):
+    '''Bücher, Kapitel, Verse, immer in dieser Reihenfolge und gleich gebaut: Anteil gross, Zahl darunter. Ein Kapitel zählt, sobald ein Vers daraus vorkommt.'''
+    Z = [('b', prozent(G['buecher'], len(BUCH)), G['buecher'] / len(BUCH), f'{G["buecher"]} von {len(BUCH)} Büchern'), ('k', prozent(G['kapitel'], KAPITEL), G['kapitel'] / KAPITEL, f'{G["kapitel"]} von {tausend(KAPITEL)} Kapiteln'), ('v', G['prozent'], G['v'] / ALLE, f'{tausend(G["v"])} von {tausend(ALLE)} Versen')]
+    return f'<ul class="zahlen"{" aria-live=polite" if ids else ""}>' + ''.join(f'<li style="--a:{a:.3f}"><b{f" id=z-{k}p" if ids else ""}>{p}</b><span{f" id=z-{k}" if ids else ""}>{t}</span></li>' for k, p, a, t in Z) + '</ul>'
 def kasten_text(G, r):
     '''Überschrift und Satz neben dem Feld, auf der Startseite und im Leseplan gleich'''
-    return f'<div><h2>{G["prozent"]} der Bibel, aus allen {G["buecher"]} Büchern</h2><p>So viel kommt zusammen, wenn Kinder den Leseplan von 0 bis 15 mitgehen und auch die Stellen unter «Mehr dazu» nachschlagen: {G["kapitel"]} von {KAPITEL} Kapiteln. Die Lesetexte allein sind {G["lesep"]}.</p><p>Jedes Kästchen ist ein Kapitel, gefüllt so weit, wie es vorkommt.</p><p class="knopfzeile"><a class="kn tanne" href="{r}abdeckung/">Alter und Bücher ansehen</a></p></div>'
+    assert G['buecher'] == len(BUCH), 'Die Überschrift sagt, dass kein Buch fehlt'
+    return f'<div><h2>Kein Buch der Bibel fehlt</h2>{zahlen(G)}<p>So viel kommt zusammen, wenn Kinder den Leseplan von 0 bis 15 mitgehen und auch die Stellen unter «Mehr dazu» nachschlagen.</p><p>Jedes Kästchen ist ein Kapitel, gefüllt so weit, wie es vorkommt.</p><p class="knopfzeile"><a class="kn tanne" href="{r}abdeckung/">Alter und Bücher ansehen</a></p></div>'
 def regler(R):
     s = ''; bis = max(r['alter'] for r in R); bei = lambda a: len(menge(X := [x for r in R if r['alter'] <= a for x in r['abschnitte']]) | weiter(X)); voll = bei(bis)
     for a in range(bis + 1): s += f'<button type="button" data-a="{a}" aria-label="Bis Alter {a}" aria-pressed="{str(a == bis).lower()}" class="an" style="--h:{bei(a) / voll:.3f}">{a}</button>'
@@ -49,9 +54,11 @@ def seite(R, G, NAME, GRUPPEN, band):
     for k in K: t += f'<tr data-b="{k}"><td>{"Psalmen" if k == "PSA" else NAME[k]}</td><td>{tausend(summe(k))}</td><td>{tausend(sum(BUCH[k]["verse"]))}</td><td>{sum(x == k for x, _ in G["je"])} von {len(BUCH[k]["verse"])}</td></tr>'
     daten = {'v': {k: x['verse'] for k, x in BUCH.items()}, 'n': {k: 'Psalm' if k == 'PSA' else NAME[k] for k in K}, 'a': [[r['alter'], x['id'], x['titel'], [s['usfm'] for s in x['stellen']], x['slug'], [m['stelle']['usfm'] for m in x.get('mehr', [])]] for r in R for x in r['abschnitte']]}
     luecken = ''.join(f'<div><h3>{h(l["titel"])}</h3><p>{h(l["text"])}</p></div>' for l in LUECKEN)
-    return band(f'''<ul class="zahlen" aria-live="polite"><li><b id="z-p">{G['prozent']}</b><span id="z-v">{tausend(G['v'])} von {tausend(ALLE)} Versen</span></li><li><b id="z-k">{G['kapitel']}</b>von {tausend(KAPITEL)} Kapiteln</li><li><b id="z-b">{G['buecher']}</b>von {len(K)} Büchern</li></ul>
+    ganz = [k for k in K if summe(k) == sum(BUCH[k]['verse'])]; T = lambda S: (sum(k in S for k, _ in G['je']), sum(len(BUCH[k]['verse']) for k in S)); (a, av), (n, nv) = T(K[:39]), T(K[39:])
+    dicht = f'<h2>Ganz dabei</h2><p class="vor">{len(ganz)} Bücher kommen Vers für Vers vor: {", ".join(NAME[k] for k in ganz[:-1])} und {NAME[ganz[-1]]}. Vom Neuen Testament sind {n} von {nv} Kapiteln dabei, vom Alten {a} von {av}.</p>'
+    return band(f'''{zahlen(G, True)}
 <div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="mehr" aria-pressed="true">Mit «Mehr dazu»</button><button type="button" data-s="plan" aria-pressed="false">Nur die Lesetexte</button><button type="button" data-s="gelesen" aria-pressed="false">Von uns abgehakt</button></div>
 {LEGENDE}
 <div class="buecher" id="buecher">{b}</div>
 <details class="tab"><summary>Als Tabelle</summary><div><table><thead><tr><th scope="col">Buch</th><th scope="col">Verse, die vorkommen</th><th scope="col">Verse im Buch</th><th scope="col">Kapitel</th></tr></thead><tbody>{t}</tbody></table></div></details>
-<script type="application/json" id="abdeckung">{json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")}</script>''', 'minze') + band(f'<h2>Zum Weiterlesen</h2><p class="vor">Der Leseplan ist eine Auswahl. Diese Teile kommen darin nicht oder nur mit wenigen Versen vor.</p><div class="luecken">{luecken}</div>')
+<script type="application/json" id="abdeckung">{json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("<", chr(92) + "u003c")}</script>''', 'minze') + band(f'{dicht}<h2 class="ab">Zum Weiterlesen</h2><p class="vor">Der Leseplan ist eine Auswahl. Diese Teile kommen darin nicht oder nur mit wenigen Versen vor.</p><div class="luecken">{luecken}</div>')
