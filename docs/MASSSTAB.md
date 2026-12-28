@@ -33,6 +33,10 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - **Altes Testament im Neuen:** nur Zitate, Anspielungen und ausdrücklich genannte Personen oder Ereignisse. Die Erklärung sagt, was die Schreibenden des Neuen Testaments mit dem Text tun.
 - **Karten:** Jeder Ort hat eine Bibelstelle. Unsichere Lagen sind bezeichnet.
 - **Personen:** Ein bis vier Sätze, höchstens 32 Wörter, nur was in den genannten Versen steht. Auch Menschen ohne Namen gehören dazu. Wissen von ausserhalb der Bibel und offene Fragen stehen im Hinweis, nicht im Text. Ein Eintrag sagt, was jemand tut, nicht, was wir von ihm halten sollen.
+- **Zeit:** Die elf Schritte erzählen, was die Bibel erzählt, in ihrer Reihenfolge. Jahreszahlen stehen nur, wo sie breit vertreten sind, sonst heisst es «unbekannt» oder «weiss man nicht genau». Was offen ist, steht bei jedem Schritt.
+- **Bücher:** Eine Karte sagt, worum es geht und wo man anfangen kann. Wer ein Buch geschrieben hat, steht nur da, wenn das Buch es selbst sagt.
+
+Was in den Bereich «Welt» kommt, beantwortet eine Frage, die beim Lesen auftaucht: Wann, wo, wer, welches Buch. Es ist mit dem Leseplan in beide Richtungen verbunden. Eine Sammlung, die niemand beim Lesen braucht, nehmen wir nicht auf, auch wenn sie stimmt.
 
 ## Ton
 

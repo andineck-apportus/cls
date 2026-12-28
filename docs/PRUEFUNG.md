@@ -15,6 +15,7 @@ Fassung 1.6, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus de
 | **Mutter** | Würde ich das heute Abend mit meinem Kind lesen? | «Kann ich das meinem Kind zumuten?» |
 | **Kind** (6, 10 und 14 Jahre) | Will ich wissen, wie es weitergeht, und wo steige ich aus? | macht Vorschläge |
 | **Erzählerin** | Was steht im Text, das diese Geschichte zum Leuchten bringt, und was bleibt davon im Alltag? | macht Vorschläge |
+| **Gast** ohne Vorwissen | Verstehe ich, was das hier ist, und wohin gehe ich als Nächstes? | macht Vorschläge |
 | **Werkzeug** | Gibt es die Stelle, stimmen Form und Verweise? | Form |
 | **Herausgeber** | Was kommt auf die Website? | alles Offene |
 
@@ -96,6 +97,17 @@ Die Erzählerin hat die besten Absichten. Sie liebt diese Geschichten und möcht
 - **E6 Mehr:** Führt etwas weiter, zu einer anderen Geschichte, die man jetzt auch noch hören will?
 - **E7 Vers:** Kann man den Vers zum Mitnehmen gut sagen, und stimmt er auch allein?
 - **E8 Abend:** Kann ich das müde gut erzählen?
+
+## Prüffragen Gast
+
+Der Gast war nie in der Kirche und hat keine Bibel zu Hause. Er ist neugierig, aber schnell weg, wenn er sich dumm oder umworben vorkommt. Er schaut nicht auf einzelne Sätze, sondern auf den Weg durch die Seiten. Wie Kind und Erzählerin hat er kein Veto.
+
+- **G1 Ankommen:** Weiss ich nach zehn Sekunden, was es hier gibt und für wen?
+- **G2 Weiter:** Ist auf jeder Seite klar, was ich als Nächstes tun kann, und ist es eine Sache?
+- **G3 Wörter:** Welches Wort setzt etwas voraus, das ich nicht weiss?
+- **G4 Faden:** Weiss ich noch, wo in der Geschichte ich bin?
+- **G5 Freiheit:** Fühle ich mich eingeladen, geprüft oder umworben?
+- **G6 Zurück:** Finde ich vom Nachschlagen wieder zum Lesen?
 
 ## Was je Alter besonders zählt
 

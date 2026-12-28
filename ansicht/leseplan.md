@@ -4,6 +4,8 @@ In Reihen durch die Bibel, von 0 bis 15 Jahren. Jeder Eintrag ist ein zusammenh�
 
 _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
+**Für heute Abend** (kurz und ohne Hinweis): Alter 0: Die Nacht, der Mond und die Sterne, Die Vögel, Alles war sehr gut; Alter 1: Samuel hört seinen Namen, Jesus wird geboren, Jesus gibt vielen Menschen zu essen; Alter 2: Jesus und die Kinder, Himmel und Nacht, Der gute Hirte; Alter 3: Der Bogen in den Wolken, Jakobs Traum, Hinlegen und schlafen; Alter 4: Jesus ruft Jünger, Esel, Störche und Löwen, Esau verkauft sein Erstgeburtsrecht; Alter 5: Zachäus, Maria und Marta, Er zählt die Sterne; Alter 6: Die verlorene Münze, Fünf Gerstenbrote, Der Traum in Bet-El; Alter 7: Wasser aus Betlehem, Die erste Gemeinde teilt, Petrus auf dem Wasser; Alter 8: Der Gelähmte und das Dach, Die Frau aus Schunem bekommt ihr Land zurück, Sonne, Hagel und Riesentiere; Alter 9: Der Turm von Babel, Jesus redet über das Sorgen, Ein Nest beim Altar
+
 ## Alter 0 (bis 2 Jahre)
 
 ### Am Anfang
@@ -2003,7 +2005,7 @@ Hanna hat keine Kinder und wird deswegen gekränkt. Weinend bittet sie Gott um e
 
 > **Vor dem Vorlesen:** Eine Mutter gibt ihr kleines Kind weg (1Sam 1,24–28). Fragt euer Kind, ob es auch fortmuss, antwortet zuerst darauf und erst dann auf alles andere. Hanna näht Samuel jedes Jahr einen Mantel und bringt ihn selbst (1Sam 2,19). Es sind über vierzig Verse: Hannas Lied (1Sam 2,1–10) könnt ihr für später aufheben.
 
-- **Damals:** In Silo stand das Heiligtum mit der Lade Gottes (1Sam 3,3). Hannas Familie reiste jedes Jahr dorthin (1Sam 1,3). Ihr Mann Elkana hatte zwei Frauen, Hanna und Peninna. Das kam damals vor.
+- **Damals:** In Schilo stand das Heiligtum mit der Lade Gottes (1Sam 3,3). Hannas Familie reiste jedes Jahr dorthin (1Sam 1,3). Ihr Mann Elkana hatte zwei Frauen, Hanna und Peninna. Das kam damals vor.
 - **Heute:** Viele Menschen wünschen sich ein Kind, und nicht bei allen geht der Wunsch in Erfüllung. Manche Kinder wachsen wie Samuel nicht bei den Eltern auf, sondern bei anderen Erwachsenen.
 - **Mach was draus:** Hanna betet so leise, dass sich nur ihre Lippen bewegen (1Sam 1,13). Sagt einander abwechselnd ein Wort ganz ohne Stimme. Wer kann es von den Lippen ablesen?
 - **Zeichen:** traene, gebet, kind

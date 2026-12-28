@@ -2,6 +2,58 @@
  "titel": "Leseplan",
  "zweck": "In Reihen durch die Bibel, von 0 bis 15 Jahren. Jeder Eintrag ist ein zusammenhängender Abschnitt, mit einem Blick auf damals und heute und einer Anregung. Das Alter stammt meist aus dem CLS-Lehrplan und ist ein Vorschlag.",
  "stand": "2026-12-27",
+ "heute_abend": {
+  "0": [
+   "L-1BB1-03",
+   "L-1BB1-11",
+   "L-1BB1-21"
+  ],
+  "1": [
+   "L-1DC1-06",
+   "L-1DC1-10",
+   "L-1DC1-12"
+  ],
+  "2": [
+   "L-2DC3-07",
+   "L-2DC2-02",
+   "L-E02A-01"
+  ],
+  "3": [
+   "L-1PS1-05",
+   "L-1PS3-07",
+   "L-E03A-02"
+  ],
+  "4": [
+   "L-2PS2-08",
+   "L-E04A-02",
+   "L-2PS3-05"
+  ],
+  "5": [
+   "L-1KI2-06",
+   "L-1KI2-05",
+   "L-E05A-02"
+  ],
+  "6": [
+   "L-2KI3-05",
+   "L-2KI3-02",
+   "L-2KI2-04"
+  ],
+  "7": [
+   "L-1PR2-05",
+   "L-1PR2-06",
+   "L-1PR3-02"
+  ],
+  "8": [
+   "L-2PR1-07",
+   "L-2PR4-11",
+   "L-E08A-02"
+  ],
+  "9": [
+   "L-1MI1-03",
+   "L-1MI3-06",
+   "L-E09A-04"
+  ]
+ },
  "reihen": [
   {
    "id": "1BB1",
@@ -6572,7 +6624,7 @@
      ],
      "inhalt": "Hanna hat keine Kinder und wird deswegen gekränkt. Weinend bittet sie Gott um einen Sohn und verspricht, ihn Gott zu geben. Samuel kommt zur Welt. Als er noch klein ist, bringt sie ihn zum Priester Eli. Jedes Jahr besucht sie ihn.",
      "hinweis": "Eine Mutter gibt ihr kleines Kind weg (1Sam 1,24–28). Fragt euer Kind, ob es auch fortmuss, antwortet zuerst darauf und erst dann auf alles andere. Hanna näht Samuel jedes Jahr einen Mantel und bringt ihn selbst (1Sam 2,19). Es sind über vierzig Verse: Hannas Lied (1Sam 2,1–10) könnt ihr für später aufheben.",
-     "damals": "In Silo stand das Heiligtum mit der Lade Gottes (1Sam 3,3). Hannas Familie reiste jedes Jahr dorthin (1Sam 1,3). Ihr Mann Elkana hatte zwei Frauen, Hanna und Peninna. Das kam damals vor.",
+     "damals": "In Schilo stand das Heiligtum mit der Lade Gottes (1Sam 3,3). Hannas Familie reiste jedes Jahr dorthin (1Sam 1,3). Ihr Mann Elkana hatte zwei Frauen, Hanna und Peninna. Das kam damals vor.",
      "heute": "Viele Menschen wünschen sich ein Kind, und nicht bei allen geht der Wunsch in Erfüllung. Manche Kinder wachsen wie Samuel nicht bei den Eltern auf, sondern bei anderen Erwachsenen.",
      "anregung": "Hanna betet so leise, dass sich nur ihre Lippen bewegen (1Sam 1,13). Sagt einander abwechselnd ein Wort ganz ohne Stimme. Wer kann es von den Lippen ablesen?"
     },

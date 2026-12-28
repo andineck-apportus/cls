@@ -5,10 +5,609 @@
  "koordinaten": "OpenBible.info, CC BY 4.0",
  "wege": [
   {
+   "id": "W-abraham",
+   "titel": "Abrahams Weg",
+   "zeit": "vaeter",
+   "worum": "«Geh», sagt Gott. Abraham geht und weiss nicht, wohin.",
+   "zeichen": [
+    "zelt",
+    "kamel",
+    "sterne"
+   ],
+   "unsicher": "Wo Ur, Salem und Morija liegen, ist umstritten. Gezeigt ist die verbreitetste Annahme. Dass Morija in Jerusalem liegt, steht in 2Chr 3,1.",
+   "hinweis": "Bei Morija soll Abraham seinen Sohn opfern (1Mo 22,1–14). Gottes Engel hält ihn auf, und Isaak lebt. Fragt ein Kind, ob ihr das auch tun würdet, braucht es ein klares Nein. Schwer zu verstehen bleibt es, auch für Erwachsene.",
+   "frage": "«Ich bringe euch einen Bissen Brot», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich?",
+   "antwort": "Frische Brote, ein zartes Kalb, Rahm und Milch.",
+   "fragestelle": {
+    "text": "1Mo 18,5–8",
+    "usfm": "GEN.18.5-GEN.18.8"
+   },
+   "stationen": [
+    {
+     "ort": "Ur",
+     "breite": 30.962,
+     "laenge": 46.104,
+     "lage": "unsicher",
+     "openbible_id": "a6cf75c",
+     "stelle": {
+      "text": "1Mo 11,31–32",
+      "usfm": "GEN.11.31-GEN.11.32"
+     },
+     "text": "Terach bricht auf, mit seinem Sohn Abram und dessen Frau Sarai. So heissen Abraham und Sara am Anfang. Der Enkel Lot kommt mit. In Haran bleiben sie."
+    },
+    {
+     "ort": "Haran",
+     "breite": 36.864,
+     "laenge": 39.033,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a6d9af3",
+     "stelle": {
+      "text": "1Mo 12,1–5",
+      "usfm": "GEN.12.1-GEN.12.5"
+     },
+     "text": "«Geh in das Land, das ich dir zeigen werde», sagt Gott. Abram ist 75 Jahre alt und geht los."
+    },
+    {
+     "ort": "Sichem",
+     "breite": 32.214,
+     "laenge": 35.282,
+     "lage": "wahrscheinlich",
+     "openbible_id": "adf74d4",
+     "stelle": {
+      "text": "1Mo 12,6–7",
+      "usfm": "GEN.12.6-GEN.12.7"
+     },
+     "text": "Hier sagt Gott: Dieses Land gebe ich deinen Nachkommen. Dabei haben Abram und Sarai kein Kind (1Mo 11,30). Abram baut einen Altar."
+    },
+    {
+     "ort": "Ägypten",
+     "breite": 30.129,
+     "laenge": 31.308,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af301ca",
+     "stelle": {
+      "text": "1Mo 12,10–20",
+      "usfm": "GEN.12.10-GEN.12.20"
+     },
+     "text": "Hunger treibt sie hierher. Abram hat Angst und nennt die schöne Sarai seine Schwester. Der Pharao holt sie zu sich. Gott greift ein, und sie kommt frei."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 13,5–18",
+      "usfm": "GEN.13.5-GEN.13.18"
+     },
+     "text": "Die Hirten streiten um die Weiden. Abram lässt seinen Neffen Lot zuerst wählen, wo er wohnen will. Er selbst zieht zu den Bäumen von Mamre."
+    },
+    {
+     "ort": "Dan",
+     "breite": 33.249,
+     "laenge": 35.652,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a513646",
+     "stelle": {
+      "text": "1Mo 14,9–16",
+      "usfm": "GEN.14.9-GEN.14.16"
+     },
+     "text": "Vier Könige haben Lot und viele andere verschleppt. Mit 318 Männern jagt Abram ihnen nach, greift in der Nacht an und holt alle zurück."
+    },
+    {
+     "ort": "Salem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "unsicher",
+     "openbible_id": "aad7e4e",
+     "stelle": {
+      "text": "1Mo 14,18–20",
+      "usfm": "GEN.14.18-GEN.14.20"
+     },
+     "text": "Auf dem Rückweg kommt Melchisedek, König und Priester des höchsten Gottes. Er bringt Abram Brot und Wein und segnet ihn. Mit Salem ist wohl Jerusalem gemeint."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 15,1–6",
+      "usfm": "GEN.15.1-GEN.15.6"
+     },
+     "text": "Gott führt Abram nach draussen: Zähl die Sterne, wenn du kannst. So viele Nachkommen wirst du haben. Abram glaubt ihm."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 18,1–15",
+      "usfm": "GEN.18.1-GEN.18.15"
+     },
+     "text": "Sie heissen jetzt Abraham und Sara (1Mo 17,5–15). Drei Besucher stehen vor dem Zelt, und Gott verspricht: In einem Jahr habt ihr einen Sohn. Sara ist alt und lacht."
+    },
+    {
+     "ort": "Wüste bei Beer-Seba",
+     "breite": 31.245,
+     "laenge": 34.841,
+     "lage": "unsicher",
+     "openbible_id": "a075d61",
+     "stelle": {
+      "text": "1Mo 21,1–21",
+      "usfm": "GEN.21.1-GEN.21.21"
+     },
+     "text": "Isaak kommt zur Welt. Auf Saras Wunsch schickt Abraham Hagar und Ismael fort, seinen ersten Sohn. In der Wüste geht das Wasser aus, und Gott rettet beide."
+    },
+    {
+     "ort": "Beer-Seba",
+     "breite": 31.245,
+     "laenge": 34.841,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a075d61",
+     "stelle": {
+      "text": "1Mo 21,25–34",
+      "usfm": "GEN.21.25-GEN.21.34"
+     },
+     "text": "Abraham und König Abimelech streiten um einen Brunnen und schliessen Frieden. Abraham pflanzt einen Baum."
+    },
+    {
+     "ort": "Morija",
+     "breite": 31.778,
+     "laenge": 35.236,
+     "lage": "unsicher",
+     "openbible_id": "adaf385",
+     "stelle": {
+      "text": "1Mo 22,1–14",
+      "usfm": "GEN.22.1-GEN.22.14"
+     },
+     "text": "Gott stellt Abraham auf die Probe: Er soll seinen Sohn Isaak opfern. Da ruft Gottes Engel: Tu ihm nichts. Abraham opfert stattdessen einen Widder."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 23,1–20",
+      "usfm": "GEN.23.1-GEN.23.20"
+     },
+     "text": "Sara stirbt, und Abraham weint um sie. Er kauft ein Feld mit einer Höhle als Grab. Später begraben Isaak und Ismael auch ihn dort (1Mo 25,9)."
+    }
+   ]
+  },
+  {
+   "id": "W-jakob",
+   "titel": "Jakobs Flucht und Rückkehr",
+   "zeit": "vaeter",
+   "worum": "Jakob flieht vor seinem Bruder und kommt erst nach zwanzig Jahren zurück, mit einer grossen Familie.",
+   "zeichen": [
+    "leiter",
+    "stein",
+    "brunnen"
+   ],
+   "unsicher": "Pnuel, Mahanajim und Sukkot sind nur ungefähr bestimmt.",
+   "hinweis": "In Sichem tut ein Mann Jakobs Tochter Dina Gewalt an (1Mo 34). Schuld ist er, nicht sie. Tut dir jemand Gewalt an, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Später stirbt Rahel bei einer Geburt. Das Kind lebt.",
+   "frage": "Eine Nacht lang ringt Jakob mit einem Unbekannten. Woran merkt man am Morgen, dass es kein Traum war?",
+   "antwort": "Er hinkt. Und er hat einen neuen Namen: Israel.",
+   "fragestelle": {
+    "text": "1Mo 32,25–32",
+    "usfm": "GEN.32.24-GEN.32.31"
+   },
+   "stationen": [
+    {
+     "ort": "Beer-Seba",
+     "breite": 31.245,
+     "laenge": 34.841,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a075d61",
+     "stelle": {
+      "text": "1Mo 27,1–28,10",
+      "usfm": "GEN.27.1-GEN.28.10"
+     },
+     "text": "Jakob hat sich verkleidet und vom fast blinden Vater den Segen bekommen, der für seinen Bruder Esau war. Esau will ihn töten. Die Mutter schickt ihn fort."
+    },
+    {
+     "ort": "Bet-El",
+     "breite": 31.923,
+     "laenge": 35.241,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a64f355",
+     "stelle": {
+      "text": "1Mo 28,11–19",
+      "usfm": "GEN.28.11-GEN.28.19"
+     },
+     "text": "Mit einem Stein beim Kopf schläft er ein. Er träumt von einer Treppe bis zum Himmel. Gott sagt: Ich bin mit dir und bringe dich zurück."
+    },
+    {
+     "ort": "Haran",
+     "breite": 36.864,
+     "laenge": 39.033,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a6d9af3",
+     "stelle": {
+      "text": "1Mo 29,1–30",
+      "usfm": "GEN.29.1-GEN.29.30"
+     },
+     "text": "Sieben Jahre arbeitet Jakob für Rahel. Da gibt ihm ihr Vater Laban heimlich ihre Schwester Lea. Jetzt ist er der Betrogene. Nochmals sieben Jahre für Rahel."
+    },
+    {
+     "ort": "Mahanajim",
+     "breite": 32.186,
+     "laenge": 35.687,
+     "lage": "unsicher",
+     "openbible_id": "ae5bfe9",
+     "stelle": {
+      "text": "1Mo 32,2–13",
+      "usfm": "GEN.32.1-GEN.32.12"
+     },
+     "text": "Auf dem Heimweg begegnen ihm Engel. Dann hört er: Esau kommt mit 400 Männern. Jakob hat grosse Angst und betet."
+    },
+    {
+     "ort": "Pnuel",
+     "breite": 32.187,
+     "laenge": 35.692,
+     "lage": "unsicher",
+     "openbible_id": "a8a9ff9",
+     "stelle": {
+      "text": "1Mo 32,25–32",
+      "usfm": "GEN.32.24-GEN.32.31"
+     },
+     "text": "Eine Nacht lang ringt ein Unbekannter mit ihm und gibt ihm einen neuen Namen: Israel. Am Morgen hinkt Jakob und sagt: Ich habe Gott gesehen."
+    },
+    {
+     "ort": "Sukkot",
+     "breite": 32.197,
+     "laenge": 35.621,
+     "lage": "unsicher",
+     "openbible_id": "a0905b5",
+     "stelle": {
+      "text": "1Mo 33,1–17",
+      "usfm": "GEN.33.1-GEN.33.17"
+     },
+     "text": "Esau läuft ihm entgegen und umarmt ihn, und beide weinen. Danach baut sich Jakob hier ein Haus."
+    },
+    {
+     "ort": "Sichem",
+     "breite": 32.214,
+     "laenge": 35.282,
+     "lage": "wahrscheinlich",
+     "openbible_id": "adf74d4",
+     "stelle": {
+      "text": "1Mo 33,18–34,31",
+      "usfm": "GEN.33.18-GEN.34.31"
+     },
+     "text": "Er kauft ein Stück Land. Der Sohn des Fürsten tut Jakobs Tochter Dina Gewalt an. Zwei ihrer Brüder töten darauf alle Männer der Stadt."
+    },
+    {
+     "ort": "Bet-El",
+     "breite": 31.923,
+     "laenge": 35.241,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a64f355",
+     "stelle": {
+      "text": "1Mo 35,1–15",
+      "usfm": "GEN.35.1-GEN.35.15"
+     },
+     "text": "Gott schickt ihn an den Ort seines Traums zurück. Jakob baut dort einen Altar, und Gott sagt noch einmal: Du sollst Israel heissen."
+    },
+    {
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a112427",
+     "stelle": {
+      "text": "1Mo 35,16–20",
+      "usfm": "GEN.35.16-GEN.35.20"
+     },
+     "text": "Unterwegs stirbt Rahel, als ihr zweiter Sohn Benjamin zur Welt kommt. Jakob stellt einen Stein auf ihr Grab."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 35,27–29",
+      "usfm": "GEN.35.27-GEN.35.29"
+     },
+     "text": "Er ist wieder bei seinem Vater Isaak. Als Isaak sehr alt stirbt, begraben ihn Esau und Jakob miteinander."
+    },
+    {
+     "ort": "Ägypten",
+     "breite": 30.129,
+     "laenge": 31.308,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af301ca",
+     "stelle": {
+      "text": "1Mo 45,25–46,30",
+      "usfm": "GEN.45.25-GEN.46.30"
+     },
+     "text": "Im Alter zieht er mit der ganzen Familie zu seinem Sohn Josef, den er lange für tot gehalten hat. Josef fällt ihm um den Hals und weint."
+    }
+   ]
+  },
+  {
+   "id": "W-auszug",
+   "titel": "Auszug aus Ägypten",
+   "zeit": "auszug",
+   "worum": "Gott führt Israel, die Nachkommen von Jakob, mit Mose aus der Sklaverei. Der Weg ist länger, als alle denken. Wie er endet, zeigt die Karte «Von Kadesch zum Nebo».",
+   "zeichen": [
+    "traube",
+    "wolke",
+    "palme"
+   ],
+   "unsicher": "Den genauen Weg kennt niemand. Meer, Mara, Elim und Sinai werden an verschiedenen Orten gesucht. Die gezeigte Route folgt der alten Überlieferung, nach der der Sinai im Süden der Halbinsel liegt.",
+   "hinweis": "In der Nacht vor dem Aufbruch lässt Gott in Ägypten alle Erstgeborenen sterben (2Mo 12,29–30). Erzählt wird von jener einen Nacht, nicht von heute. Schwer zu verstehen bleibt es, auch für Erwachsene.",
+   "frage": "Drei Tage lang findet Israel in der Wüste kein Wasser. Endlich ist welches da, aber es ist bitter. Was wirft Mose hinein?",
+   "antwort": "Ein Stück Holz. Gott hat es ihm gezeigt, und das Wasser wird süss.",
+   "fragestelle": {
+    "text": "2Mo 15,22–25",
+    "usfm": "EXO.15.22-EXO.15.25"
+   },
+   "stationen": [
+    {
+     "ort": "Ramses",
+     "breite": 30.799,
+     "laenge": 31.834,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a079b21",
+     "stelle": {
+      "text": "2Mo 12,11–37",
+      "usfm": "EXO.12.11-EXO.12.37"
+     },
+     "text": "Der Pharao hält Israel in der Sklaverei fest. Alle essen das Passamahl, bereit zum Aufbruch. Um Mitternacht lässt Gott die Erstgeborenen der Ägypter sterben. Da sagt der Pharao: Geht."
+    },
+    {
+     "ort": "Sukkot",
+     "breite": 30.553,
+     "laenge": 32.099,
+     "lage": "unsicher",
+     "openbible_id": "aa28709",
+     "stelle": {
+      "text": "2Mo 12,37–39",
+      "usfm": "EXO.12.37-EXO.12.39"
+     },
+     "text": "Der erste Halt. Das Brot ist flach, denn der Teig hatte keine Zeit zum Aufgehen. Viele jüdische Familien essen es bis heute am Passafest."
+    },
+    {
+     "ort": "Am Meer",
+     "breite": 30.225,
+     "laenge": 32.47,
+     "lage": "unsicher",
+     "openbible_id": "ababfd2",
+     "stelle": {
+      "text": "2Mo 14,9–31",
+      "usfm": "EXO.14.9-EXO.14.31"
+     },
+     "text": "Vor ihnen das Wasser, hinter ihnen die Streitwagen. Gott macht einen Weg durchs Meer. Dann lässt er das Wasser zurückkommen, und das Heer des Pharao ertrinkt."
+    },
+    {
+     "ort": "Mara",
+     "breite": 29.346,
+     "laenge": 32.943,
+     "lage": "unsicher",
+     "openbible_id": "ad3970d",
+     "stelle": {
+      "text": "2Mo 15,22–25",
+      "usfm": "EXO.15.22-EXO.15.25"
+     },
+     "text": "Alle haben Durst, und das Wasser hier ist bitter. Gott hilft, und sie können trinken."
+    },
+    {
+     "ort": "Elim",
+     "breite": 29.255,
+     "laenge": 32.916,
+     "lage": "unsicher",
+     "openbible_id": "a2410c1",
+     "stelle": {
+      "text": "2Mo 15,27–16,15",
+      "usfm": "EXO.15.27-EXO.16.15"
+     },
+     "text": "Zwölf Quellen und siebzig Palmen. Später liegt am Morgen etwas Feines auf dem Wüstenboden. «Was ist das?», fragen alle. Es ist Manna, Brot von Gott."
+    },
+    {
+     "ort": "Refidim",
+     "breite": 28.623,
+     "laenge": 33.88,
+     "lage": "unsicher",
+     "openbible_id": "a05ebb7",
+     "stelle": {
+      "text": "2Mo 17,1–13",
+      "usfm": "EXO.17.1-EXO.17.13"
+     },
+     "text": "Auf Gottes Wort schlägt Mose Wasser aus dem Felsen. Dann greift das Volk Amalek an. Solange Mose die Hände hochhält, ist Israel stärker. Aaron und Hur stützen ihn."
+    },
+    {
+     "ort": "Sinai",
+     "breite": 28.54,
+     "laenge": 33.973,
+     "lage": "unsicher",
+     "openbible_id": "abfba2a",
+     "stelle": {
+      "text": "2Mo 19,16–20,17",
+      "usfm": "EXO.19.16-EXO.20.17"
+     },
+     "text": "Donner, Blitze, Hörnerklang. Gott spricht die Zehn Gebote. Sie beginnen so: Ich habe dich aus der Sklaverei geführt. Er schliesst mit Israel einen Bund (2Mo 24,7–8)."
+    },
+    {
+     "ort": "Hazerot",
+     "breite": 28.897,
+     "laenge": 34.422,
+     "lage": "unsicher",
+     "openbible_id": "a1b6474",
+     "stelle": {
+      "text": "4Mo 11,35–12,15",
+      "usfm": "NUM.11.35-NUM.12.15"
+     },
+     "text": "Moses Geschwister Mirjam und Aaron stellen sich gegen ihn. Gott lässt Mirjam krank werden. Mose bittet für sie, und alle warten sieben Tage auf sie."
+    },
+    {
+     "ort": "Kadesch",
+     "breite": 30.648,
+     "laenge": 34.422,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ac2cef0",
+     "stelle": {
+      "text": "4Mo 13,23–14,34",
+      "usfm": "NUM.13.23-NUM.14.34"
+     },
+     "text": "Kundschafter bringen eine riesige Traube. Nur Kaleb und Josua machen Mut. Das Volk will umkehren. Gott sagt: Erst eure Kinder kommen ins Land, nach vierzig Jahren."
+    }
+   ]
+  },
+  {
+   "id": "W-wueste",
+   "titel": "Von Kadesch zum Nebo",
+   "zeit": "auszug",
+   "worum": "Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.",
+   "zeichen": [
+    "schlange",
+    "stab",
+    "zelt"
+   ],
+   "unsicher": "Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor ist offen.",
+   "frage": "In der Wüste singt ganz Israel ein Lied für jemanden, der gar keine Ohren hat: für den Mond, einen Brunnen oder einen Berg?",
+   "antwort": "Für einen Brunnen. «Steig auf!», singen sie ihm zu.",
+   "fragestelle": {
+    "text": "4Mo 21,17",
+    "usfm": "NUM.21.17"
+   },
+   "stationen": [
+    {
+     "ort": "Kadesch",
+     "breite": 30.648,
+     "laenge": 34.422,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ac2cef0",
+     "stelle": {
+      "text": "4Mo 20,1–11",
+      "usfm": "NUM.20.1-NUM.20.11"
+     },
+     "text": "Mirjam stirbt. Gott gibt Wasser aus dem Felsen. Mose schlägt zweimal darauf, statt mit dem Felsen zu reden."
+    },
+    {
+     "ort": "Berg Hor",
+     "breite": 30.832,
+     "laenge": 35.057,
+     "lage": "unsicher",
+     "openbible_id": "ad8027f",
+     "stelle": {
+      "text": "4Mo 20,22–29",
+      "usfm": "NUM.20.22-NUM.20.29"
+     },
+     "text": "Aaron stirbt oben auf dem Berg. Sein Sohn Eleasar trägt nun seine Priesterkleider."
+    },
+    {
+     "ort": "Berg Hor",
+     "breite": 30.832,
+     "laenge": 35.057,
+     "lage": "unsicher",
+     "openbible_id": "ad8027f",
+     "stelle": {
+      "text": "4Mo 21,4–9",
+      "usfm": "NUM.21.4-NUM.21.9"
+     },
+     "text": "Das Volk klagt über Gott und Mose. Gott schickt Schlangen, viele sterben. Wer gebissen ist und die Schlange aus Bronze ansieht, bleibt am Leben."
+    },
+    {
+     "ort": "Obot",
+     "breite": 30.617,
+     "laenge": 35.19,
+     "lage": "unsicher",
+     "openbible_id": "a0ef1e1",
+     "stelle": {
+      "text": "4Mo 21,10–11",
+      "usfm": "NUM.21.10-NUM.21.11"
+     },
+     "text": "Nach den Schlangen stellt Israel hier die Zelte auf. Erst das nächste Lager liegt bei Moab."
+    },
+    {
+     "ort": "Arnon",
+     "breite": 31.466,
+     "laenge": 35.573,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a4cc324",
+     "stelle": {
+      "text": "4Mo 21,13",
+      "usfm": "NUM.21.13"
+     },
+     "text": "Der Fluss ist die Grenze zwischen Moab und den Amoritern."
+    },
+    {
+     "ort": "Jahaz",
+     "breite": 31.588,
+     "laenge": 35.908,
+     "lage": "unsicher",
+     "openbible_id": "ad9b1cd",
+     "stelle": {
+      "text": "4Mo 21,23",
+      "usfm": "NUM.21.23"
+     },
+     "text": "König Sihon lässt Israel nicht durch und wird besiegt."
+    },
+    {
+     "ort": "Edrei",
+     "breite": 32.625,
+     "laenge": 36.106,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aaa6f7a",
+     "stelle": {
+      "text": "4Mo 21,33–35",
+      "usfm": "NUM.21.33-NUM.21.35"
+     },
+     "text": "Auch König Og von Baschan wird besiegt. Von seinen Leuten überlebt niemand."
+    },
+    {
+     "ort": "Schittim",
+     "breite": 31.84,
+     "laenge": 35.674,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af64fb3",
+     "stelle": {
+      "text": "4Mo 25,1–3",
+      "usfm": "NUM.25.1-NUM.25.3"
+     },
+     "text": "Das letzte Lager vor dem Jordan. Viele verehren hier den Baal von Peor, und Tausende sterben an einer Plage (4Mo 25,9)."
+    },
+    {
+     "ort": "Berg Nebo",
+     "breite": 31.749,
+     "laenge": 35.744,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ab5bd29",
+     "stelle": {
+      "text": "5Mo 34,1–6",
+      "usfm": "DEU.34.1-DEU.34.6"
+     },
+     "text": "Gott zeigt Mose das ganze Land. Hinein darf er nicht. Mose stirbt, und niemand kennt sein Grab."
+    }
+   ]
+  },
+  {
    "id": "W-landnahme",
    "titel": "Israel kommt ins Land",
+   "zeit": "richter",
    "worum": "Mit Josua über den Jordan. Das Buch erzählt auch, dass Israel auf Gottes Befehl die Menschen ganzer Städte tötet. Das ist schwer zu verstehen. Viele Kanaaniter bleiben aber im Land (Jos 17,12–13; Ri 1,27–33).",
+   "zeichen": [
+    "mauer",
+    "stein",
+    "horn"
+   ],
    "unsicher": "Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt. Auch die Stelle am Jordan ist nur ungefähr bekannt.",
+   "frage": "Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen?",
+   "antwort": "Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los.",
+   "fragestelle": {
+    "text": "Jos 14,7–12",
+    "usfm": "JOS.14.7-JOS.14.12"
+   },
    "stationen": [
     {
      "ort": "Schittim",
@@ -178,151 +777,117 @@
      },
      "text": "Das Volk verspricht, Gott zu dienen. Josua stellt einen grossen Stein auf, der alles gehört hat."
     }
-   ],
-   "frage": "Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen?",
-   "antwort": "Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los.",
-   "fragestelle": {
-    "text": "Jos 14,7–12",
-    "usfm": "JOS.14.7-JOS.14.12"
-   },
-   "zeichen": [
-    "mauer",
-    "stein",
-    "horn"
    ]
   },
   {
-   "id": "W-wueste",
-   "titel": "Von Kadesch zum Nebo",
-   "worum": "Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.",
-   "unsicher": "Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor ist offen.",
+   "id": "W-rut",
+   "titel": "Rut geht mit",
+   "zeit": "richter",
+   "worum": "Eine junge Witwe verlässt ihre Heimat, weil sie ihre Schwiegermutter nicht allein lassen will.",
+   "zeichen": [
+    "aehre",
+    "traene",
+    "kind"
+   ],
+   "unsicher": "Moab ist ein ganzes Land. Wo die Familie dort lebt, sagt der Text nicht.",
+   "frage": "Rut sammelt Ähren auf dem Feld von Boas. Was sagt Boas seinen Leuten, damit sie mehr findet?",
+   "antwort": "Sie sollen Halme aus den Bündeln ziehen und für Rut liegen lassen.",
+   "fragestelle": {
+    "text": "Rut 2,15–16",
+    "usfm": "RUT.2.15-RUT.2.16"
+   },
    "stationen": [
     {
-     "ort": "Kadesch",
-     "breite": 30.648,
-     "laenge": 34.422,
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
      "lage": "wahrscheinlich",
-     "openbible_id": "ac2cef0",
+     "openbible_id": "a112427",
      "stelle": {
-      "text": "4Mo 20,1–11",
-      "usfm": "NUM.20.1-NUM.20.11"
+      "text": "Rut 1,1–2",
+      "usfm": "RUT.1.1-RUT.1.2"
      },
-     "text": "Mirjam stirbt. Gott gibt Wasser aus dem Felsen. Mose schlägt zweimal darauf, statt mit dem Felsen zu reden."
+     "text": "In Betlehem herrscht Hunger. Noomi zieht mit ihrem Mann und zwei Söhnen fort, in ein fremdes Land."
     },
     {
-     "ort": "Berg Hor",
-     "breite": 30.832,
-     "laenge": 35.057,
-     "lage": "unsicher",
-     "openbible_id": "ad8027f",
-     "stelle": {
-      "text": "4Mo 20,22–29",
-      "usfm": "NUM.20.22-NUM.20.29"
-     },
-     "text": "Aaron stirbt oben auf dem Berg. Sein Sohn Eleasar trägt nun seine Priesterkleider."
-    },
-    {
-     "ort": "Berg Hor",
-     "breite": 30.832,
-     "laenge": 35.057,
-     "lage": "unsicher",
-     "openbible_id": "ad8027f",
-     "stelle": {
-      "text": "4Mo 21,4–9",
-      "usfm": "NUM.21.4-NUM.21.9"
-     },
-     "text": "Das Volk klagt über Gott und Mose. Gott schickt Schlangen, viele sterben. Wer gebissen ist und die Schlange aus Bronze ansieht, bleibt am Leben."
-    },
-    {
-     "ort": "Obot",
-     "breite": 30.617,
-     "laenge": 35.19,
-     "lage": "unsicher",
-     "openbible_id": "a0ef1e1",
-     "stelle": {
-      "text": "4Mo 21,10–11",
-      "usfm": "NUM.21.10-NUM.21.11"
-     },
-     "text": "Nach den Schlangen stellt Israel hier die Zelte auf. Erst das nächste Lager liegt bei Moab."
-    },
-    {
-     "ort": "Arnon",
-     "breite": 31.466,
-     "laenge": 35.573,
+     "ort": "Moab",
+     "breite": 31.181,
+     "laenge": 35.701,
      "lage": "wahrscheinlich",
-     "openbible_id": "a4cc324",
+     "openbible_id": "aa0b1d6",
      "stelle": {
-      "text": "4Mo 21,13",
-      "usfm": "NUM.21.13"
+      "text": "Rut 1,3–14",
+      "usfm": "RUT.1.3-RUT.1.14"
      },
-     "text": "Der Fluss ist die Grenze zwischen Moab und den Amoritern."
+     "text": "Die Söhne heiraten Orpa und Rut. Dann sterben Noomis Mann und beide Söhne. Drei Frauen bleiben zurück. Noomi will wieder heim."
     },
     {
-     "ort": "Jahaz",
-     "breite": 31.588,
-     "laenge": 35.908,
-     "lage": "unsicher",
-     "openbible_id": "ad9b1cd",
-     "stelle": {
-      "text": "4Mo 21,23",
-      "usfm": "NUM.21.23"
-     },
-     "text": "König Sihon lässt Israel nicht durch und wird besiegt."
-    },
-    {
-     "ort": "Edrei",
-     "breite": 32.625,
-     "laenge": 36.106,
+     "ort": "Moab",
+     "breite": 31.181,
+     "laenge": 35.701,
      "lage": "wahrscheinlich",
-     "openbible_id": "aaa6f7a",
+     "openbible_id": "aa0b1d6",
      "stelle": {
-      "text": "4Mo 21,33–35",
-      "usfm": "NUM.21.33-NUM.21.35"
+      "text": "Rut 1,8–18",
+      "usfm": "RUT.1.8-RUT.1.18"
      },
-     "text": "Auch König Og von Baschan wird besiegt. Von seinen Leuten überlebt niemand."
+     "text": "«Kehrt um», sagt Noomi unterwegs. Orpa weint und geht zurück. Rut bleibt: Wo du hingehst, gehe ich auch hin. Dein Volk ist mein Volk, dein Gott ist mein Gott."
     },
     {
-     "ort": "Schittim",
-     "breite": 31.84,
-     "laenge": 35.674,
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
      "lage": "wahrscheinlich",
-     "openbible_id": "af64fb3",
+     "openbible_id": "a112427",
      "stelle": {
-      "text": "4Mo 25,1–3",
-      "usfm": "NUM.25.1-NUM.25.3"
+      "text": "Rut 1,19–2,12",
+      "usfm": "RUT.1.19-RUT.2.12"
      },
-     "text": "Das letzte Lager vor dem Jordan. Viele verehren hier den Baal von Peor, und Tausende sterben an einer Plage (4Mo 25,9)."
+     "text": "Die Gerstenernte beginnt. Rut sammelt liegen gebliebene Ähren auf dem Feld von Boas. Er sagt: Bleib hier, und trink, wenn du Durst hast."
     },
     {
-     "ort": "Berg Nebo",
-     "breite": 31.749,
-     "laenge": 35.744,
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
      "lage": "wahrscheinlich",
-     "openbible_id": "ab5bd29",
+     "openbible_id": "a112427",
      "stelle": {
-      "text": "5Mo 34,1–6",
-      "usfm": "DEU.34.1-DEU.34.6"
+      "text": "Rut 3,1–13",
+      "usfm": "RUT.3.1-RUT.3.13"
      },
-     "text": "Gott zeigt Mose das ganze Land. Hinein darf er nicht. Mose stirbt, und niemand kennt sein Grab."
+     "text": "Nachts auf der Dreschtenne fragt Rut, ob Boas sie heiratet und für sie und Noomi sorgt. Er sagt: Fürchte dich nicht, ich kümmere mich darum."
+    },
+    {
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a112427",
+     "stelle": {
+      "text": "Rut 4,13–17",
+      "usfm": "RUT.4.13-RUT.4.17"
+     },
+     "text": "Rut und Boas heiraten, und Gott schenkt ihnen ein Kind: Obed. Noomi nimmt ihn auf den Schoss. Er wird der Grossvater von König David."
     }
-   ],
-   "frage": "In der Wüste singt ganz Israel ein Lied für jemanden, der gar keine Ohren hat: für den Mond, einen Brunnen oder einen Berg?",
-   "antwort": "Für einen Brunnen. «Steig auf!», singen sie ihm zu.",
-   "fragestelle": {
-    "text": "4Mo 21,17",
-    "usfm": "NUM.21.17"
-   },
-   "zeichen": [
-    "schlange",
-    "stab",
-    "zelt"
    ]
   },
   {
    "id": "W-samuel",
    "titel": "Samuel",
+   "zeit": "koenige",
    "worum": "Vom Kind im Heiligtum zum letzten Richter. Jedes Jahr zieht er durch dieselben Städte.",
+   "zeichen": [
+    "ohr",
+    "gewitter",
+    "horn"
+   ],
    "unsicher": "Rama, Gilgal und Mizpa sind nicht sicher bestimmt.",
+   "frage": "Der Prophet Samuel kommt unangemeldet nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd?",
+   "antwort": "Zitternd. Sie fragen sofort, ob er in Frieden kommt.",
+   "fragestelle": {
+    "text": "1Sam 16,4",
+    "usfm": "1SA.16.4"
+   },
    "stationen": [
     {
      "ort": "Rama",
@@ -420,24 +985,331 @@
      },
      "text": "Sieben Söhne von Isai schaut er an, keiner ist es. Dann holt man David von den Schafen, und Samuel salbt ihn."
     }
-   ],
-   "frage": "Der Prophet Samuel kommt unangemeldet nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd?",
-   "antwort": "Zitternd. Sie fragen sofort, ob er in Frieden kommt.",
-   "fragestelle": {
-    "text": "1Sam 16,4",
-    "usfm": "1SA.16.4"
-   },
+   ]
+  },
+  {
+   "id": "W-david",
+   "titel": "David auf der Flucht",
+   "zeit": "koenige",
+   "worum": "David ist schon zum König gesalbt. Aber noch regiert Saul. Er ist eifersüchtig und will David töten (1Sam 18,6–11).",
    "zeichen": [
-    "ohr",
-    "gewitter",
-    "horn"
+    "harfe",
+    "berg",
+    "brot"
+   ],
+   "unsicher": "Rama, Nob und Ziklag sind nicht sicher bestimmt. Auch die Höhle von Adullam kennt man nicht genau.",
+   "hinweis": "Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4). Geht es dir schlecht, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "frage": "Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört?",
+   "antwort": "Dem Riesen Goliat. David hat ihn besiegt. «So eines gibt es nicht noch einmal», sagt er.",
+   "fragestelle": {
+    "text": "1Sam 21,9–10",
+    "usfm": "1SA.21.8-1SA.21.9"
+   },
+   "stationen": [
+    {
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a112427",
+     "stelle": {
+      "text": "1Sam 16,1–13",
+      "usfm": "1SA.16.1-1SA.16.13"
+     },
+     "text": "Gott schickt den Propheten Samuel nach Betlehem. Sieben Brüder gehen an ihm vorbei, keiner ist es. Der jüngste hütet noch die Schafe: David. Ihn salbt er zum König."
+    },
+    {
+     "ort": "Rama",
+     "breite": 31.854,
+     "laenge": 35.232,
+     "lage": "unsicher",
+     "openbible_id": "a90f6e1",
+     "stelle": {
+      "text": "1Sam 19,9–18",
+      "usfm": "1SA.19.9-1SA.19.18"
+     },
+     "text": "Während David Harfe spielt, wirft Saul den Speer nach ihm. Nachts lässt Davids Frau Michal ihn aus dem Fenster hinunter. Er flieht zu Samuel."
+    },
+    {
+     "ort": "Nob",
+     "breite": 31.793,
+     "laenge": 35.244,
+     "lage": "unsicher",
+     "openbible_id": "afdda14",
+     "stelle": {
+      "text": "1Sam 21,2–10",
+      "usfm": "1SA.21.1-1SA.21.9"
+     },
+     "text": "Der Priester Ahimelech gibt ihm heiliges Brot und das Schwert von Goliat. Dafür lässt Saul später die ganze Stadt töten. Nur ein Sohn entkommt (1Sam 22,16–20)."
+    },
+    {
+     "ort": "Gat",
+     "breite": 31.7,
+     "laenge": 34.847,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a18873f",
+     "stelle": {
+      "text": "1Sam 21,11–16",
+      "usfm": "1SA.21.10-1SA.21.15"
+     },
+     "text": "Bei den Philistern, Israels Feinden, erkennt man ihn. Da tut er, als habe er den Verstand verloren, kritzelt ans Tor und sabbert in den Bart. So kommt er davon."
+    },
+    {
+     "ort": "Adullam",
+     "breite": 31.652,
+     "laenge": 35.002,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af82614",
+     "stelle": {
+      "text": "1Sam 22,1–2",
+      "usfm": "1SA.22.1-1SA.22.2"
+     },
+     "text": "In einer Höhle sammeln sich 400 Männer um ihn. Viele haben Schulden oder Sorgen."
+    },
+    {
+     "ort": "Moab",
+     "breite": 31.181,
+     "laenge": 35.701,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aa0b1d6",
+     "stelle": {
+      "text": "1Sam 22,3–4",
+      "usfm": "1SA.22.3-1SA.22.4"
+     },
+     "text": "Er bringt seine Eltern beim König von Moab in Sicherheit. Aus Moab kam einst seine Urgrossmutter Rut (Rut 4,13–17)."
+    },
+    {
+     "ort": "Wüste Sif",
+     "breite": 31.475,
+     "laenge": 35.135,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a50057d",
+     "stelle": {
+      "text": "1Sam 23,14–18",
+      "usfm": "1SA.23.14-1SA.23.18"
+     },
+     "text": "Jonatan, Sauls Sohn und Davids Freund, kommt zu ihm und macht ihm Mut: Fürchte dich nicht. Du wirst König. Die beiden schliessen vor Gott einen Bund."
+    },
+    {
+     "ort": "En-Gedi",
+     "breite": 31.45,
+     "laenge": 35.383,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a51df0e",
+     "stelle": {
+      "text": "1Sam 24,1–8",
+      "usfm": "1SA.23.29-1SA.24.7"
+     },
+     "text": "Saul muss mal und geht in eine Höhle. Ausgerechnet dort versteckt sich David. Er tut ihm nichts und schneidet nur einen Zipfel vom Mantel ab."
+    },
+    {
+     "ort": "Maon",
+     "breite": 31.409,
+     "laenge": 35.134,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a6845b1",
+     "stelle": {
+      "text": "1Sam 25,2–35",
+      "usfm": "1SA.25.2-1SA.25.35"
+     },
+     "text": "Der reiche Nabal gibt David nichts ab. Da will David alle Männer in seinem Haus töten. Nabals Frau Abigajil bringt Brot und Feigenkuchen und hält ihn auf."
+    },
+    {
+     "ort": "Ziklag",
+     "breite": 31.391,
+     "laenge": 34.682,
+     "lage": "unsicher",
+     "openbible_id": "a0ed7ff",
+     "stelle": {
+      "text": "1Sam 27,1–12",
+      "usfm": "1SA.27.1-1SA.27.12"
+     },
+     "text": "Er lebt über ein Jahr bei den Philistern. Von hier aus überfällt er Dörfer, tötet die Menschen und lügt den König an."
+    },
+    {
+     "ort": "Berge von Gilboa",
+     "breite": 32.434,
+     "laenge": 35.414,
+     "lage": "wahrscheinlich",
+     "openbible_id": "acf57c5",
+     "stelle": {
+      "text": "1Sam 31,1–6",
+      "usfm": "1SA.31.1-1SA.31.6"
+     },
+     "text": "Im Kampf gegen die Philister sterben König Saul und drei seiner Söhne, auch Davids Freund Jonatan."
+    },
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "2Sam 1,17–2,4",
+      "usfm": "2SA.1.17-2SA.2.4"
+     },
+     "text": "David singt ein Klagelied für Saul und Jonatan. Dann salben ihn die Leute von Juda zum König."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "2Sam 5,1–9",
+      "usfm": "2SA.5.1-2SA.5.9"
+     },
+     "text": "Alle Stämme Israels wollen David jetzt zum König. Er erobert Jerusalem, zieht in die Burg und nennt sie Stadt Davids."
+    }
+   ]
+  },
+  {
+   "id": "W-elija",
+   "titel": "Elija, mutig und müde",
+   "zeit": "zwei",
+   "worum": "Ein Prophet, der es mit einem König aufnimmt und dann nicht mehr kann.",
+   "zeichen": [
+    "vogel",
+    "feuer",
+    "brot"
+   ],
+   "unsicher": "Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umstritten. Auch der Bach Kerit und Abel-Mehola sind nicht sicher bestimmt.",
+   "hinweis": "Elija möchte einmal nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "frage": "Elischa pflügt mit vielen Ochsen. Womit macht Elija ihm im Vorbeigehen klar: Du kommst mit?",
+   "antwort": "Er wirft ihm seinen Mantel über.",
+   "fragestelle": {
+    "text": "1Kön 19,19–21",
+    "usfm": "1KI.19.19-1KI.19.21"
+   },
+   "stationen": [
+    {
+     "ort": "Bach Kerit",
+     "breite": 32.395,
+     "laenge": 35.591,
+     "lage": "unsicher",
+     "openbible_id": "aa7bee8",
+     "stelle": {
+      "text": "1Kön 17,1–6",
+      "usfm": "1KI.17.1-1KI.17.6"
+     },
+     "text": "Elija sagt zu König Ahab: Es wird nicht mehr regnen. Gott versteckt Elija hier am Bach, und Raben bringen ihm morgens und abends Brot und Fleisch."
+    },
+    {
+     "ort": "Sarepta",
+     "breite": 33.457,
+     "laenge": 35.296,
+     "lage": "wahrscheinlich",
+     "herkunft": "Lage des heutigen Orts",
+     "stelle": {
+      "text": "1Kön 17,8–24",
+      "usfm": "1KI.17.8-1KI.17.24"
+     },
+     "text": "Eine Witwe teilt ihr letztes Brot mit ihm. Das Mehl geht nicht mehr aus. Ihr Sohn stirbt, und Gott gibt ihm das Leben zurück."
+    },
+    {
+     "ort": "Karmel",
+     "breite": 32.672,
+     "laenge": 35.023,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a3e21c6",
+     "stelle": {
+      "text": "1Kön 18,20–40",
+      "usfm": "1KI.18.20-1KI.18.40"
+     },
+     "text": "Wer ist Gott, Baal oder der HERR? Die Propheten von Baal rufen stundenlang, nichts geschieht. Elija betet, und Feuer fällt vom Himmel. Danach tötet er sie."
+    },
+    {
+     "ort": "Jesreel",
+     "breite": 32.558,
+     "laenge": 35.328,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae0bf4a",
+     "stelle": {
+      "text": "1Kön 18,41–46",
+      "usfm": "1KI.18.41-1KI.18.46"
+     },
+     "text": "Zuerst eine Wolke über dem Meer, so klein wie eine Hand. Dann schüttet es, und Elija rennt dem Wagen des Königs voraus bis nach Jesreel."
+    },
+    {
+     "ort": "Beer-Seba",
+     "breite": 31.245,
+     "laenge": 34.841,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ad2f6c2",
+     "stelle": {
+      "text": "1Kön 19,1–8",
+      "usfm": "1KI.19.1-1KI.19.8"
+     },
+     "text": "Königin Isebel will ihn töten. In der Wüste will Elija nicht mehr leben. Er schläft ein, und ein Engel bringt ihm Brot und Wasser."
+    },
+    {
+     "ort": "Horeb",
+     "breite": 28.54,
+     "laenge": 33.973,
+     "lage": "unsicher",
+     "openbible_id": "a9bb03e",
+     "stelle": {
+      "text": "1Kön 19,8–18",
+      "usfm": "1KI.19.8-1KI.19.18"
+     },
+     "text": "Sturm, Erdbeben, Feuer: Der HERR ist nicht darin. Dann ein ganz leiser Ton. Elija meint, er sei allein. Gott sagt: Siebentausend halten noch zu mir."
+    },
+    {
+     "ort": "Abel-Mehola",
+     "breite": 32.374,
+     "laenge": 35.561,
+     "lage": "unsicher",
+     "openbible_id": "a5a1bdd",
+     "stelle": {
+      "text": "1Kön 19,16–21",
+      "usfm": "1KI.19.16-1KI.19.21"
+     },
+     "text": "Elischa pflügt hier. Er schlachtet zwei Ochsen, kocht sie über dem Holz vom Joch, gibt allen zu essen und geht mit Elija."
+    },
+    {
+     "ort": "Jericho",
+     "breite": 31.872,
+     "laenge": 35.445,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a231f80",
+     "stelle": {
+      "text": "2Kön 2,1–6",
+      "usfm": "2KI.2.1-2KI.2.6"
+     },
+     "text": "Dreimal sagt Elija: Bleib hier. Dreimal antwortet Elischa: Ich verlasse dich nicht. So gehen sie den letzten Weg miteinander."
+    },
+    {
+     "ort": "Jordan",
+     "breite": 31.761,
+     "laenge": 35.558,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae686c9",
+     "stelle": {
+      "text": "2Kön 2,7–13",
+      "usfm": "2KI.2.7-2KI.2.13"
+     },
+     "text": "Ein Wagen und Pferde aus Feuer erscheinen, und Gott holt Elija im Sturm in den Himmel. Sein Mantel bleibt liegen. Elischa hebt ihn auf."
+    }
    ]
   },
   {
    "id": "W-elischa",
    "titel": "Elischa",
+   "zeit": "zwei",
    "worum": "Er hilft einer Mutter, einem fremden General und sogar den Feinden.",
+   "zeichen": [
+    "mantel",
+    "topf",
+    "feuer"
+   ],
    "unsicher": "Die Lage von Gilgal und Abel-Mehola ist unsicher. Wo Naaman im Jordan badet, sagt der Text nicht. Die Geschichten stehen nicht sicher in zeitlicher Folge.",
+   "frage": "Der kranke König von Damaskus schickt Elischa Geschenke. Wie viele Kamele tragen sie: vier, vierzig oder vierhundert?",
+   "antwort": "Vierzig Kamele, voll mit dem Besten aus Damaskus.",
+   "fragestelle": {
+    "text": "2Kön 8,9",
+    "usfm": "2KI.8.9"
+   },
    "stationen": [
     {
      "ort": "Abel-Mehola",
@@ -535,24 +1407,106 @@
      },
      "text": "Gott zeigt Elischa, was Hasaël als König Israel antun wird. Da weint Elischa."
     }
-   ],
-   "frage": "Der kranke König von Damaskus schickt Elischa Geschenke. Wie viele Kamele tragen sie: vier, vierzig oder vierhundert?",
-   "antwort": "Vierzig Kamele, voll mit dem Besten aus Damaskus.",
-   "fragestelle": {
-    "text": "2Kön 8,9",
-    "usfm": "2KI.8.9"
-   },
+   ]
+  },
+  {
+   "id": "W-jona",
+   "titel": "Jonas Umweg",
+   "zeit": "zwei",
+   "worum": "Gott schickt Jona nach Ninive. Jona geht genau in die andere Richtung.",
    "zeichen": [
-    "mantel",
-    "topf",
-    "feuer"
+    "schiff",
+    "fisch",
+    "haeuser"
+   ],
+   "unsicher": "Tarschisch sucht man meist im Süden von Spanien. Wo der Fisch Jona an Land bringt, sagt der Text nicht.",
+   "hinweis": "Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "frage": "«Werft mich ins Meer, dann wird es still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst?",
+   "antwort": "Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein.",
+   "fragestelle": {
+    "text": "Jona 1,12–15",
+    "usfm": "JON.1.12-JON.1.15"
+   },
+   "stationen": [
+    {
+     "ort": "Gat-Hefer",
+     "breite": 32.738,
+     "laenge": 35.32,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ac51cec",
+     "stelle": {
+      "text": "2Kön 14,25",
+      "usfm": "2KI.14.25"
+     },
+     "text": "Hier ist der Prophet Jona daheim. Gott sagt zu ihm: Geh in die grosse Stadt Ninive, denn dort geschieht viel Böses (Jona 1,1–2)."
+    },
+    {
+     "ort": "Jafo",
+     "breite": 32.054,
+     "laenge": 34.753,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae023a9",
+     "stelle": {
+      "text": "Jona 1,1–3",
+      "usfm": "JON.1.1-JON.1.3"
+     },
+     "text": "Im Hafen findet er ein Schiff und steigt ein. Er will weg von Gott."
+    },
+    {
+     "ort": "Tarschisch",
+     "breite": 37.272,
+     "laenge": -6.944,
+     "lage": "unsicher",
+     "openbible_id": "a5f43dd",
+     "stelle": {
+      "text": "Jona 1,4–2,11",
+      "usfm": "JON.1.4-JON.2.10"
+     },
+     "text": "Hier kommt er nie an. Gott schickt einen Sturm, und Jona wird ins Meer geworfen. Ein grosser Fisch verschluckt ihn und spuckt ihn nach drei Tagen an Land."
+    },
+    {
+     "ort": "Ninive",
+     "breite": 36.359,
+     "laenge": 43.153,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a70fd5d",
+     "stelle": {
+      "text": "Jona 3,1–10",
+      "usfm": "JON.3.1-JON.3.10"
+     },
+     "text": "Jetzt geht er doch. Die ganze Stadt kehrt um. Sogar Rinder und Schafe sollen Trauerkleider tragen. Gott verschont die Stadt."
+    },
+    {
+     "ort": "Vor der Stadt",
+     "breite": 36.359,
+     "laenge": 43.153,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a70fd5d",
+     "stelle": {
+      "text": "Jona 4,1–11",
+      "usfm": "JON.4.1-JON.4.11"
+     },
+     "text": "Jona ist wütend, weil Gott die Stadt verschont. Er sitzt draussen unter einer Pflanze. Gott fragt ihn: Soll mir Ninive nicht leidtun? Damit endet das Buch."
+    }
    ]
   },
   {
    "id": "W-nordreich",
    "titel": "Das Nordreich wird verschleppt",
+   "zeit": "zwei",
    "worum": "Um 722 v. Chr. erobert Assyrien Samaria, die Hauptstadt des Nordreichs Israel. Viele Menschen werden weit weggebracht, fremde werden dafür angesiedelt.",
+   "zeichen": [
+    "weg",
+    "loewe",
+    "wasser"
+   ],
    "unsicher": "Den Weg nennt der Text nicht. Die Lage von Halach ist nur ungefähr bekannt.",
+   "frage": "Die neuen Siedler in Samarien ehren jetzt Israels Gott. Was machen sie mit ihren alten Göttern: vergraben, verkaufen oder behalten?",
+   "antwort": "Behalten. Sie dienen einfach beiden.",
+   "fragestelle": {
+    "text": "2Kön 17,33",
+    "usfm": "2KI.17.33"
+   },
    "stationen": [
     {
      "ort": "Samaria",
@@ -626,24 +1580,669 @@
      },
      "text": "Die neuen Siedler wohnen nun in den Städten Samariens. Ein verschleppter Priester kommt zurück und lehrt sie, Gott zu ehren."
     }
-   ],
-   "frage": "Die neuen Siedler in Samarien ehren jetzt Israels Gott. Was machen sie mit ihren alten Göttern: vergraben, verkaufen oder behalten?",
-   "antwort": "Behalten. Sie dienen einfach beiden.",
-   "fragestelle": {
-    "text": "2Kön 17,33",
-    "usfm": "2KI.17.33"
-   },
+   ]
+  },
+  {
+   "id": "W-heimkehr",
+   "titel": "Nach Babylon und wieder heim",
+   "zeit": "exil",
+   "worum": "Babylon zerstört Jerusalem und führt viele Menschen fort. Der Prophet Jeremia schreibt ihnen: Gott bringt euch zurück (Jer 29,10–14). Jahrzehnte später dürfen sie heim.",
    "zeichen": [
-    "weg",
-    "loewe",
-    "wasser"
+    "mauer",
+    "traene",
+    "wegweiser"
+   ],
+   "unsicher": "Welchen Weg sie nahmen, sagt der Text kaum. Üblich war der Bogen dem Euphrat entlang.",
+   "hinweis": "Dieser Weg erzählt von Krieg und Vertreibung. In Ribla werden die Söhne des Königs getötet, und er wird blind gemacht (2Kön 25,7). Psalm 137 endet mit einem schlimmen Rachewunsch (Vers 9). Am Schluss bauen Menschen ihre Stadt wieder auf.",
+   "frage": "Nehemia bringt dem König den Wein, wie immer. Woran merkt der König, dass etwas nicht stimmt?",
+   "antwort": "An seinem Gesicht. So traurig war Nehemia vor ihm noch nie.",
+   "fragestelle": {
+    "text": "Neh 2,1–2",
+    "usfm": "NEH.2.1-NEH.2.2"
+   },
+   "stationen": [
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "2Kön 24,10–14",
+      "usfm": "2KI.24.10-2KI.24.14"
+     },
+     "text": "König Nebukadnezzar von Babylon belagert die Stadt und führt Tausende fort."
+    },
+    {
+     "ort": "Babylon",
+     "breite": 32.543,
+     "laenge": 44.422,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a217d18",
+     "stelle": {
+      "text": "2Kön 24,8–16",
+      "usfm": "2KI.24.8-2KI.24.16"
+     },
+     "text": "Auch König Jojachin muss mit. Er ist achtzehn und war gerade drei Monate König. Mit ihm gehen seine Mutter und viele Handwerker."
+    },
+    {
+     "ort": "Ribla",
+     "breite": 34.46,
+     "laenge": 36.573,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ab2bde8",
+     "stelle": {
+      "text": "2Kön 24,20–25,7",
+      "usfm": "2KI.24.20-2KI.25.7"
+     },
+     "text": "Zidkija, der letzte König von Juda, hat sich gegen Babylon gestellt. Hier lässt Nebukadnezzar Zidkijas Söhne töten und ihn selbst blind machen."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "2Kön 25,8–12",
+      "usfm": "2KI.25.8-2KI.25.12"
+     },
+     "text": "Die Babylonier verbrennen den Tempel und reissen die Mauern ein. Nur wenige Arme bleiben im Land."
+    },
+    {
+     "ort": "Babylon",
+     "breite": 32.543,
+     "laenge": 44.422,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a217d18",
+     "stelle": {
+      "text": "Ps 137,1–4",
+      "usfm": "PSA.137.1-PSA.137.4"
+     },
+     "text": "An den Flüssen von Babylon sitzen sie und weinen. Ihre Harfen hängen sie an die Bäume. Wie soll man hier Lieder singen?"
+    },
+    {
+     "ort": "Babylon",
+     "breite": 32.543,
+     "laenge": 44.422,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a217d18",
+     "stelle": {
+      "text": "Esra 1,1–11",
+      "usfm": "EZR.1.1-EZR.1.11"
+     },
+     "text": "Jetzt regiert König Kyrus von Persien. Gott bewegt ihn: Wer will, darf heimkehren und den Tempel bauen. Kyrus gibt die geraubten Gefässe zurück."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Esra 3,7–13",
+      "usfm": "EZR.3.7-EZR.3.13"
+     },
+     "text": "Sie legen den Grund für den neuen Tempel. Viele jubeln. Die Alten, die den ersten noch gesehen haben, weinen laut. Man kann beides nicht unterscheiden."
+    },
+    {
+     "ort": "Susa",
+     "breite": 32.189,
+     "laenge": 48.258,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a033b84",
+     "stelle": {
+      "text": "Neh 1,1–2,6",
+      "usfm": "NEH.1.1-NEH.2.6"
+     },
+     "text": "Viele Jahre später bringt Nehemia hier dem Perserkönig den Wein. Er hört, dass Jerusalems Mauer in Trümmern liegt, weint und betet. Der König lässt ihn gehen."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Neh 2,11–18",
+      "usfm": "NEH.2.11-NEH.2.18"
+     },
+     "text": "In der Nacht reitet Nehemia der kaputten Mauer entlang. Dann sagen alle: Wir bauen. Nach 52 Tagen ist die Mauer fertig (Neh 6,15)."
+    }
+   ]
+  },
+  {
+   "id": "W-maria",
+   "titel": "Marias Weg",
+   "zeit": "jesus",
+   "worum": "Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an dabei.",
+   "zeichen": [
+    "herz",
+    "kind",
+    "krug"
+   ],
+   "unsicher": "Wo Elisabet wohnt, sagt Lukas nicht. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander.",
+   "frage": "Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria zur Tür hereinkommt?",
+   "antwort": "Das Kind in Elisabets Bauch.",
+   "fragestelle": {
+    "text": "Lk 1,39–44",
+    "usfm": "LUK.1.39-LUK.1.44"
+   },
+   "stationen": [
+    {
+     "ort": "Nazaret",
+     "breite": 32.702,
+     "laenge": 35.298,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af5884f",
+     "stelle": {
+      "text": "Lk 1,26–38",
+      "usfm": "LUK.1.26-LUK.1.38"
+     },
+     "text": "Der Engel Gabriel sagt: Fürchte dich nicht, Maria. Du wirst einen Sohn bekommen, den Sohn Gottes. Sie fragt nach. Dann sagt sie: So soll es geschehen."
+    },
+    {
+     "ort": "Bergland von Judäa",
+     "breite": 31.767,
+     "laenge": 35.163,
+     "lage": "unsicher",
+     "stelle": {
+      "text": "Lk 1,39–56",
+      "usfm": "LUK.1.39-LUK.1.56"
+     },
+     "text": "Sie besucht Elisabet, die auch ein Kind erwartet. Maria singt: Gott stösst Mächtige vom Thron und gibt den Hungrigen gute Dinge."
+    },
+    {
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a112427",
+     "stelle": {
+      "text": "Lk 2,1–20",
+      "usfm": "LUK.2.1-LUK.2.20"
+     },
+     "text": "Hier kommt Jesus zur Welt. Hirten erzählen, was die Engel gesagt haben. Maria behält alles in ihrem Herzen und denkt darüber nach."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Lk 2,22–35",
+      "usfm": "LUK.2.22-LUK.2.35"
+     },
+     "text": "Im Tempel nimmt der alte Simeon das Kind in die Arme und lobt Gott. Zu Maria sagt er, dass es ihr noch sehr wehtun wird."
+    },
+    {
+     "ort": "Ägypten",
+     "breite": 30.129,
+     "laenge": 31.308,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af301ca",
+     "stelle": {
+      "text": "Mt 2,13–15",
+      "usfm": "MAT.2.13-MAT.2.15"
+     },
+     "text": "König Herodes will das Kind töten. Ein Engel warnt Josef im Traum. Noch in der Nacht fliehen sie zu dritt hierher."
+    },
+    {
+     "ort": "Nazaret",
+     "breite": 32.702,
+     "laenge": 35.298,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af5884f",
+     "stelle": {
+      "text": "Mt 2,19–23",
+      "usfm": "MAT.2.19-MAT.2.23"
+     },
+     "text": "Herodes ist tot, und sie können zurück. In Nazaret wächst Jesus auf."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Lk 2,41–51",
+      "usfm": "LUK.2.41-LUK.2.51"
+     },
+     "text": "Drei Tage suchen Maria und Josef ihren zwölfjährigen Sohn. Endlich finden sie ihn im Tempel. «Kind, warum hast du uns das angetan?», fragt Maria."
+    },
+    {
+     "ort": "Kana",
+     "breite": 32.822,
+     "laenge": 35.303,
+     "lage": "unsicher",
+     "openbible_id": "a031bda",
+     "stelle": {
+      "text": "Joh 2,1–11",
+      "usfm": "JHN.2.1-JHN.2.11"
+     },
+     "text": "An einer Hochzeit geht der Wein aus. Maria sagt es Jesus, und den Dienern sagt sie: Tut, was er euch sagt. Da wird Wasser zu Wein."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Joh 19,25–27",
+      "usfm": "JHN.19.25-JHN.19.27"
+     },
+     "text": "Maria steht beim Kreuz. Jesus sieht sie und den Jünger, den er lieb hat, und sagt zu ihr: Das ist jetzt dein Sohn. Der Jünger nimmt sie zu sich."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Apg 1,3–14",
+      "usfm": "ACT.1.3-ACT.1.14"
+     },
+     "text": "Jesus ist auferstanden. Maria ist mit den Jüngern, anderen Frauen und den Brüdern von Jesus zusammen, und sie beten."
+    }
+   ]
+  },
+  {
+   "id": "W-jesus",
+   "titel": "Mit Jesus unterwegs",
+   "zeit": "jesus",
+   "worum": "Er erzählt vom Reich Gottes, macht Kranke gesund und isst mit Menschen, über die andere schimpfen. Von Betlehem bis Jerusalem, meist zu Fuss.",
+   "zeichen": [
+    "krippe",
+    "boot",
+    "weg"
+   ],
+   "unsicher": "Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolge hier ist vereinfacht. Kana, Emmaus und die Stelle der Taufe am Jordan sind nicht sicher bestimmt.",
+   "frage": "Am Brunnen redet Jesus mit einer Frau. Was lässt sie stehen, als sie in die Stadt läuft, um von ihm zu erzählen?",
+   "antwort": "Ihren Wasserkrug.",
+   "fragestelle": {
+    "text": "Joh 4,28–29",
+    "usfm": "JHN.4.28-JHN.4.29"
+   },
+   "stationen": [
+    {
+     "ort": "Betlehem",
+     "breite": 31.704,
+     "laenge": 35.208,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a112427",
+     "stelle": {
+      "text": "Lk 2,1–20",
+      "usfm": "LUK.2.1-LUK.2.20"
+     },
+     "text": "Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten kommen als Erste."
+    },
+    {
+     "ort": "Nazaret",
+     "breite": 32.702,
+     "laenge": 35.298,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af5884f",
+     "stelle": {
+      "text": "Lk 2,39–52",
+      "usfm": "LUK.2.39-LUK.2.52"
+     },
+     "text": "Hier wächst er auf. Mit zwölf bleibt er nach dem Passafest allein in Jerusalem zurück. Nach drei Tagen finden ihn die Eltern im Tempel, im Gespräch mit den Lehrern."
+    },
+    {
+     "ort": "Jordan",
+     "breite": 31.761,
+     "laenge": 35.558,
+     "lage": "unsicher",
+     "openbible_id": "ae686c9",
+     "stelle": {
+      "text": "Mk 1,9–11",
+      "usfm": "MRK.1.9-MRK.1.11"
+     },
+     "text": "Johannes der Täufer tauft ihn im Fluss. Eine Stimme aus dem Himmel sagt: Du bist mein geliebter Sohn."
+    },
+    {
+     "ort": "Kana",
+     "breite": 32.822,
+     "laenge": 35.303,
+     "lage": "unsicher",
+     "openbible_id": "a031bda",
+     "stelle": {
+      "text": "Joh 2,1–11",
+      "usfm": "JHN.2.1-JHN.2.11"
+     },
+     "text": "Bei einer Hochzeit geht der Wein aus. Jesus lässt sechs grosse Krüge mit Wasser füllen, und es wird Wein."
+    },
+    {
+     "ort": "Sychar",
+     "breite": 32.218,
+     "laenge": 35.289,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a27b472",
+     "stelle": {
+      "text": "Joh 4,5–30",
+      "usfm": "JHN.4.5-JHN.4.30"
+     },
+     "text": "Müde setzt er sich an einen Brunnen und bittet eine Samariterin um Wasser. Juden und Samariter reden sonst nicht miteinander. Diese zwei reden lange."
+    },
+    {
+     "ort": "Kafarnaum",
+     "breite": 32.881,
+     "laenge": 35.575,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af2161c",
+     "stelle": {
+      "text": "Mk 1,16–34",
+      "usfm": "MRK.1.16-MRK.1.34"
+     },
+     "text": "Am See ruft er Fischer, mit ihm zu gehen: seine ersten Jünger. Am Abend steht die ganze Stadt vor der Tür, und er heilt viele."
+    },
+    {
+     "ort": "Nain",
+     "breite": 32.631,
+     "laenge": 35.35,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aee679c",
+     "stelle": {
+      "text": "Lk 7,11–17",
+      "usfm": "LUK.7.11-LUK.7.17"
+     },
+     "text": "Der einzige Sohn einer Witwe ist gestorben. «Weine nicht», sagt Jesus und gibt ihn ihr lebendig zurück."
+    },
+    {
+     "ort": "Tyrus",
+     "breite": 33.271,
+     "laenge": 35.196,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a160272",
+     "stelle": {
+      "text": "Mk 7,24–30",
+      "usfm": "MRK.7.24-MRK.7.30"
+     },
+     "text": "Eine Mutter bittet ihn für ihre kranke Tochter. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen."
+    },
+    {
+     "ort": "Cäsarea Philippi",
+     "breite": 33.249,
+     "laenge": 35.694,
+     "lage": "wahrscheinlich",
+     "herkunft": "Lage des heutigen Orts",
+     "stelle": {
+      "text": "Mk 8,27–30",
+      "usfm": "MRK.8.27-MRK.8.30"
+     },
+     "text": "«Wer bin ich für euch?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen."
+    },
+    {
+     "ort": "Jericho",
+     "breite": 31.852,
+     "laenge": 35.436,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aaf03fa",
+     "stelle": {
+      "text": "Lk 19,1–10",
+      "usfm": "LUK.19.1-LUK.19.10"
+     },
+     "text": "Der reiche Zöllner Zachäus ist klein und klettert auf einen Baum, um Jesus zu sehen. Jesus schaut hinauf: Heute muss ich zu dir nach Hause."
+    },
+    {
+     "ort": "Betanien",
+     "breite": 31.772,
+     "laenge": 35.256,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a4f35bc",
+     "stelle": {
+      "text": "Joh 11,1–44",
+      "usfm": "JHN.11.1-JHN.11.44"
+     },
+     "text": "Sein Freund Lazarus ist seit vier Tagen tot. Jesus weint. Dann ruft er: Lazarus, komm heraus. Und Lazarus kommt lebendig aus dem Grab."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Mt 21,1–11",
+      "usfm": "MAT.21.1-MAT.21.11"
+     },
+     "text": "Jesus reitet auf einem Esel in die Stadt, und viele jubeln. Wenige Tage später isst er mit seinen Jüngern das Passamahl und teilt Brot und Wein (Mk 14,12–26)."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Mk 15,15–16,7",
+      "usfm": "MRK.15.15-MRK.16.7"
+     },
+     "text": "Der Römer Pilatus lässt Jesus kreuzigen, und er stirbt. Am dritten Tag finden Frauen das Grab leer. Jemand in Weiss sagt: Er ist auferweckt worden."
+    },
+    {
+     "ort": "Emmaus",
+     "breite": 31.793,
+     "laenge": 35.164,
+     "lage": "unsicher",
+     "openbible_id": "ae7274b",
+     "stelle": {
+      "text": "Lk 24,13–35",
+      "usfm": "LUK.24.13-LUK.24.35"
+     },
+     "text": "Zwei Jünger gehen traurig fort. Ein Fremder geht mit. Erst als er am Tisch das Brot bricht, erkennen sie Jesus. Sofort laufen sie zurück."
+    },
+    {
+     "ort": "Ölberg",
+     "breite": 31.778,
+     "laenge": 35.245,
+     "lage": "wahrscheinlich",
+     "herkunft": "Lage des heutigen Orts",
+     "stelle": {
+      "text": "Apg 1,9–12",
+      "usfm": "ACT.1.9-ACT.1.12"
+     },
+     "text": "Jesus wird vor den Augen der Jünger in den Himmel gehoben. Sie schauen ihm noch nach, da fragen zwei Männer in Weiss: Was steht ihr da?"
+    }
+   ]
+  },
+  {
+   "id": "W-petrus",
+   "titel": "Petrus unterwegs",
+   "zeit": "gemeinden",
+   "worum": "Ein Fischer geht mit Jesus, will ihn auf einmal nicht mehr kennen und darf neu anfangen.",
+   "zeichen": [
+    "netz",
+    "schluessel",
+    "feuer"
+   ],
+   "unsicher": "Wo Betsaida lag, ist nicht sicher. Wo Petrus starb, sagt die Bibel nicht, nach alter Überlieferung in Rom.",
+   "frage": "Der Hauptmann Kornelius wirft sich vor Petrus auf den Boden. Was sagt Petrus zu ihm?",
+   "antwort": "Steh auf! Ich bin auch nur ein Mensch.",
+   "fragestelle": {
+    "text": "Apg 10,25–26",
+    "usfm": "ACT.10.25-ACT.10.26"
+   },
+   "stationen": [
+    {
+     "ort": "Betsaida",
+     "breite": 32.91,
+     "laenge": 35.631,
+     "lage": "unsicher",
+     "openbible_id": "a91b732",
+     "stelle": {
+      "text": "Joh 1,40–44",
+      "usfm": "JHN.1.40-JHN.1.44"
+     },
+     "text": "Aus dieser Stadt kommen Simon und sein Bruder Andreas. Jesus gibt Simon einen neuen Namen: Petrus, der Fels."
+    },
+    {
+     "ort": "Kafarnaum",
+     "breite": 32.881,
+     "laenge": 35.575,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af2161c",
+     "stelle": {
+      "text": "Mk 1,16–31",
+      "usfm": "MRK.1.16-MRK.1.31"
+     },
+     "text": "Am See lässt er sein Netz liegen und geht mit Jesus. In seinem Haus hat die Schwiegermutter Fieber. Jesus nimmt ihre Hand, und das Fieber ist weg."
+    },
+    {
+     "ort": "Cäsarea Philippi",
+     "breite": 33.249,
+     "laenge": 35.694,
+     "lage": "wahrscheinlich",
+     "herkunft": "Lage des heutigen Orts",
+     "stelle": {
+      "text": "Mt 16,13–19",
+      "usfm": "MAT.16.13-MAT.16.19"
+     },
+     "text": "Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Ich gebe dir die Schlüssel zum Himmelreich."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Lk 22,54–62",
+      "usfm": "LUK.22.54-LUK.22.62"
+     },
+     "text": "Jesus ist verhaftet. Am Feuer im Hof wird Petrus dreimal erkannt, und dreimal streitet er es ab. Der Hahn kräht, und Petrus weint."
+    },
+    {
+     "ort": "See Tiberias",
+     "breite": 32.819,
+     "laenge": 35.59,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a562fcc",
+     "stelle": {
+      "text": "Joh 21,1–17",
+      "usfm": "JHN.21.1-JHN.21.17"
+     },
+     "text": "Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Apg 2,1–41",
+      "usfm": "ACT.2.1-ACT.2.41"
+     },
+     "text": "An Pfingsten kommt der Heilige Geist, mit einem Brausen wie ein Sturm. Petrus steht auf und redet zu einer grossen Menge. Etwa dreitausend Menschen lassen sich taufen."
+    },
+    {
+     "ort": "Samarien",
+     "breite": 32.276,
+     "laenge": 35.195,
+     "lage": "unsicher",
+     "openbible_id": "a282dce",
+     "stelle": {
+      "text": "Apg 8,14–20",
+      "usfm": "ACT.8.14-ACT.8.20"
+     },
+     "text": "Er und Johannes beten, und die Getauften empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld."
+    },
+    {
+     "ort": "Lydda",
+     "breite": 31.95,
+     "laenge": 34.9,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a2c5cc7",
+     "stelle": {
+      "text": "Apg 9,32–35",
+      "usfm": "ACT.9.32-ACT.9.35"
+     },
+     "text": "Äneas ist seit acht Jahren gelähmt. Petrus sagt: Jesus Christus heilt dich. Steh auf und mach dein Bett. Und er steht auf."
+    },
+    {
+     "ort": "Jafo",
+     "breite": 32.054,
+     "laenge": 34.753,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae023a9",
+     "stelle": {
+      "text": "Apg 9,36–43",
+      "usfm": "ACT.9.36-ACT.9.43"
+     },
+     "text": "Tabita hat für viele Kleider genäht. Nun ist sie tot, und alle weinen. Petrus betet, und sie öffnet die Augen."
+    },
+    {
+     "ort": "Jafo",
+     "breite": 32.054,
+     "laenge": 34.753,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae023a9",
+     "stelle": {
+      "text": "Apg 10,9–16",
+      "usfm": "ACT.10.9-ACT.10.16"
+     },
+     "text": "Auf dem Dach bekommt Petrus Hunger. Da sieht er ein Tuch voller Tiere vom Himmel kommen. Eine Stimme sagt: Was Gott rein macht, nenne nicht unrein."
+    },
+    {
+     "ort": "Cäsarea",
+     "breite": 32.5,
+     "laenge": 34.892,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a58735e",
+     "stelle": {
+      "text": "Apg 10,24–48",
+      "usfm": "ACT.10.24-ACT.10.48"
+     },
+     "text": "Nun geht er ins Haus des römischen Hauptmanns Kornelius und versteht: Gott nimmt Menschen aus jedem Volk an. Der Heilige Geist kommt auf alle, die zuhören."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Apg 12,1–17",
+      "usfm": "ACT.12.1-ACT.12.17"
+     },
+     "text": "König Herodes lässt ihn einsperren. In der Nacht führt ihn ein Engel hinaus. Die Magd Rhode hört seine Stimme und vergisst vor Freude, das Tor aufzumachen."
+    },
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Gal 2,11–14",
+      "usfm": "GAL.2.11-GAL.2.14"
+     },
+     "text": "Er isst mit Christen aus anderen Völkern am selben Tisch. Dann zieht er sich aus Angst zurück. Paulus widerspricht ihm vor allen. Was Petrus antwortet, steht nicht da."
+    }
    ]
   },
   {
    "id": "W-philippus",
    "titel": "Philippus",
+   "zeit": "gemeinden",
    "worum": "Philippus ist einer der Sieben aus Jerusalem. Er erzählt in Samarien, auf einer einsamen Strasse und in den Städten am Meer von Jesus.",
+   "zeichen": [
+    "rolle",
+    "wasser",
+    "freude"
+   ],
    "unsicher": "Welche Stadt in Samarien gemeint ist, sagt der Text nicht. Den Ort der Taufe an der Strasse nach Gaza kennt man nicht.",
+   "frage": "Philippus wohnt am Meer und hat vier Töchter. Was tun sie: Netze flicken, Schiffe steuern oder als Prophetinnen reden?",
+   "antwort": "Sie reden als Prophetinnen, alle vier.",
+   "fragestelle": {
+    "text": "Apg 21,8–9",
+    "usfm": "ACT.21.8-ACT.21.9"
+   },
    "stationen": [
     {
      "ort": "Jerusalem",
@@ -661,7 +2260,7 @@
      "ort": "Samarien",
      "breite": 32.276,
      "laenge": 35.195,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a282dce",
      "stelle": {
       "text": "Apg 8,5–8",
@@ -718,16 +2317,553 @@
      "text": "Später ist Paulus hier sein Gast. Die vier Töchter von Philippus reden als Prophetinnen."
     }
    ],
-   "frage": "Philippus wohnt am Meer und hat vier Töchter. Was tun sie: Netze flicken, Schiffe steuern oder als Prophetinnen reden?",
-   "antwort": "Sie reden als Prophetinnen, alle vier.",
-   "fragestelle": {
-    "text": "Apg 21,8–9",
-    "usfm": "ACT.21.8-ACT.21.9"
-   },
+   "wer": [
+    "N-070"
+   ]
+  },
+  {
+   "id": "W-paulus1",
+   "titel": "Paulus bricht auf: die erste Reise",
+   "zeit": "gemeinden",
+   "worum": "Paulus hat früher die Christen verfolgt (Apg 8,3; 9,1–20). Jetzt reist er mit Barnabas übers Meer und erzählt überall von Jesus.",
    "zeichen": [
-    "rolle",
-    "wasser",
-    "freude"
+    "schiff",
+    "handschlag",
+    "gespraech"
+   ],
+   "frage": "In Lystra hält man Paulus und Barnabas für Götter. Was bringt der Priester ans Stadttor: Stiere, einen Thron oder Honigkuchen?",
+   "antwort": "Stiere, mit Kränzen. Die beiden rufen entsetzt: Wir sind Menschen wie ihr.",
+   "fragestelle": {
+    "text": "Apg 14,11–15",
+    "usfm": "ACT.14.11-ACT.14.15"
+   },
+   "stationen": [
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Apg 13,1–3",
+      "usfm": "ACT.13.1-ACT.13.3"
+     },
+     "text": "Hier heissen die Jünger zum ersten Mal Christen (Apg 11,26). Beim Fasten und Beten sagt der Heilige Geist: Barnabas und Saulus habe ich für eine Aufgabe ausgesucht."
+    },
+    {
+     "ort": "Salamis",
+     "breite": 35.185,
+     "laenge": 33.902,
+     "lage": "wahrscheinlich",
+     "openbible_id": "afa863b",
+     "stelle": {
+      "text": "Apg 13,4–5",
+      "usfm": "ACT.13.4-ACT.13.5"
+     },
+     "text": "Auf Zypern ist Barnabas daheim. Zuerst reden sie in den Synagogen, wo sich die jüdische Gemeinde trifft. Johannes Markus hilft ihnen."
+    },
+    {
+     "ort": "Paphos",
+     "breite": 34.756,
+     "laenge": 32.404,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a314765",
+     "stelle": {
+      "text": "Apg 13,6–12",
+      "usfm": "ACT.13.6-ACT.13.12"
+     },
+     "text": "Ein Zauberer will den römischen Statthalter vom Glauben abhalten. Gott macht ihn für eine Weile blind. Der Statthalter glaubt. Ab hier heisst Saulus im Text Paulus."
+    },
+    {
+     "ort": "Perge",
+     "breite": 36.96,
+     "laenge": 30.854,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aff04b8",
+     "stelle": {
+      "text": "Apg 13,13",
+      "usfm": "ACT.13.13"
+     },
+     "text": "Johannes Markus trennt sich von ihnen und geht nach Jerusalem zurück. Warum, steht nicht da. Später gibt es deswegen Streit (Apg 15,37–39)."
+    },
+    {
+     "ort": "Antiochia in Pisidien",
+     "breite": 38.306,
+     "laenge": 31.189,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a6c704a",
+     "stelle": {
+      "text": "Apg 13,14–52",
+      "usfm": "ACT.13.14-ACT.13.52"
+     },
+     "text": "In der Synagoge bitten viele: Redet am nächsten Sabbat weiter. Da kommt fast die ganze Stadt. Es gibt Streit, und angesehene Leute vertreiben sie."
+    },
+    {
+     "ort": "Ikonion",
+     "breite": 37.872,
+     "laenge": 32.492,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae425aa",
+     "stelle": {
+      "text": "Apg 13,51–14,6",
+      "usfm": "ACT.13.51-ACT.14.6"
+     },
+     "text": "Viele glauben, Juden und Griechen. Andere wollen sie steinigen, und sie fliehen."
+    },
+    {
+     "ort": "Lystra",
+     "breite": 37.602,
+     "laenge": 32.338,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af0719d",
+     "stelle": {
+      "text": "Apg 14,8–20",
+      "usfm": "ACT.14.8-ACT.14.20"
+     },
+     "text": "Ein Mann, der nie gehen konnte, springt auf. Man hält die beiden für Götter. Dann lässt sich die Menge aufhetzen und steinigt Paulus. Er steht wieder auf."
+    },
+    {
+     "ort": "Derbe",
+     "breite": 37.349,
+     "laenge": 33.361,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aa401a9",
+     "stelle": {
+      "text": "Apg 14,20–23",
+      "usfm": "ACT.14.20-ACT.14.23"
+     },
+     "text": "Viele werden Jünger. Dann gehen die beiden denselben Weg zurück und machen allen Mut."
+    },
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Apg 14,26–28",
+      "usfm": "ACT.14.26-ACT.14.28"
+     },
+     "text": "Sie rufen alle zusammen und erzählen, was Gott getan hat."
+    }
+   ]
+  },
+  {
+   "id": "W-paulus2",
+   "titel": "Paulus singt im Gefängnis: die zweite Reise",
+   "zeit": "gemeinden",
+   "worum": "Paulus war früher ein Feind der Christen. Jetzt erzählt er von Jesus, diesmal mit Silas und bis ins heutige Griechenland.",
+   "zeichen": [
+    "zelt",
+    "musik",
+    "berg"
+   ],
+   "frage": "Zweimal kommt Paulus nicht dorthin, wohin er will. Was zeigt ihm in der Nacht, wie es weitergeht?",
+   "antwort": "Er sieht einen Mann aus Makedonien, der bittet: Komm herüber und hilf uns!",
+   "fragestelle": {
+    "text": "Apg 16,6–10",
+    "usfm": "ACT.16.6-ACT.16.10"
+   },
+   "stationen": [
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Apg 15,35–40",
+      "usfm": "ACT.15.35-ACT.15.40"
+     },
+     "text": "Soll Johannes Markus wieder mitkommen? Paulus und Barnabas streiten so heftig, dass sie sich trennen. Paulus nimmt Silas mit."
+    },
+    {
+     "ort": "Lystra",
+     "breite": 37.602,
+     "laenge": 32.338,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af0719d",
+     "stelle": {
+      "text": "Apg 16,1–5",
+      "usfm": "ACT.16.1-ACT.16.5"
+     },
+     "text": "Timotheus kommt mit. Seine Mutter ist Jüdin, sein Vater Grieche."
+    },
+    {
+     "ort": "Troas",
+     "breite": 39.752,
+     "laenge": 26.159,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a91c509",
+     "stelle": {
+      "text": "Apg 16,6–10",
+      "usfm": "ACT.16.6-ACT.16.10"
+     },
+     "text": "Zweimal hat der Heilige Geist ihn nicht weiterreisen lassen. In der Nacht sieht Paulus einen Mann aus Makedonien, der bittet: Komm herüber und hilf uns."
+    },
+    {
+     "ort": "Philippi",
+     "breite": 41.012,
+     "laenge": 24.285,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a49e1d0",
+     "stelle": {
+      "text": "Apg 16,12–40",
+      "usfm": "ACT.16.12-ACT.16.40"
+     },
+     "text": "Lydia, eine Händlerin, lädt sie ein. Später werden Paulus und Silas geschlagen und eingesperrt. Um Mitternacht singen sie. Da bebt die Erde, und die Türen springen auf."
+    },
+    {
+     "ort": "Thessalonich",
+     "breite": 40.638,
+     "laenge": 22.946,
+     "lage": "wahrscheinlich",
+     "openbible_id": "afa9d8e",
+     "stelle": {
+      "text": "Apg 17,1–10",
+      "usfm": "ACT.17.1-ACT.17.10"
+     },
+     "text": "Einige glauben, andere machen einen Aufruhr. In der Nacht müssen sie fort."
+    },
+    {
+     "ort": "Beröa",
+     "breite": 40.518,
+     "laenge": 22.2,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a62fe31",
+     "stelle": {
+      "text": "Apg 17,10–15",
+      "usfm": "ACT.17.10-ACT.17.15"
+     },
+     "text": "In der Synagoge hört man ihnen gern zu. Jeden Tag lesen die Leute in den heiligen Schriften nach, ob es stimmt. Viele glauben."
+    },
+    {
+     "ort": "Athen",
+     "breite": 37.972,
+     "laenge": 23.727,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a1fe6e7",
+     "stelle": {
+      "text": "Apg 17,16–34",
+      "usfm": "ACT.17.16-ACT.17.34"
+     },
+     "text": "Überall stehen Götterbilder. Auf einem Altar liest Paulus: Einem unbekannten Gott. Von ihm erzählt er. Die einen spotten, andere wollen mehr hören."
+    },
+    {
+     "ort": "Korinth",
+     "breite": 37.906,
+     "laenge": 22.879,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a6f437a",
+     "stelle": {
+      "text": "Apg 18,1–11",
+      "usfm": "ACT.18.1-ACT.18.11"
+     },
+     "text": "Er wohnt bei Priszilla und Aquila, einem jüdischen Ehepaar aus Rom. Miteinander machen sie Zelte. Anderthalb Jahre bleibt er."
+    },
+    {
+     "ort": "Ephesus",
+     "breite": 37.939,
+     "laenge": 27.341,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a5feb15",
+     "stelle": {
+      "text": "Apg 18,19–21",
+      "usfm": "ACT.18.19-ACT.18.21"
+     },
+     "text": "Nur ein kurzer Halt. Er sagt: Wenn Gott will, komme ich wieder."
+    },
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Apg 18,22",
+      "usfm": "ACT.18.22"
+     },
+     "text": "Über Cäsarea kommt er zurück, dahin, wo die Reise begann."
+    }
+   ]
+  },
+  {
+   "id": "W-paulus3",
+   "titel": "Paulus nimmt Abschied: die dritte Reise",
+   "zeit": "gemeinden",
+   "worum": "Paulus besucht die Christen von früher noch einmal. Eine Reise mit einem Aufruhr, einem Sturz aus dem Fenster und vielen Tränen.",
+   "zeichen": [
+    "muenzen",
+    "fenster",
+    "anker"
+   ],
+   "frage": "Paulus reist aus Tyrus ab. Wer kommt mit bis an den Strand?",
+   "antwort": "Alle Jünger mit Frauen und Kindern. Dort knien sie hin und beten.",
+   "fragestelle": {
+    "text": "Apg 21,5",
+    "usfm": "ACT.21.5"
+   },
+   "stationen": [
+    {
+     "ort": "Antiochia",
+     "breite": 36.227,
+     "laenge": 36.172,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ae41ab4",
+     "stelle": {
+      "text": "Apg 18,22–23",
+      "usfm": "ACT.18.22-ACT.18.23"
+     },
+     "text": "Paulus bricht wieder auf und besucht unterwegs die Gemeinden von früher."
+    },
+    {
+     "ort": "Ephesus",
+     "breite": 37.939,
+     "laenge": 27.341,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a5feb15",
+     "stelle": {
+      "text": "Apg 19,1–40",
+      "usfm": "ACT.19.1-ACT.19.40"
+     },
+     "text": "Silberschmiede verkaufen hier kleine Tempel der Göttin Artemis und fürchten um ihr Geschäft. Im Theater schreit die Menge zwei Stunden lang. Die meisten wissen nicht, warum."
+    },
+    {
+     "ort": "Griechenland",
+     "breite": 37.906,
+     "laenge": 22.879,
+     "lage": "unsicher",
+     "openbible_id": "a6f437a",
+     "stelle": {
+      "text": "Apg 20,1–3",
+      "usfm": "ACT.20.1-ACT.20.3"
+     },
+     "text": "Drei Monate bleibt er, wohl in Korinth. Er will abfahren, hört von einem Anschlag und nimmt einen anderen Weg."
+    },
+    {
+     "ort": "Philippi",
+     "breite": 41.012,
+     "laenge": 24.285,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a49e1d0",
+     "stelle": {
+      "text": "Apg 20,3–6",
+      "usfm": "ACT.20.3-ACT.20.6"
+     },
+     "text": "Er geht über Land hierher. Nach dem Passafest steigt er aufs Schiff."
+    },
+    {
+     "ort": "Troas",
+     "breite": 39.752,
+     "laenge": 26.159,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a91c509",
+     "stelle": {
+      "text": "Apg 20,6–12",
+      "usfm": "ACT.20.6-ACT.20.12"
+     },
+     "text": "Paulus redet bis Mitternacht. Der junge Eutychus schläft im Fenster ein, fällt vom dritten Stock und ist tot. Paulus umarmt ihn und sagt: Er lebt."
+    },
+    {
+     "ort": "Assos",
+     "breite": 39.491,
+     "laenge": 26.337,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a0a2ca7",
+     "stelle": {
+      "text": "Apg 20,13–14",
+      "usfm": "ACT.20.13-ACT.20.14"
+     },
+     "text": "Die anderen nehmen das Schiff, Paulus geht zu Fuss. Warum, steht nicht da."
+    },
+    {
+     "ort": "Milet",
+     "breite": 37.531,
+     "laenge": 27.276,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a55027d",
+     "stelle": {
+      "text": "Apg 20,17–38",
+      "usfm": "ACT.20.17-ACT.20.38"
+     },
+     "text": "Abschied von den Leitern der Gemeinde in Ephesus. Paulus sagt, dass sie ihn nicht wiedersehen. Alle weinen und umarmen ihn."
+    },
+    {
+     "ort": "Tyrus",
+     "breite": 33.271,
+     "laenge": 35.196,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a160272",
+     "stelle": {
+      "text": "Apg 21,3–6",
+      "usfm": "ACT.21.3-ACT.21.6"
+     },
+     "text": "Eine Woche bleibt er bei den Jüngern hier. Zum Abschied kommen alle mit bis an den Strand, auch die Kinder."
+    },
+    {
+     "ort": "Cäsarea",
+     "breite": 32.5,
+     "laenge": 34.892,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a58735e",
+     "stelle": {
+      "text": "Apg 21,8–14",
+      "usfm": "ACT.21.8-ACT.21.14"
+     },
+     "text": "Er wohnt bei Philippus und seinen vier Töchtern, die Prophetinnen sind. Der Prophet Agabus fesselt sich mit Paulus’ Gürtel: So geht es dir in Jerusalem."
+    },
+    {
+     "ort": "Jerusalem",
+     "breite": 31.777,
+     "laenge": 35.234,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a15257a",
+     "stelle": {
+      "text": "Apg 21,15–36",
+      "usfm": "ACT.21.15-ACT.21.36"
+     },
+     "text": "Paulus geht trotzdem hin. Im Tempel packt ihn eine aufgebrachte Menge. Römische Soldaten holen ihn heraus und nehmen ihn fest."
+    }
+   ]
+  },
+  {
+   "id": "W-paulusrom",
+   "titel": "Paulus im Sturm: als Gefangener nach Rom",
+   "zeit": "gemeinden",
+   "worum": "Paulus sitzt in Haft, weil er von Jesus erzählt. Er hat verlangt, dass der Kaiser über ihn urteilt. Unterwegs zerbricht das Schiff.",
+   "zeichen": [
+    "gewitter",
+    "schlange",
+    "rolle"
+   ],
+   "unsicher": "Der Weg über das offene Meer ist nur ungefähr gezeichnet. Wie es mit Paulus weitergeht, erzählt die Apostelgeschichte nicht. Nach alter Überlieferung starb er in Rom.",
+   "frage": "276 Menschen sind an Bord, als das Schiff vor Malta zerbricht. Wie viele kommen an Land?",
+   "antwort": "Alle 276. Die einen schwimmen, die anderen halten sich an Brettern fest.",
+   "fragestelle": {
+    "text": "Apg 27,37–44",
+    "usfm": "ACT.27.37-ACT.27.44"
+   },
+   "stationen": [
+    {
+     "ort": "Cäsarea",
+     "breite": 32.5,
+     "laenge": 34.892,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a58735e",
+     "stelle": {
+      "text": "Apg 24,27–25,12",
+      "usfm": "ACT.24.27-ACT.25.12"
+     },
+     "text": "Zwei Jahre sitzt er in Haft. Dann verlangt er, dass der Kaiser entscheidet."
+    },
+    {
+     "ort": "Sidon",
+     "breite": 33.561,
+     "laenge": 35.372,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a98e4d7",
+     "stelle": {
+      "text": "Apg 27,1–3",
+      "usfm": "ACT.27.1-ACT.27.3"
+     },
+     "text": "Der Hauptmann Julius ist freundlich. Paulus darf seine Freunde besuchen."
+    },
+    {
+     "ort": "Myra",
+     "breite": 36.259,
+     "laenge": 29.985,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aa4b3e2",
+     "stelle": {
+      "text": "Apg 27,5–6",
+      "usfm": "ACT.27.5-ACT.27.6"
+     },
+     "text": "Hier steigen sie auf ein Schiff aus Ägypten um. Es hat Weizen geladen und fährt nach Italien (Apg 27,38)."
+    },
+    {
+     "ort": "Kreta",
+     "breite": 35.31,
+     "laenge": 24.893,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a26aa94",
+     "stelle": {
+      "text": "Apg 27,7–12",
+      "usfm": "ACT.27.7-ACT.27.12"
+     },
+     "text": "Der Versöhnungstag (Jom Kippur) ist vorbei, und auf dem Meer wird es gefährlich. Paulus warnt, aber man hört nicht auf ihn."
+    },
+    {
+     "ort": "Malta",
+     "breite": 35.933,
+     "laenge": 14.412,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a57835d",
+     "stelle": {
+      "text": "Apg 27,20–44",
+      "usfm": "ACT.27.20-ACT.27.44"
+     },
+     "text": "Vierzehn Nächte Sturm. Paulus macht allen Mut: Ein Engel hat ihm gesagt, dass alle überleben. Das Schiff zerbricht, und alle retten sich an Land."
+    },
+    {
+     "ort": "Malta",
+     "breite": 35.933,
+     "laenge": 14.412,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a57835d",
+     "stelle": {
+      "text": "Apg 28,1–6",
+      "usfm": "ACT.28.1-ACT.28.6"
+     },
+     "text": "Im Regen machen die Inselleute allen ein Feuer. Aus dem Holz kommt eine Schlange und beisst sich an Paulus’ Hand fest. Ihm geschieht nichts."
+    },
+    {
+     "ort": "Syrakus",
+     "breite": 37.064,
+     "laenge": 15.293,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a1e3697",
+     "stelle": {
+      "text": "Apg 28,11–12",
+      "usfm": "ACT.28.11-ACT.28.12"
+     },
+     "text": "Nach drei Monaten fährt ein anderes Schiff weiter. Vorne trägt es das Bild der Zwillingsgötter Kastor und Pollux."
+    },
+    {
+     "ort": "Puteoli",
+     "breite": 40.826,
+     "laenge": 14.121,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a4488e9",
+     "stelle": {
+      "text": "Apg 28,13–14",
+      "usfm": "ACT.28.13-ACT.28.14"
+     },
+     "text": "Sie finden Christen, die sie einladen, und bleiben eine Woche."
+    },
+    {
+     "ort": "Forum Appii",
+     "breite": 41.46,
+     "laenge": 12.99,
+     "lage": "wahrscheinlich",
+     "herkunft": "Lage des heutigen Orts",
+     "stelle": {
+      "text": "Apg 28,15",
+      "usfm": "ACT.28.15"
+     },
+     "text": "Christen aus Rom kommen ihm entgegen. Paulus dankt Gott und fasst Mut."
+    },
+    {
+     "ort": "Rom",
+     "breite": 41.892,
+     "laenge": 12.485,
+     "lage": "wahrscheinlich",
+     "openbible_id": "afc8e7a",
+     "stelle": {
+      "text": "Apg 28,16–31",
+      "usfm": "ACT.28.16-ACT.28.31"
+     },
+     "text": "Er wohnt in einer Mietwohnung, bewacht von einem Soldaten. Zwei Jahre lang erzählt er allen, die kommen, vom Reich Gottes. Was der Kaiser entscheidet, steht nicht da."
+    }
    ]
   }
  ],
@@ -1369,346 +3505,6 @@
     "mantel",
     "buch",
     "weg"
-   ]
-  }
- ],
- "weitere_stationen": [
-  {
-   "weg": "Abrahams Weg",
-   "stationen": [
-    {
-     "ort": "Dan",
-     "breite": 33.249,
-     "laenge": 35.652,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a513646",
-     "stelle": {
-      "text": "1Mo 14,14–16",
-      "usfm": "GEN.14.14-GEN.14.16"
-     },
-     "text": "Bis hierher jagt Abram den Leuten nach, die seinen Neffen Lot verschleppt haben. In der Nacht befreit er ihn."
-    },
-    {
-     "ort": "Salem",
-     "breite": 31.777,
-     "laenge": 35.234,
-     "lage": "wahrscheinlich",
-     "openbible_id": "aad7e4e",
-     "stelle": {
-      "text": "1Mo 14,18–20",
-      "usfm": "GEN.14.18-GEN.14.20"
-     },
-     "text": "König Melchisedek bringt Brot und Wein und segnet ihn. Mit Salem ist wohl Jerusalem gemeint."
-    },
-    {
-     "ort": "Sodom",
-     "breite": 31.208,
-     "laenge": 35.449,
-     "lage": "unsicher",
-     "openbible_id": "a0aa664",
-     "stelle": {
-      "text": "1Mo 19,1",
-      "usfm": "GEN.19.1"
-     },
-     "text": "Zwei Engel holen Lot und seine Töchter heraus, bevor Gott die Stadt zerstört (1Mo 19,15–25)."
-    }
-   ]
-  },
-  {
-   "weg": "Auszug aus Ägypten",
-   "stationen": [
-    {
-     "ort": "Sukkot",
-     "breite": 30.553,
-     "laenge": 32.099,
-     "lage": "unsicher",
-     "openbible_id": "aa28709",
-     "stelle": {
-      "text": "2Mo 12,37–39",
-      "usfm": "EXO.12.37-EXO.12.39"
-     },
-     "text": "Der erste Halt nach dem Aufbruch. Es gibt flaches Brot, denn der Teig hatte keine Zeit zum Aufgehen."
-    },
-    {
-     "ort": "Hazerot",
-     "breite": 28.897,
-     "laenge": 34.422,
-     "lage": "unsicher",
-     "openbible_id": "a1b6474",
-     "stelle": {
-      "text": "4Mo 11,35",
-      "usfm": "NUM.11.35"
-     },
-     "text": "Mirjam und Aaron stellen sich gegen Mose. Gott lässt Mirjam krank werden, und das ganze Volk wartet sieben Tage auf sie (4Mo 12,1–15)."
-    }
-   ]
-  },
-  {
-   "weg": "David auf der Flucht",
-   "stationen": [
-    {
-     "ort": "Rama",
-     "breite": 31.854,
-     "laenge": 35.232,
-     "lage": "unsicher",
-     "openbible_id": "a90f6e1",
-     "stelle": {
-      "text": "1Sam 19,18",
-      "usfm": "1SA.19.18"
-     },
-     "text": "David flieht zu Samuel."
-    },
-    {
-     "ort": "Moab",
-     "breite": 31.181,
-     "laenge": 35.701,
-     "lage": "wahrscheinlich",
-     "openbible_id": "aa0b1d6",
-     "stelle": {
-      "text": "1Sam 22,3–4",
-      "usfm": "1SA.22.3-1SA.22.4"
-     },
-     "text": "Er bringt seine Eltern beim König von Moab in Sicherheit."
-    },
-    {
-     "ort": "Wüste Sif",
-     "breite": 31.475,
-     "laenge": 35.135,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a50057d",
-     "stelle": {
-      "text": "1Sam 23,14",
-      "usfm": "1SA.23.14"
-     },
-     "text": "Jonatan besucht ihn und macht ihm Mut."
-    },
-    {
-     "ort": "Maon",
-     "breite": 31.409,
-     "laenge": 35.134,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a6845b1",
-     "stelle": {
-      "text": "1Sam 25,2",
-      "usfm": "1SA.25.2"
-     },
-     "text": "David will aus Zorn eine ganze Familie töten. Abigajil reitet ihm mit Brot und Feigenkuchen entgegen und hält ihn auf (1Sam 25,18–35)."
-    },
-    {
-     "ort": "Berge von Gilboa",
-     "breite": 32.434,
-     "laenge": 35.414,
-     "lage": "wahrscheinlich",
-     "openbible_id": "acf57c5",
-     "stelle": {
-      "text": "1Sam 31,1–6",
-      "usfm": "1SA.31.1-1SA.31.6"
-     },
-     "text": "Im Kampf gegen die Philister sterben König Saul und drei seiner Söhne, auch Davids Freund Jonatan."
-    }
-   ]
-  },
-  {
-   "weg": "Elija",
-   "stationen": [
-    {
-     "ort": "Kerit",
-     "breite": 32.395,
-     "laenge": 35.591,
-     "lage": "unsicher",
-     "openbible_id": "aa7bee8",
-     "stelle": {
-      "text": "1Kön 17,3–6",
-      "usfm": "1KI.17.3-1KI.17.6"
-     },
-     "text": "Am Morgen und am Abend bringen ihm Raben Brot und Fleisch."
-    },
-    {
-     "ort": "Jordan",
-     "breite": 31.761,
-     "laenge": 35.558,
-     "lage": "wahrscheinlich",
-     "openbible_id": "ae686c9",
-     "stelle": {
-      "text": "2Kön 2,7–11",
-      "usfm": "2KI.2.7-2KI.2.11"
-     },
-     "text": "Ein Wagen und Pferde aus Feuer erscheinen, und Gott holt Elija im Sturm in den Himmel."
-    }
-   ]
-  },
-  {
-   "weg": "Jonas Umweg",
-   "stationen": [
-    {
-     "ort": "Gat-Hefer",
-     "breite": 32.738,
-     "laenge": 35.32,
-     "lage": "wahrscheinlich",
-     "openbible_id": "ac51cec",
-     "stelle": {
-      "text": "2Kön 14,25",
-      "usfm": "2KI.14.25"
-     },
-     "text": "Hier ist Jona zu Hause."
-    }
-   ]
-  },
-  {
-   "weg": "Exil und Heimkehr",
-   "stationen": [
-    {
-     "ort": "Ribla",
-     "breite": 34.46,
-     "laenge": 36.573,
-     "lage": "wahrscheinlich",
-     "openbible_id": "ab2bde8",
-     "stelle": {
-      "text": "2Kön 25,6",
-      "usfm": "2KI.25.6"
-     },
-     "text": "König Nebukadnezzar von Babylon verurteilt hier Zidkija, den letzten König von Juda. Die Strafe ist grausam (2Kön 25,7)."
-    }
-   ]
-  },
-  {
-   "weg": "Jesus: von Betlehem bis Jerusalem",
-   "stationen": [
-    {
-     "ort": "Betanien",
-     "breite": 31.837,
-     "laenge": 35.55,
-     "lage": "unsicher",
-     "openbible_id": "a6e060d",
-     "stelle": {
-      "text": "Joh 1,28",
-      "usfm": "JHN.1.28"
-     },
-     "text": "Hier, jenseits des Jordan, tauft Johannes. Es ist nicht das Betanien bei Jerusalem."
-    },
-    {
-     "ort": "Tyrus",
-     "breite": 33.271,
-     "laenge": 35.196,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a160272",
-     "stelle": {
-      "text": "Mk 7,24–30",
-      "usfm": "MRK.7.24-MRK.7.30"
-     },
-     "text": "Eine Mutter bittet Jesus für ihre Tochter. Er lehnt zuerst ab, sie gibt nicht auf, und er hilft."
-    },
-    {
-     "ort": "Dekapolis",
-     "breite": 32.717,
-     "laenge": 35.8,
-     "lage": "wahrscheinlich",
-     "openbible_id": "ae733a2",
-     "stelle": {
-      "text": "Mk 7,31–35",
-      "usfm": "MRK.7.31-MRK.7.35"
-     },
-     "text": "«Effata!», sagt Jesus zu einem Mann, «öffne dich!» Jetzt kann er hören und richtig reden."
-    },
-    {
-     "ort": "Cäsarea Philippi",
-     "lage": "Koordinaten fehlen noch",
-     "stelle": {
-      "text": "Mk 8,27",
-      "usfm": "MRK.8.27"
-     },
-     "text": "Petrus sagt: Du bist der Christus."
-    },
-    {
-     "ort": "Efraim",
-     "breite": 31.954,
-     "laenge": 35.3,
-     "lage": "unsicher",
-     "openbible_id": "ad14500",
-     "stelle": {
-      "text": "Joh 11,53–54",
-      "usfm": "JHN.11.53-JHN.11.54"
-     },
-     "text": "Führende Leute planen seinen Tod. Jesus bleibt mit den Jüngern hier, nahe bei der Wüste."
-    },
-    {
-     "ort": "Ölberg",
-     "lage": "Koordinaten fehlen noch",
-     "stelle": {
-      "text": "Apg 1,9–12",
-      "usfm": "ACT.1.9-ACT.1.12"
-     },
-     "text": "Vor den Augen der Jünger wird Jesus in den Himmel gehoben, und eine Wolke verhüllt ihn."
-    }
-   ]
-  },
-  {
-   "weg": "Petrus unterwegs",
-   "stationen": [
-    {
-     "ort": "Cäsarea Philippi",
-     "lage": "Koordinaten fehlen noch",
-     "stelle": {
-      "text": "Mt 16,13–16",
-      "usfm": "MAT.16.13-MAT.16.16"
-     },
-     "text": "Er sagt zu Jesus: Du bist der Christus, der Sohn des lebendigen Gottes."
-    }
-   ]
-  },
-  {
-   "weg": "Paulus: zweite Reise",
-   "stationen": [
-    {
-     "ort": "Neapolis",
-     "breite": 40.935,
-     "laenge": 24.415,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a6a7150",
-     "stelle": {
-      "text": "Apg 16,9–11",
-      "usfm": "ACT.16.9-ACT.16.11"
-     },
-     "text": "Der erste Hafen auf dem Festland von Makedonien. In der Nacht hatte Paulus einen Mann rufen sehen: Komm herüber!"
-    },
-    {
-     "ort": "Kenchreä",
-     "breite": 37.884,
-     "laenge": 22.997,
-     "lage": "wahrscheinlich",
-     "openbible_id": "aa31dd3",
-     "stelle": {
-      "text": "Apg 18,18",
-      "usfm": "ACT.18.18"
-     },
-     "text": "Vor der Abfahrt lässt sich Paulus die Haare schneiden. Er hat Gott etwas versprochen."
-    }
-   ]
-  },
-  {
-   "weg": "Paulus: als Gefangener nach Rom",
-   "stationen": [
-    {
-     "ort": "Jerusalem",
-     "breite": 31.777,
-     "laenge": 35.234,
-     "lage": "wahrscheinlich",
-     "openbible_id": "a15257a",
-     "stelle": {
-      "text": "Apg 23,11",
-      "usfm": "ACT.23.11"
-     },
-     "text": "In der Nacht steht der Herr bei ihm: Hab Mut! Auch in Rom sollst du von mir erzählen."
-    },
-    {
-     "ort": "Rhegion",
-     "lage": "Koordinaten fehlen noch",
-     "stelle": {
-      "text": "Apg 28,13",
-      "usfm": "ACT.28.13"
-     },
-     "text": "Ein Tag Halt an der engen Stelle zwischen Sizilien und Italien. Dann kommt Südwind auf."
-    }
    ]
   }
  ],
