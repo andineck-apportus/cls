@@ -8,26 +8,48 @@ SPAETER = {'MAT.17.21', 'MAT.18.11', 'MAT.23.14', 'MRK.7.16', 'MRK.9.44', 'MRK.9
 # Der Gottesname steht in Level Bible als JHWH, hier wie überall auf der Website als «der HERR», in den richtigen Fall gesetzt
 NAME = [(r'der Herr JHWH', 'Gott der HERR'), (r'JHWH Gott\b', 'Gott der HERR'), (r'JHWHs', 'des HERRN'), (r'\bvon JHWH', 'vom HERRN'), (r'\bzu JHWH', 'zum HERRN'), (r'\b(an|für) JHWH', r'\1 den HERRN'), (r'JHWH(?=, den\b)|(?<=die Männer )JHWH', 'den HERRN'),
         (r'(?<=wird )JHWH(?= gehören)|(?<=gehört )JHWH', 'dem HERRN'), (r'(?<=Ach, )JHWH|(?<=du, )JHWH|(?<=herauf, )JHWH|(?<=Und nun, )JHWH', 'HERR'), (r'(^|[.!?:] |«)JHWH', r'\1Der HERR'), (r'JHWH', 'der HERR')]
-ZEICHEN = {'RUT.2.9': ('', '»'), 'MAT.25.30': ('', '»'), 'JHN.14.1': ('«', ''), 'JHN.14.4': ('', '»'), 'JHN.16.16': ('«', '»')}   # Anführungszeichen, die in der Vorlage fehlen
+# Reden, denen in der Vorlage ein Anführungszeichen fehlt: erster und letzter Vers. ergaenze() setzt nur, was wirklich noch fehlt;
+# ist die Vorlage korrigiert, bleibt der Text, wie er ist. Dann darf die Zeile hier weg, muss aber nicht.
+REDEN = [('RUT.2.8', 'RUT.2.9'), ('MAT.25.26', 'MAT.25.30'), ('JHN.14.1', 'JHN.14.4'), ('JHN.16.16', 'JHN.16.16')]
+PAAR = {'»': '«', '›': '‹'}; DOPPELT = re.compile(r'«\s*«|»\s*»|‹\s*‹|›\s*›')
+def ort(k): return tuple(map(int, k.split('.')[1:]))
+def ergaenze(T):
+    '''Gibt T mit ergänzten Zeichen zurück. Geht das ganze Buch durch und weiss so bei jedem Vers, ob schon eine Rede offen ist'''
+    T = dict(T)
+    for b in {a[:3] for a, _ in REDEN}:
+        offen = []
+        for k in sorted((k for k in T if k[:3] == b), key=ort):
+            t = T[k].strip()
+            if any(k == a for a, _ in REDEN) and not offen and '«' not in t: t = '«' + t
+            for z in t:
+                if z in '«‹': offen.append((z, ort(k)))
+                elif z in PAAR and offen and offen[-1][0] == PAAR[z]: offen.pop()
+            for a, e in REDEN:   # schliessen nur, was in dieser Rede aufging, nicht eine längere Rede darum herum
+                if k == e and offen and offen[-1][0] == '«' and ort(a) <= offen[-1][1]: t += '»'; offen.pop()
+            T[k] = t
+    return T
 def lesbar(k, t):
-    t = ZEICHEN.get(k, ('', ''))[0] + t.strip() + ZEICHEN.get(k, ('', ''))[1]
+    t = t.strip()
     if k == 'MRK.16.8': t = re.sub(r'\s*⟦.*?⟧', '', t)   # ein späterer, kurzer Schluss
     for a, b in NAME: t = re.sub(a, b, t)
     return re.sub('[⟦⟧]', '', t).strip()
 def lade(): return json.loads(ZIEL.read_text(encoding='utf-8'))['verse'] if ZIEL.exists() else {}
 def nummer(k, c, v): return (2, 1) if (k, c, v) == ('JON', 1, 17) else (c, v + 1) if (k, c) == ('JON', 2) else (c, v)   # gezählt wird wie in der Lutherbibel
 def rede(L):
-    '''Ein Ausschnitt beginnt oder endet oft mitten in einer Rede: fehlende Anführungszeichen am Rand ergänzen'''
-    vorn = hinten = ''; offen = []; paar = {'»': '«', '›': '‹'}
+    '''Ein Ausschnitt beginnt oder endet oft mitten in einer Rede: fehlende Anführungszeichen am Rand ergänzen, nie eines doppelt.
+    Geht es nicht auf, bleibt der Text unverändert und der zweite Wert ist True (meldet pruefen.py)'''
+    vorn = ''; offen = []
     for z in ''.join(L):
-        if z in '«‹': offen.append(z)
-        elif z in paar:
-            if offen and offen[-1] == paar[z]: offen.pop()
-            elif not offen: vorn = paar[z] + vorn
+        if z in '«‹':
+            if z == '‹' and not offen: vorn = '«' + vorn; offen = ['«']   # ein Zitat in einer Rede, die vorher begonnen hat
+            elif offen and offen[-1] == z: return L, True
+            offen.append(z)
+        elif z in PAAR:
+            if offen and offen[-1] == PAAR[z]: offen.pop()
+            elif not offen: vorn = PAAR[z] + vorn
             else: return L, True
-    for z in reversed(offen): hinten += {'«': '»', '‹': '›'}[z]
-    if vorn or hinten: L[0] = vorn + L[0]; L[-1] += hinten
-    return L, False
+    M = list(L); M[0] = vorn + M[0]; M[-1] += ''.join({'«': '»', '‹': '›'}[z] for z in reversed(offen))
+    return (L, True) if DOPPELT.search(' '.join(M)) else (M, False)
 def ganz(T, V): return all('%s.%d.%d' % x in T or '%s.%d.%d' % x in SPAETER for x in V)
 def da(x, T, verse): return [s for s in x['stellen'] if ganz(T, verse(s))]
 def hier(x, T, verse, voll):
@@ -52,13 +74,13 @@ def holen(app):
     for f in sorted((pathlib.Path(app) / 'data/translations').glob('TRANS-*-DE-WORKING.json')):
         d = json.loads(f.read_text(encoding='utf-8'))
         for k, v in d.get('text_by_reference', {}).items(): assert k not in T, k; T[k] = v
-    o = {}
+    T = ergaenze(T); o = {}
     for r in B.lade('leseplan')['reihen']:
         for a in r['abschnitte']:
             for s in a['stellen']:
                 if ganz(T, B.verse(s)): o.update({'%s.%d.%d' % x: lesbar('%s.%d.%d' % x, T['%s.%d.%d' % x]) for x in B.verse(s) if '%s.%d.%d' % x in T})
     n = {k: i for i, k in enumerate(B.CODE)}; key = lambda q: (n[q[:3]], *map(int, q.split('.')[1:])); stand = subprocess.run(['git', '-C', app, 'log', '-1', '--format=%h vom %ad', '--date=format:%d.%m.%Y', '--', 'data/translations'], capture_output=True, text=True).stdout.strip()
     d = {'titel': 'Bibeltext zum Lesen auf der Seite', 'zweck': 'Unsere eigene Übersetzung aus dem Urtext, soweit der Leseplan sie braucht. Nicht hier ändern: Sie kommt aus Level Bible und wird mit `python3 werkzeug/bibeltext.py <Ordner von bible-app>` neu geholt.', 'stand': f'Level Bible, {stand}. Arbeitsübersetzung, CC0, noch nicht von einer Fachperson geprüft.', 'verse': {k: o[k] for k in sorted(o, key=key)}}
+    assert not [k for k, v in o.items() if re.search(r'[⟦⟧\[\]]|JHWH', v) or DOPPELT.search(v)]
     ZIEL.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); print(len(o), 'Verse')
-    assert not [k for k, v in o.items() if re.search(r'[⟦⟧\[\]]|JHWH', v)]
 if __name__ == '__main__': sys.dont_write_bytecode = True; holen(sys.argv[1])

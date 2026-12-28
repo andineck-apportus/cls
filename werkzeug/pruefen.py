@@ -2,7 +2,7 @@
 import json, pathlib, re, sys
 sys.dont_write_bytecode = True
 W = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(W / 'werkzeug'))
-import ansicht
+import ansicht, bibeltext as BT, website as WEB
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT = set(list(BUCH)[39:]); fehler = []; ids = set(); zahl = 0
 def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
@@ -47,6 +47,7 @@ def gang(o, wo, art):
         for x in o: gang(x, wo, art)
     elif isinstance(o, str):
         if not o.strip() or o != o.strip(): f(wo, f'leer oder Leerschlag am Rand: {o!r}')
+        if BT.DOPPELT.search(o): f(wo, f'Anführungszeichen doppelt: {o[:80]}')
         for m, r in SCHREIB.items():
             if re.search(m, o): f(wo, f'Schreibweise ({r}): {o[:80]}')
 D = {n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8')) for n in FELDER}
@@ -201,6 +202,20 @@ for alter, A in D['leseplan']['heute_abend'].items():   # «Für heute Abend»: 
     da = {a['id']: a for r in D['leseplan']['reihen'] if r['alter'] == int(alter) for a in r['abschnitte']}
     if len(set(A)) != 3 or any(a not in da or 'hinweis' in da[a] for a in A): f('heute_abend', f'Alter {alter}: {A}')
 if set(D['leseplan']['heute_abend']) != {str(r['alter']) for r in D['leseplan']['reihen'] if r['alter'] < 10}: f('heute_abend', 'fehlt für ein Alter unter 10')
+# Bibeltext auf der Seite: Anführungszeichen gehen in jedem Ausschnitt auf, keines steht doppelt
+BIBEL = BT.lade()
+for k, t in BIBEL.items():
+    if BT.DOPPELT.search(t): f(k, f'Anführungszeichen doppelt: {t[:80]}')
+for a in abschnitte.values():
+    for s in BT.da(a, BIBEL, WEB.verse):
+        if BT.rede([BIBEL['%s.%d.%d' % q] for q in sorted(WEB.verse(s), key=lambda q: q[1:]) if '%s.%d.%d' % q in BIBEL])[1]: f(a['id'], f"Anführungszeichen gehen nicht auf: {s['text']}")
+# Ergänzt wird nur, was fehlt: Vorlage mit Lücke, Vorlage korrigiert, Vorlage mit einer längeren Rede darum herum
+for vor, nach in [(('«a', 'b'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»')), (('‹a', 'b›'), ('‹a', 'b›'))]:
+    t = BT.ergaenze({'MAT.24.4': '«x' if vor[0][0] == '‹' else 'x', 'MAT.25.26': vor[0], 'MAT.25.30': vor[1]})
+    if (t['MAT.25.26'], t['MAT.25.30']) != nach: f('bibeltext', f'ergaenze() setzt Zeichen falsch: {vor} wird {t}')
+for vor, nach in [(('a', 'b'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»'))]:
+    t = BT.ergaenze(dict(zip(('JHN.14.1', 'JHN.14.4'), vor)))
+    if tuple(t.values()) != nach: f('bibeltext', f'ergaenze() setzt Zeichen falsch: {vor} wird {t}')
 for n in ansicht.ANSICHTEN:
     p = W / 'ansicht' / f'{n}.md'
     if not p.exists() or p.read_text(encoding='utf-8') != ansicht.text(n): f(f'ansicht/{n}.md', 'veraltet, python3 werkzeug/ansicht.py ausführen')

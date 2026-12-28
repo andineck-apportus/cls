@@ -116,3 +116,4 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 85 | «Für heute Abend» hat bei 1, 3, 4 und 8 Jahren je einen anderen Abschnitt. | Die bisherigen setzten eine andere Geschichte voraus oder waren für den Abend zu lang. |
 | 86 | «Wo fange ich an?» führt direkt zum Abschnitt. Am Schluss von Karten, Personen, Festen und «Alte Worte» stehen dieselben vier Türen zum Lesen wie bei den elf Schritten. | Wer anfangen will, braucht keinen zweiten Klick. Und keine Seite hört einfach auf. |
 | 87 | Treppe und Abdeckung bleiben auf der Startseite, obwohl der Gast sie weglassen würde. | Beides ist ausdrücklich gewünscht und zeigt, was dieses Angebot von anderen unterscheidet. |
+| 88 | Fehlende Anführungszeichen im Bibeltext werden beim Holen nur dort ergänzt, wo sie noch fehlen. `pruefen.py` meldet doppelte Zeichen und Ausschnitte, die nicht aufgehen. | Wird die Vorlage in Level Bible korrigiert, stünden sie sonst doppelt. |
