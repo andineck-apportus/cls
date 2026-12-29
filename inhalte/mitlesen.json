@@ -1,0 +1,90 @@
+{
+ "titel": "Mitlesen",
+ "zweck": "Was eingeladene Personen lesen können und worauf sie achten, je Rolle. Erscheint auf der Seite mitlesen/ nach dem Öffnen des persönlichen Links.",
+ "stand": "2026-12-29",
+ "rollen": [
+  {
+   "id": "familie",
+   "name": "Familien",
+   "einladung": "Du liest mit Kindern zwischen 0 und 12 Jahren? Dann bist du genau richtig. Vorwissen brauchst du keines.",
+   "lesen": [
+    {"titel": "Leseplan", "adr": "leseplan/", "satz": "Tippe auf das Alter deines Kindes und nimm an einem Abend eine Geschichte."},
+    {"titel": "Raten", "adr": "raten/", "satz": "Spielt eine Runde am Tisch."}
+   ],
+   "fragen": ["Hat es Spass gemacht? Woran hast du es gemerkt?", "Bei welchem Satz war dein Kind weg, wann ganz dabei?", "Hat etwas Angst gemacht oder zu Fragen geführt, bei denen du allein dastandest?", "Was hat dein Kind am nächsten Tag noch erzählt?"],
+   "hinweis": "Schreib bitte nichts auf, woran man dein Kind erkennt. Das Alter genügt."
+  },
+  {
+   "id": "jugend",
+   "name": "Jugendliche",
+   "einladung": "Du bist zwischen 13 und 16, gern auch mit wenig Lust auf Bibel. Sag uns, was wir nicht merken.",
+   "lesen": [
+    {"titel": "Lesepfade", "adr": "lesepfade/", "satz": "Nimm eine Frage, die dich etwas angeht."},
+    {"titel": "Leseplan ab 13", "adr": "leseplan/13/", "satz": "Oder such dir eine Geschichte aus."}
+   ],
+   "fragen": ["Wo hättest du weggeklickt?", "Was klingt nach Erwachsenen, die jung klingen wollen?", "Gab es einen Satz, der dir geblieben ist?", "Welche Frage fehlt?"],
+   "hinweis": "Schreib bitte keine Namen auf, auch deinen nicht."
+  },
+  {
+   "id": "neugierig",
+   "name": "Neugierige",
+   "einladung": "Du musst nichts glauben und nichts wissen. Gerade dein Blick fehlt uns.",
+   "lesen": [
+    {"titel": "Startseite", "adr": "", "satz": "Geh von dort, wohin es dich zieht. Nach fünf Minuten darfst du aufhören."}
+   ],
+   "fragen": ["Worum geht es auf dieser Website? Zwei Sätze genügen.", "Wo wusstest du nicht weiter?", "Welches Wort hast du nicht verstanden?", "Hast du dich eingeladen gefühlt, geprüft oder umworben?"]
+  },
+  {
+   "id": "unterricht",
+   "name": "Unterricht und Gruppen",
+   "einladung": "Du erzählst Kindern oder Jugendlichen biblische Geschichten, in der Schule, in der Kirche oder anderswo.",
+   "lesen": [
+    {"titel": "Leseplan", "adr": "leseplan/", "satz": "Eine Reihe in dem Alter, das du kennst."},
+    {"titel": "Raten", "adr": "raten/", "satz": "Taugt das für den Anfang einer Stunde?"}
+   ],
+   "fragen": ["Passt es zum Alter? Was ist zu früh, was zu brav?", "Bleiben Kinder frei, anders zu denken?", "Helfen die Hinweise vor schweren Texten, oder machen sie erst recht Angst?", "Was würdest du morgen selbst brauchen, und was fehlt dir dafür?"]
+  },
+  {
+   "id": "theologie",
+   "name": "Theologie",
+   "einladung": "Du kennst die Bibel gut, aus dem Studium, dem Predigen oder aus langem Lesen. Lies streng, aber freundlich.",
+   "lesen": [
+    {"titel": "Die Bibel in elf Schritten", "adr": "welt/zeit/", "satz": "Können das alle Kirchen so erzählen?"},
+    {"titel": "Die 66 Bücher", "adr": "welt/buecher/", "satz": "Fünf Bücher, die du gut kennst."},
+    {"titel": "Leseplan", "adr": "leseplan/", "satz": "Eine Reihe für Kleine und eine für Jugendliche."}
+   ],
+   "fragen": ["Steht das so im Text? Wo geben wir eine Deutung als Tatsache aus?", "Fehlt etwas, das die Aussage verändert? Verschweigen wir Schweres?", "Könnte deine Kirche jeden Satz mittragen? Könnte es eine andere?", "Welche Geschichte oder welches Buch kommt zu kurz?"]
+  },
+  {
+   "id": "juedisch",
+   "name": "Jüdische Stimme",
+   "einladung": "Du lebst mit den Festen und der Tora. Wir möchten hören, wie unsere Texte bei dir ankommen.",
+   "lesen": [
+    {"titel": "Die Feste", "adr": "welt/feste/", "satz": "Vor allem, was bei «Heute» steht."},
+    {"titel": "Alte Worte, neu gehört", "adr": "welt/alt-im-neuen/", "satz": "Ein paar Stellen nach Wahl."},
+    {"titel": "Die Bibel in elf Schritten", "adr": "welt/zeit/", "satz": "Die Schritte 2 bis 9."}
+   ],
+   "fragen": ["Stimmt, was über das Feiern dasteht? Wo würdest du es anders sagen?", "Kommt das Judentum als lebendig vor oder nur als Vorgeschichte?", "Gibt es Sätze, die dich verletzen oder ärgern?", "Was möchtest du christlichen Familien über diese Texte gern sagen?"]
+  },
+  {
+   "id": "geschichte",
+   "name": "Geschichte und Archäologie",
+   "einladung": "Du kennst dich mit dem alten Orient oder dem Römischen Reich aus.",
+   "lesen": [
+    {"titel": "Die Bibel in elf Schritten", "adr": "welt/zeit/", "satz": "Jahreszahlen, «Und sonst in der Welt» und «Was offen ist»."},
+    {"titel": "Karten", "adr": "welt/karten/", "satz": "Drei Karten nach Wahl."},
+    {"titel": "Leseplan ab 13", "adr": "leseplan/13/", "satz": "Dort jeweils der Abschnitt «Damals»."}
+   ],
+   "fragen": ["Was gilt heute als überholt?", "Wo klingen wir sicherer, als man sein kann? Wo zu vorsichtig?", "Welche Angabe unter «Damals» bräuchte einen Beleg?"]
+  },
+  {
+   "id": "team",
+   "name": "Team",
+   "einladung": "Du gehörst zum Team. Sag beim Durchlesen alles, was dir auffällt, auch Kleines.",
+   "lesen": [
+    {"titel": "Startseite", "adr": "", "satz": "Fang an, wo du willst. Der Knopf «Rückmeldung» ist auf jeder Seite da."}
+   ],
+   "fragen": ["Was stimmt nicht oder sieht falsch aus?", "Was fehlt?", "Was soll unbedingt so bleiben?"]
+  }
+ ]
+}

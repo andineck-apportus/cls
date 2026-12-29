@@ -1,8 +1,21 @@
 {
-  // Vorschau der Website bei Cloudflare: nur die gebauten Seiten aus dist/
+  // Die Website bei Cloudflare: gebaute Seiten aus dist/, dazu server/ für die Rückmeldungen der Mitlesenden (docs/MITLESEN.md)
   "name": "clslife",
   "compatibility_date": "2026-12-17",
+  "main": "server/index.js",
   "assets": {
-    "directory": "dist"
-  }
+    "directory": "dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "clslife-mitlesen", "migrations_dir": "server/schema" }
+  ],
+  // Höchstens 40 Anfragen je Minute und Gerät; bremst auch das Durchprobieren von Codes
+  "ratelimits": [
+    { "name": "BREMSE", "namespace_id": "4101", "simple": { "limit": 40, "period": 60 } }
+  ],
+  // Nur unsere eigenen Fehlermeldungen protokollieren, keine Anfragen: Der Code der Mitlesenden soll in keinem Protokoll stehen
+  "observability": { "logs": { "enabled": true, "invocation_logs": false } }
 }
