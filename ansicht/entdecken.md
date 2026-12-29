@@ -8,7 +8,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 1Mo 1,1–2; Hiob 33,4; Ps 104,29–30; Hes 37,1–10; Lk 4,14–19; Apg 2,1–13 · `E-J15-T2-L06`
 
-- **Beobachten:** Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt.
+- **Beobachten:** Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt. Lk 4 und Apg 2 sind griechisch geschrieben; für den Geist steht dort pneuma, das ebenfalls Wind, Atem und Geist heissen kann.
 - **Weiterdenken:** Wind, Atem oder Geist: Welches Wort würdest du an welcher Stelle wählen?
 - **Hinweis:** In Hes 37,1–10 steht der Prophet auf einem Feld voller Totenknochen, und sie werden wieder lebendig. Es ist ein Bild, das Gott ihm zeigt. Gleich danach erklärt Gott es: Die Knochen stehen für sein Volk, das keine Hoffnung mehr hat und neue bekommt (37,11–14). Lies die Stelle lieber am Tag.
 
@@ -46,7 +46,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 1,20–23; Ps 104,25–26; Ps 148,7 · `E-J00-T2-L09`
 
 - **Entdecken zu 1Mo 1:** Wen segnet Gott in der Bibel als Erstes? _Die Wassertiere und die Vögel, 1,22_
-- **Beobachten zu 1Mo 1,21:** Das hebräische Wort tannin meint grosse Meerwesen, Seeungeheuer.
+- **Beobachten zu 1Mo 1,21:** In 1,21 steht das hebräische Wort tannin. Es meint grosse Meerwesen, auch Seeungeheuer. Hier sind sie Geschöpfe, die Gott gut findet.
 
 ## Leviatan und die Tiere
 
@@ -90,7 +90,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 1,30; Ps 145,15–16; Ps 147,8–9; Ps 104,21 · `E-J00-T3-L19`
 
 - **Weiterdenken zu Ps 145,15–16:** Alle Augen warten, und Gott gibt Nahrung. In Ps 104,21 gehören auch die Löwen dazu, die nach Beute brüllen. Wie verändert sich dein Bild, wenn du beide Psalmen nebeneinander liest?
-- **Beobachten:** Der Psalm lobt Gott; andere Texte erzählen auch von Hunger (1Mo 12,10).
+- **Beobachten:** Ps 145 lobt Gott; andere Texte erzählen auch von Hunger (1Mo 12,10).
 
 ## Siebenmal gut
 
@@ -232,7 +232,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 1Mo 25,27–34; 1Mo 27,1–29; 1Mo 28,10–22; 1Mo 29,15–30; 1Mo 32,23–33; 1Mo 33,1–11 · `E-J06-T2-L11`
 
-- **Entdecken:** Wie viele Jahre ist Jakob bei Laban? _Zwanzig, 31,41_
+- **Entdecken:** Sieben Jahre arbeitet Jakob für Rahel. Wie lang kommt ihm das vor? _Wie ein paar Tage, so lieb hat er sie, 29,20_
 - **Entdecken:** Wie oft verneigt sich Jakob vor Esau? _Siebenmal, 33,3_
 - **Entdecken:** Wer begräbt Isaak? _Esau und Jakob, 35,29_
 
@@ -302,7 +302,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 32,4–33; 1Mo 33,1–17 · `E-J06-T2-L10`
 
 - **Einstieg:** Vierhundert Männer kommen Jakob entgegen, und der Bruder, den er betrogen hat, beginnt zu laufen.
-- **Beobachten:** Nach der Nacht nennt Jakob den Ort «Gesicht Gottes» (32,31). Dann sagt er, Esaus Gesicht zu sehen sei, wie Gottes Gesicht zu sehen (33,10). Das Wort «vergeben» fällt nicht; der Text zeigt Laufen, Umarmen, Weinen (33,4).
+- **Beobachten:** Jakob ringt in der Nacht mit einem Unbekannten und nennt den Ort danach «Gesicht Gottes» (32,25–31). Dann sagt er, Esaus Gesicht zu sehen sei, wie Gottes Gesicht zu sehen (33,10). Das Wort «vergeben» fällt nicht; der Text zeigt Laufen, Umarmen, Weinen (33,4).
 - **Weiterdenken:** Jakob kündigt an, nach Seir zu kommen, und zieht nach Sukkot (33,14–17). Was ist zwischen den Brüdern geklärt, was bleibt offen?
 
 ## Josef in der Grube
@@ -356,6 +356,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg:** Ein Flüchtling setzt sich an einen Brunnen, und sieben Schwestern kommen mit ihren Schafen.
 - **Entdecken:** Wofür halten die Schwestern Mose? _Für einen Ägypter, 2Mo 2,19_
 - **Weiterdenken:** Mose ist selbst fremd und verfolgt, als er eingreift (2Mo 2,15–17). Was könnte ihn dazu bewegen?
+- **Hinweis:** Bevor Mose flieht, erschlägt er einen Ägypter, der einen Hebräer schlägt, und vergräbt ihn im Sand (2,12). Darum will der Pharao ihn töten (2,15). Ob Mose richtig gehandelt hat, sagt der Text nicht. Für diesen Impuls genügen die Verse 2,15–22.
 
 ## Mose hat Einwände
 
@@ -370,7 +371,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 2Mo 12,3–14; 2Mo 13,8; Lk 22,14–20; 1Kor 11,23–26 · `E-J12-T1-L04`
 
 - **Damals:** Nach Lk 22,15 isst Jesus das Passamahl. Es erinnert an die Befreiung aus Ägypten (2Mo 12,14; 13,8) und wird im Judentum bis heute gefeiert.
-- **Entdecken:** Wie viele Becher nennt Lk 22,14–20? _Zwei, 22,17 und 22,20_
+- **Entdecken:** Was teilt Jesus bei Lukas zwischen den beiden Bechern aus? _Das Brot, 22,19 (die Becher: 22,17 und 22,20)_
 - **Beobachten:** Lukas und Paulus schreiben beide: zu meiner Erinnerung (Lk 22,19; 1Kor 11,24–25). Wie Christus im Mahl gegenwärtig ist, verstehen die Kirchen verschieden.
 - **Hinweis:** In 2Mo 12,12 kündigt Gott an, in dieser Nacht alle Erstgeborenen in Ägypten zu töten, also auch die ältesten Söhne. Das ist schwer zu verstehen, frag jemanden danach. Bist du selbst das älteste Kind? Der Text redet von jener Nacht, nicht von dir. An den Häusern mit dem Zeichen geht Gott vorüber (12,13), und Israel kommt frei.
 
@@ -389,12 +390,13 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg:** Unten wird gekämpft, und oben werden einem Mann die Arme schwer.
 - **Beobachten:** Mose nimmt den Gottesstab mit auf den Hügel (17,9). Was die erhobenen Hände bedeuten, erklärt der Text nicht.
 - **Entdecken:** Worauf sitzt Mose, als ihm die Arme schwer werden? _Auf einem Stein, 17,12_
+- **Hinweis:** Unten wird gekämpft, und es sterben Menschen (17,13). Danach kündigt Gott an, dass niemand mehr an Amalek denken soll, das Volk der Angreifer (17,14–16). Das ist hart, und auch Erwachsene fragen, wie das gemeint ist. Für diesen Impuls genügen die Verse 17,8–12.
 
 ## Aufatmen am siebten Tag
 
 2Mo 23,12; Mk 6,30–32 · `E-J15-T1-L10`
 
-- **Beobachten zu 2Mo 23,12:** Der siebte Tag wird mit dem Aufatmen von Rind, Esel, Sklavenkind und Fremdem begründet.
+- **Beobachten zu 2Mo 23,12:** Der siebte Tag ist der Sabbat. In 2Mo 23,12 steht, wozu er da ist: Rind und Esel sollen ausruhen, das Kind der Sklavin und der Fremde aufatmen.
 - **Einstieg zu Mk 6,31:** So viele Leute, dass nicht einmal Zeit zum Essen bleibt.
 - **Weiterdenken:** Wer kommt in deiner Umgebung selten zum Ausruhen?
 
@@ -427,7 +429,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg zu 3Mo 23,39–43:** Sieben Tage wohnen unter Zweigen.
 - **Einstieg zu Neh 8,13–18:** Auf Dächern, in Höfen, auf Plätzen: überall Hütten.
 - **Einstieg zu Joh 7,37–39:** Am letzten Festtag ruft einer vom Durst.
-- **Beobachten:** Auch die Menge, Jesus und seine Brüder sind Juden. Mit «die Juden» in Joh 7,13 können darum nicht alle gemeint sein.
+- **Beobachten:** Im Judentum wird Laubhütten (Sukkot) bis heute gefeiert. Auch die Menge, Jesus und seine Brüder sind Juden. Mit «die Juden» in Joh 7,13 können darum nicht alle gemeint sein.
 
 ## Fische, Gurken und Melonen
 
@@ -440,7 +442,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 4Mo 13,27–33; 4Mo 14,6–10; Ps 56,4–5 · `E-J13-T4-L07`
 
-- **Entdecken zu 4Mo 13,33:** Womit vergleichen sich die Kundschafter? _Heuschrecken_
+- **Entdecken zu 4Mo 13,33:** Zehn der Männer, die das Land erkundet haben, kommen sich dort winzig vor. Wie welche Tiere? _Heuschrecken_
 - **Beobachten:** Alle sehen dasselbe Land und dieselben Städte, und es entstehen zwei Berichte. Josua und Kaleb begründen ihren Mut damit, dass der HERR mit ihnen ist (14,9).
 - **Weiterdenken zu Ps 56,4–5:** Angst und Vertrauen stehen hier dicht beieinander. Kennst du beides zugleich?
 
@@ -455,8 +457,8 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 5Mo 7,7–9; Jer 31,3; Mt 5,43–45; Röm 5,8; 1Joh 4,7–8; Joh 13,34–35 · `E-J13-T4-L11`
 
-- **Entdecken zu 5Mo 7,7:** Welchen Grund für Gottes Wahl schliesst der Text ausdrücklich aus? _Dass Israel grösser wäre als andere Völker_
-- **Beobachten:** Angesprochen ist Israel; als Grund steht nur da, dass Gott liebt und seinen Eid hält (7,8).
+- **Entdecken zu 5Mo 7,7:** Warum hat Gott gerade Israel gewählt? In 5Mo 7,7 steht, woran es nicht lag. Woran? _Dass Israel grösser wäre als andere Völker_
+- **Beobachten:** In 5Mo 7 ist Israel angesprochen; als Grund steht nur da, dass Gott liebt und seinen Eid hält (7,8). «Deinen Feind hassen» (Mt 5,43) steht in keinem Gebot des Alten Testaments, die Nächstenliebe schon (3Mo 19,18).
 - **Weiterdenken zu Mt 5,45:** Warum nimmt Jesus Sonne und Regen als Beispiel für Gottes Umgang mit Menschen?
 
 ## Womit die Bibel schreibt
@@ -465,7 +467,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 - **Damals:** Baruch schreibt mit Tinte auf eine Rolle (Jer 36,18). Paulus bittet um seine Pergamente, das sind Blätter aus Tierhaut (2Tim 4,13). Hiob wünscht sich, dass seine Worte mit einem Griffel aus Eisen und mit Blei in Fels gehauen werden (Hiob 19,23–24). Jesus rollt eine Buchrolle auf (Lk 4,17–20).
 - **Entdecken:** Was macht König Jojakim in Jer 36,23 mit der Rolle? _Er lässt sie Stück für Stück abschneiden und verbrennt sie._
-- **Weiterdenken zu Ps 119,105:** Wie weit leuchtet eine Lampe für den Fuss?
+- **Weiterdenken zu Ps 119,105:** In Ps 119,105 ist Gottes Wort eine Lampe für den Fuss. Wie weit leuchtet so eine Lampe, und wofür reicht das?
 
 ## Die vergessene Garbe, der wachsende Same
 
@@ -495,7 +497,8 @@ Ri 6,1–6; Ri 6,11–24; Ri 6,25–32; Ri 6,36–40 · `E-J03-T3-L01`
 Ri 7,1–22 · `E-J03-T3-L02`
 
 - **Beobachten:** Gott rechnet mit Gideons Angst: Er soll mit seinem Diener hinuntergehen und zuhören (Ri 7,10–11). Mut bekommt er durch den Traum eines Feindes (7,13–15).
-- **Entdecken:** Was rollt in diesem Traum ins Lager? _Ein Laib Gerstenbrot, Ri 7,13_
+- **Entdecken:** Was geschieht im Traum mit dem Zelt? _Das Gerstenbrot rollt dagegen, und das Zelt fällt um, Ri 7,13_
+- **Hinweis:** Am Ende gehen die Feinde im Durcheinander mit dem Schwert aufeinander los (7,22). Magst du das nicht lesen, hör bei 7,15 auf: Dort fasst Gideon Mut.
 
 ## Engel als Boten
 
@@ -546,7 +549,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 1Sam 3,1–18 · `E-J01-T1-L12`
 
 - **Einstieg:** Eine Stimme in der Nacht, und dreimal läuft der Junge zu Eli.
-- **Damals:** Samuel schläft im Heiligtum bei der Lade, nicht zu Hause (3,3).
+- **Damals:** Samuel schläft im Heiligtum bei der Lade, dem Kasten mit den Gebotstafeln, nicht zu Hause (3,3).
 - **Entdecken:** Beim wievielten Mal versteht Eli, wer ruft? _Beim dritten, 3,8_
 - **Weiterdenken zu 1Sam 3,11–18:** Samuel fürchtet sich am Morgen, Eli zu sagen, was er gehört hat. Was macht diese Botschaft schwer, für ihn und für Eli?
 - **Hinweis:** Was Samuel in der Nacht hört, ist hart: Gott will Elis Familie strafen, weil die Söhne Böses tun und Eli sie nicht daran hindert (3,11–14). Wenn du allein liest, kannst du bei Vers 10 aufhören. Samuel bleibt mit der Nachricht nicht allein: Am Morgen fragt Eli nach, und Samuel sagt ihm alles (3,16–18).
@@ -611,8 +614,8 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 1Kön 11,1–13; 5Mo 17,14–20; 1Kön 10,14–29 · `E-J12-T2-L03`
 
-- **Entdecken:** Wovon soll ein König nach 5Mo 17,16–17 nicht zu viel haben? _Pferde, Frauen, Silber und Gold._
-- **Beobachten:** Daneben 1Kön 10,14–11,4 lesen: Der Bericht über Salomos Glanz zählt genau diese drei auf.
+- **Entdecken:** Aus welchem Land kommen Salomos Pferde, obwohl 5Mo 17,16 davor warnt? _Aus Ägypten (und aus Koë), 1Kön 10,28_
+- **Beobachten:** Nach 5Mo 17,16–17 soll ein König nicht zu viele Pferde und Frauen und nicht zu viel Silber und Gold haben. Der Bericht über Salomos Glanz zählt genau das auf (1Kön 10,14–11,4).
 - **Weiterdenken:** Wie liest du danach den Bericht über Salomos Reichtum?
 
 ## Der zerrissene Mantel
@@ -689,7 +692,8 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 - **Einstieg zu 2Kön 5,15–27:** Der eine lehnt das Geschenk ab, der andere rennt ihm nach.
 - **Entdecken:** Was lässt sich Gehasi von Naaman geben? _Zwei Talente Silber, zwei Festkleider_
-- **Beobachten:** 2Mo 23,8 sagt, was Bestechung tut: Sie macht Sehende blind. 5Mo 10,17: Gott nimmt kein Bestechungsgeschenk.
+- **Beobachten:** Elischa hat den Heerführer Naaman geheilt und will nichts dafür. Sein Diener Gehasi lügt, um doch etwas zu bekommen (5,16.22). 2Mo 23,8 sagt, was Bestechung tut: Sie macht Sehende blind. 5Mo 10,17: Gott nimmt kein Bestechungsgeschenk.
+- **Hinweis:** Am Schluss bekommt Gehasi die Hautkrankheit, von der Naaman geheilt wurde, und seine Nachkommen auch (5,27). Das ist hart und gehört zu dieser einen Geschichte. Bist du selbst krank, heisst das nicht, dass du etwas falsch gemacht hast. Auch Jesus weist diesen Gedanken bei einem Blinden zurück (Joh 9,2–3).
 
 ## Ein Heer geht satt nach Hause
 
@@ -748,7 +752,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 - **Einstieg:** Ein König gibt vor allen zu, dass er nicht weiterweiss.
 - **Weiterdenken:** Joschafat betet vor Familien und Kindern und zeigt seine Ratlosigkeit (2Chr 20,12–13). Wie wirkt das auf dich?
 - **Beobachten:** Der Text führt die Rettung auf Gott zurück; die Angreifer vernichten einander (20,22–23).
-- **Hinweis:** Am Ende bringen die Angreifer einander um, und der Text sagt, Gott habe das bewirkt (20,22). In Vers 24 liegen überall Tote. Magst du das nicht lesen, hör bei 20,17 auf: Dort sagt ein Prophet den Leuten von Juda, dass sie sich nicht fürchten sollen, weil Gott bei ihnen ist.
+- **Hinweis:** Am Ende bringen die Angreifer einander um, und der Text sagt, Gott habe das bewirkt (20,22). In Vers 24 liegen überall Tote. Magst du das nicht lesen, hör bei 20,17 auf: Dort sagt der Levit Jahasiel den Leuten von Juda, dass sie sich nicht fürchten sollen, weil Gott bei ihnen ist.
 
 ## Ein Kind, im Tempel versteckt
 
@@ -764,7 +768,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 - **Einstieg:** Das Fest kommt einen Monat zu spät, und die Boten werden ausgelacht.
 - **Entdecken:** Warum feiern sie das Passa erst im zweiten Monat? _Zu wenige Priester waren bereit, und das Volk war nicht versammelt, 30,3_
-- **Weiterdenken zu 2Chr 30,18–20:** Viele essen gegen die Vorschrift. Hiskija betet für sie, und Gott erhört ihn. Wann ist dir eine Regel wichtig, und wann würdest du eine Ausnahme machen?
+- **Weiterdenken zu 2Chr 30,18–20:** Viele haben sich nicht gereinigt, wie es vorgeschrieben ist, und essen trotzdem mit (30,18). Hiskija betet für sie, und Gott erhört ihn. Wann ist dir eine Regel wichtig, und wann würdest du eine Ausnahme machen?
 
 ## Hiskija und Sanherib
 
@@ -773,6 +777,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 - **Beobachten:** 2Chr 32 erzählt die Rettung Jerusalems, 2Kön 18,14–16 auch, dass Hiskija Tribut zahlt.
 - **Entdecken:** Was lässt Hiskija mit den Quellen vor der Stadt machen? _Zuschütten, 2Chr 32,3–4_
 - **Weiterdenken:** Hiskija baut Mauern und betet. Wie gehört das hier zusammen?
+- **Hinweis:** In 2Chr 32,21 tötet ein Engel die Krieger im Lager der Assyrer, und König Sanherib wird später von seinen eigenen Söhnen umgebracht. Du kannst bei 32,20 aufhören: Dort beten Hiskija und Jesaja miteinander.
 
 ## Joschija und das gefundene Buch
 
@@ -790,14 +795,14 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 Esra 4,1–5; Esra 5,1–2; Hag 1,1–15; Sach 4,6–10; Esra 6,14–16 · `E-J15-T3-L07`
 
 - **Einstieg zu Hag 1,1–11:** Schöne Häuser rundherum, und in der Mitte eine Ruine.
-- **Damals:** Haggai datiert seine Worte in das zweite Jahr des Königs Darius (Hag 1,1).
+- **Damals:** Der Tempel in Jerusalem ist seit dem Krieg mit Babel zerstört. Heimgekehrte wollen ihn neu bauen und werden daran gehindert (Esra 4,4–5). Haggai redet im zweiten Jahr des Königs Darius (Hag 1,1), das ist 520 v. Chr.
 - **Weiterdenken zu Sach 4,10:** Wer verachtet hier den kleinen Anfang, und warum wohl?
 
 ## Nehemia hört von Jerusalem
 
 Neh 1,1–4; Neh 1,11 · `E-J01-T1-L17`
 
-- **Entdecken:** Welches Amt hat Nehemia am Königshof? _Mundschenk, 1,11_
+- **Entdecken:** Welches Amt hat Nehemia am Königshof? _Mundschenk: Er reicht dem König den Wein, 1,11 und 2,1_
 - **Weiterdenken zu Neh 1,1–4:** Nehemia lebt weit weg am Königshof. Was an der Nachricht trifft ihn wohl so sehr, dass er tagelang trauert?
 
 ## Nehemia vor dem König
@@ -828,7 +833,7 @@ Neh 8,1–12 · `E-J06-T4-L05`
 
 Est 1,10–22; Est 2,5–20 · `E-J06-T1-L08`
 
-- **Damals:** Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14).
+- **Damals:** So erzählt es das Esterbuch: Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14).
 - **Weiterdenken:** Waschti kommt nicht, und der Text nennt keinen Grund. Was erfährst du in 1,10–12 über ihre Lage?
 - **Einstieg:** Eine Königin sagt Nein, und ein ganzes Reich gerät in Aufregung.
 - **Hinweis:** In Est 2,8–14 werden junge Frauen in den Palast geholt, und jede verbringt eine Nacht beim König. Ob sie das wollen, sagt der Text nicht. Heute ist es verboten, jemanden dazu zu zwingen. Bedrängt dich jemand, erzähl es einem Menschen, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
@@ -856,7 +861,7 @@ Est 7,1–10; Est 8,3–11; Est 8,15–17; Est 9,5–16; Est 9,20–28 · `E-J06
 
 - **Beobachten:** Ein Erlass des Königs ist unwiderruflich, darum braucht es einen zweiten (8,8). Er erlaubt den Juden, sich zu wehren (8,11). Kapitel 9 nennt viele Tote und sagt dreimal, dass niemand plündert (9,10.15.16). An das Ende der Gefahr erinnert das Purimfest (9,20–28).
 - **Weiterdenken:** Nach Hamans Erlass sollten an einem Tag alle Juden getötet werden, auch Frauen und Kinder (3,13). In 9,5–16 töten die Juden ihre Feinde. Was geht dir durch den Kopf, wenn du beides liest?
-- **Hinweis:** Der zweite Erlass erlaubt, auch Frauen und Kinder zu töten, wie es schon bei Haman hiess (8,11). Kapitel 9 zählt sehr viele Tote, und die Leichen von Hamans zehn Söhnen werden aufgehängt (9,6–16). Ist dir das zu viel, lies nur 8,15–17 und 9,20–22. Dort wird aus Trauer Freude, und die Leute beschenken einander und die Armen.
+- **Hinweis:** Der zweite Erlass nennt auch Frauen und Kinder (8,11). Dürfen sie getötet werden, oder sind angegriffene Familien gemeint? Beides wird vertreten. Kapitel 9 zählt sehr viele Tote, und die Leichen von Hamans zehn Söhnen werden aufgehängt (9,6–16). Ist dir das zu viel, lies nur 8,15–17 und 9,20–22. Dort wird aus Trauer Freude, und die Leute beschenken einander und die Armen.
 
 ## Schlange, Satan, Teufel
 
@@ -900,7 +905,7 @@ Hiob 38,41; Ps 147,9; 1Kön 17,1–7; Lk 12,22–24 · `E-J00-T3-L20`
 
 Ps 36,6–7; Ps 104,10–13; 1Mo 1,31; Jona 4,11 · `E-J00-T3-L21`
 
-- **Entdecken zu Jona 4,11:** Wen nennt Gott im letzten Satz des Buches ausser den Menschen von Ninive? _Viele Tiere_
+- **Entdecken zu Jona 4,11:** Wen nennt Gott im letzten Satz des Buches Jona ausser den Menschen von Ninive? _Viele Tiere_
 - **Beobachten:** Ps 36,7 nennt Mensch und Tier zusammen, Ps 104,10–13 lässt Wildesel und Vögel an Gottes Quellen trinken.
 
 ## Tausend Jahre wie ein Tag
@@ -975,7 +980,7 @@ Pred 3,1–15 · `E-J15-T4-L03`
 Jes 6,1–13; Jes 1,10–17 · `E-J13-T1-L03`
 
 - **Einstieg:** Er sieht den Thron und erschrickt über seine eigenen Lippen.
-- **Entdecken zu Jes 1,11–17:** Was will Gott von diesen Leuten nicht mehr, und was verlangt er stattdessen? _Er will ihre Opfer, Feste und Gebete nicht mehr, weil Blut an ihren Händen ist (1,11–15). Sie sollen Gutes tun und Unterdrückten, Waisen und Witwen zu ihrem Recht helfen (1,16–17)._
+- **Entdecken zu Jes 1,11–17:** Gott mag Opfer und Feste nicht mehr, weil Blut an den Händen der Leute ist (Jes 1,11–15). Was verlangt er stattdessen? _Gutes tun und Unterdrückten, Waisen und Witwen zu ihrem Recht helfen, 1,16–17_
 - **Weiterdenken zu Jes 1,11–17:** Stell dir vor, du stehst dabei, als Jesaja das ausrichtet. Was würdest du zurückfragen?
 - **Hinweis:** In 6,9–13 bekommt Jesaja einen harten Auftrag: Er soll reden, und die Leute werden nicht verstehen, bis das Land leer und verwüstet ist. Du kannst bei 6,8 aufhören. Im letzten Satz bleibt ein Baumstumpf übrig, und der Text nennt ihn heiligen Samen (6,13).
 
@@ -984,7 +989,7 @@ Jes 6,1–13; Jes 1,10–17 · `E-J13-T1-L03`
 Jes 7,1–17; 2Chr 28,16–21; 2Kön 16,7–9; Mt 1,22–23 · `E-J13-T1-L05`
 
 - **Einstieg:** Das Herz des Königs zittert wie Bäume im Wind.
-- **Beobachten:** Jesaja kündigt Ahas die Geburt eines Kindes an, das Immanuel heisst (7,14). Bevor es Gut und Böse unterscheiden kann, soll das Land der beiden Könige, vor denen Ahas sich fürchtet, verlassen sein (7,16). Mt 1,23 bezieht den Satz auf Jesus.
+- **Beobachten:** Jesaja kündigt Ahas die Geburt eines Kindes an, das Immanuel heisst (7,14). Bevor es Gut und Böse unterscheiden kann, soll das Land der beiden Könige, vor denen Ahas sich fürchtet, verlassen sein (7,16). Jüdische Auslegung denkt darum an ein Kind aus jener Zeit. Mt 1,23 bezieht den Satz auf Jesus.
 - **Weiterdenken:** Ahas sagt, er wolle Gott nicht auf die Probe stellen (Jes 7,12). Klingt das für dich fromm oder ausweichend? Woran merkst du es?
 
 ## Frage um Frage
@@ -1006,16 +1011,16 @@ Jes 42,1–4; Jes 49,3–6; Jes 53,4–5; Jes 61,1–2; Lk 4,17–21; Apg 8,30�
 
 Jes 55,10–11; Hes 33,30–33 · `E-J13-T1-L07`
 
-- **Weiterdenken zu Jes 55,10–11:** Regen kommt nicht leer zurück, aber er wirkt langsam. Was sagt das Bild über Gottes Wort, was lässt es offen?
+- **Weiterdenken zu Jes 55,10–11:** Regen kehrt nicht zurück, ohne dass etwas wächst (Jes 55,10–11). Was sagt das Bild über Gottes Wort, was lässt es offen?
 - **Entdecken zu Hes 33,30–33:** Die Leute hören Hesekiel zu wie einem schönen Lied. Was fehlt? _Sie tun nicht, was er sagt, 33,31–32._
 
 ## Fasten
 
 Jes 58,3–7; Jona 3,5–8; Esra 8,21–23; Mt 6,16–18; Mt 9,14–15 · `E-J13-T4-L05`
 
-- **Damals:** Fasten, Sacktuch und Asche als Zeichen von Trauer und Umkehr.
+- **Damals:** Wer trauerte oder umkehren wollte, fastete, zog groben Stoff an (Sacktuch) und setzte sich in Asche (Jona 3,5–6). Am Versöhnungstag (Jom Kippur) fasten viele Juden bis heute; dann werden Jes 58 und das Buch Jona gelesen.
 - **Entdecken:** Wer fastet in Ninive ausser den Menschen? _Die Tiere, Jona 3,7_
-- **Weiterdenken zu Jes 58,3–7:** Was nennt Gott hier Fasten? Warum wohl gerade das?
+- **Weiterdenken zu Jes 58,3–7:** Was nennt Gott in Jes 58,6–7 Fasten? Warum wohl gerade das?
 - **Hinweis:** Die Texte erzählen vom Fasten, sie fordern dich nicht dazu auf. Kinder und Jugendliche brauchen ihr Essen. Wird Essen für dich schwierig, sprich mit jemandem, dem du vertraust.
 
 ## Jeremia wird berufen
@@ -1081,7 +1086,7 @@ Dan 9,1–19; Jer 25,11–12; Jer 29,10; Esra 1,1–4; Esra 3,10–13 · `E-J15-
 Hos 1,2–9; Hos 2,1–3; Hos 2,21–25; Hos 11,1–9; Hos 14,2–10 · `E-J13-T1-L02` · ab 12 Jahren
 
 - **Einstieg:** Drei Kinder mit schlimmen Namen, und dann ändert sich alles.
-- **Entdecken:** Wie heissen Hoseas Kinder in Hos 1, und was wird in Hos 2,1–3 und 2,25 aus ihren Namen? _Jesreel, Kein Erbarmen, Nicht mein Volk. Später heisst es: Erbarmen und mein Volk; Jesreel klingt hebräisch wie «Gott sät»._
+- **Entdecken:** Zwei von Hoseas Kindern heissen «Kein Erbarmen» und «Nicht mein Volk». Welche Namen stehen später in Hos 2,3? _«Erbarmen» und «Mein Volk», ähnlich auch in 2,25_
 - **Weiterdenken:** In Hos 11,8–9 spricht Gott von seinem Herzen und sagt, er sei Gott und nicht Mensch. Was hörst du in diesen Sätzen?
 - **Hinweis:** Hos 1,2 redet derb: Hosea soll eine untreue Frau heiraten, und seine Ehe steht als Bild für Israel, das von Gott weggelaufen ist. Dass Kinder so heissen müssen, bleibt hart. Ausgelassen sind Drohungen gegen die Frau im Bild (2,4–15) und ein grausamer Satz über Kinder und Schwangere (14,1). Lies weiter: In Hos 2 werden die Namen umgekehrt.
 
@@ -1117,12 +1122,12 @@ Jona 3,1–10; Jona 4,1–11 · `E-J06-T1-L02`
 - **Entdecken:** Wer soll in Ninive ausser den Menschen fasten? _Die Tiere, 3,7_
 - **Einstieg:** Eine Stadt wird verschont, und einer ist wütend.
 
-## Ein Satz von Micha rettet Jeremia
+## Ein alter Satz rettet Jeremia
 
 Mi 3,9–12; Jer 26,8–19 · `E-J13-T3-L08`
 
 - **Einstieg zu Jer 26,8–19:** Ein Prophet soll sterben, und ein alter Satz hilft ihm.
-- **Entdecken:** Welchen Propheten zitieren die Ältesten in Jer 26,18? _Micha_
+- **Entdecken:** Von welchem Propheten stammt der Satz, der Jeremia hilft (Jer 26,18)? _Micha_
 - **Weiterdenken zu Mi 3,11:** Die Führer sagen, Gott sei doch bei ihnen, darum könne nichts geschehen. Wann würde dich ein solcher Satz trösten, und wann nicht?
 
 ## Habakuk fragt Gott
@@ -1131,7 +1136,7 @@ Hab 1,2–6; Hab 1,12–13; Hab 2,1–4; Hab 3,16–19; Ps 73,1–3 · `E-J14-T1
 
 - **Einstieg:** Ein Prophet redet nicht den Leuten ins Gewissen, sondern Gott.
 - **Weiterdenken:** Am Ende will Habakuk sich freuen, auch wenn Feigenbaum und Stall leer bleiben (Hab 3,17–18). Was hat sich seit 1,2 verändert, was nicht?
-- **Beobachten:** Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf.
+- **Beobachten:** Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf. Im Talmud, einem grossen jüdischen Lehrwerk, fasst derselbe Satz alle Gebote zusammen (Makkot 24a).
 
 ## Zefanja
 
@@ -1256,7 +1261,7 @@ Mt 21,28–32 · `E-J13-T4-L10`
 
 Mt 25,31–46 · `E-J15-T4-L10`
 
-- **Entdecken:** Welche sechs Notlagen nennt Mt 25,35–36? _Hungrig, durstig, fremd, ohne Kleider, krank, gefangen_
+- **Entdecken:** In welchen sechs Lagen haben die einen dem König geholfen, ohne es zu merken? _Hungrig, durstig, fremd, ohne Kleider, krank, gefangen_
 - **Beobachten:** Beide Gruppen sind überrascht und fragen, wann sie den König gesehen hätten. Am Schluss gehen die einen in ewige Strafe, die anderen in ewiges Leben (25,46).
 - **Weiterdenken:** Was sagt dir die Überraschung auf beiden Seiten?
 - **Hinweis:** In 25,41 ist von ewigem Feuer die Rede. Das macht manchen Angst, und Christen verstehen es verschieden. Trag es nicht allein mit dir herum, sprich mit jemandem darüber. Im selben Text sagt der König: Wer einem der Geringsten geholfen hat, hat ihm geholfen (25,40).
@@ -1265,8 +1270,9 @@ Mt 25,31–46 · `E-J15-T4-L10`
 
 Mk 2,1–12; Lk 5,17–26 · `E-J02-T3-L10`
 
-- **Weiterdenken zu Mk 2,5:** Vier decken ein Dach ab, damit ihr Freund gehen kann, und Jesus sagt zuerst etwas ganz anderes. Wie mag das für sie geklungen haben?
+- **Weiterdenken zu Mk 2,5:** Sie decken ein Dach ab, um den Gelähmten zu Jesus zu bringen, und Jesus redet zuerst von etwas ganz anderem: von Sünden, die vergeben sind (Mk 2,5). Wie mag das für sie geklungen haben?
 - **Entdecken:** Wie viele tragen den Gelähmten? _Vier, 2,3_
+- **Hinweis:** Jesus redet hier zuerst von Sünden und dann vom Gehen. Dass der Mann gelähmt ist, weil er etwas falsch gemacht hat, steht nicht da. An anderer Stelle weist Jesus diesen Gedanken bei einem Blinden zurück (Joh 9,2–3).
 
 ## Sturm auf dem See
 
@@ -1291,7 +1297,7 @@ Mk 6,31–32; 2Mo 22,25–26; 2Tim 4,13; 1Sam 14,24–30 · `E-J13-T3-L02`
 Mk 6,45–52; Joh 6,16–21 · `E-J02-T3-L12`
 
 - **Entdecken:** Was meinen die Jünger zu sehen? _Ein Gespenst, 6,49_
-- **Beobachten zu Mk 6,45–52:** Jesus will an ihnen vorübergehen (6,48); einen Grund nennt Markus nicht. Am Schluss haben die Jünger nichts verstanden (6,52).
+- **Beobachten zu Mk 6,45–52:** Jesus will an ihnen vorübergehen (6,48); einen Grund nennt Markus nicht. Am Schluss sind sie fassungslos, weil sie das mit den Broten nicht verstanden haben (6,51–52).
 
 ## Ein Kind in der Mitte
 
@@ -1314,7 +1320,7 @@ Mk 10,17–22; Lk 14,16–24; Apg 12,12–16 · `E-TH-J09-T3`
 
 - **Einstieg zu Mk 10,17–22:** Jesus schaut ihn an, gewinnt ihn lieb, und er geht traurig weg.
 - **Einstieg zu Lk 14,16–24:** Das Essen ist bereit, und alle haben eine Ausrede.
-- **Einstieg zu Apg 12,12–16:** Vor lauter Freude lässt sie ihn draussen stehen.
+- **Einstieg zu Apg 12,12–16:** Petrus klopft, und vor lauter Freude lässt die Magd Rhode ihn draussen stehen.
 
 ## Bartimäus
 
@@ -1336,14 +1342,14 @@ Mk 11,23–25; Mk 14,36; 2Kor 12,7–9; 1Joh 5,14–15 · `E-J13-T4-L03`
 
 Mk 16,1–8 · `E-TH-J10-T1` · ab 12 Jahren
 
-- **Beobachten:** In den ältesten Handschriften endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in vielen späteren.
+- **Beobachten:** In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren.
 - **Weiterdenken:** Die Frauen laufen vom Grab weg und sagen niemandem etwas (16,8). Was ändert sich, wenn die Geschichte hier aufhört?
 
 ## Krippe und Herberge
 
 Lk 2,1–7; Lk 22,11; Lk 10,34 · `E-J01-T2-L19`
 
-- **Entdecken:** Wohin legt Maria das Kind? _In eine Krippe, 2,7_
+- **Entdecken:** Warum legt Maria das Kind in eine Krippe? _In der Herberge ist kein Platz für sie, 2,7_
 - **Beobachten:** Von einem Stall steht nichts da. Das griechische Wort für «Herberge» (katalyma) steht auch in Lk 22,11, dort für einen Raum im Haus; das Gasthaus in Lk 10,34 heisst anders. Ob in Lk 2,7 eine Unterkunft oder ein Raum in einem Haus gemeint ist, bleibt offen.
 
 ## Das Zeichen für die Hirten
@@ -1372,7 +1378,7 @@ Lk 2,17–20; Lk 2,40–52; Lk 3,21–23 · `E-J01-T2-L22`
 
 Lk 2,22–32; Lk 2,33–35; Lk 2,36–38; Lk 2,40 · `E-J02-T3-L02`
 
-- **Einstieg zu Lk 2,22–32:** Ein alter Mann hält ein Kind im Arm und sagt: Jetzt kann ich gehen.
+- **Einstieg zu Lk 2,22–32:** Ein Mann hält ein Kind im Arm und sagt: Jetzt kann ich gehen.
 - **Weiterdenken zu Lk 2,33–35:** Auf den Dank folgt ein schweres Wort an Maria. Warum erzählt Lukas beides?
 
 ## Der zwölfjährige Jesus
@@ -1435,7 +1441,7 @@ Lk 15,11–32 · `E-J13-T2-L03`
 Lk 17,11–19; 3Mo 13,45–46; 3Mo 14,1–3 · `E-J03-T4-L08`
 
 - **Einstieg:** Zehn werden gesund, einer kehrt um, und ausgerechnet er gilt als fremd.
-- **Damals:** Wer Aussatz hatte, lebte abseits; ein Priester musste die Heilung prüfen (3Mo 13,46; 14,2–3).
+- **Damals:** Aussatz ist ein altes Wort für verschiedene Hautkrankheiten. Wer Aussatz hatte, lebte abseits; ein Priester musste die Heilung prüfen (3Mo 13,46; 14,2–3).
 - **Weiterdenken:** Alle zehn gehen, wie Jesus gesagt hat (Lk 17,14). Trotzdem fragt er nach den neun (17,17). Wie verstehst du seine Frage?
 
 ## Zachäus klettert auf den Baum
@@ -1443,14 +1449,14 @@ Lk 17,11–19; 3Mo 13,45–46; 3Mo 14,1–3 · `E-J03-T4-L08`
 Lk 19,1–4; Lk 3,12–13 · `E-J01-T2-L23`
 
 - **Einstieg:** Ein reicher Mann klettert auf einen Baum.
-- **Damals:** Zachäus ist Oberzöllner. Was man Zöllnern vorwarf, zeigt Lk 3,12–13: mehr zu verlangen als festgesetzt.
+- **Damals:** Zöllner zogen Abgaben für die Machthaber ein und waren wenig beliebt (Lk 19,7). Zachäus ist Oberzöllner, also einer ihrer Chefs. Was man ihnen vorwarf, zeigt Lk 3,12–13: mehr zu verlangen als festgesetzt.
 - **Weiterdenken:** Was erfährst du in Lk 19,1–4 über Zachäus, und was vermutest du nur?
 
 ## Zachäus und die Zöllner
 
 Lk 19,1–10; Lk 3,10–14 · `E-J13-T2-L10`
 
-- **Entdecken:** Drei Gruppen fragen Johannes, was sie tun sollen (Lk 3,10–14). Was antwortet er den Zöllnern? _Nicht mehr verlangen als festgesetzt, 3,13_
+- **Entdecken:** Drei Gruppen fragen Johannes den Täufer, was sie tun sollen (Lk 3,10–14). Was antwortet er den Zöllnern? _Nicht mehr verlangen als festgesetzt, 3,13_
 - **Beobachten zu Lk 19,8:** Im Griechischen steht Gegenwart: «ich gebe», «ich erstatte». Die einen lesen einen Entschluss in diesem Moment; dafür spricht «heute» (19,9). Andere lesen, Zachäus verteidige, was er schon tut; dafür spricht das Murren (19,7).
 - **Weiterdenken:** Lies Lk 19,8 zweimal laut: einmal so, als fasse Zachäus gerade einen Entschluss, einmal so, als erzähle er, was er schon lange tut. Was verändert sich an ihm?
 - **Einstieg zu Lk 19,1–10:** Ein kleiner Mann klettert auf einen Baum, und genau dort schaut Jesus hinauf.
@@ -1469,7 +1475,7 @@ Lk 22,47–53; Joh 18,10; Mt 18,15–17; Mt 18,21–22 · `E-J06-T3-L09`
 Joh 6,1–15; Mk 6,39–41; Mt 14,19–21 · `E-J06-T3-L02`
 
 - **Entdecken:** Wer rechnet vor, was das Brot kosten würde? _Philippus, Joh 6,7_
-- **Entdecken:** Was wollen die Leute am Schluss aus Jesus machen? _Einen König, 6,15_
+- **Entdecken:** Wer hat die fünf Brote und die zwei Fische dabei? _Ein Junge, Joh 6,9_
 - **Beobachten:** Bei Johannes teilt Jesus selbst aus, bei Markus tun es die Jünger.
 - **Weiterdenken:** Alle sind satt und wollen ihn zum König. Er geht weg. Was denkst du dazu?
 
@@ -1502,7 +1508,7 @@ Joh 15,1–8; Lk 8,11–15; Gal 5,19–23 · `E-J13-T2-L05`
 Apg 2,37–41; Apg 8,14–17; Apg 8,26–39; Apg 10,44–48; Apg 16,25–34; Apg 19,1–7 · `E-J15-T1-L03` · ab 12 Jahren
 
 - **Beobachten:** In Apg 8,14–17 kommt der Geist nach der Taufe, in Apg 10,44–48 vorher, in Apg 19,5–6 mit den Händen des Paulus.
-- **Entdecken:** Was geschieht in Apg 10,44–48 zuerst, die Taufe oder das Kommen des Geistes? _Der Geist kommt zuerst_
+- **Entdecken:** Was tut der Gefängniswärter für Paulus und Silas, bevor er sich taufen lässt? _Er wäscht ihnen die Wunden, 16,33_
 - **Weiterdenken:** Was könnte es bedeuten, dass die Reihenfolge wechselt?
 - **Hinweis:** In Apg 16,27 will sich der Gefängniswärter das Leben nehmen. Paulus ruft laut, er solle sich nichts antun, und am Ende der Nacht sitzt der Mann froh mit allen am Tisch (16,34). Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder ruf die 147 an (Schweiz, Tag und Nacht).
 
@@ -1514,7 +1520,7 @@ Apg 4,36–37; Apg 9,26–31; Apg 11,19–30; Apg 15,36–39 · `E-J06-T4-L09`
 - **Einstieg zu Apg 9,26–28:** Alle haben Angst vor Saulus, einer nimmt ihn mit.
 - **Einstieg zu Apg 11,22–26:** Er reist bis Tarsus, um ihn zu holen.
 - **Einstieg zu Apg 15,36–39:** Und dann streiten die beiden.
-- **Weiterdenken:** Barnabas glaubt Saulus, die anderen nicht. Woran könnte das liegen?
+- **Weiterdenken:** Saulus, später Paulus genannt, hat Christen verfolgt. Barnabas glaubt ihm jetzt, die anderen nicht. Woran könnte das liegen?
 
 ## Gamaliels Rat
 
@@ -1522,7 +1528,7 @@ Apg 5,33–42; Lk 1,1–4 · `E-J15-T3-L11`
 
 - **Beobachten zu Apg 5,34–39:** Gamaliel, ein angesehener Pharisäer, bewahrt die Apostel vor dem Tod, mit einem Argument aus der Geschichte.
 - **Weiterdenken:** Gamaliel rät, abzuwarten, was Bestand hat. Wann überzeugt dich das, wann nicht?
-- **Damals zu Lk 1,1–4:** Lukas nennt Augenzeugen, Vorgänger, eigene Nachforschung und einen Empfänger.
+- **Damals zu Lk 1,1–4:** Die Geschichte von Gamaliel erzählt Lukas in seinem zweiten Buch (Apg 1,1). Am Anfang des ersten sagt er, worauf er sich stützt: Augenzeugen, frühere Berichte, eigene Nachforschung (Lk 1,1–4).
 
 ## Der Reisende aus Äthiopien
 
@@ -1531,7 +1537,7 @@ Apg 8,26–40; Jes 53,7–8; Jes 56,3–7 · `E-J06-T4-L07`
 - **Einstieg:** Einer liest laut im Wagen und fragt: Von wem ist hier die Rede?
 - **Entdecken:** Welches Buch liest der Mann? _Jesaja, 8,28_
 - **Weiterdenken:** Er sagt: Wie soll ich es verstehen, wenn mich niemand anleitet? Wobei hilft dir jemand beim Verstehen, wobei nicht?
-- **Beobachten:** Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Er ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.
+- **Beobachten:** Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Jüdische Auslegung versteht den Knecht, von dem der Text redet, meist als Volk Israel. Er ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.
 
 ## Saulus vor Damaskus
 
@@ -1541,6 +1547,7 @@ Apg 9,1–25 · `E-J06-T4-L08`
 - **Einstieg zu Apg 9,10–19:** Hananias soll zu dem Mann, vor dem alle Angst haben.
 - **Einstieg zu Apg 9,23–25:** Eine Flucht im Korb.
 - **Weiterdenken:** Hananias sagt als Erstes Bruder zu ihm. Wie klingt das für Saulus, wie für Hananias?
+- **Hinweis:** Saulus, später Paulus genannt, verfolgt Menschen, die zu Jesus gehören (9,1–2). In 9,23 wollen dann «die Juden» ihn töten. Gemeint sind Gegner in Damaskus, nicht alle Juden: Auch Saulus selbst und Hananias, der ihm hilft, sind Juden (22,3.12). Seine Freunde bringen ihn in Sicherheit (9,25).
 
 ## Tabita
 
@@ -1556,14 +1563,14 @@ Apg 9,36–42 · `E-J03-T2-L04`
 Apg 10,9–48; Apg 11,1–18; Gal 2,11–14 · `E-J14-T1-L07`
 
 - **Einstieg:** Erst isst er mit allen. Dann kommt Besuch.
-- **Weiterdenken zu Gal 2,11–14:** Paulus nennt es Heuchelei. Was könnte Petrus zu seiner Verteidigung sagen?
+- **Weiterdenken zu Gal 2,11–14:** In Antiochia isst Petrus zuerst mit Leuten, die keine Juden sind, später nicht mehr. Paulus nennt es Heuchelei (Gal 2,12–13). Für Juden gehören die Speiseregeln aber zur Treue zu Gott (3Mo 11). Was könnte Petrus zu seiner Verteidigung sagen?
 
 ## Der unbekannte Gott
 
 Apg 17,22–31 · `E-J15-T2-L01`
 
-- **Beobachten zu Apg 17,22–31:** Paulus beginnt seine Rede mit einem Altar der Athener und einem ihrer Dichter.
-- **Entdecken:** Was steht auf dem Altar? _Einem unbekannten Gott_
+- **Beobachten zu Apg 17,22–31:** Paulus beginnt seine Rede mit einem Altar der Athener (17,23). Erst gegen Ende zitiert er einen griechischen Dichter (17,28).
+- **Entdecken:** Welchen Satz übernimmt Paulus von einem griechischen Dichter? _«Wir stammen von ihm ab», 17,28_
 - **Weiterdenken:** Woran knüpft Paulus an, und ab wo sagt er etwas Neues?
 
 ## Zeltmacher in Korinth
@@ -1571,7 +1578,7 @@ Apg 17,22–31 · `E-J15-T2-L01`
 Apg 18,1–4; Pred 2,10–11 · `E-J15-T4-L02`
 
 - **Beobachten:** Pred 2,10 freut sich an der Arbeit, 2,11 nennt sie Windhauch; beides steht direkt nebeneinander.
-- **Damals:** Paulus arbeitet als Zeltmacher bei Aquila und Priszilla, die aus Rom ausgewiesen wurden.
+- **Damals:** Paulus arbeitet als Zeltmacher bei einem jüdischen Ehepaar. Die beiden sind neu in der Stadt, denn Kaiser Klaudius hat die Juden aus Rom weggeschickt (Apg 18,2).
 - **Entdecken:** Wer musste Rom verlassen und wohnt jetzt in Korinth? _Aquila und Priszilla, Apg 18,2_
 
 ## Sieben Brüder und ein fremder Name
@@ -1589,7 +1596,7 @@ Apg 18,24–28; Apg 19,1–20 · `E-J12-T1-L06`
 Apg 19,23–40 · `E-J12-T1-L07`
 
 - **Einstieg:** Eine ganze Stadt schreit, und die meisten wissen nicht, warum.
-- **Entdecken:** Wie lange ruft die Menge? _Etwa zwei Stunden, Apg 19,34_
+- **Entdecken:** Was merkt die Menge, bevor sie zwei Stunden lang dasselbe ruft? _Dass Alexander, der reden will, ein Jude ist, Apg 19,33–34_
 - **Weiterdenken:** Demetrius nennt mehrere Gründe (Apg 19,25–27). Welcher wiegt für ihn wohl am meisten, und woran liest du das ab?
 
 ## Eutychus im Fenster
@@ -1642,14 +1649,14 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 
 1Kor 7,7–28; Apg 18,1–3; Röm 16,3–5 · `E-J13-T1-L10` · ab 12 Jahren
 
-- **Beobachten zu 1Kor 7:** Paulus trennt selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25).
+- **Beobachten zu 1Kor 7:** In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25).
 - **Entdecken:** Welches Handwerk verbindet Paulus mit Aquila und Priszilla? _Sie sind Zeltmacher, Apg 18,3_
 
 ## Der Kranz und die hartnäckige Witwe
 
 1Kor 9,24–27; Lk 18,1–8 · `E-J13-T2-L06`
 
-- **Damals:** Paulus schreibt nach Korinth von Laufen, Boxen und einem Kranz, der verwelkt (1Kor 9,24–27).
+- **Damals:** Bei Korinth fanden alle zwei Jahre grosse Wettkämpfe statt, die Isthmischen Spiele. Den Leuten dort schreibt Paulus von Laufen, Boxen und einem Kranz, der verwelkt (1Kor 9,24–27).
 - **Einstieg zu Lk 18,1–8:** Sie hat keine Macht, aber sie kommt wieder.
 - **Weiterdenken zu Lk 18,1–8:** Jesus vergleicht mit einem ungerechten Richter. Worin gleicht Gott ihm, worin nicht?
 
@@ -1665,7 +1672,7 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 
 2Kor 8,1–15; 2Kor 9,6–15; Röm 15,25–27 · `E-J14-T1-L09`
 
-- **Damals:** Gemeinden in Mazedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26).
+- **Damals:** Gemeinden in Makedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26).
 - **Beobachten:** 2Kor 8,13–15 nennt Ausgleich als Ziel, 9,7 schliesst Zwang aus.
 - **Weiterdenken:** Paulus will Ausgleich, keine Not bei den Gebenden. Was würde das bei euch heissen?
 
@@ -1674,7 +1681,7 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 Gal 3,15–29; Gal 5,6; Röm 7,12; Röm 3,31; 5Mo 30,11–14 · `E-J12-T1-L02` · ab 12 Jahren
 
 - **Damals:** Gal 3,24 nennt das Gesetz einen «Aufpasser» (griechisch paidagōgós). So hiess der Sklave, der Kinder begleitete und beaufsichtigte.
-- **Beobachten:** Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe.
+- **Beobachten:** Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung, nicht als Stufe, die man hinter sich lässt.
 - **Weiterdenken:** Wer hat auf dich aufgepasst, als du kleiner warst, und wann brauchtest du das nicht mehr? Was davon passt zum Aufpasser in Gal 3,24–25, was nicht?
 
 ## Paulus tröstet Trauernde

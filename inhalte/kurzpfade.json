@@ -22,7 +22,7 @@
      },
      "zeichen": "fest",
      "titel": "Ein Vater und zwei Söhne",
-     "satz": "Jesus erzählt diese Geschichte. Der eine Sohn geht mit dem Geld davon, der andere bleibt und ärgert sich. Und der Vater geht gleich zweimal hinaus.",
+     "satz": "Jesus erzählt diese Geschichte. Der eine Sohn lässt sich sein Erbe geben und geht fort, der andere bleibt und ärgert sich. Und der Vater geht gleich zweimal hinaus.",
      "frage": "Ein Sohn kommt ohne Geld nach Hause. Was macht der Vater, als er ihn von weitem sieht?",
      "antwort": "Er läuft ihm entgegen, umarmt und küsst ihn.",
      "fragestelle": {
@@ -54,7 +54,7 @@
      "titel": "Ein Lied, das viele auswendig können",
      "satz": "Sechs Verse. Am Anfang redet jemand über Gott. Mitten im dunklen Tal sagt er dann plötzlich Du zu ihm.",
      "frage": "In Psalm 23 geht jemand durch ein finsteres Tal. Was tröstet ihn dort?",
-     "antwort": "Gottes Stecken und Stab.",
+     "antwort": "Gottes Stecken und Stab: zwei Stöcke, wie ein Hirte sie trägt.",
      "fragestelle": {
       "text": "Ps 23,4",
       "usfm": "PSA.23.4"
@@ -94,7 +94,7 @@
    "streit": {
     "frage": "Soll man die Bibel von vorne lesen oder kreuz und quer?",
     "a": "Von vorne: Vieles, was später kommt, spielt auf den Anfang an, sogar der erste Satz bei Johannes (1Mo 1,1; Joh 1,1).",
-    "b": "Kreuz und quer: Ein Reisender aus Äthiopien steigt mitten bei Jesaja ein und fragt, was er nicht versteht (Apg 8,30–35)."
+    "b": "Kreuz und quer: Ein Reisender aus Äthiopien liest unterwegs gerade im Buch Jesaja und fragt, was er nicht versteht (Apg 8,28–34)."
    },
    "anregung": "Lies einen der fünf Texte jemandem vor, ohne zu sagen, woher er ist. Erst danach verrätst du es. Oder nur für dich: Nimm den einen Satz mit, der hängen geblieben ist.",
    "merkvers": {
@@ -105,7 +105,7 @@
     "text": "Wohin du gehst, dahin gehe ich.",
     "wer": "Rut zu ihrer Schwiegermutter Noomi"
    },
-   "hinweis": "In Rut 1 sterben drei Männer, und Noomi sagt, Gott habe es ihr bitter gemacht. Danach geht die Geschichte weiter, und sie geht gut aus. Das Buch Rut hat nur vier kurze Kapitel."
+   "hinweis": "In Rut 1 sterben drei Männer, und Noomi sagt, Gott habe es ihr bitter gemacht. Danach geht die Geschichte weiter, und sie geht gut aus. Das Buch Rut hat nur vier kurze Kapitel. Auf der Liste im Buch Prediger stehen auch töten, hassen und Krieg (Pred 3,3.8). Dass man das tun soll, steht nicht da."
   },
   {
    "id": "K-freunde",
@@ -3247,7 +3247,7 @@
      },
      "zeichen": "schloss",
      "titel": "Eine Frage aus dem Gefängnis",
-     "satz": "Johannes hat Jesus angekündigt. Jetzt sitzt er gefangen (Lk 3,20) und ist nicht mehr sicher. Er schickt zwei Jünger mit einer ziemlich direkten Frage.",
+     "satz": "Johannes hat Jesus angekündigt. Jetzt sitzt er gefangen (Lk 3,20) und schickt zwei Jünger mit einer ziemlich direkten Frage. Ob er selbst zweifelt, sagt Lukas nicht.",
      "frage": "Johannes der Täufer lässt Jesus fragen, ob er der Richtige ist. Sagt Jesus Ja oder Nein?",
      "antwort": "Weder noch. Sie sollen Johannes erzählen, was sie sehen und hören.",
      "fragestelle": {
@@ -3292,7 +3292,7 @@
      },
      "zeichen": "weg",
      "titel": "Viele gehen",
-     "satz": "Was Jesus sagt, ist manchen zu hart. Sie drehen sich um und kommen nicht mehr mit. Dass er sie festhält, steht nicht da.",
+     "satz": "Was Jesus sagt, ist vielen zu hart. Sie drehen sich um und kommen nicht mehr mit. Dass er sie festhält, steht nicht da.",
      "frage": "Viele Jünger gehen von Jesus weg. Was fragt er die Zwölf, die noch da sind?",
      "antwort": "Ob sie auch weggehen wollen.",
      "fragestelle": {
@@ -3317,9 +3317,9 @@
     }
    ],
    "streit": {
-    "frage": "Was hilft gegen Zweifel eher: ein Beweis oder dabeibleiben?",
-    "a": "Ein Beweis: Gideon verlangt ein Zeichen und bekommt es, sogar zweimal (Ri 6,36–40).",
-    "b": "Dabeibleiben: Petrus bekommt keinen Beweis. Er bleibt und fragt: Zu wem sollen wir sonst gehen (Joh 6,68)?"
+    "frage": "Was tun mit Zweifeln: nachprüfen oder aushalten?",
+    "a": "Nachprüfen: Gideon verlangt ein Zeichen und bekommt es, sogar zweimal (Ri 6,36–40).",
+    "b": "Aushalten: Ein Vater glaubt und zweifelt gleichzeitig und sagt es laut. Jesus hilft seinem Kind trotzdem (Mk 9,24–27)."
    },
    "anregung": "Frag jemanden, der glaubt, was ihm schwerfällt zu glauben. Und jemanden, der nicht glaubt, wo er sich schon gefragt hat, ob doch etwas dran ist. Oder nur für dich: Sprich deine grösste Frage ins Handy und hör sie in einem Jahr wieder an.",
    "merkvers": {
@@ -3328,9 +3328,9 @@
      "usfm": "JUD.1.22"
     },
     "text": "Habt Erbarmen mit denen, die zweifeln.",
-    "wer": "Judas in seinem kurzen Brief"
+    "wer": "Judas, nicht der Verräter, in seinem Brief"
    },
-   "hinweis": "Glauben kann man nicht befehlen. Du darfst fragen, zweifeln und auch Nein sagen. Macht dir jemand deswegen Druck oder Angst, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Mk 9 quält ein Geist ein Kind, es fällt hin und hat Schaum vor dem Mund. Epilepsie ist heute eine Krankheit, die man behandeln kann, und kein böser Geist."
+   "hinweis": "Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. Macht dir jemand deswegen Druck oder Angst, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Das Kind hat Anfälle, die Markus einem Geist zuschreibt. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist."
   },
   {
    "id": "K-liebe",
@@ -3366,7 +3366,7 @@
      },
      "zeichen": "sanduhr",
      "titel": "Sieben Jahre wie ein paar Tage",
-     "satz": "Jakob liebt Rahel. Ihrem Vater bietet er dafür Arbeit an, und zwar lange. Was Rahel dazu meint, steht nicht da.",
+     "satz": "Jakob liebt Rahel. Ihrem Vater bietet er dafür Arbeit an, und zwar lange. Was Rahel dazu meint, steht nicht da. Kurz danach betrügt ihn ihr Vater (1Mo 29,25).",
      "frage": "Jakob arbeitet sieben Jahre, um Rahel zu heiraten. Wie kommt ihm diese Zeit vor?",
      "antwort": "Wie ein paar Tage, weil er sie liebt.",
      "fragestelle": {
@@ -3380,28 +3380,13 @@
       "usfm": "SNG.8.4-SNG.8.7"
      },
      "zeichen": "feuer",
-     "titel": "Nicht wecken, bis sie selber will",
-     "satz": "Liebe ist stark wie der Tod, heisst es hier, und sie brennt wie Feuer. Trotzdem sollen die Freundinnen nichts überstürzen.",
-     "frage": "Was kann die Liebe laut Hohelied nicht auslöschen: viel Wasser, viele Worte oder viele Jahre?",
-     "antwort": "Viel Wasser. Kaufen kann man die Liebe auch nicht.",
+     "titel": "Die Liebe nicht wecken, bis sie selber will",
+     "satz": "Liebe ist stark wie der Tod, heisst es hier, und sie brennt wie Feuer. Trotzdem sollen die Töchter Jerusalems sie nicht zu früh wecken.",
+     "frage": "Jemand bietet für die Liebe alles, was er besitzt. Was bekommt er dafür, laut Hohelied?",
+     "antwort": "Nur Verachtung. Liebe kann man nicht kaufen.",
      "fragestelle": {
       "text": "Hld 8,7",
       "usfm": "SNG.8.7"
-     }
-    },
-    {
-     "stelle": {
-      "text": "1Kor 13,4–7",
-      "usfm": "1CO.13.4-1CO.13.7"
-     },
-     "zeichen": "geschenk",
-     "titel": "Was Liebe nicht tut",
-     "satz": "Viele kennen das von Hochzeiten. Paulus schreibt es an eine Gemeinde, in der gestritten wird. Etwa die Hälfte der Liste sagt, was Liebe bleiben lässt.",
-     "frage": "Paulus zählt auf, was Liebe nicht tut. Was sucht sie nicht?",
-     "antwort": "Den eigenen Vorteil.",
-     "fragestelle": {
-      "text": "1Kor 13,5",
-      "usfm": "1CO.13.5"
      }
     },
     {
@@ -3411,21 +3396,36 @@
      },
      "zeichen": "tuer",
      "titel": "Tamar sagt Nein",
-     "satz": "Amnon sagt, er liebe Tamar, seine Halbschwester. Sie sagt klar Nein. Er ist stärker und vergewaltigt sie. Diese Station darfst du überspringen.",
+     "satz": "Amnon sagt, er liebe Tamar, seine Halbschwester. Sie sagt klar Nein. Er ist stärker und vergewaltigt sie. Das ist keine Liebe. Diese Station darfst du überspringen.",
      "frage": "Tamar wehrt sich mit Worten gegen Amnon. Wie nennt sie das, was er vorhat?",
      "antwort": "Eine Schandtat, die man in Israel nicht tut.",
      "fragestelle": {
       "text": "2Sam 13,12",
       "usfm": "2SA.13.12"
      }
+    },
+    {
+     "stelle": {
+      "text": "1Kor 13,4–7",
+      "usfm": "1CO.13.4-1CO.13.7"
+     },
+     "zeichen": "geschenk",
+     "titel": "Was Liebe nicht tut",
+     "satz": "Viele kennen das von Hochzeiten. Paulus schreibt es an eine Gemeinde, in der gestritten wird. Dass Liebe alles erträgt (1Kor 13,7), heisst nicht, dass du Gewalt aushalten musst.",
+     "frage": "Paulus zählt auf, was Liebe nicht tut. Was sucht sie nicht?",
+     "antwort": "Den eigenen Vorteil.",
+     "fragestelle": {
+      "text": "1Kor 13,5",
+      "usfm": "1CO.13.5"
+     }
     }
    ],
    "streit": {
     "frage": "Verliebt: gleich sagen oder noch warten?",
-    "a": "Sagen: Im Hohelied ruft er sie laut nach draussen, denn alles blüht schon (Hld 2,10–13).",
+    "a": "Sagen: Im Hohelied ruft er sie nach draussen, denn alles blüht schon (Hld 2,10–13).",
     "b": "Warten: Weckt die Liebe nicht, bis sie selber will, heisst es im selben Buch (Hld 8,4)."
    },
-   "anregung": "Stellt eine Playlist zusammen: ein Lied für Herzklopfen, eines fürs Warten, eines für ein klares Nein. Welches passt zu welcher Station? Oder nur für dich: Hör die Lieder allein und so laut, wie es geht.",
+   "anregung": "Stellt eine Playlist zusammen: ein Lied für Herzklopfen, eines fürs Warten, eines für ein klares Nein. Welches Lied überrascht die anderen? Oder nur für dich: Hör die Lieder allein und so laut, wie es geht.",
    "merkvers": {
     "stelle": {
      "text": "Hld 8,7",
@@ -3434,7 +3434,7 @@
     "text": "Viel Wasser kann die Liebe nicht löschen.",
     "wer": "aus dem Hohelied, dem Liebeslied der Bibel"
    },
-   "hinweis": "In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld. Ihr Bruder sagt ihr nachher, sie solle schweigen (2Sam 13,20). Du musst nicht schweigen. Nein heisst Nein, auch in einer Beziehung. Hat dir jemand etwas angetan, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142. Fragen zu Liebe und Sex beantwortet lilli.ch."
+   "hinweis": "In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld, und du bist es auch nie, wenn dir so etwas geschieht, als Mädchen oder als Junge. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Du musst nicht schweigen. Nein heisst Nein, auch in einer Beziehung. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143, bei Gewalt auch die 142. Fragen zu Liebe und Sex beantwortet lilli.ch."
   },
   {
    "id": "K-anders",
@@ -3446,7 +3446,7 @@
     "kelch",
     "weg"
    ],
-   "einleitung": "In deiner Klasse glauben nicht alle dasselbe. In der Bibel ist das auch so: Seeleute beten, jeder zu seinem Gott, ein General muss in einen fremden Tempel, und Hilfe kommt von einem, mit dem niemand zu tun haben will.",
+   "einleitung": "In deiner Klasse glauben nicht alle dasselbe. In der Bibel ist das auch so: Seeleute beten, jeder zu seinem Gott, ein General muss in den Tempel eines anderen Gottes, und Hilfe kommt von einem, den viele meiden.",
    "stationen": [
     {
      "stelle": {
@@ -3470,7 +3470,7 @@
      },
      "zeichen": "schiff",
      "titel": "Jeder betet zu seinem Gott",
-     "satz": "Im Sturm schreien die Seeleute zu ihren Göttern. Jona, der einzige Prophet an Bord, liegt unten im Schiff und schläft.",
+     "satz": "Im Sturm schreien die Seeleute zu ihren Göttern. Jona, der einzige Prophet an Bord, liegt unten im Schiff und schläft. Am Schluss beten die Seeleute zu Jonas Gott (Jona 1,14.16).",
      "frage": "Im Sturm weckt der Kapitän den Propheten Jona. Was soll er tun?",
      "antwort": "Zu seinem Gott rufen. Vielleicht hilft der.",
      "fragestelle": {
@@ -3486,7 +3486,7 @@
      "zeichen": "tempel",
      "titel": "Zwei Maultiere voll Erde",
      "satz": "Naaman, ein General aus Aram, will nur noch dem Gott Israels opfern. Zu Hause muss er aber mit seinem König in einen anderen Tempel.",
-     "frage": "Naaman muss sich neben seinem König in einem fremden Tempel verbeugen. Was antwortet ihm der Prophet Elischa?",
+     "frage": "Naaman muss sich mit seinem König vor einem anderen Gott verbeugen und bittet um Vergebung dafür. Was antwortet Elischa?",
      "antwort": "Geh in Frieden.",
      "fragestelle": {
       "text": "2Kön 5,18–19",
@@ -3500,7 +3500,7 @@
      },
      "zeichen": "schwert",
      "titel": "Jedes Volk im Namen seines Gottes",
-     "satz": "Micha sieht eine Zeit, in der niemand mehr Krieg lernt. Und dann steht da ein Satz über die anderen Völker, den man leicht überliest.",
+     "satz": "Micha sieht eine Zeit, in der viele Völker bei Israels Gott lernen wollen und niemand mehr Krieg lernt. Dann folgt ein Satz über ihre Götter, den man leicht überliest.",
      "frage": "Micha sieht eine Zeit ohne Krieg. Was machen die Völker aus ihren Schwertern?",
      "antwort": "Pflugscharen. Damit bricht man den Boden auf.",
      "fragestelle": {
@@ -3515,7 +3515,7 @@
      },
      "zeichen": "weg",
      "titel": "Der Weg",
-     "satz": "Es ist der letzte Abend vor seinem Tod. Thomas sagt, sie wüssten den Weg nicht. Jesus antwortet mit einem Satz, über den Christen bis heute reden.",
+     "satz": "Es ist der letzte Abend vor dem Tod von Jesus. Thomas sagt, sie wüssten den Weg nicht. Jesus antwortet mit einem Satz, über den Christen bis heute reden.",
      "frage": "Thomas sagt zu Jesus: Wir kennen den Weg nicht. Wer ist der Weg?",
      "antwort": "Jesus selbst. Niemand komme zum Vater ausser durch ihn, sagt er.",
      "fragestelle": {
@@ -3542,7 +3542,7 @@
    "streit": {
     "frage": "Führt nur ein Weg zu Gott?",
     "a": "Ja: Jesus sagt, niemand komme zum Vater ausser durch ihn (Joh 14,6).",
-    "b": "Vielleicht ist Gott weiter, als wir denken: Petrus merkt, dass er in jedem Volk annimmt, wer ihn achtet und recht handelt (Apg 10,34–35)."
+    "b": "Vielleicht ist Gott weiter, als wir denken: Petrus merkt, dass Gott in jedem Volk annimmt, wer ihn achtet und recht handelt (Apg 10,34–35). Gleich danach erzählt er von Jesus."
    },
    "anregung": "Frag jemanden mit einer anderen Religion oder ohne Religion nach dem schönsten Fest im Jahr und was es dann zu essen gibt. Vielleicht darfst du einmal dabei sein. Oder nur für dich: Finde heraus, was diesen Monat irgendwo auf der Welt gefeiert wird.",
    "merkvers": {
@@ -3553,7 +3553,7 @@
     "text": "Geh, und handle du ebenso!",
     "wer": "Jesus am Schluss der Geschichte vom Samaritaner"
    },
-   "hinweis": "Christen beantworten die Streitfrage verschieden, und beide Seiten berufen sich auf die Bibel. Über einzelne Menschen sagt sie damit nichts. Lacht dich jemand wegen deines Glaubens aus oder zwingt dich dazu, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "In 1Mo 21 schickt Abraham seinen Sohn Ismael mit der Mutter in die Wüste. Beide überleben. Die Streitfrage beantworten schon Christen verschieden, Juden und Muslime noch einmal anders. Das Urteil über einzelne Menschen ist Gottes Sache (1Kor 4,5). Lacht dich jemand aus, weil du glaubst, anders glaubst oder nicht glaubst, oder will dich jemand zwingen, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
   },
   {
    "id": "K-erde",
@@ -3574,7 +3574,7 @@
      },
      "zeichen": "baum",
      "titel": "Ein Garten mit Auftrag",
-     "satz": "Bäume, vier Flüsse, Gold im Nachbarland: Der Garten Eden wird genau beschrieben. Dann setzt Gott den Menschen hinein, und zwar nicht nur zum Ausruhen.",
+     "satz": "Bäume, vier Flüsse, ein Land mit Gold: Der Garten Eden wird genau beschrieben. Dann setzt Gott den Menschen hinein, und zwar nicht nur zum Ausruhen.",
      "frage": "Gott setzt den Menschen in den Garten Eden. Welche zwei Aufgaben bekommt er?",
      "antwort": "Den Garten bebauen und auf ihn aufpassen.",
      "fragestelle": {
@@ -3614,12 +3614,12 @@
     },
     {
      "stelle": {
-      "text": "Jes 24,4–6",
-      "usfm": "ISA.24.4-ISA.24.6"
+      "text": "Jes 24,4–5",
+      "usfm": "ISA.24.4-ISA.24.5"
      },
      "zeichen": "erde",
      "titel": "Die Erde unter ihren Bewohnern",
-     "satz": "Die Erde verwelkt, heisst es bei Jesaja, und schuld sind die, die auf ihr wohnen. Das klingt nach heute und ist weit über zweitausend Jahre alt.",
+     "satz": "Die Erde verwelkt, heisst es bei Jesaja, weil ihre Bewohner Gottes Gebote brechen. Das klingt nach heute, ist aber weit über zweitausend Jahre alt und erklärt den Klimawandel nicht.",
      "frage": "Die Erde verwelkt, heisst es bei Jesaja. Was haben ihre Bewohner gebrochen?",
      "antwort": "Den ewigen Bund mit Gott.",
      "fragestelle": {
@@ -3634,7 +3634,7 @@
      },
      "zeichen": "horn",
      "titel": "Die siebte Posaune",
-     "satz": "Im letzten Buch der Bibel wird Gott als König gefeiert, und er hält Gericht. Wen er da zur Rechenschaft zieht, überrascht viele.",
+     "satz": "Im letzten Buch der Bibel wird Gott als König gefeiert, und er hält Gericht. Gemeint sind wohl Mächte wie das grosse Babylon (Offb 19,2), nicht Kinder von heute.",
      "frage": "In der Offenbarung hält Gott Gericht. Wen will er vernichten?",
      "antwort": "Die, die die Erde vernichten.",
      "fragestelle": {
@@ -3661,7 +3661,7 @@
    "streit": {
     "frage": "Ist die Erde unsere Aufgabe, oder macht Gott am Ende alles gut?",
     "a": "Unsere Aufgabe: Der Mensch soll den Garten bebauen und auf ihn aufpassen (1Mo 2,15).",
-    "b": "Gott macht es gut: Die Schöpfung wartet darauf, dass sie befreit wird, und schafft es nicht selber (Röm 8,20–21)."
+    "b": "Gott macht es gut: Die Schöpfung wartet darauf, dass sie befreit wird (Röm 8,19–21)."
    },
    "anregung": "Sucht draussen das zäheste Stück Natur mitten im Beton, eine Pflanze in einer Ritze zum Beispiel, und gebt ihm einen Namen. Oder nur für dich: Setz dich zehn Minuten unter einen Baum und zähl, was sich bewegt.",
    "merkvers": {
@@ -3672,7 +3672,7 @@
     "text": "Wie viele Dinge hast du gemacht, HERR! Alle hast du mit Weisheit gemacht.",
     "wer": "ein Lied an Gott, Psalm 104"
    },
-   "hinweis": "Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum es heute brennt oder überschwemmt, und wer darunter leidet, ist nicht schuld. Wird dir die Angst um die Zukunft zu gross, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum heute Wälder brennen oder Flüsse über die Ufer treten, und wer darunter leidet, ist nicht schuld. Die Welt retten musst du auch nicht allein. Wird dir die Angst um die Zukunft zu gross, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
   }
  ]
 }

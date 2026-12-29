@@ -43,7 +43,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt."
+     "text": "Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt. Lk 4 und Apg 2 sind griechisch geschrieben; für den Geist steht dort pneuma, das ebenfalls Wind, Atem und Geist heissen kann."
     },
     {
      "art": "weiterdenken",
@@ -219,7 +219,7 @@
     {
      "art": "beobachten",
      "zu": "1Mo 1,21",
-     "text": "Das hebräische Wort tannin meint grosse Meerwesen, Seeungeheuer."
+     "text": "In 1,21 steht das hebräische Wort tannin. Es meint grosse Meerwesen, auch Seeungeheuer. Hier sind sie Geschöpfe, die Gott gut findet."
     }
    ]
   },
@@ -423,7 +423,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Der Psalm lobt Gott; andere Texte erzählen auch von Hunger (1Mo 12,10)."
+     "text": "Ps 145 lobt Gott; andere Texte erzählen auch von Hunger (1Mo 12,10)."
     }
    ]
   },
@@ -1013,8 +1013,8 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Wie viele Jahre ist Jakob bei Laban?",
-     "antwort": "Zwanzig, 31,41"
+     "frage": "Sieben Jahre arbeitet Jakob für Rahel. Wie lang kommt ihm das vor?",
+     "antwort": "Wie ein paar Tage, so lieb hat er sie, 29,20"
     },
     {
      "art": "entdecken",
@@ -1273,7 +1273,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Nach der Nacht nennt Jakob den Ort «Gesicht Gottes» (32,31). Dann sagt er, Esaus Gesicht zu sehen sei, wie Gottes Gesicht zu sehen (33,10). Das Wort «vergeben» fällt nicht; der Text zeigt Laufen, Umarmen, Weinen (33,4)."
+     "text": "Jakob ringt in der Nacht mit einem Unbekannten und nennt den Ort danach «Gesicht Gottes» (32,25–31). Dann sagt er, Esaus Gesicht zu sehen sei, wie Gottes Gesicht zu sehen (33,10). Das Wort «vergeben» fällt nicht; der Text zeigt Laufen, Umarmen, Weinen (33,4)."
     },
     {
      "art": "weiterdenken",
@@ -1506,6 +1506,10 @@
     {
      "art": "weiterdenken",
      "text": "Mose ist selbst fremd und verfolgt, als er eingreift (2Mo 2,15–17). Was könnte ihn dazu bewegen?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Bevor Mose flieht, erschlägt er einen Ägypter, der einen Hebräer schlägt, und vergräbt ihn im Sand (2,12). Darum will der Pharao ihn töten (2,15). Ob Mose richtig gehandelt hat, sagt der Text nicht. Für diesen Impuls genügen die Verse 2,15–22."
     }
    ]
   },
@@ -1566,8 +1570,8 @@
     },
     {
      "art": "entdecken",
-     "frage": "Wie viele Becher nennt Lk 22,14–20?",
-     "antwort": "Zwei, 22,17 und 22,20"
+     "frage": "Was teilt Jesus bei Lukas zwischen den beiden Bechern aus?",
+     "antwort": "Das Brot, 22,19 (die Becher: 22,17 und 22,20)"
     },
     {
      "art": "beobachten",
@@ -1637,6 +1641,10 @@
      "art": "entdecken",
      "frage": "Worauf sitzt Mose, als ihm die Arme schwer werden?",
      "antwort": "Auf einem Stein, 17,12"
+    },
+    {
+     "art": "hinweis",
+     "text": "Unten wird gekämpft, und es sterben Menschen (17,13). Danach kündigt Gott an, dass niemand mehr an Amalek denken soll, das Volk der Angreifer (17,14–16). Das ist hart, und auch Erwachsene fragen, wie das gemeint ist. Für diesen Impuls genügen die Verse 17,8–12."
     }
    ]
   },
@@ -1657,7 +1665,7 @@
     {
      "art": "beobachten",
      "zu": "2Mo 23,12",
-     "text": "Der siebte Tag wird mit dem Aufatmen von Rind, Esel, Sklavenkind und Fremdem begründet."
+     "text": "Der siebte Tag ist der Sabbat. In 2Mo 23,12 steht, wozu er da ist: Rind und Esel sollen ausruhen, das Kind der Sklavin und der Fremde aufatmen."
     },
     {
      "art": "einstieg",
@@ -1795,7 +1803,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Auch die Menge, Jesus und seine Brüder sind Juden. Mit «die Juden» in Joh 7,13 können darum nicht alle gemeint sein."
+     "text": "Im Judentum wird Laubhütten (Sukkot) bis heute gefeiert. Auch die Menge, Jesus und seine Brüder sind Juden. Mit «die Juden» in Joh 7,13 können darum nicht alle gemeint sein."
     }
    ]
   },
@@ -1841,7 +1849,7 @@
     {
      "art": "entdecken",
      "zu": "4Mo 13,33",
-     "frage": "Womit vergleichen sich die Kundschafter?",
+     "frage": "Zehn der Männer, die das Land erkundet haben, kommen sich dort winzig vor. Wie welche Tiere?",
      "antwort": "Heuschrecken"
     },
     {
@@ -1928,12 +1936,12 @@
     {
      "art": "entdecken",
      "zu": "5Mo 7,7",
-     "frage": "Welchen Grund für Gottes Wahl schliesst der Text ausdrücklich aus?",
+     "frage": "Warum hat Gott gerade Israel gewählt? In 5Mo 7,7 steht, woran es nicht lag. Woran?",
      "antwort": "Dass Israel grösser wäre als andere Völker"
     },
     {
      "art": "beobachten",
-     "text": "Angesprochen ist Israel; als Grund steht nur da, dass Gott liebt und seinen Eid hält (7,8)."
+     "text": "In 5Mo 7 ist Israel angesprochen; als Grund steht nur da, dass Gott liebt und seinen Eid hält (7,8). «Deinen Feind hassen» (Mt 5,43) steht in keinem Gebot des Alten Testaments, die Nächstenliebe schon (3Mo 19,18)."
     },
     {
      "art": "weiterdenken",
@@ -1984,7 +1992,7 @@
     {
      "art": "weiterdenken",
      "zu": "Ps 119,105",
-     "text": "Wie weit leuchtet eine Lampe für den Fuss?"
+     "text": "In Ps 119,105 ist Gottes Wort eine Lampe für den Fuss. Wie weit leuchtet so eine Lampe, und wofür reicht das?"
     }
    ]
   },
@@ -2102,8 +2110,12 @@
     },
     {
      "art": "entdecken",
-     "frage": "Was rollt in diesem Traum ins Lager?",
-     "antwort": "Ein Laib Gerstenbrot, Ri 7,13"
+     "frage": "Was geschieht im Traum mit dem Zelt?",
+     "antwort": "Das Gerstenbrot rollt dagegen, und das Zelt fällt um, Ri 7,13"
+    },
+    {
+     "art": "hinweis",
+     "text": "Am Ende gehen die Feinde im Durcheinander mit dem Schwert aufeinander los (7,22). Magst du das nicht lesen, hör bei 7,15 auf: Dort fasst Gideon Mut."
     }
    ]
   },
@@ -2301,7 +2313,7 @@
     },
     {
      "art": "damals",
-     "text": "Samuel schläft im Heiligtum bei der Lade, nicht zu Hause (3,3)."
+     "text": "Samuel schläft im Heiligtum bei der Lade, dem Kasten mit den Gebotstafeln, nicht zu Hause (3,3)."
     },
     {
      "art": "entdecken",
@@ -2559,12 +2571,12 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Wovon soll ein König nach 5Mo 17,16–17 nicht zu viel haben?",
-     "antwort": "Pferde, Frauen, Silber und Gold."
+     "frage": "Aus welchem Land kommen Salomos Pferde, obwohl 5Mo 17,16 davor warnt?",
+     "antwort": "Aus Ägypten (und aus Koë), 1Kön 10,28"
     },
     {
      "art": "beobachten",
-     "text": "Daneben 1Kön 10,14–11,4 lesen: Der Bericht über Salomos Glanz zählt genau diese drei auf."
+     "text": "Nach 5Mo 17,16–17 soll ein König nicht zu viele Pferde und Frauen und nicht zu viel Silber und Gold haben. Der Bericht über Salomos Glanz zählt genau das auf (1Kön 10,14–11,4)."
     },
     {
      "art": "weiterdenken",
@@ -2856,7 +2868,11 @@
     },
     {
      "art": "beobachten",
-     "text": "2Mo 23,8 sagt, was Bestechung tut: Sie macht Sehende blind. 5Mo 10,17: Gott nimmt kein Bestechungsgeschenk."
+     "text": "Elischa hat den Heerführer Naaman geheilt und will nichts dafür. Sein Diener Gehasi lügt, um doch etwas zu bekommen (5,16.22). 2Mo 23,8 sagt, was Bestechung tut: Sie macht Sehende blind. 5Mo 10,17: Gott nimmt kein Bestechungsgeschenk."
+    },
+    {
+     "art": "hinweis",
+     "text": "Am Schluss bekommt Gehasi die Hautkrankheit, von der Naaman geheilt wurde, und seine Nachkommen auch (5,27). Das ist hart und gehört zu dieser einen Geschichte. Bist du selbst krank, heisst das nicht, dass du etwas falsch gemacht hast. Auch Jesus weist diesen Gedanken bei einem Blinden zurück (Joh 9,2–3)."
     }
    ]
   },
@@ -3075,7 +3091,7 @@
     },
     {
      "art": "hinweis",
-     "text": "Am Ende bringen die Angreifer einander um, und der Text sagt, Gott habe das bewirkt (20,22). In Vers 24 liegen überall Tote. Magst du das nicht lesen, hör bei 20,17 auf: Dort sagt ein Prophet den Leuten von Juda, dass sie sich nicht fürchten sollen, weil Gott bei ihnen ist."
+     "text": "Am Ende bringen die Angreifer einander um, und der Text sagt, Gott habe das bewirkt (20,22). In Vers 24 liegen überall Tote. Magst du das nicht lesen, hör bei 20,17 auf: Dort sagt der Levit Jahasiel den Leuten von Juda, dass sie sich nicht fürchten sollen, weil Gott bei ihnen ist."
     }
    ]
   },
@@ -3141,7 +3157,7 @@
     {
      "art": "weiterdenken",
      "zu": "2Chr 30,18–20",
-     "text": "Viele essen gegen die Vorschrift. Hiskija betet für sie, und Gott erhört ihn. Wann ist dir eine Regel wichtig, und wann würdest du eine Ausnahme machen?"
+     "text": "Viele haben sich nicht gereinigt, wie es vorgeschrieben ist, und essen trotzdem mit (30,18). Hiskija betet für sie, und Gott erhört ihn. Wann ist dir eine Regel wichtig, und wann würdest du eine Ausnahme machen?"
     }
    ]
   },
@@ -3171,6 +3187,10 @@
     {
      "art": "weiterdenken",
      "text": "Hiskija baut Mauern und betet. Wie gehört das hier zusammen?"
+    },
+    {
+     "art": "hinweis",
+     "text": "In 2Chr 32,21 tötet ein Engel die Krieger im Lager der Assyrer, und König Sanherib wird später von seinen eigenen Söhnen umgebracht. Du kannst bei 32,20 aufhören: Dort beten Hiskija und Jesaja miteinander."
     }
    ]
   },
@@ -3253,7 +3273,7 @@
     },
     {
      "art": "damals",
-     "text": "Haggai datiert seine Worte in das zweite Jahr des Königs Darius (Hag 1,1)."
+     "text": "Der Tempel in Jerusalem ist seit dem Krieg mit Babel zerstört. Heimgekehrte wollen ihn neu bauen und werden daran gehindert (Esra 4,4–5). Haggai redet im zweiten Jahr des Königs Darius (Hag 1,1), das ist 520 v. Chr."
     },
     {
      "art": "weiterdenken",
@@ -3279,7 +3299,7 @@
     {
      "art": "entdecken",
      "frage": "Welches Amt hat Nehemia am Königshof?",
-     "antwort": "Mundschenk, 1,11"
+     "antwort": "Mundschenk: Er reicht dem König den Wein, 1,11 und 2,1"
     },
     {
      "art": "weiterdenken",
@@ -3389,7 +3409,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14)."
+     "text": "So erzählt es das Esterbuch: Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14)."
     },
     {
      "art": "weiterdenken",
@@ -3509,7 +3529,7 @@
     },
     {
      "art": "hinweis",
-     "text": "Der zweite Erlass erlaubt, auch Frauen und Kinder zu töten, wie es schon bei Haman hiess (8,11). Kapitel 9 zählt sehr viele Tote, und die Leichen von Hamans zehn Söhnen werden aufgehängt (9,6–16). Ist dir das zu viel, lies nur 8,15–17 und 9,20–22. Dort wird aus Trauer Freude, und die Leute beschenken einander und die Armen."
+     "text": "Der zweite Erlass nennt auch Frauen und Kinder (8,11). Dürfen sie getötet werden, oder sind angegriffene Familien gemeint? Beides wird vertreten. Kapitel 9 zählt sehr viele Tote, und die Leichen von Hamans zehn Söhnen werden aufgehängt (9,6–16). Ist dir das zu viel, lies nur 8,15–17 und 9,20–22. Dort wird aus Trauer Freude, und die Leute beschenken einander und die Armen."
     }
    ]
   },
@@ -3711,7 +3731,7 @@
     {
      "art": "entdecken",
      "zu": "Jona 4,11",
-     "frage": "Wen nennt Gott im letzten Satz des Buches ausser den Menschen von Ninive?",
+     "frage": "Wen nennt Gott im letzten Satz des Buches Jona ausser den Menschen von Ninive?",
      "antwort": "Viele Tiere"
     },
     {
@@ -3988,8 +4008,8 @@
     {
      "zu": "Jes 1,11–17",
      "art": "entdecken",
-     "frage": "Was will Gott von diesen Leuten nicht mehr, und was verlangt er stattdessen?",
-     "antwort": "Er will ihre Opfer, Feste und Gebete nicht mehr, weil Blut an ihren Händen ist (1,11–15). Sie sollen Gutes tun und Unterdrückten, Waisen und Witwen zu ihrem Recht helfen (1,16–17)."
+     "frage": "Gott mag Opfer und Feste nicht mehr, weil Blut an den Händen der Leute ist (Jes 1,11–15). Was verlangt er stattdessen?",
+     "antwort": "Gutes tun und Unterdrückten, Waisen und Witwen zu ihrem Recht helfen, 1,16–17"
     },
     {
      "art": "weiterdenken",
@@ -4030,7 +4050,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Jesaja kündigt Ahas die Geburt eines Kindes an, das Immanuel heisst (7,14). Bevor es Gut und Böse unterscheiden kann, soll das Land der beiden Könige, vor denen Ahas sich fürchtet, verlassen sein (7,16). Mt 1,23 bezieht den Satz auf Jesus."
+     "text": "Jesaja kündigt Ahas die Geburt eines Kindes an, das Immanuel heisst (7,14). Bevor es Gut und Böse unterscheiden kann, soll das Land der beiden Könige, vor denen Ahas sich fürchtet, verlassen sein (7,16). Jüdische Auslegung denkt darum an ein Kind aus jener Zeit. Mt 1,23 bezieht den Satz auf Jesus."
     },
     {
      "art": "weiterdenken",
@@ -4121,7 +4141,7 @@
     {
      "art": "weiterdenken",
      "zu": "Jes 55,10–11",
-     "text": "Regen kommt nicht leer zurück, aber er wirkt langsam. Was sagt das Bild über Gottes Wort, was lässt es offen?"
+     "text": "Regen kehrt nicht zurück, ohne dass etwas wächst (Jes 55,10–11). Was sagt das Bild über Gottes Wort, was lässt es offen?"
     },
     {
      "zu": "Hes 33,30–33",
@@ -4159,7 +4179,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Fasten, Sacktuch und Asche als Zeichen von Trauer und Umkehr."
+     "text": "Wer trauerte oder umkehren wollte, fastete, zog groben Stoff an (Sacktuch) und setzte sich in Asche (Jona 3,5–6). Am Versöhnungstag (Jom Kippur) fasten viele Juden bis heute; dann werden Jes 58 und das Buch Jona gelesen."
     },
     {
      "art": "entdecken",
@@ -4169,7 +4189,7 @@
     {
      "art": "weiterdenken",
      "zu": "Jes 58,3–7",
-     "text": "Was nennt Gott hier Fasten? Warum wohl gerade das?"
+     "text": "Was nennt Gott in Jes 58,6–7 Fasten? Warum wohl gerade das?"
     },
     {
      "art": "hinweis",
@@ -4458,8 +4478,8 @@
     },
     {
      "art": "entdecken",
-     "frage": "Wie heissen Hoseas Kinder in Hos 1, und was wird in Hos 2,1–3 und 2,25 aus ihren Namen?",
-     "antwort": "Jesreel, Kein Erbarmen, Nicht mein Volk. Später heisst es: Erbarmen und mein Volk; Jesreel klingt hebräisch wie «Gott sät»."
+     "frage": "Zwei von Hoseas Kindern heissen «Kein Erbarmen» und «Nicht mein Volk». Welche Namen stehen später in Hos 2,3?",
+     "antwort": "«Erbarmen» und «Mein Volk», ähnlich auch in 2,25"
     },
     {
      "art": "weiterdenken",
@@ -4600,7 +4620,7 @@
   },
   {
    "id": "E-J13-T3-L08",
-   "titel": "Ein Satz von Micha rettet Jeremia",
+   "titel": "Ein alter Satz rettet Jeremia",
    "stellen": [
     {
      "text": "Mi 3,9–12",
@@ -4619,7 +4639,7 @@
     },
     {
      "art": "entdecken",
-     "frage": "Welchen Propheten zitieren die Ältesten in Jer 26,18?",
+     "frage": "Von welchem Propheten stammt der Satz, der Jeremia hilft (Jer 26,18)?",
      "antwort": "Micha"
     },
     {
@@ -4665,7 +4685,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf."
+     "text": "Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf. Im Talmud, einem grossen jüdischen Lehrwerk, fasst derselbe Satz alle Gebote zusammen (Makkot 24a)."
     }
    ]
   },
@@ -5154,7 +5174,7 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Welche sechs Notlagen nennt Mt 25,35–36?",
+     "frage": "In welchen sechs Lagen haben die einen dem König geholfen, ohne es zu merken?",
      "antwort": "Hungrig, durstig, fremd, ohne Kleider, krank, gefangen"
     },
     {
@@ -5188,12 +5208,16 @@
     {
      "art": "weiterdenken",
      "zu": "Mk 2,5",
-     "text": "Vier decken ein Dach ab, damit ihr Freund gehen kann, und Jesus sagt zuerst etwas ganz anderes. Wie mag das für sie geklungen haben?"
+     "text": "Sie decken ein Dach ab, um den Gelähmten zu Jesus zu bringen, und Jesus redet zuerst von etwas ganz anderem: von Sünden, die vergeben sind (Mk 2,5). Wie mag das für sie geklungen haben?"
     },
     {
      "art": "entdecken",
      "frage": "Wie viele tragen den Gelähmten?",
      "antwort": "Vier, 2,3"
+    },
+    {
+     "art": "hinweis",
+     "text": "Jesus redet hier zuerst von Sünden und dann vom Gehen. Dass der Mann gelähmt ist, weil er etwas falsch gemacht hat, steht nicht da. An anderer Stelle weist Jesus diesen Gedanken bei einem Blinden zurück (Joh 9,2–3)."
     }
    ]
   },
@@ -5298,7 +5322,7 @@
     {
      "art": "beobachten",
      "zu": "Mk 6,45–52",
-     "text": "Jesus will an ihnen vorübergehen (6,48); einen Grund nennt Markus nicht. Am Schluss haben die Jünger nichts verstanden (6,52)."
+     "text": "Jesus will an ihnen vorübergehen (6,48); einen Grund nennt Markus nicht. Am Schluss sind sie fassungslos, weil sie das mit den Broten nicht verstanden haben (6,51–52)."
     }
    ]
   },
@@ -5392,7 +5416,7 @@
     {
      "art": "einstieg",
      "zu": "Apg 12,12–16",
-     "text": "Vor lauter Freude lässt sie ihn draussen stehen."
+     "text": "Petrus klopft, und vor lauter Freude lässt die Magd Rhode ihn draussen stehen."
     }
    ]
   },
@@ -5477,7 +5501,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "In den ältesten Handschriften endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in vielen späteren."
+     "text": "In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren."
     },
     {
      "art": "weiterdenken",
@@ -5505,8 +5529,8 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Wohin legt Maria das Kind?",
-     "antwort": "In eine Krippe, 2,7"
+     "frage": "Warum legt Maria das Kind in eine Krippe?",
+     "antwort": "In der Herberge ist kein Platz für sie, 2,7"
     },
     {
      "art": "beobachten",
@@ -5614,7 +5638,7 @@
     {
      "art": "einstieg",
      "zu": "Lk 2,22–32",
-     "text": "Ein alter Mann hält ein Kind im Arm und sagt: Jetzt kann ich gehen."
+     "text": "Ein Mann hält ein Kind im Arm und sagt: Jetzt kann ich gehen."
     },
     {
      "art": "weiterdenken",
@@ -5830,7 +5854,7 @@
     },
     {
      "art": "damals",
-     "text": "Wer Aussatz hatte, lebte abseits; ein Priester musste die Heilung prüfen (3Mo 13,46; 14,2–3)."
+     "text": "Aussatz ist ein altes Wort für verschiedene Hautkrankheiten. Wer Aussatz hatte, lebte abseits; ein Priester musste die Heilung prüfen (3Mo 13,46; 14,2–3)."
     },
     {
      "art": "weiterdenken",
@@ -5858,7 +5882,7 @@
     },
     {
      "art": "damals",
-     "text": "Zachäus ist Oberzöllner. Was man Zöllnern vorwarf, zeigt Lk 3,12–13: mehr zu verlangen als festgesetzt."
+     "text": "Zöllner zogen Abgaben für die Machthaber ein und waren wenig beliebt (Lk 19,7). Zachäus ist Oberzöllner, also einer ihrer Chefs. Was man ihnen vorwarf, zeigt Lk 3,12–13: mehr zu verlangen als festgesetzt."
     },
     {
      "art": "weiterdenken",
@@ -5882,7 +5906,7 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Drei Gruppen fragen Johannes, was sie tun sollen (Lk 3,10–14). Was antwortet er den Zöllnern?",
+     "frage": "Drei Gruppen fragen Johannes den Täufer, was sie tun sollen (Lk 3,10–14). Was antwortet er den Zöllnern?",
      "antwort": "Nicht mehr verlangen als festgesetzt, 3,13"
     },
     {
@@ -5969,8 +5993,8 @@
     },
     {
      "art": "entdecken",
-     "frage": "Was wollen die Leute am Schluss aus Jesus machen?",
-     "antwort": "Einen König, 6,15"
+     "frage": "Wer hat die fünf Brote und die zwei Fische dabei?",
+     "antwort": "Ein Junge, Joh 6,9"
     },
     {
      "art": "beobachten",
@@ -6124,8 +6148,8 @@
     },
     {
      "art": "entdecken",
-     "frage": "Was geschieht in Apg 10,44–48 zuerst, die Taufe oder das Kommen des Geistes?",
-     "antwort": "Der Geist kommt zuerst"
+     "frage": "Was tut der Gefängniswärter für Paulus und Silas, bevor er sich taufen lässt?",
+     "antwort": "Er wäscht ihnen die Wunden, 16,33"
     },
     {
      "art": "weiterdenken",
@@ -6181,7 +6205,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Barnabas glaubt Saulus, die anderen nicht. Woran könnte das liegen?"
+     "text": "Saulus, später Paulus genannt, hat Christen verfolgt. Barnabas glaubt ihm jetzt, die anderen nicht. Woran könnte das liegen?"
     }
    ]
   },
@@ -6211,7 +6235,7 @@
     {
      "art": "damals",
      "zu": "Lk 1,1–4",
-     "text": "Lukas nennt Augenzeugen, Vorgänger, eigene Nachforschung und einen Empfänger."
+     "text": "Die Geschichte von Gamaliel erzählt Lukas in seinem zweiten Buch (Apg 1,1). Am Anfang des ersten sagt er, worauf er sich stützt: Augenzeugen, frühere Berichte, eigene Nachforschung (Lk 1,1–4)."
     }
    ]
   },
@@ -6248,7 +6272,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Er ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus."
+     "text": "Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Jüdische Auslegung versteht den Knecht, von dem der Text redet, meist als Volk Israel. Er ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus."
     }
    ]
   },
@@ -6280,6 +6304,10 @@
     {
      "art": "weiterdenken",
      "text": "Hananias sagt als Erstes Bruder zu ihm. Wie klingt das für Saulus, wie für Hananias?"
+    },
+    {
+     "art": "hinweis",
+     "text": "Saulus, später Paulus genannt, verfolgt Menschen, die zu Jesus gehören (9,1–2). In 9,23 wollen dann «die Juden» ihn töten. Gemeint sind Gegner in Damaskus, nicht alle Juden: Auch Saulus selbst und Hananias, der ihm hilft, sind Juden (22,3.12). Seine Freunde bringen ihn in Sicherheit (9,25)."
     }
    ]
   },
@@ -6336,7 +6364,7 @@
     {
      "art": "weiterdenken",
      "zu": "Gal 2,11–14",
-     "text": "Paulus nennt es Heuchelei. Was könnte Petrus zu seiner Verteidigung sagen?"
+     "text": "In Antiochia isst Petrus zuerst mit Leuten, die keine Juden sind, später nicht mehr. Paulus nennt es Heuchelei (Gal 2,12–13). Für Juden gehören die Speiseregeln aber zur Treue zu Gott (3Mo 11). Was könnte Petrus zu seiner Verteidigung sagen?"
     }
    ]
   },
@@ -6353,12 +6381,12 @@
     {
      "art": "beobachten",
      "zu": "Apg 17,22–31",
-     "text": "Paulus beginnt seine Rede mit einem Altar der Athener und einem ihrer Dichter."
+     "text": "Paulus beginnt seine Rede mit einem Altar der Athener (17,23). Erst gegen Ende zitiert er einen griechischen Dichter (17,28)."
     },
     {
      "art": "entdecken",
-     "frage": "Was steht auf dem Altar?",
-     "antwort": "Einem unbekannten Gott"
+     "frage": "Welchen Satz übernimmt Paulus von einem griechischen Dichter?",
+     "antwort": "«Wir stammen von ihm ab», 17,28"
     },
     {
      "art": "weiterdenken",
@@ -6386,7 +6414,7 @@
     },
     {
      "art": "damals",
-     "text": "Paulus arbeitet als Zeltmacher bei Aquila und Priszilla, die aus Rom ausgewiesen wurden."
+     "text": "Paulus arbeitet als Zeltmacher bei einem jüdischen Ehepaar. Die beiden sind neu in der Stadt, denn Kaiser Klaudius hat die Juden aus Rom weggeschickt (Apg 18,2)."
     },
     {
      "art": "entdecken",
@@ -6448,8 +6476,8 @@
     },
     {
      "art": "entdecken",
-     "frage": "Wie lange ruft die Menge?",
-     "antwort": "Etwa zwei Stunden, Apg 19,34"
+     "frage": "Was merkt die Menge, bevor sie zwei Stunden lang dasselbe ruft?",
+     "antwort": "Dass Alexander, der reden will, ein Jude ist, Apg 19,33–34"
     },
     {
      "art": "weiterdenken",
@@ -6655,7 +6683,7 @@
     {
      "art": "beobachten",
      "zu": "1Kor 7",
-     "text": "Paulus trennt selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25)."
+     "text": "In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25)."
     },
     {
      "art": "entdecken",
@@ -6680,7 +6708,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Paulus schreibt nach Korinth von Laufen, Boxen und einem Kranz, der verwelkt (1Kor 9,24–27)."
+     "text": "Bei Korinth fanden alle zwei Jahre grosse Wettkämpfe statt, die Isthmischen Spiele. Den Leuten dort schreibt Paulus von Laufen, Boxen und einem Kranz, der verwelkt (1Kor 9,24–27)."
     },
     {
      "art": "einstieg",
@@ -6755,7 +6783,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Gemeinden in Mazedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26)."
+     "text": "Gemeinden in Makedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26)."
     },
     {
      "art": "beobachten",
@@ -6800,7 +6828,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe."
+     "text": "Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung, nicht als Stufe, die man hinter sich lässt."
     },
     {
      "art": "weiterdenken",

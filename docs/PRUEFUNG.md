@@ -279,6 +279,35 @@ Das Alte Testament lag beim Gegenlesen meist nur als englische Wort-für-Wort-Ü
 
 Was diese Prüfungen nicht ersetzen, steht im nächsten Abschnitt unter Schritt 6.
 
+## Ergebnis der sechsten Prüfung
+
+Am 29.12.2026 hat eine KI die [sieben Prüfaufträge](PRUEFAUFTRAEGE.md) selbst ausgeführt, weil dafür keine Personen zur Verfügung stehen. Gelesen wurden alle Teile der Website in zwei Runden: zuerst jede Rolle für sich, danach alles, was dabei noch niemand gelesen hatte, aus mehreren Rollen zugleich.
+
+| Rolle | Befunde |
+|---|---|
+| Geschichte und Archäologie | 73 |
+| Theologie, Altes und Neues Testament | 86 |
+| Jüdische Sicht | 65 |
+| Familie mit Kindern bis 9 | 63 |
+| Pädagogik | 51 |
+| Jugendliche | 55 |
+| Gast ohne Vorwissen | 48 |
+| Zweite Runde: Leseplan 0, 3 und 9 bis 12, «Entdecken», neue Lesepfade | 168 |
+| **Zusammen** | **609**, davon 14 *muss*, 435 *soll* und 160 *kann* |
+
+Die meisten sind eingebaut, einige zusammengelegt oder mit Grund abgelehnt ([ENTSCHEIDE.md](ENTSCHEIDE.md), Nr. 92 bis 113). Deutlich wurde:
+
+- **Gefährliches klang harmlos.** «Die Liebe erträgt alles» stand ohne Zusatz da, Anregungen führten an hohe Orte, und bei Selbstverletzung fehlte die Nummer 147.
+- **Halt fehlte nach schweren Stellen.** Hinweise nannten, was schlimm ist, aber nicht, was danach kommt oder wer hilft.
+- **Krankheit wirkte wie Schuld.** Wo ein Text Krankheit mit Strafe oder einem Geist verbindet, steht jetzt, dass man daraus nichts über kranke Menschen heute schliessen darf.
+- **Das Judentum stand in der Vergangenheit.** Bei Festen, Tora und Propheten steht jetzt, was heute gilt und wie jüdische Auslegung liest.
+- **Vermutungen klangen wie Tatsachen,** etwa dass Simeon alt war oder dass die Zuhörer überrascht waren.
+- **Rätsel verrieten sich selbst,** weil die Antwort im Titel stand.
+
+Belege zu Geschichte und Archäologie stehen in [QUELLEN.md](../QUELLEN.md). Das Alte Testament lag beim Prüfen meist nur als englische Wort-für-Wort-Übersetzung vor.
+
+Eine KI, die sich in eine Rolle versetzt, ist keine Fachperson, keine Mutter, kein Kind und keine jüdische Stimme. Diese Prüfung ersetzt Schritt 6 im Ablauf nicht.
+
 ## Ablauf
 
 1. Schreiben, Werkzeug, Gegenlesen am Bibeltext.
@@ -288,7 +317,7 @@ Was diese Prüfungen nicht ersetzen, steht im nächsten Abschnitt unter Schritt 
 5. Der Herausgeber entscheidet, was offen ist.
 6. Menschen lesen mit: mindestens zwei Fachpersonen, die nicht mitgearbeitet haben, am besten aus verschiedenen Kirchen, und Familien mit Kindern im jeweiligen Alter.
 
-Schritt 6 steht noch aus.
+Schritt 6 steht noch aus. Wer mitliest, bekommt einen persönlichen Link und schreibt die Rückmeldung direkt auf der Seite: [MITLESEN.md](MITLESEN.md).
 
 ## Grundlagen
 

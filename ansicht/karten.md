@@ -272,7 +272,7 @@ _Zwei Königreiche_ · `W-nordreich`
 
 Um 722 v. Chr. erobert Assyrien Samaria, die Hauptstadt des Nordreichs Israel. Viele Menschen werden weit weggebracht, fremde werden dafür angesiedelt.
 
-> **Bevor du losgehst:** Aus dieser Gegend kommen die Samariter, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab.
+> **Bevor du losgehst:** Aus dieser Gegend kommen die Samaritaner, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab.
 
 _Unsicher: Den Weg nennt der Text nicht. Die Lage von Halach ist nur ungefähr bekannt._
 
@@ -346,7 +346,7 @@ _Unsicher: Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolg
 | Nazaret | Lk 2,39–52 | Hier wächst er auf. Mit zwölf bleibt er nach dem Passafest allein in Jerusalem zurück. Nach drei Tagen finden ihn die Eltern im Tempel, im Gespräch mit den Lehrern. | 32.702, 35.298 (wahrscheinlich) |
 | Jordan | Mk 1,9–11 | Johannes der Täufer tauft ihn im Fluss. Eine Stimme aus dem Himmel sagt: Du bist mein geliebter Sohn. | 31.837, 35.55 (unsicher) |
 | Kana | Joh 2,1–11 | Bei einer Hochzeit geht der Wein aus. Jesus lässt sechs grosse Krüge mit Wasser füllen, und es wird Wein. | 32.822, 35.303 (unsicher) |
-| Sychar | Joh 4,5–30 | Müde setzt er sich an einen Brunnen und bittet eine Samariterin um Wasser. Juden und Samariter reden sonst nicht miteinander. Diese zwei reden lange. | 32.218, 35.289 (wahrscheinlich) |
+| Sychar | Joh 4,5–30 | Müde setzt er sich an einen Brunnen und bittet eine Samaritanerin um Wasser. Juden und Samaritaner reden sonst nicht miteinander. Diese zwei reden lange. | 32.218, 35.289 (wahrscheinlich) |
 | Kafarnaum | Mk 1,16–34 | Am See ruft er Fischer, mit ihm zu gehen: seine ersten Jünger. Am Abend steht die ganze Stadt vor der Tür, und er heilt viele. | 32.881, 35.575 (wahrscheinlich) |
 | Nain | Lk 7,11–17 | Der einzige Sohn einer Witwe ist gestorben. «Weine nicht», sagt Jesus und gibt ihn ihr lebendig zurück. | 32.631, 35.35 (wahrscheinlich) |
 | Tyrus | Mk 7,24–30 | Eine Mutter bittet ihn für ihre Tochter, die ein böser Geist plagt. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen. | 33.271, 35.196 (wahrscheinlich) |

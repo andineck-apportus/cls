@@ -146,3 +146,6 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 108 | Nicht übernommen: Menü umbenennen, «Kurz erzählt» in jedem Alter vor den Bibeltext stellen, Namen in alle Reihentitel. | Das Menü ist gesetzt, für die Reihenfolge gilt Nr. 83, und Namen allein sagen Neulingen nichts. |
 | 109 | Offen bleiben Lücken wie Jos 7–8, Ri 9; 11; 19–21, 1Mo 34 und 38, Hes 18, Jer 20 und Esra 9–10. | Es sind harte Texte. Sie brauchen je einen guten Platz, nicht nur einen Eintrag. |
 | 110 | Filter nach Dauer, laut oder leise und Material kommen später. | Nützlich, aber es braucht zuerst zu jeder Anregung diese Angaben. |
+| 111 | Im Lesepfad «Verliebt, und jetzt?» kommt Tamar jetzt vor 1Kor 13, und beim Satz «erträgt alles» steht, dass niemand Gewalt aushalten muss. | Der Pfad soll nicht mit der Tat enden, und der Satz hält Betroffene sonst fest. |
+| 112 | Nicht eingebaut ist ein Satz in demselben Lesepfad für Jugendliche, die nicht heterosexuell oder noch gar nicht verliebt sind. | Das entscheidet der Herausgeber. |
+| 113 | In unseren Texten heisst es überall Makedonien, Samaritaner, Hananias und Loïs. | Dieselbe Person und derselbe Ort hiessen bei uns verschieden. Übernommene Bibelverse bleiben, wie sie sind. |

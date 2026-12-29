@@ -2954,9 +2954,9 @@ Der Engel Gabriel kündigt dem alten Priester Zacharias einen Sohn an. Zacharias
 
 Mt 2,1–12 · `L-E06B-01` · 2026 ergänzt
 
-Sterndeuter aus dem Osten suchen einen neugeborenen König. Herodes in Jerusalem erschrickt. Der Stern zieht vor ihnen her bis zum Haus mit dem Kind. Sie schenken ihm Gold, Weihrauch und Myrrhe. Ein Traum warnt sie, und sie gehen anders heim.
+Sterndeuter aus dem Osten suchen einen neugeborenen König. Herodes in Jerusalem erschrickt. Der Stern zieht vor ihnen her bis zum Haus mit dem Kind. Sie schenken ihm Gold, Weihrauch und Myrrhe. Im Traum vor Herodes gewarnt, gehen sie einen anderen Weg heim.
 
-> **Vor dem Vorlesen:** Herodes will das Kind töten (Mt 2,13). Später lässt er in Betlehem kleine Buben umbringen (Mt 2,16). Dieser Abschnitt hört vorher auf.
+> **Vor dem Vorlesen:** Herodes will das Kind töten (Mt 2,13). Später lässt er in Betlehem kleine Buben umbringen (Mt 2,16). Dieser Abschnitt hört vorher auf. Fragt ein Kind danach, erzählt zuerst, dass Jesus dann schon in Sicherheit ist: Ein Engel hat Josef gewarnt (Mt 2,13–14).
 
 - **Damals:** Sterndeuter beobachteten den Himmel und schlossen daraus, was auf der Erde geschieht. Dass es drei waren und dass sie Könige waren, steht nicht da. Matthäus nennt nur drei Geschenke. Weihrauch und Myrrhe sind Harze, die gut riechen und teuer waren.
 - **Heute:** In vielen Krippen stehen drei Könige mit einem Kamel. Um den 6. Januar ziehen an manchen Orten verkleidete Kinder mit einem Stern von Haus zu Haus. In der Schweiz gibt es dann einen Kuchen mit einer kleinen Figur drin.
@@ -2966,7 +2966,7 @@ Sterndeuter aus dem Osten suchen einen neugeborenen König. Herodes in Jerusalem
 - **Zum Mitnehmen:** Als sie den Stern sahen, freuten sie sich sehr. (Matthäus über die Sterndeuter, Mt 2,10)
 - **Mehr dazu:** Lk 2,8–20: Bei Lukas kommen Hirten, mitten in der Nacht. Auch sie finden das Kind.
 - **Mehr dazu:** Mt 2,13–15: Ein Engel warnt Josef im Traum. Noch in der Nacht flieht er mit Maria und dem Kind nach Ägypten.
-- **Mehr dazu:** 4Mo 24,15–17: Lange vorher redet Bileam von einem Stern, der aus Jakob aufgeht.
+- **Mehr dazu:** Ps 147,3–5: Gott zählt die Sterne und ruft sie alle mit Namen. So staunt ein Lied in der Bibel.
 
 #### Fünf Gerstenbrote
 
@@ -4175,15 +4175,15 @@ Joh 2,1–11 · `L-E08B-01` · 2026 ergänzt
 
 Jesus und seine Jünger sind an einer Hochzeit eingeladen. Da geht der Wein aus, und seine Mutter sagt es ihm. Er lässt sechs grosse Krüge mit Wasser füllen. Als der Speisemeister kostet, ist es Wein, sogar der bessere.
 
-> **Vor dem Vorlesen:** Was Jesus zu seiner Mutter sagt, klingt für uns schroff (Joh 2,4). «Frau» war als Anrede aber nicht unhöflich. Er nennt sie auch am Kreuz so, als er für sie sorgt (Joh 19,26–27).
+> **Vor dem Vorlesen:** «Was habe ich mit dir zu tun, Frau?», sagt Jesus zu seiner Mutter (Joh 2,4). «Frau» war als Anrede nicht unhöflich, am Kreuz nennt er sie auch so (Joh 19,26). Trotzdem klingt der Satz nach Abstand. Seine Mutter lässt sich nicht beirren (Joh 2,5), und er hilft.
 
-- **Damals:** Eine Hochzeit konnte sieben Tage dauern (Ri 14,12). Das Wasser in den Steinkrügen war zum Waschen da, wie es viele im jüdischen Volk vor dem Essen taten (Mk 7,3–4). Johannes nennt das, was geschieht, ein Zeichen: das erste von Jesus (Joh 2,11).
-- **Heute:** Geht an einem Fest etwas aus, merken es die in der Küche zuerst. So ist es auch hier: Die Diener wissen, woher der Wein kommt. Der Speisemeister hat keine Ahnung (Joh 2,9).
+- **Damals:** Eine Hochzeit konnte sieben Tage dauern (Ri 14,12). Die Steinkrüge waren für Wasser zum Händewaschen da. Viele im jüdischen Volk taten das vor dem Essen, um vor Gott rein zu sein (Mk 7,3–4). Johannes nennt das, was geschieht, ein Zeichen: das erste von Jesus (Joh 2,11).
+- **Heute:** An einem Fest wissen die in der Küche oft mehr als die Gäste. So ist es auch hier: Die Diener wissen, woher der Wein kommt. Der Speisemeister hat keine Ahnung (Joh 2,9).
 - **Mach was draus:** Füllt gleiche Gläser mit Wasser: eines mit einem Spritzer Sirup, eines mit Zitrone, eines mit gar nichts. Eine Person ist Speisemeister, probiert mit geschlossenen Augen und verkündet feierlich, was die Küche heute gezaubert hat.
 - **Zeichen:** krug, wasser, fest
 - **Rate-Frage:** An einer Hochzeit geht der Wein aus. Wie viele grosse Steinkrüge lässt Jesus mit Wasser füllen? _Sechs. Zusammen fassen sie so viel wie mehrere volle Badewannen._ (Joh 2,6–7)
 - **Zum Mitnehmen:** Du hast den guten Wein bis jetzt aufbewahrt. (der Speisemeister zum Bräutigam, Joh 2,10)
-- **Mehr dazu:** Joh 4,46–54: Wieder in Kana: Ein Vater bittet für seinen kranken Sohn, der weit weg im Bett liegt.
+- **Mehr dazu:** Joh 4,46–54: Wieder in Kana: Ein Vater bittet für seinen kranken Sohn, der weit weg in Kafarnaum liegt.
 - **Mehr dazu:** Ri 14,10–14: Simson heiratet und gibt seinen Gästen ein Rätsel auf. Es geht um dreissig Festkleider.
 - **Mehr dazu:** 2Kön 4,1–7: Eine Witwe hat nur noch einen Krug Öl. Elischa schickt sie leere Gefässe ausleihen, möglichst viele.
 
@@ -6546,7 +6546,7 @@ Johannes sieht auf der Insel Patmos Jesus zwischen sieben goldenen Leuchtern. Er
 
 Mk 3,1–35 · `L-E11A-01` · 2026 ergänzt
 
-Jesus heilt am Sabbat, Gegner planen seinen Tod. Wegen der Menge liegt ein Boot bereit. Er wählt zwölf Männer aus. Die Seinen halten ihn für verrückt, Schriftgelehrte für besessen. Am Schluss sagt er, wer für ihn Familie ist.
+Jesus heilt am Sabbat, Gegner planen seinen Tod. Wegen der Menge liegt ein Boot bereit. Er wählt zwölf Männer aus. Seine Angehörigen halten ihn für verrückt, Schriftgelehrte für besessen. Am Schluss sagt er, wer für ihn Familie ist.
 
 > **Bevor du liest:** In Mk 3,29 steht, dass eine bestimmte Sünde nie vergeben wird. Viele haben gegrübelt, ob sie gemeint sind. Lies die Verse rundherum: Davor sagt Jesus, dass alles vergeben wird. Danach steht der Anlass: Gegner behaupteten, er habe einen unreinen Geist (Mk 3,30). Beschäftigt es dich weiter, rede mit jemandem.
 
@@ -6600,6 +6600,8 @@ Mk 8,27–38; Mk 9,1 · `L-E11A-04` · 2026 ergänzt
 
 Petrus nennt Jesus den Christus. Jesus kündigt an, dass er leiden, getötet werden und auferstehen muss. Petrus widerspricht und wird scharf zurückgewiesen. Dann spricht Jesus vom Kreuz, das seine Nachfolger auf sich nehmen.
 
+> **Bevor du liest:** In Mk 8,33 nennt Jesus seinen Freund Petrus «Satan», so scharf widerspricht er ihm. Dann redet er davon, das Kreuz auf sich zu nehmen und das Leben zu verlieren (Mk 8,34–35). Gemeint sind Menschen, die seinetwegen in Gefahr kommen. Dir selbst schaden oder Gewalt aushalten sollst du deswegen nicht.
+
 - **Damals:** Viele hofften auf einen gesalbten König, der das Volk befreit. Das Kreuz dagegen war eine römische Strafe, vor allem für Sklaven und Aufständische. Beides zusammen passte für Petrus offenbar nicht.
 - **Heute:** Von Menschen, die man bewundert, hat man oft ein fertiges Bild im Kopf. Sagen sie etwas Unerwartetes, möchte man sie am liebsten korrigieren. Bei Matthäus nennt Jesus Petrus hier den Felsen (Mt 16,18). Katholiken denken dabei auch an die Päpste, andere vor allem an seinen Glauben.
 - **Mach was draus:** Wer, sagen die Leute, sei ich? Frag das auch einmal zwei Menschen, die dich mögen, beim Essen oder per Nachricht, und tipp vorher, was kommt. Oder beschreib jemanden, ohne den Namen zu nennen, bis die anderen draufkommen.
@@ -6630,9 +6632,9 @@ Ein Jünger möchte beten lernen. Jesus gibt ein kurzes Gebet weiter, erzählt v
 
 Lk 18,9–14 · `L-E11A-10` · 2026 ergänzt
 
-Jesus erzählt von zwei Männern. Ein Pharisäer zählt Gott auf, was er alles richtig macht, und schaut auf den anderen hinunter. Der Zöllner bittet nur um Erbarmen. Jesus sagt: Er geht gerecht gesprochen nach Hause, der andere nicht.
+Jesus erzählt es Leuten, die andere verachten. Ein Pharisäer zählt Gott auf, was er alles richtig macht, und schaut auf einen Zöllner hinunter. Der bittet nur um Erbarmen. Jesus sagt: Gott spricht den Zöllner gerecht, den anderen nicht.
 
-- **Damals:** Pharisäer waren fromme Juden und bei vielen angesehen. Dieser hier tut mehr, als die Tora verlangt. Zöllner zogen Abgaben ein und galten als Betrüger. Der Schluss überraschte die Zuhörer. Jesus erzählt von einem Pharisäer, nicht von allen.
+- **Damals:** Pharisäer waren fromme Juden und bei vielen angesehen. Dieser hier tut mehr, als die Tora verlangt. Zöllner zogen Abgaben ein und galten als Betrüger. Der Schluss dürfte viele überrascht haben. Jesus erzählt von einem Pharisäer, nicht von allen.
 - **Heute:** Sich besser fühlen als andere geht im Netz ganz schnell: Ein peinliches Video genügt. Das Wort «Pharisäer» wurde später sogar zum Schimpfwort für Heuchler. Das ist unfair gegenüber den vielen, die es ehrlich meinten.
 - **Mach was draus:** Haltet abwechselnd die übertriebenste Lobrede auf euch selbst: «Ohne mich ginge in diesem Haus nichts, nicht einmal das Licht an.» Wer zuerst lacht, ist draussen. Oder nur für dich: dasselbe vor dem Spiegel, mit todernstem Gesicht.
 - **Zeichen:** tempel, gebet, herz
@@ -6647,6 +6649,8 @@ Jesus erzählt von zwei Männern. Ein Pharisäer zählt Gott auf, was er alles r
 Lk 13,10–21 · `L-E11A-06` · 2026 ergänzt
 
 Am Sabbat heilt Jesus eine Frau, die achtzehn Jahre lang verkrümmt war. Der Vorsteher der Synagoge protestiert, die Leute aber freuen sich. Danach vergleicht Jesus das Reich Gottes mit einem Senfkorn und mit Sauerteig.
+
+> **Bevor du liest:** In Lk 13,11 steht, ein Geist habe die Frau krank gemacht, und in Lk 13,16, der Satan habe sie gebunden. Bist du krank oder lebst du mit einer Behinderung, steckt kein böser Geist in dir, und schuld bist du auch nicht. Jesus nennt die Frau eine Tochter Abrahams: Sie gehört dazu.
 
 - **Damals:** Am Sabbat sollte alle Arbeit ruhen, auch für Sklaven und Tiere (2Mo 20,10). Bei Lebensgefahr hilft man nach jüdischer Lehre auch dann. Ob man andere Kranke heilen darf, war umstritten. Drei Mass Mehl geben wohl Brot für über hundert Menschen. Gleich viel lässt Abraham für drei Gäste verbacken (1Mo 18,6).
 - **Heute:** Über Regeln für freie Tage wird noch immer diskutiert: Wer darf am Sonntag arbeiten, wer muss? Ein Spital hat jedenfalls immer offen.
@@ -6681,6 +6685,8 @@ Drei Menschen wollen mit Jesus gehen oder werden von ihm gerufen; seine Antworte
 Joh 15,1–17 · `L-1PT1-04`
 
 Jesus vergleicht sich mit einem Weinstock, den Vater mit dem Weingärtner und die Jünger mit Reben. Sie sollen in ihm bleiben und einander lieben. Dürre Reben werden verbrannt. Er nennt sie Freunde, nicht mehr Knechte.
+
+> **Bevor du liest:** In Joh 15,6 werden dürre Reben hinausgeworfen und verbrannt. Was dieses Bild für Menschen bedeutet, verstehen Kirchen verschieden. Macht es dir Angst, lies weiter: Jesus redet von Freude und nennt seine Jünger Freunde (Joh 15,11.15).
 
 - **Damals:** Reben schneidet man jedes Jahr zurück, damit sie besser tragen. Dürres Rebholz taugte nur zum Verbrennen (Hes 15,2–4). In den Psalmen ist der Weinstock ein Bild für das Volk Israel (Ps 80,9).
 - **Heute:** «Freund» heisst in sozialen Netzwerken manchmal nur, dass jemand auf einer Liste steht. In Joh 15,13–15 geht es um Vertrauen und darum, wie viel jemand für andere gibt.
@@ -6718,7 +6724,9 @@ Mt 11,1–30 · `L-E11A-09` · 2026 ergänzt
 
 Johannes der Täufer lässt aus dem Gefängnis fragen, ob Jesus der ist, der kommen soll. Jesus zählt auf, was geschieht. Er droht Städten, die nicht umkehren, mit dem Gericht und lädt Müde zu sich ein.
 
-- **Damals:** Dieser Herodes heisst Antipas und ist ein Sohn des Herodes aus der Weihnachtsgeschichte. Er hatte Johannes eingesperrt, weil dieser seine Ehe kritisiert hatte (Mt 14,3–4). Vorher hatte Johannes selbst einen angekündigt, der stärker ist als er (Mt 3,11).
+> **Bevor du liest:** In Mt 11,20–24 droht Jesus drei Städten mit dem Gericht, weil sie nicht umkehren. Das klingt hart. Hör dort nicht auf: Ein paar Verse weiter lädt er alle ein, die müde sind und schwer tragen (Mt 11,28–30).
+
+- **Damals:** Johannes sass im Gefängnis, weil er die Ehe von Herodes Antipas kritisiert hatte (Mt 14,3–4). Das ist ein Sohn des Herodes aus der Weihnachtsgeschichte. Vorher hatte Johannes selbst einen angekündigt, der stärker ist als er (Mt 3,11).
 - **Heute:** Manchmal war man sich einer Sache sicher und fragt später doch noch einmal nach, im Glauben oder bei Freunden. Johannes macht es so. Jesus spricht danach mit Hochachtung von ihm (Mt 11,7–11).
 - **Mach was draus:** Such ein Lied zum Tanzen und eines zum Heulen. Spiel sie abwechselnd an und wechsle mitten im Takt: wild hüpfen, traurig schleichen, wieder hüpfen. Allein vor dem Spiegel oder mit allen, die sich trauen.
 - **Zeichen:** frage, musik, gewicht
@@ -6749,6 +6757,8 @@ Ein Weinbergbesitzer stellt den ganzen Tag über Leute ein, die letzten kurz vor
 Mt 25,14–30 · `L-1PT1-11`
 
 Ein Herr verreist und gibt drei Knechten fünf Talente, zwei und eines. Zwei verdoppeln das Geld. Der dritte vergräbt seines aus Furcht. Der Herr nimmt es ihm weg und lässt ihn hinauswerfen.
+
+> **Bevor du liest:** In Mt 25,30 wird der dritte Knecht in die Finsternis hinausgeworfen, dorthin, wo Menschen weinen. Was dieses Bild genau meint, verstehen Christen verschieden. Hast du oft Angst, etwas falsch zu machen, sprich mit jemandem, dem du vertraust. In einem Psalm heisst Gott geduldig und voller Erbarmen (Ps 103,8).
 
 - **Damals:** Ein Talent war keine Begabung, sondern eine grosse Menge Silber, etwa 6000 Denare. Dafür arbeitete ein Tagelöhner viele Jahre. Dass man Begabungen «Talente» nennt, kommt von diesem Gleichnis.
 - **Heute:** Wer Angst hat, etwas falsch zu machen, tut manchmal lieber gar nichts. Dass gerade der Ängstliche hinausgeworfen wird, finden viele hart. Einen Knecht, der handelt und dabei Geld verliert, kennt das Gleichnis nicht. Was der Herr zu ihm gesagt hätte, bleibt offen.
@@ -6799,7 +6809,7 @@ Der Heilige Geist erfüllt die Versammelten, und Leute aus vielen Ländern höre
 
 Apg 15,36–41; Apg 16,1–15 · `L-1PT3-08`
 
-Paulus und Barnabas trennen sich im Streit um Markus. Timotheus kommt neu dazu. Zweimal hält der Heilige Geist sie auf, dann bittet in einer Vision ein Mann aus Mazedonien um Hilfe. In Philippi lässt Lydia sich taufen.
+Paulus und Barnabas trennen sich im Streit um Markus. Timotheus kommt neu dazu. Zweimal hält der Heilige Geist sie auf, dann bittet in einer Vision ein Mann aus Makedonien um Hilfe. In Philippi lässt Lydia sich taufen.
 
 > **Bevor du liest:** Bevor Timotheus mitreist, lässt Paulus ihn beschneiden (Apg 16,3). Dabei wird die Vorhaut am Penis entfernt. In jüdischen Familien ist das ein Zeichen für den Bund mit Gott (1Mo 17,10–11). Timotheus hatte eine jüdische Mutter und einen griechischen Vater (Apg 16,1).
 
@@ -6808,7 +6818,7 @@ Paulus und Barnabas trennen sich im Streit um Markus. Timotheus kommt neu dazu. 
 - **Mach was draus:** Zweimal kommt Paulus nicht dorthin, wo er will, dann geht es ganz woandershin. Geh spazieren und lass an jeder Ecke den Würfel entscheiden, links oder rechts. Sag vorher daheim Bescheid. Bei Regen oder Dunkelheit führt die Reise durch die Wohnung.
 - **Zeichen:** traum, schiff, kleid
 - **Rate-Frage:** Paulus und Barnabas streiten so heftig, dass sie sich trennen. Worum geht es: um Geld, um den Weg oder um einen Begleiter? _Um einen Begleiter. Markus hat sie schon einmal verlassen, und Paulus will ihn nicht mehr dabeihaben._ (Apg 15,37–39)
-- **Zum Mitnehmen:** Komm herüber nach Mazedonien und hilf uns! (Ein Mann aus Mazedonien zu Paulus, in einer Vision, Apg 16,9)
+- **Zum Mitnehmen:** Komm herüber nach Makedonien und hilf uns! (Ein Mann aus Makedonien zu Paulus, in einer Vision, Apg 16,9)
 - **Mehr dazu:** Apg 9,26–28: Früher hatten in Jerusalem alle Angst vor Paulus. Barnabas nahm ihn mit und setzte sich für ihn ein.
 - **Mehr dazu:** 2Tim 4,9–13: Markus kann ich gut brauchen, bring ihn mit, heisst es hier. Nach alter Überlieferung ist es derselbe.
 - **Mehr dazu:** 2Tim 1,3–5: Der Glaube von Timotheus hat eine Vorgeschichte, nämlich seine Grossmutter Loïs und seine Mutter Eunike.
@@ -6856,7 +6866,7 @@ In der Synagoge stösst Paulus auf Widerspruch, doch ihr Vorsteher Krispus kommt
 > **Bevor du liest:** In Vers 17 wird Sosthenes geschlagen, der Vorsteher der Synagoge, und der Statthalter Gallio kümmert sich nicht darum. Der Text erklärt nicht, warum. Wenn du dabei wütend wirst, bist du nicht allein.
 
 - **Damals:** Gallio ist auch ausserhalb der Bibel bekannt: Eine Inschrift aus Delphi nennt ihn. Damit lässt sich ungefähr berechnen, wann Paulus in Korinth war, nämlich um das Jahr 51. Mit «den Juden» in Apg 18,12 sind Ankläger in Korinth gemeint. Auch Paulus, Aquila und Krispus waren Juden.
-- **Heute:** Vor den Augen des Statthalters wird der Synagogenvorsteher Sosthenes verprügelt, und Gallio kümmert sich nicht darum (Apg 18,17). Zuschauen und nichts tun kommt auch auf dem Pausenplatz vor: aus Angst, aus Gleichgültigkeit oder weil man nicht weiss, was man tun soll.
+- **Heute:** Gallio schaut zu, wie Sosthenes geschlagen wird, und tut nichts (Apg 18,17). Zuschauen und nichts tun kommt auch auf dem Pausenplatz vor: aus Angst, aus Gleichgültigkeit oder weil man nicht weiss, was man tun soll.
 - **Mach was draus:** Hab keine Angst, du bist nicht allein: Wer könnte das gerade brauchen, vor einer Prüfung, einem Match oder einem Arzttermin? Schick eine Nachricht, steck einen Zettel in die Jackentasche oder geh einfach mit.
 - **Zeichen:** zelt, waage, schiff
 - **Rate-Frage:** Paulus will von Korinth nach Syrien segeln. Im Hafenort Kenchreä muss vorher noch etwas ab. Was? _Seine Haare. Er hat ein Gelübde, also ein besonderes Versprechen an Gott._ (Apg 18,18)
@@ -6946,7 +6956,7 @@ Absalom gewinnt am Stadttor die Leute für sich und lässt sich zum König ausru
 
 David gibt Mefi-Boschet Sauls Besitz. Auf der Flucht hört er von Ziba, Mefi-Boschet wolle selber König werden, und gibt alles Ziba. Später erzählt Mefi-Boschet, Ziba habe ihn betrogen. Da teilt David das Land auf.
 
-- **Damals:** Ziba war Diener im Haus Sauls und bearbeitete mit fünfzehn Söhnen und zwanzig Knechten das Land für Mefi-Boschet (2Sam 9,10). Ungewaschene Kleider und ein ungepflegter Bart waren Zeichen der Trauer (2Sam 19,25).
+- **Damals:** Ziba war Diener im Haus Sauls und bearbeitete mit fünfzehn Söhnen und zwanzig Knechten das Land für Mefi-Boschet (2Sam 9,10). Mefi-Boschet war an beiden Füssen gelähmt (2Sam 9,13) und brauchte zum Reiten Hilfe (2Sam 19,27). Ungewaschene Kleider und ein ungepflegter Bart waren Zeichen der Trauer (2Sam 19,25).
 - **Heute:** Zwei Menschen erzählen dasselbe Ereignis verschieden, und sonst war niemand dabei. Eltern, Lehrpersonen und Gerichte stehen immer wieder vor dieser Lage.
 - **Mach was draus:** Frag zwei Leute einzeln nach demselben Erlebnis: der Ferienpanne, dem verbrannten Kuchen, dem Streit ums Sofa. Wie viel stimmt überein? Erzähl deine eigene Version erst ganz am Schluss. Per Nachricht geht es auch.
 - **Zeichen:** essen, esel, kleid
@@ -7069,7 +7079,7 @@ Die Weisheit tritt als Frau auf und ruft laut in den Strassen und an den Stadtto
 
 - **Damals:** Am Stadttor traf man sich, handelte und hielt Gericht (Rut 4,1–2). Chochma, das hebräische Wort für Weisheit, ist weiblich; in den Sprüchen redet sie wie eine Person.
 - **Heute:** An Haltestellen, auf Plakaten und Bildschirmen wollen ständig Stimmen gehört werden. Ein guter Rat ist darunter oft nicht der lauteste. Dass die Weisheit am Ende über das Unglück lacht (Spr 1,26), klingt hart. Das darf einen stören.
-- **Mach was draus:** Heute Abend wird bei euch nicht geredet, sondern ausgerufen wie auf dem Marktplatz: «Hört, ihr Leute, wer reicht mir die Butter?» Oder nur für dich: Grüss auf dem Schulweg alle, die dir begegnen, laut und deutlich. Mal sehen, wer hinhört.
+- **Mach was draus:** Heute Abend wird bei euch nicht geredet, sondern ausgerufen wie auf dem Marktplatz: «Hört, ihr Leute, wer reicht mir die Butter?» Oder nur für dich: Zähl auf dem Schulweg, wie viele Stimmen, Plakate und Nachrichten etwas von dir wollen. Tipp die Zahl vorher.
 - **Zeichen:** rufen, tuer, ohr
 - **Rate-Frage:** Im Buch der Sprüche tritt die Weisheit als Frau auf. Wo ruft sie: im Tempel, auf der Strasse oder in der Schule? _Auf der Strasse, mitten im Lärm, und bei den Stadttoren._ (Spr 1,20–21)
 - **Zum Mitnehmen:** Draussen ruft die Weisheit laut, auf den Plätzen lässt sie ihre Stimme hören. (aus dem Buch der Sprüche, Spr 1,20)
@@ -7084,7 +7094,7 @@ Spr 1,10–19; Spr 4,14–19 · `L-1PT2-08`
 
 Ein Vater warnt seinen Sohn vor einer Bande, die Unschuldige überfallen und töten will und Beute für alle verspricht. Er vergleicht zwei Wege: Einer wird immer heller, auf dem anderen stolpern die Leute im Dunkeln.
 
-- **Damals:** Überfälle waren unterwegs eine echte Gefahr, denn wer reiste, hatte Geld und Ware bei sich. In der Geschichte vom Samariter passiert genau das (Lk 10,30).
+- **Damals:** Überfälle waren unterwegs eine echte Gefahr, denn wer reiste, hatte Geld und Ware bei sich. In der Geschichte vom Samaritaner passiert genau das (Lk 10,30).
 - **Heute:** «Mach mit, wir teilen alles»: Solche Einladungen gibt es auch auf dem Pausenplatz oder im Chat. Von aussen sieht man manchmal früher als von innen, wohin das führt.
 - **Mach was draus:** Stell den Wecker so früh, dass es noch dunkel ist. Setz dich mit einer Decke ans Fenster, allein oder mit jemandem, und schau, wie es heller wird, bis du ohne Lampe lesen kannst. Im Winter geht das sogar vor der Schule.
 - **Zeichen:** netz, weg, morgen
@@ -7309,6 +7319,8 @@ Ps 42,2–12; Ps 43,1–5 · `L-E11C-04` · 2026 ergänzt
 
 Jemand ist weit weg vom Tempel und sehnt sich nach Gott wie ein Hirsch nach Wasser. Andere spotten: «Wo ist denn dein Gott?» Dreimal redet der Beter seiner Seele zu, auf Gott zu warten.
 
+> **Bevor du liest:** Hier weint jemand Tag und Nacht (Ps 42,4) und redet sich selbst gut zu. Bist du schon lange so traurig, musst du da nicht allein hindurch: Erzähl es jemandem, dem du vertraust, oder melde dich bei der Nummer 147 (Schweiz, Tag und Nacht).
+
 - **Damals:** Die Psalmen 42 und 43 haben denselben Kehrvers und waren vermutlich ein einziges Lied. Der Beter nennt die Gegend am Jordan und den Berg Hermon, weit im Norden (Ps 42,7).
 - **Heute:** Heimweh kann einen im Ferienlager packen, nach einem Umzug oder in einem fremden Land. Und Selbstgespräche führen mehr Menschen, als man denkt.
 - **Mach was draus:** Nimm ein Geräusch auf, das nach daheim klingt: die Haustür, den Teekocher, den Brunnen vor dem Haus. Schick es jemandem, der weit weg wohnt. Oder behalt es für dich, für das nächste Lager, wenn das Heimweh kommt.
@@ -7382,7 +7394,7 @@ Gott sieht Abels Opfer an, Kains Opfer nicht. Kain wird zornig. Gott warnt ihn, 
 
 Das Passa erinnert Israel an die Nacht, in der Gott die Erstgeborenen Ägyptens tötet und an Israels Häusern vorübergeht. Jesus sagt: Das ist mein Leib. Der Becher ist der neue Bund in meinem Blut. Paulus gibt die Worte nach Korinth weiter.
 
-> **Bevor du liest:** In 2Mo 12,12 sagt Gott, dass er in dieser Nacht alle Erstgeborenen in Ägypten töten will. Bist du selbst das älteste Kind, lies den Vers nicht allein. Am Sederabend, dem Festessen an Pessach, nehmen jüdische Familien für jede Plage einen Tropfen Wein aus dem Becher. Viele erklären es so: Auch Ägypter litten, darum ist die Freude nicht ganz voll.
+> **Bevor du liest:** In 2Mo 12,12 sagt Gott, dass er in dieser Nacht alle Erstgeborenen in Ägypten töten will. Bist du das älteste Kind: Das gilt jener Nacht, nicht dir. Am Sederabend, dem Festessen an Pessach, nehmen jüdische Familien für jede Plage einen Tropfen Wein aus dem Becher. Viele erklären es so: Auch Ägypter litten, darum ist die Freude nicht ganz voll.
 
 - **Damals:** Paulus schreibt, er habe diese Worte selbst empfangen und dann weitergegeben (1Kor 11,23). Sein Brief ist nach verbreiteter Ansicht älter als die vier Evangelien.
 - **Heute:** Kirchen nennen dieses Mahl Abendmahl, Eucharistie oder Herrenmahl und feiern es unterschiedlich. Wie Christus darin gegenwärtig ist, verstehen sie verschieden. Auf die Worte vom letzten Abend berufen sie sich gemeinsam.
@@ -7657,7 +7669,7 @@ Beim Angriff der Kuschiter ruft Asa zu Gott und gewinnt. Das Volk erneuert den B
 
 Auf dem Karmel sollen zwei Opfer klären, wer Gott ist: Baal oder der Herr. Baals Propheten rufen stundenlang vergeblich. Auf Elijas Gebet fällt Feuer. Danach tötet Elija die Propheten Baals am Bach Kischon.
 
-> **Bevor du liest:** In 1Kön 18,28 verletzen sich die Propheten Baals mit Messern, bis Blut fliesst, und in 1Kön 18,40 tötet Elija sie. Einen Befehl Gottes dazu nennt der Text nicht.
+> **Bevor du liest:** In 1Kön 18,28 verletzen sich die Propheten Baals selbst, und in 1Kön 18,40 tötet Elija sie. Einen Befehl Gottes dazu nennt der Text nicht. Tust du dir manchmal selbst weh, bist du damit nicht allein: Sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
 
 - **Damals:** Ahabs Frau Isebel, eine Königstochter aus Sidon, hatte Propheten des Herrn umbringen lassen (1Kön 16,31; 18,4). Obadja, der Palastverwalter, versteckte hundert von ihnen in Höhlen und brachte ihnen Brot und Wasser.
 - **Heute:** Dass hier auf beiden Seiten Menschen wegen ihres Glaubens getötet werden, ist schwer zu lesen. In vielen Ländern schützt inzwischen ein Gesetz die Religionsfreiheit, in anderen ist sie bedroht.
@@ -7714,7 +7726,7 @@ Joschafat setzt Richter ein, die gerecht und unbestechlich urteilen sollen. Als 
 
 Seine Tante versteckt den kleinen Joasch sechs Jahre im Tempel vor Atalja. Mit sieben wird er König, später lässt er den Tempel ausbessern. Nach dem Tod des Priesters Jojada lässt er dessen Sohn Sacharja steinigen.
 
-> **Bevor du liest:** Eine Grossmutter lässt ihre eigenen Enkel umbringen (2Chr 22,10), und später lässt Joasch den Sohn seines Beschützers steinigen (2Chr 24,21–22).
+> **Bevor du liest:** Eine Grossmutter lässt ihre eigenen Enkel umbringen (2Chr 22,10), und später lässt Joasch den Sohn seines Beschützers steinigen (2Chr 24,21–22). Den kleinen Joasch rettet seine Tante. Hast du selbst Angst vor jemandem in deiner Familie, erzähl es einem Menschen, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
 
 - **Damals:** Atalja war Joaschs Grossmutter und stammte aus dem Königshaus des Nordens (2Kön 8,26). Nach dem Tod ihres Sohnes liess sie die königliche Familie umbringen und regierte selbst (2Chr 22,10).
 - **Heute:** Joasch hört auf Jojada, nach dessen Tod auf die führenden Männer von Juda (2Chr 24,17). Wer einen prägt, kann im Leben wechseln: durch einen Umzug, neue Freunde oder einen Todesfall.
@@ -7724,7 +7736,7 @@ Seine Tante versteckt den kleinen Joasch sechs Jahre im Tempel vor Atalja. Mit s
 - **Zum Mitnehmen:** Am schlimmen Tag versteckt er mich in seiner Hütte, er verbirgt mich im Schutz seines Zeltes. (David in einem Lied über Gott, Ps 27,5)
 - **Mehr dazu:** 2Mo 2,1–10: Noch ein verstecktes Kind. Moses Schwester passt aus der Ferne auf und hat dann eine schlaue Idee.
 - **Mehr dazu:** Mt 2,13–15: Auch Jesus soll als Kind umgebracht werden. Ein Engel warnt Josef, und noch in der Nacht fliehen sie.
-- **Mehr dazu:** 2Tim 1,3–7: Eine ganz andere Grossmutter heisst Lois. Ihr Glaube lebt in ihrem Enkel Timotheus weiter.
+- **Mehr dazu:** 2Tim 1,3–7: Eine ganz andere Grossmutter heisst Loïs. Ihr Glaube lebt in ihrem Enkel Timotheus weiter.
 
 ### Von Simson bis zum Fall Jerusalems
 
@@ -7808,6 +7820,8 @@ Samaria wird belagert und hungert. Vier Aussätzige wagen sich ins feindliche La
 
 Usija wird mit sechzehn König, baut Türme, gräbt Zisternen und rüstet das Heer aus. Mächtig geworden, will er selbst im Tempel räuchern. Priester stellen sich ihm entgegen, und Gott schlägt ihn mit Aussatz.
 
+> **Bevor du liest:** In 2Chr 26,19–20 macht Gott den König krank, weil dieser zu weit gegangen ist. Bist du krank oder jemand, den du gern hast, darfst du daraus nicht auf eine Strafe schliessen. Jesus widerspricht, als seine Jünger bei einem blinden Mann nach der Schuld fragen (Joh 9,2–3).
+
 - **Damals:** Weihrauch zu verbrennen, war Aufgabe der Priester (4Mo 17,5). In 2Kön 15,1–5 heisst der König Asarja; Gott lässt ihn krank werden, der Streit im Tempel fehlt. In Jerusalem gibt es eine viel jüngere Steintafel mit den Worten: «Hierher wurden die Gebeine Usijas gebracht, des Königs von Juda. Nicht öffnen.»
 - **Heute:** Dass niemand alles darf, auch nicht an der Spitze, steht in vielen Verfassungen: Regierung, Parlament und Gerichte sind getrennt. In dieser Geschichte halten über achtzig Priester den König auf.
 - **Mach was draus:** Usija lässt Maschinen bauen, die Steine schleudern. Bau eine kleine aus Löffel, Gummiband und Stiften, geladen mit Papierkugeln. Ziel ist ein Topf am anderen Ende des Zimmers, nie ein Gesicht. Kein Gummiband? Der Löffel allein schleudert auch.
@@ -7833,7 +7847,7 @@ Manasse stellt sogar im Tempel Altäre für andere Götter auf und lässt seine 
 - **Rate-Frage:** König Manasse hat in Jerusalem viel Schlimmes getan. Jetzt ist er in Ketten in Babel und bittet Gott um Hilfe. Was macht Gott? _Er hört auf ihn und bringt ihn nach Jerusalem zurück, wieder als König._ (2Chr 33,11–13)
 - **Zum Mitnehmen:** Du bist gut, Herr, und bereit zu vergeben. Reich ist deine Güte für alle, die nach dir rufen. (David in einem Gebet zu Gott, Ps 86,5)
 - **Mehr dazu:** Jona 3,1–10: Der König von Ninive steigt vom Thron und setzt sich in die Asche. Sogar die Kühe fasten.
-- **Mehr dazu:** Apg 9,10–20: Jesus schickt Ananias ausgerechnet zu dem Mann, der Christen verhaftet. Ananias wendet zuerst einiges ein.
+- **Mehr dazu:** Apg 9,10–20: Jesus schickt Hananias ausgerechnet zu dem Mann, der Christen verhaftet. Hananias wendet zuerst einiges ein.
 - **Mehr dazu:** Lk 19,1–10: Alle murren, weil Jesus zum Oberzöllner Zachäus geht. Der will plötzlich den halben Besitz den Armen geben.
 - **Mehr dazu:** Ps 51,11–14: Jemand bittet Gott um ein reines Herz und um die Freude, die er verloren hat.
 
@@ -7895,7 +7909,7 @@ Abraham glaubte Gott und bekam ein Versprechen, lange bevor es das Gesetz gab. D
 
 Gal 5,1–26; Gal 6,1–10 · `L-E12A-11` · 2026 ergänzt
 
-Lasst euch nicht wieder ein Joch auflegen, warnt Paulus. Frei sein heisst für ihn, einander in Liebe zu dienen und Lasten mitzutragen. Er zählt auf, was der Geist wachsen lässt, darunter Freude und Geduld.
+Lasst euch nicht wieder ein Joch auflegen, warnt Paulus. Frei sein heisst für ihn, einander in Liebe zu dienen und Lasten mitzutragen. Er zählt auf, was nicht zu Gottes Reich passt, etwa Neid, und was der Geist wachsen lässt, etwa Freude.
 
 > **Bevor du liest:** In Gal 5,12 wird Paulus richtig grob: Wer unbedingt beschneiden wolle, solle sich doch gleich ganz verstümmeln lassen. So wütend ist er auf Leute, die in der Gemeinde Unruhe stiften. Gleich danach schreibt er, worum es ihm geht: einander in Liebe dienen (Gal 5,13).
 
