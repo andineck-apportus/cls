@@ -9891,6 +9891,65 @@
      }
     },
     {
+     "id": "L-E06B-01",
+     "titel": "Die Sterndeuter und der Stern",
+     "stellen": [
+      {
+       "text": "Mt 2,1–12",
+       "usfm": "MAT.2.1-MAT.2.12"
+      }
+     ],
+     "zeichen": [
+      "stern",
+      "geschenk",
+      "krone"
+     ],
+     "raten": true,
+     "frage": "Sterndeuter bringen dem Kind Jesus Gold und Weihrauch. Was noch: Milch, Myrrhe oder Murmeln?",
+     "antwort": "Myrrhe. Das ist ein Harz, das gut riecht.",
+     "fragestelle": {
+      "text": "Mt 2,11",
+      "usfm": "MAT.2.11"
+     },
+     "merkvers": {
+      "stelle": {
+       "text": "Mt 2,10",
+       "usfm": "MAT.2.10"
+      },
+      "text": "Als sie den Stern sahen, freuten sie sich sehr.",
+      "wer": "Matthäus über die Sterndeuter"
+     },
+     "mehr": [
+      {
+       "stelle": {
+        "text": "Lk 2,8–20",
+        "usfm": "LUK.2.8-LUK.2.20"
+       },
+       "satz": "Bei Lukas kommen Hirten, mitten in der Nacht. Auch sie finden das Kind."
+      },
+      {
+       "stelle": {
+        "text": "Mt 2,13–15",
+        "usfm": "MAT.2.13-MAT.2.15"
+       },
+       "satz": "Ein Engel warnt Josef im Traum. Noch in der Nacht flieht er mit Maria und dem Kind nach Ägypten."
+      },
+      {
+       "stelle": {
+        "text": "4Mo 24,15–17",
+        "usfm": "NUM.24.15-NUM.24.17"
+       },
+       "satz": "Lange vorher redet Bileam von einem Stern, der aus Jakob aufgeht."
+      }
+     ],
+     "herkunft": "ergaenzung",
+     "inhalt": "Sterndeuter aus dem Osten suchen einen neugeborenen König. Herodes in Jerusalem erschrickt. Der Stern zieht vor ihnen her bis zum Haus mit dem Kind. Sie schenken ihm Gold, Weihrauch und Myrrhe. Ein Traum warnt sie, und sie gehen anders heim.",
+     "damals": "Sterndeuter beobachteten den Himmel und schlossen daraus, was auf der Erde geschieht. Dass es drei waren und dass sie Könige waren, steht nicht da. Matthäus nennt nur drei Geschenke. Weihrauch und Myrrhe sind Harze, die gut riechen und teuer waren.",
+     "heute": "In vielen Krippen stehen drei Könige mit einem Kamel. Um den 6. Januar ziehen an manchen Orten verkleidete Kinder mit einem Stern von Haus zu Haus. In der Schweiz gibt es dann einen Kuchen mit einer kleinen Figur drin.",
+     "anregung": "Eine Person ist der Stern, mit Taschenlampe oder Handy, und geht im dunklen Zimmer langsam voraus. Die anderen folgen dem Licht an der Wand, bis es stehen bleibt. Dort liegt etwas Kleines zum Auspacken oder zum Naschen.",
+     "hinweis": "Herodes will das Kind töten (Mt 2,13). Später lässt er in Betlehem kleine Buben umbringen (Mt 2,16). Dieser Abschnitt hört vorher auf."
+    },
+    {
      "id": "L-2KI3-02",
      "titel": "Fünf Gerstenbrote",
      "stellen": [
@@ -14233,6 +14292,65 @@
      "damals": "Das Volk Israel hatte zwölf Stämme (1Mo 49,28). Daran dachten damals wohl viele, wenn sie von den Zwölf hörten. Das Wort Apostel bedeutet «Gesandter».",
      "heute": "Wer verreist, packt Kleider, Geld und Proviant ein. Die Zwölf sollen nichts davon mitnehmen und sind darauf angewiesen, dass jemand sie ins Haus lässt.",
      "anregung": "Breitet eine Decke als Netz aus und werft Stofftiere, Socken und Kissen hinein. Dann fassen alle am Rand an und ziehen den Fang gemeinsam aufs Sofa. Beim nächsten Mal kommt mehr hinein, bis das Netz fast nicht mehr zu bewegen ist."
+    },
+    {
+     "id": "L-E08B-01",
+     "titel": "Eine Hochzeit in Kana",
+     "stellen": [
+      {
+       "text": "Joh 2,1–11",
+       "usfm": "JHN.2.1-JHN.2.11"
+      }
+     ],
+     "zeichen": [
+      "krug",
+      "wasser",
+      "fest"
+     ],
+     "raten": true,
+     "frage": "An einer Hochzeit geht der Wein aus. Wie viele grosse Steinkrüge lässt Jesus mit Wasser füllen?",
+     "antwort": "Sechs. Zusammen fassen sie so viel wie mehrere volle Badewannen.",
+     "fragestelle": {
+      "text": "Joh 2,6–7",
+      "usfm": "JHN.2.6-JHN.2.7"
+     },
+     "merkvers": {
+      "stelle": {
+       "text": "Joh 2,10",
+       "usfm": "JHN.2.10"
+      },
+      "text": "Du hast den guten Wein bis jetzt aufbewahrt.",
+      "wer": "der Speisemeister zum Bräutigam"
+     },
+     "mehr": [
+      {
+       "stelle": {
+        "text": "Joh 4,46–54",
+        "usfm": "JHN.4.46-JHN.4.54"
+       },
+       "satz": "Wieder in Kana: Ein Vater bittet für seinen kranken Sohn, der weit weg im Bett liegt."
+      },
+      {
+       "stelle": {
+        "text": "Ri 14,10–14",
+        "usfm": "JDG.14.10-JDG.14.14"
+       },
+       "satz": "Simson heiratet und gibt seinen Gästen ein Rätsel auf. Es geht um dreissig Festkleider."
+      },
+      {
+       "stelle": {
+        "text": "2Kön 4,1–7",
+        "usfm": "2KI.4.1-2KI.4.7"
+       },
+       "satz": "Eine Witwe hat nur noch einen Krug Öl. Elischa schickt sie leere Gefässe ausleihen, möglichst viele."
+      }
+     ],
+     "herkunft": "ergaenzung",
+     "inhalt": "Jesus und seine Jünger sind an einer Hochzeit eingeladen. Da geht der Wein aus, und seine Mutter sagt es ihm. Er lässt sechs grosse Krüge mit Wasser füllen. Als der Speisemeister kostet, ist es Wein, sogar der bessere.",
+     "damals": "Eine Hochzeit konnte sieben Tage dauern (Ri 14,12). Das Wasser in den Steinkrügen war zum Waschen da, wie es viele im jüdischen Volk vor dem Essen taten (Mk 7,3–4). Johannes nennt das, was geschieht, ein Zeichen: das erste von Jesus (Joh 2,11).",
+     "heute": "Geht an einem Fest etwas aus, merken es die in der Küche zuerst. So ist es auch hier: Die Diener wissen, woher der Wein kommt. Der Speisemeister hat keine Ahnung (Joh 2,9).",
+     "anregung": "Füllt gleiche Gläser mit Wasser: eines mit einem Spritzer Sirup, eines mit Zitrone, eines mit gar nichts. Eine Person ist Speisemeister, probiert mit geschlossenen Augen und verkündet feierlich, was die Küche heute gezaubert hat.",
+     "hinweis": "Was Jesus zu seiner Mutter sagt, klingt für uns schroff (Joh 2,4). «Frau» war als Anrede aber nicht unhöflich. Er nennt sie auch am Kreuz so, als er für sie sorgt (Joh 19,26–27)."
     },
     {
      "id": "L-2PR1-06",
@@ -20800,6 +20918,65 @@
      "anregung": "Misch in einem hohen Glas Mehl, lauwarmes Wasser und etwas Hefe. Stell es an die Wärme und tipp, wie hoch der Teig in einer Stunde steht. Danach werden daraus kleine Fladen, zusammen mit jemand Erwachsenem am Herd."
     },
     {
+     "id": "L-E10D-01",
+     "titel": "Der ältere Bruder bleibt draussen",
+     "stellen": [
+      {
+       "text": "Lk 15,25–32",
+       "usfm": "LUK.15.25-LUK.15.32"
+      }
+     ],
+     "zeichen": [
+      "fest",
+      "tuer",
+      "wut"
+     ],
+     "raten": true,
+     "frage": "Zu Hause wird getanzt, und der ältere Bruder kommt vom Feld. Wen fragt er, was da los ist?",
+     "antwort": "Einen der Diener. Ins Haus geht er selber nicht.",
+     "fragestelle": {
+      "text": "Lk 15,25–28",
+      "usfm": "LUK.15.25-LUK.15.28"
+     },
+     "merkvers": {
+      "stelle": {
+       "text": "Lk 15,31",
+       "usfm": "LUK.15.31"
+      },
+      "text": "Kind, du bist immer bei mir, und alles, was mein ist, ist dein.",
+      "wer": "der Vater zum älteren Sohn"
+     },
+     "mehr": [
+      {
+       "stelle": {
+        "text": "Lk 15,11–24",
+        "usfm": "LUK.15.11-LUK.15.24"
+       },
+       "satz": "Der Anfang der Geschichte: Der jüngere Sohn geht mit dem Geld fort und kommt mit leeren Händen heim."
+      },
+      {
+       "stelle": {
+        "text": "1Mo 37,3–4",
+        "usfm": "GEN.37.3-GEN.37.4"
+       },
+       "satz": "Josef bekommt ein besonderes Gewand. Seine Brüder können nicht mehr freundlich mit ihm reden."
+      },
+      {
+       "stelle": {
+        "text": "Jona 4,1–11",
+        "usfm": "JON.4.1-JON.4.11"
+       },
+       "satz": "Jona ist wütend, weil Gott die Leute von Ninive verschont. Gott fragt zurück."
+      }
+     ],
+     "herkunft": "ergaenzung",
+     "inhalt": "Der jüngere Sohn ist heimgekommen, und der Vater feiert ein Fest. Der ältere hört die Musik, wird zornig und geht nicht hinein. Der Vater kommt heraus und redet ihm zu. Ob der Sohn hineingeht, erzählt Jesus nicht.",
+     "damals": "Ein Mastkalb schlachtete man für ein grosses Fest. Jesus erzählt das, als Pharisäer murren, weil er mit Zöllnern isst (Lk 15,1–3). Pharisäer waren fromme Juden, die Gottes Weisung im Alltag leben wollten. Ihnen lässt er den Schluss offen.",
+     "heute": "Die kleine Schwester kommt zu spät und bekommt trotzdem Kuchen. Wer immer pünktlich war, findet das nicht lustig. Die meisten kennen eine der beiden Seiten, viele kennen beide.",
+     "anregung": "Zwei spielen Vater und älteren Bruder vor der Zimmertür, drinnen läuft laute Musik. Geht er am Schluss hinein? Dann tauscht ihr. Oder nur für dich: Nimm als älterer Bruder eine Sprachnachricht auf, in der du dich so richtig beschwerst.",
+     "hinweis": "Der ältere Bruder wirft dem jüngeren vor, das Geld mit Prostituierten verbraucht zu haben (Lk 15,30). Ob das stimmt, sagt die Geschichte nicht."
+    },
+    {
      "id": "L-2MI3-05",
      "titel": "Lazarus",
      "stellen": [
@@ -22938,6 +23115,64 @@
      "anregung": "Erfinde Klopfzeichen für die Türen bei euch: eines für Hunger, eines für Notfall, eines für «einfach so». Wer versteht sie ohne Erklärung? Oder stell am Abend heimlich Brot in die Küche, für die Person, die nachts zuerst Hunger hat."
     },
     {
+     "id": "L-E11A-10",
+     "titel": "Zwei beten im Tempel",
+     "stellen": [
+      {
+       "text": "Lk 18,9–14",
+       "usfm": "LUK.18.9-LUK.18.14"
+      }
+     ],
+     "zeichen": [
+      "tempel",
+      "gebet",
+      "herz"
+     ],
+     "raten": true,
+     "frage": "Zwei beten im Tempel. Der eine dankt Gott, dass er nicht ist wie die anderen. Worauf schlägt der andere?",
+     "antwort": "Auf seine Brust. Den Blick zum Himmel wagt er nicht.",
+     "fragestelle": {
+      "text": "Lk 18,13",
+      "usfm": "LUK.18.13"
+     },
+     "merkvers": {
+      "stelle": {
+       "text": "Lk 18,13",
+       "usfm": "LUK.18.13"
+      },
+      "text": "Gott, sei mir Sünder gnädig!",
+      "wer": "der Zöllner, der weit hinten steht"
+     },
+     "mehr": [
+      {
+       "stelle": {
+        "text": "Lk 5,27–32",
+        "usfm": "LUK.5.27-LUK.5.32"
+       },
+       "satz": "Jesus isst bei Levi, einem Zöllner, mit vielen anderen. Einige fragen seine Jünger, was das soll."
+      },
+      {
+       "stelle": {
+        "text": "Lk 13,31",
+        "usfm": "LUK.13.31"
+       },
+       "satz": "Einmal warnen Pharisäer Jesus: Geh weg, denn Herodes will dich töten."
+      },
+      {
+       "stelle": {
+        "text": "1Sam 16,6–7",
+        "usfm": "1SA.16.6-1SA.16.7"
+       },
+       "satz": "Samuel sucht einen König und achtet auf die Grösse. Gott schaut woanders hin."
+      }
+     ],
+     "herkunft": "ergaenzung",
+     "inhalt": "Jesus erzählt von zwei Männern. Ein Pharisäer zählt Gott auf, was er alles richtig macht, und schaut auf den anderen hinunter. Der Zöllner bittet nur um Erbarmen. Jesus sagt: Er geht gerecht gesprochen nach Hause, der andere nicht.",
+     "damals": "Pharisäer waren fromme Juden und bei vielen angesehen. Dieser hier tut mehr, als die Tora verlangt. Zöllner zogen Abgaben ein und galten als Betrüger. Der Schluss überraschte die Zuhörer. Jesus erzählt von einem Pharisäer, nicht von allen.",
+     "heute": "Sich besser fühlen als andere geht im Netz ganz schnell: Ein peinliches Video genügt. Das Wort «Pharisäer» wurde später sogar zum Schimpfwort für Heuchler. Das ist unfair gegenüber den vielen, die es ehrlich meinten.",
+     "anregung": "Haltet abwechselnd die übertriebenste Lobrede auf euch selbst: «Ohne mich ginge in diesem Haus nichts, nicht einmal das Licht an.» Wer zuerst lacht, ist draussen. Oder nur für dich: dasselbe vor dem Spiegel, mit todernstem Gesicht."
+    },
+    {
      "id": "L-E11A-06",
      "titel": "Die gekrümmte Frau, Senfkorn und Sauerteig",
      "stellen": [
@@ -23240,7 +23475,8 @@
      "inhalt": "Johannes der Täufer lässt aus dem Gefängnis fragen, ob Jesus der ist, der kommen soll. Jesus zählt auf, was geschieht. Er droht Städten, die nicht umkehren, mit dem Gericht und lädt Müde zu sich ein.",
      "damals": "Dieser Herodes heisst Antipas und ist ein Sohn des Herodes aus der Weihnachtsgeschichte. Er hatte Johannes eingesperrt, weil dieser seine Ehe kritisiert hatte (Mt 14,3–4). Vorher hatte Johannes selbst einen angekündigt, der stärker ist als er (Mt 3,11).",
      "heute": "Manchmal war man sich einer Sache sicher und fragt später doch noch einmal nach, im Glauben oder bei Freunden. Johannes macht es so. Jesus spricht danach mit Hochachtung von ihm (Mt 11,7–11).",
-     "anregung": "Such ein Lied zum Tanzen und eines zum Heulen. Spiel sie abwechselnd an und wechsle mitten im Takt: wild hüpfen, traurig schleichen, wieder hüpfen. Allein vor dem Spiegel oder mit allen, die sich trauen."
+     "anregung": "Such ein Lied zum Tanzen und eines zum Heulen. Spiel sie abwechselnd an und wechsle mitten im Takt: wild hüpfen, traurig schleichen, wieder hüpfen. Allein vor dem Spiegel oder mit allen, die sich trauen.",
+     "lesepfad": "K-zweifel"
     },
     {
      "id": "L-E11A-08",
@@ -31652,7 +31888,8 @@
      "inhalt": "Der Beter beneidet Menschen, die rücksichtslos leben und trotzdem gesund und reich sind. Hat er sich umsonst um ein reines Herz bemüht? Im Heiligtum wird ihm ihr Ende klar, und er findet Halt bei Gott.",
      "damals": "Die Überschrift nennt Asaf, nach der Chronik ein Leiter der Tempelmusik zur Zeit Davids (1Chr 16,4–5). Sprüche wie Spr 13,21 sagen, dass es Gerechten gut geht und Bösen schlecht. Der Beter erlebt zuerst das Gegenteil.",
      "heute": "Wer betrügt, kommt manchmal gut davon, beim Abschreiben wie bei grossen Geschäften. Wer sich an die Regeln hält, kann sich dann dumm vorkommen.",
-     "anregung": "Asaf kommt an einem bestimmten Ort auf andere Gedanken. Wo ist das bei dir: am Fluss, im Bus ganz hinten, in der Badewanne? Geh hin, nimm mit, was du gerade unfair findest, und lass es dort eine Weile liegen."
+     "anregung": "Asaf kommt an einem bestimmten Ort auf andere Gedanken. Wo ist das bei dir: am Fluss, im Bus ganz hinten, in der Badewanne? Geh hin, nimm mit, was du gerade unfair findest, und lass es dort eine Weile liegen.",
+     "lesepfad": "K-zweifel"
     },
     {
      "id": "L-E13C-09",
@@ -36802,7 +37039,8 @@
      "inhalt": "Eine Frau hört ihren Geliebten über die Hügel kommen. Er ruft sie hinaus in den Frühling. Später heisst es: Liebe ist stark wie der Tod, Wasser löscht sie nicht, Geld kauft sie nicht.",
      "damals": "Mit einem Siegel drückte man sein Zeichen in weichen Ton. Es war kostbar, und man trug es an einer Schnur bei sich (1Mo 38,18). «Leg mich wie ein Siegel auf dein Herz», sagt Hld 8,6.",
      "heute": "Das Buch redet offen von Sehnsucht und Körper, und die Frau kommt ausführlich zu Wort. Zweimal bittet sie, die Liebe nicht zu wecken, bis es ihr gefällt (Hld 2,7; 8,4). Juden und Christen haben es auch als Bild für die Liebe zwischen Gott und seinem Volk gelesen.",
-     "anregung": "Frag zwei Menschen, die älter sind als du, welches Lied sie an ihre erste Liebe erinnert, falls sie es verraten mögen. Hör es dir an, allein oder mit ihnen. Welches Lied aus deiner Playlist könnte es in dreissig Jahren bei dir sein?"
+     "anregung": "Frag zwei Menschen, die älter sind als du, welches Lied sie an ihre erste Liebe erinnert, falls sie es verraten mögen. Hör es dir an, allein oder mit ihnen. Welches Lied aus deiner Playlist könnte es in dreissig Jahren bei dir sein?",
+     "lesepfad": "K-liebe"
     },
     {
      "id": "L-E15C-02",

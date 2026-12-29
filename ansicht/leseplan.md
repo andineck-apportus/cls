@@ -2946,6 +2946,24 @@ Der Engel Gabriel kündigt dem alten Priester Zacharias einen Sohn an. Zacharias
 - **Mehr dazu:** Lk 1,46–55: Maria jubelt, weil Gott Mächtige vom Thron holt und Hungrige satt macht.
 - **Mehr dazu:** Mk 1,1–8: Elisabets Sohn ist erwachsen. Er trägt Kamelhaar und isst Heuschrecken und wilden Honig.
 
+#### Die Sterndeuter und der Stern
+
+Mt 2,1–12 · `L-E06B-01` · 2026 ergänzt
+
+Sterndeuter aus dem Osten suchen einen neugeborenen König. Herodes in Jerusalem erschrickt. Der Stern zieht vor ihnen her bis zum Haus mit dem Kind. Sie schenken ihm Gold, Weihrauch und Myrrhe. Ein Traum warnt sie, und sie gehen anders heim.
+
+> **Vor dem Vorlesen:** Herodes will das Kind töten (Mt 2,13). Später lässt er in Betlehem kleine Buben umbringen (Mt 2,16). Dieser Abschnitt hört vorher auf.
+
+- **Damals:** Sterndeuter beobachteten den Himmel und schlossen daraus, was auf der Erde geschieht. Dass es drei waren und dass sie Könige waren, steht nicht da. Matthäus nennt nur drei Geschenke. Weihrauch und Myrrhe sind Harze, die gut riechen und teuer waren.
+- **Heute:** In vielen Krippen stehen drei Könige mit einem Kamel. Um den 6. Januar ziehen an manchen Orten verkleidete Kinder mit einem Stern von Haus zu Haus. In der Schweiz gibt es dann einen Kuchen mit einer kleinen Figur drin.
+- **Mach was draus:** Eine Person ist der Stern, mit Taschenlampe oder Handy, und geht im dunklen Zimmer langsam voraus. Die anderen folgen dem Licht an der Wand, bis es stehen bleibt. Dort liegt etwas Kleines zum Auspacken oder zum Naschen.
+- **Zeichen:** stern, geschenk, krone
+- **Rate-Frage:** Sterndeuter bringen dem Kind Jesus Gold und Weihrauch. Was noch: Milch, Myrrhe oder Murmeln? _Myrrhe. Das ist ein Harz, das gut riecht._ (Mt 2,11)
+- **Zum Mitnehmen:** Als sie den Stern sahen, freuten sie sich sehr. (Matthäus über die Sterndeuter, Mt 2,10)
+- **Mehr dazu:** Lk 2,8–20: Bei Lukas kommen Hirten, mitten in der Nacht. Auch sie finden das Kind.
+- **Mehr dazu:** Mt 2,13–15: Ein Engel warnt Josef im Traum. Noch in der Nacht flieht er mit Maria und dem Kind nach Ägypten.
+- **Mehr dazu:** 4Mo 24,15–17: Lange vorher redet Bileam von einem Stern, der aus Jakob aufgeht.
+
 #### Fünf Gerstenbrote
 
 Joh 6,1–15 · `L-2KI3-02`
@@ -4146,6 +4164,24 @@ Nach dem grossen Fang lassen Simon, Jakobus und Johannes alles zurück und folge
 - **Mehr dazu:** Mk 3,13–19: Zwei von den Zwölf bekommen von Jesus einen Spitznamen: Donnersöhne. Warum, steht nicht da.
 - **Mehr dazu:** Joh 1,43–51: Kann aus Nazaret etwas Gutes kommen? Natanaël glaubt es nicht, bis er Jesus selber trifft.
 - **Mehr dazu:** Joh 21,1–14: Wieder eine Nacht ohne einen einzigen Fisch. Am Morgen steht jemand am Ufer, und bald gibt es Frühstück.
+
+#### Eine Hochzeit in Kana
+
+Joh 2,1–11 · `L-E08B-01` · 2026 ergänzt
+
+Jesus und seine Jünger sind an einer Hochzeit eingeladen. Da geht der Wein aus, und seine Mutter sagt es ihm. Er lässt sechs grosse Krüge mit Wasser füllen. Als der Speisemeister kostet, ist es Wein, sogar der bessere.
+
+> **Vor dem Vorlesen:** Was Jesus zu seiner Mutter sagt, klingt für uns schroff (Joh 2,4). «Frau» war als Anrede aber nicht unhöflich. Er nennt sie auch am Kreuz so, als er für sie sorgt (Joh 19,26–27).
+
+- **Damals:** Eine Hochzeit konnte sieben Tage dauern (Ri 14,12). Das Wasser in den Steinkrügen war zum Waschen da, wie es viele im jüdischen Volk vor dem Essen taten (Mk 7,3–4). Johannes nennt das, was geschieht, ein Zeichen: das erste von Jesus (Joh 2,11).
+- **Heute:** Geht an einem Fest etwas aus, merken es die in der Küche zuerst. So ist es auch hier: Die Diener wissen, woher der Wein kommt. Der Speisemeister hat keine Ahnung (Joh 2,9).
+- **Mach was draus:** Füllt gleiche Gläser mit Wasser: eines mit einem Spritzer Sirup, eines mit Zitrone, eines mit gar nichts. Eine Person ist Speisemeister, probiert mit geschlossenen Augen und verkündet feierlich, was die Küche heute gezaubert hat.
+- **Zeichen:** krug, wasser, fest
+- **Rate-Frage:** An einer Hochzeit geht der Wein aus. Wie viele grosse Steinkrüge lässt Jesus mit Wasser füllen? _Sechs. Zusammen fassen sie so viel wie mehrere volle Badewannen._ (Joh 2,6–7)
+- **Zum Mitnehmen:** Du hast den guten Wein bis jetzt aufbewahrt. (der Speisemeister zum Bräutigam, Joh 2,10)
+- **Mehr dazu:** Joh 4,46–54: Wieder in Kana: Ein Vater bittet für seinen kranken Sohn, der weit weg im Bett liegt.
+- **Mehr dazu:** Ri 14,10–14: Simson heiratet und gibt seinen Gästen ein Rätsel auf. Es geht um dreissig Festkleider.
+- **Mehr dazu:** 2Kön 4,1–7: Eine Witwe hat nur noch einen Krug Öl. Elischa schickt sie leere Gefässe ausleihen, möglichst viele.
 
 #### Jesus im Tempel
 
@@ -5961,6 +5997,24 @@ Fünf kurze Vergleiche: ein winziges Senfkorn, Sauerteig im Mehl, ein versteckte
 - **Mehr dazu:** Lk 17,20–21: Wann kommt denn dieses Reich Gottes? Das fragen Pharisäer, und Jesus gibt eine verblüffende Antwort.
 - **Mehr dazu:** Spr 3,13–18: Was ist kostbarer als Silber, Gold und Korallen? Dieser Spruch hat eine klare Meinung.
 
+#### Der ältere Bruder bleibt draussen
+
+Lk 15,25–32 · `L-E10D-01` · 2026 ergänzt
+
+Der jüngere Sohn ist heimgekommen, und der Vater feiert ein Fest. Der ältere hört die Musik, wird zornig und geht nicht hinein. Der Vater kommt heraus und redet ihm zu. Ob der Sohn hineingeht, erzählt Jesus nicht.
+
+> **Bevor du liest:** Der ältere Bruder wirft dem jüngeren vor, das Geld mit Prostituierten verbraucht zu haben (Lk 15,30). Ob das stimmt, sagt die Geschichte nicht.
+
+- **Damals:** Ein Mastkalb schlachtete man für ein grosses Fest. Jesus erzählt das, als Pharisäer murren, weil er mit Zöllnern isst (Lk 15,1–3). Pharisäer waren fromme Juden, die Gottes Weisung im Alltag leben wollten. Ihnen lässt er den Schluss offen.
+- **Heute:** Die kleine Schwester kommt zu spät und bekommt trotzdem Kuchen. Wer immer pünktlich war, findet das nicht lustig. Die meisten kennen eine der beiden Seiten, viele kennen beide.
+- **Mach was draus:** Zwei spielen Vater und älteren Bruder vor der Zimmertür, drinnen läuft laute Musik. Geht er am Schluss hinein? Dann tauscht ihr. Oder nur für dich: Nimm als älterer Bruder eine Sprachnachricht auf, in der du dich so richtig beschwerst.
+- **Zeichen:** fest, tuer, wut
+- **Rate-Frage:** Zu Hause wird getanzt, und der ältere Bruder kommt vom Feld. Wen fragt er, was da los ist? _Einen der Diener. Ins Haus geht er selber nicht._ (Lk 15,25–28)
+- **Zum Mitnehmen:** Kind, du bist immer bei mir, und alles, was mein ist, ist dein. (der Vater zum älteren Sohn, Lk 15,31)
+- **Mehr dazu:** Lk 15,11–24: Der Anfang der Geschichte: Der jüngere Sohn geht mit dem Geld fort und kommt mit leeren Händen heim.
+- **Mehr dazu:** 1Mo 37,3–4: Josef bekommt ein besonderes Gewand. Seine Brüder können nicht mehr freundlich mit ihm reden.
+- **Mehr dazu:** Jona 4,1–11: Jona ist wütend, weil Gott die Leute von Ninive verschont. Gott fragt zurück.
+
 #### Lazarus
 
 Joh 11,1–44 · `L-2MI3-05`
@@ -6555,6 +6609,22 @@ Ein Jünger möchte beten lernen. Jesus gibt ein kurzes Gebet weiter, erzählt v
 - **Mehr dazu:** Lk 18,1–8: Eine Witwe kommt so oft zum Richter, bis er nachgibt. Er fürchtet, dass sie ihn sonst zermürbt.
 - **Mehr dazu:** 1Mo 18,23–33: Fünfzig, vierzig, dreissig, zwanzig, zehn: Abraham handelt mit Gott, um die Stadt Sodom zu retten.
 - **Mehr dazu:** Ps 13,1–6: Und wenn keine Antwort kommt? Dieses Lied fragt Gott viermal, wie lange noch. Am Schluss singt es trotzdem.
+
+#### Zwei beten im Tempel
+
+Lk 18,9–14 · `L-E11A-10` · 2026 ergänzt
+
+Jesus erzählt von zwei Männern. Ein Pharisäer zählt Gott auf, was er alles richtig macht, und schaut auf den anderen hinunter. Der Zöllner bittet nur um Erbarmen. Jesus sagt: Er geht gerecht gesprochen nach Hause, der andere nicht.
+
+- **Damals:** Pharisäer waren fromme Juden und bei vielen angesehen. Dieser hier tut mehr, als die Tora verlangt. Zöllner zogen Abgaben ein und galten als Betrüger. Der Schluss überraschte die Zuhörer. Jesus erzählt von einem Pharisäer, nicht von allen.
+- **Heute:** Sich besser fühlen als andere geht im Netz ganz schnell: Ein peinliches Video genügt. Das Wort «Pharisäer» wurde später sogar zum Schimpfwort für Heuchler. Das ist unfair gegenüber den vielen, die es ehrlich meinten.
+- **Mach was draus:** Haltet abwechselnd die übertriebenste Lobrede auf euch selbst: «Ohne mich ginge in diesem Haus nichts, nicht einmal das Licht an.» Wer zuerst lacht, ist draussen. Oder nur für dich: dasselbe vor dem Spiegel, mit todernstem Gesicht.
+- **Zeichen:** tempel, gebet, herz
+- **Rate-Frage:** Zwei beten im Tempel. Der eine dankt Gott, dass er nicht ist wie die anderen. Worauf schlägt der andere? _Auf seine Brust. Den Blick zum Himmel wagt er nicht._ (Lk 18,13)
+- **Zum Mitnehmen:** Gott, sei mir Sünder gnädig! (der Zöllner, der weit hinten steht, Lk 18,13)
+- **Mehr dazu:** Lk 5,27–32: Jesus isst bei Levi, einem Zöllner, mit vielen anderen. Einige fragen seine Jünger, was das soll.
+- **Mehr dazu:** Lk 13,31: Einmal warnen Pharisäer Jesus: Geh weg, denn Herodes will dich töten.
+- **Mehr dazu:** 1Sam 16,6–7: Samuel sucht einen König und achtet auf die Grösse. Gott schaut woanders hin.
 
 #### Die gekrümmte Frau, Senfkorn und Sauerteig
 

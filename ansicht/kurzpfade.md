@@ -4,6 +4,24 @@ Eine Frage, fünf bis sieben Bibelstellen, wenig Text. Ab 10 Jahren.
 
 _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
+## Wo fange ich an?
+
+*Zum ersten Mal in der Bibel lesen* · ab 12 Jahren · `K-anfang`
+
+Die Bibel ist eine ganze Bibliothek, und niemand muss vorne anfangen. Hier sind fünf kurze Texte, jeder anders: eine Familiengeschichte, ein Abschied, ein Lied, ein Sturm und eine Liste. Vorwissen brauchst du keines.
+
+> **Bevor du liest:** In Rut 1 sterben drei Männer, und Noomi sagt, Gott habe es ihr bitter gemacht. Danach geht die Geschichte weiter, und sie geht gut aus. Das Buch Rut hat nur vier kurze Kapitel.
+
+1. **Ein Vater und zwei Söhne** (Lk 15,11–32): Jesus erzählt diese Geschichte. Der eine Sohn geht mit dem Geld davon, der andere bleibt und ärgert sich. Und der Vater geht gleich zweimal hinaus. Ein Sohn kommt ohne Geld nach Hause. Was macht der Vater, als er ihn von weitem sieht? _Er läuft ihm entgegen, umarmt und küsst ihn._
+2. **Drei Witwen auf der Strasse** (Rut 1,1–22): Noomi hat in der Fremde ihren Mann und beide Söhne verloren. Sie will heim, und zwar allein. Eine der Schwiegertöchter sieht das anders. Noomi schickt ihre Schwiegertöchter zurück. Orpa geht. Was verspricht Rut? _Wohin du gehst, dahin gehe ich._
+3. **Ein Lied, das viele auswendig können** (Ps 23,1–6): Sechs Verse. Am Anfang redet jemand über Gott. Mitten im dunklen Tal sagt er dann plötzlich Du zu ihm. In Psalm 23 geht jemand durch ein finsteres Tal. Was tröstet ihn dort? _Gottes Stecken und Stab._
+4. **Schlafen im Sturm** (Mk 4,35–41): Markus ist das kürzeste Evangelium, und bei ihm geht es schnell. Die Wellen schlagen ins Boot, und Jesus schläft hinten auf einem Kissen. Ein Sturm, volles Boot, und Jesus schläft. Was fragen sich die Jünger ganz am Schluss? _Wer er denn ist, dass ihm sogar Wind und See gehorchen._
+5. **Alles hat seine Zeit** (Pred 3,1–8): Kein Trost und kein Rat, nur eine Liste: geboren werden und sterben, weinen und lachen. Manche beruhigt sie, andere regt sie auf. Weinen und Lachen stehen im Buch Prediger nebeneinander. Welches Paar kommt gleich danach? _Klagen und tanzen._
+
+- **Was meinst du?** Soll man die Bibel von vorne lesen oder kreuz und quer? Einerseits: Von vorne: Vieles, was später kommt, spielt auf den Anfang an, sogar der erste Satz bei Johannes (1Mo 1,1; Joh 1,1). Andererseits: Kreuz und quer: Ein Reisender aus Äthiopien steigt mitten bei Jesaja ein und fragt, was er nicht versteht (Apg 8,30–35).
+- **Mach was draus:** Lies einen der fünf Texte jemandem vor, ohne zu sagen, woher er ist. Erst danach verrätst du es. Oder nur für dich: Nimm den einen Satz mit, der hängen geblieben ist.
+- **Zum Mitnehmen:** Wohin du gehst, dahin gehe ich. (Rut zu ihrer Schwiegermutter Noomi, Rut 1,16)
+
 ## Wer hält zu mir?
 
 *Freundschaft, Streit und wer bleibt* · ab 10 Jahren · `K-freunde`
@@ -466,3 +484,78 @@ Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hie
 - **Was meinst du?** Muss man etwas wiedergutmachen, bevor man neu anfangen darf? Einerseits: Ja: Zachäus gibt vierfach zurück. Danach sagt Jesus, dass heute Rettung in dieses Haus gekommen ist (Lk 19,1–10). Andererseits: Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17).
 - **Mach was draus:** Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Kommt keine Antwort, lass es gut sein.
 - **Zum Mitnehmen:** Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu. (aus einem Klagelied über Jerusalem, Klgl 3,22–23)
+
+## Muss ich das glauben?
+
+*Zweifeln, nachfragen, weggehen* · ab 12 Jahren · `K-zweifel`
+
+In der Bibel glauben nicht alle einfach drauflos. Ein Vater schreit seinen Zweifel heraus, ein Prophet lässt aus dem Gefängnis nachfragen, und einer will zweimal einen Beweis. Weggeschickt wird dafür niemand.
+
+> **Bevor du liest:** Glauben kann man nicht befehlen. Du darfst fragen, zweifeln und auch Nein sagen. Macht dir jemand deswegen Druck oder Angst, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Mk 9 quält ein Geist ein Kind, es fällt hin und hat Schaum vor dem Mund. Epilepsie ist heute eine Krankheit, die man behandeln kann, und kein böser Geist.
+
+1. **Beides in einem Satz** (Mk 9,14–29): Ein Vater bringt sein krankes Kind, und die Jünger können nicht helfen. Dann steht er vor Jesus, hofft und zweifelt gleichzeitig und sagt es laut. Ein Vater bittet Jesus um Hilfe für seinen Sohn. Was schreit er in einem einzigen Satz? _«Ich glaube; hilf meinem Unglauben!»_
+2. **Eine Frage aus dem Gefängnis** (Lk 7,18–23): Johannes hat Jesus angekündigt. Jetzt sitzt er gefangen (Lk 3,20) und ist nicht mehr sicher. Er schickt zwei Jünger mit einer ziemlich direkten Frage. Johannes der Täufer lässt Jesus fragen, ob er der Richtige ist. Sagt Jesus Ja oder Nein? _Weder noch. Sie sollen Johannes erzählen, was sie sehen und hören._
+3. **Einmal nass, einmal trocken** (Ri 6,36–40): Gideon soll Israel retten und traut der Sache nicht. Er legt über Nacht Wolle ins Freie und will ein Zeichen. Am nächsten Morgen reicht ihm eines nicht. Gideon will von Gott einen Beweis mit Wolle und Tau. Wie oft? _Zweimal. Zuerst soll nur die Wolle nass sein, dann nur der Boden._
+4. **Hat es sich gelohnt?** (Ps 73,1–17): Einer hat versucht, anständig zu leben. Den Angebern geht es trotzdem besser. Fast hätte er aufgegeben, und er schreibt auf, wie das war. Jemand ist neidisch auf Leute, die sich nicht um Gott kümmern und denen es gut geht. Wo sieht er es plötzlich anders? _In Gottes Heiligtum._
+5. **Viele gehen** (Joh 6,60–69): Was Jesus sagt, ist manchen zu hart. Sie drehen sich um und kommen nicht mehr mit. Dass er sie festhält, steht nicht da. Viele Jünger gehen von Jesus weg. Was fragt er die Zwölf, die noch da sind? _Ob sie auch weggehen wollen._
+6. **Einige zweifeln, sogar jetzt** (Mt 28,16–20): Jesus ist auferstanden und steht auf einem Berg vor den Elf. Matthäus verschweigt nicht, dass dabei nicht alle sicher sind. Der auferstandene Jesus steht vor seinen elf Jüngern, und einige zweifeln. Schickt er sie weg? _Nein. Alle bekommen denselben Auftrag, und er verspricht, bei ihnen zu bleiben._
+
+- **Was meinst du?** Was hilft gegen Zweifel eher: ein Beweis oder dabeibleiben? Einerseits: Ein Beweis: Gideon verlangt ein Zeichen und bekommt es, sogar zweimal (Ri 6,36–40). Andererseits: Dabeibleiben: Petrus bekommt keinen Beweis. Er bleibt und fragt: Zu wem sollen wir sonst gehen (Joh 6,68)?
+- **Mach was draus:** Frag jemanden, der glaubt, was ihm schwerfällt zu glauben. Und jemanden, der nicht glaubt, wo er sich schon gefragt hat, ob doch etwas dran ist. Oder nur für dich: Sprich deine grösste Frage ins Handy und hör sie in einem Jahr wieder an.
+- **Zum Mitnehmen:** Habt Erbarmen mit denen, die zweifeln. (Judas in seinem kurzen Brief, Jud 22)
+
+## Verliebt, und jetzt?
+
+*Herzklopfen, warten und Nein sagen* · ab 13 Jahren · `K-liebe`
+
+Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre, um die Frau zu heiraten, die er liebt. Und eine sagt Nein, und er hört nicht auf sie. Auch das steht da.
+
+> **Bevor du liest:** In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld. Ihr Bruder sagt ihr nachher, sie solle schweigen (2Sam 13,20). Du musst nicht schweigen. Nein heisst Nein, auch in einer Beziehung. Hat dir jemand etwas angetan, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142. Fragen zu Liebe und Sex beantwortet lilli.ch.
+
+1. **Er kommt über die Hügel gesprungen** (Hld 2,8–17): Eine Frau hört ihren Liebsten, bevor sie ihn sieht. Dann steht er hinter der Mauer, schaut durchs Fenster und findet, draussen sei Frühling. Im Hohelied kommt ein Verliebter über die Hügel gesprungen. Mit welchem Tier vergleicht ihn die Frau? _Mit einer Gazelle oder einem jungen Hirsch._
+2. **Sieben Jahre wie ein paar Tage** (1Mo 29,15–20): Jakob liebt Rahel. Ihrem Vater bietet er dafür Arbeit an, und zwar lange. Was Rahel dazu meint, steht nicht da. Jakob arbeitet sieben Jahre, um Rahel zu heiraten. Wie kommt ihm diese Zeit vor? _Wie ein paar Tage, weil er sie liebt._
+3. **Nicht wecken, bis sie selber will** (Hld 8,4–7): Liebe ist stark wie der Tod, heisst es hier, und sie brennt wie Feuer. Trotzdem sollen die Freundinnen nichts überstürzen. Was kann die Liebe laut Hohelied nicht auslöschen: viel Wasser, viele Worte oder viele Jahre? _Viel Wasser. Kaufen kann man die Liebe auch nicht._
+4. **Was Liebe nicht tut** (1Kor 13,4–7): Viele kennen das von Hochzeiten. Paulus schreibt es an eine Gemeinde, in der gestritten wird. Etwa die Hälfte der Liste sagt, was Liebe bleiben lässt. Paulus zählt auf, was Liebe nicht tut. Was sucht sie nicht? _Den eigenen Vorteil._
+5. **Tamar sagt Nein** (2Sam 13,1–20): Amnon sagt, er liebe Tamar, seine Halbschwester. Sie sagt klar Nein. Er ist stärker und vergewaltigt sie. Diese Station darfst du überspringen. Tamar wehrt sich mit Worten gegen Amnon. Wie nennt sie das, was er vorhat? _Eine Schandtat, die man in Israel nicht tut._
+
+- **Was meinst du?** Verliebt: gleich sagen oder noch warten? Einerseits: Sagen: Im Hohelied ruft er sie laut nach draussen, denn alles blüht schon (Hld 2,10–13). Andererseits: Warten: Weckt die Liebe nicht, bis sie selber will, heisst es im selben Buch (Hld 8,4).
+- **Mach was draus:** Stellt eine Playlist zusammen: ein Lied für Herzklopfen, eines fürs Warten, eines für ein klares Nein. Welches passt zu welcher Station? Oder nur für dich: Hör die Lieder allein und so laut, wie es geht.
+- **Zum Mitnehmen:** Viel Wasser kann die Liebe nicht löschen. (aus dem Hohelied, dem Liebeslied der Bibel, Hld 8,7)
+
+## Und die, die anders glauben?
+
+*Seeleute, ein General und ein Samaritaner* · ab 12 Jahren · `K-anders`
+
+In deiner Klasse glauben nicht alle dasselbe. In der Bibel ist das auch so: Seeleute beten, jeder zu seinem Gott, ein General muss in einen fremden Tempel, und Hilfe kommt von einem, mit dem niemand zu tun haben will.
+
+> **Bevor du liest:** Christen beantworten die Streitfrage verschieden, und beide Seiten berufen sich auf die Bibel. Über einzelne Menschen sagt sie damit nichts. Lacht dich jemand wegen deines Glaubens aus oder zwingt dich dazu, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
+
+1. **Gott hört den Jungen** (1Mo 21,9–21): Hagar und ihr Sohn Ismael werden fortgeschickt, und in der Wüste geht ihnen das Wasser aus. Auch Muslime erzählen von Ismael. Für sie ist er ein Prophet. Hagar und Ismael verdursten fast in der Wüste. Wessen Stimme hat Gott gehört? _Die von Ismael. Dann sieht Hagar einen Brunnen._
+2. **Jeder betet zu seinem Gott** (Jona 1,1–16): Im Sturm schreien die Seeleute zu ihren Göttern. Jona, der einzige Prophet an Bord, liegt unten im Schiff und schläft. Im Sturm weckt der Kapitän den Propheten Jona. Was soll er tun? _Zu seinem Gott rufen. Vielleicht hilft der._
+3. **Zwei Maultiere voll Erde** (2Kön 5,15–19): Naaman, ein General aus Aram, will nur noch dem Gott Israels opfern. Zu Hause muss er aber mit seinem König in einen anderen Tempel. Naaman muss sich neben seinem König in einem fremden Tempel verbeugen. Was antwortet ihm der Prophet Elischa? _Geh in Frieden._
+4. **Jedes Volk im Namen seines Gottes** (Mi 4,1–5): Micha sieht eine Zeit, in der niemand mehr Krieg lernt. Und dann steht da ein Satz über die anderen Völker, den man leicht überliest. Micha sieht eine Zeit ohne Krieg. Was machen die Völker aus ihren Schwertern? _Pflugscharen. Damit bricht man den Boden auf._
+5. **Der Weg** (Joh 14,1–7): Es ist der letzte Abend vor seinem Tod. Thomas sagt, sie wüssten den Weg nicht. Jesus antwortet mit einem Satz, über den Christen bis heute reden. Thomas sagt zu Jesus: Wir kennen den Weg nicht. Wer ist der Weg? _Jesus selbst. Niemand komme zum Vater ausser durch ihn, sagt er._
+6. **Ausgerechnet der** (Lk 10,25–37): Juden und Samaritaner stritten, wo man Gott richtig anbetet (Joh 4,20). Jemand fragt Jesus, wer sein Nächster ist, und bekommt eine Geschichte. Ein Verletzter liegt an der Strasse, ein Samaritaner hilft ihm. Was gibt er am nächsten Tag dem Wirt? _Zwei Denare. Was es mehr kostet, will er später bezahlen._
+
+- **Was meinst du?** Führt nur ein Weg zu Gott? Einerseits: Ja: Jesus sagt, niemand komme zum Vater ausser durch ihn (Joh 14,6). Andererseits: Vielleicht ist Gott weiter, als wir denken: Petrus merkt, dass er in jedem Volk annimmt, wer ihn achtet und recht handelt (Apg 10,34–35).
+- **Mach was draus:** Frag jemanden mit einer anderen Religion oder ohne Religion nach dem schönsten Fest im Jahr und was es dann zu essen gibt. Vielleicht darfst du einmal dabei sein. Oder nur für dich: Finde heraus, was diesen Monat irgendwo auf der Welt gefeiert wird.
+- **Zum Mitnehmen:** Geh, und handle du ebenso! (Jesus am Schluss der Geschichte vom Samaritaner, Lk 10,37)
+
+## Geht die Welt kaputt?
+
+*Erde, Angst und Hoffnung* · ab 12 Jahren · `K-erde`
+
+Hitze, Überschwemmungen, Tiere, die verschwinden: Das kann Angst machen. In der Bibel trauert das Land, sogar die Fische fehlen, und jemand soll auf einen Garten aufpassen. Vom Klimawandel wusste damals niemand etwas.
+
+> **Bevor du liest:** Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum es heute brennt oder überschwemmt, und wer darunter leidet, ist nicht schuld. Wird dir die Angst um die Zukunft zu gross, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
+
+1. **Ein Garten mit Auftrag** (1Mo 2,8–15): Bäume, vier Flüsse, Gold im Nachbarland: Der Garten Eden wird genau beschrieben. Dann setzt Gott den Menschen hinein, und zwar nicht nur zum Ausruhen. Gott setzt den Menschen in den Garten Eden. Welche zwei Aufgaben bekommt er? _Den Garten bebauen und auf ihn aufpassen._
+2. **Ein Meer voller Gewimmel** (Ps 104,10–30): Ein Lied über alles, was lebt, vom Wildesel bis zum Ungeheuer im Meer. Der Mensch kommt auch vor, aber nur als einer von vielen. In Psalm 104 bekommen alle ihr Revier. Wem gehören die Felsen? _Den Klippdachsen. Die Berge gehören den Steinböcken._
+3. **Das Land trauert** (Hos 4,1–3): Hosea zählt auf, was Menschen einander antun: lügen, stehlen, morden. Und dann leiden auch die, die nichts dafür können. Das Land trauert, sagt der Prophet Hosea. Welche Tiere verschwinden sogar? _Die Fische im Meer. Auch die wilden Tiere und die Vögel leiden._
+4. **Die Erde unter ihren Bewohnern** (Jes 24,4–6): Die Erde verwelkt, heisst es bei Jesaja, und schuld sind die, die auf ihr wohnen. Das klingt nach heute und ist weit über zweitausend Jahre alt. Die Erde verwelkt, heisst es bei Jesaja. Was haben ihre Bewohner gebrochen? _Den ewigen Bund mit Gott._
+5. **Die siebte Posaune** (Offb 11,15–18): Im letzten Buch der Bibel wird Gott als König gefeiert, und er hält Gericht. Wen er da zur Rechenschaft zieht, überrascht viele. In der Offenbarung hält Gott Gericht. Wen will er vernichten? _Die, die die Erde vernichten._
+6. **Die Schöpfung stöhnt und wartet** (Röm 8,18–25): Paulus hört die ganze Welt stöhnen, wie bei einer Geburt. Das tut weh. Aber es heisst auch: Da kommt noch etwas. Paulus schreibt, die ganze Schöpfung warte und hoffe. Wovon soll sie frei werden? _Von der Vergänglichkeit. Sie soll frei werden wie Gottes Kinder._
+
+- **Was meinst du?** Ist die Erde unsere Aufgabe, oder macht Gott am Ende alles gut? Einerseits: Unsere Aufgabe: Der Mensch soll den Garten bebauen und auf ihn aufpassen (1Mo 2,15). Andererseits: Gott macht es gut: Die Schöpfung wartet darauf, dass sie befreit wird, und schafft es nicht selber (Röm 8,20–21).
+- **Mach was draus:** Sucht draussen das zäheste Stück Natur mitten im Beton, eine Pflanze in einer Ritze zum Beispiel, und gebt ihm einen Namen. Oder nur für dich: Setz dich zehn Minuten unter einen Baum und zähl, was sich bewegt.
+- **Zum Mitnehmen:** Wie viele Dinge hast du gemacht, HERR! Alle hast du mit Weisheit gemacht. (ein Lied an Gott, Psalm 104, Ps 104,24)
