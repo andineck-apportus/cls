@@ -108,7 +108,7 @@ Die Erde bringt auf Gottes Wort Tiere hervor: Vieh, kriechende Tiere und wilde T
 
 - **Damals:** Mit dem Vieh sind Haustiere gemeint, etwa Schafe, Ziegen, Rinder und Esel. Viele Familien lebten nahe bei ihren Tieren.
 - **Heute:** Katze, Hund, Schnecke, Kuh: Tieren begegnet ein kleines Kind in der Stube, auf dem Weg oder an der Weide.
-- **Mach was draus:** Nehmt das Kind auf den Schoss und haltet es gut fest. Erst schaukelt ihr gemütlich wie eine Kuh, dann trippelt ihr wie ein Esel. Zum Schluss krabbelt ein Käfer über den Rücken. Und nochmals.
+- **Mach was draus:** Nehmt das Kind auf den Schoss und haltet es gut fest, bei einem ganz kleinen auch den Kopf. Erst schaukelt ihr gemütlich wie eine Kuh, dann trippelt ihr wie ein Esel. Zum Schluss krabbelt ein Käfer über den Rücken. Und nochmals.
 - **Zeichen:** schaf, kaefer, loewe
 - **Rate-Frage:** Wie findet Gott am Anfang alles, was am Boden kriecht und krabbelt: igitt, gut oder viel zu klein? _Gut. Genauso gut wie das Vieh und die wilden Tiere._ (1Mo 1,25)
 - **Zum Mitnehmen:** Gott sah: Es war gut. (aus der Geschichte vom sechsten Tag, 1Mo 1,25)
@@ -800,6 +800,8 @@ Blasen, zupfen, trommeln, tanzen, scheppern: Mit allem, was klingt, soll Gott ge
 
 Gott erklärt Noah genau, wie die Arche werden soll: aus Holz, mit Kammern, drei Stockwerken, einer Tür und Pech gegen das Wasser. Noah macht alles so.
 
+> **Vor dem Vorlesen:** In Vers 17 sagt Gott, dass er eine Flut schickt und alles auf der Erde sterben soll. Diesen Vers könnt ihr auslassen. Gleich danach sagt er, dass Noah, seine Familie und Tiere von jeder Art in der Arche am Leben bleiben (1Mo 6,18–19). Fragt das Kind nach: Nie wieder soll eine solche Flut kommen, sagt Gott später (1Mo 9,11).
+
 - **Damals:** Pech ist eine schwarze, klebrige Masse. Man strich sie innen und aussen auf das Holz, damit kein Wasser eindrang (1Mo 6,14). Das hebräische Wort für die Arche steht in der Bibel sonst nur noch für das Körbchen, in dem Mose als Baby lag (2Mo 2,3).
 - **Heute:** Wer etwas Grosses baut, braucht einen Plan, Werkzeug und viel Zeit. Das sieht man auf jeder Baustelle.
 - **Mach was draus:** Baut aus Klötzen oder Schachteln ein Haus mit drei Stockwerken und einer Tür. Wo schlafen die Elefanten, wo die Mäuse, wo liegt das Futter?
@@ -909,6 +911,8 @@ Boas heiratet Rut. Gott schenkt ihnen einen Sohn. Die Frauen loben Gott, und die
 
 Drei Männer besuchen Abraham. Er bringt Wasser, Brot und Fleisch. Einer sagt: Sara bekommt einen Sohn. Sara lacht, denn sie ist alt. Dann wird Isaak geboren.
 
+> **Vor dem Vorlesen:** Reicht die Zeit nur für ein Stück, lest 1Mo 18,1–15 und erzählt den Schluss: Isaak kommt zur Welt, und Sara sagt, Gott habe sie zum Lachen gebracht (1Mo 21,6). In 1Mo 21,4 beschneidet Abraham seinen Sohn. Diesen Vers könnt ihr bei einem dreijährigen Kind auslassen.
+
 - **Damals:** Der Text sagt: Gott erscheint Abraham, und Abraham sieht drei Männer (1Mo 18,1–2). Wie beides zusammengehört, wird verschieden erklärt. Gäste bekamen zuerst Wasser für die Füsse, dann Schatten und Essen (1Mo 18,4–5). Und der Name Isaak heisst auf Hebräisch «er lacht».
 - **Heute:** Lachen klingt verschieden: kichern, prusten, leise glucksen. Man lacht, weil etwas lustig ist, weil man staunt oder weil man es nicht glauben kann.
 - **Mach was draus:** Spielt Besuch: Jemand klopft, ihr holt Kissen, Wasser und Brot. Dann kichert jemand heimlich hinter einem Tuch, wie Sara im Zelt, bis alle mitlachen. Und gleich nochmals.
@@ -956,7 +960,7 @@ Sieben Schwestern wollen ihren Schafen Wasser geben. Hirten jagen sie weg. Mose 
 
 - **Damals:** Das Wasser musste man von Hand aus dem Brunnen ziehen und in Tröge giessen. Erst dann konnten die Tiere trinken (2Mo 2,16). Ausgelassen ist, warum Mose in Midian ist: Er hat einen Ägypter erschlagen, der einen Hebräer schlug, und musste vor dem Pharao fliehen (2Mo 2,11–15).
 - **Heute:** Durst haben auch die Tiere bei uns: die Katze aus dem Napf, die Kuh aus dem Brunnentrog.
-- **Mach was draus:** Füllt eine Schüssel mit Wasser und lasst Spielzeugtiere daraus trinken. Giesst mit einem Becher nach. Wie klingt es, wenn das Wasser plätschert?
+- **Mach was draus:** Füllt eine Schüssel mit Wasser und lasst Spielzeugtiere daraus trinken. Giesst mit einem Becher nach. Wie klingt es, wenn das Wasser plätschert? Bleibt dabei und leert die Schüssel danach gleich aus.
 - **Zeichen:** brunnen, schaf, essen
 - **Rate-Frage:** «Warum habt ihr den Mann stehen lassen?», fragt ein Vater in Midian seine sieben Töchter. Wen sollen sie zum Essen holen? _Mose. Er hat ihren Schafen am Brunnen Wasser gegeben._ (2Mo 2,16–20)
 - **Zum Mitnehmen:** Er hat sogar Wasser für uns geschöpft. (die Schwestern über Mose, 2Mo 2,19)
@@ -1007,7 +1011,7 @@ Gideon drischt heimlich Weizen. Ein Engel kommt und sagt: Der Herr ist mit dir. 
 
 - **Damals:** Die Midianiter machten den Leuten in Israel die Ernte kaputt. Darum versteckte Gideon seinen Weizen dort, wo man sonst Trauben presste (Ri 6,4.11). Ausgelassen ist, wie er den Altar des Gottes Baal niederreisst und Leute ihn deswegen töten wollen (Ri 6,25–32).
 - **Heute:** Tau sieht man am frühen Morgen im Gras. Die Schuhe werden nass, obwohl es gar nicht geregnet hat.
-- **Mach was draus:** Taucht einen Wollsocken in Wasser und drückt ihn über einer Schale aus. Wie viel Wasser kommt heraus? Bei Gideon wurde eine ganze Schale voll.
+- **Mach was draus:** Taucht einen Wollsocken in Wasser und drückt ihn über einer Schale aus. Wie viel Wasser kommt heraus? Bei Gideon wurde eine ganze Schale voll. Leert sie danach gleich aus.
 - **Zeichen:** aehre, schaf, tropfen
 - **Rate-Frage:** Gideon lässt über Nacht Wolle auf dem Boden liegen. Am Morgen drückt er sie aus. Was läuft heraus? _Wasser vom Tau, eine ganze Schale voll._ (Ri 6,37–38)
 - **Zum Mitnehmen:** Der HERR ist mit dir, du starker Mann! (der Engel Gottes zu Gideon, Ri 6,12)
@@ -1086,7 +1090,7 @@ Jakob legt sich draussen schlafen, mit einem Stein beim Kopf. Er träumt von ein
 
 - **Damals:** Das hebräische Wort für das, was Jakob sieht, kommt in der Bibel nur hier vor. Gemeint sein kann eine Leiter oder eine Treppe (1Mo 28,12).
 - **Heute:** Schlafen an einem fremden Ort fühlt sich anders an. Viele Kinder nehmen dafür ein Tuch oder ein Stofftier mit.
-- **Mach was draus:** Was ist ein gutes Kissen: ein Schuh, ein Buch, ein Topf oder der Teddy? Legt den Kopf darauf und schnarcht. Danach steigt ihr Hand in Hand eine Treppe hinauf und wieder hinunter, wie die Engel im Traum.
+- **Mach was draus:** Was ist ein gutes Kissen: ein Schuh, ein Buch, ein Topf oder der Teddy? Legt den Kopf darauf und schnarcht. Danach steigen zwei Finger wie die Engel den Arm hinauf bis zur Nase und wieder hinunter. Habt ihr eine Treppe, geht es dort Hand in Hand nochmals.
 - **Zeichen:** stein, traum, leiter
 - **Rate-Frage:** Jakob muss draussen schlafen. Was legt er sich an den Kopf: einen Igel, einen Stein oder einen Schuh? _Einen Stein. Dann träumt er von einer Treppe bis zum Himmel._ (1Mo 28,11–12)
 - **Zum Mitnehmen:** Ich bin mit dir und behüte dich überall. (Gott im Traum zu Jakob, 1Mo 28,15)
@@ -4999,7 +5003,7 @@ Abram und Lot trennen sich, weil ihre Hirten streiten. Lot zieht nach Sodom und 
 
 Gott verspricht Abram Nachkommen und Land und nennt ihn Abraham. Zeichen des Bundes ist die Beschneidung. Dazwischen flieht die Sklavin Hagar vor Sarai. Ein Engel schickt sie zurück, und sie bekommt Ismael.
 
-> **Vor dem Vorlesen:** Nehmt für einen Abend nur 1Mo 16. Hagar muss mit Abram ein Kind bekommen, wird schlecht behandelt und flieht. Dass der Engel sie zurückschickt (1Mo 16,9), ist schwer zu verstehen. Sagt dazu: Niemand muss Gewalt aushalten, und man darf es jemandem erzählen. Hagar erfährt, dass Gott sie sieht (1Mo 16,13).
+> **Vor dem Vorlesen:** 1Mo 16 lest ihr besser am Tag. Hagar muss mit Abram ein Kind bekommen, wird schlecht behandelt und flieht. Der Engel schickt sie zurück (1Mo 16,9), das ist schwer zu verstehen. Sagt dazu: Niemand muss Gewalt aushalten, und man darf es jemandem erzählen. Gott sieht Hagar (1Mo 16,13).
 
 - **Damals:** Bei der Beschneidung wird einem Jungen die Vorhaut entfernt, die Haut vorne am Penis. In jüdischen Familien geschieht das bis heute am achten Lebenstag (1Mo 17,12). Auch muslimische Jungen werden beschnitten. Sarai hofft, durch ihre Sklavin zu einem Kind zu kommen (1Mo 16,2). Gefragt wird Hagar im Text nicht.
 - **Heute:** Dass ein Mensch einem anderen gehört und nicht über den eigenen Körper bestimmen darf, ist heute verboten. Zwang und Ausbeutung gibt es trotzdem noch.
@@ -5017,7 +5021,7 @@ Gott verspricht Abram Nachkommen und Land und nennt ihn Abraham. Zeichen des Bun
 
 Abraham fragt Gott, ob er Gerechte mit Schuldigen umbringt, und verhandelt von fünfzig auf zehn. Zwei Engel führen Lot, seine Frau und zwei Töchter aus Sodom. Gott zerstört die Stadt mit Feuer. Lots Frau wird zur Salzsäule.
 
-> **Vor dem Vorlesen:** 1Mo 19,4–11 ist hier ausgelassen, dort geht es um versuchte Vergewaltigung. In 1Mo 19,24–25 vernichtet Gott die Stadt mit allen, die darin wohnen. Lest beides vorher. Ob auch Kinder dort waren, fragen viele, und eine Antwort steht nicht da. Lot und seine Familie werden von den Engeln an der Hand hinausgeführt (1Mo 19,16).
+> **Vor dem Vorlesen:** 1Mo 19,4–11 ist hier ausgelassen, dort geht es um versuchte Vergewaltigung. In 1Mo 19,24–25 vernichtet Gott die Stadt mit allen, die darin wohnen. Lots Frau schaut zurück und wird zur Salzsäule (1Mo 19,26). Lest das alles vorher. Ob auch Kinder dort waren, steht nicht da. Lot und seine Familie werden von den Engeln an der Hand hinausgeführt (1Mo 19,16).
 
 - **Damals:** Hesekiel nennt als Schuld Sodoms unter anderem Hochmut und fehlende Hilfe für Arme (Hes 16,49–50). Früher war die Gegend grün und voller Wasser gewesen, darum hatte Lot sie ausgesucht (1Mo 13,10–11).
 - **Heute:** Ob Unschuldige mitleiden dürfen, wenn Schuldige bestraft werden, fragt man bei Kriegen und Strafen immer wieder. Abraham stellt diese Frage Gott selbst.
@@ -5039,7 +5043,7 @@ Sara bekommt Isaak. Später stellt Gott Abraham auf die Probe: Er soll Isaak als
 
 - **Damals:** Kinderopfer erwähnt die Bibel bei Nachbarvölkern und in Israel selbst (2Kön 3,27; 16,3). Die Tora, Gottes Weisung, verbietet sie (5Mo 12,31), und bei Jeremia sagt Gott, er habe so etwas nie befohlen (Jer 7,31).
 - **Heute:** Diese Geschichte beschäftigt und erschreckt viele. Juden, Christen und Muslime erzählen sie weiter, und sie legen sie verschieden aus.
-- **Mach was draus:** Isaak heisst «er lacht». Setzt euch zu zweit ganz nah gegenüber und schaut euch in die Augen, ohne eine Miene zu verziehen. Wer zuerst lacht, hat gewonnen. Zum Schluss gibt es eine lange Umarmung für alle, die eine wollen.
+- **Mach was draus:** Das Spiel gehört zu 1Mo 21, denn Isaak heisst «er lacht»: Setzt euch gegenüber und verzieht keine Miene. Wer zuerst lacht, hat gewonnen. Nach 1Mo 22 braucht es kein Spiel. Rückt unter einer Decke zusammen und bleibt so, solange euer Kind mag.
 - **Zeichen:** kind, esel, berg
 - **Rate-Frage:** Sara ist uralt, als ihr Sohn zur Welt kommt. Was hat Gott ihr gebracht, sagt sie: ein Lachen, ein Lied oder Muskelkater? _Ein Lachen. Isaak heisst nämlich: Er lacht._ (1Mo 21,3–6)
 - **Zum Mitnehmen:** Gott hat mich zum Lachen gebracht. Wer es hört, wird mit mir lachen. (Sara nach der Geburt von Isaak, 1Mo 21,6)
@@ -5071,6 +5075,8 @@ Sara will Hagar und Ismael wegschicken. Abraham gefällt das nicht. Gott sagt: H
 
 Abraham trauert um Sara und kauft eine Höhle als Grab. Sein Knecht sucht in der alten Heimat eine Frau für Isaak. Am Brunnen trifft er Rebekka, und sie sagt Ja zur Reise.
 
+> **Vor dem Vorlesen:** In 1Mo 23 stirbt Sara, und Abraham weint um sie (1Mo 23,1–2). Ist bei euch jemand gestorben, lest das Kapitel zuerst allein. Danach geht das Leben weiter: Rebekka wird gefragt, ob sie mitgehen will, und sagt Ja (1Mo 24,57–58).
+
 - **Damals:** Das Feld mit der Höhle bei Hebron ist das erste Stück Land in Kanaan, von dem die Bibel sagt, dass es Abraham gehört (1Mo 23,17–20). Gekauft wird vor Zeugen am Stadttor. Abraham wiegt das Silber ab, denn Münzen gab es noch nicht (1Mo 23,16).
 - **Heute:** In manchen Gegenden suchen Familien noch immer Ehepartner füreinander aus. Bei uns entscheiden die beiden selbst. Rebekka wird hier immerhin gefragt, ob sie mitgehen will.
 - **Mach was draus:** Der Knecht bittet um einen Schluck, und Rebekka tränkt gleich noch zehn Kamele. So geht es heute am Tisch: Wer um etwas bittet, bekommt noch etwas dazu, das niemand erwartet. Zum Salz vielleicht ein Kissen, einen Witz oder ein Kamelgeräusch.
@@ -5088,7 +5094,7 @@ Abraham stirbt alt und lebenssatt. Isaak und Ismael begraben ihn gemeinsam. Rebe
 
 - **Damals:** Zwanzig Jahre liegen zwischen Isaaks Heirat und der Geburt (1Mo 25,20; 25,26). Jakobs Name klingt im Hebräischen wie das Wort für Ferse, denn er hielt bei der Geburt Esaus Ferse fest.
 - **Heute:** Eine Beerdigung bringt manchmal Verwandte zusammen, die sich lange nicht gesehen haben. Und Zwillinge können so verschieden sein wie Esau und Jakob.
-- **Mach was draus:** Zwei in einem Pullover: Eine Person steht vorn, die Arme auf dem Rücken. Die andere steht dahinter und leiht ihr die Arme. Kämmt so die Haare, esst ein Joghurt oder winkt aus dem Fenster. Eng hatten es die Zwillinge auch.
+- **Mach was draus:** Jakob hält bei der Geburt Esaus Ferse fest. Kriecht so zu zweit durch die Wohnung: Die hintere Person hält die vordere an der Ferse und lässt nicht los, unter dem Tisch durch und ums Sofa herum. Wer lieber geht oder rollt, hält sich am Ärmel fest.
 - **Zeichen:** gebet, kind, hand
 - **Rate-Frage:** Esau kommt als erster der Zwillinge zur Welt. Woran erinnert er: an einen Pelzmantel, einen Pfirsich oder einen Frosch? _An einen Pelzmantel, rötlich und überall haarig._ (1Mo 25,24–25)
 - **Zum Mitnehmen:** Gut ist der HERR zu denen, die auf ihn hoffen, zu Menschen, die ihn suchen. (aus den Klageliedern über Jerusalem, Klgl 3,25)
@@ -5120,6 +5126,8 @@ Isaak lebt als Fremder bei Abimelech, gibt Rebekka aus Angst als Schwester aus u
 
 Mit hundertzwanzig Jahren übergibt Mose vor dem ganzen Volk die Leitung an Josua. Nach Moses Tod sagt Gott zu Josua, er solle mutig sein und sich an die Weisung halten.
 
+> **Vor dem Vorlesen:** Mose stirbt, und das Volk weint dreissig Tage um ihn (5Mo 34,5–8). Ist bei euch jemand gestorben, lasst euch dort Zeit. Für einen Abend genügen 5Mo 34,1–12 und Jos 1,1–9: Gott verspricht Josua, bei ihm zu sein.
+
 - **Damals:** Josua war schon lange Moses Diener (2Mo 24,13). Als einer der zwölf Kundschafter hatte er das Land vierzig Jahre früher selbst gesehen (4Mo 14,6–7).
 - **Heute:** Wenn jemand eine Klasse, ein Team oder einen Hof übernimmt, schauen alle, wie es weitergeht. Der Vorgänger bleibt oft noch lange der Massstab, so wie Mose in 5Mo 34,10.
 - **Mach was draus:** Mose übergibt Josua die Leitung vor dem ganzen Volk. Übergebt heute feierlich etwas, das sonst immer dieselbe Person macht: die Musik aussuchen, das Essen schöpfen, den Schlüssel tragen. Alle rufen dazu: Sei stark und mutig.
@@ -5140,7 +5148,7 @@ Zwei Kundschafter übernachten in Jericho bei Rahab. Sie versteckt die Männer a
 
 - **Damals:** Rahabs Haus lag an der Stadtmauer, auf dem Dach trocknete Flachs, aus dem man Leinen macht (Jos 2,6.15). Matthäus führt Rahab im Stammbaum von Jesus auf (Mt 1,5).
 - **Heute:** Darf man lügen, um jemanden zu schützen? Vor dieser Frage standen auch Menschen, die im Zweiten Weltkrieg jüdische Familien versteckten. Das Kapitel erzählt Rahabs Lüge, ohne sie zu loben oder zu tadeln.
-- **Mach was draus:** Zwei verstecken sich auf dem Bett unter Decken und Kissen, wie die Kundschafter unter dem Flachs. Die anderen suchen absichtlich am falschen Ort und reden laut darüber: im Kühlschrank, im Schuh, in der Teekanne. Wer kichert zuerst?
+- **Mach was draus:** Rahab bindet eine rote Schnur ins Fenster, damit ihre Familie verschont wird (Jos 2,18–21). Hängt etwas Rotes innen ans Fenster, einen Schal oder eine Socke. Geht hinaus und schaut: Von wie weit weg sieht man es noch? Wer fragt, was das soll, bekommt die Geschichte zu hören.
 - **Zeichen:** mond, seil, fenster
 - **Rate-Frage:** Rahab versteckt zwei Kundschafter auf ihrem Dach. Worunter liegen sie: unter Stroh, Wäsche oder Flachs? _Unter Flachs. Aus den Stängeln macht man Stoff für Kleider._ (Jos 2,4–6)
 - **Zum Mitnehmen:** Der HERR, euer Gott, ist Gott oben im Himmel und unten auf der Erde. (Rahab zu den beiden Kundschaftern, Jos 2,11)
@@ -5174,7 +5182,7 @@ Sechs Tage zieht Israel je einmal um die Stadt, am siebten Tag siebenmal. Nach H
 
 - **Damals:** Die Stadt galt als dem Herrn geweiht. Das hiess: Niemand durfte etwas für sich behalten, und niemand sollte am Leben bleiben ausser Rahabs Familie (Jos 6,17–19). Geblasen wurden Widderhörner (Jos 6,4). Sie dienten als Signal im Krieg und bei Festen.
 - **Heute:** Dass Männer, Frauen und Kinder getötet werden, erschreckt viele beim Lesen. Juden und Christen ringen seit langem damit, wie man solche Texte verstehen kann. Eine einfache Antwort gibt es nicht.
-- **Mach was draus:** Schuhe aus, wie Josua vor dem fremden Mann. Dann sechs Runden um den Tisch, barfuss und ohne einen Ton. In der siebten wird trompetet, getrommelt und gerufen, so laut es geht. Danach setzt ihr euch nah zusammen, und wer Fragen hat, darf sie stellen.
+- **Mach was draus:** Schuhe aus, wie Josua vor dem fremden Mann. Dann sechs Runden um den Tisch, barfuss und ohne einen Ton. In der siebten wird trompetet, getrommelt und gerufen, so laut es das Haus verträgt. Danach setzt ihr euch nah zusammen, und wer Fragen hat, darf sie stellen.
 - **Zeichen:** horn, rufen, mauer
 - **Rate-Frage:** «Gehörst du zu uns oder zu unseren Feinden?», fragt Josua vor Jericho einen fremden Mann. Was antwortet der? _Nein. Er kommt als Anführer vom Heer des HERRN._ (Jos 5,13–14)
 - **Zum Mitnehmen:** Zieh deine Sandalen aus! Der Ort, auf dem du stehst, ist heilig. (Der Anführer von Gottes Heer zu Josua, Jos 5,15)
@@ -5222,11 +5230,11 @@ Ri 4,1–24; Ri 5,1–31 · `L-1MI2-08`
 
 Debora ist Prophetin und Richterin. Sie ruft Barak zum Kampf gegen Siseras Heer und geht auf seine Bitte mit. Sisera flieht und wird von Jaël im Zelt getötet. Danach singen Debora und Barak.
 
-> **Vor dem Vorlesen:** Jaël tötet den schlafenden Sisera mit Hammer und Zeltpflock (Ri 4,21; 5,26–27), und Ri 5,30 redet von Frauen als Beute. Diese Verse könnt ihr in einem Satz zusammenfassen. Am Ende hat das Land vierzig Jahre Ruhe (Ri 5,31).
+> **Vor dem Vorlesen:** Siseras ganzes Heer wird getötet (Ri 4,16), und Jaël tötet den schlafenden Sisera mit Hammer und Zeltpflock (Ri 4,21; 5,26–27). Ri 5,30 redet von Frauen als Beute. Diese Verse könnt ihr in einem Satz zusammenfassen. Am Ende hat das Land vierzig Jahre Ruhe (Ri 5,31).
 
 - **Damals:** Sisera hatte neunhundert «Wagen von Eisen» (Ri 4,3), wohl Holzwagen mit Teilen aus Eisen. Sie waren gefürchtet. Debora sprach Recht unter einer Palme, die nach ihr benannt war (Ri 4,5).
 - **Heute:** Unter den Richtern in diesem Buch ist Debora die einzige Frau. Inzwischen arbeiten in vielen Ländern Richterinnen. Schwer auszuhalten bleibt, wie Jaël den schlafenden Sisera tötet und dafür im Lied gelobt wird.
-- **Mach was draus:** Debora macht aus allem, was geschehen ist, ein Lied. Macht eines über euren Tag: Eine Person klopft Pferdehufe auf den Tisch, die anderen singen reihum eine Zeile. Reimen muss sich nichts, und den Refrain brüllen alle.
+- **Mach was draus:** Debora macht aus allem, was geschehen ist, ein Lied. Macht eines über euren Tag: Eine Person klopft Pferdehufe auf den Tisch, die anderen singen reihum eine Zeile. Reimen muss sich nichts, und den Refrain singen alle, so laut es das Haus verträgt.
 - **Zeichen:** palme, berg, musik
 - **Rate-Frage:** «Wenn du mitkommst, gehe ich. Sonst gehe ich nicht.» Wer sagt das zur Richterin Debora: ein Kind, ein Heerführer oder ihr Esel? _Der Heerführer Barak. Debora sagt Ja und geht mit._ (Ri 4,8–9)
 - **Zum Mitnehmen:** Ich, ja ich will für den HERRN singen, für den HERRN spielen, den Gott Israels. (Debora und Barak in ihrem Lied, Ri 5,3)
@@ -5276,6 +5284,8 @@ Rut 2,1–23; Rut 3,1–18; Rut 4,1–22 · `L-1MI2-11`
 
 Rut, die Fremde aus Moab, sammelt Ähren auf dem Feld von Boas, einem Verwandten. Auf Noomis Rat bittet sie ihn nachts auf dem Dreschplatz, für sie einzutreten. Er heiratet sie. Ihr Sohn Obed wird der Grossvater von David.
 
+> **Vor dem Vorlesen:** In Rut 3,7–9 legt sich Rut nachts auf dem Dreschplatz zu den Füssen von Boas hin. Fragt ein Kind, ob das gefährlich ist: Boas sagt, sie solle sich nicht fürchten, und verspricht ihr Hilfe (Rut 3,11).
+
 - **Damals:** Ein «Löser» war ein naher Verwandter, der verlorenes Land der Familie zurückkaufte (3Mo 25,25). Solche Geschäfte regelte man im Stadttor vor Zeugen. Ein ausgezogener Schuh machte sie gültig (Rut 4,7).
 - **Heute:** Wir bestätigen einen Kauf mit Unterschrift, Handschlag oder Karte. Ein Schuh würde an der Kasse nur Staunen auslösen. Zeugen braucht es aber noch, zum Beispiel bei einer Hochzeit.
 - **Mach was draus:** Heute gilt kein Versprechen ohne Schuh. Wer etwas abmacht oder tauscht, zieht einen aus und gibt ihn der anderen Person, vor Zeugen. Zurück bekommt man ihn erst, wenn das Versprechen eingelöst ist. Wer hüpft am Abend auf einem Bein?
@@ -5310,6 +5320,8 @@ Joh 3,1–21 · `L-1MI3-02`
 
 Nikodemus kommt nachts zu Jesus und fragt nach. Jesus spricht von einer Geburt von oben, aus Wasser und Geist, vom Wind und davon, dass Gott aus Liebe zur Welt seinen Sohn gab.
 
+> **Vor dem Vorlesen:** In Joh 3,18 heisst es, wer nicht glaubt, sei schon gerichtet. Ein Kind denkt dabei vielleicht an seinen Vater, eine Freundin oder an sich selbst. Ihr müsst über niemanden urteilen. Im Satz davor steht, dass Gott seinen Sohn nicht gesandt hat, um die Welt zu richten, sondern um sie zu retten (Joh 3,17).
+
 - **Damals:** Nikodemus gehörte zu den Pharisäern. Das waren fromme Juden, die Gottes Weisung im Alltag leben wollten und mit Jesus oft darüber stritten. Später hilft Nikodemus, Jesus zu begraben (Joh 19,39). Das griechische Wort für «von oben» kann auch «noch einmal» bedeuten.
 - **Heute:** Manche Fragen stellt man lieber abends und zu zweit als vor der ganzen Klasse. Und manche Antwort versteht man nicht beim ersten Mal.
 - **Mach was draus:** Löscht abends das Licht und redet nur im Schein einer Taschenlampe. Wer sie hält, darf etwas fragen, das am Tag zu gross oder zu komisch wäre. Eine Antwort braucht es nicht sofort. Nikodemus hat auch nicht alles gleich verstanden.
@@ -5328,7 +5340,7 @@ Ein Mann fragt Jesus, wie er ewiges Leben bekommt. Die Gebote, sagt er, habe er 
 
 - **Damals:** Reichtum konnte als Zeichen gelten, dass Gott jemanden segnet, etwa bei Abraham (1Mo 24,35). Das hilft zu verstehen, warum die Jünger über die Worte Jesu erschrecken (Mk 10,24).
 - **Heute:** Manche Menschen geben alles weg, andere spenden einen Teil, wieder andere behalten das meiste. Christen sind sich nicht einig, ob Jesus hier alle meint oder nur diesen einen Mann.
-- **Mach was draus:** Passt ihr durch ein Blatt Papier? Faltet es in der Mitte. Schneidet abwechselnd vom Falz und vom Rand her ein, nie ganz durch, zuerst und zuletzt vom Falz. Dann den Falz aufschneiden, nur ganz aussen nicht. Auseinanderziehen und durchsteigen.
+- **Mach was draus:** Fädelt zu zweit einen Faden durch ein grosses Nadelöhr: Eine Person hält die Nadel, die andere den Faden, und beide brauchen nur eine Hand. Geschafft? Dann versucht es mit Wolle, mit Schnur, mit einem Schuhbändel. Und jetzt denkt euch ein Kamel dazu.
 - **Zeichen:** muenzen, teilen, trauer
 - **Rate-Frage:** Was geht leichter durch ein Nadelöhr als ein Reicher in Gottes Reich, sagt Jesus: ein Floh, eine Maus oder ein Kamel? _Ein Kamel. Die Jünger sind ausser sich, als sie das hören._ (Mk 10,25–26)
 - **Zum Mitnehmen:** Alles ist möglich bei Gott. (Jesus zu seinen Jüngern, Mk 10,27)
@@ -5408,7 +5420,7 @@ Apg 5,12–42 · `L-1MI3-08`
 
 Trotz Verbot reden die Apostel weiter von Jesus. Vor dem Hohen Rat sagen sie, sie müssten eher Gott gehorchen als Menschen. Gamaliel rät, sie in Ruhe zu lassen. Sie werden geschlagen und freigelassen.
 
-> **Vor dem Vorlesen:** Im Hohen Rat werden sie so wütend, dass sie die Apostel töten wollen (Apg 5,33). Gamaliel, ein angesehener Lehrer, überzeugt die anderen, es nicht zu tun (Apg 5,34–39). Die Apostel werden aber geschlagen (Apg 5,40). Sie gehen mit Freude weg und reden jeden Tag weiter von Jesus (Apg 5,41–42).
+> **Vor dem Vorlesen:** Im Hohen Rat werden sie so wütend, dass sie die Apostel töten wollen (Apg 5,33). Gamaliel, ein angesehener Lehrer, bringt sie davon ab (Apg 5,34–39). Die Apostel werden aber geschlagen und freuen sich, dass sie für Jesus Schande ertragen (Apg 5,40–41). Sagt eurem Kind klar: Schläge muss niemand aushalten, und man darf es jemandem erzählen, dem man vertraut.
 
 - **Damals:** Gamaliel war Pharisäer und ein angesehener Lehrer der Tora, Gottes Weisung, Paulus war sein Schüler (Apg 22,3). Er erinnert an zwei Bewegungen, die nach dem Tod ihrer Anführer zerfielen (Apg 5,36–37). Auch die Apostel sind Juden. Den Tod Jesu werfen sie diesem Rat vor (Apg 5,30), nicht allen Juden.
 - **Heute:** Abwarten statt sofort eingreifen: Das raten Erwachsene manchmal auch bei einem Streit unter Kindern. Oft löst er sich so, manchmal braucht es trotzdem jemanden, der dazwischengeht.
@@ -5462,7 +5474,7 @@ Paulus vergleicht die Gemeinde mit einem Körper. Der Fuss ist keine Hand, und d
 
 Elis Söhne nehmen sich vom Opferfleisch, was sie wollen. In der Nacht ruft Gott Samuel, der dreimal zu Eli läuft. Beim vierten Mal antwortet er Gott und erfährt, dass Elis Familie bestraft wird.
 
-> **Vor dem Vorlesen:** Elis Söhne schlafen mit den Frauen am Heiligtum, und Gott will sie sterben lassen (1Sam 2,22–25). Auch dort hört Samuel Schlimmes über Elis Familie (1Sam 3,11–14). Er muss es nicht für sich behalten: Eli fragt nach und hört zu.
+> **Vor dem Vorlesen:** Elis Söhne schlafen mit den Frauen am Heiligtum, und Gott will sie sterben lassen (1Sam 2,22–25). In der Nacht hört Samuel, dass Gott Elis Familie bestrafen wird (1Sam 3,11–14). Er muss es nicht für sich behalten: Eli fragt nach und hört zu. Am Abend könnt ihr nach 1Sam 3,10 aufhören.
 
 - **Damals:** Von bestimmten Opfern gehörte ein Teil den Priestern (3Mo 7,31–34). Das Fett wurde zuerst für Gott verbrannt. Der Diener von Elis Söhnen verlangte das Fleisch schon vorher und drohte mit Gewalt (1Sam 2,15–16).
 - **Heute:** Eine schlechte Nachricht weiterzusagen fällt schwer, erst recht, wenn sie jemanden betrifft, mit dem man zusammenlebt. Samuel wartet bis zum Morgen und redet erst, als Eli ihn fragt.
@@ -5568,7 +5580,7 @@ Jonatan schenkt David Mantel, Schwert und Bogen. Er redet bei seinem Vater Saul 
 
 - **Damals:** Die beiden schlossen einen Bund, ein festes Versprechen mit einem Schwur vor Gott. Als Sohn des Königs hätte Jonatan selber König werden können. Daran erinnert ihn Saul (1Sam 20,31).
 - **Heute:** Zwischen einem Freund und der eigenen Familie zu stehen, ist eine schwierige Lage. Jonatan warnt David und geht danach doch in die Stadt zurück, in der sein Vater wohnt.
-- **Mach was draus:** Vereinbart wie in 1Sam 20,20–22 ein geheimes Zeichen: einen gewöhnlichen Satz, der nur für euch zwei etwas Besonderes bedeutet. Sagt ihn vor anderen. Merkt es jemand?
+- **Mach was draus:** Vereinbart wie in 1Sam 20,20–22 ein geheimes Zeichen: einen gewöhnlichen Satz, der für euch bedeutet: Hol mich bitte hier ab. Er gilt am Telefon, beim Besuch und am Geburtstagsfest. Probiert ihn heute einmal aus. Merkt es jemand?
 - **Zeichen:** mantel, bogen, handschlag
 - **Rate-Frage:** Am Königstisch bleibt Davids Platz leer, und Saul fragt nach. Welche Ausrede hat sein Freund Jonatan bereit? _David müsse dringend zu einem Familienfest nach Betlehem._ (1Sam 20,27–29)
 - **Zum Mitnehmen:** Jonatans Herz verband sich mit dem Herzen Davids, und er liebte ihn wie sich selbst. (aus der Erzählung von David und Jonatan, 1Sam 18,1)
@@ -5600,11 +5612,11 @@ Frauen singen, Saul habe tausend erschlagen, David aber zehntausend. Von da an s
 
 In Nob gibt der Priester Ahimelech David Brot und Goliats Schwert. Aus Angst stellt sich David in Gat verrückt. In der Höhle Adullam sammeln sich vierhundert Männer um ihn. Saul lässt die Priester und die Menschen von Nob töten.
 
-> **Vor dem Vorlesen:** Saul lässt fünfundachtzig Priester und ganz Nob töten, auch Kinder und Säuglinge (1Sam 22,18–19). Lest ihr am Tag weiter: Sauls eigene Leute weigern sich (1Sam 22,17), und einer der Verfolgten findet Schutz bei David (1Sam 22,20–23).
+> **Vor dem Vorlesen:** Hört am Abend nach 1Sam 22,5 auf. Danach lässt Saul fünfundachtzig Priester und ganz Nob töten, auch Kinder und Säuglinge (1Sam 22,18–19). Lest das vorher allein. Sauls eigene Leute weigern sich (1Sam 22,17), und einer der Verfolgten findet Schutz bei David (1Sam 22,20–23).
 
 - **Damals:** Ahimelech hatte nur geweihtes Brot. Es lag im Heiligtum vor Gott und war für die Priester bestimmt (3Mo 24,5–9). Jesus erinnert später daran, dass David davon ass (Mt 12,3–4). In die Höhle kamen Leute mit Not und Schulden (1Sam 22,2).
 - **Heute:** Wer Verfolgten hilft, kann selber in Gefahr geraten. Das ist in manchen Ländern noch immer so. Und es gibt Menschen, die einen Befehl zum Töten verweigern wie Sauls Leibwache (1Sam 22,17).
-- **Mach was draus:** Eine Person ist König Achisch und verzieht keine Miene. Die andere ist David und benimmt sich so verrückt wie möglich: brabbeln, in die Luft kritzeln, an die Tür kratzen. Sobald der König lacht, ist David frei, und ihr tauscht.
+- **Mach was draus:** Eine Person ist König Achisch und verzieht keine Miene. Die andere ist David und macht den grössten Unsinn: Grimassen, Quatschsätze, Socken über den Ohren. Sobald der König lacht, ist David frei, und ihr tauscht.
 - **Zeichen:** brot, schwert, tuer
 - **Rate-Frage:** «Habe ich nicht schon genug Verrückte?» Über wen beschwert sich König Achisch von Gat? _Über David. Der spielt verrückt, kritzelt ans Tor und sabbert in seinen Bart._ (1Sam 21,14–16)
 - **Zum Mitnehmen:** Ich will von deiner Stärke singen und am Morgen über deine Güte jubeln. (aus einem Lied von David an Gott, Ps 59,17)
@@ -5826,7 +5838,7 @@ In Betanien salbt Maria Jesus die Füsse. Lukas erzählt, wie Jesus danach auf e
 
 - **Damals:** Das Salböl hätte dreihundert Denare gebracht, sagt Judas (Joh 12,5). Das war fast ein Jahreslohn (Mt 20,2). Beim Propheten Sacharja kommt ein König auf einem Esel, und Gott schafft die Streitwagen ab (Sach 9,9–10). Palmzweige erwähnt Lukas nicht, bei ihm liegen Mäntel auf dem Weg.
 - **Heute:** Wenn eine Mannschaft gewinnt oder ein Staatsgast kommt, stehen Leute am Strassenrand und jubeln. Dass die gefeierte Person dabei aus Kummer weint, sieht man selten.
-- **Mach was draus:** Augen zu, Nase auf. Lass dir Dinge aus Küche, Bad und Schuhschrank unter die Nase halten und rate. Oder nur für dich: Dann such den Geruch, der dich sofort an einen bestimmten Menschen erinnert, und erzähl es ihm.
+- **Mach was draus:** Augen zu, Nase auf. Lass dir Dinge aus Küche und Schuhschrank unter die Nase halten und rate, nur keine Putzmittel. Allein geht es auch: Such den Geruch, der dich sofort an einen bestimmten Menschen erinnert, und erzähl jemandem davon.
 - **Zeichen:** nase, esel, traene
 - **Rate-Frage:** Beim Einzug in Jerusalem sollen die Jünger still sein, verlangen einige. Wer würde sonst schreien, antwortet Jesus? _Die Steine. Kurz danach sieht er die Stadt und weint._ (Lk 19,39–41)
 - **Zum Mitnehmen:** Gesegnet sei der König, der kommt im Namen des Herrn! Im Himmel Friede und Ehre in den Höhen! (die Jünger beim Einzug in Jerusalem, Lk 19,38)
@@ -5841,7 +5853,7 @@ Joh 18,28–40; Joh 19,1–42 · `L-2MI1-08`
 
 Führende Leute verlangen von Pilatus den Tod Jesu. Dieser findet keine Schuld und liefert ihn trotzdem zur Kreuzigung aus. Beim Kreuz stehen seine Mutter, andere Frauen und der Jünger, den Jesus liebte. Nach seinem Tod begraben ihn Josef von Arimatäa und Nikodemus.
 
-> **Bevor du liest:** Jesus wird ausgepeitscht (Joh 19,1) und gekreuzigt (Joh 19,18), und ein Soldat sticht dem Toten in die Seite (Joh 19,34). Lies mit jemandem zusammen oder mach nach Joh 19,16 eine Pause. Seine Mutter und Freunde bleiben beim Kreuz (Joh 19,25–27). Danach kommt Ostern: Lies gleich Mk 16,1–8.
+> **Bevor du liest:** Jesus wird ausgepeitscht (Joh 19,1) und gekreuzigt (Joh 19,18), und ein Soldat sticht dem Toten in die Seite (Joh 19,34). Lies mit jemandem zusammen oder mach nach Joh 19,16 eine Pause. Seine Mutter und Freunde bleiben beim Kreuz (Joh 19,25–27). Danach kommt Ostern: Lies gleich Joh 20,1–18. Maria aus Magdala weint, bis Jesus sie beim Namen ruft.
 
 - **Damals:** Pilatus war der römische Statthalter; das Todesurteil lag in seiner Hand (Joh 19,10). Johannes schreibt oft «die Juden». Gemeint sind hier vor allem führende Leute in Jerusalem. Auch Jesus und seine Jünger waren Juden.
 - **Heute:** Wegen solcher Stellen gab man den Juden lange die Schuld am Tod Jesu. Juden wurden darum beschimpft, vertrieben und getötet. Viele Kirchen sagen inzwischen, dass das falsch war.
@@ -5912,6 +5924,8 @@ Jesus sagt, er wolle das Gesetz nicht aufheben, sondern erfüllen. Dann legt er 
 Mt 6,1–18 · `L-E10A-03` · 2026 ergänzt
 
 Armen etwas schenken, beten und fasten, also eine Zeit lang nichts essen: Das kann man auch tun, um gesehen zu werden. Jesus rät zum Verborgenen, weil der Vater dorthin sieht. In der Mitte steht das Vaterunser.
+
+> **Bevor du liest:** In Mt 6,16–18 geht es darum, so zu fasten, dass es niemand merkt. Für Kinder ist Fasten nichts, dein Körper braucht Essen zum Wachsen. Lässt du heimlich Mahlzeiten aus oder kreisen deine Gedanken ständig ums Essen, dann erzähl es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
 
 - **Damals:** Wer fastete, wusch und salbte sich oft nicht, und so sah man es ihm an. Jesus empfiehlt das Gegenteil (Mt 6,17). Das Vaterunser klingt wie andere jüdische Gebete: Auch das Kaddisch aus der Synagoge bittet, dass Gottes Name geheiligt wird und sein Reich kommt.
 - **Heute:** Wer etwas Gutes tut, kann es filmen und posten oder einfach tun. Von aussen ist schwer zu sagen, worum es jemandem geht. Nicht einmal bei sich selbst ist das immer klar.
@@ -6003,7 +6017,7 @@ Lk 15,25–32 · `L-E10D-01` · 2026 ergänzt
 
 Der jüngere Sohn ist heimgekommen, und der Vater feiert ein Fest. Der ältere hört die Musik, wird zornig und geht nicht hinein. Der Vater kommt heraus und redet ihm zu. Ob der Sohn hineingeht, erzählt Jesus nicht.
 
-> **Bevor du liest:** Der ältere Bruder wirft dem jüngeren vor, das Geld mit Prostituierten verbraucht zu haben (Lk 15,30). Ob das stimmt, sagt die Geschichte nicht.
+> **Bevor du liest:** Der ältere Bruder wirft dem jüngeren vor, das Geld mit Prostituierten verbraucht zu haben (Lk 15,30). Gemeint ist, er habe Frauen dafür bezahlt, mit ihm zu schlafen. Ob das stimmt, sagt die Geschichte nicht.
 
 - **Damals:** Ein Mastkalb schlachtete man für ein grosses Fest. Jesus erzählt das, als Pharisäer murren, weil er mit Zöllnern isst (Lk 15,1–3). Pharisäer waren fromme Juden, die Gottes Weisung im Alltag leben wollten. Ihnen lässt er den Schluss offen.
 - **Heute:** Die kleine Schwester kommt zu spät und bekommt trotzdem Kuchen. Wer immer pünktlich war, findet das nicht lustig. Die meisten kennen eine der beiden Seiten, viele kennen beide.
@@ -6202,11 +6216,11 @@ Mose ruft Israel auf, den einen Gott zu lieben, mit Herz, Seele und aller Kraft.
 
 Nabal schickt Davids Boten mit Beleidigungen weg. David zieht mit vierhundert Bewaffneten los. Abigajil reitet ihm mit Essen entgegen und hält ihn vom Töten ab. Später lässt Gott Nabal sterben, und sie wird Davids Frau.
 
-> **Bevor du liest:** David will in seiner Wut alle Männer töten, die zu Nabal gehören (1Sam 25,22). Dazu kommt es nicht. Nach Vers 35 kannst du aufhören: Da geht Abigajil in Frieden heim. Danach lässt Gott Nabal sterben (1Sam 25,38).
+> **Bevor du liest:** David will in seiner Wut alle Männer töten, die zu Nabal gehören (1Sam 25,22). Dazu kommt es nicht. Nach Vers 35 kannst du aufhören, später lässt Gott Nabal sterben (1Sam 25,38). Macht dir jemand mit seiner Wut Angst, ist es nicht deine Aufgabe, ihn zu beruhigen. Hol Hilfe oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
 
 - **Damals:** Bei der Schafschur wurde gefeiert und reichlich gegessen (1Sam 25,36). Davids Leute hatten Nabals Hirten in der Wüste geschützt (1Sam 25,15–16). Der Name Nabal klingt wie das hebräische Wort für «Narr».
 - **Heute:** Wenn zwei Seiten schon auf dem Weg zum Kampf sind, braucht es manchmal jemand Drittes, der sich dazwischenstellt. An manchen Schulen gibt es dafür ausgebildete Streitschlichterinnen und Streitschlichter.
-- **Mach was draus:** Eine Person spielt den wütenden David. Die andere hat eine Minute Zeit und drei Dinge aus der Küche, um ihn umzustimmen. Danach tauscht ihr. Was wirkt am besten: das Essen, ein Witz oder ein guter Grund? Oder nur für dich: Dann spielt dein Spiegelbild den David.
+- **Mach was draus:** Eine Person spielt den wütenden David. Die andere hat eine Minute Zeit und drei Dinge aus der Küche, um ihn umzustimmen. Danach tauscht ihr. Was wirkt am besten: das Essen, ein Witz oder ein guter Grund? Allein geht es auch: Dein Spiegelbild spielt den David.
 - **Zeichen:** wut, reden, berg
 - **Rate-Frage:** Vierhundert Bewaffnete sind im Anmarsch, an der Spitze der wütende David. Womit reitet ihnen Abigajil entgegen? _Mit Eseln voller Essen. Allein zweihundert Feigenkuchen sind dabei._ (1Sam 25,13.18–20)
 - **Zum Mitnehmen:** Mit Geduld lässt sich ein Mächtiger umstimmen, und eine sanfte Zunge zerbricht Knochen. (ein Spruch von Salomo, Spr 25,15)
@@ -6243,7 +6257,7 @@ Juda macht David zum König. Abner, der Heerführer Sauls, setzt dessen Sohn Isc
 
 - **Damals:** Zwischen den beiden Abschnitten herrscht Krieg. Dabei hat Abner Joabs Bruder Asaël getötet, das nennt 2Sam 3,30 als Grund für Joabs Tat. Wer jemanden getötet hatte, musste mit der Blutrache der Familie rechnen. Zum Schutz nennt das Gesetz Zufluchtsstädte (4Mo 35,11–12). Hebron, wo Abner stirbt, ist eine davon (Jos 20,7).
 - **Heute:** Zwei schliessen Frieden, und ein Dritter hat noch eine Rechnung offen: Das gibt es in Kriegen, aber auch nach einem Streit in der Klasse. Dann ist der Frieden schnell wieder in Gefahr.
-- **Mach was draus:** Baut ein Kartenhaus, so hoch es geht. Eine Person darf es zum Einsturz bringen, wann sie will. Wie baut es sich, wenn man das weiss? So wacklig ist der Frieden mit Abner. Dann nochmals, ohne Störer. Oder nur für dich: Dann stört der Wecker: Klingelt er, pustest du.
+- **Mach was draus:** Baut ein Kartenhaus, so hoch es geht. Eine Person darf es zum Einsturz bringen, wann sie will. Wie baut es sich, wenn man das weiss? So wacklig ist der Frieden mit Abner. Dann nochmals, ohne Störer. Allein geht es auch: Stell einen Wecker. Klingelt er, pustest du.
 - **Zeichen:** krone, handschlag, trauer
 - **Rate-Frage:** Abner war lange Davids Gegner. Jetzt taucht er mit zwanzig Männern bei ihm auf. Was macht David? _Er gibt ein Festessen und lässt sie in Frieden gehen._ (2Sam 3,20–21)
 - **Zum Mitnehmen:** Soll das Schwert für immer fressen? Weisst du nicht, dass am Ende nur Bitteres bleibt? (Abner zu Joab, 2Sam 2,26)
@@ -6258,7 +6272,7 @@ Juda macht David zum König. Abner, der Heerführer Sauls, setzt dessen Sohn Isc
 
 Alle Stämme machen David zum König. Er erobert Jerusalem, wohnt in der Burg und baut die Stadt aus. Hiram von Tyrus schickt ihm Zedernholz und Handwerker. Zweimal besiegt David die Philister.
 
-> **Bevor du liest:** In 2Sam 5,6–8 fallen abschätzige Sätze über Blinde und Lahme, auch von David. Wie sie gemeint sind, ist umstritten. Das darf dich ärgern. Später isst Mefi-Boschet, der nicht richtig gehen kann, immer an Davids Tisch (2Sam 9,13).
+> **Bevor du liest:** In 2Sam 5,6–8 fallen abschätzige Sätze über Blinde und Lahme, auch von David. Wie sie gemeint sind, ist umstritten. Über solche Sätze darfst du dich ärgern. Später isst Mefi-Boschet, dessen Füsse gelähmt sind, immer an Davids Tisch (2Sam 9,13).
 
 - **Damals:** In Jerusalem wohnten bis dahin die Jebusiter (Jos 15,63). Die Stadt lag an der Grenze zwischen Juda im Süden und den Stämmen im Norden. Vorher hatte David siebeneinhalb Jahre in Hebron regiert (2Sam 5,5).
 - **Heute:** Jerusalem ist für Juden, Christen und Muslime eine heilige Stadt. Bis in die Gegenwart wird darüber gestritten, wem sie gehört und wer dort bestimmen darf.
@@ -6294,7 +6308,7 @@ Usa greift nach der Lade, um sie zu halten. Gott wird zornig und lässt ihn ster
 
 2Sam 4,4; 2Sam 9,1–13 · `L-2MI2-06`
 
-Mefi-Boschet ist Jonatans Sohn. Seit einem Sturz als Fünfjähriger kann er nicht mehr richtig gehen. David lässt ihn holen, gibt ihm Sauls Land zurück und lädt ihn für immer an seinen Tisch ein.
+Mefi-Boschet ist Jonatans Sohn. Seit einem Sturz als Fünfjähriger sind seine Füsse gelähmt. David lässt ihn holen, gibt ihm Sauls Land zurück und lädt ihn für immer an seinen Tisch ein.
 
 - **Damals:** David hatte Jonatan versprochen, seiner Familie Gutes zu tun (1Sam 20,14–17). Neue Könige liessen die Familie ihres Vorgängers manchmal töten (1Kön 15,29). Das könnte erklären, warum David sagt: «Hab keine Angst.»
 - **Heute:** Ob jemand mit einer Behinderung dabei sein kann, liegt oft an der Umgebung: an Treppen und Liften und daran, ob am Tisch ein Platz frei gehalten wird.
@@ -6331,6 +6345,8 @@ David möchte für die Lade Gottes ein Haus bauen. Durch Natan lässt Gott ihm s
 Apg 13,1–12 · `L-2MI2-08`
 
 Der Heilige Geist sendet Barnabas und Saulus, die Gemeinde in Antiochia lässt sie ziehen. Auf Zypern will der Statthalter Sergius Paulus sie hören. Der Magier Elymas arbeitet dagegen. Saulus kündigt ihm Gottes Hand an, und er wird für eine Zeit blind.
+
+> **Bevor du liest:** In Apg 13,11 kündigt Saulus dem Magier Elymas an, dass Gottes Hand ihn trifft. Elymas wird sofort blind, für eine Zeit. Das kann erschrecken. Es heisst nicht, dass eine Krankheit oder Behinderung eine Strafe ist: Als Jesus das bei einem blinden Mann gefragt wird, sagt er Nein (Joh 9,1–3).
 
 - **Damals:** Viele Juden im Römischen Reich trugen zwei Namen. Von dieser Geschichte an nennt die Apostelgeschichte Saulus meist bei seinem römischen Namen Paulus (Apg 13,9). Zypern war die Heimat des Barnabas (Apg 4,36).
 - **Heute:** Zwei Namen zu haben ist nichts Ungewöhnliches: einen im Pass und einen bei Freunden, oder in jeder Sprache einen anderen. Je nach Ort passt der eine oder der andere besser.
@@ -6370,7 +6386,7 @@ In Ikonion droht Paulus und Barnabas eine Steinigung, in Lystra wird Paulus wirk
 
 - **Damals:** Die Orte liegen in der heutigen Türkei. Die beiden reisten wohl vor allem zu Fuss und fuhren von Attalia, heute Antalya, mit dem Schiff heim (Apg 14,25–26). Die «Juden» in Apg 14,19 sind Gegner aus zwei Städten. In Ikonion glaubten viele Juden (Apg 14,1), auch Paulus und Barnabas waren welche.
 - **Heute:** Nach einer Reise wollen die Daheimgebliebenen wissen, wie es war. Was man zuerst erzählt und was man weglässt, hängt davon ab, wer zuhört.
-- **Mach was draus:** Verkleide dich, bis man dich kaum erkennt, und komm so an den Tisch. Rede anders, geh anders. Wenn alle staunen, sagst du wie Paulus: Ich bin ein Mensch wie ihr. Oder nur für dich: Dann hol so verkleidet die Post.
+- **Mach was draus:** Verkleide dich, bis man dich kaum erkennt, und komm so an den Tisch. Rede anders, geh anders. Wenn alle staunen, sagst du wie Paulus: Ich bin ein Mensch wie ihr. Allein geht es auch: Hol so verkleidet die Post.
 - **Zeichen:** blume, kleid, tuer
 - **Rate-Frage:** In Lystra hält man Barnabas und Paulus für Götter. Warum soll ausgerechnet Paulus Hermes sein, der Götterbote? _Weil er das Wort führt. Barnabas nennen sie Zeus._ (Apg 14,11–12)
 - **Zum Mitnehmen:** Auch wir sind Menschen, von gleicher Art wie ihr. (Barnabas und Paulus zu den Leuten in Lystra, Apg 14,15)
@@ -7702,7 +7718,7 @@ Seine Tante versteckt den kleinen Joasch sechs Jahre im Tempel vor Atalja. Mit s
 
 - **Damals:** Atalja war Joaschs Grossmutter und stammte aus dem Königshaus des Nordens (2Kön 8,26). Nach dem Tod ihres Sohnes liess sie die königliche Familie umbringen und regierte selbst (2Chr 22,10).
 - **Heute:** Joasch hört auf Jojada, nach dessen Tod auf die führenden Männer von Juda (2Chr 24,17). Wer einen prägt, kann im Leben wechseln: durch einen Umzug, neue Freunde oder einen Todesfall.
-- **Mach was draus:** Spielt Sardinen: Eine Person versteckt sich, alle suchen einzeln. Wer sie findet, quetscht sich still dazu, bis nur noch jemand sucht. Oder nur für dich: Dann such das beste Versteck der Wohnung und bleib mit einem Buch dort, bis dich jemand findet.
+- **Mach was draus:** Spielt Sardinen: Eine Person versteckt sich, alle suchen einzeln. Wer sie findet, quetscht sich still dazu, bis nur noch jemand sucht. Allein geht es auch: Such das beste Versteck der Wohnung und bleib mit einem Buch dort, bis dich jemand findet.
 - **Zeichen:** kind, bett, krone
 - **Rate-Frage:** Königin Atalja darf den kleinen Joasch auf keinen Fall finden. Wo versteckt ihn seine Tante sechs Jahre lang? _Im Tempel. Zuerst kommt er mit seiner Amme in die Bettenkammer._ (2Chr 22,11–12)
 - **Zum Mitnehmen:** Am schlimmen Tag versteckt er mich in seiner Hütte, er verbirgt mich im Schutz seines Zeltes. (David in einem Lied über Gott, Ps 27,5)
@@ -7850,7 +7866,7 @@ Paulus wundert sich, wie schnell die Galater umschwenken. Er erzählt: Früher v
 
 - **Damals:** Kephas ist der aramäische Name von Petrus. Gestritten wurde darüber, ob Nichtjuden jüdisch leben müssen, wenn sie an Jesus glauben. In Jerusalem hatte man sich per Handschlag auf zwei Arbeitsfelder geeinigt (Gal 2,9).
 - **Heute:** Auch Menschen, die man bewundert, handeln manchmal anders, als sie reden. Ob man das vor allen anspricht oder unter vier Augen, macht einen grossen Unterschied. Paulus wählt hier das Erste.
-- **Mach was draus:** Setz dich beim Essen diese Woche einmal an einen anderen Platz, zu jemandem, neben dem du sonst nie isst. Daheim tauscht ihr alle die Stühle. Oder nur für dich: Dann iss dort, wo du noch nie gegessen hast, zum Beispiel unter dem Tisch.
+- **Mach was draus:** Setz dich beim Essen diese Woche einmal an einen anderen Platz, zu jemandem, neben dem du sonst nie isst. Daheim tauscht ihr alle die Stühle. Allein geht es auch: Iss dort, wo du noch nie gegessen hast, zum Beispiel unter dem Tisch.
 - **Zeichen:** weg, handschlag, reden
 - **Rate-Frage:** In Antiochia sagt Paulus Petrus vor allen Leuten die Meinung. Worum geht es: ums Geld, ums Fischen oder ums Essen? _Ums Essen. Petrus isst plötzlich nicht mehr mit Nichtjuden am selben Tisch._ (Gal 2,11–14)
 - **Zum Mitnehmen:** Gott achtet nicht darauf, wie angesehen jemand ist. (Paulus an die Gemeinden in Galatien, Gal 2,6)
@@ -8215,7 +8231,7 @@ Amos sieht einen Korb mit Sommerobst, und Gott sagt: Das Ende ist da. Händler b
 
 - **Damals:** Es war eine Zeit des Wohlstands im Nordreich. Im Hebräischen klingen kajiz, Sommerobst, und kez, Ende, fast gleich. Am Sabbat ruhte der Handel, und die Händler in Am 8,5 warten ungeduldig.
 - **Heute:** Weniger Inhalt in der gleichen Packung, Wichtiges in winziger Schrift: Tricks beim Verkaufen sind nicht verschwunden. Darum werden Waagen in Läden heute amtlich geprüft.
-- **Mach was draus:** Mach aus Früchten, die nicht mehr lange halten, einen Smoothie oder einen Fruchtsalat. Geteilt wird so: Eine Person schöpft, die andere wählt zuerst. Niemand schöpft genauer. Oder nur für dich: Dann stell jemandem ein Glas in den Kühlschrank, mit Namen drauf.
+- **Mach was draus:** Mach aus Früchten, die nicht mehr lange halten, einen Smoothie oder einen Fruchtsalat. Geteilt wird so: Eine Person schöpft, die andere wählt zuerst. Niemand schöpft genauer. Oder stell jemandem ein Glas in den Kühlschrank, mit Namen drauf.
 - **Zeichen:** korb, waage, traube
 - **Rate-Frage:** Bei Amos können es Getreidehändler kaum erwarten, bis etwas vorbei ist: die Ernte, der Regen oder der Sabbat? _Der Sabbat. Dann verkaufen sie wieder, mit zu kleinem Mass und falscher Waage._ (Am 8,4–6)
 - **Zum Mitnehmen:** Sie werden Weinberge pflanzen und ihren Wein trinken, Gärten anlegen und ihre Früchte essen. (Gott über sein Volk Israel, Am 9,14)
@@ -8520,7 +8536,7 @@ Heuschrecken haben alles kahl gefressen. Joel ruft zum Fasten auf: Zerreisst eur
 
 - **Damals:** Ein Heuschreckenschwarm kann Felder in kurzer Zeit kahl fressen; danach drohte Hunger. Wann Joel lebte, sagt das Buch nicht. Es erwähnt Priester und Tempel, aber keinen König.
 - **Heute:** Grosse Heuschreckenschwärme gibt es noch immer, um 2020 zum Beispiel in Ostafrika. Die Worte über den Geist zitiert Petrus an Pfingsten in Jerusalem (Apg 2,16–21).
-- **Mach was draus:** Alte Leute träumen, junge haben Visionen, heisst es bei Joel. Frag jemanden über siebzig, wovon er oder sie mit dreizehn geträumt hat. Ein Anruf genügt. Oder nur für dich: Dann nimm ein altes Foto und überleg, was die Person darauf wohl vorhatte.
+- **Mach was draus:** Alte Leute träumen, junge haben Visionen, heisst es bei Joel. Frag jemanden über siebzig, wovon er oder sie mit dreizehn geträumt hat. Ein Anruf genügt. Allein geht es auch: Nimm ein altes Foto und überleg, was die Person darauf wohl vorhatte.
 - **Zeichen:** heuschrecke, herz, traum
 - **Rate-Frage:** «Fürchtet euch nicht», heisst es bei Joel nach der Heuschreckenplage. Wem gilt das: den Soldaten, den Tieren oder den Priestern? _Den Tieren auf dem Feld. Auch das Land selbst wird getröstet._ (Joel 2,21–22)
 - **Zum Mitnehmen:** Wer immer den Namen des HERRN anruft, wird gerettet. (Der Prophet Joel, Joel 3,5)
@@ -8809,7 +8825,7 @@ Nebukadnezzar will alle Weisen töten lassen, weil ihm niemand sagen kann, was e
 
 - **Damals:** Träume galten im alten Orient als Botschaften, und es gab Fachleute mit Traumbüchern. Benannt wird nur das erste Reich: Der Kopf aus Gold ist Nebukadnezzar (Dan 2,38). Welche Reiche Silber, Bronze und Eisen meinen, wird verschieden gedeutet.
 - **Heute:** Von diesem Traum kommt die Redensart, etwas stehe auf tönernen Füssen. Man sagt es von Firmen, Plänen oder Ausreden, die stark aussehen und unten eine schwache Stelle haben.
-- **Mach was draus:** Erzähl beim Zmorge einen Traum, und die anderen deuten ihn, so feierlich und so falsch wie möglich. Oder lass sie zuerst raten, was du geträumt hast, wie der König. Oder nur für dich: Dann sprich ihn gleich nach dem Aufwachen ins Handy und hör ihn am Abend.
+- **Mach was draus:** Erzähl beim Zmorge einen Traum, und die anderen deuten ihn, so feierlich und so falsch wie möglich. Oder lass sie zuerst raten, was du geträumt hast, wie der König. Allein geht es auch: Sprich ihn gleich nach dem Aufwachen ins Handy und hör ihn am Abend.
 - **Zeichen:** traum, stein, berg
 - **Rate-Frage:** König Nebukadnezzar hat schlecht geträumt und ruft seine Weisen. Was verlangt er von ihnen, bevor sie den Traum deuten? _Dass sie ihm sagen, was er geträumt hat. Das kann niemand, finden sie._ (Dan 2,1–11)
 - **Zum Mitnehmen:** Er enthüllt, was tief und verborgen ist. Er weiss, was im Dunkeln ist, und bei ihm wohnt das Licht. (Daniel in einem Loblied über Gott, Dan 2,22)
@@ -9112,7 +9128,7 @@ Maria ist schwanger, bevor sie und Josef zusammenleben. Josef will sich heimlich
 
 - **Damals:** Eine Verlobung war rechtlich fast so bindend wie eine Ehe. Darum heisst Josef schon «ihr Mann» (Mt 1,19). Auf Untreue stand in der Tora auch für Verlobte die Todesstrafe (5Mo 22,23–24). Ob man sie noch vollstreckte, ist fraglich, Matthäus spricht nur von Scheidung. Josef will Maria nicht blossstellen.
 - **Heute:** Matthäus erzählt viel von Josef, ohne ein einziges Wort von ihm zu zitieren. Man erfährt nur, was er überlegt, träumt und tut. Manche Menschen lernt man bis heute eher durch ihr Handeln kennen als durch ihre Worte.
-- **Mach was draus:** Josef sagt in der ganzen Geschichte kein Wort. Probiert das beim Abendessen: Salz, Brot, Witze, alles nur mit Händen und Gesicht. Oder nur für dich: Dann mach jemandem heimlich eine Freude und verrate kein Wort davon.
+- **Mach was draus:** Josef sagt in der ganzen Geschichte kein Wort. Probiert das beim Abendessen: Salz, Brot, Witze, alles nur mit Händen und Gesicht. Oder mach jemandem heimlich eine Freude und verrate kein Wort davon.
 - **Zeichen:** traum, haus, kind
 - **Rate-Frage:** Im Traum redet ein Engel Josef an, den Verlobten von Maria. Wie nennt er ihn: Zimmermann, Sohn Davids oder Schlafmütze? _Sohn Davids, nach dem berühmten König unter seinen Vorfahren._ (Mt 1,20)
 - **Zum Mitnehmen:** Ein Kind ist uns geboren, ein Sohn ist uns geschenkt, und die Herrschaft liegt auf seiner Schulter. (der Prophet Jesaja für ein Volk im Dunkeln, Jes 9,5)
@@ -9851,7 +9867,7 @@ Jesus wird hier Hoherpriester genannt, einer, der menschliche Schwachheit kennt,
 
 - **Damals:** Der Hohepriester brachte am Versöhnungstag Opfer dar, für sich selbst und für das Volk (3Mo 16,11–17). Melchisedek, mit dem Jesus in Hebr 5,6 verglichen wird, war König und Priester zugleich; Abraham begegnete ihm nach einer Schlacht (1Mo 14,18–20).
 - **Heute:** Wer selbst einmal lange krank war, hört anderen Kranken oft anders zu. Selbsthilfegruppen bauen darauf: Man redet mit Leuten, die die Lage aus eigener Erfahrung kennen.
-- **Mach was draus:** Mitfühlen geht ohne Ratschläge. Setz dich heute zu jemandem, der müde oder traurig ist, eine Tasse Tee lang, und lass die Stille stehen. Oder nur für dich: Dann mach dir selber Tee und hör ein Lied, das dir schon einmal durch einen schlechten Tag geholfen hat.
+- **Mach was draus:** Mitfühlen geht ohne Ratschläge. Setz dich heute zu jemandem, der müde oder traurig ist, eine Tasse Tee lang, und lass die Stille stehen. Und wenn du selbst müde bist: Mach dir Tee und hör ein Lied, das dir schon einmal durch einen schlechten Tag geholfen hat.
 - **Zeichen:** herz, rufen, traene
 - **Rate-Frage:** «Mit lautem Rufen und mit Tränen» hat jemand zu Gott gebetet. Wen meint der Hebräerbrief: Mose, David oder Jesus? _Jesus. Er kann mitfühlen, wenn jemand schwach ist._ (Hebr 5,7; Hebr 4,15)
 - **Zum Mitnehmen:** Gehen wir mit Zuversicht zum Thron der Gnade, damit wir Erbarmen bekommen und Gnade finden, Hilfe zur rechten Zeit. (aus dem Brief an die Hebräer, Hebr 4,16)
@@ -9870,7 +9886,7 @@ Der Brief nennt Jesus einen Hohepriester am Thron Gottes und zitiert Jeremias Wo
 
 - **Damals:** Das Zitat aus Jer 31,31–34 ist das längste im Neuen Testament. Die Angesprochenen hatten Spott erlebt, ihren Besitz verloren und zu Gefangenen gehalten (Hebr 10,32–34).
 - **Heute:** Hebr 8,13 nennt den ersten Bund veraltet. Damit wurde oft Verachtung für Juden begründet. Paulus schreibt über Israel, Gottes Gaben und seine Berufung seien unwiderruflich (Röm 11,29).
-- **Mach was draus:** Der Brief rät, einander anzustacheln, aber zum Guten. Mach mit jemandem ab, dass ihr euch eine Woche lang mit kleinen Freundlichkeiten überbietet, je unauffälliger, desto besser. Oder nur für dich: Dann überrasch jemanden, der von dem Wettkampf nichts weiss.
+- **Mach was draus:** Der Brief rät, einander anzustacheln, aber zum Guten. Mach mit jemandem ab, dass ihr euch eine Woche lang mit kleinen Freundlichkeiten überbietet, je unauffälliger, desto besser. Oder überrasch jemanden, der von dem Wettkampf nichts weiss.
 - **Zeichen:** schreiben, herz, weg
 - **Rate-Frage:** Den ersten Lesern des Hebräerbriefs hat man den Besitz geraubt. Wie nahmen sie das auf: mit Wut, mit Klagen oder mit Freude? _Mit Freude. Sie wussten, dass sie etwas Besseres haben, das bleibt._ (Hebr 10,34)
 - **Zum Mitnehmen:** Werft eure Zuversicht nicht weg! Sie wird reich belohnt. (der Hebräerbrief an eine bedrängte Gemeinde, Hebr 10,35)
