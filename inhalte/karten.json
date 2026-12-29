@@ -335,6 +335,110 @@
    ]
   },
   {
+   "id": "W-josef",
+   "titel": "Josef kommt nach Ägypten",
+   "zeit": "vaeter",
+   "worum": "Brüder verkaufen ihren Bruder. Jahre später rettet er sie vor dem Hunger. So kommt die Familie Israels nach Ägypten.",
+   "zeichen": [
+    "kleid",
+    "aehre",
+    "krone"
+   ],
+   "unsicher": "Wo genau Goschen lag, ist nicht sicher bestimmt: wohl im Osten des Nildeltas. Der Punkt steht bei Ramses (1Mo 47,11).",
+   "frage": "Der Pharao lässt Jakob, die Frauen und die kleinen Kinder holen. Womit: mit Schiffen, Wagen oder Kamelen?",
+   "antwort": "Mit Wagen.",
+   "fragestelle": {
+    "text": "1Mo 46,5",
+    "usfm": "GEN.46.5"
+   },
+   "stationen": [
+    {
+     "ort": "Hebron",
+     "breite": 31.525,
+     "laenge": 35.102,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a85151a",
+     "stelle": {
+      "text": "1Mo 37,3–14",
+      "usfm": "GEN.37.3-GEN.37.14"
+     },
+     "text": "Jakob liebt Josef mehr als seine Brüder, und die hassen ihn dafür. Eines Tages schickt er ihn zu ihnen. Sie hüten weit weg die Schafe."
+    },
+    {
+     "ort": "Sichem",
+     "breite": 32.214,
+     "laenge": 35.282,
+     "lage": "wahrscheinlich",
+     "openbible_id": "adf74d4",
+     "stelle": {
+      "text": "1Mo 37,14–17",
+      "usfm": "GEN.37.14-GEN.37.17"
+     },
+     "text": "Josef irrt auf dem Feld umher. Ein Mann sagt ihm, wohin die Brüder gezogen sind."
+    },
+    {
+     "ort": "Dotan",
+     "breite": 32.414,
+     "laenge": 35.24,
+     "lage": "wahrscheinlich",
+     "openbible_id": "ab635e4",
+     "stelle": {
+      "text": "1Mo 37,17–28",
+      "usfm": "GEN.37.17-GEN.37.28"
+     },
+     "text": "Die Brüder wollen ihn töten. Ruben redet es ihnen aus. Sie werfen Josef in eine leere Grube. Dann wird er für zwanzig Silberstücke verkauft."
+    },
+    {
+     "ort": "Ägypten",
+     "breite": 30.129,
+     "laenge": 31.308,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af301ca",
+     "stelle": {
+      "text": "1Mo 41,14–43",
+      "usfm": "GEN.41.14-GEN.41.43"
+     },
+     "text": "Aus dem Gefängnis holt man ihn zum Pharao. Er deutet dessen Träume. Da macht ihn der Pharao zum Herrn über das ganze Land."
+    },
+    {
+     "ort": "Ägypten",
+     "breite": 30.129,
+     "laenge": 31.308,
+     "lage": "wahrscheinlich",
+     "openbible_id": "af301ca",
+     "stelle": {
+      "text": "1Mo 45,1–8",
+      "usfm": "GEN.45.1-GEN.45.8"
+     },
+     "text": "Die Brüder brauchen Korn und erkennen ihn nicht. Josef sagt: Ich bin euer Bruder. Gott hat mich vorausgeschickt, um Leben zu retten."
+    },
+    {
+     "ort": "Beer-Seba",
+     "breite": 31.245,
+     "laenge": 34.841,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a075d61",
+     "stelle": {
+      "text": "1Mo 46,1–6",
+      "usfm": "GEN.46.1-GEN.46.6"
+     },
+     "text": "Jakob ist unterwegs zu Josef. In der Nacht sagt Gott: Fürchte dich nicht, ich gehe mit dir nach Ägypten."
+    },
+    {
+     "ort": "Goschen",
+     "breite": 30.799,
+     "laenge": 31.834,
+     "lage": "unsicher",
+     "openbible_id": "a079b21",
+     "stelle": {
+      "text": "1Mo 46,28–47,12",
+      "usfm": "GEN.46.28-GEN.47.12"
+     },
+     "text": "Josef fährt seinem Vater entgegen und weint lange an seinem Hals. Hier wohnt die Familie nun."
+    }
+   ]
+  },
+  {
    "id": "W-auszug",
    "titel": "Auszug aus Ägypten",
    "zeit": "auszug",
@@ -624,9 +728,9 @@
     },
     {
      "ort": "Jordan",
-     "breite": 31.761,
-     "laenge": 35.558,
-     "lage": "wahrscheinlich",
+     "breite": 31.837,
+     "laenge": 35.55,
+     "lage": "unsicher",
      "openbible_id": "ae686c9",
      "stelle": {
       "text": "Jos 3,13–17",
@@ -1282,8 +1386,8 @@
     },
     {
      "ort": "Jordan",
-     "breite": 31.761,
-     "laenge": 35.558,
+     "breite": 31.837,
+     "laenge": 35.55,
      "lage": "wahrscheinlich",
      "openbible_id": "ae686c9",
      "stelle": {
@@ -1362,9 +1466,9 @@
     },
     {
      "ort": "Jordan",
-     "breite": 31.761,
-     "laenge": 35.558,
-     "lage": "wahrscheinlich",
+     "breite": 31.837,
+     "laenge": 35.55,
+     "lage": "unsicher",
      "openbible_id": "ae686c9",
      "stelle": {
       "text": "2Kön 5,10–14",
@@ -1535,8 +1639,8 @@
     },
     {
      "ort": "Habor",
-     "breite": 35.13,
-     "laenge": 40.427,
+     "breite": 36.827,
+     "laenge": 40.04,
      "lage": "wahrscheinlich",
      "openbible_id": "af19252",
      "stelle": {
@@ -1581,7 +1685,8 @@
      },
      "text": "Die neuen Siedler wohnen nun in den Städten Samariens. Ein verschleppter Priester kommt zurück und lehrt sie, Gott zu ehren."
     }
-   ]
+   ],
+   "hinweis": "Aus dieser Gegend kommen die Samariter, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab."
   },
   {
    "id": "W-heimkehr",
@@ -1648,7 +1753,7 @@
       "text": "2Kön 25,8–12",
       "usfm": "2KI.25.8-2KI.25.12"
      },
-     "text": "Die Babylonier verbrennen den Tempel und reissen die Mauern ein. Nur wenige Arme bleiben im Land."
+     "text": "Die Babylonier verbrennen den Tempel und reissen die Mauern ein. Arme Leute lässt man zurück, sie sollen Wein und Korn anbauen."
     },
     {
      "ort": "Babylon",
@@ -1897,8 +2002,8 @@
     },
     {
      "ort": "Jordan",
-     "breite": 31.761,
-     "laenge": 35.558,
+     "breite": 31.837,
+     "laenge": 35.55,
      "lage": "unsicher",
      "openbible_id": "ae686c9",
      "stelle": {
@@ -2919,7 +3024,7 @@
      "ort": "Abel-Mehola",
      "breite": 32.374,
      "laenge": 35.561,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a5a1bdd",
      "stelle": {
       "text": "1Kön 19,16",
@@ -3100,7 +3205,7 @@
   {
    "id": "O-geteiltesreich",
    "titel": "Israel und Juda, zwei Königreiche",
-   "hinweis": "Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie. Geba und Sela sind nicht sicher bestimmt.",
+   "hinweis": "Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie. Pnuel, Geba und Sela sind nicht sicher bestimmt.",
    "orte": [
     {
      "ort": "Sichem",
@@ -3119,7 +3224,7 @@
      "ort": "Pnuel",
      "breite": 32.187,
      "laenge": 35.692,
-     "lage": "wahrscheinlich",
+     "lage": "unsicher",
      "openbible_id": "a8a9ff9",
      "stelle": {
       "text": "1Kön 12,25",
@@ -3434,8 +3539,8 @@
     },
     {
      "ort": "Makedonien",
-     "breite": 41.6,
-     "laenge": 22.54,
+     "breite": 40.638,
+     "laenge": 22.946,
      "lage": "wahrscheinlich",
      "openbible_id": "a69e1b8",
      "stelle": {
@@ -3508,6 +3613,128 @@
     "mantel",
     "buch",
     "weg"
+   ]
+  },
+  {
+   "id": "O-siebengemeinden",
+   "titel": "Sieben Briefe von einer Insel",
+   "hinweis": "Johannes ist auf der Insel Patmos und schreibt an sieben Gemeinden (Offb 1,9–11). Alle liegen in der heutigen Türkei. In jedem Brief steht etwas anderes.",
+   "orte": [
+    {
+     "ort": "Patmos",
+     "breite": 37.325,
+     "laenge": 26.542,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a8f60f3",
+     "stelle": {
+      "text": "Offb 1,9",
+      "usfm": "REV.1.9"
+     },
+     "wer": "Johannes",
+     "text": "Hier hört er eine Stimme, laut wie eine Posaune."
+    },
+    {
+     "ort": "Ephesus",
+     "breite": 37.939,
+     "laenge": 27.341,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a5feb15",
+     "stelle": {
+      "text": "Offb 2,1–7",
+      "usfm": "REV.2.1-REV.2.7"
+     },
+     "wer": "1. Brief",
+     "text": "Sie halten viel aus. Aber die Liebe vom Anfang ist weg."
+    },
+    {
+     "ort": "Smyrna",
+     "breite": 38.419,
+     "laenge": 27.138,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a2e65fb",
+     "stelle": {
+      "text": "Offb 2,8–11",
+      "usfm": "REV.2.8-REV.2.11"
+     },
+     "wer": "2. Brief",
+     "text": "Sie sind arm und werden bedrängt. Jesus sagt: Du bist reich."
+    },
+    {
+     "ort": "Pergamon",
+     "breite": 39.132,
+     "laenge": 27.184,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a75d2c1",
+     "stelle": {
+      "text": "Offb 2,12–17",
+      "usfm": "REV.2.12-REV.2.17"
+     },
+     "wer": "3. Brief",
+     "text": "Einer von ihnen wurde getötet, und sie blieben treu. Einige halten sich an falsche Lehrer."
+    },
+    {
+     "ort": "Thyatira",
+     "breite": 38.92,
+     "laenge": 27.837,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a94b661",
+     "stelle": {
+      "text": "Offb 2,18–29",
+      "usfm": "REV.2.18-REV.2.29"
+     },
+     "wer": "4. Brief",
+     "text": "Sie tun heute mehr als am Anfang. Aber sie lassen eine falsche Prophetin machen."
+    },
+    {
+     "ort": "Sardes",
+     "breite": 38.488,
+     "laenge": 28.04,
+     "lage": "wahrscheinlich",
+     "openbible_id": "aab4a5f",
+     "stelle": {
+      "text": "Offb 3,1–6",
+      "usfm": "REV.3.1-REV.3.6"
+     },
+     "wer": "5. Brief",
+     "text": "Man hält sie für lebendig, und sie sind tot. Wach auf, steht im Brief."
+    },
+    {
+     "ort": "Philadelphia",
+     "breite": 38.35,
+     "laenge": 28.517,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a1c7cc1",
+     "stelle": {
+      "text": "Offb 3,7–13",
+      "usfm": "REV.3.7-REV.3.13"
+     },
+     "wer": "6. Brief",
+     "text": "Sie haben wenig Kraft. Vor ihnen steht eine offene Tür."
+    },
+    {
+     "ort": "Laodizea",
+     "breite": 37.836,
+     "laenge": 29.108,
+     "lage": "wahrscheinlich",
+     "openbible_id": "a83fb1e",
+     "stelle": {
+      "text": "Offb 3,14–22",
+      "usfm": "REV.3.14-REV.3.22"
+     },
+     "wer": "7. Brief",
+     "text": "Weder kalt noch heiss, sondern lau. Jesus steht vor der Tür und klopft an."
+    }
+   ],
+   "frage": "Eine der sieben Gemeinden bekommt zu hören, sie sei weder kalt noch heiss. Was ist sie dann?",
+   "antwort": "Lau. Gemeint ist Laodizea.",
+   "fragestelle": {
+    "text": "Offb 3,15–16",
+    "usfm": "REV.3.15-REV.3.16"
+   },
+   "zeichen": [
+    "brief",
+    "tuer",
+    "kelch"
    ]
   }
  ],

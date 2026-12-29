@@ -279,7 +279,7 @@
      "usfm": "LUK.1.5"
     }
    ],
-   "hinweis": "In der Bibel heissen mehrere Herrscher Herodes. Er ist der erste. Herodes Antipas ist sein Sohn, Herodes Agrippa I. sein Enkel."
+   "hinweis": "In der Bibel heissen mehrere Herrscher Herodes. Er ist der erste. Herodes Antipas ist sein Sohn, Herodes Agrippa I. sein Enkel. Vom Töten der Kinder in Betlehem erzählt nur Matthäus. Andere alte Bücher berichten, dass Herodes sogar eigene Söhne töten liess."
   },
   {
    "id": "N-010",
@@ -313,7 +313,8 @@
      "text": "Lk 2,1–5",
      "usfm": "LUK.2.1-LUK.2.5"
     }
-   ]
+   ],
+   "hinweis": "Nach dem jüdischen Geschichtsschreiber Josephus kam Quirinius erst um 6 n. Chr. nach Syrien, als König Herodes schon tot war. Wie das zu Lukas passt, ist umstritten."
   },
   {
    "id": "N-012",
@@ -1467,7 +1468,7 @@
      "usfm": "JHN.18.28-JHN.19.16"
     }
    ],
-   "hinweis": "Kreuzigen ist eine römische Strafe. Den Befehl dazu gibt Pilatus (Joh 19,10; Mk 15,15).",
+   "hinweis": "Kreuzigen ist eine römische Strafe. Den Befehl dazu gibt Pilatus (Joh 19,10; Mk 15,15). Er kann auch grausam sein: Einmal lässt er Menschen aus Galiläa beim Opfern töten (Lk 13,1).",
    "wer_bin_ich": {
     "text": "Vor allen Leuten wasche ich mir die Hände und sage: Ich bin nicht schuld daran!",
     "stelle": {

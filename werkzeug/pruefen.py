@@ -11,14 +11,14 @@ FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # wa
 SCHWER = re.compile(r'\b147\b|[Tt]odeswunsch|[Vv]ergewalt')   # nichts davon als Einstieg für Menschen, die neu anfangen
 RAETSEL = ('frage', 'antwort', 'fragestelle')   # in den vier Sammlungen, wo sich etwas zum Raten anbietet
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
-FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'leseplan': {'id', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
+FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'kinderfragen': {'id', 'frage', 'antwort', 'lesen'}, 'leseplan': {'id', 'lesepfad', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten', 'kern', 'satz', 'parallel'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
           'feste': {'id', 'name', 'wann', 'was', 'wozu', 'im_neuen_testament', 'hinweis', 'heute', 'zeichen', *RAETSEL}, 'aemter': {'id', 'name', 'amt', 'volk', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}, **dict.fromkeys(('personen-at', 'personen-nt'), {'id', 'name', 'amt', 'zeit', 'text', 'stellen', 'hinweis', 'wer_bin_ich'}),
           'zeit': {'id', 'titel', 'wann', 'zeichen', 'text', 'stellen', 'welt', 'offen', 'einstieg'}, 'buecher': {'id', 'buch', 'art', 'kern', 'fuer_wen', 'anfangen', 'warum', 'hinweis', 'raetsel', 'raetselstellen', 'stufe', 'zeichen'},
           'karten': {'id', 'titel', 'zeit', 'herkunft', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
           'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
-SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bPessach': 'Passa', r'\bNoemi\b': 'Noomi', r'(?<![A-Z])\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
+SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bNoemi\b': 'Noomi', r'(?<![A-Z])\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
 APPELL = re.compile(r'\b(ich|du|dich|dir|dein\w*|wir|uns|unser\w*|euch|euer|sollst|sollen|musst|müssen|darfst|immer|jeder|alle Menschen)\b', re.I)
 def stelle(s, wo):
     global zahl; zahl += 1
@@ -96,6 +96,13 @@ for r in D['leseplan']['reihen']:
             if REGEL.search(t): f(a['id'], f'{k}: Appell oder Regel («{REGEL.search(t).group()}»)')
             for s in re.split(r'(?<=[.?]) ', t):
                 if len(s.split()) > (6 if k == 'hinweis' else 3) and saetze.setdefault(s, a['id']) != a['id']: f(a['id'], f'{k}: gleicher Satz wie in {saetze[s]}: {s[:60]}')
+        alle_ = set().union(*map(WEB.verse, a['stellen'])); K = a.get('kern')
+        if K:   # Kern für heute: liegt im Abschnitt, enthält die Antwort auf die Rate-Frage, ist deutlich kürzer (docs/PRUEFUNG.md, Regel 52)
+            kv = set().union(*map(WEB.verse, K['stellen']))
+            if not kv < alle_ or not WEB.verse(a['fragestelle']) <= kv or len(kv) > 30 or len(K.get('satz', '').split()) > 14: f(a['id'], f"Kern für heute passt nicht: {[s['text'] for s in K['stellen']]}")
+        elif len(alle_) > (33 if r['alter'] < 9 else 45 if r['alter'] == 9 else 999): f(a['id'], f'{len(alle_)} Verse ohne Kern für heute')
+        for k in ('hinweis', 'anregung'):
+            if re.search(r'[Ff]ür (heute|einen Abend|den Abend) (genüg|reich)', a.get(k, '')) and K: f(a['id'], f'{k}: Der Kern steht schon im eigenen Feld')
         if r['alter'] <= 5 and VERSCHLUCKBAR.search(a['anregung']): f(a['id'], f"Anregung für kleine Kinder mit «{VERSCHLUCKBAR.search(a['anregung']).group()}»: Erstickungsgefahr")
         if not a['stellen']: f(a['id'], 'ohne Stelle')
         if APPELL.search(re.sub('«[^»]*»', '', a['titel'])) or '!' in a['titel']: f(a['id'], f"Titel mit Anrede oder Appell: {a['titel']}")
@@ -171,6 +178,11 @@ for p in D['personen-at']['personen']:
     if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
 for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
     for m in re.findall(r'Nummer 147 an \([^)]*\)', json.dumps(d, ensure_ascii=False)): f(paket, f'Nummer 147 nicht in der festen Form: {m}')
+for x in D['kinderfragen']['fragen']:
+    if not x['frage'].endswith('?') or len(x['antwort']) != 2 or any(len(t.split()) > 52 for t in x['antwort']): f(x['id'], 'zwei kurze Absätze zu einer Frage')
+    if not set(x.get('lesen', [])) <= {a['id'] for r in D['leseplan']['reihen'] for a in r['abschnitte']}: f(x['id'], 'Abschnitt gibt es nicht')
+    for t in x['antwort']:
+        if REGEL.search(t): f(x['id'], f'Appell oder Regel: {t[:60]}')
 # Wege, Zeitstrahl und Bücher: docs/PRUEFUNG.md, Regeln 42 bis 47
 schritte = [z['id'] for z in D['zeit']['schritte']]; abschnitte = {a['id']: a for r in D['leseplan']['reihen'] for a in r['abschnitte']}; w = lambda t: len(t.split())
 for x in D['karten']['wege']:

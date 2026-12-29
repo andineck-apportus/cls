@@ -4,7 +4,7 @@ Feste und besondere Zeiten im Alten Testament und wo das Neue sie erwähnt. Viel
 
 _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
-## Sabbat
+## Sabbat (Schabbat)
 
 - **Wann:** Der siebte Tag jeder Woche, unser Samstag (1Mo 2,2–3; 2Mo 20,9–10; 5Mo 5,13–14)
 - **Was:** Niemand arbeitet, auch Sklavinnen und Sklaven, Fremde und Tiere nicht. (2Mo 20,8–11; 2Mo 23,12; 2Mo 34,21; 5Mo 5,12–15)
@@ -29,13 +29,13 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Heute:** Das Erlassjahr wird heute nicht mehr gehalten.
 - **Hinweis:** Die Freilassung galt Israeliten, nicht fremden Sklaven (3Mo 25,44–46).
 
-## Passa
+## Passa (Pessach)
 
 - **Wann:** Am Abend des 14. Tags im ersten Monat (März/April) (2Mo 12,6; 3Mo 23,5; 4Mo 9,2–3; 4Mo 28,16)
 - **Was:** Jede Familie isst ein Lamm mit bitteren Kräutern und Brot ohne Hefe. Kein Knochen wird gebrochen. (2Mo 12,1–13; 2Mo 12,43–49; 4Mo 9,11–12; 5Mo 16,1–7)
 - **Wozu:** Israel erinnert sich an die Nacht, in der Gott das Volk aus Ägypten befreite. Er tötete die Erstgeborenen in Ägypten und ging an den Häusern Israels vorüber. (2Mo 12,12–14; 2Mo 12,25–27; 5Mo 16,1–3)
 - **Im Neuen Testament:** Jesus feiert Passa mit seinen Jüngern. Johannes erzählt, dass ihm am Kreuz kein Knochen gebrochen wurde. Paulus nennt Christus unser Passalamm. (Mk 14,12–25; Mt 26,17–29; Lk 22,7–20; Joh 19,33–36; 1Kor 5,7)
-- **Heute:** Am ersten Abend essen viele Familien Mazza, flaches Brot, und bittere Kräuter. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten.
+- **Heute:** Heute heisst das Fest Pessach. Am Sederabend essen viele Familien Mazza, flaches Brot, und bittere Kräuter, aber kein Passalamm mehr. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten.
 - **Hinweis:** Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14).
 
 ## Fest der ungesäuerten Brote
@@ -44,7 +44,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Was:** Eine Woche lang gibt es nur Brot ohne Hefe. Eines der drei Feste, zu denen man zum Heiligtum zieht. (2Mo 12,15–20; 2Mo 23,14–15; 2Mo 34,18; 5Mo 16,3–4; 5Mo 16,16)
 - **Wozu:** Beim Aufbruch aus Ägypten blieb keine Zeit, den Teig gehen zu lassen. (2Mo 12,34; 2Mo 12,39; 5Mo 16,3)
 - **Im Neuen Testament:** Am ersten Tag dieses Festes lässt Jesus sein letztes Passamahl vorbereiten. Paulus macht aus dem Fest ein Bild: ohne den alten Sauerteig der Bosheit leben, ehrlich und wahr. (Mk 14,12; Lk 22,7; 1Kor 5,6–8)
-- **Heute:** Viele Familien putzen vorher das Haus, bis kein Krümel Gesäuertes mehr da ist. Sieben oder acht Tage lang gibt es dann Mazza statt Brot.
+- **Heute:** Viele Familien putzen vorher das Haus, bis kein Krümel Gesäuertes mehr da ist. Sieben oder acht Tage lang gibt es dann Mazza statt Brot. Heute gehört diese Woche zu Pessach.
 
 ## Erstlingsgarbe
 
@@ -61,7 +61,15 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Was:** Zwei Brote aus dem neuen Weizen werden dargebracht. Man zieht zum Heiligtum. (2Mo 23,16; 2Mo 34,22; 3Mo 23,16–21; 4Mo 28,26–31; 5Mo 16,16)
 - **Wozu:** Dank für die Ernte. Alle feiern mit, auch Fremde, Waisen und Witwen. (5Mo 16,10–12)
 - **Im Neuen Testament:** Griechisch heisst das Fest «der fünfzigste Tag», davon kommt unser Wort Pfingsten. An diesem Tag kommt der Heilige Geist auf die Jünger. Paulus will später zum Fest in Jerusalem sein. (Apg 2,1–4; Apg 20,16)
-- **Heute:** In der Synagoge hören viele an diesem Fest die Zehn Gebote und das Buch Rut. Manche lernen die ganze Nacht. Daheim gibt es gern Käsekuchen.
+- **Heute:** Heute ist Schawuot vor allem das Fest der Tora: Gott gab sie Israel am Sinai. In der Synagoge hören viele die Zehn Gebote und das Buch Rut. Manche lernen die ganze Nacht. Daheim gibt es gern Käsekuchen.
+
+## Neunter Aw (Tischa beAw)
+
+- **Wann:** Am neunten Tag im fünften Monat (Juli/August)
+- **Was:** Fasten und trauern (Sach 7,3–5)
+- **Wozu:** Erinnerung an die Zerstörung des Tempels. Die Babylonier verbrennen ihn im fünften Monat. Später legt man auch die zweite Zerstörung, durch die Römer, auf diesen Tag. (2Kön 25,8–9; Jer 52,12–13)
+- **Heute:** Viele jüdische Menschen essen und trinken einen Tag lang nichts. In der Synagoge sitzt man am Boden und hört die Klagelieder.
+- **Hinweis:** Die Bibel nennt den siebten und den zehnten Tag (2Kön 25,8; Jer 52,12). Der neunte ist jüdische Überlieferung.
 
 ## Tag des Hörnerschalls
 
@@ -77,7 +85,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Was:** Einmal im Jahr geht der Hohepriester in den innersten Raum des Heiligtums. Ein Bock wird geopfert, ein zweiter trägt die Schuld des Volks in die Wüste. Alle fasten und ruhen. (3Mo 16,2–34; 3Mo 23,26–32; 4Mo 29,7–11)
 - **Wozu:** Priester, Volk und Heiligtum werden von Schuld gereinigt. (3Mo 16,16; 3Mo 16,30–34)
 - **Im Neuen Testament:** Der Hebräerbrief vergleicht: Jesus geht ein für alle Mal zu Gott hinein. In der Apostelgeschichte heisst der Tag einfach «das Fasten». (Hebr 9,6–14; Hebr 9,23–28; Hebr 10,1–4; Hebr 10,19–22; Apg 27,9)
-- **Heute:** Jom Kippur ist für viele der wichtigste Tag im Jahr. Sie fasten etwa fünfundzwanzig Stunden und beten in der Synagoge. Vorher bittet man einander um Verzeihung.
+- **Heute:** Jom Kippur ist für viele der wichtigste Tag im Jahr. Sie fasten etwa fünfundzwanzig Stunden, Kinder und Kranke nicht, und beten in der Synagoge. Vorher bittet man einander um Verzeihung.
 
 ## Laubhüttenfest (Sukkot)
 
@@ -85,7 +93,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Was:** Eine Woche lang wohnen alle in Hütten aus Zweigen und feiern. (3Mo 23,35–36; 3Mo 23,39–42; 4Mo 29,12–34; Neh 8,14–18)
 - **Wozu:** Dank für die Ernte. Und Erinnerung: Als Gott Israel aus Ägypten führte, liess er das Volk in Hütten wohnen. (3Mo 23,42–43; 5Mo 16,13–15)
 - **Im Neuen Testament:** Jesus geht heimlich zu diesem Fest nach Jerusalem und lehrt mitten in der Festzeit im Tempel. (Joh 7,2; Joh 7,10; Joh 7,14)
-- **Heute:** An Sukkot bauen viele Familien im Garten, im Hof oder auf dem Balkon eine Laubhütte und essen darin. Durch das Dach aus Zweigen sieht man die Sterne.
+- **Heute:** An Sukkot bauen viele Familien im Garten, im Hof oder auf dem Balkon eine Laubhütte und essen darin. Durch das Dach aus Zweigen sieht man die Sterne. Zum Fest gehören ein Strauss mit Palmzweig und eine Zitrusfrucht.
 
 ## Schlussversammlung
 
@@ -118,7 +126,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Was:** Der gereinigte Tempel wird neu geweiht, mit Liedern und Lichtern.
 - **Wozu:** Ein fremder König hatte im Tempel einen anderen Gott verehren lassen. Judas der Makkabäer und seine Leute holten den Tempel zurück und weihten ihn neu, um 164 v. Chr.
 - **Im Neuen Testament:** Im Winter ist Jesus zu diesem Fest im Tempel. (Joh 10,22–23)
-- **Heute:** Acht Abende lang zünden viele Familien am Leuchter jeden Abend eine Kerze mehr an. Kinder spielen mit dem Kreisel, und es gibt in Öl Gebackenes.
+- **Heute:** Acht Abende lang zünden viele Familien jeden Abend eine Kerze mehr an. Sie erzählen von einem Krug Öl im Tempel, der für einen Tag reichte und acht Tage brannte. Darum gibt es in Öl Gebackenes. Kinder spielen mit dem Kreisel.
 - **Hinweis:** Das Fest steht nicht im hebräischen Alten Testament. Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In vielen evangelischen Bibeln fehlen diese Bücher oder stehen im Anhang.
 
 
@@ -133,6 +141,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | F-05 | Flaches Brot ohne Sauerteig erinnert Israel an den Auszug. Wie heisst es in 5. Mose: Königsbrot, Brot der Not oder Wanderbrot? | Brot der Not. Israel brach in grosser Eile auf. | 5Mo 16,3 |
 | F-06 | Das erste Bündel Ähren der Ernte kommt zum Priester. Was macht er damit: Suppe kochen, hin und her schwingen oder Vögel füttern? | Er schwingt es vor Gott hin und her. | 3Mo 23,10–11 |
 | F-07 | An Passa ist Sauerteig verboten. Und bei den zwei Broten sieben Wochen später, am Wochenfest: verboten, erlaubt oder Vorschrift? | Vorschrift. Diese beiden Brote werden mit Sauerteig gebacken. | 3Mo 23,17 |
+| F-15 | Menschen fasten, weil der Tempel zerstört ist. Was soll aus solchen Tagen einmal werden, sagt Sacharja: Markttage, Festtage oder Ruhetage? | Festtage, voll Jubel und Freude. | Sach 8,19 |
 | F-08 | Rosch Haschana ist heute das jüdische Neujahr. In welchem Monat steht dieser Tag bei Mose: im ersten, siebten oder zwölften? | Im siebten. Als erster Monat zählt dort einer im Frühling. | 3Mo 23,24 |
 | F-09 | Am Versöhnungstag geht Aaron in den innersten Raum des Heiligtums. Wovon hat er beide Hände voll: Goldstaub, Mehl oder duftendes Räucherpulver? | Räucherpulver. Auf der Glut wird daraus eine Wolke. | 3Mo 16,12–13 |
 | F-10 | Was schreibt 3. Mose für das Laubhüttenfest vor, und zwar sieben Tage lang: sich freuen, schweigen oder früh schlafen gehen? | Sich freuen. Palmzweige und schöne Früchte gehören auch dazu. | 3Mo 23,40 |

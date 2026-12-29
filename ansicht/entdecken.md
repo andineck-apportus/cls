@@ -17,7 +17,8 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 1,3–5; 1Mo 1,6–8; 1Mo 1,14–19; Ps 113,3 · `E-J02-T2-L01`
 
 - **Entdecken zu 1Mo 1,1–19:** Was kommt zuerst, das Licht oder die Sonne? _Das Licht_
-- **Beobachten:** Der Text nennt die Reihenfolge, erklärt sie aber nicht.
+- **Beobachten:** Der Text nennt die Reihenfolge, erklärt sie aber nicht. Tag und Nacht haben schon Namen, bevor von einer Sonne die Rede ist (1,5.16).
+- **Weiterdenken:** Wie stellst du dir dieses erste Licht vor?
 
 ## Das Meer bekommt eine Grenze
 
@@ -602,7 +603,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 1Kön 5,27–32; 1Kön 6,1–7; 1Kön 8,27–30; 1Kön 8,41–43 · `E-J12-T2-L02`
 
-- **Entdecken:** Was hört man laut 1Kön 6,7 auf der Baustelle nicht? _Hammer, Meissel, eisernes Werkzeug_
+- **Entdecken:** Salomo baut einen Tempel. Welche Geräusche hört man auf dieser Baustelle nicht? _Hammer, Meissel, eisernes Werkzeug_
 - **Damals:** Salomo holt 30 000 Männer zur Fronarbeit (5,27). Das heisst: Sie müssen für den König arbeiten, ob sie wollen oder nicht. Später gibt es wegen der schweren Arbeit Streit (12,4).
 - **Weiterdenken:** Salomo weiht ein Haus ein und fragt, ob Gott darin wohnen kann (8,27). Wozu dient es ihm dann?
 
@@ -965,7 +966,7 @@ Pred 1,1–3; Pred 2,11–15; Pred 2,24–26; Pred 9,2; Pred 12,1; Pred 12,13 ·
 
 Pred 3,1–15 · `E-J15-T4-L03`
 
-- **Entdecken:** Wie viele Gegensatzpaare zählt Pred 3,2–8? _Vierzehn_
+- **Entdecken:** Weinen und lachen, pflanzen und ausreissen: Wie viele solche Paare stehen in Prediger 3,2–8? _Vierzehn_
 - **Beobachten:** Die Liste nennt, was seine Zeit hat, auch Krieg und Hass. 3,11 sagt, Gott habe alles schön gemacht zu seiner Zeit, und der Mensch könne sein Werk nicht ergründen.
 - **Weiterdenken:** Welches Paar passt gerade zu deinem Leben, und bei welchem widersprichst du?
 

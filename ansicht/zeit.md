@@ -8,7 +8,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 _Zeit unbekannt_ · `ur`
 
-Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Dann füllen die Menschen die Erde mit Gewalt. Gott schickt eine grosse Flut und rettet Noah mit der Arche. Danach verspricht er: Nie wieder! Der Regenbogen ist das Zeichen dafür. (1Mo 1,31; 1Mo 6,11–22; 1Mo 9,11–15)
+Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Doch sie hören nicht auf ihn und müssen den Garten verlassen. Bald herrscht Gewalt. Gott schickt eine Flut und rettet Noah in einem Schiff, der Arche. Er verspricht: Nie wieder! Dafür steht der Regenbogen. (1Mo 1,31; 1Mo 3,23–24; 1Mo 6,11–22; 1Mo 9,11–15)
 
 - **Und sonst in der Welt:** Auch im alten Zweistromland, im heutigen Irak, erzählte man von einer grossen Flut und einem rettenden Schiff.
 - **Was offen ist:** Wann das war, sagt die Bibel nicht. Unter Juden wie unter Christen lesen die einen diese Kapitel als Bericht, die anderen als Erzählung in Bildern.
@@ -28,7 +28,7 @@ Gott ruft Abraham in ein fremdes Land und verspricht: Durch dich sollen alle Vö
 
 _Zeit umstritten, oft genannt: um 1250 v. Chr._ · `auszug`
 
-Aus der Familie ist das Volk Israel geworden. In Ägypten schuftet es in der Sklaverei. Gott schickt Mose und macht einen Weg durchs Meer. Am Berg Sinai schliesst er mit Israel einen Bund und gibt die Zehn Gebote. Vierzig Jahre Wüste folgen. (2Mo 1,7–14; 2Mo 14,21–22; 2Mo 20,1–17; 2Mo 24,7–8; 4Mo 14,33–34)
+Aus der Familie ist das Volk Israel geworden, in Ägypten versklavt. Gott schickt Mose und macht einen Weg durchs Meer. Am Berg Sinai schliesst er mit Israel einen Bund, ein Versprechen von beiden Seiten, und gibt die Zehn Gebote. Vierzig Jahre Wüste folgen. (2Mo 1,7–14; 2Mo 14,21–22; 2Mo 20,1–17; 2Mo 24,7–8; 4Mo 14,33–34)
 
 - **Und sonst in der Welt:** Ein Pharao liess um 1208 v. Chr. den Namen «Israel» in Stein hauen. Das ist der älteste sichere Beleg ausserhalb der Bibel.
 - **Was offen ist:** Genannt werden das 13. und das 15. Jahrhundert v. Chr. Einen direkten Beleg für den Auszug hat man ausserhalb der Bibel nicht gefunden.
@@ -41,7 +41,7 @@ _wohl vor 1050 v. Chr._ · `richter`
 Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Gegen die Völker dort führt es Krieg, nach dem Josuabuch auf Gottes Befehl. Später schickt Gott in der Not Menschen wie Debora und Gideon. Rut, Davids Urgrossmutter, sammelt bei Betlehem Ähren. (Jos 1,2–6; Jos 3,10–17; Jos 11,16–20; Ri 2,16–18; Rut 2,1–3; Rut 4,13–17)
 
 - **Und sonst in der Welt:** Um 1200 v. Chr. zerbrachen rund ums östliche Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.
-- **Was offen ist:** Wie Israel ins Land kam, ob auf einmal oder nach und nach, ist in der Forschung umstritten.
+- **Was offen ist:** Kam Israel auf einmal ins Land oder nach und nach? Oder lebte ein grosser Teil schon vorher dort? In der Forschung ist das umstritten.
 - **Hier einsteigen:** Durch den Jordan (Alter 9, `L-1MI2-03`), Gideon (Alter 9, `L-1MI2-09`), Rut und Boas (Alter 9, `L-1MI2-11`)
 
 ## 5. Saul, David und Salomo
@@ -56,11 +56,11 @@ Das Volk will einen König. Saul ist der erste. Dann kommt David, der Hirte mit 
 
 ## 6. Zwei Königreiche
 
-_etwa 930 bis 586 v. Chr._ · `zwei`
+_etwa 930 bis 586 v. Chr., im Norden nur bis um 722_ · `zwei`
 
 Das Reich zerbricht in zwei: Israel im Norden, Juda im Süden. Prophetinnen und Propheten wie Elija, Hulda und Jeremia reden im Namen Gottes. Sie warnen, und manche versprechen einen neuen Anfang. Assyrien erobert den Norden, später zerstört Babylon Jerusalem. (1Kön 12,16–20; 2Kön 17,5–6; 2Kön 22,14–20; Jer 31,31–34; 2Kön 25,8–11)
 
-- **Und sonst in der Welt:** Zuerst war Assyrien die stärkste Macht, dann Babylon. Assyrische Texte erzählen, wie König Sanherib gegen Jerusalem zog.
+- **Und sonst in der Welt:** Zuerst war Assyrien die stärkste Macht, dann Babylon. Assyrische Texte erzählen, wie König Sanherib 701 v. Chr. gegen Jerusalem zog. Dass er die Stadt eroberte, steht dort nicht.
 - **Was offen ist:** Bei einzelnen Königen gehen die Jahreszahlen je nach Berechnung ein wenig auseinander.
 - **Hier einsteigen:** Elijas Abschied (Alter 8, `L-2PR4-05`), Jona flieht (Alter 6, `L-2KI1-01`), Ein Buch wird im Tempel gefunden (Alter 6, `L-2KI1-03`)
 
@@ -71,7 +71,7 @@ _586 bis 538 v. Chr._ · `exil`
 Der Tempel ist zerstört. Viele Menschen aus Juda müssen in Babylon leben, weit weg von zu Hause. Dort hören sie: Gott hat euch nicht vergessen, er bringt euch zurück. Von dieser Zeit erzählen die Bücher Hesekiel und Daniel. (2Kön 25,8–12; Jer 29,10–14; Hes 1,1–3; Dan 1,1–6)
 
 - **Und sonst in der Welt:** Tontafeln aus Babylon verzeichnen Öl für den gefangenen König Jojachin und seine Söhne.
-- **Was offen ist:** Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon vorher wurden Menschen weggeführt. Wann das Buch Daniel geschrieben wurde, ist umstritten.
+- **Was offen ist:** Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon 597 v. Chr. führte Babylon König Jojachin und Tausende weg. Wann das Buch Daniel geschrieben wurde, ist umstritten.
 - **Hier einsteigen:** Daniel am Hof von Babel (Alter 5, `L-1KI1-08`), Daniel in der Löwengrube (Alter 5, `L-1KI1-11`), Das Feld voller Knochen (Alter 14, `L-2YT3-10`)
 
 ## 8. Zurück nach Hause
@@ -80,7 +80,7 @@ _ab 538 v. Chr._ · `rueckkehr`
 
 Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Immer öfter nennt man sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk. (Esra 1,1–4; Esra 6,14–15; Neh 6,15; Neh 8,1–8; Est 8,3–8)
 
-- **Und sonst in der Welt:** Das Perserreich reichte von Indien bis nach Afrika, wie auch das Buch Ester sagt (Est 1,1).
+- **Und sonst in der Welt:** Das Perserreich reichte von Indien bis nach Afrika (Est 1,1). Viele Juden blieben in Babylonien. Dort, im heutigen Irak, lebten jüdische Gemeinden bis ins 20. Jahrhundert.
 - **Was offen ist:** Ob Esra oder Nehemia zuerst nach Jerusalem kam, ist umstritten.
 - **Hier einsteigen:** Der Tempelbau beginnt, stockt und geht weiter (Alter 7, `L-1PR2-10`), Nehemia bittet den König (Alter 7, `L-1PR2-11`), Ester geht zum König (Alter 6, `L-2KI1-10`)
 
@@ -90,24 +90,24 @@ _etwa 400 bis 5 v. Chr._ · `zwischen`
 
 In vielen Bibeln springt die Geschichte über rund 400 Jahre. Juden leben in vielen Ländern und übersetzen ihre Schriften ins Griechische. Ein fremder König entweiht den Tempel. Später weihen Juden ihn neu: So entsteht Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie. (Joh 10,22–23; Joh 7,41–42; Lk 3,15; Apg 2,5–11)
 
-- **Und sonst in der Welt:** Zuerst erobert Alexander der Grosse das Land, später kommen die Römer. Chanukka feiern jüdische Familien bis heute.
+- **Und sonst in der Welt:** 332 v. Chr. erobert Alexander der Grosse das Land. Dann regiert rund achtzig Jahre eine jüdische Familie, die Hasmonäer. 63 v. Chr. kommen die Römer. Chanukka feiert man bis heute.
 - **Was offen ist:** Katholische und orthodoxe Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
 
 ## 10. Jesus
 
 _etwa 5 v. Chr. bis 30 n. Chr._ · `jesus`
 
-Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Sein Jünger Petrus sagt: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf. (Lk 2,1–21; Mt 4,23; Lk 15,1–2; Mk 8,27–30; Mk 15,16–37; Lk 24,1–7)
+Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Verachteten. Petrus nennt ihn den Messias. Er gebe sein Leben für viele, sagt Jesus. Pilatus lässt ihn kreuzigen. Am dritten Tag steht er vom Tod auf. (Lk 2,1–21; Mt 4,23; Lk 15,1–2; Mk 8,27–30; Mk 10,45; Mk 15,15; Mk 15,16–37; Lk 24,1–7)
 
-- **Und sonst in der Welt:** Das Land gehörte zum Römischen Reich. In Rom regierte Kaiser Augustus, nach ihm Tiberius.
-- **Was offen ist:** Jesus wurde wohl vor 4 v. Chr. geboren. Der Mönch, auf den unsere Jahreszählung zurückgeht, lag etwas daneben. Als Todesjahr nennt man meist 30 oder 33 n. Chr.
+- **Und sonst in der Welt:** Rom bestimmte über das Land. Zuerst regierte König Herodes für die Römer, später in Judäa ein Statthalter wie Pilatus. Kaiser war Augustus, nach ihm Tiberius.
+- **Was offen ist:** Jesus wurde wohl kurz vor 4 v. Chr. geboren, denn da starb König Herodes. Unsere Jahreszählung liegt etwas daneben. Als Todesjahr nennt man meist 30 oder 33 n. Chr.
 - **Hier einsteigen:** Geburt und Kindheit (Alter 10, `L-2MI1-02`), Der Vater und der jüngere Sohn (Alter 6, `L-2KI3-04`), Auf dem Weg nach Emmaus und zurück in Jerusalem (Alter 9, `L-1MI3-07`)
 
 ## 11. Die ersten Gemeinden
 
 _etwa 30 bis 100 n. Chr._ · `gemeinden`
 
-An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich in vielen Städten am Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch der Bibel erzählt von einer Welt ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Kol 4,15–16; Offb 21,1–4)
+An Pfingsten erfüllt Gottes Heiliger Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Gemeinden entstehen, Gruppen, die zusammen essen und beten. Bald kommen Menschen anderer Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
 
 - **Und sonst in der Welt:** Im Jahr 70 zerstörten römische Truppen Jerusalem und den Tempel. Das Judentum lebt weiter, in Synagogen und Familien, bis heute.
 - **Was offen ist:** Wann und von wem einzelne Briefe geschrieben wurden, ist zum Teil umstritten.

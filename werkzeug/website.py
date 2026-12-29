@@ -1,7 +1,7 @@
 """Baut aus inhalte/*.json und website/ die fertige Website nach dist/. Aufruf: python3 werkzeug/website.py"""
 import json, pathlib, re, shutil, unicodedata, urllib.parse
 from html import escape as h
-import abdeckung as AB, bibeltext as BT, lesepfade as LP, plan as PL, sammlungen as SA
+import abdeckung as AB, bibeltext as BT, lesepfade as LP, mitlesen as ML, plan as PL, sammlungen as SA
 W = pathlib.Path(__file__).resolve().parent.parent; Q = W / 'website'; Z = W / 'dist'
 lade = lambda n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8'))
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); CODE = list(BUCH)
@@ -16,9 +16,10 @@ GRUPPEN = [('mose', '1. bis 5. Mose', 0, 5),
            ('briefe', 'Apostelgeschichte, Briefe, Offenbarung', 43, 66)]
 START = 'F-001'   # Frage, die ohne Skript auf der Startseite steht; sonst zieht website/skript.js zufällig aus allen (fragen.json)
 # Entdecken: je Teil der Bibel eine Frage aus einem Impuls (Titel, Frage)
-FELDER = [('Müde Arme', 'Worauf sitzt Mose, als ihm die Arme schwer werden?'), ('Ein Haus für Gott', 'Was hört man laut 1Kön 6,7 auf der Baustelle nicht?'), ('Alles hat seine Zeit', 'Wie viele Gegensatzpaare zählt Pred 3,2–8?'),
+FELDER = [('Müde Arme', 'Worauf sitzt Mose, als ihm die Arme schwer werden?'), ('Ein Haus für Gott', 'Salomo baut einen Tempel. Welche Geräusche hört man auf dieser Baustelle nicht?'), ('Alles hat seine Zeit', 'Weinen und lachen, pflanzen und ausreissen: Wie viele solche Paare stehen in Prediger 3,2–8?'),
           ('Jeremia in der Zisterne', 'Womit schützt Ebed-Melech Jeremias Arme vor den Seilen?'), ('Bartimäus', 'Was wirft Bartimäus weg, als Jesus ihn ruft?'), ('Zeltmacher in Korinth', 'Wer musste Rom verlassen und wohnt jetzt in Korinth?')]
-def ht(t): return re.sub(r'(?<!Ps )(?<!Psalm )(?<![\d,–])((?:Nummer )?(14[37]))\b(?!,\d|–)', r'<a href="tel:\2">\1</a>', nb(t))   # Hilfe für Kinder und Jugendliche (Schweiz): am Smartphone direkt anrufen
+def ht(t): return hilfe(t).replace('</a> (Schweiz, Tag und Nacht)', '</a> (Schweiz, Tag und Nacht, auch schriftlich: <a href="https://www.147.ch/">147.ch</a>)')
+def hilfe(t): return re.sub(r'(?<!Ps )(?<!Psalm )(?<![\d,–])((?:Nummer )?(14[237]))\b(?!,\d|–)', r'<a href="tel:\2">\1</a>', nb(t))   # Hilfe für Kinder und Jugendliche (Schweiz): am Smartphone direkt anrufen
 def nb(t): return re.sub(r'\b(?:\d?[A-ZÄÖÜ][a-zäöü]+ )?\d+,\d+(?:[–.]\d+)*(?:,\d+)?', lambda m: f'<span class="nb">{m[0]}</span>' if ' ' in m[0] or '–' in m[0] else m[0], h(t))   # Stellenangaben im Text nicht umbrechen
 TEIL = {'einstieg': 'Einstieg', 'entdecken': 'Entdecken', 'beobachten': 'Beobachten', 'damals': 'Damals', 'weiterdenken': 'Weiterdenken', 'hinweis': 'Gut zu wissen'}
 ZEICHEN = re.sub(r' (role|aria-label|fill)="[^"]*"', '', (Q / 'schriftzug.svg').read_text(encoding='utf-8').strip()).replace('<svg', '<svg aria-hidden="true"')
@@ -44,26 +45,26 @@ KNOPF = '<button class="ansicht" type="button" aria-label="Ansicht wechseln"><sv
 POST = 'team@clslife.org'
 def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
     """kopf = Inhalt im Magenta-Feld unter der Navigation"""
-    r = '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('leseplan', 'Leseplan'), ('lesepfade', 'Lesepfade'), ('entdecken', 'Entdecken'), ('raten', 'Raten'), ('welt', 'Welt')))
+    r = '/' if pfad == '404.html' else '../' * pfad.count('/'); nav = ''.join(f'<a href="{r}{p}/"{" aria-current=page" if p == aktiv else ""}>{n}</a>' for p, n in (('leseplan', 'Leseplan'), ('lesepfade', 'Lesepfade'), ('entdecken', 'Entdecken'), ('raten', 'Raten'), ('welt', 'Welt')))
     t = f'''<!doctype html>
 <html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(titel)}</title>
-<meta name="description" content="{h(beschreibung or 'Impulse, Leseplan und Lesepfade zur Bibel von der Christlichen Lebensschulung CLS.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067"><script>{ANSICHT}</script>
+<meta name="description" content="{h(beschreibung or 'Geschichten der Bibel zum Lesen, Raten und Weiterdenken, für jedes Alter und ohne Vorwissen.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067"><script>{ANSICHT}</script>
 <link rel="icon" href="{r}zeichen.svg" type="image/svg+xml"><link rel="stylesheet" href="{r}stil.css"></head><body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
 <div class="feld"><header class="kopf"><div class="innen"><a class="marke" href="{r or './'}" aria-label="CLS, zur Startseite">{ZEICHEN}<span>Christliche<br>Lebensschulung</span></a><nav aria-label="Hauptmenü">{nav}</nav>{KNOPF}</div></header>
 {kopf}</div>
 <main id="inhalt"{' class=leer' if not inhalt else ''}>{inhalt}</main>
-<footer class="fuss tief"><div class="innen"><div>{ZEICHEN}<p>Christliche Lebensschulung</p></div><div><p>Entwurf vom Dezember 2026. Die Inhalte sind am Bibeltext geprüft, aber noch nicht von einer Fachperson durchgesehen.</p><a href="{r}ueber/">Über uns</a><a href="mailto:{POST}">{POST}</a><a href="{r}impressum/">Impressum und Datenschutz</a><a href="https://levelbible.pages.dev/">Level Bible</a></div></div></footer>
+<footer class="fuss tief"><div class="innen"><div>{ZEICHEN}<p>Christliche Lebensschulung</p></div><div><p>Entwurf vom Dezember 2026. Die Inhalte sind am Bibeltext geprüft, aber noch nicht von einer Fachperson durchgesehen.</p><a href="{r}hilfe/">Hilfe holen: 147, 143, 142</a><a href="{r}ueber/">Über uns</a><a href="mailto:{POST}">{POST}</a><a href="{r}impressum/">Impressum und Datenschutz</a><a href="https://levelbible.pages.dev/">Level Bible</a></div></div></footer>
 <script src="{r}skript.js"></script></body></html>
 '''
-    p = Z / pfad / 'index.html' if pfad else Z / 'index.html'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t, encoding='utf-8')
+    p = Z / pfad if pfad.endswith('.html') else Z / pfad / 'index.html' if pfad else Z / 'index.html'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t, encoding='utf-8')
 def titel(ueber, h1, vor='', mehr='', klasse=''): return f'<div class="titel {klasse}"><div class="innen">{ueber}<h1>{h1}</h1>{f"<p class=vor>{vor}</p>" if vor else ""}{mehr}</div></div>'
 band = lambda x, k='': f'<section class="band {k}"><div class="innen">{x}</div></section>'
 
 def bauen():
     if Z.exists(): shutil.rmtree(Z)
     Z.mkdir(); shutil.copytree(Q / 'schriften', Z / 'schriften')
-    for n in ('stil.css', 'skript.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
+    for n in ('stil.css', 'skript.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
     (Z / 'zeichensatz.svg').write_text(PL.satz(), encoding='utf-8')
     E = lade('entdecken')['eintraege']; R = lade('leseplan')['reihen']; PF = lade('lesepfade'); KP = lade('kurzpfade')['pfade']; ALTER = sorted({r['alter'] for r in R}); PL.adressen(R, slug)
     for k in KP: k['slug'] = slug(k['titel'])
@@ -108,22 +109,22 @@ def bauen():
         assert any(x.get('frage') == frage for x in NACH[t]['teile']), f'Frage nicht gefunden: {frage}'
         felder += f'<li class="f{f}"><h3><a href="?teil={g[0]}">{g[1]}<span>{len(gruppe(g))} Impulse</span></a></h3><a class="gross" href="{NACH[t]["slug"]}/">{h(frage)}</a></li>'
     alle = [x for r in R for x in r['abschnitte']]; G = AB.stand(alle)
-    tueren = band('''<h2>Wo möchtest du anfangen?</h2><ul class="tueren"><li class="t1"><a href="leseplan/"><span class="bild"><svg><use href="zeichensatz.svg#kind"/></svg><svg><use href="zeichensatz.svg#buch"/></svg></span><b>Mit Kindern lesen</b><span>Raten, vorlesen, etwas daraus machen: Geschichten für jedes Alter von 0 bis 15.</span></a></li><li class="t2"><a href="lesepfade/"><span class="bild"><svg><use href="zeichensatz.svg#frage"/></svg><svg><use href="zeichensatz.svg#weg"/></svg></span><b>Einer Frage nachgehen</b><span>Wohin mit der Angst? Wer hält zu mir? Lesepfade für Jugendliche und Erwachsene.</span></a></li><li class="t4"><a href="welt/zeit/"><span class="bild"><svg><use href="zeichensatz.svg#tuer"/></svg><svg><use href="zeichensatz.svg#wegweiser"/></svg></span><b>Die Bibel kennenlernen</b><span>Die ganze Geschichte in elf Schritten. Du brauchst nichts zu wissen.</span></a></li></ul>''')
+    tueren = band('''<h2>Wo möchtest du anfangen?</h2><ul class="tueren"><li class="t1"><a href="leseplan/"><span class="bild"><svg><use href="zeichensatz.svg#kind"/></svg><svg><use href="zeichensatz.svg#buch"/></svg></span><b>Mit Kindern lesen</b><span>Raten, vorlesen, etwas daraus machen: Geschichten für jedes Alter von 0 bis 15.</span></a></li><li class="t2"><a href="lesepfade/"><span class="bild"><svg><use href="zeichensatz.svg#frage"/></svg><svg><use href="zeichensatz.svg#weg"/></svg></span><b>Einer Frage nachgehen</b><span>Wohin mit der Angst? Wer hält zu mir? Lesepfade für Jugendliche und Erwachsene.</span></a></li><li class="t4"><a href="welt/zeit/"><span class="bild"><svg><use href="zeichensatz.svg#tuer"/></svg><svg><use href="zeichensatz.svg#wegweiser"/></svg></span><b>Die Bibel kennenlernen</b><span>Die ganze Geschichte in elf Schritten. Du brauchst nichts zu wissen.</span></a></li></ul><form class="suchfeld" action="leseplan/" method="get"><label for="wonach">Suchst du etwas Bestimmtes?</label><input id="wonach" type="search" name="q" placeholder="Noah, Weihnachten, Angst"><button class="kn tanne">Suchen</button></form>''')
     inhalt = tueren + \
         (band(f'<h2>Hast du dich das auch schon gefragt?</h2><p class="vor">Lesepfade gehen einer Frage nach, von Geschichte zu Geschichte.</p>{LP.karten(KP[:8], "lesepfade/", "")}<p class="knopfzeile"><a class="kn voll" href="lesepfade/">Alle Lesepfade</a></p>') if KP else '') + \
-        band('''<h2>Was dasteht, und was offen bleibt</h2><div class="drei vier" style="margin-top:26px"><div><h3>Beim Text bleiben</h3><p>Die Antworten stehen im Bibeltext. Was wir von anderswo wissen, steht unter «Damals».</p></div><div><h3>Offen fragen</h3><p>«Weiterdenken» hat keine Lösung. Du darfst anders denken als die Person neben dir.</p></div><div><h3>Schwieriges zeigen</h3><p>Gericht, Gewalt und Wunder kommen vor. Lesen Kirchen einen Text verschieden, steht das ohne Wertung da.</p></div><div><h3>Frei bleiben</h3><p>Keine Anmeldung, keine Punkte, nichts zum Abliefern. Niemand wird gedrängt.</p></div></div>''', 'zart') + \
+        band('''<h2>Was dasteht, und was offen bleibt</h2><div class="drei vier" style="margin-top:26px"><div><h3>Beim Text bleiben</h3><p>Die Antworten stehen im Bibeltext. Was wir von anderswo wissen, steht unter «Damals».</p></div><div><h3>Offen fragen</h3><p>«Weiterdenken» hat keine Lösung. Du darfst anders denken als die Person neben dir.</p></div><div><h3>Schwieriges zeigen</h3><p>Gewalt, Strafen und Wunder kommen vor. Lesen Kirchen einen Text verschieden, steht das ohne Wertung da.</p></div><div><h3>Frei bleiben</h3><p>Keine Anmeldung, keine Punkte, nichts zum Abliefern. Niemand wird gedrängt.</p></div></div>''', 'zart') + \
         band(f'<h2>Beim Lesen hängen geblieben?</h2><p class="vor">Karten, Menschen, Zeiten und Bücher der Bibel. Von jedem Abschnitt im Leseplan führt ein Weg hierher und wieder zurück.</p>{WT.kacheln("welt/", "")}') + \
         band(f'''<div class="bibel">{AB.kasten_text(G, 'leseplan/')}{AB.feld(G)}</div>''', 'minze') + \
         band(f'''<div class="text"><h2>Wer sind wir?</h2><p>Die Christliche Lebensschulung CLS ist ein gemeinnütziger Verein aus Zürich. Wir möchten, dass Kinder, Jugendliche und Erwachsene die Bibel entdecken können, mit Freude und in ihrem Tempo.</p><p class="knopfzeile"><a class="kn voll" href="ueber/">Über uns</a></p></div>''')
-    seite('', 'CLS · Impulse und Lesepläne zur Bibel', inhalt, kopf=kopf)
+    seite('', 'Geschichten der Bibel: lesen, raten, weiterdenken · CLS', inhalt, kopf=kopf)
 
     # Entdecken: Übersicht
     ab = lambda e: f' · ab {e["ab"]} Jahren' if 'ab' in e else ''
     text = lambda e: ' '.join([e['titel'], *(s['text'] + ' ' + voll(s) for s in e['stellen']), *(t.get('text') or t['frage'] for t in e['teile'])])
-    liste = ''.join(f'<section class="gruppe" id="{g[0]}"><h2>{g[1]}</h2><ul class="impulse">' + ''.join(f'<li data-t="{h(text(e))}"><a href="{e["slug"]}/"><b>{h(e["titel"])}</b><span>{h(voll(e["stellen"][0]))}{ab(e)}</span></a></li>' for e in gruppe(g)) + '</ul></section>' for g in GRUPPEN)
+    liste = ''.join(f'<section class="gruppe klapp" id="{g[0]}"><details><summary><h2>{g[1]}</h2><span>{len(gruppe(g))}</span></summary><ul class="impulse">' + ''.join(f'<li data-t="{h(text(e))}"><a href="{e["slug"]}/"><b>{h(e["titel"])}</b><span>{h(voll(e["stellen"][0]))}{ab(e)}</span></a></li>' for e in gruppe(g)) + '</ul></details></section>' for g in GRUPPEN)
     wahl = '<button data-g="" aria-pressed="true">Alle</button>' + ''.join(f'<button data-g="{g[0]}" aria-pressed="false">{g[1]}</button>' for g in GRUPPEN)
-    seite('entdecken/', 'Entdecken · CLS', band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Ort oder Bibelbuch" aria-label="Impulse durchsuchen"><div class="wahl" role="group" aria-label="Teil der Bibel">{wahl}</div></div><p class="stand" id="stand" aria-live="polite">{len(E)} Impulse</p>{liste}') + f'<ul class="felder">{felder}</ul>', 'entdecken',
-          kopf=titel('', 'Entdecken', f'{len(E)} Impulse in der Reihenfolge der Bibel. Lies zuerst den Abschnitt, dann den Impuls.'))
+    seite('entdecken/', 'Entdecken · CLS', f'<ul class="felder">{felder}</ul>' + band(f'<div class="suche" hidden><input id="suche" type="search" placeholder="Suchen: Name, Ort oder Bibelbuch" aria-label="Impulse durchsuchen"><div class="wahl" role="group" aria-label="Teil der Bibel">{wahl}</div></div><p class="stand" id="stand" aria-live="polite">{len(E)} Impulse</p>{liste}'), 'entdecken',
+          kopf=titel('', 'Entdecken', f'{len(E)} kurze Fragen und Beobachtungen zu Geschichten der Bibel. Such dir einen Titel aus. Was du zuerst lesen kannst, steht auf jeder Seite.'))
     # Entdecken: jeder Impuls
     for i, e in enumerate(E):
         def teil(t):
@@ -145,12 +146,12 @@ def bauen():
           kopf=titel('', 'Leseplan', f'{zahl} Bibelabschnitte in {len(R)} Reihen, jeder mit einem Rätsel, einem Vers zum Mitnehmen und einer Idee, was man daraus machen kann. Das Alter ist ein Vorschlag.', f'<div class="alter">{stufen("")}</div>', 'mit'))
     # Leseplan: jedes Alter und jeder Abschnitt, Rätselrunde
     WZ = dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht, TEIL=TEIL, streifen=WT.KO.streifen)
-    PL.bauen(R, G, ALTER, stufen, {**WZ, 'abend': lade('leseplan')['heute_abend'], 'hier': lambda x, T=BT.lade(): BT.hier(x, T, verse, voll), 'abendzeile': lambda x, T=BT.lade(): f'{len(set().union(*map(verse, x["stellen"])))} Verse · ' + ('Text auf der Seite' if BT.da(x, T, verse) else 'in der Lutherbibel')}); PL.raten(fr, R, WZ)
+    PL.bauen(R, G, ALTER, stufen, {**WZ, 'verse': verse, 'kurzpfad': {k['id']: k for k in KP}, 'abend': lade('leseplan')['heute_abend'], 'hier': lambda x, s, T=BT.lade(): BT.hier(x, T, verse, voll, s), 'abendzeile': lambda x, T=BT.lade(): f'{len(set().union(*map(verse, x.get("kern", x)["stellen"])))} Verse · ' + ('Text auf der Seite' if BT.da(x, T, verse) else 'in der Lutherbibel')}); PL.raten(fr, R, WZ)
     # Suche über alle Abschnitte und Lesepfade: Titel, Unterzeile, Adresse, Namen mit Kapiteln («Psalmen 23»), Inhalt
     def kapitel(s):
         t = s['text'].split(' ', 1)[1]; n = NAME[buch(s)]; return [n, *(f'{n} {k}' for k in dict.fromkeys(re.findall(r'(\d+),', t) if ',' in t else re.findall(r'\d+', t) if len(BUCH[buch(s)]['verse']) > 1 else ['1']))]
     def zeile(x): return [x['titel'], '; '.join(s['text'] for s in x['stellen'][:2]) + (' …' if len(x['stellen']) > 2 else '') + f" · Alter {x['reihe']['alter']}", x['adr'][len('leseplan/'):], ' | '.join(dict.fromkeys([*(k for s in x['stellen'] for k in kapitel(s)), *(p['name'] for p in x['wer']), *(o for o, *_ in x['wo'])])), re.sub(r'\[\[.*?\]\]', '', x['inhalt'])]
-    (Z / 'leseplan.json').write_text(json.dumps([*map(zeile, alle), *([k['titel'], 'Lesepfad · ' + k['kurz'], f"../lesepfade/{k['slug']}/", '', k['kurz']] for k in KP)], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (Z / 'leseplan.json').write_text(json.dumps([*map(zeile, alle), *([k['titel'], 'Lesepfad · ' + k['kurz'], f"../lesepfade/{k['slug']}/", '', k['kurz']] for k in KP), *WT.suchzeilen()], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     # Leseplan: Abdeckung der Bibel
     seite('leseplan/abdeckung/', 'Abdeckung der Bibel · CLS', AB.seite(R, G, NAME, [g[:4] for g in GRUPPEN], band, WT.KO.B), 'leseplan', 'Welche Kapitel der Bibel der CLS-Leseplan von 0 bis 15 Jahren abdeckt',
           titel('<a class="ort" href="../">Leseplan</a>', 'Wie viel Bibel ist das?', '', AB.regler(R), 'mit'))
@@ -161,17 +162,34 @@ def bauen():
     # Lesepfade
     LP.kurz_bauen(KP, WZ); LP.bauen(PF, WZ, KP)
 
+    # Rückmeldungen für Eingeladene
+    ML.bauen(lade('mitlesen'), WZ)
+
+    # Hilfe: von jeder Seite aus mit einem Tipp erreichbar. Nummern geprüft am 29. Dezember 2026, Belege in QUELLEN.md
+    seite('hilfe/', 'Hilfe holen · CLS', band(f'''<div class="text hilfe"><h2>Schweiz</h2><ul class="nummern">
+<li><a href="tel:147">147</a><div><b>Für Kinder und Jugendliche</b><p>Pro Juventute. Telefon, WhatsApp und Mail, Tag und Nacht, kostenlos und vertraulich. <a href="https://www.147.ch/">147.ch</a></p></div></li>
+<li><a href="tel:143">143</a><div><b>Für Erwachsene</b><p>Die Dargebotene Hand. Telefon Tag und Nacht, ohne deinen Namen. Dazu Chat und Mail. <a href="https://www.143.ch/">143.ch</a></p></div></li>
+<li><a href="tel:142">142</a><div><b>Wenn dir jemand Gewalt antut</b><p>Opferhilfe, Tag und Nacht, kostenlos und vertraulich. Auch für Angehörige.</p></div></li>
+<li><a href="tel:117">117</a><div><b>Bist du jetzt in Gefahr?</b><p>Polizei: 117. Ambulanz: <a href="tel:144">144</a>.</p></div></li></ul>
+<h2>Österreich und Deutschland</h2><p>In Österreich erreichst du unter <a href="tel:147">147</a> Rat auf Draht, Tag und Nacht. In Deutschland hilft das Kinder- und Jugendtelefon <a href="tel:116111">116 111</a>, Montag bis Samstag am Nachmittag.</p>
+<h2>Gut zu wissen</h2><p>Was dir jemand antut, ist nie deine Schuld.</p><p>Erzähl es einem Menschen, dem du vertraust. Glaubt dir die erste Person nicht, sag es der nächsten. Das gilt auch, wenn es jemand aus der Familie oder aus der Kirche ist.</p></div>'''), 'hilfe', 'Telefonnummern für Kinder, Jugendliche und Erwachsene, wenn es dir nicht gut geht', titel('', 'Hilfe holen', 'Du musst nicht wissen, ob es schlimm genug ist. Ruf einfach an.'))
+    # Wenn Kinder fragen: verlinkt von jedem Alter bis 9
+    KF = lade('kinderfragen'); seite('kinderfragen/', 'Wenn Kinder fragen · CLS', band(f'<div class="text"><p>{h(KF["vorspann"])}</p><div class="faecher">' + ''.join(PL.fach(h(x['frage']), ''.join(f'<p>{ht(t)}</p>' for t in x['antwort']) + (f'<p class="im">Dazu lesen: ' + ', '.join(f'<a href="../{WT.KO.ab[i][1]["adr"]}">{h(WT.KO.ab[i][1]["titel"])}</a>' for i in x['lesen']) + '</p>' if x.get('lesen') else ''), 'frag') for x in KF['fragen']) + f'</div><p>{ht(KF["schluss"])}</p></div>'), 'leseplan', 'Acht grosse Kinderfragen beim Bibellesen und was Erwachsene dazu sagen können',
+          titel('<a class="ort" href="../leseplan/">Leseplan</a>', 'Wenn Kinder fragen', '«Das weiss ich nicht» ist eine gute Antwort. «Was denkst du?» auch.'))
+    # Seite für falsche Adressen: Sie erscheint unter jeder Adresse, darum absolute Pfade
+    seite('404.html', 'Seite nicht gefunden · CLS', band('<form class="text suchfeld" action="/leseplan/" method="get"><h2>Vielleicht findest du es hier</h2><input type="search" name="q" placeholder="Noah, Weihnachten, Angst" aria-label="Suchen"><button class="kn voll">Suchen</button></form>') + band('<ul class="tueren"><li class="t1"><a href="/leseplan/"><b>Leseplan</b><span>Geschichten für jedes Alter von 0 bis 15.</span></a></li><li class="t2"><a href="/lesepfade/"><b>Lesepfade</b><span>Einer Frage durch die Bibel nachgehen.</span></a></li><li class="t4"><a href="/"><b>Startseite</b><span>Von vorne anfangen.</span></a></li></ul>', 'zart'), kopf=titel('', 'Diese Seite gibt es nicht', 'Vielleicht ist die Adresse vertippt, oder die Seite heisst jetzt anders.'))
+
     # Über uns
     fach = lambda t, x: f'<details class="fach"><summary>{t}</summary>{x}</details>'
     seite('ueber/', 'Über uns · CLS', band(f'''<div class="text"><h2>Wer wir sind</h2><p>Die Christliche Lebensschulung CLS ist ein gemeinnütziger Verein mit Sitz in Zürich. Wir laden dazu ein, die Bibel kennenzulernen: Familien, Gruppen und alle, die neugierig sind. Hier findest du Geschichten, Fragen und Rätsel für jedes Alter.</p>
 <p>Darin steckt viel Arbeit und Herzblut. Seit den 1990er-Jahren überlegen Menschen bei uns, wie man die ganze Bibel so weitergibt, dass Kinder und Jugendliche sie verstehen und Freude daran haben.</p>
 <p>Unser Angebot ist kostenlos und steht allen offen, egal woher jemand kommt oder was jemand glaubt.</p>
-<h2>Worauf wir achten</h2><ul><li>Wir geben wieder, was im Bibeltext steht, und nennen die Stelle.</li><li>Fragen dürfen offen bleiben. Niemand muss eine bestimmte Antwort finden.</li><li>Schwieriges kommt vor, ohne dass wir es ausmalen.</li><li>Verstehen Kirchen einen Text verschieden, steht das ohne Wertung da.</li><li>Niemand wird zu etwas gedrängt.</li><li>Es soll Freude machen. Darum gibt es keine Punkte, keine Abzeichen und nichts zum Abliefern.</li></ul></div>''') +
+<h2>Worauf wir achten</h2><ul><li>Wir geben wieder, was im Bibeltext steht, und nennen die Stelle.</li><li>Fragen dürfen offen bleiben. Niemand muss eine bestimmte Antwort finden.</li><li>Schwieriges kommt vor, ohne dass wir es ausmalen.</li><li>Verstehen Kirchen einen Text verschieden, steht das ohne Wertung da.</li><li>Niemand wird zu etwas gedrängt.</li><li>Es soll Freude machen.</li></ul></div>''') +
         band(f'''<div class="text" id="kontakt"><h2>Schreib uns</h2><p>Hast du eine Frage, eine Idee oder einen Fehler gefunden? Wir freuen uns über jede Nachricht.</p><p class="knopfzeile"><a class="kn tanne" href="mailto:{POST}">{POST}</a></p></div>''', 'minze') +
         band('''<div class="text"><h2>Mehr über diese Website</h2><div class="faecher">''' +
             fach('Der Leseplan', '''<p>Der <a href="../leseplan/">Leseplan</a> begleitet Kinder und Jugendliche von 0 bis 15 Jahren durch die Bibel. Jedes Alter hat seine Auswahl. Manche Geschichte kommt später wieder, dann mit neuen Fragen. Zusammen kommen alle 66 Bücher vor, wie die <a href="../leseplan/abdeckung/">Abdeckung der Bibel</a> zeigt.</p>''') +
-            fach('Wie wir prüfen', '''<p>Jeder Text wird mit dem Bibeltext verglichen. Danach lesen wir ihn aus mehreren Blickwinkeln. Drei passen auf: Stimmt er theologisch? Kann ein Kind in diesem Alter etwas damit anfangen? Würde eine Mutter ihn heute Abend mit ihrem Kind lesen? Zwei machen Lust: Will ein Kind wissen, wie es weitergeht? Und was würde eine gute Erzählerin noch aus der Geschichte hervorholen? Beim Aufbau der Seiten fragen wir auch: Findet sich jemand zurecht, der die Bibel nicht kennt?</p><p>Fachpersonen und Familien haben noch nicht mitgelesen. Angaben unter «Damals» stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen, noch nicht auf einzelne Quellen.</p>''') +
-            fach('Der Bibeltext', '''<p>Die Verse zum Mitnehmen und die Bibeltexte auf der Seite sind unsere eigene Übertragung aus dem Hebräischen und Griechischen, für die schon übersetzten Bücher die von Level Bible. Wo im Urtext der Gottesname steht, schreiben wir «der HERR».</p><p>Andere Stellen öffnen sich in <a href="https://levelbible.pages.dev/">Level Bible</a>, wenn das Buch dort schon übersetzt ist, sonst in der Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>. Gezählt wird wie in der Lutherbibel.</p>''') +
+            fach('Wie wir prüfen', '''<p>Jeder Text wird mit dem Bibeltext verglichen. Danach stellen wir uns Fragen aus verschiedenen Blickwinkeln: Steht das so im Text? Stimmt die Geschichte dahinter? Kann ein Kind in diesem Alter etwas damit anfangen? Macht es Freude, oder macht es Angst? Reden wir mit Achtung über das Judentum? Findet sich zurecht, wer die Bibel nicht kennt?</p><p>Fachpersonen und Familien haben noch nicht mitgelesen. Angaben unter «Damals» stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen; einzelne Quellen sind erst zum Teil nachgeprüft.</p>''') +
+            fach('Der Bibeltext', '''<p>Die Verse zum Mitnehmen und die Bibeltexte auf der Seite sind unsere eigene Übertragung aus dem Hebräischen und Griechischen, für die schon übersetzten Bücher die von Level Bible. Wo im Urtext der Gottesname steht, schreiben wir «der HERR».</p><p><a href="https://levelbible.pages.dev/">Level Bible</a> ist eine kostenlose Bibel-App im Aufbau, mit einer eigenen, neuen Übersetzung. Andere Stellen öffnen sich dort, wenn das Buch schon übersetzt ist, sonst in der Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>. Gezählt wird wie in der Lutherbibel.</p>''') +
             fach('Karten, Zeiten und Zeichen', '''<p>Der Bereich <a href="../welt/">Welt</a> hilft, wenn beim Lesen eine Frage auftaucht. Die Karten haben wir selbst gezeichnet. Bei Jahreszahlen steht dabei, was offen ist. Koordinaten: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY 4.0). Küsten, Flüsse und Seen: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (gemeinfrei).</p><p>Die meisten Zeichen stammen aus dem freien Symbolsatz <a href="https://lucide.dev/">Lucide</a> (ISC-Lizenz). Was dort fehlt, vom Schaf bis zur Arche, haben wir selbst gezeichnet. Die Schriften heissen <a href="https://github.com/googlefonts/literata">Literata</a> und <a href="https://github.com/erikdkennedy/figtree">Figtree</a> (SIL Open Font License).</p>''') + '</div></div>'), 'ueber',
         kopf=titel('', 'Über uns', 'Wir möchten, dass Kinder, Jugendliche und Erwachsene die Bibel entdecken können, mit Freude und in ihrem Tempo.'))
     # Impressum und Datenschutz: kurz, und nur was für diese Website stimmt. Kommt etwas dazu (Formular, Statistik, Spenden), hier nachführen
@@ -184,7 +202,8 @@ def bauen():
 <ul><li><b>Auf deinem Gerät:</b> Was ihr im Leseplan abhakt, welche Fragen schon dran waren und ob du hell oder dunkel liest, merkt sich nur dein Browser. Wir sehen es nicht. Es verschwindet, wenn du im Browser die Daten dieser Website löschst.</li>
 <li><b>Beim Aufrufen:</b> Die Website liegt bei Cloudflare, einem Anbieter aus den USA. Damit sie bei dir ankommt, verarbeitet Cloudflare technische Angaben wie deine IP-Adresse, auch ausserhalb der Schweiz.</li>
 <li><b>Bei Links:</b> Level Bible, bibleserver.com und andere verlinkte Seiten haben eigene Regeln.</li>
-<li><b>Wenn du uns schreibst:</b> Wir brauchen deine Angaben nur, um dir zu antworten.</li></ul>
+<li><b>Wenn du uns schreibst:</b> Wir brauchen deine Angaben nur, um dir zu antworten.</li>
+<li><b>Wenn wir dich zum Mitlesen eingeladen haben:</b> Wir speichern deine Rückmeldung, die Seite, zu der sie gehört, die Zeit und deinen Code. Deinen Namen speichern wir nicht dazu. Dein Browser merkt sich den Code. Die Datenbank liegt bei Cloudflare in der EU. Du kannst jede Rückmeldung selbst löschen.</li></ul>
 <p>Möchtest du wissen, was wir über dich gespeichert haben, oder soll es gelöscht werden? Schreib an <a href="mailto:{POST}">{POST}</a>.</p></div>'''), 'impressum', kopf=titel('', 'Impressum und Datenschutz'))
     # Die Website spricht mit Achtung von der Arbeit, auf der sie aufbaut: Was nicht übernommen ist, steht nur in docs/
     for f in [Z / 'index.html', *(Z / x / 'index.html' for x in ('ueber', 'entdecken', 'leseplan', 'lesepfade', 'raten', 'welt'))]:

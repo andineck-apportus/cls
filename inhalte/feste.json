@@ -5,7 +5,7 @@
  "eintraege": [
   {
    "id": "F-01",
-   "name": "Sabbat",
+   "name": "Sabbat (Schabbat)",
    "wann": {
     "text": "Der siebte Tag jeder Woche, unser Samstag",
     "stellen": [
@@ -266,7 +266,7 @@
   },
   {
    "id": "F-04",
-   "name": "Passa",
+   "name": "Passa (Pessach)",
    "wann": {
     "text": "Am Abend des 14. Tags im ersten Monat (März/April)",
     "stellen": [
@@ -363,7 +363,7 @@
     "brot",
     "tuer"
    ],
-   "heute": "Am ersten Abend essen viele Familien Mazza, flaches Brot, und bittere Kräuter. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten."
+   "heute": "Heute heisst das Fest Pessach. Am Sederabend essen viele Familien Mazza, flaches Brot, und bittere Kräuter, aber kein Passalamm mehr. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten."
   },
   {
    "id": "F-05",
@@ -455,7 +455,7 @@
     "kleid",
     "haus"
    ],
-   "heute": "Viele Familien putzen vorher das Haus, bis kein Krümel Gesäuertes mehr da ist. Sieben oder acht Tage lang gibt es dann Mazza statt Brot."
+   "heute": "Viele Familien putzen vorher das Haus, bis kein Krümel Gesäuertes mehr da ist. Sieben oder acht Tage lang gibt es dann Mazza statt Brot. Heute gehört diese Woche zu Pessach."
   },
   {
    "id": "F-06",
@@ -588,7 +588,50 @@
     "aehre",
     "feuer"
    ],
-   "heute": "In der Synagoge hören viele an diesem Fest die Zehn Gebote und das Buch Rut. Manche lernen die ganze Nacht. Daheim gibt es gern Käsekuchen."
+   "heute": "Heute ist Schawuot vor allem das Fest der Tora: Gott gab sie Israel am Sinai. In der Synagoge hören viele die Zehn Gebote und das Buch Rut. Manche lernen die ganze Nacht. Daheim gibt es gern Käsekuchen."
+  },
+  {
+   "id": "F-15",
+   "name": "Neunter Aw (Tischa beAw)",
+   "wann": {
+    "text": "Am neunten Tag im fünften Monat (Juli/August)",
+    "stellen": []
+   },
+   "was": {
+    "text": "Fasten und trauern",
+    "stellen": [
+     {
+      "text": "Sach 7,3–5",
+      "usfm": "ZEC.7.3-ZEC.7.5"
+     }
+    ]
+   },
+   "wozu": {
+    "text": "Erinnerung an die Zerstörung des Tempels. Die Babylonier verbrennen ihn im fünften Monat. Später legt man auch die zweite Zerstörung, durch die Römer, auf diesen Tag.",
+    "stellen": [
+     {
+      "text": "2Kön 25,8–9",
+      "usfm": "2KI.25.8-2KI.25.9"
+     },
+     {
+      "text": "Jer 52,12–13",
+      "usfm": "JER.52.12-JER.52.13"
+     }
+    ]
+   },
+   "heute": "Viele jüdische Menschen essen und trinken einen Tag lang nichts. In der Synagoge sitzt man am Boden und hört die Klagelieder.",
+   "hinweis": "Die Bibel nennt den siebten und den zehnten Tag (2Kön 25,8; Jer 52,12). Der neunte ist jüdische Überlieferung.",
+   "frage": "Menschen fasten, weil der Tempel zerstört ist. Was soll aus solchen Tagen einmal werden, sagt Sacharja: Markttage, Festtage oder Ruhetage?",
+   "antwort": "Festtage, voll Jubel und Freude.",
+   "fragestelle": {
+    "text": "Sach 8,19",
+    "usfm": "ZEC.8.19"
+   },
+   "zeichen": [
+    "tempel",
+    "feuer",
+    "trauer"
+   ]
   },
   {
    "id": "F-08",
@@ -724,7 +767,7 @@
     "hand",
     "kleid"
    ],
-   "heute": "Jom Kippur ist für viele der wichtigste Tag im Jahr. Sie fasten etwa fünfundzwanzig Stunden und beten in der Synagoge. Vorher bittet man einander um Verzeihung."
+   "heute": "Jom Kippur ist für viele der wichtigste Tag im Jahr. Sie fasten etwa fünfundzwanzig Stunden, Kinder und Kranke nicht, und beten in der Synagoge. Vorher bittet man einander um Verzeihung."
   },
   {
    "id": "F-10",
@@ -812,7 +855,7 @@
     "blatt",
     "traube"
    ],
-   "heute": "An Sukkot bauen viele Familien im Garten, im Hof oder auf dem Balkon eine Laubhütte und essen darin. Durch das Dach aus Zweigen sieht man die Sterne."
+   "heute": "An Sukkot bauen viele Familien im Garten, im Hof oder auf dem Balkon eine Laubhütte und essen darin. Durch das Dach aus Zweigen sieht man die Sterne. Zum Fest gehören ein Strauss mit Palmzweig und eine Zitrusfrucht."
   },
   {
    "id": "F-11",
@@ -1023,7 +1066,7 @@
     "tempel",
     "harfe"
    ],
-   "heute": "Acht Abende lang zünden viele Familien am Leuchter jeden Abend eine Kerze mehr an. Kinder spielen mit dem Kreisel, und es gibt in Öl Gebackenes."
+   "heute": "Acht Abende lang zünden viele Familien jeden Abend eine Kerze mehr an. Sie erzählen von einem Krug Öl im Tempel, der für einen Tag reichte und acht Tage brannte. Darum gibt es in Öl Gebackenes. Kinder spielen mit dem Kreisel."
   }
  ]
 }

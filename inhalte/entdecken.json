@@ -85,7 +85,11 @@
     },
     {
      "art": "beobachten",
-     "text": "Der Text nennt die Reihenfolge, erklärt sie aber nicht."
+     "text": "Der Text nennt die Reihenfolge, erklärt sie aber nicht. Tag und Nacht haben schon Namen, bevor von einer Sonne die Rede ist (1,5.16)."
+    },
+    {
+     "art": "weiterdenken",
+     "text": "Wie stellst du dir dieses erste Licht vor?"
     }
    ]
   },
@@ -2522,7 +2526,7 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Was hört man laut 1Kön 6,7 auf der Baustelle nicht?",
+     "frage": "Salomo baut einen Tempel. Welche Geräusche hört man auf dieser Baustelle nicht?",
      "antwort": "Hammer, Meissel, eisernes Werkzeug"
     },
     {
@@ -3950,7 +3954,7 @@
    "teile": [
     {
      "art": "entdecken",
-     "frage": "Wie viele Gegensatzpaare zählt Pred 3,2–8?",
+     "frage": "Weinen und lachen, pflanzen und ausreissen: Wie viele solche Paare stehen in Prediger 3,2–8?",
      "antwort": "Vierzehn"
     },
     {

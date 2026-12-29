@@ -12,11 +12,15 @@
     "regenbogen",
     "haeuser"
    ],
-   "text": "Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Dann füllen die Menschen die Erde mit Gewalt. Gott schickt eine grosse Flut und rettet Noah mit der Arche. Danach verspricht er: Nie wieder! Der Regenbogen ist das Zeichen dafür.",
+   "text": "Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Doch sie hören nicht auf ihn und müssen den Garten verlassen. Bald herrscht Gewalt. Gott schickt eine Flut und rettet Noah in einem Schiff, der Arche. Er verspricht: Nie wieder! Dafür steht der Regenbogen.",
    "stellen": [
     {
      "text": "1Mo 1,31",
      "usfm": "GEN.1.31"
+    },
+    {
+     "text": "1Mo 3,23–24",
+     "usfm": "GEN.3.23-GEN.3.24"
     },
     {
      "text": "1Mo 6,11–22",
@@ -80,7 +84,7 @@
     "tafeln",
     "wolke"
    ],
-   "text": "Aus der Familie ist das Volk Israel geworden. In Ägypten schuftet es in der Sklaverei. Gott schickt Mose und macht einen Weg durchs Meer. Am Berg Sinai schliesst er mit Israel einen Bund und gibt die Zehn Gebote. Vierzig Jahre Wüste folgen.",
+   "text": "Aus der Familie ist das Volk Israel geworden, in Ägypten versklavt. Gott schickt Mose und macht einen Weg durchs Meer. Am Berg Sinai schliesst er mit Israel einen Bund, ein Versprechen von beiden Seiten, und gibt die Zehn Gebote. Vierzig Jahre Wüste folgen.",
    "stellen": [
     {
      "text": "2Mo 1,7–14",
@@ -148,7 +152,7 @@
     }
    ],
    "welt": "Um 1200 v. Chr. zerbrachen rund ums östliche Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.",
-   "offen": "Wie Israel ins Land kam, ob auf einmal oder nach und nach, ist in der Forschung umstritten.",
+   "offen": "Kam Israel auf einmal ins Land oder nach und nach? Oder lebte ein grosser Teil schon vorher dort? In der Forschung ist das umstritten.",
    "einstieg": [
     "L-1MI2-03",
     "L-1MI2-09",
@@ -198,7 +202,7 @@
   {
    "id": "zwei",
    "titel": "Zwei Königreiche",
-   "wann": "etwa 930 bis 586 v. Chr.",
+   "wann": "etwa 930 bis 586 v. Chr., im Norden nur bis um 722",
    "zeichen": [
     "waage",
     "reden",
@@ -227,7 +231,7 @@
      "usfm": "2KI.25.8-2KI.25.11"
     }
    ],
-   "welt": "Zuerst war Assyrien die stärkste Macht, dann Babylon. Assyrische Texte erzählen, wie König Sanherib gegen Jerusalem zog.",
+   "welt": "Zuerst war Assyrien die stärkste Macht, dann Babylon. Assyrische Texte erzählen, wie König Sanherib 701 v. Chr. gegen Jerusalem zog. Dass er die Stadt eroberte, steht dort nicht.",
    "offen": "Bei einzelnen Königen gehen die Jahreszahlen je nach Berechnung ein wenig auseinander.",
    "einstieg": [
     "L-2PR4-05",
@@ -264,7 +268,7 @@
     }
    ],
    "welt": "Tontafeln aus Babylon verzeichnen Öl für den gefangenen König Jojachin und seine Söhne.",
-   "offen": "Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon vorher wurden Menschen weggeführt. Wann das Buch Daniel geschrieben wurde, ist umstritten.",
+   "offen": "Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon 597 v. Chr. führte Babylon König Jojachin und Tausende weg. Wann das Buch Daniel geschrieben wurde, ist umstritten.",
    "einstieg": [
     "L-1KI1-08",
     "L-1KI1-11",
@@ -303,7 +307,7 @@
      "usfm": "EST.8.3-EST.8.8"
     }
    ],
-   "welt": "Das Perserreich reichte von Indien bis nach Afrika, wie auch das Buch Ester sagt (Est 1,1).",
+   "welt": "Das Perserreich reichte von Indien bis nach Afrika (Est 1,1). Viele Juden blieben in Babylonien. Dort, im heutigen Irak, lebten jüdische Gemeinden bis ins 20. Jahrhundert.",
    "offen": "Ob Esra oder Nehemia zuerst nach Jerusalem kam, ist umstritten.",
    "einstieg": [
     "L-1PR2-10",
@@ -339,7 +343,7 @@
      "usfm": "ACT.2.5-ACT.2.11"
     }
    ],
-   "welt": "Zuerst erobert Alexander der Grosse das Land, später kommen die Römer. Chanukka feiern jüdische Familien bis heute.",
+   "welt": "332 v. Chr. erobert Alexander der Grosse das Land. Dann regiert rund achtzig Jahre eine jüdische Familie, die Hasmonäer. 63 v. Chr. kommen die Römer. Chanukka feiert man bis heute.",
    "offen": "Katholische und orthodoxe Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.",
    "einstieg": []
   },
@@ -352,7 +356,7 @@
     "boot",
     "brot"
    ],
-   "text": "Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Menschen, über die andere schimpfen. Sein Jünger Petrus sagt: Du bist der Messias. Römische Soldaten kreuzigen ihn. Am dritten Tag steht er vom Tod auf.",
+   "text": "Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Gottes, heilt Kranke und isst mit Verachteten. Petrus nennt ihn den Messias. Er gebe sein Leben für viele, sagt Jesus. Pilatus lässt ihn kreuzigen. Am dritten Tag steht er vom Tod auf.",
    "stellen": [
     {
      "text": "Lk 2,1–21",
@@ -371,6 +375,14 @@
      "usfm": "MRK.8.27-MRK.8.30"
     },
     {
+     "text": "Mk 10,45",
+     "usfm": "MRK.10.45"
+    },
+    {
+     "text": "Mk 15,15",
+     "usfm": "MRK.15.15"
+    },
+    {
      "text": "Mk 15,16–37",
      "usfm": "MRK.15.16-MRK.15.37"
     },
@@ -379,8 +391,8 @@
      "usfm": "LUK.24.1-LUK.24.7"
     }
    ],
-   "welt": "Das Land gehörte zum Römischen Reich. In Rom regierte Kaiser Augustus, nach ihm Tiberius.",
-   "offen": "Jesus wurde wohl vor 4 v. Chr. geboren. Der Mönch, auf den unsere Jahreszählung zurückgeht, lag etwas daneben. Als Todesjahr nennt man meist 30 oder 33 n. Chr.",
+   "welt": "Rom bestimmte über das Land. Zuerst regierte König Herodes für die Römer, später in Judäa ein Statthalter wie Pilatus. Kaiser war Augustus, nach ihm Tiberius.",
+   "offen": "Jesus wurde wohl kurz vor 4 v. Chr. geboren, denn da starb König Herodes. Unsere Jahreszählung liegt etwas daneben. Als Todesjahr nennt man meist 30 oder 33 n. Chr.",
    "einstieg": [
     "L-2MI1-02",
     "L-2KI3-04",
@@ -396,7 +408,7 @@
     "schiff",
     "brief"
    ],
-   "text": "An Pfingsten erfüllt der Heilige Geist die Jünger, und sie sagen: Jesus ist auferstanden. Bald treffen sich in vielen Städten am Mittelmeer Christen in Häusern, essen miteinander und beten. Paulus reist und schreibt Briefe. Das letzte Buch der Bibel erzählt von einer Welt ohne Tränen.",
+   "text": "An Pfingsten erfüllt Gottes Heiliger Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Gemeinden entstehen, Gruppen, die zusammen essen und beten. Bald kommen Menschen anderer Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen.",
    "stellen": [
     {
      "text": "Apg 2,1–4",
@@ -405,6 +417,10 @@
     {
      "text": "Apg 2,32–47",
      "usfm": "ACT.2.32-ACT.2.47"
+    },
+    {
+     "text": "Apg 10,44–48",
+     "usfm": "ACT.10.44-ACT.10.48"
     },
     {
      "text": "Kol 4,15–16",

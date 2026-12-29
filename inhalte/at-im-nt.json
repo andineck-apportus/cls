@@ -577,7 +577,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Stein, über den man stolpert",
    "art": "Zitat",
-   "erklaerung": "Der erste Petrusbrief und Paulus zitieren Jesajas Worte vom Stein: Den einen gibt er Halt, andere stolpern.",
+   "erklaerung": "Bei Jesaja kann Gott selbst zum Stein werden, über den Israel stolpert. Und er legt in Jerusalem einen festen Grundstein: Wer vertraut, hat Halt. Paulus und der erste Petrusbrief beziehen beides auf Jesus.",
    "nt": [
     {
      "text": "Röm 9,32–33",
@@ -597,7 +597,8 @@
      "text": "Jes 28,16",
      "usfm": "ISA.28.16"
     }
-   ]
+   ],
+   "hinweis": "Bei Paulus stolpern Menschen aus seinem eigenen Volk. Er fragt später: Sind sie gestolpert, damit sie fallen? Auf keinen Fall (Röm 11,11)."
   },
   {
    "id": "A-031",
@@ -774,7 +775,7 @@
      "usfm": "ISA.7.14"
     }
    ],
-   "hinweis": "Im hebräischen Text steht «junge Frau», in der griechischen Übersetzung «Jungfrau». Jesaja redet dort mit König Ahas."
+   "hinweis": "Im hebräischen Text steht «junge Frau», in der griechischen Übersetzung «Jungfrau». Für König Ahas heisst das Zeichen: Bevor das Kind Gut und Böse unterscheidet, ist die Gefahr durch zwei feindliche Könige vorbei (Jes 7,16)."
   },
   {
    "id": "A-042",
@@ -1115,7 +1116,8 @@
      "text": "2Mo 34,27",
      "usfm": "EXO.34.27"
     }
-   ]
+   ],
+   "hinweis": "In Joh 1,17 stehen Mose und Jesus nebeneinander, ein «aber» steht dort nicht. Auch die Weisung, die Mose brachte, ist ein Geschenk Gottes."
   },
   {
    "id": "A-057",
@@ -1250,7 +1252,8 @@
      "text": "5Mo 18,15–19",
      "usfm": "DEU.18.15-DEU.18.19"
     }
-   ]
+   ],
+   "hinweis": "In 5. Mose geht es darum, auf wen Israel hören soll: nicht auf Wahrsager, sondern auf Propheten wie Mose. Die jüdische Auslegung denkt an viele Propheten, einen nach dem anderen."
   },
   {
    "id": "A-065",
@@ -1317,7 +1320,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Aus Betlehem",
    "art": "Zitat",
-   "erklaerung": "Die Schriftgelehrten antworten Herodes mit Micha: Der Herrscher kommt aus Betlehem.",
+   "erklaerung": "Micha sagt zum kleinen Betlehem: Aus dir kommt einer, der Israel regieren wird. Als Herodes fragt, wo der Messias geboren werden soll, antworten die Schriftgelehrten mit diesem Satz.",
    "nt": [
     {
      "text": "Mt 2,1–6",
@@ -1409,7 +1412,8 @@
    "fragestelle": {
     "text": "Jes 42,3",
     "usfm": "ISA.42.3"
-   }
+   },
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-074",
@@ -1440,7 +1444,8 @@
      "text": "Jes 49,6",
      "usfm": "ISA.49.6"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus und hier auch auf Paulus und Barnabas."
   },
   {
    "id": "A-075",
@@ -1859,7 +1864,7 @@
    "gruppe": "Johannes der Täufer",
    "titel": "Stimme in der Wüste",
    "art": "Zitat",
-   "erklaerung": "Alle Evangelien beschreiben Johannes den Täufer mit Jesajas Ruf: Bereitet den Weg!",
+   "erklaerung": "Bei Jesaja tröstet Gott sein Volk: Jerusalems schwere Zeit ist vorbei. Eine Stimme ruft: Bahnt Gott einen Weg durch die Wüste! Alle vier Evangelien beschreiben mit diesem Ruf Johannes den Täufer.",
    "nt": [
     {
      "text": "Mt 3,1–3",
@@ -1942,7 +1947,8 @@
      "text": "Mal 3,23–24",
      "usfm": "MAL.4.5-MAL.4.6"
     }
-   ]
+   ],
+   "hinweis": "Auf vielen jüdischen Tischen steht an Pessach ein Becher für Elija."
   },
   {
    "id": "A-106",
@@ -2001,7 +2007,7 @@
    "gruppe": "Geburt Jesu",
    "titel": "Ein Kind ist geboren",
    "art": "Anspielung",
-   "erklaerung": "Gabriel spricht von Davids Thron und einem Reich ohne Ende. So klingt auch Jesajas Lied über das Kind.",
+   "erklaerung": "Jesaja singt in dunkler Zeit: Ein Kind ist uns geboren, es bringt Frieden auf Davids Thron. Gabriel spricht zu Maria auch von Davids Thron und von einem Reich ohne Ende.",
    "nt": [
     {
      "text": "Lk 1,31–33",
@@ -2013,7 +2019,8 @@
      "text": "Jes 9,5–6",
      "usfm": "ISA.9.6-ISA.9.7"
     }
-   ]
+   ],
+   "hinweis": "In der jüdischen Auslegung ist das Kind oft König Hiskija."
   },
   {
    "id": "A-109",
@@ -2039,7 +2046,7 @@
    "gruppe": "Geburt Jesu",
    "titel": "Aus Ägypten gerufen",
    "art": "Zitat",
-   "erklaerung": "Matthäus zitiert Hosea, als er von der Flucht nach Ägypten erzählt.",
+   "erklaerung": "Bei Hosea sagt Gott über Israel: Aus Ägypten rief ich meinen Sohn. Matthäus nimmt den Satz auf, als er von der Flucht nach Ägypten erzählt.",
    "nt": [
     {
      "text": "Mt 2,13–15",
@@ -2284,7 +2291,8 @@
      "text": "Jes 53,4",
      "usfm": "ISA.53.4"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-123",
@@ -2371,7 +2379,8 @@
    "fragestelle": {
     "text": "Jona 3,6",
     "usfm": "JON.3.6"
-   }
+   },
+   "hinweis": "In der Synagoge liest man das Buch Jona bis heute am Jom Kippur, dem Versöhnungstag."
   },
   {
    "id": "A-129",
@@ -2432,7 +2441,7 @@
      "usfm": "ISA.6.9-ISA.6.10"
     }
    ],
-   "hinweis": "Im Hebräischen soll Jesaja das Herz des Volkes hart machen. Bei Matthäus steht wie in der griechischen Fassung: Das Volk hat selbst die Augen zugemacht. Wie beides zusammengeht, wird verschieden gelesen."
+   "hinweis": "Im Hebräischen soll Jesaja das Herz des Volkes hart machen. Bei Matthäus steht wie in der griechischen Fassung: Das Volk hat selbst die Augen zugemacht. Wie beides zusammengeht, wird verschieden gelesen. Jesaja und Jesus reden zu ihrem eigenen Volk. Später haben Christen mit solchen Sätzen Juden abgewertet."
   },
   {
    "id": "A-131",
@@ -2561,7 +2570,7 @@
      "usfm": "ISA.53.4-ISA.53.12"
     }
    ],
-   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. In Jes 49,3 heisst das Volk Israel so. Das Neue Testament deutet ihn auf Jesus."
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel, das in Jes 49,3 so heisst. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-137",
@@ -2587,7 +2596,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "In deine Hände",
    "art": "Zitat",
-   "erklaerung": "Jesus stirbt mit einem Vers aus Psalm 31, einem Gebet voller Vertrauen.",
+   "erklaerung": "Jesus stirbt mit einem Vers aus Psalm 31, einem Gebet voller Vertrauen. Viele Jüdinnen und Juden beten ihn bis heute vor dem Einschlafen.",
    "nt": [
     {
      "text": "Lk 23,46",
@@ -2680,7 +2689,8 @@
      "text": "5Mo 21,23",
      "usfm": "DEU.21.23"
     }
-   ]
+   ],
+   "hinweis": "In 5. Mose geht es um die Toten: Einen Hingerichteten soll man nicht über Nacht hängen lassen, sondern am selben Tag begraben. So geschieht es auch bei Jesus (Mk 15,42–46)."
   },
   {
    "id": "A-144",
@@ -2777,7 +2787,7 @@
      "usfm": "ISA.53.12"
     }
    ],
-   "hinweis": "Mk 15,28 fehlt in den ältesten Handschriften."
+   "hinweis": "Mk 15,28 fehlt in den ältesten Handschriften. Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-148",
@@ -2829,7 +2839,8 @@
    "fragestelle": {
     "text": "Apg 8,32–34",
     "usfm": "ACT.8.32-ACT.8.34"
-   }
+   },
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-154",
@@ -2856,7 +2867,8 @@
      "text": "Jes 50,6",
      "usfm": "ISA.50.6"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-155",
@@ -2946,7 +2958,7 @@
      "usfm": "JER.31.31-JER.31.34"
     }
    ],
-   "hinweis": "Bei Jeremia gilt der neue Bund dem Haus Israel und dem Haus Juda."
+   "hinweis": "Bei Jeremia gilt der neue Bund Israel und Juda. Hebr 8,13 nennt den ersten Bund veraltet. Damit hat man oft Juden abgewertet. Paulus schreibt: Gottes Gaben und Berufung für Israel sind unwiderruflich (Röm 11,29)."
   },
   {
    "id": "A-159",
@@ -4268,7 +4280,8 @@
      "text": "Jes 52,13–15",
      "usfm": "ISA.52.13-ISA.52.15"
     }
-   ]
+   ],
+   "hinweis": "Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus."
   },
   {
    "id": "A-252",
@@ -4818,7 +4831,8 @@
      "text": "Hos 6,6",
      "usfm": "HOS.6.6"
     }
-   ]
+   ],
+   "hinweis": "Auch Rabbi Jochanan ben Sakkai brauchte diesen Satz. Als der Tempel zerstört war, tröstete er damit einen Freund: Einander Gutes tun versöhnt wie ein Opfer. So erzählt es eine alte jüdische Schrift."
   },
   {
    "id": "A-282",
@@ -4959,7 +4973,8 @@
      "text": "Jes 29,13",
      "usfm": "ISA.29.13"
     }
-   ]
+   ],
+   "hinweis": "Es geht um einen frommen Brauch, nicht um Schmutz. Viele jüdische Familien waschen sich bis heute vor dem Brot die Hände und sprechen einen Segen. Jesaja und Jesus reden zu ihrem eigenen Volk."
   },
   {
    "id": "A-289",
@@ -5109,7 +5124,7 @@
      "usfm": "DAN.11.31-DAN.11.32"
     }
    ],
-   "hinweis": "Was genau gemeint ist, sagt der Text nicht. Es wird verschieden gelesen: als etwas, das schon geschehen ist, oder als etwas, das noch kommt."
+   "hinweis": "Bei Daniel denken viele an die Entweihung des Tempels um 167 v. Chr. An die neue Weihe danach erinnert Chanukka. Was Jesus genau meint, sagt der Text nicht. Es wird verschieden gelesen: als etwas, das schon geschehen ist, oder als etwas, das noch kommt."
   },
   {
    "id": "A-299",
@@ -5675,7 +5690,7 @@
      "usfm": "ISA.59.20-ISA.59.21"
     }
    ],
-   "hinweis": "Wer mit «ganz Israel» gemeint ist, wird verschieden gelesen. Bei Jesaja kommt der Erlöser «nach Zion», bei Paulus «aus Zion»."
+   "hinweis": "Paulus begründet es so: Was Gott schenkt, nimmt er nicht zurück (Röm 11,29). Wer mit «ganz Israel» gemeint ist, wird verschieden gelesen. Bei Jesaja kommt der Erlöser «nach Zion», bei Paulus «aus Zion»."
   },
   {
    "id": "A-325",

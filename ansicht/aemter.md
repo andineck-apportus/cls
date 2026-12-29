@@ -9,7 +9,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Name | Amt | Wer | Stellen |
 |---|---|---|---|
 | Henoch | Prophet | Er lebt mit Gott. Der Judasbrief nennt ihn einen Propheten. _Der Judasbrief zitiert hier das Buch Henoch._ | 1Mo 5,21–24; Jud 14–15 |
-| Noah | baut die Arche | Gott kündigt ihm eine grosse Flut an. Er baut die Arche für seine Familie und für Tiere aller Art. Danach setzt Gott den Regenbogen: Nie wieder soll eine solche Flut kommen. _In der Flut sterben alle anderen Menschen und Tiere auf dem Land (1Mo 7,21–23). Das ist schwer zu verstehen._ | 1Mo 6,13–22; 1Mo 8,20; 1Mo 9,8–17 |
+| Noah | baut die Arche | Die Erde ist voller Gewalt. Gott kündigt eine Flut an. Noah baut die Arche, ein Schiff für seine Familie und viele Tiere. Danach verspricht Gott beim Regenbogen: Nie wieder eine solche Flut. _In der Flut sterben alle anderen Menschen und Tiere auf dem Land (1Mo 7,21–23). Das ist schwer zu verstehen._ | 1Mo 6,13–22; 1Mo 8,20; 1Mo 9,8–17 |
 
 ## Väter
 
@@ -243,7 +243,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Schischak | Ägypten | Geteiltes Reich | Er nimmt in Jerusalem die Schätze und alle goldenen Schilde Salomos mit. | 1Kön 11,40; 1Kön 14,25–26; 2Chr 12,2–9 |  |
 | Serach | Kusch | Geteiltes Reich | Er zieht mit einem riesigen Heer gegen Juda. König Asa ruft zu Gott, und Gott schlägt das Heer. | 2Chr 14,8–14 |  |
 | Ben-Hadad | Aram | Geteiltes Reich |  | 1Kön 15,18–20; 1Kön 20,1–34; 2Kön 6,24; 2Kön 8,7–15 | Der Name steht für mehrere Könige. |
-| Mescha | Moab | Geteiltes Reich |  | 2Kön 3,4–20 | Von ihm gibt es eine eigene Inschrift, die Mescha-Stele. |
+| Mescha | Moab | Geteiltes Reich | Er muss dem König von Israel viele Schafe und Wolle liefern. Als Ahab tot ist, hört er damit auf. Da gibt es Krieg. | 2Kön 3,4–20 | Seinen eigenen Bericht kann man in Paris anschauen: die Mescha-Stele. Darin erzählt er, wie er Israel besiegt. In 2Kön 3,27 opfert er seinen Sohn. Das ist schwer zu lesen. |
 | Hasaël | Aram | Geteiltes Reich |  | 1Kön 19,15; 2Kön 8,7–15; 2Kön 12,18–19; 2Kön 13,22–25 |  |
 | Rezin | Aram | Geteiltes Reich | Er zieht mit König Pekach gegen Jerusalem und kann die Stadt nicht einnehmen. | 2Kön 15,37; 2Kön 16,5–9; Jes 7,1–8 |  |
 | Tiglat-Pileser (Pul) | Assyrien | Geteiltes Reich | Er bekommt Silber von König Menahem und führt später viele Menschen aus Israel weg. | 2Kön 15,19; 2Kön 15,29; 2Kön 16,7–10; 1Chr 5,26 |  |
@@ -259,12 +259,12 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Nebukadnezzar | Babel | Juda allein | Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babel. | 2Kön 24,1–25,22; Jer 39,1–7; Dan 1,1–4,34 |  |
 | Baalis | Ammon | Exil |  | Jer 40,14 |  |
 | Ewil-Merodach | Babel | Exil | Er lässt den gefangenen König Jojachin aus dem Gefängnis holen. Von da an isst Jojachin jeden Tag an seinem Tisch. | 2Kön 25,27–30; Jer 52,31–34 |  |
-| Belschazzar | Babel | Exil | Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand. | Dan 5,1–30 |  |
+| Belschazzar | Babel | Exil | Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand. | Dan 5,1–30 | Babylonische Texte kennen ihn als Sohn von König Nabonid. Daniel 5 nennt Nebukadnezzar seinen Vater. Das Wort kann auch einen Vorgänger meinen. |
 | Darius der Meder | Babel | Exil | Er lässt Daniel zu den Löwen werfen und kann die ganze Nacht nicht schlafen. | Dan 6,1–29; Dan 9,1 | Ausserhalb der Bibel ist er unter diesem Namen nicht bekannt. |
-| Kyrus | Persien | Rückkehr | Gott bewegt ihn dazu: Die Verschleppten dürfen heimkehren und den Tempel wieder aufbauen. | Esra 1,1–8; 2Chr 36,22–23; Jes 44,28; Jes 45,1–4 |  |
+| Kyrus | Persien | Rückkehr | Gott bewegt ihn dazu: Die Verschleppten dürfen heimkehren und den Tempel wieder aufbauen. | Esra 1,1–8; 2Chr 36,22–23; Jes 44,28; Jes 45,1–4 | Ein Tonzylinder in London erzählt, dass Kyrus Tempel wieder herstellte und Verschleppte heimkehren liess. Juda und Jerusalem nennt er nicht. |
 | Darius I. | Persien | Rückkehr | Er lässt in alten Schriften nachsehen. Danach darf der Tempelbau in Jerusalem weitergehen. | Esra 4,24; Esra 6,1–15; Hag 1,1 |  |
-| Ahasveros (Xerxes) | Persien | Rückkehr | Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester. | Est 1,1–3; Est 3,8–11; Est 7,1–6; Esra 4,6 |  |
-| Artahsasta (Artaxerxes) | Persien | Rückkehr | Er lässt zuerst Esra und später Nehemia nach Jerusalem reisen. | Esra 4,7; Esra 7,1–26; Neh 2,1–8; Neh 5,14 |  |
+| Ahasveros (Xerxes) | Persien | Rückkehr | Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester. | Est 1,1–3; Est 3,8–11; Est 7,1–6; Esra 4,6 | Griechische Geschichtsschreiber erzählen viel von Xerxes. Von Königin Ester wissen wir nur aus der Bibel. |
+| Artahsasta (Artaxerxes) | Persien | Rückkehr | Er lässt zuerst Esra und später Nehemia nach Jerusalem reisen. | Esra 4,7; Esra 7,1–26; Neh 2,1–8; Neh 5,14 | Mehrere Perserkönige hiessen so. Ob Esra und Nehemia unter demselben König kamen und wer zuerst, ist umstritten. |
 
 
 ## Zum Raten

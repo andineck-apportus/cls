@@ -10,7 +10,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 Es gibt Leute, mit denen man lacht, und Leute, die bleiben, wenn es schwierig wird. Manchmal sind es dieselben. Hier brechen vier ein Dach auf, zwei erfinden ein Geheimzeichen, und drei reden im falschen Moment zu viel.
 
-> **Bevor du liest:** Hiob hat fast alles verloren, und viele lassen ihn allein. In 1Sam 20,33 wirft König Saul den Speer nach seinem eigenen Sohn; Jonatan kommt davon. Stationen darfst du überspringen. Fühlst du dich allein gelassen oder tut dir jemand weh, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hiob hat fast alles verloren, und viele lassen ihn allein. In 1Sam 20,33 wirft König Saul den Speer nach seinem eigenen Sohn; Jonatan kommt davon. Stationen darfst du überspringen. Fühlst du dich allein gelassen oder tut dir jemand weh, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Kein Platz mehr vor der Tür** (Mk 2,1–12): Ein Gelähmter soll zu Jesus, aber das Haus ist voll bis vor die Tür. Die vier, die ihn tragen, haben eine andere Idee. Vier Männer lassen einen Gelähmten durchs Dach zu Jesus hinunter. Was trägt er am Ende selber hinaus? _Die Matte, auf der er gelegen hat._
 2. **Drei Freunde machen etwas ab** (Hiob 2,11–13): Hiob hat fast alles verloren. Drei Freunde wollen ihn trösten. Von weitem erkennen sie ihn nicht einmal, und dann weinen sie laut. Drei Freunde besuchen Hiob, dem es furchtbar geht. Was sagen sie die ersten sieben Tage lang zu ihm? _Kein Wort. Sie sitzen einfach bei ihm auf dem Boden._
@@ -21,7 +21,7 @@ Es gibt Leute, mit denen man lacht, und Leute, die bleiben, wenn es schwierig wi
 7. **Nicht mehr Knechte** (Joh 15,9–17): Am letzten Abend vor seinem Tod gibt Jesus seinen Jüngern einen neuen Namen. Sie dürfen jetzt wissen, worum es geht. Jesus erklärt den Unterschied zwischen einem Knecht und einem Freund. Was weiss der Knecht nicht? _Was sein Herr tut. Seinen Freunden hat Jesus alles gesagt._
 
 - **Was meinst du?** Eine Freundin macht einen grossen Fehler. Sagst du es ihr ins Gesicht, oder bleibst du still an ihrer Seite? Einerseits: Sagen: Offene Kritik ist besser als Liebe, die sich versteckt (Spr 27,5). Andererseits: Dableiben: Hiobs Freunde sassen sieben Tage schweigend bei ihm. Schlimm wurde es erst, als sie redeten (Hiob 2,13; 19,22).
-- **Mach was draus:** Schick jemandem, der zu dir gehalten hat, eine Nachricht mit einer Erinnerung, über die ihr beide lachen müsst. Oder erfindet zu zweit ein Geheimzeichen wie Jonatan und David und braucht es diese Woche vor allen Leuten.
+- **Mach was draus:** Schick jemandem, der zu dir gehalten hat, eine Nachricht mit einer Erinnerung, über die ihr beide lachen müsst. Oder erfinde ein Geheimzeichen wie Jonatan und David: zu zweit für diese Woche oder für dich auf Vorrat. Fällt dir gerade niemand ein, geht das vielen so.
 - **Zum Mitnehmen:** Ein dreifacher Faden reisst nicht so schnell. (aus dem Buch Prediger, Pred 4,12)
 
 ## Wohin mit der Angst?
@@ -30,7 +30,7 @@ Es gibt Leute, mit denen man lacht, und Leute, die bleiben, wenn es schwierig wi
 
 Angst haben hier alle einmal: ein schlauer Bruder, ein König, ein Fischer auf dem See, sogar Jesus. Der eine plant, der andere sagt es laut, einer schreit. Vielleicht ist etwas dabei, das du kennst.
 
-> **Bevor du liest:** Hier geht es um Angst, auch um Jesus in der Nacht vor seinem Tod. Wenn deine Angst nicht weggeht, musst du sie nicht allein tragen: Sag es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hier geht es um Angst, auch um Jesus in der Nacht vor seinem Tod. Wenn deine Angst nicht weggeht, musst du sie nicht allein tragen: Sag es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Vierhundert Mann kommen** (1Mo 32,4–13): Jakob hat seinen Bruder Esau vor zwanzig Jahren betrogen. Jetzt kommt der ihm mit vierhundert Mann entgegen. Jakob rechnet, plant und betet. Jakob hat Angst vor seinem Bruder Esau. Warum teilt er seine Leute und Tiere in zwei Lager auf? _Wenn das eine angegriffen wird, kann das andere entkommen._
 2. **Am Tag, an dem ich mich fürchte** (Ps 56): David ist in der Stadt seiner Feinde gelandet. Man lauert ihm auf und verdreht seine Worte. Er hat Angst, und er vertraut, beides im selben Satz. In Psalm 56 hat jemand Angst und weint. Worin soll Gott seine Tränen aufbewahren? _In einem Schlauch aus Leder, wie man ihn sonst für Wein oder Milch brauchte._
@@ -49,7 +49,7 @@ Angst haben hier alle einmal: ein schlauer Bruder, ein König, ein Fischer auf d
 
 Noten, Likes, Grösse, Geld: Dauernd misst jemand. Auch in der Bibel wird gezählt, aber seltsam: Spatzen, Haare, Schafe. Einer findet sogar, Gott schaue viel zu genau hin.
 
-> **Bevor du liest:** Hiob hat fast alles verloren und will nicht mehr leben. Station vier kannst du überspringen. Am Schluss antwortet ihm Gott, und Hiob lebt weiter (Hiob 38,1; 42,16). Wenn du selbst nicht mehr leben möchtest oder denkst, du seist nichts wert, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hiob hat fast alles verloren und will nicht mehr leben. Station vier kannst du überspringen. Am Schluss antwortet ihm Gott, und Hiob lebt weiter (Hiob 38,1; 42,16). Wenn du selbst nicht mehr leben möchtest oder denkst, du seist nichts wert, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Sind das alle?** (1Sam 16,1–13): Samuel soll einen von Isais Söhnen zum König salben. Sieben treten vor, der erste sieht genau richtig aus. Gott hat keinen davon ausgewählt. Da fragt Samuel nach. Samuel sucht unter Isais Söhnen einen König. Einen hat der Vater gar nicht gerufen. Was macht der gerade? _Er hütet die Schafe. Es ist David, der Jüngste._
 2. **Was ein Spatz kostet** (Lk 12,6–7): Spatzen kosten fast nichts. Jesus redet davon, weil seine Leute mit Verfolgung rechnen müssen. Keinen einzigen vergisst Gott, sagt er. Bei Matthäus bekommt man für eine kleine Münze zwei Spatzen. Wie viele sind es bei Lukas für zwei Münzen? _Fünf. Und auch der geschenkte fünfte ist bei Gott nicht vergessen._
@@ -105,7 +105,7 @@ Mit zwölf? Mit achtzehn? Oder wenn dich niemand mehr fragt, wohin du gehst? In 
 
 Mögen kann man nicht befehlen. Trotzdem erzählt die Bibel oft davon, was man mit Leuten macht, die einem das Leben schwer machen. Helfen, weggehen, klagen, überraschen: Alles kommt vor.
 
-> **Bevor du liest:** Feinde lieben heisst nicht, Gewalt auszuhalten. David bringt sich in Sicherheit, Isaak zieht weg. In Psalm 55 wünscht jemand seinen Feinden den Tod und sagt es Gott. Wenn dich jemand schlägt, bedroht oder fertigmacht, ist das nicht deine Schuld. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Feinde lieben heisst nicht, Gewalt auszuhalten. David bringt sich in Sicherheit, Isaak zieht weg. In Psalm 55 wünscht jemand seinen Feinden den Tod und sagt es Gott. Wenn dich jemand schlägt, bedroht oder fertigmacht, ist das nicht deine Schuld. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142.
 
 1. **Ausgerechnet diese Höhle** (1Sam 24,1–23): König Saul jagt David mit dreitausend Mann. Dann muss er mal und geht in eine Höhle. Ganz hinten sitzen David und seine Leute. Die sagen: Jetzt. König Saul merkt nicht, dass David in derselben Höhle sitzt. Was schneidet David ihm heimlich ab? _Einen Zipfel vom Mantel. Danach schlägt David das Herz._
 2. **Der Esel deines Feindes** (2Mo 23,1–9): Lauter kurze Regeln: keine Gerüchte, kein Schmiergeld, nicht der Mehrheit nachlaufen. Und dazwischen ein Tier, das nichts dafür kann. Der Esel von jemandem, der dich hasst, liegt unter seiner Last am Boden. Was sagt das Gesetz des Mose? _Lass ihn nicht allein damit, sondern hilf mit._
@@ -134,7 +134,7 @@ Alle behaupten etwas, und manche sehen dabei sehr sicher aus. Das war schon dama
 5. **Bist du ein König?** (Joh 18,33–38): Jesus, selber Jude, steht gefangen vor dem Römer Pilatus und sagt, er sei da, um für die Wahrheit einzustehen. Pilatus hat darauf eine berühmte Frage. Pilatus fragt Jesus: Was ist Wahrheit? Was macht er gleich danach? _Er geht wieder hinaus. Eine Antwort steht nicht da._
 6. **Jeden Tag nachgeschlagen** (Apg 17,10–12): Paulus und Silas müssen nachts fort und kommen nach Beröa. In der Synagoge hört man ihnen gern zu, aber geglaubt wird nicht einfach alles. In Beröa hören die Leute Paulus gern zu. Was machen sie trotzdem jeden Tag? _Sie schauen in den Schriften nach, ob es stimmt._
 
-- **Was meinst du?** Muss man alles nachprüfen, oder darf man auch einfach vertrauen? Einerseits: Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11). Andererseits: Vertrauen: Die Kundschafter haben alle dasselbe gesehen und streiten trotzdem. Kaleb traut sich und will losgehen (4Mo 13,30).
+- **Was meinst du?** Muss man alles nachprüfen, oder darf man auch einfach vertrauen? Einerseits: Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11). Andererseits: Vertrauen: Auch wer nachprüft, kann danebenliegen. Israels Männer nehmen vom alten Brot und fallen trotzdem darauf herein (Jos 9,14–16).
 - **Mach was draus:** Spielt zwei Wahrheiten und eine Lüge: Jede Person erzählt drei Dinge über sich, eins davon ist erfunden. Gefälschte Beweise sind erlaubt, wie bei den Leuten mit dem alten Brot. Geht auch per Nachricht.
 - **Zum Mitnehmen:** Prüft alles, das Gute haltet fest. (Paulus an die Gemeinde in Thessalonich, 1Thess 5,21)
 
@@ -144,7 +144,7 @@ Alle behaupten etwas, und manche sehen dabei sehr sicher aus. Das war schon dama
 
 Familie sucht man sich meistens nicht aus. In der Bibel gibt es Lieblingskinder, Betrug und einen Zwölfjährigen, der einfach nicht mitkommt. Eine perfekte Familie sucht man vergeblich. Eine Umarmung findet man trotzdem.
 
-> **Bevor du liest:** In diesen Familien wird betrogen und getrauert, und ein Bruder will den anderen töten (1Mo 27,41). Streiten oder trennen sich deine Eltern, ist das nicht deine Schuld. Gewalt und Drohungen musst du nie aushalten, auch nicht der Familie zuliebe. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In diesen Familien wird betrogen und getrauert, und ein Bruder will den anderen töten (1Mo 27,41). Streiten oder trennen sich deine Eltern, ist das nicht deine Schuld. Gewalt und Drohungen musst du nie aushalten, auch nicht der Familie zuliebe. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142.
 
 1. **Das Rote da** (1Mo 25,19–34): Zwillinge, die sich schon im Bauch stossen. Der Vater mag den einen lieber, die Mutter den anderen. Dann kommt Esau hungrig heim, und Jakob hat gekocht. Esau kommt erschöpft vom Feld. Was gibt er seinem Zwillingsbruder Jakob für Brot und Linsensuppe her? _Sein Recht als Erstgeborener._
 2. **Die Stimme ist Jakobs Stimme** (1Mo 27,1–45): Der Vater ist alt und sieht fast nichts mehr. Die Mutter hat einen Plan, Jakob macht mit, und Esau ist noch auf der Jagd. Der fast blinde Isaak soll Jakob für den behaarten Esau halten. Was legt Rebekka ihrem Sohn um Hände und Hals? _Felle von Ziegenböcklein. Dazu zieht sie ihm Esaus Kleider an._
@@ -201,7 +201,7 @@ Reden, und niemand antwortet: Das kennt man. In der Bibel beten Leute lautlos, w
 
 Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen, dass Gott da war. Ein anderer ruft Tag und Nacht und hört nichts. Sieben Orte zum Suchen.
 
-> **Bevor du liest:** In Psalm 22 fühlt sich jemand von Gott verlassen und wird ausgelacht. Das Bild vom König geht nach Mt 25,40 weiter, mit einem harten Urteil über alle, die nicht geholfen haben. Darum hören wir vorher auf. Kennst du das Gefühl, dass niemand antwortet? Dann erzähl es jemandem, dem du vertraust.
+> **Bevor du liest:** In Psalm 22 fühlt sich jemand von Gott verlassen und wird ausgelacht. Das Bild vom König geht nach Mt 25,40 weiter, mit einem harten Urteil über alle, die nicht geholfen haben. Darum hören wir vorher auf. Kennst du das Gefühl, dass niemand antwortet? Dann erzähl es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Eine Nacht unter freiem Himmel** (1Mo 28,10–22): Jakob ist unterwegs in die Fremde und schläft draussen auf dem Boden. Im Traum sieht er eine Treppe, und Gott redet mit ihm. Er erwacht und erschrickt. Jakob hat draussen übernachtet, mit einem Stein beim Kopf. Was macht er am Morgen mit dem Stein? _Er stellt ihn auf und giesst Öl darüber._
 2. **Zu klein für Gott** (1Kön 8,22–30): Der Tempel ist fertig, das ganze Volk steht da. Und König Salomo sagt vor allen, dass dieses Haus für Gott niemals reicht. König Salomo weiht seinen neuen Tempel ein. Was ist laut ihm sogar noch zu klein für Gott? _Der ganze Himmel, und erst recht dieses Haus._
@@ -219,9 +219,9 @@ Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen
 
 *Mehrere Stimmen, keine schnelle Antwort* · ab 12 Jahren · `K-tod`
 
-Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit den Schultern, einer beneidet einen Baum, einer sieht ein Fest. Andere reden von Gottes Gericht, die fehlen hier. Du darfst alle nebeneinander stehen lassen.
+Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit den Schultern, einer beneidet einen Baum, einer sieht ein Fest. Von Gottes Gericht handelt der Pfad «Womit Jesus das Himmelreich vergleicht». Du darfst alles nebeneinander stehen lassen.
 
-> **Bevor du liest:** Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut. Möchtest du selber nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Hat sich jemand, den du gern hattest, das Leben genommen: Du bist nicht schuld daran. Lies nur so viel, wie dir guttut. Möchtest du selber nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Vier Tage zu spät** (Joh 11,17–44): Lazarus ist tot. Seine Schwestern sagen: Wärst du doch hier gewesen. Jesus antwortet: «Ich bin die Auferstehung und das Leben.» Dann lässt er den Stein wegnehmen und ruft. Jesus steht bei zwei Schwestern, die um ihren Bruder trauern. Woran merken die Leute, wie lieb er ihn hatte? _Er weint._
 2. **Wer weiss das schon?** (Pred 3,18–22): Menschen und Tiere haben denselben Atem und werden wieder zu Staub, sagt der Prediger. Ob es für die Menschen danach hinaufgeht, lässt er offen. Der Prediger weiss nicht, was einmal kommt. Was hält er darum für das Beste, was ein Mensch tun kann? _Sich an dem freuen, was er gerade macht._
@@ -259,7 +259,7 @@ Erster sein fühlt sich gut an. In der Bibel wollen es viele: Könige, Minister,
 
 An manchen Tagen sind andere Menschen das Beste, an anderen das Anstrengendste. In der Bibel gibt es beides: Arme, die jemand stützt, und einen Morgen, an dem einer lieber verschwindet.
 
-> **Bevor du liest:** In 4Mo 11,15 bittet Mose Gott, ihn zu töten, weil ihm alles zu schwer ist. Er sagt es laut, und er bekommt Hilfe. Kennst du solche Gedanken, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht). In 2Mo 17 kommt ein Kampf vor.
+> **Bevor du liest:** In 4Mo 11,15 bittet Mose Gott, ihn zu töten, weil ihm alles zu schwer ist. Er sagt es laut, und er bekommt Hilfe. Kennst du solche Gedanken, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In 2Mo 17 kommt ein Kampf vor.
 
 1. **Schwere Arme** (2Mo 17,8–13): Unten wird gekämpft, oben hält Mose die Hand hoch. Sinkt sie, verlieren seine Leute. Es dauert bis zum Abend, und seine Arme werden immer schwerer. Mose muss auf dem Hügel die Hände hochhalten, bis er nicht mehr kann. Wer stützt sie links und rechts? _Aaron und Hur, bis die Sonne untergeht._
 2. **Die dreifache Schnur** (Pred 4,7–12): Zwei wärmen sich in der Nacht, zwei helfen sich auf, zwei können sich wehren. Daneben sieht der Prediger einen, der alles hat ausser jemandem. Zwei sind besser dran als einer, sagt der Prediger. Was fragt er, wenn es ums Schlafen geht? _Wie soll einer allein warm werden?_
@@ -278,7 +278,7 @@ An manchen Tagen sind andere Menschen das Beste, an anderen das Anstrengendste. 
 
 Nichts tun klingt faul. In der Bibel ist es einmal ein Geschenk, einmal ein Gebot und einmal wirklich nur Faulheit. Ein Engel bringt Essen statt guter Ratschläge, und eine Schwester hat genug.
 
-> **Bevor du liest:** Elija hat Propheten des Baal getötet. Jetzt droht ihm Königin Isebel mit dem Tod, und er will nicht mehr leben. Ein Engel bringt ihm Essen und lässt ihn schlafen. Diese Station kannst du überspringen. Hast du selbst solche Gedanken, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Elija hat Propheten des Baal getötet. Jetzt droht ihm Königin Isebel mit dem Tod, und er will nicht mehr leben. Ein Engel bringt ihm Essen und lässt ihn schlafen. Diese Station kannst du überspringen. Hast du selbst solche Gedanken, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Was ist das?** (2Mo 16,13–30): In der Wüste gibt Gott jeden Morgen etwas Feines zu essen, sechs Tage lang. Am siebten gehen ein paar trotzdem hinaus und suchen. In der Wüste sammelt Israel jeden Morgen Manna. Was passiert, wenn man etwas für den nächsten Tag aufhebt? _Es wird voller Würmer und stinkt. Nur für den Sabbat hält es._
 2. **Unter dem Ginster** (1Kön 19,1–8): Elija ist am Ende seiner Kraft und will nicht mehr leben. Er schläft ein. Zweimal weckt ihn ein Engel, und beide Male sagt er: Steh auf und iss. Elija kann nicht mehr und schläft unter einem Strauch ein. Was liegt neben seinem Kopf, als er geweckt wird? _Frisches Fladenbrot und ein Krug Wasser. Danach schläft er gleich weiter._
@@ -298,7 +298,7 @@ Nichts tun klingt faul. In der Bibel ist es einmal ein Geschenk, einmal ein Gebo
 
 Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel schuften Leute unter Zwang, aus Neid, für ihre Familie oder weil sie es richtig gern machen. Und einige bekommen für eine Stunde den ganzen Tageslohn.
 
-> **Bevor du liest:** In 2Mo 5,14 werden Menschen zur Arbeit gezwungen und geschlagen. Später holt Gott Israel dort heraus (2Mo 14,30). Wenn dich jemand schlägt oder zu etwas zwingt, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** In 2Mo 5,14 werden Menschen zur Arbeit gezwungen und geschlagen. Später holt Gott Israel dort heraus (2Mo 14,30). Wenn dich jemand schlägt oder zu etwas zwingt, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142.
 
 1. **Faul seid ihr, sagt der Pharao** (2Mo 5,6–19): Israel muss in Ägypten Ziegel machen und bittet um freie Tage für Gott. Da macht der Pharao alles schwerer, und es gibt Schläge. Der Pharao verlangt von den Israeliten gleich viele Ziegel wie immer. Was müssen sie sich jetzt selber zusammensuchen? _Das Stroh. Bisher hat man es ihnen gebracht._
 2. **Eine Hand voll Ruhe** (Pred 4,4–8): Der Prediger schaut den Leuten beim Arbeiten zu und entdeckt vor allem Neid. Und einen, der ganz allein ist und trotzdem nie aufhört. Im Buch Prediger schuftet einer ohne Ende und hat weder Kind noch Bruder. Welche Frage stellt sich da? _Für wen mühe ich mich ab und gönne mir nichts Gutes?_
@@ -318,7 +318,7 @@ Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel 
 
 Einige werden bei Jesus gesund. Paulus bittet dreimal, und seine Plage bleibt. In keiner dieser Geschichten heisst es, jemand sei krank, weil er zu wenig glaubt. Es geht um beides: Heilung und Aushalten.
 
-> **Bevor du liest:** Bist du selber krank oder jemand, den du gern hast: Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein heisst nicht, zu wenig zu glauben. Ärztinnen und Medikamente dürfen helfen. Wird es dir zu viel, wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Bist du selber krank oder jemand, den du gern hast: Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen, Therapien und Medikamente dürfen helfen. Wird es dir zu viel, wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Wenn du willst** (Mk 1,40–45): Ein Mann mit Aussatz, einer Hautkrankheit, kniet vor Jesus. Jesus berührt ihn, noch bevor er gesund ist: voll Mitleid, heisst es in vielen Bibeln, in einigen: zornig. Jesus heilt einen Mann mit Aussatz und schärft ihm ein, niemandem etwas zu sagen. Was macht der Mann? _Er erzählt es überall. Jesus kann kaum noch in eine Stadt gehen._
 2. **Wer ist schuld?** (Joh 9,1–12): Ein Mann ist blind geboren. Wer ist schuld, fragen die Jünger, er oder seine Eltern? Weder noch, sagt Jesus. An ihm soll sichtbar werden, was Gott tut. Jesus trifft einen Mann, der noch nie sehen konnte. Was streicht er ihm auf die Augen? _Einen Brei aus Erde und Spucke._
@@ -337,7 +337,7 @@ Einige werden bei Jesus gesund. Paulus bittet dreimal, und seine Plage bleibt. I
 
 Krieg war zu biblischen Zeiten nie weit weg. Manchmal befiehlt ihn sogar Gott. Eine fertige Antwort gibt die Bibel nicht. Aber sie erzählt von Leuten, die ihn aufhalten, und sie hat zwei ganz verschiedene Sätze über Schwerter und Pflüge.
 
-> **Bevor du liest:** David droht hier mit Töten, es gibt viele Tote und Gefangene, und Jesus wird verhaftet. Lies nicht alles aufs Mal, und gern zu zweit. Abigajil und Oded halten Schlimmes auf. Wenn du selbst Krieg erlebt hast oder dich Bilder nicht loslassen, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** David droht hier mit Töten, es gibt viele Tote und Gefangene, und Jesus wird verhaftet. Lies nicht alles aufs Mal, und gern zu zweit. Abigajil und Oded halten Schlimmes auf. Wenn du selbst Krieg erlebt hast oder dich Bilder nicht loslassen, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143.
 
 1. **Abigajil hat es eilig** (1Sam 25,14–35): David ist beleidigt worden und will dafür alle Männer in Nabals Haus töten. Nabals Frau Abigajil belädt in aller Eile die Esel und sagt ihrem Mann kein Wort. David will sich mit seinen Männern rächen. Abigajil reitet ihm entgegen. Was hat sie auf ihre Esel geladen? _Essen für alle: Brote, Wein, Schafe, Korn, Rosinen und zweihundert Feigenkuchen._
 2. **Woher kommen die Kämpfe?** (Jak 4,1–3): Jakobus stellt die Frage ganz direkt und schiebt die Antwort nicht auf andere ab. Drei harte Verse an die eigenen Leute. Woher kommen Streit und Kampf, fragt Jakobus. Wo fängt es seiner Meinung nach an? _In den Menschen selbst: Sie wollen unbedingt haben, was sie nicht haben._
@@ -346,7 +346,7 @@ Krieg war zu biblischen Zeiten nie weit weg. Manchmal befiehlt ihn sogar Gott. E
 5. **Steck dein Schwert zurück** (Mt 26,47–56): Jesus wird in der Nacht verhaftet. Einer von seinen Leuten zieht das Schwert und haut einem Knecht das Ohr ab. Da greift Jesus ein. Jemand will Jesus bei der Verhaftung mit dem Schwert verteidigen. Wen könnte Jesus rufen, wenn er wollte? _Mehr als zwölf Legionen Engel. Er tut es nicht._
 6. **Jeder unter seinem Feigenbaum** (Mi 4,1–5): Micha sieht etwas, das noch nicht da ist: Völker machen sich auf den Weg, Gott schlichtet ihren Streit, und niemand lernt mehr Krieg führen. Der Prophet Micha sieht eine Zeit ohne Krieg. Aus Schwertern werden Pflüge. Was wird aus den Speeren? _Winzermesser, um die Reben zu schneiden._
 
-- **Was meinst du?** Braucht es manchmal Waffen, um andere zu schützen? Einerseits: Ja: Davids Männer waren für die Hirten wie eine Mauer, Tag und Nacht (1Sam 25,16). Andererseits: Nein: Wer zum Schwert greift, wird durch das Schwert umkommen, sagt Jesus (Mt 26,52).
+- **Was meinst du?** Braucht es manchmal Waffen, um andere zu schützen? Einerseits: Ja: Jerusalem soll überfallen werden. Nehemia stellt Bewaffnete auf und sagt: Kämpft für eure Kinder und eure Häuser (Neh 4,5–8). Andererseits: Nein: Wer zum Schwert greift, wird durch das Schwert umkommen, sagt Jesus (Mt 26,52).
 - **Mach was draus:** Abigajil kommt mit Essen statt mit Vorwürfen. Bring diese Woche jemandem, mit dem es gerade harzt, etwas Feines mit. Oder mach aus etwas Kaputtem etwas, das man wieder brauchen kann, wie bei Micha aus Schwertern Pflüge werden.
 - **Zum Mitnehmen:** Kein Volk wird gegen ein anderes das Schwert erheben, und sie werden den Krieg nicht mehr lernen. (der Prophet Micha, Mi 4,3)
 
@@ -381,7 +381,7 @@ Auf Hebräisch und Griechisch heisst das Wort für Geist auch Wind und Atem. Man
 3. **Gold, Holz und Geist** (2Mo 31,1–11): Gott nennt Mose einen Namen: Bezalel. Er und Oholiab sollen das heilige Zelt ausstatten, vom Leuchter bis zu den Kleidern der Priester. Gott ruft Bezalel, einen Handwerker, beim Namen. Womit hat er ihn erfüllt? _Mit seinem Geist, damit er entwerfen und bauen kann._
 4. **Eldad und Medad fehlen** (4Mo 11,24–30): Siebzig Älteste stehen um das Zelt, wie abgemacht. Zwei sind im Lager geblieben. Der Geist kommt trotzdem auf sie, und sie reden wie Propheten. Eldad und Medad reden im Lager wie Propheten. Josua will, dass Mose es verbietet. Was wünscht sich Mose? _Dass alle im Volk Propheten wären und Gottes Geist hätten._
 5. **Ein Tal voller Knochen** (Hes 37,1–14): Hesekiel steht in einer Vision zwischen trockenen Knochen. Es klappert, sie rücken zusammen, Sehnen und Haut wachsen. Nur der Atem fehlt noch. Hesekiel sieht, wie trockene Knochen wieder zusammenrücken. Woher soll der Atem kommen, der sie lebendig macht? _Aus den vier Winden, also aus allen Richtungen._
-6. **Besuch in der Nacht** (Joh 3,1–8): Nikodemus ist ein angesehener Mann und kommt im Dunkeln mit seinen Fragen. Jesus redet davon, von oben geboren zu werden. Nikodemus versteht nur Bahnhof. Nikodemus besucht Jesus in der Nacht. Womit vergleicht Jesus Menschen, die aus dem Geist geboren sind? _Mit dem Wind: Man hört ihn und weiss nicht, woher er kommt._
+6. **Besuch in der Nacht** (Joh 3,1–8): Nikodemus ist ein angesehener Mann und kommt im Dunkeln mit seinen Fragen. Jesus redet davon, von oben geboren zu werden. Nikodemus fragt zurück, wie das denn gehen soll. Nikodemus besucht Jesus in der Nacht. Womit vergleicht Jesus Menschen, die aus dem Geist geboren sind? _Mit dem Wind: Man hört ihn und weiss nicht, woher er kommt._
 7. **Wenn die Worte fehlen** (Röm 8,22–27): Paulus gibt zu: Wir wissen nicht, was wir beten sollen. Dann springt der Geist ein, mit Seufzern statt mit Sätzen. Paulus schreibt, die ganze Schöpfung gebe bis heute einen Laut von sich. Welchen? _Sie seufzt, wie bei einer Geburt._
 
 - **Was meinst du?** Woran merkt man Gottes Geist eher: wenn es laut und stürmisch wird oder wenn es ganz still ist? Einerseits: Laut: An Pfingsten rauscht es wie ein Sturm, alle reden in fremden Sprachen, und eine Menge läuft zusammen (Apg 2,1–13). Andererseits: Still: Paulus entdeckt ihn dort, wo jemandem die Worte fehlen. Da tritt der Geist für uns ein, ohne einen einzigen Satz (Röm 8,22–27).
@@ -394,7 +394,7 @@ Auf Hebräisch und Griechisch heisst das Wort für Geist auch Wind und Atem. Man
 
 In der Bibel wird getrommelt, getanzt und um Mitternacht gesungen. Es gibt aber auch Leute, die ihre Instrumente in die Bäume hängen, und Lieder, die Gott nicht mehr hören mag. Was kann Musik, und was nicht?
 
-> **Bevor du liest:** Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht). In Psalm 137 fehlen die Racheverse am Schluss.
+> **Bevor du liest:** Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Psalm 137 fehlen die Racheverse am Schluss.
 
 1. **Mirjam fängt an** (2Mo 15,19–21): Gott hat das Meer über Pharaos Streitwagen zusammenschlagen lassen. Israel steht gerettet am anderen Ufer, und die Prophetin Mirjam greift zur Handtrommel. Israel ist durchs Meer entkommen, und Mirjam nimmt ihre Handtrommel. Wer zieht trommelnd und tanzend hinter ihr her? _Alle Frauen. Und Mirjam singt ihnen vor._
 2. **Zu wild für Michal** (2Sam 6,12–23): David tanzt mit aller Kraft vor der Bundeslade, der heiligen Truhe Israels. Seine Frau Michal schaut aus dem Fenster und verachtet ihn dafür. Zu Hause gibt es Streit. König David bringt die Bundeslade nach Jerusalem und tanzt. Was bekommen am Ende alle mit nach Hause? _Etwas zu essen: Brot und Kuchen, auch einen aus Rosinen._
@@ -414,7 +414,7 @@ In der Bibel wird getrommelt, getanzt und um Mitternacht gesungen. Es gibt aber 
 
 Auch in der Bibel werden Leute angestarrt, falsch eingeschätzt und in Sachen gesteckt, die ihnen nicht passen. Einige wehren sich. Andere staunen über sich selbst. Und einer wird an den Tisch geholt.
 
-> **Bevor du liest:** Hiob ist krank und verzweifelt, und Mefi-Boschet redet schlecht von sich. Kennst du das, wegen deines Aussehens, wegen des Essens oder weil andere lachen? Oder fasst dich jemand an, obwohl du nicht willst? Bleib damit nicht allein. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Hiob ist krank und verzweifelt, und Mefi-Boschet redet schlecht von sich. Kennst du das, wegen deines Aussehens, deiner Hautfarbe, wegen des Essens oder weil andere lachen? Oder fasst dich jemand an, obwohl du nicht willst? Das ist nie deine Schuld. Bleib damit nicht allein. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142.
 
 1. **Sieben sind es nicht** (1Sam 16,1–13): Eliab ist gross, und Samuel ist sicher: Der wird König. Gott aber schaut ins Herz. Dann kommt der Jüngste, und der Text schwärmt doch von seinen Augen. Samuel sieht den grossen Eliab und ist sicher: Der wird König. Was sagt Gott zu ihm? _Schau nicht auf sein Aussehen und auf seine Grösse._
 2. **In fremden Kleidern** (1Sam 17,38–40): König Saul zieht David seine eigenen Sachen an: Helm, Panzer, Schwert. David versucht damit ein paar Schritte. Am Ende nimmt er, was er kennt. David soll in der Rüstung von König Saul kämpfen. Was merkt er bei den ersten Schritten? _Dass er darin nicht gehen kann. Er zieht alles wieder aus._
@@ -454,7 +454,7 @@ Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vo
 
 Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hier bekommen ihn Leute, denen ihn kaum jemand gönnt. Einen macht das so wütend, dass er mit Gott streitet.
 
-> **Bevor du liest:** Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut. Erlebst du Gewalt oder magst nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
+> **Bevor du liest:** Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut. Erlebst du Gewalt oder magst nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142.
 
 1. **Ein Reicher auf dem Baum** (Lk 19,1–10): Zachäus hat viel Geld und keinen guten Ruf. Er klettert auf einen Baum, um Jesus zu sehen. Und ausgerechnet zu ihm will Jesus heute nach Hause. Der reiche Zöllner Zachäus will anders werden. Was verspricht er denen, die er betrogen hat? _Er gibt ihnen viermal so viel zurück._
 2. **Drei Tage im Dunkeln** (Apg 9,1–19): Saul will die Leute von Jesus verhaften. Dann stürzt er: Jesus redet ihn an. Drei Tage sieht er nichts. Ausgerechnet Hananias, der Schlimmes von ihm weiss, soll hingehen. Saul hat die Freunde von Jesus verfolgt. Einer von ihnen besucht ihn trotzdem. Wie spricht er ihn an? _«Bruder Saul.» Dabei legt er ihm die Hände auf._
@@ -464,5 +464,5 @@ Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hie
 6. **Und dann fällt ihm etwas ein** (Klgl 3,17–26): Jerusalem ist zerstört, und hier sagt einer: Meine Hoffnung ist weg. Kurz darauf hofft er wieder, weil ihm etwas in den Sinn kommt. Jemand trauert um das zerstörte Jerusalem und hofft trotzdem wieder. Was ist für ihn jeden Morgen neu? _Gottes Erbarmen. Es hört nicht auf._
 
 - **Was meinst du?** Muss man etwas wiedergutmachen, bevor man neu anfangen darf? Einerseits: Ja: Zachäus gibt vierfach zurück. Danach sagt Jesus, dass heute Rettung in dieses Haus gekommen ist (Lk 19,1–10). Andererseits: Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17).
-- **Mach was draus:** Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Und dann schauen, was passiert.
+- **Mach was draus:** Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Kommt keine Antwort, lass es gut sein.
 - **Zum Mitnehmen:** Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu. (aus einem Klagelied über Jerusalem, Klgl 3,22–23)

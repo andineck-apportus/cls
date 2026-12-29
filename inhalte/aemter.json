@@ -26,7 +26,7 @@
    "name": "Noah",
    "amt": "baut die Arche",
    "zeit": "Urzeit",
-   "text": "Gott kündigt ihm eine grosse Flut an. Er baut die Arche für seine Familie und für Tiere aller Art. Danach setzt Gott den Regenbogen: Nie wieder soll eine solche Flut kommen.",
+   "text": "Die Erde ist voller Gewalt. Gott kündigt eine Flut an. Noah baut die Arche, ein Schiff für seine Familie und viele Tiere. Danach verspricht Gott beim Regenbogen: Nie wieder eine solche Flut.",
    "hinweis": "In der Flut sterben alle anderen Menschen und Tiere auf dem Land (1Mo 7,21–23). Das ist schwer zu verstehen.",
    "stellen": [
     {
@@ -3649,7 +3649,8 @@
      "usfm": "2KI.3.4-2KI.3.20"
     }
    ],
-   "hinweis": "Von ihm gibt es eine eigene Inschrift, die Mescha-Stele."
+   "hinweis": "Seinen eigenen Bericht kann man in Paris anschauen: die Mescha-Stele. Darin erzählt er, wie er Israel besiegt. In 2Kön 3,27 opfert er seinen Sohn. Das ist schwer zu lesen.",
+   "text": "Er muss dem König von Israel viele Schafe und Wolle liefern. Als Ahab tot ist, hört er damit auf. Da gibt es Krieg."
   },
   {
    "id": "H-027",
@@ -3926,7 +3927,8 @@
      "usfm": "DAN.5.5-DAN.5.6"
     },
     "stufe": "mittel"
-   }
+   },
+   "hinweis": "Babylonische Texte kennen ihn als Sohn von König Nabonid. Daniel 5 nennt Nebukadnezzar seinen Vater. Das Wort kann auch einen Vorgänger meinen."
   },
   {
    "id": "H-043",
@@ -3985,7 +3987,8 @@
      "usfm": "EZR.1.7-EZR.1.11"
     },
     "stufe": "mittel"
-   }
+   },
+   "hinweis": "Ein Tonzylinder in London erzählt, dass Kyrus Tempel wieder herstellte und Verschleppte heimkehren liess. Juda und Jerusalem nennt er nicht."
   },
   {
    "id": "H-045",
@@ -4031,7 +4034,8 @@
      "usfm": "EZR.4.6"
     }
    ],
-   "text": "Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester."
+   "text": "Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester.",
+   "hinweis": "Griechische Geschichtsschreiber erzählen viel von Xerxes. Von Königin Ester wissen wir nur aus der Bibel."
   },
   {
    "id": "H-047",
@@ -4056,7 +4060,8 @@
      "usfm": "NEH.5.14"
     }
    ],
-   "text": "Er lässt zuerst Esra und später Nehemia nach Jerusalem reisen."
+   "text": "Er lässt zuerst Esra und später Nehemia nach Jerusalem reisen.",
+   "hinweis": "Mehrere Perserkönige hiessen so. Ob Esra und Nehemia unter demselben König kamen und wer zuerst, ist umstritten."
   }
  ]
 }

@@ -58,6 +58,24 @@ _Unsicher: Pnuel, Mahanajim und Sukkot sind nur ungefähr bestimmt._
 | Hebron | 1Mo 35,27–29 | Er ist wieder bei seinem Vater Isaak. Als Isaak sehr alt stirbt, begraben ihn Esau und Jakob miteinander. | 31.525, 35.102 (wahrscheinlich) |
 | Ägypten | 1Mo 45,25–46,30 | Im Alter zieht er mit der ganzen Familie zu seinem Sohn Josef, den er lange für tot gehalten hat. Josef fällt ihm um den Hals und weint. | 30.129, 31.308 (wahrscheinlich) |
 
+### Josef kommt nach Ägypten
+
+_Abraham und seine Familie_ · `W-josef`
+
+Brüder verkaufen ihren Bruder. Jahre später rettet er sie vor dem Hunger. So kommt die Familie Israels nach Ägypten.
+
+_Unsicher: Wo genau Goschen lag, ist nicht sicher bestimmt: wohl im Osten des Nildeltas. Der Punkt steht bei Ramses (1Mo 47,11)._
+
+| Ort | Stelle | Was geschieht | Lage |
+|---|---|---|---|
+| Hebron | 1Mo 37,3–14 | Jakob liebt Josef mehr als seine Brüder, und die hassen ihn dafür. Eines Tages schickt er ihn zu ihnen. Sie hüten weit weg die Schafe. | 31.525, 35.102 (wahrscheinlich) |
+| Sichem | 1Mo 37,14–17 | Josef irrt auf dem Feld umher. Ein Mann sagt ihm, wohin die Brüder gezogen sind. | 32.214, 35.282 (wahrscheinlich) |
+| Dotan | 1Mo 37,17–28 | Die Brüder wollen ihn töten. Ruben redet es ihnen aus. Sie werfen Josef in eine leere Grube. Dann wird er für zwanzig Silberstücke verkauft. | 32.414, 35.24 (wahrscheinlich) |
+| Ägypten | 1Mo 41,14–43 | Aus dem Gefängnis holt man ihn zum Pharao. Er deutet dessen Träume. Da macht ihn der Pharao zum Herrn über das ganze Land. | 30.129, 31.308 (wahrscheinlich) |
+| Ägypten | 1Mo 45,1–8 | Die Brüder brauchen Korn und erkennen ihn nicht. Josef sagt: Ich bin euer Bruder. Gott hat mich vorausgeschickt, um Leben zu retten. | 30.129, 31.308 (wahrscheinlich) |
+| Beer-Seba | 1Mo 46,1–6 | Jakob ist unterwegs zu Josef. In der Nacht sagt Gott: Fürchte dich nicht, ich gehe mit dir nach Ägypten. | 31.245, 34.841 (wahrscheinlich) |
+| Goschen | 1Mo 46,28–47,12 | Josef fährt seinem Vater entgegen und weint lange an seinem Hals. Hier wohnt die Familie nun. | 30.799, 31.834 (unsicher) |
+
 ### Auszug aus Ägypten
 
 _Aus Ägypten in die Freiheit_ · `W-auszug`
@@ -113,7 +131,7 @@ _Unsicher: Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt. Auch die St
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Schittim | Jos 2,1–6 | Josua schickt zwei Kundschafter los. Rahab versteckt sie in Jericho. | 31.84, 35.674 (wahrscheinlich) |
-| Jordan | Jos 3,13–17 | Der Fluss ist voll bis über die Ufer. Gott hält das Wasser an, und das Volk geht trocken hindurch. | 31.761, 35.558 (wahrscheinlich) |
+| Jordan | Jos 3,13–17 | Der Fluss ist voll bis über die Ufer. Gott hält das Wasser an, und das Volk geht trocken hindurch. | 31.837, 35.55 (unsicher) |
 | Gilgal | Jos 4,19–20 | Zwölf Steine aus dem Fluss erinnern an diesen Tag. Hier ist das Lager. | 31.882, 35.46 (unsicher) |
 | Jericho | Jos 6,1–25 | Die Mauern fallen. Israel tötet die Menschen in der Stadt, nur Rahab und ihre Familie werden verschont. | 31.872, 35.445 (wahrscheinlich) |
 | Ai | Jos 8,1–29 | Zuerst verliert Israel (Jos 7,4–5). Beim zweiten Mal lockt Josua die Krieger aus Ai heraus und nimmt die offene Stadt ein. Israel tötet alle, Männer und Frauen. | 31.917, 35.261 (unsicher) |
@@ -209,7 +227,7 @@ _Unsicher: Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umst
 | Horeb | 1Kön 19,8–18 | Sturm, Erdbeben, Feuer: Der HERR ist nicht darin. Dann ein ganz leiser Ton. Elija meint, er sei allein. Gott sagt: Siebentausend halten noch zu mir. | 28.54, 33.973 (unsicher) |
 | Abel-Mehola | 1Kön 19,16–21 | Elischa pflügt hier. Er schlachtet zwei Ochsen, kocht sie über dem Holz vom Joch, gibt allen zu essen und geht mit Elija. | 32.374, 35.561 (unsicher) |
 | Jericho | 2Kön 2,1–6 | Dreimal sagt Elija: Bleib hier. Dreimal antwortet Elischa: Ich verlasse dich nicht. So gehen sie den letzten Weg miteinander. | 31.872, 35.445 (wahrscheinlich) |
-| Jordan | 2Kön 2,7–13 | Ein Wagen und Pferde aus Feuer erscheinen, und Gott holt Elija im Sturm in den Himmel. Sein Mantel bleibt liegen. Elischa hebt ihn auf. | 31.761, 35.558 (wahrscheinlich) |
+| Jordan | 2Kön 2,7–13 | Ein Wagen und Pferde aus Feuer erscheinen, und Gott holt Elija im Sturm in den Himmel. Sein Mantel bleibt liegen. Elischa hebt ihn auf. | 31.837, 35.55 (wahrscheinlich) |
 
 ### Elischa
 
@@ -225,7 +243,7 @@ _Unsicher: Die Lage von Gilgal und Abel-Mehola ist unsicher. Wo Naaman im Jordan
 | Jericho | 2Kön 2,15 | Elija ist im Sturm in den Himmel geholt worden. Die Prophetenschüler sehen: Sein Geist ruht jetzt auf Elischa. | 31.872, 35.445 (wahrscheinlich) |
 | Schunem | 2Kön 4,8–37 | Eine Frau richtet ihm oben im Haus ein Zimmer ein, mit Bett, Tisch, Stuhl und Lampe. Später stirbt ihr Sohn. Elischa betet, und das Kind lebt wieder. | 32.606, 35.334 (wahrscheinlich) |
 | Gilgal | 2Kön 4,38–41 | In einer Hungersnot gerät etwas Giftiges in den grossen Suppentopf. Elischa wirft Mehl hinein, und alle können essen. | 32.031, 35.225 (unsicher) |
-| Jordan | 2Kön 5,10–14 | Naaman, ein General aus Aram, hat kranke Haut. Zuerst ist er wütend über Elischas Rat, dann taucht er siebenmal unter und wird gesund. | 31.761, 35.558 (wahrscheinlich) |
+| Jordan | 2Kön 5,10–14 | Naaman, ein General aus Aram, hat kranke Haut. Zuerst ist er wütend über Elischas Rat, dann taucht er siebenmal unter und wird gesund. | 31.837, 35.55 (unsicher) |
 | Dotan | 2Kön 6,13–17 | Feinde umstellen die Stadt, um Elischa zu fangen. Elischa betet, und Gott öffnet seinem Diener die Augen: Der Berg ist voll von Pferden und Wagen aus Feuer. | 32.414, 35.24 (wahrscheinlich) |
 | Samaria | 2Kön 6,18–23 | Gott lässt die Feinde nichts mehr sehen, und Elischa führt sie hierher. Der König will sie töten. Elischa sagt Nein. Sie bekommen ein Festessen und dürfen heimgehen. | 32.276, 35.195 (wahrscheinlich) |
 | Damaskus | 2Kön 8,7–13 | Der König von Aram ist krank und schickt Hasaël zu Elischa. Gott hat Elischa gezeigt, was Hasaël als König Israel antun wird. Da weint Elischa. | 33.511, 36.306 (wahrscheinlich) |
@@ -254,13 +272,15 @@ _Zwei Königreiche_ · `W-nordreich`
 
 Um 722 v. Chr. erobert Assyrien Samaria, die Hauptstadt des Nordreichs Israel. Viele Menschen werden weit weggebracht, fremde werden dafür angesiedelt.
 
+> **Bevor du losgehst:** Aus dieser Gegend kommen die Samariter, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab.
+
 _Unsicher: Den Weg nennt der Text nicht. Die Lage von Halach ist nur ungefähr bekannt._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Samaria | 2Kön 17,5 | Drei Jahre lang wird die Stadt belagert. | 32.276, 35.195 (wahrscheinlich) |
 | Halach | 2Kön 17,6 | Eine Gegend in Assyrien. Hierher kommt ein Teil der Verschleppten. | 36.432, 43.195 (unsicher) |
-| Habor | 2Kön 17,6 | Ein Fluss in Nordsyrien. An ihm liegt die Stadt Gosan. | 35.13, 40.427 (wahrscheinlich) |
+| Habor | 2Kön 17,6 | Ein Fluss in Nordsyrien. An ihm liegt die Stadt Gosan. | 36.827, 40.04 (wahrscheinlich) |
 | Medien | 2Kön 17,6 | Andere kommen bis in die Städte der Meder, weit im Osten, im heutigen Iran. | 34.806, 48.516 (wahrscheinlich) |
 | Babylon | 2Kön 17,24 | Von hier und aus anderen Städten holt der König von Assyrien neue Siedler. | 32.543, 44.422 (wahrscheinlich) |
 | Samaria | 2Kön 17,24–28 | Die neuen Siedler wohnen nun in den Städten Samariens. Ein verschleppter Priester kommt zurück und lehrt sie, Gott zu ehren. | 32.276, 35.195 (wahrscheinlich) |
@@ -280,7 +300,7 @@ _Unsicher: Welchen Weg sie nahmen, sagt der Text kaum. Üblich war der Bogen dem
 | Jerusalem | 2Kön 24,10–14 | König Nebukadnezzar von Babylon belagert die Stadt und führt Tausende fort. | 31.777, 35.234 (wahrscheinlich) |
 | Babylon | 2Kön 24,8–16 | Auch König Jojachin muss mit. Er ist achtzehn und war gerade drei Monate König. Mit ihm gehen seine Mutter und viele Handwerker. | 32.543, 44.422 (wahrscheinlich) |
 | Ribla | 2Kön 24,20–25,7 | Zidkija, der letzte König von Juda, hat sich gegen Babylon gestellt. Hier lässt Nebukadnezzar Zidkijas Söhne töten und ihn selbst blind machen. | 34.46, 36.573 (wahrscheinlich) |
-| Jerusalem | 2Kön 25,8–12 | Die Babylonier verbrennen den Tempel und reissen die Mauern ein. Nur wenige Arme bleiben im Land. | 31.777, 35.234 (wahrscheinlich) |
+| Jerusalem | 2Kön 25,8–12 | Die Babylonier verbrennen den Tempel und reissen die Mauern ein. Arme Leute lässt man zurück, sie sollen Wein und Korn anbauen. | 31.777, 35.234 (wahrscheinlich) |
 | Babylon | Ps 137,1–4 | An den Flüssen von Babylon sitzen sie und weinen. Ihre Harfen hängen sie an die Bäume. Wie soll man hier Lieder singen? | 32.543, 44.422 (wahrscheinlich) |
 | Babylon | Esra 1,1–11 | Jetzt regiert König Kyrus von Persien. Gott bewegt ihn: Wer will, darf heimkehren und den Tempel bauen. Kyrus gibt die geraubten Gefässe zurück. | 32.543, 44.422 (wahrscheinlich) |
 | Jerusalem | Esra 3,7–13 | Sie legen den Grund für den neuen Tempel. Viele jubeln. Die Alten, die den ersten noch gesehen haben, weinen laut. Man kann beides nicht unterscheiden. | 31.777, 35.234 (wahrscheinlich) |
@@ -324,7 +344,7 @@ _Unsicher: Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolg
 |---|---|---|---|
 | Betlehem | Lk 2,1–20 | Jesus, ein jüdisches Kind, kommt zur Welt und liegt in einer Futterkrippe. Hirten vom Feld kommen und finden ihn. | 31.704, 35.208 (wahrscheinlich) |
 | Nazaret | Lk 2,39–52 | Hier wächst er auf. Mit zwölf bleibt er nach dem Passafest allein in Jerusalem zurück. Nach drei Tagen finden ihn die Eltern im Tempel, im Gespräch mit den Lehrern. | 32.702, 35.298 (wahrscheinlich) |
-| Jordan | Mk 1,9–11 | Johannes der Täufer tauft ihn im Fluss. Eine Stimme aus dem Himmel sagt: Du bist mein geliebter Sohn. | 31.761, 35.558 (unsicher) |
+| Jordan | Mk 1,9–11 | Johannes der Täufer tauft ihn im Fluss. Eine Stimme aus dem Himmel sagt: Du bist mein geliebter Sohn. | 31.837, 35.55 (unsicher) |
 | Kana | Joh 2,1–11 | Bei einer Hochzeit geht der Wein aus. Jesus lässt sechs grosse Krüge mit Wasser füllen, und es wird Wein. | 32.822, 35.303 (unsicher) |
 | Sychar | Joh 4,5–30 | Müde setzt er sich an einen Brunnen und bittet eine Samariterin um Wasser. Juden und Samariter reden sonst nicht miteinander. Diese zwei reden lange. | 32.218, 35.289 (wahrscheinlich) |
 | Kafarnaum | Mk 1,16–34 | Am See ruft er Fischer, mit ihm zu gehen: seine ersten Jünger. Am Abend steht die ganze Stadt vor der Tür, und er heilt viele. | 32.881, 35.575 (wahrscheinlich) |
@@ -467,7 +487,7 @@ Heimat und Wirkungsorte. Tischbe, Abel-Mehola, Rama, Moreschet und Anatot sind n
 | Rama | Samuel | 1Sam 7,17 | Hier ist er zu Hause, hier spricht er Recht. | 31.854, 35.232 (unsicher) |
 | Schilo | Ahija | 1Kön 14,2–6 | Er ist alt und sieht nichts mehr. Die verkleidete Frau des Königs erkennt er trotzdem. | 32.056, 35.29 (wahrscheinlich) |
 | Gilead | Elija | 1Kön 17,1 | Er kommt aus Tischbe in Gilead. | 32.187, 35.692 (wahrscheinlich) |
-| Abel-Mehola | Elischa | 1Kön 19,16 | Hier pflügt er mit Ochsen, bis Elija ihn ruft (1Kön 19,19). | 32.374, 35.561 (wahrscheinlich) |
+| Abel-Mehola | Elischa | 1Kön 19,16 | Hier pflügt er mit Ochsen, bis Elija ihn ruft (1Kön 19,19). | 32.374, 35.561 (unsicher) |
 | Gat-Hefer | Jona | 2Kön 14,25 | Von hier kommt der Jona, von dem das Buch mit dem grossen Fisch erzählt. | 32.738, 35.32 (wahrscheinlich) |
 | Tekoa | Amos | Am 1,1 | Hier hat er Schafe, bis Gott ihn losschickt (Am 7,15). | 31.632, 35.21 (wahrscheinlich) |
 | Bet-El | Amos | Am 7,10 | Hier spricht er gegen das Unrecht und wird weggeschickt. | 31.923, 35.241 (wahrscheinlich) |
@@ -483,12 +503,12 @@ Heimat und Wirkungsorte. Tischbe, Abel-Mehola, Rama, Moreschet und Anatot sind n
 
 ### Israel und Juda, zwei Königreiche
 
-Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie. Geba und Sela sind nicht sicher bestimmt.
+Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte und keine feste Linie. Pnuel, Geba und Sela sind nicht sicher bestimmt.
 
 | Ort | Wer | Stelle | Bemerkung | Lage |
 |---|---|---|---|---|
 | Sichem | Israel | 1Kön 12,1 | Hier zerbricht das Reich. Jerobeam baut die Stadt aus. | 32.214, 35.282 (wahrscheinlich) |
-| Pnuel | Israel | 1Kön 12,25 | Auch diese Stadt baut Jerobeam aus. Hier hat Jakob einst eine Nacht lang gerungen (1Mo 32,25–32). | 32.187, 35.692 (wahrscheinlich) |
+| Pnuel | Israel | 1Kön 12,25 | Auch diese Stadt baut Jerobeam aus. Hier hat Jakob einst eine Nacht lang gerungen (1Mo 32,25–32). | 32.187, 35.692 (unsicher) |
 | Tirza | Israel | 1Kön 15,33 | Hier regieren die Könige, bevor es Samaria gibt. | 32.287, 35.338 (wahrscheinlich) |
 | Samaria | Israel | 1Kön 16,24 | König Omri kauft den Berg und baut darauf seine neue Hauptstadt. | 32.276, 35.195 (wahrscheinlich) |
 | Bet-El | Israel | 1Kön 12,26–29 | Jerobeam stellt hier ein goldenes Kalb auf, damit niemand mehr zum Tempel nach Jerusalem geht. | 31.923, 35.241 (wahrscheinlich) |
@@ -518,11 +538,26 @@ Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, blei
 | Spanien | Plan | Röm 15,24 | Paulus möchte dorthin. Ob er hinkam, sagt die Bibel nicht. | 40.21, -4.35 (wahrscheinlich) |
 | Kreta | Titus | Tit 1,5 | Titus bleibt hier und sucht in jeder Stadt Leute, die die Gemeinde leiten. | 35.31, 24.893 (wahrscheinlich) |
 | Ephesus | Timotheus | 1Tim 1,3 | Timotheus bleibt hier, weil Paulus ihn darum bittet. | 37.939, 27.341 (wahrscheinlich) |
-| Makedonien | Paulus | 1Tim 1,3 | Paulus reist dorthin. | 41.6, 22.54 (wahrscheinlich) |
+| Makedonien | Paulus | 1Tim 1,3 | Paulus reist dorthin. | 40.638, 22.946 (wahrscheinlich) |
 | Troas | Karpus | 2Tim 4,13 | Hier liegen noch der Mantel des Paulus und seine Bücher. Timotheus soll sie mitbringen. | 39.752, 26.159 (wahrscheinlich) |
 | Milet | Trophimus | 2Tim 4,20 | Er bleibt krank zurück. | 37.531, 27.276 (wahrscheinlich) |
 | Korinth | Erastus | 2Tim 4,20 | Er bleibt hier. | 37.906, 22.879 (wahrscheinlich) |
 | Nikopolis | Paulus | Tit 3,12 | Hier will er den Winter verbringen. | 39.023, 20.737 (wahrscheinlich) |
+
+### Sieben Briefe von einer Insel
+
+Johannes ist auf der Insel Patmos und schreibt an sieben Gemeinden (Offb 1,9–11). Alle liegen in der heutigen Türkei. In jedem Brief steht etwas anderes.
+
+| Ort | Wer | Stelle | Bemerkung | Lage |
+|---|---|---|---|---|
+| Patmos | Johannes | Offb 1,9 | Hier hört er eine Stimme, laut wie eine Posaune. | 37.325, 26.542 (wahrscheinlich) |
+| Ephesus | 1. Brief | Offb 2,1–7 | Sie halten viel aus. Aber die Liebe vom Anfang ist weg. | 37.939, 27.341 (wahrscheinlich) |
+| Smyrna | 2. Brief | Offb 2,8–11 | Sie sind arm und werden bedrängt. Jesus sagt: Du bist reich. | 38.419, 27.138 (wahrscheinlich) |
+| Pergamon | 3. Brief | Offb 2,12–17 | Einer von ihnen wurde getötet, und sie blieben treu. Einige halten sich an falsche Lehrer. | 39.132, 27.184 (wahrscheinlich) |
+| Thyatira | 4. Brief | Offb 2,18–29 | Sie tun heute mehr als am Anfang. Aber sie lassen eine falsche Prophetin machen. | 38.92, 27.837 (wahrscheinlich) |
+| Sardes | 5. Brief | Offb 3,1–6 | Man hält sie für lebendig, und sie sind tot. Wach auf, steht im Brief. | 38.488, 28.04 (wahrscheinlich) |
+| Philadelphia | 6. Brief | Offb 3,7–13 | Sie haben wenig Kraft. Vor ihnen steht eine offene Tür. | 38.35, 28.517 (wahrscheinlich) |
+| Laodizea | 7. Brief | Offb 3,14–22 | Weder kalt noch heiss, sondern lau. Jesus steht vor der Tür und klopft an. | 37.836, 29.108 (wahrscheinlich) |
 
 ## Entfernungen ab Jerusalem (Luftlinie)
 
@@ -554,6 +589,7 @@ Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, blei
 |---|---|---|---|
 | W-abraham | «Ich bringe euch einen Bissen Brot», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich? | Frische Brote, ein zartes Kalb, Rahm und Milch. | 1Mo 18,5–8 |
 | W-jakob | Eine Nacht lang ringt Jakob mit einem Unbekannten. Woran merkt man am Morgen, dass es kein Traum war? | Er hinkt. Und er hat einen neuen Namen: Israel. | 1Mo 32,25–32 |
+| W-josef | Der Pharao lässt Jakob, die Frauen und die kleinen Kinder holen. Womit: mit Schiffen, Wagen oder Kamelen? | Mit Wagen. | 1Mo 46,5 |
 | W-auszug | Drei Tage lang findet Israel in der Wüste kein Wasser. Endlich ist welches da, aber es ist bitter. Was wirft Mose hinein? | Ein Stück Holz. Gott hat es ihm gezeigt, und das Wasser wird süss. | 2Mo 15,22–25 |
 | W-wueste | In der Wüste singt ganz Israel ein Lied für jemanden, der gar keine Ohren hat: für den Mond, einen Brunnen oder einen Berg? | Für einen Brunnen. «Steig auf!», singen sie ihm zu. | 4Mo 21,17 |
 | W-landnahme | Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen? | Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los. | Jos 14,7–12 |
@@ -576,3 +612,4 @@ Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, blei
 | O-propheten | Der alte Prophet Ahija sieht nichts mehr. Was hört er, als die verkleidete Frau des Königs hereinkommt: ihr Lachen, ihre Schritte oder ihren Hund? | Ihre Schritte. Wer kommt, hat Gott ihm schon gesagt. | 1Kön 14,5–6 |
 | O-geteiltesreich | König Omri kauft einen Berg und baut darauf die Stadt Samaria. Nach wem heisst sie: nach ihm, seinem Pferd oder dem Verkäufer? | Nach dem Verkäufer. Er hiess Schemer. | 1Kön 16,24 |
 | O-paulusspaeter | Paulus will Rom besuchen und danach noch weiterreisen. Wohin: nach Spanien, nach Indien oder in die Alpen? | Nach Spanien. Ob er je hinkam, sagt die Bibel nicht. | Röm 15,24 |
+| O-siebengemeinden | Eine der sieben Gemeinden bekommt zu hören, sie sei weder kalt noch heiss. Was ist sie dann? | Lau. Gemeint ist Laodizea. | Offb 3,15–16 |

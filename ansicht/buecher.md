@@ -188,7 +188,7 @@ Die junge Jüdin Ester wird Königin von Persien. Als der mächtige Haman alle J
 - **Für wen:** Der Schluss erklärt, woher das jüdische Purimfest kommt.
 - **Hier anfangen:** Ester wird Königin (Alter 6): Eine Königin sagt Nein. Damit fängt alles an.
 - **Hinweis:** In Kapitel 2 lässt der König viele Mädchen in sein Frauenhaus bringen. In Kapitel 9 wehren sich die Juden, und Zehntausende ihrer Feinde sterben.
-- **Rätsel (mittel):** Das Wort «Gott» sucht man in mir vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss. (Est 1,3; Est 7,1; Est 9,22)
+- **Rätsel (mittel):** In meinem hebräischen Text sucht man das Wort «Gott» vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss. (Est 1,3; Est 7,1; Est 9,22)
 
 ## Hiob
 
@@ -242,7 +242,7 @@ Lieder von zwei Verliebten. Sie suchen einander, vermissen einander und bewunder
 
 - **Für wen:** Eine Frau und ein Mann reden miteinander, dazwischen die Töchter Jerusalems.
 - **Hier anfangen:** Zwei, die sich lieben (Alter 15): Er springt über die Berge und schaut durchs Gitter ins Fenster.
-- **Hinweis:** Juden und Christen lesen es auch als Lied über Gott und sein Volk. Manche Verse sind zärtlich und körperlich.
+- **Hinweis:** Juden und Christen lesen es auch als Lied über Gott und sein Volk. Manche Verse sind zärtlich und körperlich. Ob Salomo es schrieb, ist offen.
 - **Rätsel (mittel):** «Deine Zähne sind wie frisch gewaschene Schafe, deine Haare wie eine Ziegenherde.» Bei mir sind das Komplimente. (Hld 4,1–2)
 
 ## Jesaja
@@ -297,7 +297,7 @@ Daniel und seine Freunde leben am Hof fremder Könige und bleiben Gott treu. In 
 
 - **Für wen:** Erst wird von Daniel erzählt, ab Kapitel 7 erzählt er meist selbst.
 - **Hier anfangen:** Daniel am Hof von Babel (Alter 5): Zehn Tage nur Gemüse und Wasser. Ob das gut geht?
-- **Hinweis:** Wann es entstand, ist umstritten: in Babylon oder erst Jahrhunderte später. Was die Tiere ab Kapitel 7 bedeuten, auch.
+- **Hinweis:** Wann es entstand und was die Tiere ab Kapitel 7 bedeuten, ist umstritten. Katholische und orthodoxe Bibeln haben hier zusätzliche Abschnitte.
 - **Rätsel (leicht):** Sobald bei mir die Musik spielt, sollen sich alle hinwerfen. Drei Männer bleiben stehen und bekommen mächtig Ärger mit dem König. (Dan 3,5–13)
 
 ## Hosea
@@ -384,7 +384,7 @@ _Propheten_ · `B-HAB`
 Habakuk beschwert sich bei Gott: Warum siehst du dem Unrecht zu? Er wartet auf Antwort und findet am Ende zum Jubeln.
 
 - **Für wen:** Ein Prophet streitet mit Gott, und Gott antwortet ihm.
-- **Hier anfangen:** Habakuk (Alter 14): Einer fragt Gott genau das, was sich viele nicht zu fragen trauen.
+- **Hier anfangen:** Habakuk fragt: Wie lange noch? (Alter 14): Einer fragt Gott genau das, was sich viele nicht zu fragen trauen.
 - **Hinweis:** Wann Habakuk lebte, steht nicht da. Er redet von den Chaldäern, den Herren von Babylon.
 - **Rätsel (knifflig):** Keine Feigen, keine Trauben, kein Schaf im Stall und kein Rind. Trotzdem wird in meinem letzten Kapitel gejubelt. (Hab 3,17–18)
 
@@ -395,7 +395,7 @@ _Propheten_ · `B-ZEP`
 Zefanja warnt Jerusalem vor einem dunklen Tag, an dem Gott abrechnet. Am Schluss bleiben die Armen und Bescheidenen, und Gott freut sich.
 
 - **Für wen:** Zefanja redet zur Zeit von König Joschija in Juda.
-- **Hier anfangen:** Zefanja (Alter 14): Es fängt sehr finster an. Umso schöner ist der Schluss.
+- **Hier anfangen:** Ein finsterer Tag und ein Lied danach (Alter 14): Es fängt sehr finster an. Umso schöner ist der Schluss.
 - **Hinweis:** Kapitel 1 droht, dass alles weggerafft wird. Das ist harte Kost. Hell wird es erst in Kapitel 3.
 - **Rätsel (knifflig):** Mein erster Satz stellt sogar den Ururgrossvater des Propheten vor. Kurz danach kündigt Gott an, Jerusalem mit Lampen zu durchsuchen. (Zef 1,1; Zef 1,12)
 
@@ -428,7 +428,7 @@ _Propheten_ · `B-MAL`
 Gott und sein Volk im Streitgespräch. Er sagt: Ich habe euch lieb. Sie fragen zurück: Woran merken wir das?
 
 - **Für wen:** Gott redet durch Maleachi zu Israel.
-- **Hier anfangen:** Maleachi (Alter 15): Das Volk fragt frech zurück, und Gott weicht nicht aus.
+- **Hier anfangen:** Ein Streit voller Rückfragen (Alter 15): Das Volk fragt frech zurück, und Gott weicht nicht aus.
 - **Hinweis:** Maleachi bedeutet «mein Bote». Ob es ein Name ist, bleibt offen. Im Leseabschnitt geht es auch um Scheidung und Strafe.
 - **Rätsel (mittel):** In christlichen Bibeln blättert man nach mir zu Matthäus um. Vorher verspreche ich noch, dass Elija kommt. (Mal 3,23)
 
@@ -440,7 +440,7 @@ Jesus von der Geburt bis Ostern, mit Sterndeutern und der grossen Rede auf dem B
 
 - **Für wen:** Beginnt mit Abraham und David: Jesus gehört zu Israel.
 - **Hier anfangen:** Jesus redet über das Sorgen (Alter 9): Vögel haben keine Vorräte und werden trotzdem satt. Wie geht das?
-- **Hinweis:** Die Überlieferung nennt Matthäus als Verfasser. Schwer: Herodes lässt kleine Jungen töten (Kapitel 2). Sätze aus Kapitel 23 und 27 hat man später gegen Juden missbraucht.
+- **Hinweis:** Wer es schrieb, steht nicht im Text. Schwer: Kindermord (Kapitel 2). Sätze aus Kapitel 23 und 27 wurden später gegen Juden missbraucht.
 - **Rätsel (leicht):** In mir steckt das Geld für die Tempelsteuer im Maul eines Fisches. Und Sterndeuter fragen nach einem neugeborenen König. (Mt 2,1–2; Mt 17,24–27)
 
 ## Markus
@@ -469,7 +469,7 @@ Jesus bei Armen, Kranken, Frauen und Aussenseitern. Nur hier erzählt er vom ver
 
 _Evangelium_ · `B-JHN`
 
-Jesus sagt, wer er ist: Brot, Licht, guter Hirte. Wenige Wunder, dafür lange Gespräche, mitten in der Nacht oder am Brunnen.
+Gottes Wort wird Mensch. Jesus sagt, wer er ist: Brot, Licht, guter Hirte. Nach langen Gesprächen folgen Kreuz und Ostern.
 
 - **Für wen:** «Damit ihr glaubt», steht in Kapitel 20 als Grund fürs Schreiben.
 - **Hier anfangen:** Die Frau am Brunnen (Alter 8): Ein Mann mit Durst, eine Frau mit Krug und ein überraschendes Gespräch.
@@ -593,7 +593,7 @@ _Brief_ · `B-1TI`
 Timotheus soll in Ephesus eine Gemeinde leiten. Er bekommt Rat: wer Verantwortung tragen kann, wie man betet und warum Geldgier gefährlich ist.
 
 - **Für wen:** Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.
-- **Hier anfangen:** Der erste Brief an Timotheus (Alter 15): Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.
+- **Hier anfangen:** Zu jung zum Leiten? (Alter 15): Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verbietet Frauen das Lehren; wie das gemeint ist, darüber streiten Christen bis heute.
 - **Rätsel (knifflig):** In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn. (1Tim 1,2; 1Tim 4,12; 1Tim 5,23)
 
@@ -604,7 +604,7 @@ _Brief_ · `B-2TI`
 Es klingt wie ein Abschied: Paulus ist gefangen, fast alle sind weg, sein Lauf ist zu Ende. Er macht Timotheus Mut.
 
 - **Für wen:** Paulus schreibt aus der Haft an Timotheus, sein geliebtes Kind.
-- **Hier anfangen:** Der zweite Brief an Timotheus (Alter 15): Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.
+- **Hier anfangen:** Letzte Bitten aus dem Gefängnis (Alter 15): Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten.
 - **Rätsel (mittel):** «Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann. (2Tim 1,2; 2Tim 1,8; 2Tim 4,21)
 
@@ -615,7 +615,7 @@ _Brief_ · `B-TIT`
 Titus soll auf Kreta Ordnung in die jungen Gemeinden bringen: verlässliche Leute suchen und zeigen, dass Gottes Güte den Alltag verändert.
 
 - **Für wen:** Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.
-- **Hier anfangen:** Der Brief an Titus (Alter 15): Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.
+- **Hier anfangen:** Wer soll auf Kreta leiten? (Alter 15): Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.
 - **Rätsel (mittel):** In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben? (Tit 1,12)
 
@@ -638,7 +638,7 @@ Jesus, höher als die Engel und zugleich ein Priester, der uns versteht. Müde C
 
 - **Für wen:** Ohne Absender. Die Leser kennen Israels Bibel gut und werden müde.
 - **Hier anfangen:** Laufen, Gäste aufnehmen, Gefangene besuchen (Alter 14): Das Leben als Rennen, und ringsum eine Wolke von Zeugen.
-- **Hinweis:** Wer schrieb, ist offen. Das Buch setzt viel über Opfer und Priester in Israel voraus, vor allem in Kapitel 5 bis 10.
+- **Hinweis:** Wer schrieb, ist offen. Kapitel 5 bis 10 setzen viel über Opfer voraus. Kapitel 6 und 10 drohen hart. «Veraltet» (8,13) wurde gegen Juden missbraucht.
 - **Rätsel (mittel):** In einem einzigen Kapitel steht bei mir achtzehnmal «Durch Glauben». Nur wer mich geschrieben hat, das weiss niemand sicher. (Hebr 11,3–31)
 
 ## Jakobus
@@ -714,7 +714,7 @@ _Brief_ · `B-JUD`
 Warnung vor Leuten, die sich einschleichen und nur für sich selbst sorgen. Am Schluss steht ein Lob auf Gott, der vor dem Stolpern bewahrt.
 
 - **Für wen:** Judas, der Bruder des Jakobus, schreibt an alle Berufenen.
-- **Hier anfangen:** Der Brief des Judas (Alter 14): Bäume ohne Früchte, wilde Wellen, Irrsterne: Judas schimpft in starken Bildern.
+- **Hier anfangen:** Ein wütender Brief mit einem milden Satz (Alter 14): Bäume ohne Früchte, wilde Wellen, Irrsterne: Judas schimpft in starken Bildern.
 - **Hinweis:** Nicht der Judas, der Jesus verriet. Der Ton ist hart. Manches stammt aus Schriften, die nicht in der Bibel stehen.
 - **Rätsel (knifflig):** Bei mir streitet ein Erzengel mit dem Teufel. Worum? Um den Leichnam von Mose. (Jud 9)
 
@@ -722,9 +722,9 @@ Warnung vor Leuten, die sich einschleichen und nur für sich selbst sorgen. Am S
 
 _Bilder und Visionen_ · `B-REV`
 
-Johannes sieht in gewaltigen Bildern, wie das Böse tobt und verliert. Am Ende wohnt Gott bei den Menschen und wischt Tränen ab.
+Johannes sieht in Bildern, wie das Böse tobt und Christus, das Lamm, siegt. Am Ende wohnt Gott bei den Menschen und wischt Tränen ab.
 
 - **Für wen:** Johannes schreibt von der Insel Patmos an sieben Gemeinden.
 - **Hier anfangen:** Eine Menge, die niemand zählen kann (Alter 15): So viele Menschen, dass niemand sie zählen kann. Woher kommen sie alle?
-- **Hinweis:** Kapitel 6 bis 20 machen Angst: Gott lässt Plagen kommen, Menschen sterben. Halt gibt der Schluss, Kapitel 21. Wie man die Bilder deutet, ist umstritten.
+- **Hinweis:** Kapitel 6 bis 20 machen Angst: Plagen kommen, Menschen sterben. Halt gibt Kapitel 21. Wie man die Bilder deutet und welcher Johannes schreibt, ist umstritten.
 - **Rätsel (leicht):** In mir donnert, posaunt und brüllt es fast ohne Pause. Nur einmal ist es im Himmel eine halbe Stunde lang still. (Offb 8,1; Offb 8,5–7; Offb 10,3)
