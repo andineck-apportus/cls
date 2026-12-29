@@ -18,6 +18,9 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - Vergleiche zwischen Altem und Neuem Testament, die das Neue Testament nicht selbst herstellt
 - erfundene Einzelheiten und Sachwissen ohne Beleg
 - Fachdiskussionen über Entstehung und Ausgrabungen
+- Aussagen zu gleichgeschlechtlicher Sexualität. Die Website äussert sich dazu nicht, in keine Richtung
+- der Koran. Wir bleiben beim Bibeltext
+- Angaben, zu welcher Kirche jemand aus dem Verein gehört. Die Inhalte sollen über die Konfessionen hinweg hilfreich sein
 - Wortlaut aus geschützten Bibelübersetzungen und fremde Bilder
 
 ## Regeln je Paket

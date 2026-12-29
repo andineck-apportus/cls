@@ -508,7 +508,7 @@ In der Bibel glauben nicht alle einfach drauflos. Ein Vater schreit seinen Zweif
 
 *Herzklopfen, warten und Nein sagen* · ab 13 Jahren · `K-liebe`
 
-Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre, um die Frau zu heiraten, die er liebt. Und eine sagt Nein, und er hört nicht auf sie. Auch das steht da.
+Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre für seine grosse Liebe. Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht. Eine sagt Nein, und er hört nicht auf sie.
 
 > **Bevor du liest:** In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld, und du bist es auch nie, wenn dir so etwas geschieht, als Mädchen oder als Junge. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Du musst nicht schweigen. Nein heisst Nein, auch in einer Beziehung. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143, bei Gewalt auch die 142. Fragen zu Liebe und Sex beantwortet lilli.ch.
 

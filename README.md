@@ -13,7 +13,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 | Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
 | Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
 | Kurze Lesepfade | 29 Fragen von Jugendlichen und Kindern, je mit mehreren Stationen quer durch die Bibel | [Ansicht](ansicht/kurzpfade.md) | [JSON](inhalte/kurzpfade.json) |
-| Leseplan | 640 Abschnitte in 80 Reihen, von 0 bis 15 Jahren. Jeder mit Rate-Frage, drei Zeichen, Vers zum Mitnehmen, Damals, Heute, Anregung und «Mehr dazu» (1877 weiterführende Stellen). 276 haben einen Hinweis vor schweren Texten, 63 lange einen Kern für heute | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
+| Leseplan | 640 Abschnitte in 80 Reihen, von 0 bis 15 Jahren. Jeder mit Rate-Frage, drei Zeichen, Vers zum Mitnehmen, Damals, Heute, Anregung und «Mehr dazu» (1877 weiterführende Stellen). 275 haben einen Hinweis vor schweren Texten, 63 lange einen Kern für heute | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 215 Bezüge, jeder kurz erklärt, 28 mit Rate-Frage | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 15 Feste und besondere Zeiten, jedes mit Rate-Frage, drei Zeichen und «Heute» | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |
 | Ämter und Herrscher | 145 Einträge zu Ämtern, 47 Herrscher anderer Völker, 45 Rätsel «Wer bin ich?» | [Ansicht](ansicht/aemter.md) | [JSON](inhalte/aemter.json) |

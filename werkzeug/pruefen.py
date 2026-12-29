@@ -178,6 +178,7 @@ for p in D['personen-at']['personen']:
     if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
 for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
     for m in re.findall(r'Nummer 147 an \([^)]*\)', json.dumps(d, ensure_ascii=False)): f(paket, f'Nummer 147 nicht in der festen Form: {m}')
+    for m in re.findall(r'\bKorans?\b|[Hh]omosexu\w*|[Gg]leichgeschlechtlich\w*|\b[Ss]chwule?\w?\b|\b[Ll]esb(?:e|en|isch\w*)\b|unter Frauen und unter Männern', json.dumps(d, ensure_ascii=False)): f(paket, f'«{m}»: Dazu äussert sich die Website nicht (docs/MASSSTAB.md)')
 for x in D['kinderfragen']['fragen']:
     if not x['frage'].endswith('?') or len(x['antwort']) != 2 or any(len(t.split()) > 52 for t in x['antwort']): f(x['id'], 'zwei kurze Absätze zu einer Frage')
     if not set(x.get('lesen', [])) <= {a['id'] for r in D['leseplan']['reihen'] for a in r['abschnitte']}: f(x['id'], 'Abschnitt gibt es nicht')

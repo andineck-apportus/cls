@@ -149,3 +149,13 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 111 | Im Lesepfad «Verliebt, und jetzt?» kommt Tamar jetzt vor 1Kor 13, und beim Satz «erträgt alles» steht, dass niemand Gewalt aushalten muss. | Der Pfad soll nicht mit der Tat enden, und der Satz hält Betroffene sonst fest. |
 | 112 | Nicht eingebaut ist ein Satz in demselben Lesepfad für Jugendliche, die nicht heterosexuell oder noch gar nicht verliebt sind. | Das entscheidet der Herausgeber. |
 | 113 | In unseren Texten heisst es überall Makedonien, Samaritaner, Hananias und Loïs. | Dieselbe Person und derselbe Ort hiessen bei uns verschieden. Übernommene Bibelverse bleiben, wie sie sind. |
+
+## 2026-12-29: Entscheide des Herausgebers nach der sechsten Prüfung
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 114 | Der Hinweis zu Röm 1,18–3,8 im Leseplan für 15 Jahre fällt weg. Die Verse bleiben ausgelassen. Das ersetzt Entscheid 105. | Zu gleichgeschlechtlicher Sexualität äussert sich die Website nicht. |
+| 115 | Der Koran kommt nicht vor. Das bestätigt Entscheid 106. | Die Bibel erwähnt ihn auch nicht. |
+| 116 | Die Einleitung zu «Verliebt, und jetzt?» sagt: «Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht.» Das ersetzt Entscheid 112. | Auch wer noch nie verliebt war, soll sich angesprochen fühlen. |
+| 117 | Unter «Über uns» steht bei «Wie wir prüfen», dass künstliche Intelligenz hilft, ohne Hervorhebung. | Ehrlich, aber nicht das Thema der Website. |
+| 118 | Ein Satz dazu, ob der Verein zu einer Kirche gehört, kommt nicht auf die Website. | Die Inhalte sollen biblisch und über die Konfessionen hinweg hilfreich sein. Dafür braucht es den Satz nicht. |

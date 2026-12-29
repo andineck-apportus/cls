@@ -10491,8 +10491,6 @@ Röm 1,1–17 · `L-E15A-01` · 2026 ergänzt
 
 Paulus grüsst Menschen in Rom, zu denen er schon oft reisen wollte. Er schäme sich des Evangeliums nicht, schreibt er: Es sei Gottes Kraft, die alle rettet, die glauben.
 
-> **Bevor du liest:** Bis zum nächsten Abschnitt lassen wir Röm 1,18–3,8 aus. Dort schreibt Paulus über Gottes Zorn, auch mit harten Sätzen über Sex unter Frauen und unter Männern (Röm 1,26–27). Kirchen gehen heute verschieden damit um. Macht dir jemand mit der Bibel Angst, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht).
-
 - **Damals:** Briefe begannen damals mit dem Absender, dann kamen Empfänger und Gruss. «Evangelium» heisst gute Nachricht. In Rom war Paulus noch nie gewesen (Röm 1,13), einige Leute dort kannte er aber mit Namen (Röm 16,3–15).
 - **Heute:** Wer sich online vorstellt, hat oft nur ein paar Zeilen. Was zuerst kommt, verrät etwas: Name, Beruf, Herkunft, ein Lieblingszitat. Paulus braucht sieben Verse, bis er beim Gruss ankommt.
 - **Mach was draus:** Stell dich vor, ohne Alter, Schule und Hobbys zu nennen, reihum am Tisch oder als Sprachnachricht an jemanden, der dich gut kennt. Paulus sagt gleich nach seinem Namen, zu wem er gehört. Erlaubt ist auch, worüber du lachst und wen du magst.
