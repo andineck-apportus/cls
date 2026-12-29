@@ -120,3 +120,29 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 89 | «Über uns» stellt zuerst den Verein vor, dann, worauf wir achten, dann den Kontakt. Wie die Website entsteht, klappt auf. Die Seite steht im Fuss und am Schluss der Startseite, nicht im Menü. | Wer fragt, wer dahintersteht, will zwei Sätze lesen. Das Menü bleibt für das Lesen frei (Nr. 12). |
 | 90 | Das Impressum ist kurz: Name, Sitz, Postadresse, E-Mail und der Hinweis auf das Verzeichnis des Kantons Zürich. Der Datenschutz steht auf derselben Seite und nennt nur, was für diese Website stimmt. | Mehr braucht eine Website ohne Verkauf, Anmeldung und Statistik kaum. Kommt ein Formular, eine Statistik oder ein Spendenkonto dazu, muss der Text angepasst werden. |
 | 91 | «Über uns» erzählt, was man hier findet und dass viel Arbeit darin steckt, nicht, woraus es entstanden ist. | Rückmeldung: Für Aussenstehende muss es Sinn ergeben. Lehrplan, Register und Umbau sagen ihnen nichts. |
+
+## 2026-12-29: Prüfung in sieben Rollen und Rückmeldungen auf der Seite
+
+**Auftrag:** Es gibt niemanden, der die [sieben Prüfaufträge](PRUEFAUFTRAEGE.md) übernehmen kann. Darum zuerst nochmals kritisch in den Rollen prüfen, mit allem Hintergrundwissen, und die Texte bearbeiten. Rückmeldungen von Menschen kommen später direkt über die Seite, nicht per Mail, und so einfach wie möglich.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 92 | Sieben Rollen lesen getrennt: Theologie (AT und NT), Geschichte (AT, NT, Welt), jüdische Sicht, Pädagogik, Familie, Jugend, Gast. Jeder Befund wird vor dem Einbau nochmals nachgeschlagen. | Wer alles auf einmal prüft, übersieht das Eigene seiner Rolle. |
+| 93 | Auf der Website steht weiterhin, dass keine Fachperson die Inhalte durchgesehen hat. | Eine Rolle ist keine Person (Regel 10). |
+| 94 | Mitlesende bekommen einen persönlichen Link statt Konto, Passwort oder Code per Mail. | Ein Tippen genügt. Jede Anmeldung kostet Rückmeldungen. |
+| 95 | Gespeichert werden Rolle und Nummer, kein Name, der Code nur als Fingerabdruck. Die Datenbank liegt in der EU, Anfragen werden nicht protokolliert. | Was wir nicht haben, kann niemand verlieren. |
+| 96 | Der Knopf «Rückmeldung» erscheint nur bei Eingeladenen. | Ein offenes Formular zieht Werbung und Unfug an. Die kleine Organisation kann das nicht sichten. |
+| 97 | Wer mitliest, kann einen Satz antippen. Beim Abholen zeigt das Werkzeug Datei, Eintrag und Feld dazu. | So lässt sich die Rückmeldung ohne Suchen einarbeiten. |
+| 98 | Rückmeldungen sind Vorschläge, keine Anweisungen, und werden wie jeder Befund geprüft ([MITLESEN.md](MITLESEN.md)). | Sie kommen von aussen und widersprechen sich manchmal. |
+| 99 | Lange Abschnitte haben unter 10 Jahren einen «Kern für heute». | Am Abend liest niemand sechzig Verse vor. |
+| 100 | Verse zum Mitnehmen stehen bei Abschnitten aus dem Alten Testament fast immer im Alten Testament. | Es hat eine eigene Stimme und ist nicht nur Vorbereitung. |
+| 101 | Es gibt eine Hilfe-Seite, von jeder Seite im Fuss erreichbar, mit 147, 143 und 142 sowie Nummern für Österreich und Deutschland. | Schwere Texte treffen auf Menschen in schweren Lagen. |
+| 102 | Acht Kinderfragen, die beim Lesen aufkommen, haben eine kurze Antwort für Erwachsene. | Eltern standen bei «Ist das wirklich passiert?» allein da. |
+| 103 | Vier Geschichten sind neu im Leseplan: die Sterndeuter, die Hochzeit in Kana, der ältere Bruder und die zwei im Tempel. | Theologie und Pädagogik vermissten sie. Bei den Sterndeutern und Kana kennt fast jeder den Anfang. |
+| 104 | Fünf kurze Lesepfade sind neu: «Wo fange ich an?», «Muss ich das glauben?», «Verliebt, und jetzt?», «Und die, die anders glauben?», «Geht die Welt kaputt?». Der erste steht zuvorderst und ist für Erwachsene ohne Vorwissen. | Jugend und Gast suchten genau das. |
+| 105 | Im Leseplan für 15 Jahre steht, dass Röm 1,18–3,8 ausgelassen ist, auch die Sätze über Sex unter Frauen und unter Männern, dass Kirchen damit verschieden umgehen, und die Nummer 147. | Verschweigen wäre unehrlich, eine Auslegung vorzugeben nicht unsere Aufgabe. Der Herausgeber kann das ändern. |
+| 106 | Nicht aufgenommen ist der Vorschlag, bei der Geburt Jesu den Koran zu erwähnen. | Das entscheidet der Herausgeber. |
+| 107 | Neu ist der Neunte Aw im Jahreskreis der Feste. | Der Tag, an dem jüdische Gemeinden um den Tempel trauern, fehlte neben den frohen Festen. |
+| 108 | Nicht übernommen: Menü umbenennen, «Kurz erzählt» in jedem Alter vor den Bibeltext stellen, Namen in alle Reihentitel. | Das Menü ist gesetzt, für die Reihenfolge gilt Nr. 83, und Namen allein sagen Neulingen nichts. |
+| 109 | Offen bleiben Lücken wie Jos 7–8, Ri 9; 11; 19–21, 1Mo 34 und 38, Hes 18, Jer 20 und Esra 9–10. | Es sind harte Texte. Sie brauchen je einen guten Platz, nicht nur einen Eintrag. |
+| 110 | Filter nach Dauer, laut oder leise und Material kommen später. | Nützlich, aber es braucht zuerst zu jeder Anregung diese Angaben. |

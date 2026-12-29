@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.7, 28.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.8, 29.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -115,7 +115,7 @@ Der Gast war nie in der Kirche und hat keine Bibel zu Hause. Er ist neugierig, a
 |---|---|---|
 | 0–3 | erleben Bilder und Stimmung unmittelbar | kein Tod, keine Trennung von den Eltern, keine Bedrohung ohne sofort gutes Ende |
 | 4–6 | sind ganz in der Geschichte und bei der Hauptfigur | Bedrohung kurz halten und auflösen. Verlust der Eltern ist schwer, auch mit gutem Ende. Vernünftige Erklärungen nehmen Angst kaum weg, Nähe und ein guter Schluss schon |
-| 7–9 | verkraften Spannung, leiden aber noch mit | Schweres benennen, nicht ausmalen. Erst etwa im neunten Lebensjahr beginnen Kinder, Erfundenes und Wirkliches zu unterscheiden |
+| 7–9 | verkraften Spannung, leiden aber noch mit | Schweres benennen, nicht ausmalen. Erfundenes und Wirkliches unterscheiden Kinder in Grundzügen schon mit etwa drei Jahren. Schwer bleibt es bei Neuem, bei Filmen und bei allem, was Erwachsene als wahr erzählen. «Ist das wirklich passiert?» verdient in jedem Alter eine ehrliche Antwort |
 | 10–12 | denken in Gründen und fragen nach Gerechtigkeit | die harte Frage zulassen, nicht wegerklären |
 | 13–15 | sind auf der Suche nach sich selbst und verletzlich | ernst nehmen, nicht belehren. Bei Todeswunsch, Gewalt oder Sexualität ein Hinweis, mit wem man reden kann |
 
@@ -198,6 +198,21 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 49. **Die Hauptperson zuerst.** Ein Verweis auf Personen nennt, um wen es geht. Wer nur im selben Kapitel vorkommt, steht nicht da. Bei gleichen Namen ist es die richtige Person.
 50. **Was aufklappt, erzählt etwas.** Hinter jedem Titel steht mehr als eine Stellenangabe. Sonst fehlt der Eintrag besser.
 51. **Vorher sagen, was kommt.** Bevor jemand einen Bibeltext öffnet, sieht er, wie lang er ist und wo er sich öffnet.
+52. **Ein Kern für heute.** Ist ein Abschnitt länger als 33 Verse (45 mit 9 Jahren), nennt er unter 10 Jahren einen Kern von höchstens 30 Versen, der für sich allein trägt. Die Antwort auf die Rate-Frage steht im Kern.
+53. **Verse zum Mitnehmen kommen aus der ganzen Bibel.** Auch zu Abschnitten aus dem Alten Testament steht ein Vers aus dem Alten Testament, wo einer passt. Er sagt allein dasselbe wie in seinem Zusammenhang.
+54. **Gewalttexte in fünf Schritten:** was in welchem Vers geschieht, wer es nach dem Text befiehlt oder tut (auch wenn es Gott ist), dass es schwer zu verstehen ist, welche Verse am Abend genügen, und ob der Abschnitt vor schweren Versen aufhört.
+55. **Auslassungen sagen wir.** Lässt eine Reihe Verse weg, die ihre Aussage verändern, steht das im Hinweis, auch wenn die Verse unbequem sind.
+56. **Der Text galt schon vorher.** Greift das Neue Testament einen alten Text auf, sagen wir zuerst, was er dort bedeutet. Jesus ist Jude, seine Gegner im Streit sind einzelne, und viele stehen auf seiner Seite.
+57. **«Heute» gilt auch für jüdische Menschen.** Feste, Gebete und die Tora stehen in der Gegenwart. Was wir über das Feiern sagen, hat eine Quelle.
+58. **Kein Wort ohne Erklärung.** Fachwörter wie Pharisäer, Unzucht, Serafim oder Areopag sind dort erklärt, wo sie zuerst vorkommen.
+59. **Allein geht es auch.** Ab 10 Jahren hat eine Anregung für mehrere auch einen Weg für eine Person («Oder nur für dich: …»). Niemand wird gefragt, warum er allein ist.
+60. **Nicht alle haben dasselbe Zuhause.** Texte setzen weder zwei Eltern noch Geschwister, Garten, Geld, Gesundheit oder einen bestimmten Glauben voraus. Bei Heilungen steht kein Satz, der kranke Kinder fragen lässt, was sie falsch gemacht haben.
+61. **Sicher auch für Zweijährige.** Bis 5 Jahre nichts Verschluckbares, keine Schnur um den Hals, keine Kerze ohne Erwachsene, kein offenes Fenster. Ein Spiel übt nichts ein, was Betrug leichter macht.
+62. **Hilfe ist von jeder Seite einen Tipp entfernt.** Bei Todeswunsch, Übergriff oder Gewalt zu Hause steht die Nummer im Text. Auf der [Hilfe-Seite](https://clslife.andineck.workers.dev/hilfe/) steht, wer wann antwortet. Nummern werden vor jeder grösseren Fassung neu geprüft.
+63. **Strittiges fair.** Wo Kirchen oder Religionen verschieden denken, steht jede Sicht so da, dass ihre Leute nicken würden. Unbequeme Verse werden dabei nicht verschwiegen.
+64. **So sicher wie der Beleg.** «Wohl», «meist» oder «ist umstritten» steht dort, wo Fachleute es so sagen, sonst nicht. Zu Angaben von ausserhalb der Bibel steht die Herkunft in [QUELLEN.md](../QUELLEN.md).
+65. **Kinder fragen zuerst.** Auf Fragen, die Kinder beim Lesen stellen («Ist das wirklich passiert?», «Warum macht Gott das?»), gibt es eine kurze ehrliche Antwort und eine Stelle zum Lesen.
+66. **Eine Rückmeldung ist ein Vorschlag.** Was Mitlesende schreiben, wird nachgeschlagen und an diesen Regeln gemessen, dann umgesetzt oder mit Grund abgelehnt ([MITLESEN.md](MITLESEN.md)).
 
 ## Ergebnis der ersten Prüfung
 

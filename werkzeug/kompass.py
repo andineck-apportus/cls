@@ -145,7 +145,7 @@ class Kompass:
     def buchseite(s, W, q):
         o = ''; r = '../../'
         for g, name, von, bis, *_ in s.GR:
-            o += f'<section class="gruppe" id="{g}"><h2>{h(name)}</h2><ul class="buchkarten">'
+            o += f'<section class="gruppe" id="{g}"><h2>{h(name)}{": vier Bücher über Jesus" if g == "evangelien" else ""}</h2><ul class="buchkarten">'
             for k in s.CODE[von:bis]:
                 b = s.B[k]; al, a = s.ab[b['anfangen']]; zs = [z for z in dict.fromkeys(schritt(k, c) for c in range(1, s.KAP[k] + 1)) if z]
                 zeit = ', '.join(f'<a href="../zeit/#{z}">{h(s.SZ[z]["titel"])}</a>' for z in zs[:2])

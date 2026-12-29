@@ -1,6 +1,6 @@
 # Prüfaufträge für Menschen
 
-Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Regel 10). Diese Seite macht den nächsten Schritt leicht: Jeder Auftrag steht für sich und lässt sich kopieren und verschicken. Wer mitliest, braucht nur den Link zur Vorschau.
+Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Regel 10). Alle sieben Aufträge hat am 29.12.2026 eine KI in der jeweiligen Rolle ausgeführt ([Ergebnis](PRUEFUNG.md#ergebnis-der-sechsten-prüfung)). Eine echte Person ersetzt das nicht. Findet sich jemand, geht es ohne Mail: Die Person bekommt einen persönlichen Link, sieht dort die Kurzfassung ihres Auftrags und schreibt ihre Rückmeldung direkt auf der Seite ([MITLESEN.md](MITLESEN.md)).
 
 **Vorschau:** https://clslife.andineck.workers.dev
 
@@ -8,9 +8,9 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Reg
 
 - **Du bist eingeladen, mitzudenken.** Sag nicht nur, was falsch ist. Sag auch, was fehlt, was du weglassen würdest und was unbedingt so bleiben soll.
 - **Ein Teil genügt.** Such dir aus dem Auftrag aus, was dich anspricht. Drei Seiten genau gelesen helfen mehr als alles überflogen.
-- **So schreibst du einen Befund:** Link zur Seite, was dich stört oder fehlt, warum, und wenn möglich dein Vorschlag. Dazu eines von drei Wörtern: *muss* (falsch oder schädlich), *soll* (stört oder verwirrt), *kann* (wäre schöner).
+- **So schreibst du eine Rückmeldung:** Tippe auf der Seite auf «Rückmeldung» und schreib, was dich stört, fehlt oder freut. Ein Satz genügt. Weisst du es besser, schreib deinen Vorschlag dazu.
 - **Lass dich nicht beeinflussen.** Lies zuerst allein. Was andere gefunden haben, bekommst du nachher.
-- **Deine Antwort geht an die Person, die dir den Link geschickt hat.** Dein Name erscheint nirgends, ausser du möchtest es.
+- **Dein Name erscheint nirgends.** Wir speichern nur deine Rolle und eine Nummer. Was aus deiner Rückmeldung geworden ist, siehst du unter «Deine Rückmeldungen».
 
 ## 1. Theologie
 

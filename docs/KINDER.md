@@ -1,6 +1,6 @@
 # Was Kinder brauchen
 
-Grundlage für die Rollen **Kind** und **Erzählerin** in der [Prüfung](PRUEFUNG.md). Stand 27.12.2026.
+Grundlage für die Rollen **Kind** und **Erzählerin** in der [Prüfung](PRUEFUNG.md). Stand 29.12.2026.
 
 Die Woche der meisten Kinder besteht schon aus Abliefern. In der Schweiz fühlen sich 24 Prozent der 11-Jährigen und 41 Prozent der 15-Jährigen durch die Schule einigermassen oder sehr gestresst ([HBSC 2022][hbsc]). Was wir anbieten, soll sich darum nicht nach Schule anfühlen. **Freude genügt als Grund.**
 
@@ -32,7 +32,7 @@ Die Woche der meisten Kinder besteht schon aus Abliefern. In der Schweiz fühlen
 
 | Was sie brauchen | Beleg | Was wir daraus machen |
 |---|---|---|
-| Zeit zu zweit; 91 Prozent mögen Vorlesen fast immer | G [Vorlesestudie][vorlesen] | Ohne Vorbereitung vorlesbar |
+| Zeit zu zweit; 91 Prozent mögen Vorlesen fast immer | G [Vorlesestudie][vorlesen] | Ohne Vorbereitung vorlesbar. In Deutschland lesen 76 Prozent der Eltern Kindern von 1 bis 8 Jahren mehrmals pro Woche vor ([Vorlesemonitor 2026][monitor], B). Für die übrigen muss es auch erzählt oder gespielt gehen |
 | Mit 5 bis 6 Lustiges, mit 9 bis 10 Spannendes und eine starke Figur | G [Vorlesestudie][vorlesen] | Mit einer Person in einer Lage beginnen |
 | Mitreden statt Abfragen | E [Vorlesestudie][vorlesen] | Eine offene Frage genügt |
 | Gerechtigkeit | G, je nach Kultur verschieden [Blake][blake] | «Das ist unfair!» aussprechen, nicht sofort auflösen |
@@ -58,7 +58,23 @@ Die Woche der meisten Kinder besteht schon aus Abliefern. In der Schweiz fühlen
 | «Stimmt das überhaupt?» | E [Ultsch][ultsch] | Die Frage selbst stellen, die Textart nennen |
 | Bezug zum eigenen Leben | E [Ultsch][ultsch] | Vom Konflikt ausgehen: Freundschaft, Verrat, Ausschluss |
 | Schweres darf schwer sein | G [HBSC][hbsc] | Klage stehen lassen, eine Vertrauensperson und die Nummer 147 nennen |
-| Einfach lesbar, nicht kindlich | G [PISA][pisa] | Kurze Sätze, normales Deutsch, kein Slang |
+| Einfach lesbar, nicht kindlich | G [PISA 2025][pisa]: im Lesen 470 Punkte, 2015 waren es 492 | Kurze Sätze, normales Deutsch, kein Slang |
+
+## Nicht alle Kinder
+
+Nach Alter zu ordnen genügt nicht. Was wir bei jedem Text mitdenken (U, Folgerung aus der Prüfung vom 29.12.2026):
+
+| Kinder | Was leicht wehtut | Was wir daraus machen |
+|---|---|---|
+| mit Behinderung oder Krankheit | Heilungsgeschichten: «Warum ich nicht?» | Kein Satz, der Heilung verspricht oder an Glauben knüpft. Anregungen gehen auch im Sitzen |
+| mit zwei Zuhause, einem Elternteil oder in einer Pflegefamilie | «Mama und Papa», «dein Vater» als Bild für Gott | «Wer mit dir liest», «jemand, der dich lieb hat» |
+| in Trauer | Tod, der zu schnell getröstet wird | Der Hinweis nennt den Vers, die Klage darf stehen bleiben |
+| mit Fluchtgeschichte | Krieg, Vertreibung, Weggehen | Der Hinweis nennt es. «Heute» fragt nicht aus |
+| aus einer anderen oder keiner Religion | «wir Christen», «du glaubst doch» | Die Bibel erzählt. Niemand muss mitbeten |
+| ohne Geschwister, allein beim Lesen | Spiele nur für viele | Ein Weg für eine Person steht dabei |
+| mit wenig Geld | Einkaufen, Ausflüge, Garten | Es genügt, was in jeder Wohnung liegt |
+
+Mit Kindern über Gott nachdenken, statt ihnen Antworten zu geben, hat in der Religionspädagogik einen Namen: [Theologisieren mit Kindern][wirelex] (F, nur Auszug gelesen).
 
 ## Für jedes Alter
 
@@ -112,7 +128,7 @@ Keine Studie gefunden: zu Freude an Bibelgeschichten unter 5 Jahren, zu Humor zw
 
 T in Teilen gelesen · B nur Bericht, Medienmitteilung oder Zusammenfassung · A nur Auszug
 
-[HBSC Schweiz 2022][hbsc], 2025, T · [Orientierungsrahmen FBBE][mmi], MMI, 2016, T · [Singen beruhigt Babys][toronto], Universität Toronto, B · [Horst u. a.][horst], 2011, B · [Hoicka u. a., Early Humor Survey][hoicka], 2022, T · [Fear and Media, zu Cantor][cantor], B · [Lillard u. a.][lillard], 2013, T · [O'Neill/Shultis][oneill], 2007, T · [Walker/Lombrozo][walker], 2017, B · [Larsen u. a.][larsen], 2017, B · [Russell/Cain][russell], 2022, A · [Vorlesestudie, Stiftung Lesen][vorlesen], 2016, ganz · [Blake u. a., Ontogeny of fairness][blake], 2015, B · [Lee u. a.][lee], 2014, B · [Corriveau u. a.][corriveau], 2015, T · [van der Sande u. a.][sande], 2023, T · [Patall u. a.][patall], 2008, T · [National Literacy Trust][nlt], 2025, T · [Nielsen Norman Group, Kinder][nng], 2018, B · [Scholastic][scholastic], Umfrage 2014, B · [Yeager u. a.][yeager], 2018, T · [Ultsch, Jugendliche und die Bibel][ultsch], 2026, T · [SRF zu PISA 2022][pisa], ganz · [Theobald/Brod][brod], 2021, B · [PIRLS for Teachers, Oxford][oxford], 2017, ganz · [Pak/Weseley][pak], 2012, T · [Deci u. a.][deci], 1999, T · [Eng u. a.][eng], 2020, T · [Sundararajan/Adesope][sund], 2020, B · [Knott/Thaut][knott], 2018, T · [Karpicke u. a.][karpicke], 2016, T · [Narvaez u. a.][narvaez], 1999, A
+[HBSC Schweiz 2022][hbsc], 2025, T · [Orientierungsrahmen FBBE][mmi], MMI, 2016, T · [Singen beruhigt Babys][toronto], Universität Toronto, B · [Horst u. a.][horst], 2011, B · [Hoicka u. a., Early Humor Survey][hoicka], 2022, T · [Fear and Media, zu Cantor][cantor], B · [Lillard u. a.][lillard], 2013, T · [O'Neill/Shultis][oneill], 2007, T · [Walker/Lombrozo][walker], 2017, B · [Larsen u. a.][larsen], 2017, B · [Russell/Cain][russell], 2022, A · [Vorlesestudie, Stiftung Lesen][vorlesen], 2016, ganz · [Blake u. a., Ontogeny of fairness][blake], 2015, B · [Lee u. a.][lee], 2014, B · [Corriveau u. a.][corriveau], 2015, T · [van der Sande u. a.][sande], 2023, T · [Patall u. a.][patall], 2008, T · [National Literacy Trust][nlt], 2025, T · [Nielsen Norman Group, Kinder][nng], 2018, B · [Scholastic][scholastic], Umfrage 2014, B · [Yeager u. a.][yeager], 2018, T · [Ultsch, Jugendliche und die Bibel][ultsch], 2026, T · [SRF zu PISA 2025][pisa], A · [Theobald/Brod][brod], 2021, B · [PIRLS for Teachers, Oxford][oxford], 2017, ganz · [Pak/Weseley][pak], 2012, T · [Deci u. a.][deci], 1999, T · [Eng u. a.][eng], 2020, T · [Sundararajan/Adesope][sund], 2020, B · [Knott/Thaut][knott], 2018, T · [Karpicke u. a.][karpicke], 2016, T · [Narvaez u. a.][narvaez], 1999, A
 
 [hbsc]: https://www.addictionsuisse.ch/wp-content/uploads/2025/02/Gesundheit-und-Gesundheitsverhalten-von-11-13-und-15-jaehrigen-Jugendlichen-im-Jahr-2022-HBSC-RR176.pdf
 [mmi]: https://www.ag.ch/media/kanton-aargau/dgs/dokumente/gesellschaft/familie-gleichstellung/2016-orientierungsrahmen.pdf
@@ -136,7 +152,9 @@ T in Teilen gelesen · B nur Bericht, Medienmitteilung oder Zusammenfassung · A
 [scholastic]: https://www.scholastic.com/newsroom/all-news/press-release/national-survey-finds-that-83-of-kids-ages-6-17-loved-being-read.html
 [yeager]: https://escholarship.org/uc/item/9mm4q4fb
 [ultsch]: https://fis.uni-bamberg.de/handle/uniba/114531
-[pisa]: https://www.srf.ch/news/schweiz/pisa-studie-2022-schweizer-lernenden-liegt-mathematik-mehr-als-lesen
+[pisa]: https://www.srf.ch/news/schweiz/pisa-studie-2025-schweiz-bleibt-stark-verliert-aber-in-lesen-und-mathematik
+[monitor]: https://www.zdfheute.de/panorama/vorlesen-buch-kinder-vorlesemonitor-2026-100.html
+[wirelex]: https://www.die-bibel.de/ressourcen/wirelex/2-fachdidaktische-konzepte/kindertheologie
 [brod]: https://www.dipf.de/en/dipf-news/press-releases/surprise-helps-children-correct-scientific-misconceptions
 [oxford]: https://www.education.ox.ac.uk/wp-content/uploads/2019/08/PIRLS-for-Teachers_Poster_After-reading-activities.pdf
 [pak]: https://files.eric.ed.gov/fulltext/EJ1098404.pdf
