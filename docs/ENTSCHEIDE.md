@@ -197,3 +197,14 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 137 | Was nicht öffentlich sein darf, steht in `privat/NOTIZEN.md` auf dem Computer des Herausgebers, nicht hier. | Dieses Repository kann jeder lesen. |
 | 138 | Antworten auf Rückmeldungen schreibt die KI als Entwurf. Der Herausgeber sieht sie gesammelt, ein Ja genügt für alle. | Sie gehen an Menschen und tragen den Namen des Vereins. |
 | 139 | Die Grundregeln der Prüfung heissen G1 bis G10. | Es gab zwei Listen, die beide bei 1 begannen. «Regel 10» war nicht eindeutig. |
+
+## 2026-12-31: Level Bible ganz übernehmen
+
+**Auftrag:** Wann immer Level Bible neue Übersetzungen hat, übernehmen wir sie.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 140 | Neue Bücher und Fassungen aus Level Bible kommen ohne Rückfrage auf die Website. Was sie über den Stand der Übersetzung sagt, ergibt sich beim Bauen aus Level Bible, auch der Hinweis auf die Lutherbibel. | Entscheid des Herausgebers. Der Satz mit den Psalmen als Beispiel für ein fehlendes Buch war nach einem Tag überholt. |
+| 141 | Verse zum Mitnehmen stehen ab 6 Jahren im Wortlaut von Level Bible, gekürzt, aber nicht umformuliert (bekräftigt Nr. 9, geändert in Regel 26). Angeglichen werden sie in einem Zug, sobald die ganze Bibel übersetzt ist. | Wer den Vers im Fenster öffnet, soll dieselben Worte finden. Einzeln nach jedem Buch gäbe es über Tage zwei Arten von Versen. |
+| 142 | Unter «Hier lesen» steht ein kurzer Satz, wenn im Text «Sela», «Jah», «Frevler», «Heerscharen» oder die Überschrift eines Liedes vorkommt («Für den Chorleiter»). | Mit den Psalmen kommen Wörter auf die Seite, die fast niemand kennt. Der Bibeltext bleibt, wie er ist. |
+| 143 | Fragen, Antworten und Inhalte zu Psalmen, Sprüchen, Prediger und Hohelied sind an den Wortlaut von Level Bible angeglichen, dazu zwei Verse zum Mitnehmen, die der eigenen Seite sonst widersprochen hätten (neue Regel 69). | «Frau Torheit» in der Frage und «Frau Dummheit» im Text daneben verwirren ein Kind. |

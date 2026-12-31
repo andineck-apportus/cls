@@ -164,7 +164,7 @@
       }
      ],
      "inhalt": "Zwei Lichter macht Gott, ein grosses für den Tag und ein kleines für die Nacht, dazu die Sterne. Der Psalm dankt ihm dafür.",
-     "damals": "In Psalm 136 endet jeder Vers mit demselben Satz: Gottes Güte bleibt für immer (Ps 136,7–9). Fast dieselben Worte singen Leviten, als der neue Tempel begonnen wird (Esra 3,10–11).",
+     "damals": "In Psalm 136 endet jeder Vers mit demselben Satz: Gottes Treue bleibt für immer (Ps 136,7–9). Fast dieselben Worte singen Leviten, als der neue Tempel begonnen wird (Esra 3,10–11).",
      "heute": "In der Nacht leuchten bei uns Lampen, Strassenlaternen und Autos. Der Mond ist oft trotzdem zu sehen, mal rund, mal schmal.",
      "anregung": "Tragt das Kind am Abend ans Fenster und sucht den Mond. Summt dazu ein leises Lied, das ihr kennt, immer mit demselben Schluss."
     },
@@ -2606,7 +2606,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Der Psalm sagt: Gottes Güte reicht bis zum Himmel, seine Treue bis zu den Wolken. Er hilft Menschen und Tieren. Unter seinen Flügeln suchen Menschen Schutz.",
+     "inhalt": "Der Psalm sagt: Gottes Treue reicht bis in den Himmel, bis zu den Wolken. Er hilft Menschen und Tieren. Unter seinen Flügeln suchen Menschen Schutz.",
      "damals": "Vögel decken ihre Jungen mit den Flügeln zu. Dieses Bild kommt in der Bibel mehrmals vor, wenn sie von Gott erzählt (Rut 2,12; Ps 91,4).",
      "heute": "Wenn es regnet oder windet, schlüpfen Kinder gern unter einen Mantel, eine Decke oder einen Arm. Dort ist es warm und trocken.",
      "anregung": "Streckt euch bis zu den Wolken, auf den Zehenspitzen und noch ein bisschen höher. Dann breitet jemand eine Decke aus wie Flügel, und alle kriechen darunter, auch die Stofftiere. Nochmals."
@@ -4139,7 +4139,7 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Jemand schaut zu den Bergen hinauf und fragt, woher Hilfe kommt. Der Psalm antwortet: von Gott, der Himmel und Erde gemacht hat. Gott schläft nicht ein und gibt acht.",
-     "damals": "Der Psalm gehört zu den fünfzehn Wallfahrtsliedern (Ps 120–134). Vermutlich sangen Menschen sie auf dem Weg hinauf nach Jerusalem. Unterwegs brannte am Tag die Sonne, und Schatten tat gut (Ps 121,5–6).",
+     "damals": "Der Psalm gehört zu den fünfzehn Stufenliedern (Ps 120–134), oft heissen sie auch Wallfahrtslieder. Vermutlich sangen Menschen sie auf dem Weg hinauf nach Jerusalem. Unterwegs brannte am Tag die Sonne, und Schatten tat gut (Ps 121,5–6).",
      "heute": "Wer in den Bergen wandert, schaut oft nach oben: Wie weit ist es noch? Kleine Kinder schauen nach oben, wenn sie jemanden Grosses brauchen.",
      "anregung": "Baut einen Berg aus Kissen. Wandert hinauf, fest auf beiden Füssen, und schaut ganz nach oben. Heiss ist es: Jemand macht mit einem Tuch Schatten. Dann nochmals, im Dunkeln, mit der Taschenlampe als Mond."
     },
@@ -4162,7 +4162,7 @@
       "morgen"
      ],
      "frage": "In Psalm 3 ruft jemand laut zu Gott. Was macht er danach: davonrennen, tanzen oder einschlafen?",
-     "antwort": "Einschlafen. Und dann wacht er wieder auf, denn der HERR hält ihn.",
+     "antwort": "Einschlafen. Und dann wacht er wieder auf, denn der HERR stützt ihn.",
      "fragestelle": {
       "text": "Ps 3,5–6",
       "usfm": "PSA.3.4-PSA.3.5"
@@ -4192,7 +4192,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Jemand ruft laut zu Gott. Dann legt er sich hin, schläft ein und wacht wieder auf. Gott hat ihn gehalten, sagt er. Im zweiten Psalm legt sich auch jemand in Frieden schlafen.",
+     "inhalt": "Jemand ruft laut zu Gott. Dann legt er sich hin, schläft ein und wacht wieder auf. Gott stützt ihn, sagt er. Im zweiten Psalm legt sich auch jemand in Frieden schlafen.",
      "damals": "Viele Menschen deckten sich in der Nacht mit ihrem Mantel zu (2Mo 22,25–26). Die Überschrift verbindet Psalm 3 mit der Zeit, als David auf der Flucht war (Ps 3,1).",
      "heute": "Vor dem Einschlafen brauchen viele Kinder jeden Abend dasselbe: ein Lied, ein Licht im Gang, ein bestimmtes Stofftier oder eine Hand.",
      "anregung": "Heute bringt das Kind die Grossen ins Bett: hinlegen, zudecken, Licht aus. Alle schnarchen. Dann ruft es laut «Guten Morgen», und ihr reckt und streckt euch und gähnt wie ein Nilpferd. Nochmals."
@@ -8510,8 +8510,8 @@
       "kelch"
      ],
      "raten": true,
-     "frage": "«Der HERR ist mein Hirte»: In diesem Lied deckt Gott jemandem den Tisch. Wer sieht dabei zu?",
-     "antwort": "Die Feinde. Der Tisch steht direkt vor ihren Augen.",
+     "frage": "«Der HERR ist mein Hirt»: In diesem Lied deckt Gott jemandem den Tisch. Wer sieht dabei zu?",
+     "antwort": "Die Feinde, im Text heissen sie Bedränger. Der Tisch steht direkt vor ihren Augen.",
      "fragestelle": {
       "text": "Ps 23,5",
       "usfm": "PSA.23.5"
@@ -8561,7 +8561,7 @@
       "vogel"
      ],
      "frage": "In Psalm 147 schreien Tierkinder nach Futter, und Gott gibt es ihnen. Welche: Ferkel, Kätzchen oder kleine Raben?",
-     "antwort": "Kleine Raben. Derselbe Gott ruft auch alle Sterne beim Namen.",
+     "antwort": "Kleine Raben. Derselbe Gott gibt auch allen Sternen einen Namen.",
      "fragestelle": {
       "text": "Ps 147,4–9",
       "usfm": "PSA.147.4-PSA.147.9"
@@ -8591,7 +8591,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Im Psalm zählt Gott die Sterne und ruft sie alle mit Namen. Er verbindet Wunden, schickt Regen, lässt Gras wachsen und gibt den jungen Raben zu essen, wenn sie rufen.",
+     "inhalt": "Im Psalm bestimmt Gott, wie viele Sterne es gibt, und gibt allen einen Namen. Er verbindet Wunden, schickt Regen, lässt Gras wachsen und gibt den jungen Raben zu essen, wenn sie rufen.",
      "damals": "Der Psalm singt auch davon, dass Gott Jerusalem aufbaut und die Vertriebenen sammelt (Ps 147,2). Nach dem Krieg mit Babylon hatten viele weit weg von zu Hause leben müssen.",
      "heute": "Von blossem Auge sieht man in einer dunklen Nacht einige Tausend Sterne. Mit grossen Fernrohren sind es so viele, dass kein Mensch sie einzeln zählen könnte.",
      "anregung": "Macht das Zimmer dunkel und leuchtet mit der Taschenlampe durch ein Nudelsieb. Lauter Sterne an der Decke. Gebt den schönsten einen Namen, vielleicht Frida oder Zappel. Oder schaut an einem klaren Abend aus dem Fenster und sucht euch echte aus."
@@ -11305,7 +11305,7 @@
       "mond",
       "brot"
      ],
-     "frage": "Ein Lied sagt sechsundzwanzigmal, dass Gottes Güte nie aufhört. Wem gibt Gott darin zu essen?",
+     "frage": "Ein Lied sagt sechsundzwanzigmal, dass Gottes Treue für immer bleibt. Wem gibt Gott darin zu essen?",
      "antwort": "Allen, die leben, Menschen und Tieren.",
      "fragestelle": {
       "text": "Ps 136,25",
@@ -11316,7 +11316,7 @@
        "text": "Ps 136,1",
        "usfm": "PSA.136.1"
       },
-      "text": "Dankt dem HERRN, denn er ist gut. Seine Güte hört niemals auf.",
+      "text": "Dankt dem HERRN, denn er ist gut, denn seine Treue bleibt für immer.",
       "wer": "aus einem Lied mit immer gleicher Antwort"
      },
      "mehr": [
@@ -11336,7 +11336,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Eine Stimme nennt, was Gott getan hat: Er hat Himmel und Sterne gemacht, Israel aus Ägypten geführt und gibt allen zu essen. Nach jedem Satz kommt dieselbe Antwort: Seine Güte hört nie auf.",
+     "inhalt": "Eine Stimme nennt, was Gott getan hat: Er hat Himmel und Sterne gemacht, Israel aus Ägypten geführt und gibt allen zu essen. Nach jedem Satz kommt dieselbe Antwort: Seine Treue bleibt für immer.",
      "hinweis": "In Ps 136,10–20 dankt das Lied auch dafür, dass Gott die Erstgeborenen Ägyptens und mächtige Könige getötet hat. Das muss kein Kind mitsprechen. Nehmt Ps 136,1–9 und 23–26, da geht es um Sonne und Sterne, Hilfe in der Not und Essen für alle.",
      "damals": "Wahrscheinlich sangen die einen vor, und die anderen antworteten. In Ps 118,1–4 werden mehrere Gruppen nacheinander zu dieser Antwort aufgerufen.",
      "heute": "Lieder mit Refrain gibt es im Kindergarten, im Fussballstadion und im Radio. Wer die Strophen nicht kennt, singt einfach beim Refrain mit.",
@@ -12499,7 +12499,7 @@
        "text": "Ps 136,1",
        "usfm": "PSA.136.1"
       },
-      "text": "Dankt dem HERRN, denn er ist gut. Seine Güte hört niemals auf.",
+      "text": "Dankt dem HERRN, denn er ist gut, denn seine Treue bleibt für immer.",
       "wer": "aus einem Danklied, ähnlich gesungen beim Tempelbau"
      },
      "mehr": [
@@ -16823,8 +16823,8 @@
       "horn",
       "berg"
      ],
-     "frage": "Das Meer soll brausen, die Berge sollen jubeln. Wer soll in Psalm 98 in die Hände klatschen: Könige, Flüsse oder Fische?",
-     "antwort": "Die Flüsse. Und zwar ganz ohne Hände.",
+     "frage": "Das Meer soll brausen, die Berge sollen jubeln. Wer soll in Psalm 98 in die Hände klatschen: Könige, Ströme oder Fische?",
+     "antwort": "Die Ströme. Und zwar ganz ohne Hände.",
      "fragestelle": {
       "text": "Ps 98,7–8",
       "usfm": "PSA.98.7-PSA.98.8"
@@ -16834,7 +16834,7 @@
        "text": "Ps 98,8",
        "usfm": "PSA.98.8"
       },
-      "text": "Flüsse sollen in die Hände klatschen, Berge miteinander jubeln.",
+      "text": "Die Ströme sollen in die Hände klatschen, miteinander sollen die Berge jubeln.",
       "wer": "aus einem Lied für Gott, den König"
      },
      "mehr": [
@@ -16861,10 +16861,10 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Der Psalm ruft alle zum Singen auf, mit Harfe, Trompeten und Horn. Auch das Meer soll brausen, die Flüsse sollen klatschen, und die Berge sollen jubeln, denn der Herr kommt und richtet die Erde gerecht.",
+     "inhalt": "Der Psalm ruft alle zum Singen auf, mit Leier, Trompeten und Horn. Auch das Meer soll brausen, die Ströme sollen klatschen, und die Berge sollen jubeln, denn der Herr kommt und richtet die Erde gerecht.",
      "damals": "Das Horn war meistens ein Widderhorn, auf Hebräisch Schofar. Man blies es an Festen und wenn ein neuer König ausgerufen wurde (1Kön 1,39).",
-     "heute": "Flüsse haben keine Hände. Trotzdem weiss man sofort, was gemeint ist, wenn man einmal neben einem Bach mit vielen Steinen gestanden ist.",
-     "anregung": "Macht den Psalm hörbar: Eine Person liest langsam vor, die anderen sind Meer, Fluss, Harfe und Horn. Womit könnt ihr klatschen wie Wasser?"
+     "heute": "Ströme sind grosse Flüsse, und Hände haben sie keine. Trotzdem weiss man sofort, was gemeint ist, wenn man einmal neben einem Bach mit vielen Steinen gestanden ist.",
+     "anregung": "Macht den Psalm hörbar: Eine Person liest langsam vor, die anderen sind Meer, Strom, Leier und Horn. Womit könnt ihr klatschen wie Wasser?"
     },
     {
      "id": "L-E08A-02",
@@ -19705,9 +19705,9 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Berge stürzen ins Meer, Völker toben, und doch haben die Singenden keine Angst, weil Gott bei ihnen ist. Er zerbricht Bogen und Speere und macht den Kriegen ein Ende.",
-     "damals": "Ein Satz kehrt wieder wie ein Refrain (Ps 46,8.12). Die Überschrift nennt die Korachiter. So hiess eine Gruppe von Sängern am Tempel (2Chr 20,19).",
+     "damals": "Ein Satz kehrt wieder wie ein Refrain (Ps 46,8.12). Die Überschrift nennt die Nachkommen Korachs. So hiess eine Gruppe von Sängern am Tempel (2Chr 20,19).",
      "heute": "Erdbeben, Unwetter und Kriege kommen in den Nachrichten oft vor. Viele Kinder bekommen davon etwas mit, auch wenn es weit weg geschieht.",
-     "anregung": "Macht den Psalm hörbar: ein Backblech für den Donner, raschelndes Papier für die Wellen. In Vers 11 heisst es, man solle aufhören und still werden. Wie klingt die Stille danach?"
+     "anregung": "Macht den Psalm hörbar: ein Backblech für den Donner, raschelndes Papier für die Wellen. In Vers 11 ruft Gott: «Lasst ab», also: Hört auf. Wie klingt die Stille danach?"
     },
     {
      "id": "L-E09A-02",
@@ -19729,7 +19729,7 @@
      ],
      "raten": true,
      "frage": "Tanzen und trommeln ist in Psalm 149 erst der Anfang. Wo soll auch noch gejubelt werden: im Bett, im Baum oder im Bad?",
-     "antwort": "Im Bett. Dort sollen alle vor Freude singen, die Gott treu sind.",
+     "antwort": "Im Bett. «Auf ihren Lagern» sollen alle jubeln, die Gott treu sind.",
      "fragestelle": {
       "text": "Ps 149,3–5",
       "usfm": "PSA.149.3-PSA.149.5"
@@ -19817,8 +19817,8 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Die Erde und alles darauf gehört dem Herrn, sagt der Psalm. Dann fragt er, wer auf den Berg des Herrn gehen darf. Am Schluss sollen sich die Tore öffnen, weil der Herr selbst als König kommt.",
-     "damals": "Der Berg ist der Zion in Jerusalem, dort stand das Heiligtum. Der Psalm klingt wie ein Wechselgesang am Tor: Die einen fragen «Wer ist der König?», die anderen antworten (Ps 24,8.10).",
-     "heute": "An manchen Türen braucht man eine Karte, einen Code oder saubere Schuhe. Der Psalm fragt nach sauberen Händen und einem reinen Herzen und danach, ob jemand lügt (Ps 24,4).",
+     "damals": "Der Berg ist der Zion in Jerusalem, dort stand das Heiligtum. Der Psalm klingt wie ein Wechselgesang am Tor: Die einen fragen «Wer ist dieser König der Herrlichkeit?», die anderen antworten (Ps 24,8.10).",
+     "heute": "An manchen Türen braucht man eine Karte, einen Code oder saubere Schuhe. Der Psalm fragt nach unschuldigen Händen und einem reinen Herzen und danach, ob jemand lügt (Ps 24,4).",
      "anregung": "Eine Gruppe steht draussen vor der Zimmertür, eine drinnen. Draussen ruft ihr: Macht auf, der König kommt. Drinnen fragt ihr: Wer ist dieser König? Jedes Mal ein bisschen lauter, bis die Tür aufspringt. Zu zweit geht es genauso."
     },
     {
@@ -19873,7 +19873,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Jemand sehnt sich nach dem Haus Gottes. Sogar der Spatz und die Schwalbe haben dort ein Nest gefunden. Lieber einen Tag dort als tausend anderswo, sagt das Lied.",
+     "inhalt": "Jemand sehnt sich nach dem Haus Gottes. Sogar Vögel haben dort ein Nest gefunden, auch die Schwalbe. Lieber einen Tag dort als tausend anderswo, sagt das Lied.",
      "damals": "Zum Tempel in Jerusalem gingen Menschen oft zu Fuss, tagelang und durch trockene Täler. Der Psalm erzählt von einem Tal, in dem auf einmal Quellen sind (Ps 84,7).",
      "heute": "Schwalben bauen gern an Häusern, in denen Menschen ein- und ausgehen. Unter Dachrändern und in Ställen kann man ihre Nester aus Lehm sehen.",
      "anregung": "Baut ein Nest, in das ihr alle hineinpasst: Kissen, Decken und Jacken im Kreis. Quetscht euch hinein und lasst euch wie junge Schwalben füttern, Schnabel weit auf. Wer das Futter holt, bekommt danach den wärmsten Platz."
@@ -22430,8 +22430,8 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Der Psalm stellt zwei Wege nebeneinander. Wer Tag und Nacht über Gottes Weisung nachdenkt, gleicht einem Baum am Wasser. Die Gottlosen gleichen der Spreu, die der Wind fortweht.",
-     "damals": "«Gottlose» heisst es in vielen Bibeln. Das hebräische Wort meint Menschen, die Unrecht tun, nicht einfach alle, die nicht an Gott glauben. Spreu sind die leeren Hülsen der Getreidekörner. Warf man das gedroschene Korn in die Luft, trug der Wind sie weg, und die schweren Körner fielen zu Boden.",
+     "inhalt": "Der Psalm stellt zwei Wege nebeneinander. Wer Tag und Nacht über Gottes Weisung nachdenkt, gleicht einem Baum am Wasser. Die Frevler gleichen der Spreu, die der Wind fortweht.",
+     "damals": "Frevler sind Menschen, die Unrecht tun. In vielen Bibeln steht «Gottlose», gemeint sind aber nicht einfach alle, die nicht an Gott glauben. Spreu sind die leeren Hülsen der Getreidekörner. Warf man das gedroschene Korn in die Luft, trug der Wind sie weg, und die schweren Körner fielen zu Boden.",
      "heute": "Manche Sätze begleiten einen den ganzen Tag: aus einem Lied, einem Streit, einem Video. Der Psalm beschreibt jemanden, dem Gottes Weisung nicht aus dem Kopf geht.",
      "anregung": "Such dir draussen einen Baum aus, der ab heute deiner ist. Gib ihm einen Namen, lehn dich an, leg das Ohr an den Stamm. Besuch ihn in jeder Jahreszeit und mach jedes Mal ein Foto vom selben Platz aus."
     },
@@ -24751,7 +24751,7 @@
       "weg",
       "morgen"
      ],
-     "frage": "«Ein einziger Geldbeutel soll uns allen gehören.» Wer lockt im Buch der Sprüche so: eine Familie, ein König oder eine Räuberbande?",
+     "frage": "«Ein einziger Beutel gehört uns allen.» Wer lockt im Buch der Sprüche so: eine Familie, ein König oder eine Räuberbande?",
      "antwort": "Eine Räuberbande. Sie verspricht, die ganze Beute zu teilen.",
      "fragestelle": {
       "text": "Spr 1,10–14",
@@ -24874,7 +24874,7 @@
       "traube",
       "teilen"
      ],
-     "frage": "Güte und Treue soll man sich umbinden, raten die Sprüche. Wohin: ums Handgelenk, um den Hals oder um den Bauch?",
+     "frage": "Treue und Verlässlichkeit soll man sich umbinden, raten die Sprüche. Wohin: ums Handgelenk, um den Hals oder um den Bauch?",
      "antwort": "Um den Hals. Und aufs Herz soll man sie auch noch schreiben.",
      "fragestelle": {
       "text": "Spr 3,3",
@@ -24921,7 +24921,7 @@
      "herkunft": "ergaenzung",
      "inhalt": "Ein Vater rät seinem Sohn, dem Herrn von ganzem Herzen zu vertrauen und ihm von der Ernte zu geben. Dann heisst es: Wer helfen kann, soll es gleich tun und niemanden auf morgen vertrösten.",
      "hinweis": "In Spr 3,11–12 weist Gott zurecht wie ein Vater, der sein Kind gernhat. Mit solchen Versen haben Erwachsene früher Schläge begründet. Davon steht hier nichts, und niemand darf dich schlagen.",
-     "damals": "Die ersten Früchte der Ernte hiessen Erstlinge. Man legte sie in einen Korb und brachte sie zum Heiligtum, als Dank für das Land (5Mo 26,1–11). Spr 3,10 redet dabei von vollen Scheunen. Sprüche fassen Erfahrungen zusammen; Hiob erlebt es anders (Hiob 1,13–19).",
+     "damals": "Die ersten Früchte der Ernte hiessen Erstlinge. Man legte sie in einen Korb und brachte sie zum Heiligtum, als Dank für das Land (5Mo 26,1–11). Spr 3,10 redet dabei von vollen Vorratskammern. Sprüche fassen Erfahrungen zusammen; Hiob erlebt es anders (Hiob 1,13–19).",
      "heute": "«Morgen dann» ist schnell gesagt, wenn man etwas zurückgeben müsste oder jemand auf Antwort wartet. Fast genau diesen Satz zitiert schon Spr 3,28.",
      "anregung": "Einen Tag lang ist das Wort «morgen» verboten (Spr 3,28). Wer es sagt, holt allen etwas zu trinken, auch sich selbst. Und das Buch, das du längst zurückgeben wolltest, macht sich heute noch auf den Weg.",
      "hilfe": true
@@ -24986,7 +24986,7 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Die Weisheit erzählt, sie sei vor den Bergen, Quellen und Feldern da gewesen. Als Gott Himmel und Meer ordnete, war sie bei ihm und spielte. Nun sollen die Menschen auf sie hören.",
-     "damals": "In Spr 8,30 steht ein seltenes hebräisches Wort. Manche übersetzen es mit «Handwerkerin», andere mit «Pflegekind». Das eine passt zum Bauen, das andere zum Spielen.",
+     "damals": "In Spr 8,30 steht ein seltenes hebräisches Wort. Hier ist es mit «Werkmeisterin» übersetzt, andere schreiben «Pflegekind». Das eine passt zum Bauen, das andere zum Spielen.",
      "heute": "Wer an einem Bach, im Schnee oder unter Sternen steht, staunt manchmal, wie eins ins andere greift. Der Text erzählt davon nicht mit Zahlen, sondern mit Freude und Spiel.",
      "anregung": "Spiel wieder einmal etwas, wofür du eigentlich zu gross bist: Deckenhöhle, Bauklötze, Strassenkreide, Schneemann. Eine halbe Stunde, allein oder mit jemand Kleinerem, und es muss nichts dabei herauskommen."
     },
@@ -25004,7 +25004,7 @@
       "essen",
       "tuer"
      ],
-     "frage": "Frau Weisheit hat Fleisch und Wein aufgetischt. Womit lockt Frau Torheit in den Sprüchen ihre Gäste: mit Honigkuchen, gestohlenem Wasser oder Musik?",
+     "frage": "Frau Weisheit hat Fleisch und Wein aufgetischt. Womit lockt Frau Dummheit in den Sprüchen ihre Gäste: mit Honigkuchen, gestohlenem Wasser oder Musik?",
      "antwort": "Mit gestohlenem Wasser. Das sei süss, sagt sie, und heimliches Brot schmecke auch gut.",
      "fragestelle": {
       "text": "Spr 9,2.13–17",
@@ -25049,10 +25049,10 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Zwei Frauen rufen dieselben Leute zu sich. Frau Weisheit hat Fleisch, Brot und Wein aufgetischt. Frau Torheit sitzt vor ihrem Haus und lockt mit gestohlenem Wasser und heimlichem Brot. Ihre Gäste enden bei den Toten.",
+     "inhalt": "Zwei Frauen rufen dieselben Leute zu sich. Frau Weisheit hat Fleisch, Brot und Wein aufgetischt. Frau Dummheit sitzt vor ihrem Haus und lockt mit gestohlenem Wasser und heimlichem Brot. Ihre Gäste enden bei den Toten.",
      "damals": "Fleisch gab es für die meisten Leute selten, vor allem an Festen. Wer wie Frau Weisheit eigene Tiere schlachtet und Dienerinnen mit der Einladung losschickt (Spr 9,2–3), hat ein reiches Haus.",
      "heute": "Verbotenes schmeckt besser: Dieses Gefühl kennen viele. Werbung spielt manchmal damit und schreibt «geheim» oder «nur für kurze Zeit» auf ein Produkt.",
-     "anregung": "Stell zwei Teller mit demselben Zvieri hin, einen mit dem Zettel «Streng geheim, nicht nehmen». Welcher ist zuerst leer? Verrate niemandem, dass Frau Torheit dahintersteckt. Oder nur für dich: Verbiete dir eine Minute lang, an ein rosa Zebra zu denken."
+     "anregung": "Stell zwei Teller mit demselben Zvieri hin, einen mit dem Zettel «Streng geheim, nicht nehmen». Welcher ist zuerst leer? Verrate niemandem, dass Frau Dummheit dahintersteckt. Oder nur für dich: Verbiete dir eine Minute lang, an ein rosa Zebra zu denken."
     },
     {
      "id": "L-1PT2-05",
@@ -25206,7 +25206,7 @@
       "vogel",
       "haus"
      ],
-     "frage": "«Geh am Tag deines Unglücks nicht ins Haus deines Bruders.» Zu wem sollte man laut den Sprüchen eher gehen?",
+     "frage": "«Ins Haus deines Bruders geh nicht am Tag deines Unglücks!» Zu wem sollte man laut den Sprüchen eher gehen?",
      "antwort": "Zum Nachbarn. Der ist nah, und der Bruder ist weit weg.",
      "fragestelle": {
       "text": "Spr 27,10",
@@ -25380,7 +25380,7 @@
      "inhalt": "Agur bittet Gott um zwei Dinge: keine Lügen und weder Armut noch Reichtum. Es folgen vier kleine Tiere, die klug sind, und vier Gestalten, die stolz daherkommen.",
      "damals": "Das kleine Tier in den Felsen (Spr 30,26) ist wohl der Klippdachs. Er ist etwa so gross wie ein Murmeltier und lebt bis heute in Israel, zum Beispiel bei En-Gedi am Toten Meer. Seine nächsten lebenden Verwandten sind Elefanten und Seekühe.",
      "heute": "Zu viel und zu wenig: Agur sieht in beidem eine Gefahr. Wie viel genug ist, darüber reden Familien, wenn es um Taschengeld, Kleider oder Ferien geht.",
-     "anregung": "Löwe, Ziegenbock und König schreiten stolz daher (Spr 30,29–31). Beim vierten Tier rätseln die Fachleute: Hahn, Windhund oder Kriegspferd? Stolzier alle drei vor und lass die anderen abstimmen. Oder nur für dich: Such dir eine lange Wand und lass deinen Schatten mitstolzieren."
+     "anregung": "Löwe, Hahn, Ziegenbock und König schreiten stolz daher (Spr 30,29–31). Beim Hahn rätseln die Fachleute: Ist es vielleicht ein Windhund oder ein Kriegspferd? Stolzier alle drei vor und lass die anderen abstimmen. Oder nur für dich: Such dir eine lange Wand und lass deinen Schatten mitstolzieren."
     },
     {
      "id": "L-E11B-06",
@@ -25441,10 +25441,10 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Das Gedicht lobt eine Frau, die Wolle spinnt, ein Feld kauft, einen Weinberg pflanzt, Handel treibt, Armen gibt und klug redet. Kinder und Mann rühmen sie. Am Schluss heisst es: Schönheit vergeht, zu loben ist eine Frau mit Ehrfurcht vor Gott.",
+     "inhalt": "Das Gedicht lobt eine Frau, die Wolle spinnt, ein Feld kauft, einen Weinberg pflanzt, Handel treibt, Armen gibt und klug redet. Söhne und Mann rühmen sie. Am Schluss heisst es: Schönheit vergeht, zu loben ist eine Frau mit Ehrfurcht vor Gott.",
      "damals": "Das Gedicht geht durch das hebräische Alphabet: Jeder der 22 Verse beginnt mit dem nächsten Buchstaben. In vielen jüdischen Familien wird es am Freitagabend gesungen.",
      "heute": "So viel schafft kaum jemand allein; auch diese Frau hat Dienerinnen (Spr 31,15). Manche lesen das Gedicht als Lob auf eine tüchtige Frau, andere als Bild für die Weisheit.",
-     "anregung": "Ihre Kinder und ihr Mann stehen auf und rühmen sie (Spr 31,28). Mach es nach: Steh beim Essen ohne Vorwarnung auf, klopf ans Glas und halte eine Lobrede auf jemanden am Tisch. Oder nur für dich: Sprich sie aufs Handy und schick sie ab."
+     "anregung": "Ihre Söhne und ihr Mann stehen auf und rühmen sie (Spr 31,28). Mach es nach: Steh beim Essen ohne Vorwarnung auf, klopf ans Glas und halte eine Lobrede auf jemanden am Tisch. Oder nur für dich: Sprich sie aufs Handy und schick sie ab."
     }
    ]
   },
@@ -25505,7 +25505,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Am Anfang ist der Beter sicher: Gott ist sein Licht, er braucht niemanden zu fürchten. Dann bittet er plötzlich, Gott solle sich nicht verbergen. Der letzte Vers fordert zweimal dazu auf, auf Gott zu warten.",
+     "inhalt": "Am Anfang ist der Beter sicher: Gott ist sein Licht, er braucht niemanden zu fürchten. Dann bittet er plötzlich, Gott solle sich nicht verbergen. Der letzte Vers fordert zweimal dazu auf, auf Gott zu hoffen.",
      "damals": "Vertrauen (Ps 27,1–6) und Klage (Ps 27,7–14) klingen so verschieden, dass manche Fachleute zwei verbundene Lieder vermuten. Andere lesen den Psalm als ein einziges Gebet.",
      "heute": "Sicher sein und zweifeln kann man am selben Tag, sogar in derselben Stunde. In Tagebüchern und Songtexten steht beides oft dicht beieinander.",
      "anregung": "Der Psalm hat einen mutigen und einen bangen Teil. Such zu jedem ein Lied, das so klingt. Dann bau dir ein Versteck aus Decken wie in Ps 27,5, nimm die Taschenlampe mit und hör beide, eines nach dem anderen.",
@@ -25587,7 +25587,7 @@
       "harfe"
      ],
      "frage": "In Psalm 42 ist jemand weit weg vom Tempel und hat grosse Sehnsucht. Was ist Tag und Nacht sein Brot?",
-     "antwort": "Seine Tränen. Und dazu fragen die Leute: Wo ist denn dein Gott?",
+     "antwort": "Seine Tränen. Und dazu fragen die Leute: Wo ist dein Gott?",
      "fragestelle": {
       "text": "Ps 42,4",
       "usfm": "PSA.42.3"
@@ -25631,11 +25631,11 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Jemand ist weit weg vom Tempel und sehnt sich nach Gott wie ein Hirsch nach Wasser. Andere spotten: «Wo ist denn dein Gott?» Dreimal redet der Beter seiner Seele zu, auf Gott zu warten.",
+     "inhalt": "Jemand ist weit weg vom Tempel und sehnt sich nach Gott wie eine Hirschkuh nach Wasser. Andere spotten: «Wo ist dein Gott?» Dreimal redet der Beter seiner Seele zu, auf Gott zu warten.",
      "damals": "Die Psalmen 42 und 43 haben denselben Kehrvers und waren vermutlich ein einziges Lied. Der Beter nennt die Gegend am Jordan und den Berg Hermon, weit im Norden (Ps 42,7).",
      "heute": "Heimweh kann einen im Ferienlager packen, nach einem Umzug oder in einem fremden Land. Und Selbstgespräche führen mehr Menschen, als man denkt.",
      "anregung": "Nimm ein Geräusch auf, das nach daheim klingt: die Haustür, den Teekocher, den Brunnen vor dem Haus. Schick es jemandem, der weit weg wohnt. Oder behalt es für dich, für das nächste Lager, wenn das Heimweh kommt.",
-     "hinweis": "Hier weint jemand Tag und Nacht (Ps 42,4) und redet sich selbst gut zu. Zweimal nimmt er sich vor, auf Gott zu warten (Ps 42,6.12)."
+     "hinweis": "Hier weint jemand Tag und Nacht (Ps 42,4) und redet sich selbst gut zu. Dreimal nimmt er sich vor, auf Gott zu warten (Ps 42,6.12; 43,5)."
     },
     {
      "id": "L-E11C-05",
@@ -26581,7 +26581,7 @@
       "wind"
      ],
      "frage": "Der Prediger probiert alles aus, was man für Geld haben kann. Was findet er am Schluss noch gut: Essen und Trinken, Reisen oder Siegen?",
-     "antwort": "Essen, trinken und Freude an der Arbeit haben. Das komme aus Gottes Hand, sagt er.",
+     "antwort": "Essen und Trinken und Freude an der Arbeit. Das kommt aus Gottes Hand, nicht vom Menschen.",
      "fragestelle": {
       "text": "Pred 2,24",
       "usfm": "ECC.2.24"
@@ -28807,7 +28807,7 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Jemand ruft aus der Tiefe zum Herrn und hofft auf Vergebung. Er wartet mehr als Wächter auf den Morgen. Am Schluss soll ganz Israel mithoffen.",
-     "damals": "Die Psalmen 120 bis 134 heissen Wallfahrtslieder. Man nimmt an, dass Menschen sie auf dem Weg nach Jerusalem sangen. Wächter standen nachts auf der Stadtmauer, bis es hell wurde.",
+     "damals": "Die Psalmen 120 bis 134 heissen Stufenlieder, oft auch Wallfahrtslieder. Man nimmt an, dass Menschen sie auf dem Weg nach Jerusalem sangen. Wächter standen nachts auf der Stadtmauer, bis es hell wurde.",
      "heute": "Wer im Spital Nachtdienst hat oder nicht schlafen kann, weiss, wie lang die Stunden vor dem Morgen sind. Der Psalm wiederholt den Satz mit den Wächtern gleich noch einmal.",
      "anregung": "Steh einmal vor der Sonne auf, wickle dich in eine Decke und warte am Fenster, ohne Handy, bis es hell wird. Zu früh? Dann warte am Abend auf den ersten Stern oder das erste Licht im Haus gegenüber."
     },
@@ -31972,7 +31972,7 @@
      "herkunft": "ergaenzung",
      "inhalt": "Der Psalm lobt Gott als König. Eine Generation erzählt der nächsten von seinen Taten. Er richtet Gebeugte auf und gibt allen zu essen. Gegen Schluss heisst es auch, dass er die vernichtet, die Unrecht tun.",
      "damals": "Auch dieser Psalm geht im Hebräischen dem Alphabet entlang, nur der Vers mit dem Buchstaben Nun fehlt. In einer Schriftrolle vom Toten Meer steht er. Der Satz «Gnädig und barmherzig ist der HERR» (Ps 145,8) nimmt auf, was Mose am Sinai hört (2Mo 34,6).",
-     "heute": "Der Vers «Aller Augen warten auf dich» (Ps 145,15) ist in vielen Familien und Lagern zum Tischgebet geworden, oft gesungen, manchmal ohne dass jemand die Herkunft kennt.",
+     "heute": "«Aller Augen warten auf dich», so steht Ps 145,15 in der Lutherbibel. Der Vers ist in vielen Familien und Lagern zum Tischgebet geworden, oft gesungen, manchmal ohne dass jemand die Herkunft kennt.",
      "anregung": "Ruf jemanden an, der mindestens vierzig Jahre älter ist als du, und lass dir die Geschichte erzählen, die diese Person am liebsten erzählt. Erzähl sie diese Woche jemandem weiter, der jünger ist als du. Ausschmücken verboten, Stimmen nachmachen erlaubt."
     }
    ]
@@ -34708,8 +34708,8 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "«Seine Güte bleibt ewig», singen alle. Jemand erzählt von Bedrängnis und Rettung und geht dankend durch ein Tor. Ein Stein, den die Bauleute weggeworfen haben, ist zum Eckstein geworden.",
-     "damals": "Der Psalm gehört im Judentum zum Hallel, den Psalmen 113 bis 118, die an Festen wie dem Passa gesungen werden. «Hilf doch» heisst auf Hebräisch hoschia na, daraus wurde Hosianna (Ps 118,25).",
+     "inhalt": "«Seine Treue bleibt für immer», singen alle. Jemand erzählt von Bedrängnis und Rettung und geht dankend durch ein Tor. Ein Stein, den die Bauleute weggeworfen haben, ist zum Eckstein geworden.",
+     "damals": "Der Psalm gehört im Judentum zum Hallel, den Psalmen 113 bis 118, die an Festen wie dem Passa gesungen werden. «Rette doch» heisst auf Hebräisch hoschia na, daraus wurde Hosianna (Ps 118,25).",
      "heute": "Dass etwas Aussortiertes plötzlich das Wichtigste wird, kennt man aus dem Sport, aus der Musik und von Erfindungen. Der Psalm nennt es ein Wunder (Ps 118,23). Im Neuen Testament bezieht Jesus den Stein auf sich (Mk 12,10–11).",
      "anregung": "Heute kochst du mit dem, was sonst niemand mehr will: hartes Brot, runzlige Rüebli, der letzte Rest Käse. Mach daraus das Hauptgericht und gib ihm einen vornehmen Namen. Der weggeworfene Stein wurde schliesslich auch der wichtigste."
     }
@@ -37024,7 +37024,7 @@
       "blume",
       "feuer"
      ],
-     "frage": "«Fangt uns die Füchse, die kleinen Füchse!» Was stellen die Tiere im Hohelied an?",
+     "frage": "«Fangt uns Füchse, kleine Füchse!» Was stellen die Tiere im Hohelied an?",
      "antwort": "Sie verwüsten die Weinberge, und die blühen gerade.",
      "fragestelle": {
       "text": "Hld 2,15",
@@ -37139,7 +37139,7 @@
      ],
      "herkunft": "ergaenzung",
      "inhalt": "Der Prediger rät jungen Menschen, sich zu freuen und dabei an ihren Schöpfer und an sein Gericht zu denken. In Bildern beschreibt er das Altwerden bis zum Tod: Der Staub kehrt zur Erde zurück, der Atem zu Gott.",
-     "damals": "Pred 12,3–5 wird oft als Rätsel über den alten Körper gelesen: Die Müllerinnen wären die Zähne, die Frauen an den Fenstern die Augen. Andere sehen darin ein Haus oder ein Dorf in Trauer.",
+     "damals": "Im Text heisst der Prediger mit seinem hebräischen Namen Kohelet. Pred 12,3–5 wird oft als Rätsel über den alten Körper gelesen: Die Frauen, die mahlen, wären die Zähne, die Frauen an den Fenstern die Augen. Andere sehen darin ein Haus oder ein Dorf in Trauer.",
      "heute": "Viel Werbung tut so, als liesse sich das Altern aufhalten. Der Prediger stellt Jugend und Alter nebeneinander und nennt auch die Jugend «Hauch», ohne die Freude daran zu verbieten.",
      "anregung": "Zieh im Sitzen dicke Handschuhe an, setz eine alte Brille auf, die du mit Klebband trüb gemacht hast, und steck dir Ohrstöpsel in die Ohren. Jetzt binde die Schuhe, tippe eine Nachricht und schick sie unkorrigiert ab."
     },
@@ -37158,7 +37158,7 @@
       "faden"
      ],
      "raten": true,
-     "frage": "«Eine Zeit zum Nähen», heisst es beim Prediger. Welche Zeit gehört als Gegenstück dazu?",
+     "frage": "«Eine Zeit zum Zusammennähen», heisst es beim Prediger. Welche Zeit gehört als Gegenstück dazu?",
      "antwort": "Eine Zeit zum Zerreissen. Sie kommt sogar zuerst.",
      "fragestelle": {
       "text": "Pred 3,7",
@@ -37288,7 +37288,7 @@
       "auge",
       "oellampe"
      ],
-     "frage": "«Ich verstehe mehr als alle meine Lehrer», sagt jemand in Psalm 119. Wen übertrumpft er gleich danach auch noch: Engel, Propheten oder die Alten?",
+     "frage": "«Ich bin klüger als alle meine Lehrer», sagt jemand in Psalm 119. Wen übertrumpft er gleich danach auch noch: Engel, Propheten oder die Alten?",
      "antwort": "Die Alten. Er denkt aber auch den ganzen Tag über Gottes Weisung nach.",
      "fragestelle": {
       "text": "Ps 119,97–100",
@@ -37333,7 +37333,7 @@
       }
      ],
      "herkunft": "ergaenzung",
-     "inhalt": "Fast jeder Vers redet von Gottes Weisung, Wort oder Geboten. Jemand lernt, fragt, bittet um offene Augen und nennt das Wort süsser als Honig und eine Leuchte für den Fuss.",
+     "inhalt": "Fast jeder Vers redet von Gottes Weisung, Wort oder Geboten. Jemand lernt, fragt, bittet um offene Augen und nennt das Wort süsser als Honig und eine Lampe für den Fuss.",
      "damals": "Der Psalm hat 176 Verse. Je acht beginnen im Hebräischen mit demselben Buchstaben, 22 Buchstaben lang. Hier liest du die Strophen zu fünf davon. Lampen waren kleine Tonschalen mit Öl, ihr Licht reichte wenige Schritte weit.",
      "heute": "Weisung klingt nach Vorschrift. Dieser Mensch redet darüber wie andere über Musik oder über jemanden, den sie lieben. Dabei wird er verspottet und fühlt sich fremd (Ps 119,19.22).",
      "anregung": "Geh nur mit einem kleinen Licht durch die dunkle Wohnung. Es reicht immer gerade für den nächsten Schritt. Ziel ist die Küche: Dort isst du im Dunkeln etwas Süsses, am besten Honig, denn so schmeckt das Wort in Ps 119,103."

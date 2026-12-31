@@ -57,10 +57,12 @@ Ein Link sieht so aus:
 
 ## Neue Bücher und neue Fassungen
 
-Das Fenster zeigt sie von selbst. Zwei Dinge ändern sich erst mit dem nächsten Bauen: der Text unter «Hier lesen» und die Links, die ohne Fenster noch zur Lutherbibel führen. Unter «Über uns» stehen zudem Beispiele für Bücher, die noch fehlen («etwa den Psalmen»). Ist eines davon übersetzt, den Satz in `werkzeug/website.py` anpassen. Den neusten Stand holen, dann wie immer bauen und prüfen:
+Alles, was Level Bible neu übersetzt oder verbessert, übernehmen wir, immer und ohne Rückfrage (Entscheid 140). Das Fenster zeigt es von selbst. Der Text unter «Hier lesen», die Links, die ohne Fenster noch zur Lutherbibel führen, und die Angabe unter «Über uns», wie viele Bücher übersetzt sind, ändern sich mit dem nächsten Bauen. Von Hand ist nichts anzupassen, auch nicht, wenn die ganze Bibel da ist. Den neusten Stand holen:
 
 ```bash
 python3 -B werkzeug/levelbible.py
 ```
+
+Dann wie immer bauen, prüfen, pushen und die Vorschau aktualisieren ([AGENTS.md](../AGENTS.md#arbeiten)). Ein paar der neuen Abschnitte im Browser lesen. Fragen, Antworten, Zitate und Verse zum Mitnehmen sind eigene Texte und kommen nicht von selbst mit. Eine andere Instanz liest die betroffenen Abschnitte gegen den neuen Text (Regel 69 in [PRUEFUNG.md](PRUEFUNG.md)), `python3 -B werkzeug/merkverse.py` zeigt Abweichungen. Wörter, die fast niemand kennt, erklärt `WORTE` in `werkzeug/bibeltext.py` unter dem Text.
 
 In welchem Fall «der HERR» steht, pflegt Level Bible, Vers für Vers. Fällt ein Fehler auf, wird er dort berichtigt.

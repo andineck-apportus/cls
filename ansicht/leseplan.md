@@ -31,7 +31,7 @@ Am Anfang ist es dunkel. Gott spricht, und es wird Licht. Das Licht nennt er Tag
 
 Zwei Lichter macht Gott, ein grosses für den Tag und ein kleines für die Nacht, dazu die Sterne. Der Psalm dankt ihm dafür.
 
-- **Damals:** In Psalm 136 endet jeder Vers mit demselben Satz: Gottes Güte bleibt für immer (Ps 136,7–9). Fast dieselben Worte singen Leviten, als der neue Tempel begonnen wird (Esra 3,10–11).
+- **Damals:** In Psalm 136 endet jeder Vers mit demselben Satz: Gottes Treue bleibt für immer (Ps 136,7–9). Fast dieselben Worte singen Leviten, als der neue Tempel begonnen wird (Esra 3,10–11).
 - **Heute:** In der Nacht leuchten bei uns Lampen, Strassenlaternen und Autos. Der Mond ist oft trotzdem zu sehen, mal rund, mal schmal.
 - **Mach was draus:** Tragt das Kind am Abend ans Fenster und sucht den Mond. Summt dazu ein leises Lied, das ihr kennt, immer mit demselben Schluss.
 - **Zeichen:** sonne, mond, sterne
@@ -764,7 +764,7 @@ Alle Länder sollen jubeln und mit Freude zu Gott kommen. Er hat die Menschen ge
 
 Ps 36,6–8 · `L-E02A-03` · 2026 ergänzt
 
-Der Psalm sagt: Gottes Güte reicht bis zum Himmel, seine Treue bis zu den Wolken. Er hilft Menschen und Tieren. Unter seinen Flügeln suchen Menschen Schutz.
+Der Psalm sagt: Gottes Treue reicht bis in den Himmel, bis zu den Wolken. Er hilft Menschen und Tieren. Unter seinen Flügeln suchen Menschen Schutz.
 
 - **Damals:** Vögel decken ihre Jungen mit den Flügeln zu. Dieses Bild kommt in der Bibel mehrmals vor, wenn sie von Gott erzählt (Rut 2,12; Ps 91,4).
 - **Heute:** Wenn es regnet oder windet, schlüpfen Kinder gern unter einen Mantel, eine Decke oder einen Arm. Dort ist es warm und trocken.
@@ -1233,7 +1233,7 @@ Ps 121,1–8 · `L-E03A-01` · 2026 ergänzt
 
 Jemand schaut zu den Bergen hinauf und fragt, woher Hilfe kommt. Der Psalm antwortet: von Gott, der Himmel und Erde gemacht hat. Gott schläft nicht ein und gibt acht.
 
-- **Damals:** Der Psalm gehört zu den fünfzehn Wallfahrtsliedern (Ps 120–134). Vermutlich sangen Menschen sie auf dem Weg hinauf nach Jerusalem. Unterwegs brannte am Tag die Sonne, und Schatten tat gut (Ps 121,5–6).
+- **Damals:** Der Psalm gehört zu den fünfzehn Stufenliedern (Ps 120–134), oft heissen sie auch Wallfahrtslieder. Vermutlich sangen Menschen sie auf dem Weg hinauf nach Jerusalem. Unterwegs brannte am Tag die Sonne, und Schatten tat gut (Ps 121,5–6).
 - **Heute:** Wer in den Bergen wandert, schaut oft nach oben: Wie weit ist es noch? Kleine Kinder schauen nach oben, wenn sie jemanden Grosses brauchen.
 - **Mach was draus:** Baut einen Berg aus Kissen. Wandert hinauf, fest auf beiden Füssen, und schaut ganz nach oben. Heiss ist es: Jemand macht mit einem Tuch Schatten. Dann nochmals, im Dunkeln, mit der Taschenlampe als Mond.
 - **Zeichen:** berg, sonne, mond
@@ -1246,13 +1246,13 @@ Jemand schaut zu den Bergen hinauf und fragt, woher Hilfe kommt. Der Psalm antwo
 
 Ps 3,4–6; Ps 4,7–9 · `L-E03A-02` · 2026 ergänzt
 
-Jemand ruft laut zu Gott. Dann legt er sich hin, schläft ein und wacht wieder auf. Gott hat ihn gehalten, sagt er. Im zweiten Psalm legt sich auch jemand in Frieden schlafen.
+Jemand ruft laut zu Gott. Dann legt er sich hin, schläft ein und wacht wieder auf. Gott stützt ihn, sagt er. Im zweiten Psalm legt sich auch jemand in Frieden schlafen.
 
 - **Damals:** Viele Menschen deckten sich in der Nacht mit ihrem Mantel zu (2Mo 22,25–26). Die Überschrift verbindet Psalm 3 mit der Zeit, als David auf der Flucht war (Ps 3,1).
 - **Heute:** Vor dem Einschlafen brauchen viele Kinder jeden Abend dasselbe: ein Lied, ein Licht im Gang, ein bestimmtes Stofftier oder eine Hand.
 - **Mach was draus:** Heute bringt das Kind die Grossen ins Bett: hinlegen, zudecken, Licht aus. Alle schnarchen. Dann ruft es laut «Guten Morgen», und ihr reckt und streckt euch und gähnt wie ein Nilpferd. Nochmals.
 - **Zeichen:** schild, bett, morgen
-- **Rate-Frage:** In Psalm 3 ruft jemand laut zu Gott. Was macht er danach: davonrennen, tanzen oder einschlafen? _Einschlafen. Und dann wacht er wieder auf, denn der HERR hält ihn._ (Ps 3,5–6)
+- **Rate-Frage:** In Psalm 3 ruft jemand laut zu Gott. Was macht er danach: davonrennen, tanzen oder einschlafen? _Einschlafen. Und dann wacht er wieder auf, denn der HERR stützt ihn._ (Ps 3,5–6)
 - **Zum Mitnehmen:** In Frieden will ich mich hinlegen und schlafen. (aus einem Lied von David an Gott, Ps 4,9)
 - **Mehr dazu:** Mk 4,35–41: Mitten im Sturm schläft Jesus hinten im Boot auf einem Kissen. Die anderen wecken ihn.
 - **Mehr dazu:** Ps 131,1–3: Ein winziges Lied von jemandem, der ruhig ist wie ein kleines Kind bei seiner Mutter.
@@ -2570,7 +2570,7 @@ Zuerst vergleicht der Psalm Gott mit einem Hirten, der auch im dunklen Tal dabei
 - **Heute:** Ein Keller, ein langer Gang, ein Weg im Wald: Im Dunkeln ist vieles leichter, wenn jemand mitkommt. Auch der Psalm kennt dunkle Täler.
 - **Mach was draus:** Macht im Gang das Licht aus, das ist das dunkle Tal. Geht Hand in Hand hindurch, jemand Grosses geht voraus. Am anderen Ende wartet ein gedeckter Tisch mit etwas Feinem und einem Becher, voll bis zum Rand.
 - **Zeichen:** schaf, stab, kelch
-- **Rate-Frage:** «Der HERR ist mein Hirte»: In diesem Lied deckt Gott jemandem den Tisch. Wer sieht dabei zu? _Die Feinde. Der Tisch steht direkt vor ihren Augen._ (Ps 23,5)
+- **Rate-Frage:** «Der HERR ist mein Hirt»: In diesem Lied deckt Gott jemandem den Tisch. Wer sieht dabei zu? _Die Feinde, im Text heissen sie Bedränger. Der Tisch steht direkt vor ihren Augen._ (Ps 23,5)
 - **Zum Mitnehmen:** Der HERR ist mein Hirte, mir fehlt nichts. (aus einem Lied von David, Ps 23,1)
 - **Mehr dazu:** Ps 121,1–8: Auch hier passt Gott auf. Er schläft nie ein, nicht einmal ein kleines bisschen.
 - **Mehr dazu:** Ps 13,1–6: Wie lange noch, HERR? Dieses Lied fängt traurig an und hört mit Singen auf.
@@ -2579,13 +2579,13 @@ Zuerst vergleicht der Psalm Gott mit einem Hirten, der auch im dunklen Tal dabei
 
 Ps 147,1–11 · `L-E05A-02` · 2026 ergänzt
 
-Im Psalm zählt Gott die Sterne und ruft sie alle mit Namen. Er verbindet Wunden, schickt Regen, lässt Gras wachsen und gibt den jungen Raben zu essen, wenn sie rufen.
+Im Psalm bestimmt Gott, wie viele Sterne es gibt, und gibt allen einen Namen. Er verbindet Wunden, schickt Regen, lässt Gras wachsen und gibt den jungen Raben zu essen, wenn sie rufen.
 
 - **Damals:** Der Psalm singt auch davon, dass Gott Jerusalem aufbaut und die Vertriebenen sammelt (Ps 147,2). Nach dem Krieg mit Babylon hatten viele weit weg von zu Hause leben müssen.
 - **Heute:** Von blossem Auge sieht man in einer dunklen Nacht einige Tausend Sterne. Mit grossen Fernrohren sind es so viele, dass kein Mensch sie einzeln zählen könnte.
 - **Mach was draus:** Macht das Zimmer dunkel und leuchtet mit der Taschenlampe durch ein Nudelsieb. Lauter Sterne an der Decke. Gebt den schönsten einen Namen, vielleicht Frida oder Zappel. Oder schaut an einem klaren Abend aus dem Fenster und sucht euch echte aus.
 - **Zeichen:** sterne, regen, vogel
-- **Rate-Frage:** In Psalm 147 schreien Tierkinder nach Futter, und Gott gibt es ihnen. Welche: Ferkel, Kätzchen oder kleine Raben? _Kleine Raben. Derselbe Gott ruft auch alle Sterne beim Namen._ (Ps 147,4–9)
+- **Rate-Frage:** In Psalm 147 schreien Tierkinder nach Futter, und Gott gibt es ihnen. Welche: Ferkel, Kätzchen oder kleine Raben? _Kleine Raben. Derselbe Gott gibt auch allen Sternen einen Namen._ (Ps 147,4–9)
 - **Zum Mitnehmen:** Gott zählt die Sterne und ruft alle mit Namen. (aus einem Loblied in den Psalmen, Ps 147,4)
 - **Mehr dazu:** Hiob 38,31–41: Gott fragt Hiob: Kannst du das Siebengestirn zusammenbinden? Und wer gibt dem Raben sein Futter?
 - **Mehr dazu:** Jes 40,25–31: Kein einziger Stern fehlt, wenn Gott sie ruft. Und wer auf ihn wartet, bekommt Flügel wie ein Adler.
@@ -3349,7 +3349,7 @@ Das Volk erinnert sich an eine Zeit, in der es lachte und sich wie im Traum füh
 
 Ps 136,1–26 · `L-E06A-03` · 2026 ergänzt
 
-Eine Stimme nennt, was Gott getan hat: Er hat Himmel und Sterne gemacht, Israel aus Ägypten geführt und gibt allen zu essen. Nach jedem Satz kommt dieselbe Antwort: Seine Güte hört nie auf.
+Eine Stimme nennt, was Gott getan hat: Er hat Himmel und Sterne gemacht, Israel aus Ägypten geführt und gibt allen zu essen. Nach jedem Satz kommt dieselbe Antwort: Seine Treue bleibt für immer.
 
 > **Vor dem Vorlesen:** In Ps 136,10–20 dankt das Lied auch dafür, dass Gott die Erstgeborenen Ägyptens und mächtige Könige getötet hat. Das muss kein Kind mitsprechen. Nehmt Ps 136,1–9 und 23–26, da geht es um Sonne und Sterne, Hilfe in der Not und Essen für alle.
 
@@ -3357,8 +3357,8 @@ Eine Stimme nennt, was Gott getan hat: Er hat Himmel und Sterne gemacht, Israel 
 - **Heute:** Lieder mit Refrain gibt es im Kindergarten, im Fussballstadion und im Radio. Wer die Strophen nicht kennt, singt einfach beim Refrain mit.
 - **Mach was draus:** Eine Person liest Ps 136,1–9 vor, die anderen rufen die Antwort, jedes Mal anders: geflüstert, gebrummt, gesungen, geklopft. Danach erzählt jemand seinen Tag, und ihr erfindet dafür einen eigenen Refrain, zum Beispiel: Und die Socken waren nass.
 - **Zeichen:** sonne, mond, brot
-- **Rate-Frage:** Ein Lied sagt sechsundzwanzigmal, dass Gottes Güte nie aufhört. Wem gibt Gott darin zu essen? _Allen, die leben, Menschen und Tieren._ (Ps 136,25)
-- **Zum Mitnehmen:** Dankt dem HERRN, denn er ist gut. Seine Güte hört niemals auf. (aus einem Lied mit immer gleicher Antwort, Ps 136,1)
+- **Rate-Frage:** Ein Lied sagt sechsundzwanzigmal, dass Gottes Treue für immer bleibt. Wem gibt Gott darin zu essen? _Allen, die leben, Menschen und Tieren._ (Ps 136,25)
+- **Zum Mitnehmen:** Dankt dem HERRN, denn er ist gut, denn seine Treue bleibt für immer. (aus einem Lied mit immer gleicher Antwort, Ps 136,1)
 - **Mehr dazu:** 2Chr 5,11–14: Dieselbe Antwort singen sie bei Salomos Tempel, mit hundertzwanzig Trompeten. Da füllt eine Wolke das Haus.
 - **Mehr dazu:** Ps 147,4–11: Gott ruft jeden Stern beim Namen und gibt den jungen Raben zu essen, wenn sie schreien.
 
@@ -3681,7 +3681,7 @@ In Jerusalem bauen die Heimgekehrten den Altar und legen das Fundament für den 
 - **Mach was draus:** Eine Person geht hinter die Tür und jubelt oder heult, so echt es geht. Die anderen raten, was es ist. Zum Schluss alles durcheinander, so laut wie in Jerusalem. Vielleicht warnt ihr vorher die Nachbarn.
 - **Zeichen:** stein, horn, traene
 - **Rate-Frage:** In Jerusalem liegt das Fundament für den neuen Tempel. Die Leute werden so laut, dass sich zwei Geräusche vermischen. Welche? _Jubeln und Weinen. Man hört es bis weit weg._ (Esra 3,12–13)
-- **Zum Mitnehmen:** Dankt dem HERRN, denn er ist gut. Seine Güte hört niemals auf. (aus einem Danklied, ähnlich gesungen beim Tempelbau, Ps 136,1)
+- **Zum Mitnehmen:** Dankt dem HERRN, denn er ist gut, denn seine Treue bleibt für immer. (aus einem Danklied, ähnlich gesungen beim Tempelbau, Ps 136,1)
 - **Mehr dazu:** Hag 2,1–5: Gott lässt durch Haggai fragen, wer den alten Tempel noch gesehen hat. Dann macht er allen Mut.
 - **Mehr dazu:** Esra 6,14–18: Nach vielen Jahren ist der Tempel wirklich fertig, und alle feiern ein grosses Fest.
 
@@ -4881,14 +4881,14 @@ Auf Malta machen die Bewohner den Schiffbrüchigen ein Feuer. Eine Schlange hän
 
 Ps 98,1–9 · `L-E08A-01` · 2026 ergänzt
 
-Der Psalm ruft alle zum Singen auf, mit Harfe, Trompeten und Horn. Auch das Meer soll brausen, die Flüsse sollen klatschen, und die Berge sollen jubeln, denn der Herr kommt und richtet die Erde gerecht.
+Der Psalm ruft alle zum Singen auf, mit Leier, Trompeten und Horn. Auch das Meer soll brausen, die Ströme sollen klatschen, und die Berge sollen jubeln, denn der Herr kommt und richtet die Erde gerecht.
 
 - **Damals:** Das Horn war meistens ein Widderhorn, auf Hebräisch Schofar. Man blies es an Festen und wenn ein neuer König ausgerufen wurde (1Kön 1,39).
-- **Heute:** Flüsse haben keine Hände. Trotzdem weiss man sofort, was gemeint ist, wenn man einmal neben einem Bach mit vielen Steinen gestanden ist.
-- **Mach was draus:** Macht den Psalm hörbar: Eine Person liest langsam vor, die anderen sind Meer, Fluss, Harfe und Horn. Womit könnt ihr klatschen wie Wasser?
+- **Heute:** Ströme sind grosse Flüsse, und Hände haben sie keine. Trotzdem weiss man sofort, was gemeint ist, wenn man einmal neben einem Bach mit vielen Steinen gestanden ist.
+- **Mach was draus:** Macht den Psalm hörbar: Eine Person liest langsam vor, die anderen sind Meer, Strom, Leier und Horn. Womit könnt ihr klatschen wie Wasser?
 - **Zeichen:** harfe, horn, berg
-- **Rate-Frage:** Das Meer soll brausen, die Berge sollen jubeln. Wer soll in Psalm 98 in die Hände klatschen: Könige, Flüsse oder Fische? _Die Flüsse. Und zwar ganz ohne Hände._ (Ps 98,7–8)
-- **Zum Mitnehmen:** Flüsse sollen in die Hände klatschen, Berge miteinander jubeln. (aus einem Lied für Gott, den König, Ps 98,8)
+- **Rate-Frage:** Das Meer soll brausen, die Berge sollen jubeln. Wer soll in Psalm 98 in die Hände klatschen: Könige, Ströme oder Fische? _Die Ströme. Und zwar ganz ohne Hände._ (Ps 98,7–8)
+- **Zum Mitnehmen:** Die Ströme sollen in die Hände klatschen, miteinander sollen die Berge jubeln. (aus einem Lied für Gott, den König, Ps 98,8)
 - **Mehr dazu:** Jes 55,10–13: Hier klatschen sogar die Bäume in die Hände, und statt Dornen wachsen Zypressen.
 - **Mehr dazu:** 2Chr 5,11–14: Hundertzwanzig Priester blasen die Trompete, und dann füllt eine Wolke den ganzen Tempel.
 - **Mehr dazu:** Lk 19,37–40: Die Jünger sollen still sein, finden einige. Dann schreien die Steine, antwortet Jesus.
@@ -5667,9 +5667,9 @@ Ps 46,2–12 · `L-E09A-01` · 2026 ergänzt
 
 Berge stürzen ins Meer, Völker toben, und doch haben die Singenden keine Angst, weil Gott bei ihnen ist. Er zerbricht Bogen und Speere und macht den Kriegen ein Ende.
 
-- **Damals:** Ein Satz kehrt wieder wie ein Refrain (Ps 46,8.12). Die Überschrift nennt die Korachiter. So hiess eine Gruppe von Sängern am Tempel (2Chr 20,19).
+- **Damals:** Ein Satz kehrt wieder wie ein Refrain (Ps 46,8.12). Die Überschrift nennt die Nachkommen Korachs. So hiess eine Gruppe von Sängern am Tempel (2Chr 20,19).
 - **Heute:** Erdbeben, Unwetter und Kriege kommen in den Nachrichten oft vor. Viele Kinder bekommen davon etwas mit, auch wenn es weit weg geschieht.
-- **Mach was draus:** Macht den Psalm hörbar: ein Backblech für den Donner, raschelndes Papier für die Wellen. In Vers 11 heisst es, man solle aufhören und still werden. Wie klingt die Stille danach?
+- **Mach was draus:** Macht den Psalm hörbar: ein Backblech für den Donner, raschelndes Papier für die Wellen. In Vers 11 ruft Gott: «Lasst ab», also: Hört auf. Wie klingt die Stille danach?
 - **Zeichen:** berg, wasser, bogen
 - **Rate-Frage:** In Psalm 46 macht Gott den Kriegen ein Ende. Was passiert mit den Bogen? _Er zerbricht sie. Die Speere zerschlägt er, und die Wagen verbrennt er._ (Ps 46,10)
 - **Zum Mitnehmen:** Gott ist für uns Zuflucht und Kraft, eine Hilfe in der Not. (aus einem Lied der Korachiter, Ps 46,2)
@@ -5687,7 +5687,7 @@ Israel soll ein neues Lied singen, tanzen und trommeln. Der letzte Psalm zählt 
 - **Heute:** Jede Zeit erfindet neue Musik, und oft sind sich Jüngere und Ältere nicht einig, was schön klingt. In Kirchen hört man Orgel, Gitarre, Schlagzeug oder nur Stimmen.
 - **Mach was draus:** Stellt aus Küchensachen ein Orchester zu Ps 150,3–5 zusammen. Was wird das Horn, was die Trommel, was die Zimbel? Beginnt leise und lasst nach und nach alle dazukommen.
 - **Zeichen:** trommel, harfe, horn
-- **Rate-Frage:** Tanzen und trommeln ist in Psalm 149 erst der Anfang. Wo soll auch noch gejubelt werden: im Bett, im Baum oder im Bad? _Im Bett. Dort sollen alle vor Freude singen, die Gott treu sind._ (Ps 149,3–5)
+- **Rate-Frage:** Tanzen und trommeln ist in Psalm 149 erst der Anfang. Wo soll auch noch gejubelt werden: im Bett, im Baum oder im Bad? _Im Bett. «Auf ihren Lagern» sollen alle jubeln, die Gott treu sind._ (Ps 149,3–5)
 - **Zum Mitnehmen:** Alles, was atmet, soll den HERRN loben! Halleluja! (der letzte Satz im Buch der Psalmen, Ps 150,6)
 - **Mehr dazu:** Ps 98,4–9: Flüsse klatschen in die Hände, und Berge jubeln mit, wenn Gott kommt.
 - **Mehr dazu:** 2Sam 6,12–19: David tanzt mit aller Kraft vor Gott. Am Schluss gibt es für alle Brot und Kuchen.
@@ -5699,8 +5699,8 @@ Ps 24,1–10 · `L-E09A-03` · 2026 ergänzt
 
 Die Erde und alles darauf gehört dem Herrn, sagt der Psalm. Dann fragt er, wer auf den Berg des Herrn gehen darf. Am Schluss sollen sich die Tore öffnen, weil der Herr selbst als König kommt.
 
-- **Damals:** Der Berg ist der Zion in Jerusalem, dort stand das Heiligtum. Der Psalm klingt wie ein Wechselgesang am Tor: Die einen fragen «Wer ist der König?», die anderen antworten (Ps 24,8.10).
-- **Heute:** An manchen Türen braucht man eine Karte, einen Code oder saubere Schuhe. Der Psalm fragt nach sauberen Händen und einem reinen Herzen und danach, ob jemand lügt (Ps 24,4).
+- **Damals:** Der Berg ist der Zion in Jerusalem, dort stand das Heiligtum. Der Psalm klingt wie ein Wechselgesang am Tor: Die einen fragen «Wer ist dieser König der Herrlichkeit?», die anderen antworten (Ps 24,8.10).
+- **Heute:** An manchen Türen braucht man eine Karte, einen Code oder saubere Schuhe. Der Psalm fragt nach unschuldigen Händen und einem reinen Herzen und danach, ob jemand lügt (Ps 24,4).
 - **Mach was draus:** Eine Gruppe steht draussen vor der Zimmertür, eine drinnen. Draussen ruft ihr: Macht auf, der König kommt. Drinnen fragt ihr: Wer ist dieser König? Jedes Mal ein bisschen lauter, bis die Tür aufspringt. Zu zweit geht es genauso.
 - **Zeichen:** berg, hand, tuer
 - **Rate-Frage:** In Psalm 24 kommt ein König, und die Tore sollen etwas tun, das Tore sonst nie tun. Was? _Ihre Köpfe heben. Dann kann der König der Herrlichkeit hinein._ (Ps 24,7)
@@ -5712,7 +5712,7 @@ Die Erde und alles darauf gehört dem Herrn, sagt der Psalm. Dann fragt er, wer 
 
 Ps 84,2–13 · `L-E09A-04` · 2026 ergänzt
 
-Jemand sehnt sich nach dem Haus Gottes. Sogar der Spatz und die Schwalbe haben dort ein Nest gefunden. Lieber einen Tag dort als tausend anderswo, sagt das Lied.
+Jemand sehnt sich nach dem Haus Gottes. Sogar Vögel haben dort ein Nest gefunden, auch die Schwalbe. Lieber einen Tag dort als tausend anderswo, sagt das Lied.
 
 - **Damals:** Zum Tempel in Jerusalem gingen Menschen oft zu Fuss, tagelang und durch trockene Täler. Der Psalm erzählt von einem Tal, in dem auf einmal Quellen sind (Ps 84,7).
 - **Heute:** Schwalben bauen gern an Häusern, in denen Menschen ein- und ausgehen. Unter Dachrändern und in Ställen kann man ihre Nester aus Lehm sehen.
@@ -6418,9 +6418,9 @@ Müssen Nichtjuden, die an Jesus glauben, beschnitten werden? In Jerusalem wird 
 
 Ps 1,1–6 · `L-E10C-01` · 2026 ergänzt
 
-Der Psalm stellt zwei Wege nebeneinander. Wer Tag und Nacht über Gottes Weisung nachdenkt, gleicht einem Baum am Wasser. Die Gottlosen gleichen der Spreu, die der Wind fortweht.
+Der Psalm stellt zwei Wege nebeneinander. Wer Tag und Nacht über Gottes Weisung nachdenkt, gleicht einem Baum am Wasser. Die Frevler gleichen der Spreu, die der Wind fortweht.
 
-- **Damals:** «Gottlose» heisst es in vielen Bibeln. Das hebräische Wort meint Menschen, die Unrecht tun, nicht einfach alle, die nicht an Gott glauben. Spreu sind die leeren Hülsen der Getreidekörner. Warf man das gedroschene Korn in die Luft, trug der Wind sie weg, und die schweren Körner fielen zu Boden.
+- **Damals:** Frevler sind Menschen, die Unrecht tun. In vielen Bibeln steht «Gottlose», gemeint sind aber nicht einfach alle, die nicht an Gott glauben. Spreu sind die leeren Hülsen der Getreidekörner. Warf man das gedroschene Korn in die Luft, trug der Wind sie weg, und die schweren Körner fielen zu Boden.
 - **Heute:** Manche Sätze begleiten einen den ganzen Tag: aus einem Lied, einem Streit, einem Video. Der Psalm beschreibt jemanden, dem Gottes Weisung nicht aus dem Kopf geht.
 - **Mach was draus:** Such dir draussen einen Baum aus, der ab heute deiner ist. Gib ihm einen Namen, lehn dich an, leg das Ohr an den Stamm. Besuch ihn in jeder Jahreszeit und mach jedes Mal ein Foto vom selben Platz aus.
 - **Zeichen:** baum, wasser, wind
@@ -7098,7 +7098,7 @@ Ein Vater warnt seinen Sohn vor einer Bande, die Unschuldige überfallen und tö
 - **Heute:** «Mach mit, wir teilen alles»: Solche Einladungen gibt es auch auf dem Pausenplatz oder im Chat. Von aussen sieht man manchmal früher als von innen, wohin das führt.
 - **Mach was draus:** Stell den Wecker so früh, dass es noch dunkel ist. Setz dich mit einer Decke ans Fenster, allein oder mit jemandem, und schau, wie es heller wird, bis du ohne Lampe lesen kannst. Im Winter geht das sogar vor der Schule.
 - **Zeichen:** netz, weg, morgen
-- **Rate-Frage:** «Ein einziger Geldbeutel soll uns allen gehören.» Wer lockt im Buch der Sprüche so: eine Familie, ein König oder eine Räuberbande? _Eine Räuberbande. Sie verspricht, die ganze Beute zu teilen._ (Spr 1,10–14)
+- **Rate-Frage:** «Ein einziger Beutel gehört uns allen.» Wer lockt im Buch der Sprüche so: eine Familie, ein König oder eine Räuberbande? _Eine Räuberbande. Sie verspricht, die ganze Beute zu teilen._ (Spr 1,10–14)
 - **Zum Mitnehmen:** Wer mit Weisen unterwegs ist, wird weise. (ein Spruch von Salomo, Spr 13,20)
 - **Mehr dazu:** 2Mo 23,1–9: Lauf nicht der Mehrheit nach, wenn sie Böses tut, steht hier. Und hilf dem Esel deines Feindes.
 - **Mehr dazu:** Ps 1,1–6: Noch ein Text mit zwei Wegen. Der eine Mensch ist wie ein Baum am Wasser, andere wie Spreu.
@@ -7129,11 +7129,11 @@ Ein Vater rät seinem Sohn, dem Herrn von ganzem Herzen zu vertrauen und ihm von
 
 > **Gut zu wissen:** In Spr 3,11–12 weist Gott zurecht wie ein Vater, der sein Kind gernhat. Mit solchen Versen haben Erwachsene früher Schläge begründet. Davon steht hier nichts, und niemand darf dich schlagen.
 
-- **Damals:** Die ersten Früchte der Ernte hiessen Erstlinge. Man legte sie in einen Korb und brachte sie zum Heiligtum, als Dank für das Land (5Mo 26,1–11). Spr 3,10 redet dabei von vollen Scheunen. Sprüche fassen Erfahrungen zusammen; Hiob erlebt es anders (Hiob 1,13–19).
+- **Damals:** Die ersten Früchte der Ernte hiessen Erstlinge. Man legte sie in einen Korb und brachte sie zum Heiligtum, als Dank für das Land (5Mo 26,1–11). Spr 3,10 redet dabei von vollen Vorratskammern. Sprüche fassen Erfahrungen zusammen; Hiob erlebt es anders (Hiob 1,13–19).
 - **Heute:** «Morgen dann» ist schnell gesagt, wenn man etwas zurückgeben müsste oder jemand auf Antwort wartet. Fast genau diesen Satz zitiert schon Spr 3,28.
 - **Mach was draus:** Einen Tag lang ist das Wort «morgen» verboten (Spr 3,28). Wer es sagt, holt allen etwas zu trinken, auch sich selbst. Und das Buch, das du längst zurückgeben wolltest, macht sich heute noch auf den Weg.
 - **Zeichen:** herz, traube, teilen
-- **Rate-Frage:** Güte und Treue soll man sich umbinden, raten die Sprüche. Wohin: ums Handgelenk, um den Hals oder um den Bauch? _Um den Hals. Und aufs Herz soll man sie auch noch schreiben._ (Spr 3,3)
+- **Rate-Frage:** Treue und Verlässlichkeit soll man sich umbinden, raten die Sprüche. Wohin: ums Handgelenk, um den Hals oder um den Bauch? _Um den Hals. Und aufs Herz soll man sie auch noch schreiben._ (Spr 3,3)
 - **Zum Mitnehmen:** Sag nicht zu deinem Nächsten: «Geh, komm wieder, morgen gebe ich es dir», wenn du es schon bei dir hast. (ein Vater zu seinem Sohn, Spr 3,28)
 - **Mehr dazu:** 3Mo 19,13–18: Wer jemanden anstellt, zahlt noch am selben Tag. Auch «Liebe deinen Nächsten wie dich selbst» steht hier.
 - **Mehr dazu:** 1Kön 17,8–16: Eine Witwe hat noch eine Handvoll Mehl. Elija bittet sie trotzdem, zuerst ihm ein Brot zu backen.
@@ -7146,7 +7146,7 @@ Spr 8,22–36 · `L-E11B-02` · 2026 ergänzt
 
 Die Weisheit erzählt, sie sei vor den Bergen, Quellen und Feldern da gewesen. Als Gott Himmel und Meer ordnete, war sie bei ihm und spielte. Nun sollen die Menschen auf sie hören.
 
-- **Damals:** In Spr 8,30 steht ein seltenes hebräisches Wort. Manche übersetzen es mit «Handwerkerin», andere mit «Pflegekind». Das eine passt zum Bauen, das andere zum Spielen.
+- **Damals:** In Spr 8,30 steht ein seltenes hebräisches Wort. Hier ist es mit «Werkmeisterin» übersetzt, andere schreiben «Pflegekind». Das eine passt zum Bauen, das andere zum Spielen.
 - **Heute:** Wer an einem Bach, im Schnee oder unter Sternen steht, staunt manchmal, wie eins ins andere greift. Der Text erzählt davon nicht mit Zahlen, sondern mit Freude und Spiel.
 - **Mach was draus:** Spiel wieder einmal etwas, wofür du eigentlich zu gross bist: Deckenhöhle, Bauklötze, Strassenkreide, Schneemann. Eine halbe Stunde, allein oder mit jemand Kleinerem, und es muss nichts dabei herauskommen.
 - **Zeichen:** berg, wolke, erde
@@ -7161,13 +7161,13 @@ Die Weisheit erzählt, sie sei vor den Bergen, Quellen und Feldern da gewesen. A
 
 Spr 9,1–18 · `L-E11B-03` · 2026 ergänzt
 
-Zwei Frauen rufen dieselben Leute zu sich. Frau Weisheit hat Fleisch, Brot und Wein aufgetischt. Frau Torheit sitzt vor ihrem Haus und lockt mit gestohlenem Wasser und heimlichem Brot. Ihre Gäste enden bei den Toten.
+Zwei Frauen rufen dieselben Leute zu sich. Frau Weisheit hat Fleisch, Brot und Wein aufgetischt. Frau Dummheit sitzt vor ihrem Haus und lockt mit gestohlenem Wasser und heimlichem Brot. Ihre Gäste enden bei den Toten.
 
 - **Damals:** Fleisch gab es für die meisten Leute selten, vor allem an Festen. Wer wie Frau Weisheit eigene Tiere schlachtet und Dienerinnen mit der Einladung losschickt (Spr 9,2–3), hat ein reiches Haus.
 - **Heute:** Verbotenes schmeckt besser: Dieses Gefühl kennen viele. Werbung spielt manchmal damit und schreibt «geheim» oder «nur für kurze Zeit» auf ein Produkt.
-- **Mach was draus:** Stell zwei Teller mit demselben Zvieri hin, einen mit dem Zettel «Streng geheim, nicht nehmen». Welcher ist zuerst leer? Verrate niemandem, dass Frau Torheit dahintersteckt. Oder nur für dich: Verbiete dir eine Minute lang, an ein rosa Zebra zu denken.
+- **Mach was draus:** Stell zwei Teller mit demselben Zvieri hin, einen mit dem Zettel «Streng geheim, nicht nehmen». Welcher ist zuerst leer? Verrate niemandem, dass Frau Dummheit dahintersteckt. Oder nur für dich: Verbiete dir eine Minute lang, an ein rosa Zebra zu denken.
 - **Zeichen:** haus, essen, tuer
-- **Rate-Frage:** Frau Weisheit hat Fleisch und Wein aufgetischt. Womit lockt Frau Torheit in den Sprüchen ihre Gäste: mit Honigkuchen, gestohlenem Wasser oder Musik? _Mit gestohlenem Wasser. Das sei süss, sagt sie, und heimliches Brot schmecke auch gut._ (Spr 9,2.13–17)
+- **Rate-Frage:** Frau Weisheit hat Fleisch und Wein aufgetischt. Womit lockt Frau Dummheit in den Sprüchen ihre Gäste: mit Honigkuchen, gestohlenem Wasser oder Musik? _Mit gestohlenem Wasser. Das sei süss, sagt sie, und heimliches Brot schmecke auch gut._ (Spr 9,2.13–17)
 - **Zum Mitnehmen:** Kommt her, esst von meinem Brot! (Frau Weisheit zu ihren Gästen, Spr 9,5)
 - **Mehr dazu:** Spr 20,17: Ergaunertes Brot schmeckt süss. Nachher hat man den Mund voll Kies.
 - **Mehr dazu:** Spr 15,17: Gemüse oder gemästeter Ochse? Dieser Spruch weiss, wann das Gemüse besser ist.
@@ -7218,7 +7218,7 @@ Sprüche über Freundschaft: Ein Freund liebt zu jeder Zeit. Ehrliche Kritik ist
 - **Heute:** Freundschaften halten per Handy über weite Strecken. Manches geht aber nur in der Nähe: ein Velo flicken, eine Suppe bringen, zusammen auf der Treppe sitzen.
 - **Mach was draus:** Mach diese Woche mit jemandem etwas, das per Handy nicht geht: armdrücken, Rücken an Rücken sitzen, ein Glacé teilen. Gerade niemand da? Spr 27,10 empfiehlt die Nachbarn. Klingle bei jemandem, den ihr gut kennt, und bring etwas Kleines vorbei.
 - **Zeichen:** handschlag, vogel, haus
-- **Rate-Frage:** «Geh am Tag deines Unglücks nicht ins Haus deines Bruders.» Zu wem sollte man laut den Sprüchen eher gehen? _Zum Nachbarn. Der ist nah, und der Bruder ist weit weg._ (Spr 27,10)
+- **Rate-Frage:** «Ins Haus deines Bruders geh nicht am Tag deines Unglücks!» Zu wem sollte man laut den Sprüchen eher gehen? _Zum Nachbarn. Der ist nah, und der Bruder ist weit weg._ (Spr 27,10)
 - **Zum Mitnehmen:** Wer ein Freund ist, liebt zu jeder Zeit, und ein Bruder ist für die Not geboren. (ein Spruch von Salomo, Spr 17,17)
 - **Mehr dazu:** Pred 4,9–12: Zu zweit ist besser als allein, rechnet der Prediger vor. Zum Beispiel, wenn man hinfällt oder friert.
 - **Mehr dazu:** Hiob 2,11–13: Hiob hat Furchtbares erlebt. Drei Freunde setzen sich zu ihm auf den Boden, sieben Tage lang, schweigend.
@@ -7251,7 +7251,7 @@ Agur bittet Gott um zwei Dinge: keine Lügen und weder Armut noch Reichtum. Es f
 
 - **Damals:** Das kleine Tier in den Felsen (Spr 30,26) ist wohl der Klippdachs. Er ist etwa so gross wie ein Murmeltier und lebt bis heute in Israel, zum Beispiel bei En-Gedi am Toten Meer. Seine nächsten lebenden Verwandten sind Elefanten und Seekühe.
 - **Heute:** Zu viel und zu wenig: Agur sieht in beidem eine Gefahr. Wie viel genug ist, darüber reden Familien, wenn es um Taschengeld, Kleider oder Ferien geht.
-- **Mach was draus:** Löwe, Ziegenbock und König schreiten stolz daher (Spr 30,29–31). Beim vierten Tier rätseln die Fachleute: Hahn, Windhund oder Kriegspferd? Stolzier alle drei vor und lass die anderen abstimmen. Oder nur für dich: Such dir eine lange Wand und lass deinen Schatten mitstolzieren.
+- **Mach was draus:** Löwe, Hahn, Ziegenbock und König schreiten stolz daher (Spr 30,29–31). Beim Hahn rätseln die Fachleute: Ist es vielleicht ein Windhund oder ein Kriegspferd? Stolzier alle drei vor und lass die anderen abstimmen. Oder nur für dich: Such dir eine lange Wand und lass deinen Schatten mitstolzieren.
 - **Zeichen:** brot, heuschrecke, loewe
 - **Rate-Frage:** Der Klippdachs ist klein und nicht stark, aber klug, finden die Sprüche. Wo wohnt er: auf Bäumen, im Felsen oder unter Wasser? _Im Felsen. Er gehört zu vier kleinen Tieren, die besonders klug sind._ (Spr 30,24.26)
 - **Zum Mitnehmen:** Gib mir keine Armut und keinen Reichtum! Lass mich das Brot essen, das für mich bestimmt ist. (Agur zu Gott, Spr 30,8)
@@ -7264,11 +7264,11 @@ Agur bittet Gott um zwei Dinge: keine Lügen und weder Armut noch Reichtum. Es f
 
 Spr 31,10–31 · `L-E11B-06` · 2026 ergänzt
 
-Das Gedicht lobt eine Frau, die Wolle spinnt, ein Feld kauft, einen Weinberg pflanzt, Handel treibt, Armen gibt und klug redet. Kinder und Mann rühmen sie. Am Schluss heisst es: Schönheit vergeht, zu loben ist eine Frau mit Ehrfurcht vor Gott.
+Das Gedicht lobt eine Frau, die Wolle spinnt, ein Feld kauft, einen Weinberg pflanzt, Handel treibt, Armen gibt und klug redet. Söhne und Mann rühmen sie. Am Schluss heisst es: Schönheit vergeht, zu loben ist eine Frau mit Ehrfurcht vor Gott.
 
 - **Damals:** Das Gedicht geht durch das hebräische Alphabet: Jeder der 22 Verse beginnt mit dem nächsten Buchstaben. In vielen jüdischen Familien wird es am Freitagabend gesungen.
 - **Heute:** So viel schafft kaum jemand allein; auch diese Frau hat Dienerinnen (Spr 31,15). Manche lesen das Gedicht als Lob auf eine tüchtige Frau, andere als Bild für die Weisheit.
-- **Mach was draus:** Ihre Kinder und ihr Mann stehen auf und rühmen sie (Spr 31,28). Mach es nach: Steh beim Essen ohne Vorwarnung auf, klopf ans Glas und halte eine Lobrede auf jemanden am Tisch. Oder nur für dich: Sprich sie aufs Handy und schick sie ab.
+- **Mach was draus:** Ihre Söhne und ihr Mann stehen auf und rühmen sie (Spr 31,28). Mach es nach: Steh beim Essen ohne Vorwarnung auf, klopf ans Glas und halte eine Lobrede auf jemanden am Tisch. Oder nur für dich: Sprich sie aufs Handy und schick sie ab.
 - **Zeichen:** faden, traube, oellampe
 - **Rate-Frage:** In einem Gedicht der Sprüche kauft eine Frau ein Feld, spinnt Wolle und treibt Handel. Was macht sie, wenn sie an morgen denkt? _Sie lacht. Kraft und Würde sind ihr Kleid._ (Spr 31,25)
 - **Zum Mitnehmen:** Sie ist in Kraft und Würde gekleidet und lacht dem Tag entgegen, der kommt. (aus einem Gedicht über eine tüchtige Frau, Spr 31,25)
@@ -7283,7 +7283,7 @@ Das Gedicht lobt eine Frau, die Wolle spinnt, ein Feld kauft, einen Weinberg pfl
 
 Ps 27,1–14 · `L-E11C-02` · 2026 ergänzt
 
-Am Anfang ist der Beter sicher: Gott ist sein Licht, er braucht niemanden zu fürchten. Dann bittet er plötzlich, Gott solle sich nicht verbergen. Der letzte Vers fordert zweimal dazu auf, auf Gott zu warten.
+Am Anfang ist der Beter sicher: Gott ist sein Licht, er braucht niemanden zu fürchten. Dann bittet er plötzlich, Gott solle sich nicht verbergen. Der letzte Vers fordert zweimal dazu auf, auf Gott zu hoffen.
 
 > **Gut zu wissen:** In Vers 10 geht es darum, von Vater und Mutter verlassen zu sein. Gott nimmt mich auf, sagt der Psalm.
 
@@ -7317,15 +7317,15 @@ Solange jemand seine Schuld verschweigt, geht es ihm Tag und Nacht schlecht. Dan
 
 Ps 42,2–12; Ps 43,1–5 · `L-E11C-04` · 2026 ergänzt
 
-Jemand ist weit weg vom Tempel und sehnt sich nach Gott wie ein Hirsch nach Wasser. Andere spotten: «Wo ist denn dein Gott?» Dreimal redet der Beter seiner Seele zu, auf Gott zu warten.
+Jemand ist weit weg vom Tempel und sehnt sich nach Gott wie eine Hirschkuh nach Wasser. Andere spotten: «Wo ist dein Gott?» Dreimal redet der Beter seiner Seele zu, auf Gott zu warten.
 
-> **Gut zu wissen:** Hier weint jemand Tag und Nacht (Ps 42,4) und redet sich selbst gut zu. Zweimal nimmt er sich vor, auf Gott zu warten (Ps 42,6.12).
+> **Gut zu wissen:** Hier weint jemand Tag und Nacht (Ps 42,4) und redet sich selbst gut zu. Dreimal nimmt er sich vor, auf Gott zu warten (Ps 42,6.12; 43,5).
 
 - **Damals:** Die Psalmen 42 und 43 haben denselben Kehrvers und waren vermutlich ein einziges Lied. Der Beter nennt die Gegend am Jordan und den Berg Hermon, weit im Norden (Ps 42,7).
 - **Heute:** Heimweh kann einen im Ferienlager packen, nach einem Umzug oder in einem fremden Land. Und Selbstgespräche führen mehr Menschen, als man denkt.
 - **Mach was draus:** Nimm ein Geräusch auf, das nach daheim klingt: die Haustür, den Teekocher, den Brunnen vor dem Haus. Schick es jemandem, der weit weg wohnt. Oder behalt es für dich, für das nächste Lager, wenn das Heimweh kommt.
 - **Zeichen:** wasser, berg, harfe
-- **Rate-Frage:** In Psalm 42 ist jemand weit weg vom Tempel und hat grosse Sehnsucht. Was ist Tag und Nacht sein Brot? _Seine Tränen. Und dazu fragen die Leute: Wo ist denn dein Gott?_ (Ps 42,4)
+- **Rate-Frage:** In Psalm 42 ist jemand weit weg vom Tempel und hat grosse Sehnsucht. Was ist Tag und Nacht sein Brot? _Seine Tränen. Und dazu fragen die Leute: Wo ist dein Gott?_ (Ps 42,4)
 - **Zum Mitnehmen:** Warum bist du geknickt, meine Seele, und warum tobst du in mir? Warte auf Gott! Ich werde ihm noch danken. (jemand redet mit der eigenen Seele, Ps 42,12)
 - **Mehr dazu:** Jona 2,1–11: Jona betet im Fisch genau denselben Satz: Alle deine Brecher und Wellen gingen über mich hinweg.
 - **Mehr dazu:** Ps 84,2–13: Auch dieses Lied hat Sehnsucht nach dem Tempel. Sogar die Schwalbe hat dort ihr Nest.
@@ -7599,7 +7599,7 @@ Der Prediger probiert alles aus: Vergnügen, Wein, Häuser, Gärten, Gold, viele
 - **Heute:** Ein Ziel erreichen und danach denken «Und jetzt?», das kennen Leute nach einem Sieg, einem Kauf oder dem letzten Level. Der Prediger schreibt dieses Gefühl offen auf.
 - **Mach was draus:** Hauch an eine kalte Scheibe, mal mit dem Finger etwas hinein und schau zu, wie es verschwindet. Oder tu, was dem Prediger trotz allem gefällt: Iss etwas richtig Gutes, ganz langsam, am liebsten mit jemandem, den du magst.
 - **Zeichen:** muenzen, haus, wind
-- **Rate-Frage:** Der Prediger probiert alles aus, was man für Geld haben kann. Was findet er am Schluss noch gut: Essen und Trinken, Reisen oder Siegen? _Essen, trinken und Freude an der Arbeit haben. Das komme aus Gottes Hand, sagt er._ (Pred 2,24)
+- **Rate-Frage:** Der Prediger probiert alles aus, was man für Geld haben kann. Was findet er am Schluss noch gut: Essen und Trinken, Reisen oder Siegen? _Essen und Trinken und Freude an der Arbeit. Das kommt aus Gottes Hand, nicht vom Menschen._ (Pred 2,24)
 - **Zum Mitnehmen:** Besser eine Hand voll Ruhe als beide Hände voll Mühe und Jagd nach Wind. (der Prediger, der schon alles ausprobiert hat, Pred 4,6)
 - **Mehr dazu:** Pred 4,9–12: Zu zweit ist es wärmer, und wenn einer hinfällt, hilft ihm der andere auf.
 - **Mehr dazu:** Pred 3,1–13: Weinen und lachen, Steine werfen und sammeln, sogar Krieg und Frieden: Für alles gibt es eine Zeit.
@@ -8188,7 +8188,7 @@ Ps 130,1–8 · `L-E12C-01` · 2026 ergänzt
 
 Jemand ruft aus der Tiefe zum Herrn und hofft auf Vergebung. Er wartet mehr als Wächter auf den Morgen. Am Schluss soll ganz Israel mithoffen.
 
-- **Damals:** Die Psalmen 120 bis 134 heissen Wallfahrtslieder. Man nimmt an, dass Menschen sie auf dem Weg nach Jerusalem sangen. Wächter standen nachts auf der Stadtmauer, bis es hell wurde.
+- **Damals:** Die Psalmen 120 bis 134 heissen Stufenlieder, oft auch Wallfahrtslieder. Man nimmt an, dass Menschen sie auf dem Weg nach Jerusalem sangen. Wächter standen nachts auf der Stadtmauer, bis es hell wurde.
 - **Heute:** Wer im Spital Nachtdienst hat oder nicht schlafen kann, weiss, wie lang die Stunden vor dem Morgen sind. Der Psalm wiederholt den Satz mit den Wächtern gleich noch einmal.
 - **Mach was draus:** Steh einmal vor der Sonne auf, wickle dich in eine Decke und warte am Fenster, ohne Handy, bis es hell wird. Zu früh? Dann warte am Abend auf den ersten Stern oder das erste Licht im Haus gegenüber.
 - **Zeichen:** rufen, mauer, morgen
@@ -9032,7 +9032,7 @@ Ps 145,1–21 · `L-E13C-09` · 2026 ergänzt
 Der Psalm lobt Gott als König. Eine Generation erzählt der nächsten von seinen Taten. Er richtet Gebeugte auf und gibt allen zu essen. Gegen Schluss heisst es auch, dass er die vernichtet, die Unrecht tun.
 
 - **Damals:** Auch dieser Psalm geht im Hebräischen dem Alphabet entlang, nur der Vers mit dem Buchstaben Nun fehlt. In einer Schriftrolle vom Toten Meer steht er. Der Satz «Gnädig und barmherzig ist der HERR» (Ps 145,8) nimmt auf, was Mose am Sinai hört (2Mo 34,6).
-- **Heute:** Der Vers «Aller Augen warten auf dich» (Ps 145,15) ist in vielen Familien und Lagern zum Tischgebet geworden, oft gesungen, manchmal ohne dass jemand die Herkunft kennt.
+- **Heute:** «Aller Augen warten auf dich», so steht Ps 145,15 in der Lutherbibel. Der Vers ist in vielen Familien und Lagern zum Tischgebet geworden, oft gesungen, manchmal ohne dass jemand die Herkunft kennt.
 - **Mach was draus:** Ruf jemanden an, der mindestens vierzig Jahre älter ist als du, und lass dir die Geschichte erzählen, die diese Person am liebsten erzählt. Erzähl sie diese Woche jemandem weiter, der jünger ist als du. Ausschmücken verboten, Stimmen nachmachen erlaubt.
 - **Zeichen:** krone, reden, essen
 - **Rate-Frage:** In Psalm 145 sprudelt es aus den Leuten heraus wie aus einer Quelle. Was denn? _Erinnerungen an Gottes grosse Güte. Dazu jubeln sie._ (Ps 145,7)
@@ -9771,9 +9771,9 @@ Gegner drohen mit einem Angriff. Nehemia stellt Wachen auf, und die Leute bauen 
 
 Ps 118,1–29 · `L-E14B-14` · 2026 ergänzt
 
-«Seine Güte bleibt ewig», singen alle. Jemand erzählt von Bedrängnis und Rettung und geht dankend durch ein Tor. Ein Stein, den die Bauleute weggeworfen haben, ist zum Eckstein geworden.
+«Seine Treue bleibt für immer», singen alle. Jemand erzählt von Bedrängnis und Rettung und geht dankend durch ein Tor. Ein Stein, den die Bauleute weggeworfen haben, ist zum Eckstein geworden.
 
-- **Damals:** Der Psalm gehört im Judentum zum Hallel, den Psalmen 113 bis 118, die an Festen wie dem Passa gesungen werden. «Hilf doch» heisst auf Hebräisch hoschia na, daraus wurde Hosianna (Ps 118,25).
+- **Damals:** Der Psalm gehört im Judentum zum Hallel, den Psalmen 113 bis 118, die an Festen wie dem Passa gesungen werden. «Rette doch» heisst auf Hebräisch hoschia na, daraus wurde Hosianna (Ps 118,25).
 - **Heute:** Dass etwas Aussortiertes plötzlich das Wichtigste wird, kennt man aus dem Sport, aus der Musik und von Erfindungen. Der Psalm nennt es ein Wunder (Ps 118,23). Im Neuen Testament bezieht Jesus den Stein auf sich (Mk 12,10–11).
 - **Mach was draus:** Heute kochst du mit dem, was sonst niemand mehr will: hartes Brot, runzlige Rüebli, der letzte Rest Käse. Mach daraus das Hauptgericht und gib ihm einen vornehmen Namen. Der weggeworfene Stein wurde schliesslich auch der wichtigste.
 - **Zeichen:** tuer, stein, fest
@@ -10389,7 +10389,7 @@ Eine Frau hört ihren Geliebten über die Hügel kommen. Er ruft sie hinaus in d
 - **Heute:** Das Buch redet offen von Sehnsucht und Körper, und die Frau kommt ausführlich zu Wort. Zweimal bittet sie, die Liebe nicht zu wecken, bis es ihr gefällt (Hld 2,7; 8,4). Juden und Christen haben es auch als Bild für die Liebe zwischen Gott und seinem Volk gelesen.
 - **Mach was draus:** Frag zwei Menschen, die älter sind als du, welches Lied sie an ihre erste Liebe erinnert, falls sie es verraten mögen. Hör es dir an, allein oder mit ihnen. Welches Lied aus deiner Playlist könnte es in dreissig Jahren bei dir sein?
 - **Zeichen:** fenster, blume, feuer
-- **Rate-Frage:** «Fangt uns die Füchse, die kleinen Füchse!» Was stellen die Tiere im Hohelied an? _Sie verwüsten die Weinberge, und die blühen gerade._ (Hld 2,15)
+- **Rate-Frage:** «Fangt uns Füchse, kleine Füchse!» Was stellen die Tiere im Hohelied an? _Sie verwüsten die Weinberge, und die blühen gerade._ (Hld 2,15)
 - **Zum Mitnehmen:** Viel Wasser kann die Liebe nicht löschen, und Ströme spülen sie nicht fort. (die Frau im Hohelied zu ihrem Geliebten, Hld 8,7)
 - **Mehr dazu:** Hld 3,1–4: Nachts läuft sie durch die Stadt, fragt die Wächter, findet ihn und lässt ihn nicht mehr los.
 - **Mehr dazu:** 1Mo 29,9–20: Jakob arbeitet sieben Jahre für Rahel. Sie kommen ihm vor wie ein paar Tage.
@@ -10402,7 +10402,7 @@ Pred 11,7–10; Pred 12,1–14 · `L-E15C-02` · 2026 ergänzt
 
 Der Prediger rät jungen Menschen, sich zu freuen und dabei an ihren Schöpfer und an sein Gericht zu denken. In Bildern beschreibt er das Altwerden bis zum Tod: Der Staub kehrt zur Erde zurück, der Atem zu Gott.
 
-- **Damals:** Pred 12,3–5 wird oft als Rätsel über den alten Körper gelesen: Die Müllerinnen wären die Zähne, die Frauen an den Fenstern die Augen. Andere sehen darin ein Haus oder ein Dorf in Trauer.
+- **Damals:** Im Text heisst der Prediger mit seinem hebräischen Namen Kohelet. Pred 12,3–5 wird oft als Rätsel über den alten Körper gelesen: Die Frauen, die mahlen, wären die Zähne, die Frauen an den Fenstern die Augen. Andere sehen darin ein Haus oder ein Dorf in Trauer.
 - **Heute:** Viel Werbung tut so, als liesse sich das Altern aufhalten. Der Prediger stellt Jugend und Alter nebeneinander und nennt auch die Jugend «Hauch», ohne die Freude daran zu verbieten.
 - **Mach was draus:** Zieh im Sitzen dicke Handschuhe an, setz eine alte Brille auf, die du mit Klebband trüb gemacht hast, und steck dir Ohrstöpsel in die Ohren. Jetzt binde die Schuhe, tippe eine Nachricht und schick sie unkorrigiert ab.
 - **Zeichen:** sonne, vogel, krug
@@ -10423,7 +10423,7 @@ Vierzehn Gegensätze wie Weinen und Lachen, Krieg und Frieden: Alles hat seine Z
 - **Heute:** Der Text wird an Hochzeiten und an Beerdigungen gelesen. Pete Seeger hat ihn fast wörtlich vertont. In der Fassung der Byrds wurde das Lied 1965 bekannt und als Friedenslied gehört.
 - **Mach was draus:** Bau eine kurze Playlist aus Gegensätzen: ein Lied zum Weinen, eins zum Tanzen, eins für den Streit, eins für den Frieden. Hör sie ganz, ohne zu springen. Die Byrds haben 1965 aus Pred 3 selbst einen Hit gemacht, der darf hinein.
 - **Zeichen:** sanduhr, lachen, faden
-- **Rate-Frage:** «Eine Zeit zum Nähen», heisst es beim Prediger. Welche Zeit gehört als Gegenstück dazu? _Eine Zeit zum Zerreissen. Sie kommt sogar zuerst._ (Pred 3,7)
+- **Rate-Frage:** «Eine Zeit zum Zusammennähen», heisst es beim Prediger. Welche Zeit gehört als Gegenstück dazu? _Eine Zeit zum Zerreissen. Sie kommt sogar zuerst._ (Pred 3,7)
 - **Zum Mitnehmen:** Gott hat alles schön gemacht zu seiner Zeit. Auch die Ewigkeit hat er den Menschen ins Herz gelegt. (der Prediger über Gott und die Menschen, Pred 3,11)
 - **Mehr dazu:** 1Mo 8,20–22: Nach der Flut sagt Gott zu sich selbst, dass Saat und Ernte, Sommer und Winter nicht mehr aufhören.
 - **Mehr dazu:** Ps 31,10–17: Jemand wird verspottet und gemieden. Dann sagt er zu Gott: Meine Zeiten sind in deiner Hand.
@@ -10451,13 +10451,13 @@ Für Gott sind tausend Jahre wie ein Tag, der gestern vergangen ist. Menschen ve
 
 Ps 119,1–24; Ps 119,97–112 · `L-E15D-01` · 2026 ergänzt
 
-Fast jeder Vers redet von Gottes Weisung, Wort oder Geboten. Jemand lernt, fragt, bittet um offene Augen und nennt das Wort süsser als Honig und eine Leuchte für den Fuss.
+Fast jeder Vers redet von Gottes Weisung, Wort oder Geboten. Jemand lernt, fragt, bittet um offene Augen und nennt das Wort süsser als Honig und eine Lampe für den Fuss.
 
 - **Damals:** Der Psalm hat 176 Verse. Je acht beginnen im Hebräischen mit demselben Buchstaben, 22 Buchstaben lang. Hier liest du die Strophen zu fünf davon. Lampen waren kleine Tonschalen mit Öl, ihr Licht reichte wenige Schritte weit.
 - **Heute:** Weisung klingt nach Vorschrift. Dieser Mensch redet darüber wie andere über Musik oder über jemanden, den sie lieben. Dabei wird er verspottet und fühlt sich fremd (Ps 119,19.22).
 - **Mach was draus:** Geh nur mit einem kleinen Licht durch die dunkle Wohnung. Es reicht immer gerade für den nächsten Schritt. Ziel ist die Küche: Dort isst du im Dunkeln etwas Süsses, am besten Honig, denn so schmeckt das Wort in Ps 119,103.
 - **Zeichen:** weg, auge, oellampe
-- **Rate-Frage:** «Ich verstehe mehr als alle meine Lehrer», sagt jemand in Psalm 119. Wen übertrumpft er gleich danach auch noch: Engel, Propheten oder die Alten? _Die Alten. Er denkt aber auch den ganzen Tag über Gottes Weisung nach._ (Ps 119,97–100)
+- **Rate-Frage:** «Ich bin klüger als alle meine Lehrer», sagt jemand in Psalm 119. Wen übertrumpft er gleich danach auch noch: Engel, Propheten oder die Alten? _Die Alten. Er denkt aber auch den ganzen Tag über Gottes Weisung nach._ (Ps 119,97–100)
 - **Zum Mitnehmen:** Dein Wort ist eine Lampe für meinen Fuss und ein Licht für meinen Pfad. (aus Psalm 119, zu Gott gesagt, Ps 119,105)
 - **Mehr dazu:** Ps 19,2–11: Der Himmel erzählt von Gott, ganz ohne Worte. Und Gottes Weisung schmeckt hier süsser als Honig.
 - **Mehr dazu:** Hes 2,8–3,3: Gott gibt Hesekiel eine Buchrolle voller Klagen zu essen. Sie schmeckt süss wie Honig.

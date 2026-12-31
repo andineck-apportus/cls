@@ -30,6 +30,13 @@ def rede(L):
             else: return L, True
     M = list(L); M[0] = ''.join(AUF[i] for i in sorted(vorn)) + M[0]; M[-1] += ''.join(ZU[i] for i in reversed(range(offen)))
     return (L, True) if len(set(vorn)) < len(vorn) or DOPPELT.search(' '.join(M)) else (M, False)
+WORTE = (   # Wörter, die fast niemand kennt, mit einem Satz unter dem Text. Bücher angeben, wo das Wort noch etwas anderes heissen kann (Sela ist auch ein Ort)
+    ({'PSA', 'HAB'}, r'\bSela\.', 'Was «Sela» heisst, weiss heute niemand sicher. Vielleicht war es ein Zeichen für die Musik.'),
+    (None, r'\bJah\b', '«Jah» ist die kurze Form von Gottes Namen. Die lange ist JHWH, dafür steht hier «der HERR». «Jah» steckt auch in «Halleluja», das heisst: Lobt Jah!'),
+    (None, r'\bFrevler', '«Frevler» sind Menschen, die Unrecht tun.'),
+    (None, r'\bHeerscharen\b', '«Heerscharen» sind grosse Heere. Bei «HERR der Heerscharen» denken viele an die Engel oder an die Sterne.'),
+    ({'PSA'}, r'Für den Chorleiter|\bMaskil\b', 'Die ersten Worte sind eine Überschrift. Sie sagt zum Beispiel, von wem oder für wen das Lied ist. Nicht alles davon versteht man heute noch.'))
+def worte(k, t): return [satz for B, m, satz in WORTE if (not B or k in B) and re.search(m, t)]
 def ganz(T, V): return all('%s.%d.%d' % x in T or x[0] in LB.buecher() and hinweise(*x) for x in V)
 def da(x, T, verse): return [s for s in x['stellen'] if ganz(T, verse(s))]
 def hier(x, T, verse, voll, haupt=None):
@@ -43,6 +50,7 @@ def hier(x, T, verse, voll, haupt=None):
             if q not in text: continue
             if c2 != kap: t += ('</p>' if kap else '') + '<p>'
             t += f'<sup>{f"{c2},{n}" if c2 != kap else n}</sup>{h(text[q])} '; kap = c2
+        fein += worte(V[0][0], ' '.join(text.values()))
         laenge = f'{len(da_)} Vers{"e" if len(da_) > 1 else ""}, etwa {minuten} Minute{"n" if minuten > 1 else ""}'
         o += f'<details class="hier"><summary><span class="kn {"voll" if s is haupt else "tanne"}">{"Hier lesen" if len(x["stellen"]) == 1 else h(voll(s))}</span> <small>{laenge}</small></summary><div class="bibeltext"><h3>{h(voll(s))}</h3>{t}</p>' + ''.join(f'<p class="fein">{h(z)}</p>' for z in fein) + \
              f'<p class="fein">{quelle(da_, "HERR" in t)} <a href="{h(ST.adresse(*ST.teile(s)))}">Hintergrund und Urtext in Level Bible&nbsp;<span aria-hidden="true">↗︎</span></a></p></div></details>'

@@ -28,6 +28,7 @@ Der Herausgeber hat es so entschieden. Nicht neu aufrollen und nicht nachfragen:
 - **Hilfe leise.** Die Nummer 147 steht als kleine Zeile am Schluss, nur wo es nötig ist. Ab 10 Jahren keine Warnung vor dem Lesen.
 - **Nichts über die Entstehung.** Woraus etwas entstanden ist, was nicht übernommen wurde und Zahlen dazu stehen nur in `docs/`. Von früherer Arbeit reden wir mit Achtung.
 - **Prüfung ehrlich, aber still.** Fachpersonen und Familien haben noch nicht mitgelesen. Auf der Website steht das nicht, und das Gegenteil wird nirgends behauptet.
+- **Der Bibeltext ist immer der von Level Bible,** ganz und im neusten Stand. Kommt dort ein Buch oder eine Fassung dazu, übernehmen wir sie ohne Rückfrage ([Ablauf](docs/BIBELSTELLEN.md#neue-bücher-und-neue-fassungen)).
 - **Kein Sammelsurium.** Neues hilft beim Lesen und ist mit dem Leseplan verbunden, hin und zurück. Wenig zeigen, mehr aufklappen.
 - **Bleibt:** Magenta, die Fragen aus dem ganzen Fundus auf der Startseite, die Treppe von 0 bis 15, die Abdeckung, das Menü.
 - **Rückmeldungen von Mitlesenden** kommen nur über den Knopf auf der Seite, nie per Mail. Die Mailadresse unter «Über uns» ist für alle anderen. Für die Prüfrollen stehen keine Personen zur Verfügung, darum übernimmt sie die KI selbst.

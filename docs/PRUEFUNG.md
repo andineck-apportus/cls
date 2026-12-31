@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.9, 31.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung), 1.9 mit den Regeln 67 und 68 und leiseren Hinweisen). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.10, 31.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung), 1.9 mit den Regeln 67 und 68 und leiseren Hinweisen). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen), 1.10 mit der Regel 69 zum Wortlaut von Level Bible).
 
 ## Rollen
 
@@ -172,7 +172,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 23. **Keine Schulwörter und keine Schulaufgaben.** Nichts notieren, tabellieren, unterstreichen. Reden, spielen, ausprobieren, still sein. Gern zwei Vorschläge zur Wahl.
 24. **Nichts wird gezählt oder belohnt.** Keine Punkte, Serien, Abzeichen, kein «lernt».
 25. **Eine Frage ist ein Rätsel, kein Test.** Sie macht neugierig, ihre Antwort steht im Text, und danebenliegen ist lustig.
-26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Er ist eine eigene Übertragung aus dem Urtext.
+26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Ab 6 Jahren steht er im Wortlaut von Level Bible, gekürzt, aber nicht umformuliert. Wo das Buch dort noch fehlt, und für Kleinere, ist er eine eigene Übertragung aus dem Urtext.
 27. **Mehr dazu statt Belegstellen.** Jede weitere Stelle ist ein Sinnabschnitt und sagt in einem Satz, was dort steht.
 28. **Abwechslung in jeder Reihe.** Fragen, die man tippen kann, wechseln mit Zitaten («Wer sagt das?») und W-Fragen, nie dreimal nacheinander dieselbe Form. Dieselbe Art Anregung kommt höchstens zweimal vor, dasselbe Zeichen nur in jedem dritten Abschnitt. Höchstens jede dritte Anregung endet mit einer Frage.
 29. **Zuerst der Schatz im Text.** Ein Ding, ein Geräusch oder ein Satz aus den Versen wird zum Spiel, nicht eine beliebige Bastelidee.
@@ -215,6 +215,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 66. **Eine Rückmeldung ist ein Vorschlag.** Was Mitlesende schreiben, wird nachgeschlagen und an diesen Regeln gemessen, dann umgesetzt oder mit Grund abgelehnt ([MITLESEN.md](MITLESEN.md)).
 67. **Niemand weiss, wann jemand liest.** Kein Text sagt «heute Abend» oder «heute Morgen». «Am Abend» steht nur, wo es um den Abend geht («Geht an einem klaren Abend vor die Tür»), oder mit einem Wenn («Lest ihr am Abend, …»). `pruefen.py` meldet Verstösse.
 68. **Jede Bibelstelle lässt sich antippen.** Sie öffnet den Text auf der Seite ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Aus dem Satz geht hervor, welches Buch gemeint ist.
+69. **Dieselben Worte wie im Text daneben.** Zitate und Schlüsselwörter in Frage, Antwort und Inhalt heissen wie in Level Bible, denn der Text steht auf derselben Seite. Nach jeder Übernahme liest eine andere Instanz die Abschnitte mit neuem Text gegen. `werkzeug/merkverse.py` zeigt Zitate, die abweichen.
 
 ## Ergebnis der ersten Prüfung
 
