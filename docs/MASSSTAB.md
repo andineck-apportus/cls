@@ -33,6 +33,7 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
   - Kommt eine Geschichte in mehreren Altern vor, hat jeder Eintrag einen eigenen Blickwinkel.
 - **Entdecken:** ohne Altersangabe, geordnet nach der Reihenfolge der Bibel. «Entdecken» braucht immer eine Antwort aus dem Text.
 - **Lesepfade:** ausführliche Fassung einzelner Themen aus «Entdecken». Jede Lesart unter «Verschieden verstanden» hat mindestens eine Quelle, die nachgelesen ist. Streitfragen werden dargestellt, nicht entschieden.
+- **Kurze Lesepfade:** eine Frage, wie Jugendliche und Kinder sie stellen, und fünf bis sieben ganze Abschnitte aus verschiedenen Büchern, keine einzelnen Belegverse. Dazu eine kurze Einleitung, eine Streitfrage mit zwei Seiten, eine Anregung und ein Vers zum Mitnehmen, der in keinem anderen kurzen Lesepfad vorkommt. Ab 10 Jahren. Ein Abschnitt im Leseplan führt mit dem Feld `lesepfad` (Kennung wie `K-freunde`) dorthin. Bevor ein neuer entsteht, schauen, ob ein bestehender das Thema schon hat.
 - **Altes Testament im Neuen:** nur Zitate, Anspielungen und ausdrücklich genannte Personen oder Ereignisse. Die Erklärung sagt, was die Schreibenden des Neuen Testaments mit dem Text tun.
 - **Karten:** Jeder Ort hat eine Bibelstelle. Unsichere Lagen sind bezeichnet.
 - **Personen:** Ein bis vier Sätze, höchstens 32 Wörter, nur was in den genannten Versen steht. Auch Menschen ohne Namen gehören dazu. Wissen von ausserhalb der Bibel und offene Fragen stehen im Hinweis, nicht im Text. Ein Eintrag sagt, was jemand tut, nicht, was wir von ihm halten sollen.
@@ -47,7 +48,15 @@ Was in den Bereich «Welt» kommt, beantwortet eine Frage, die beim Lesen auftau
 - **Internes bleibt intern.** Was nicht übernommen ist, warum, und Zahlen dazu stehen in `docs/`, nie auf der Website. `werkzeug/website.py` prüft die eigenen Seitentexte auf solche Wendungen.
 - **Für Aussenstehende schreiben.** Wer die Website besucht, kennt die Vorgeschichte nicht. Dass viel Arbeit darin steckt, darf dastehen. Woraus etwas entstanden ist und wie es umgebaut wurde, interessiert nicht und steht in `docs/`.
 - **Einladen statt belehren.** Die Website sagt, was es gibt, nicht, was andere falsch machen.
-- **Ehrlich bleiben.** Freundlich heisst nicht ungenau: Was noch nicht geprüft ist, steht da.
+- **Ehrlich bleiben.** Freundlich heisst nicht ungenau. Was unsicher ist, etwa eine Jahreszahl oder ein Ort, steht dabei. Eine Prüfung, die es nicht gab, behaupten wir nie. Dass Fachpersonen und Familien noch nicht mitgelesen haben, steht im README und in `docs/`, auf der Website nicht (Entscheide 123 und 124).
+
+## Gestaltung
+
+- **Freude statt Schule.** Kinder liefern die ganze Woche ab. Hier dürfen sie raten, spielen und staunen. Rätsel, Zeichen und Karten kommen vor langem Text, der Rest klappt auf.
+- **Farben:** Magenta bleibt, dazu Minze und Tannengrün. Kein Gelb und kein Violett, auch nicht als Stich in der dunklen Ansicht: Dunkel ist neutrales Grau. Neue Farben nur auf Wunsch des Herausgebers. Alle stehen am Anfang von `website/stil.css`, jede für hell und dunkel.
+- **Hell und dunkel** schaltet ein Knopf mit Sonne und Mond um.
+- **Diese Teile bleiben, wie sie sind:** die Fragen auf der Startseite aus dem ganzen Fundus, die Treppe von 0 bis 15 Jahren, die Abdeckung der Bibel, das Menü.
+- **Verwandt mit Level Bible, aber klar unterscheidbar:** gleiche Leseschrift und Ruhe, eigene Farben und eigener Aufbau.
 
 ## Stellenangaben
 

@@ -1,6 +1,6 @@
 # Prüfaufträge für Menschen
 
-Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Regel 10). Alle sieben Aufträge hat am 29.12.2026 eine KI in der jeweiligen Rolle ausgeführt ([Ergebnis](PRUEFUNG.md#ergebnis-der-sechsten-prüfung)). Eine echte Person ersetzt das nicht. Findet sich jemand, geht es ohne Mail: Die Person bekommt einen persönlichen Link, sieht dort die Kurzfassung ihres Auftrags und schreibt ihre Rückmeldung direkt auf der Seite ([MITLESEN.md](MITLESEN.md)).
+Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Grundregel G10). Alle sieben Aufträge hat am 29.12.2026 eine KI in der jeweiligen Rolle ausgeführt ([Ergebnis](PRUEFUNG.md#ergebnis-der-sechsten-prüfung)). Eine echte Person ersetzt das nicht. Findet sich jemand, geht es ohne Mail: Die Person bekommt einen persönlichen Link, sieht dort die Kurzfassung ihres Auftrags und schreibt ihre Rückmeldung direkt auf der Seite ([MITLESEN.md](MITLESEN.md)).
 
 **Vorschau:** https://clslife.andineck.workers.dev
 

@@ -1,6 +1,6 @@
 # Entscheide
 
-Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Begründung. Neue stehen unten. Wer einen Entscheid ändert, streicht ihn nicht, sondern ergänzt einen neuen Eintrag mit Datum und Grund.
+Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Begründung. Neue stehen unten. Wer einen Entscheid ändert, streicht ihn nicht, sondern ergänzt einen neuen Eintrag mit Datum und Grund. Beim alten steht dann, wodurch er ersetzt ist.
 
 ## 2026-12-27: Freude statt Schule
 
@@ -21,7 +21,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 11 | Jeder Abschnitt hat eine eigene Seite, das Alter zeigt nur Karten mit drei Zeichen. Damals, Heute und «Mehr dazu» sind zugeklappt. | Vorher stand alles untereinander: 50 Abschnitte Text auf einer Seite. |
 | 12 | Im Menü steht «Raten» statt «Über». Die Rätselrunde bringt fünf Rätsel für den Familientisch, «Über diese Website» steht im Fuss. | Wer neu kommt, soll zuerst etwas tun können. |
 | 13 | Aus den weggelassenen Themenlektionen werden 24 kurze Lesepfade: eine Frage, fünf bis sieben ganze Abschnitte, eine Streitfrage mit zwei Seiten, ein Vers. | Die Themen waren gut. Einzelne Verse aus vielen Büchern belegen aber leicht etwas, das keiner davon für sich sagt. |
-| 14 | Die Abdeckung zeigt auf Wunsch auch die Stellen unter «Mehr dazu». Die Hauptzahl bleibt der Leseplan allein. | Wer nur den Plan liest, soll keine zu grosse Zahl sehen. |
+| 14 | *(Ersetzt durch 34.)* Die Abdeckung zeigt auf Wunsch auch die Stellen unter «Mehr dazu». Die Hauptzahl bleibt der Leseplan allein. | Wer nur den Plan liest, soll keine zu grosse Zahl sehen. |
 | 15 | Der Probelauf mit drei Altersstufen wurde zuerst geprüft, dann der Auftrag verschärft, erst danach der Rest geschrieben. Aus den Befunden sind die Regeln 28 bis 32 geworden. | In 18 von 27 Abschnitten fand das Gegenlesen am Urtext etwas, in 15 fanden Kind, Erzählerin und Mutter etwas Besseres. |
 | 16 | Unter jedem Vers zum Mitnehmen steht, wer ihn zu wem sagt. | Das ist der kürzeste Kontext, den es gibt, und verhindert, dass ein Satz an Mose als Zusage an alle gelesen wird. |
 | 17 | «Was kommt nach dem Tod?» sagt in der Einleitung offen, dass die Stimmen vom Gericht fehlen, und hat keine eigene Station dazu. | Jugendliche lesen diese Seiten auch allein. Weglassen ist vertretbar, verschweigen nicht. |
@@ -40,7 +40,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 30 | Bei Jud 22 gilt der griechische Text mit «die zweifeln», bei Hebr 11,1 «der Grund unter dem, was man hofft». | Andere Handschriften und Übersetzungen lesen Jud 22 als «weist zurecht». Das griechische Wort in Hebr 11,1 meint etwas, das darunter liegt und trägt. |
 | 31 | Neun Angaben aus der Zeit ausserhalb der Bibel sind nachgeschlagen und stehen mit Link in [QUELLEN.md](../QUELLEN.md). Die übrigen Angaben unter «Damals» bleiben ohne Einzelbeleg, wie im README steht. | Wer eine Inschrift erwähnt, soll zeigen können, woher das kommt. |
 | 32 | Gedruckt passt ein Abschnitt auf ein bis zwei Blätter. Die Antwort steht auf dem Kopf. | Am Familientisch oder in der Gruppe liegt oft Papier statt eines Bildschirms. |
-| 33 | Auch die nachträglich geschriebenen Hinweise und Ersatzfragen liest eine andere Instanz gegen. | Regel 1: Niemand prüft den eigenen Text. |
+| 33 | Auch die nachträglich geschriebenen Hinweise und Ersatzfragen liest eine andere Instanz gegen. | Grundregel G1: Niemand prüft den eigenen Text. |
 
 ## 2026-12-28: Abdeckung und die Welt der Bibel
 
@@ -63,7 +63,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 46 | Pfingsten heisst im Jahreskreis «Wochenfest (Schawuot)», das Laubhüttenfest auch «Sukkot». Bei jedem Fest steht, wie es heute gefeiert wird. | Es sind jüdische Feste, die gefeiert werden. Woher das Wort Pfingsten kommt, steht beim Neuen Testament. |
 | 47 | Rahab nennen wir im Hinweis «eine Prostituierte oder Dirne», wie es viele Bibeln tun, ohne weitere Erklärung. | Wer nachschlägt, stösst auf das Wort. Wie man es einem Kind erklärt, entscheiden die Eltern. |
 | 48 | Namen folgen überall derselben Schreibweise, zum Beispiel Nebukadnezzar, Belschazzar und Elija. | Sonst findet die Suche eine Person nur zur Hälfte. |
-| 49 | «Wer ist wer?» bleibt vorerst beim Alten Testament. | Die Vorlage enthält nur diese Personen. Das Neue Testament braucht eine eigene, neu geschriebene Liste. |
+| 49 | *(Ersetzt durch 52.)* «Wer ist wer?» bleibt vorerst beim Alten Testament. | Die Vorlage enthält nur diese Personen. Das Neue Testament braucht eine eigene, neu geschriebene Liste. |
 | 50 | Die Abdeckung steht überall als drei Zahlen untereinander: Bücher, Kapitel, Verse. Die Überschrift heisst «Kein Buch der Bibel fehlt». Das ersetzt die Überschrift mit den Prozent der Verse. | 44 Prozent allein klingt nach weniger als der Hälfte. Bücher und Kapitel zeigen die Breite, die Verse bleiben daneben stehen, damit niemand 63 Prozent der Kapitel für 63 Prozent der Bibel hält. |
 | 51 | Ein Kapitel zählt, sobald ein Vers daraus vorkommt. Wie viel davon vorkommt, zeigt die Füllung des Kästchens. | Ganz enthalten sind 324 Kapitel, mindestens zur Hälfte 536 von 746. Die einfache Zählung ist verständlich, das Kästchen macht sie ehrlich. |
 
@@ -77,7 +77,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 53 | Aufgenommen sind auch Menschen ohne Namen, zum Beispiel der Junge mit den Broten und die Frau am Jakobsbrunnen. Engel sind nicht dabei. | Kinder kennen sie aus den Geschichten. Die Seite heisst «Menschen», darum bleiben Engel draussen. |
 | 54 | Jesus hat einen Eintrag, aber kein Rätsel. | Er gehört in die Liste. Ein Ratespiel in der Ich-Form legt ihm Worte in den Mund. |
 | 55 | Was Kirchen verschieden sehen, steht im Hinweis und wird nicht entschieden: die Geschwister von Jesus, Phöbes Aufgabe, Junia, der Jünger, den Jesus liebte. | So sieht es der [Massstab](MASSSTAB.md) vor. |
-| 56 | Bei Judas Iskariot und beim Gefängniswärter von Philippi steht im Hinweis die Nummer 147. Dort steht «nicht mehr leben möchte» statt «ans Sterben denkt», ebenso in den drei älteren Hinweisen, die noch so lauteten. | Der frühere Satz sprach vom «Denken ans Sterben». Das tun viele Kinder, ohne in Not zu sein. |
+| 56 | *(Ort der Nummer: siehe 122.)* Bei Judas Iskariot und beim Gefängniswärter von Philippi steht im Hinweis die Nummer 147. Dort steht «nicht mehr leben möchte» statt «ans Sterben denkt», ebenso in den drei älteren Hinweisen, die noch so lauteten. | Der frühere Satz sprach vom «Denken ans Sterben». Das tun viele Kinder, ohne in Not zu sein. |
 | 57 | Die Suche bei den Personen findet nur Wortanfänge. Unter «Entdecken» sucht sie weiter auch mitten im Wort. | «Maria» fand auch «Samaria». |
 | 58 | «Von uns abgehakt» heisst neu «Das haben wir schon gelesen». Unter jeder Ansicht der Abdeckung steht ein Satz, was sie zeigt. | Das alte Etikett war ohne Erklärung nicht verständlich. Das neue nimmt den Wortlaut des Hakens «Haben wir gelesen» auf. |
 | 59 | Bei Rätseln für mehrere Personen heisst die Frage «Wer sind wir?». | Die Sterndeuter und die Hirten reden als Gruppe. |
@@ -102,7 +102,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 71 | Die Startseite sagt zuoberst, was es hier gibt und für wen. Das erste Rätsel zieht aus dem ganzen Fundus, auch aus den 325 Rätseln mit drei Zeichen. Der zweite Rätselblock ist weg. | Ein Rätsel ohne Erklärung verstand nicht jeder. Zwei Rätselblöcke auf einer Seite waren einer zu viel. |
 | 72 | Im Leseplan gibt es eine Suche über alle Abschnitte und Lesepfade, nach Name, Ort, Thema und Bibelstelle. | 636 Abschnitte findet niemand durch Blättern. |
 | 73 | Bis 9 Jahre steht zuoberst «Für heute Abend» mit drei Abschnitten ohne Hinweis. «Überrasch uns» wählt bis 9 Jahre nur Abschnitte ohne Hinweis. | Am Abend sucht niemand gern. Und niemand will zum Einschlafen unvorbereitet bei einem schweren Text landen. |
-| 74 | Wo unsere eigene Übersetzung vorliegt, steht der Bibeltext auf der Seite («Hier lesen»). Dabei steht, dass keine Fachperson ihn geprüft hat. | Der Weg zum Text ist ein Tippen statt ein Wechsel auf eine andere Website. Andere Übersetzungen dürfen wir nicht übernehmen. |
+| 74 | *(Zweiter Satz ersetzt durch 124.)* Wo unsere eigene Übersetzung vorliegt, steht der Bibeltext auf der Seite («Hier lesen»). Dabei steht, dass keine Fachperson ihn geprüft hat. | Der Weg zum Text ist ein Tippen statt ein Wechsel auf eine andere Website. Andere Übersetzungen dürfen wir nicht übernehmen. |
 | 75 | Im Bibeltext steht für Gottes Namen «der HERR», mit einer Erklärung darunter. In Level Bible steht JHWH. | So steht es überall auf dieser Website und in den meisten deutschen Bibeln, und es lässt sich vorlesen. |
 | 76 | Die Entfernungen ab Jerusalem stehen nicht mehr auf der Website, die Daten bleiben. | Sie beantworten keine Frage, die beim Lesen auftaucht. |
 | 77 | Neu gibt es die Rolle «Gast ohne Vorwissen» und [sieben Prüfaufträge für Menschen](PRUEFAUFTRAEGE.md). | Rollen finden viel, ersetzen aber keine Person. Der nächste Schritt soll leicht sein. |
@@ -128,7 +128,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | Nr. | Entscheid | Warum |
 |---|---|---|
 | 92 | Sieben Rollen lesen getrennt: Theologie (AT und NT), Geschichte (AT, NT, Welt), jüdische Sicht, Pädagogik, Familie, Jugend, Gast. Jeder Befund wird vor dem Einbau nochmals nachgeschlagen. | Wer alles auf einmal prüft, übersieht das Eigene seiner Rolle. |
-| 93 | Auf der Website steht weiterhin, dass keine Fachperson die Inhalte durchgesehen hat. | Eine Rolle ist keine Person (Regel 10). |
+| 93 | *(Ersetzt durch 123.)* Auf der Website steht weiterhin, dass keine Fachperson die Inhalte durchgesehen hat. | Eine Rolle ist keine Person (Grundregel G10). |
 | 94 | Mitlesende bekommen einen persönlichen Link statt Konto, Passwort oder Code per Mail. | Ein Tippen genügt. Jede Anmeldung kostet Rückmeldungen. |
 | 95 | Gespeichert werden Rolle und Nummer, kein Name, der Code nur als Fingerabdruck. Die Datenbank liegt in der EU, Anfragen werden nicht protokolliert. | Was wir nicht haben, kann niemand verlieren. |
 | 96 | Der Knopf «Rückmeldung» erscheint nur bei Eingeladenen. | Ein offenes Formular zieht Werbung und Unfug an. Die kleine Organisation kann das nicht sichten. |
@@ -140,14 +140,14 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 102 | Acht Kinderfragen, die beim Lesen aufkommen, haben eine kurze Antwort für Erwachsene. | Eltern standen bei «Ist das wirklich passiert?» allein da. |
 | 103 | Vier Geschichten sind neu im Leseplan: die Sterndeuter, die Hochzeit in Kana, der ältere Bruder und die zwei im Tempel. | Theologie und Pädagogik vermissten sie. Bei den Sterndeutern und Kana kennt fast jeder den Anfang. |
 | 104 | Fünf kurze Lesepfade sind neu: «Wo fange ich an?», «Muss ich das glauben?», «Verliebt, und jetzt?», «Und die, die anders glauben?», «Geht die Welt kaputt?». Der erste steht zuvorderst und ist für Erwachsene ohne Vorwissen. | Jugend und Gast suchten genau das. |
-| 105 | Im Leseplan für 15 Jahre steht, dass Röm 1,18–3,8 ausgelassen ist, auch die Sätze über Sex unter Frauen und unter Männern, dass Kirchen damit verschieden umgehen, und die Nummer 147. | Verschweigen wäre unehrlich, eine Auslegung vorzugeben nicht unsere Aufgabe. Der Herausgeber kann das ändern. |
-| 106 | Nicht aufgenommen ist der Vorschlag, bei der Geburt Jesu den Koran zu erwähnen. | Das entscheidet der Herausgeber. |
+| 105 | *(Ersetzt durch 114.)* Im Leseplan für 15 Jahre steht, dass Röm 1,18–3,8 ausgelassen ist, auch die Sätze über Sex unter Frauen und unter Männern, dass Kirchen damit verschieden umgehen, und die Nummer 147. | Verschweigen wäre unehrlich, eine Auslegung vorzugeben nicht unsere Aufgabe. Der Herausgeber kann das ändern. |
+| 106 | *(Bestätigt durch 115.)* Nicht aufgenommen ist der Vorschlag, bei der Geburt Jesu den Koran zu erwähnen. | Das entscheidet der Herausgeber. |
 | 107 | Neu ist der Neunte Aw im Jahreskreis der Feste. | Der Tag, an dem jüdische Gemeinden um den Tempel trauern, fehlte neben den frohen Festen. |
 | 108 | Nicht übernommen: Menü umbenennen, «Kurz erzählt» in jedem Alter vor den Bibeltext stellen, Namen in alle Reihentitel. | Das Menü ist gesetzt, für die Reihenfolge gilt Nr. 83, und Namen allein sagen Neulingen nichts. |
 | 109 | Offen bleiben Lücken wie Jos 7–8, Ri 9; 11; 19–21, 1Mo 34 und 38, Hes 18, Jer 20 und Esra 9–10. | Es sind harte Texte. Sie brauchen je einen guten Platz, nicht nur einen Eintrag. |
 | 110 | Filter nach Dauer, laut oder leise und Material kommen später. | Nützlich, aber es braucht zuerst zu jeder Anregung diese Angaben. |
 | 111 | Im Lesepfad «Verliebt, und jetzt?» kommt Tamar jetzt vor 1Kor 13, und beim Satz «erträgt alles» steht, dass niemand Gewalt aushalten muss. | Der Pfad soll nicht mit der Tat enden, und der Satz hält Betroffene sonst fest. |
-| 112 | Nicht eingebaut ist ein Satz in demselben Lesepfad für Jugendliche, die nicht heterosexuell oder noch gar nicht verliebt sind. | Das entscheidet der Herausgeber. |
+| 112 | *(Ersetzt durch 116 und 119.)* Nicht eingebaut ist ein Satz in demselben Lesepfad für Jugendliche, die nicht heterosexuell oder noch gar nicht verliebt sind. | Das entscheidet der Herausgeber. |
 | 113 | In unseren Texten heisst es überall Makedonien, Samaritaner, Hananias und Loïs. | Dieselbe Person und derselbe Ort hiessen bei uns verschieden. Übernommene Bibelverse bleiben, wie sie sind. |
 
 ## 2026-12-29: Entscheide des Herausgebers nach der sechsten Prüfung
@@ -156,7 +156,7 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 |---|---|---|
 | 114 | Der Hinweis zu Röm 1,18–3,8 im Leseplan für 15 Jahre fällt weg. Die Verse bleiben ausgelassen. Das ersetzt Entscheid 105. | Zu gleichgeschlechtlicher Sexualität äussert sich die Website nicht. |
 | 115 | Der Koran kommt nicht vor. Das bestätigt Entscheid 106. | Die Bibel erwähnt ihn auch nicht. |
-| 116 | Die Einleitung zu «Verliebt, und jetzt?» sagt: «Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht.» Das ersetzt Entscheid 112. | Auch wer noch nie verliebt war, soll sich angesprochen fühlen. |
+| 116 | *(Ersetzt durch 119.)* Die Einleitung zu «Verliebt, und jetzt?» sagt: «Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht.» Das ersetzt Entscheid 112. | Auch wer noch nie verliebt war, soll sich angesprochen fühlen. |
 | 117 | Unter «Über uns» steht bei «Wie wir prüfen», dass künstliche Intelligenz hilft, ohne Hervorhebung. | Ehrlich, aber nicht das Thema der Website. |
 | 118 | Ein Satz dazu, ob der Verein zu einer Kirche gehört, kommt nicht auf die Website. | Die Inhalte sollen biblisch und über die Konfessionen hinweg hilfreich sein. Dafür braucht es den Satz nicht. |
 
@@ -167,22 +167,33 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 119 | Sexuelle Ausrichtung kommt auf der Website nicht vor, auch nicht angedeutet. In «Verliebt, und jetzt?» fallen zwei Sätze der Einleitung und ein Link weg, bei den Büchern Römer und 1. Korinther der Hinweis auf verschiedene Auslegungen. Das ersetzt Entscheid 116. | Was in der Bibel steht, steht dort. Wie jemand es heute versteht, ist allen selbst überlassen. |
 | 120 | «Unzucht» erklären wir als «altes Wort für verbotenen Sex», ohne «damals». | Das Wort ist erklärt, und wir sagen nichts darüber, was heute gilt. |
 | 121 | Hinweise stehen ab 10 Jahren zugeklappt unter «Gut zu wissen», nicht mehr als Kasten «Bevor du liest». Bis 9 Jahre bleibt «Vor dem Vorlesen» offen. | Der Kasten wirkte wie eine Warnung vor jedem schweren Text. Erwachsene brauchen ihn zum Vorbereiten. |
-| 122 | Die Hilfe steht nicht mehr im Hinweis, sondern als kleine, überall gleiche Zeile am Schluss, und nur, wo es im Text um Übergriffe, Schläge, Zwang oder Todeswunsch geht, dazu bei den Lesepfaden über Angst und Tod. | Wer unbeschwert liest, soll nicht ins Grübeln kommen. Wer Hilfe braucht, findet sie trotzdem. |
-| 123 | Unter «Wie wir prüfen» heisst es «Dabei hilft uns auch künstliche Intelligenz (KI)». Dass Fachpersonen noch nicht mitgelesen haben, steht dort und im Fuss nicht mehr. Behauptet wird es auch nicht. | Entscheid des Herausgebers. |
-| 124 | Unter den Bibeltexten steht nur noch «Unsere eigene Übersetzung, nah am Urtext». Dass sie noch keine Fachperson geprüft hat, steht dort nicht mehr. Behauptet wird es auch nicht. | Entscheid des Herausgebers. |
+| 122 | Die Hilfe steht nicht mehr im Hinweis, sondern als kleine, überall gleiche Zeile am Schluss, und nur, wo es im Text um Übergriffe, Schläge, Zwang oder Todeswunsch geht, dazu bei den Lesepfaden über Angst und Tod. Das ersetzt den Ort der Nummer in Entscheid 56. | Wer unbeschwert liest, soll nicht ins Grübeln kommen. Wer Hilfe braucht, findet sie trotzdem. |
+| 123 | Unter «Wie wir prüfen» heisst es «Dabei hilft uns auch künstliche Intelligenz (KI)». Dass Fachpersonen noch nicht mitgelesen haben, steht dort und im Fuss nicht mehr. Behauptet wird es auch nicht. Das ersetzt Entscheid 93. | Entscheid des Herausgebers. |
+| 124 | *(Wortlaut ersetzt durch 132.)* Unter den Bibeltexten steht nur noch «Unsere eigene Übersetzung, nah am Urtext». Dass sie noch keine Fachperson geprüft hat, steht dort nicht mehr. Behauptet wird es auch nicht. Das ersetzt den zweiten Satz von Entscheid 74. | Entscheid des Herausgebers. |
 
 ## 2026-12-31: Bibelstellen und Tageszeit
 
 | Nr. | Entscheid | Warum |
 |---|---|---|
-| 125 | Kein Text setzt mehr eine Tageszeit voraus. «Heute Abend» wird «Für heute», «beim nächsten Essen» oder «Lest ihr am Abend, …». | Wer am Morgen liest, fühlt sich sonst nicht gemeint. |
+| 125 | Kein Text setzt mehr eine Tageszeit voraus. «Heute Abend» wird «Für heute», «beim nächsten Essen» oder «Lest ihr am Abend, …». Das ändert den Namen in den Entscheiden 73, 84 und 85. | Wer am Morgen liest, fühlt sich sonst nicht gemeint. |
 | 126 | Jede Bibelstelle ist ein Link, auch «Vers 9» und «Kapitel 3». Wo das Buch unklar war, steht es jetzt dabei. | Bisher gab es an manchen Orten einen Link, an anderen nicht. |
 | 127 | Der Text öffnet sich in einem Fenster auf der Seite. Das ersetzt den Sprung zu Level Bible und zur Lutherbibel. | Wer liest, bleibt in der Geschichte. |
 | 128 | Im Fenster steht nur der Bibeltext. Urtext und Hintergrund stehen hinter einem leisen Link zu Level Bible, für alle Alter gleich. | Kinder brauchen den Vers. Erwachsene finden mehr, ohne dass wir Level Bible nachbauen. |
-| 129 | Alles, was Level Bible übersetzt hat, liegt auf unserer Seite, 44 Bücher. Das ersetzt den Ausschnitt für den Leseplan. | Jede Stelle lässt sich öffnen, ohne dass beim Lesen eine fremde Seite aufgerufen wird. |
+| 129 | *(Ersetzt durch 134.)* Alles, was Level Bible übersetzt hat, liegt auf unserer Seite, 44 Bücher. Das ersetzt den Ausschnitt für den Leseplan. | Jede Stelle lässt sich öffnen, ohne dass beim Lesen eine fremde Seite aufgerufen wird. |
 | 130 | Fehlt ein Buch in unserer Übersetzung, sagt das Fenster das und bietet die Lutherbibel an. | Moderne Bibeln dürfen wir nicht abdrucken. So geht trotzdem nie ungefragt eine andere Seite auf. |
 | 131 | Gottes Name wird in jedem Vers einzeln in den richtigen Fall gesetzt («des HERRN», «dem HERRN»). | Eine Regel allein trifft den Fall nicht zuverlässig. |
 | 132 | Unter dem Bibeltext steht «Level Bible» mit dem Datum der Fassung statt «Unsere eigene Übersetzung». Das Kürzel lassen wir weg. | So zitiert man andere Bibeln auch, und der Text lässt sich wiederfinden. |
 | 133 | Ein einzelner Vers führt in Level Bible zum Vers, mehrere Verse zum Lesen ab dem ersten, das ganze Kapitel zum Kapitel. | Man landet dort, wo man gerade gelesen hat. |
 | 134 | Das Fenster und der Text darin kommen direkt von Level Bible (ersetzt Nr. 129). Wir halten keine Kopie des Bibeltexts, keine Liste der Fälle von «der HERR» und keine Tabelle der Verszählung mehr. Aussehen und Worte im Fenster bleiben. | Entscheid des Herausgebers. Neue Bücher und Korrekturen sind sofort da, und gepflegt wird nur an einem Ort. Der Browser fragt dafür auch bei Level Bible an; das steht im Datenschutz. |
 | 135 | Bei «Hier lesen» endet Mk 16 weiterhin mit den Worten «sie fürchteten sich nämlich». Im Fenster steht der spätere Zusatz leiser und mit Hinweis. | Zwei Abschnitte im Leseplan handeln vom offenen Schluss. |
+
+## 2026-12-31: Wissen im Repository
+
+**Auftrag:** Wer neu dazukommt, soll genauso gut weiterarbeiten können wie jene, die bis jetzt dabei waren.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 136 | [AGENTS.md](../AGENTS.md) ist der Einstieg: was feststeht, wie gearbeitet wird, was ohne Rückfrage geht. [OFFEN.md](OFFEN.md) sammelt, was noch zu tun ist. Die Regeln zur Gestaltung stehen neu im [Massstab](MASSSTAB.md#gestaltung). | Einiges stand bisher nur in Gesprächen, etwa die Farben, die nicht passen, und die Schritte für den Wechsel auf clslife.org. |
+| 137 | Was nicht öffentlich sein darf, steht in `privat/NOTIZEN.md` auf dem Computer des Herausgebers, nicht hier. | Dieses Repository kann jeder lesen. |
+| 138 | Antworten auf Rückmeldungen schreibt die KI als Entwurf. Der Herausgeber sieht sie gesammelt, ein Ja genügt für alle. | Sie gehen an Menschen und tragen den Namen des Vereins. |
+| 139 | Die Grundregeln der Prüfung heissen G1 bis G10. | Es gab zwei Listen, die beide bei 1 begannen. «Regel 10» war nicht eindeutig. |

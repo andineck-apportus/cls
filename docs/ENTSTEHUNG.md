@@ -2,7 +2,7 @@
 
 Interne Notiz. Dieser Text gehört nicht auf die Website (siehe [Massstab, Ton](MASSSTAB.md#ton)).
 
-465 der 636 Abschnitte stammen aus dem CLS-Lehrplan, der 620 Einträge hat. Seine Themenlektionen, die einzelne Verse aus vielen Büchern sammeln, sind nicht übernommen. An ihrer Stelle stehen 171 zusammenhängende Abschnitte, vor allem aus Psalmen, Propheten und Briefen (`herkunft: ergaenzung`).
+465 der 640 Abschnitte stammen aus dem CLS-Lehrplan, der 620 Einträge hat. Seine Themenlektionen, die einzelne Verse aus vielen Büchern sammeln, sind nicht übernommen. An ihrer Stelle stehen 175 zusammenhängende Abschnitte, vor allem aus Psalmen, Propheten und Briefen (`herkunft: ergaenzung`).
 
 | Einträge des Lehrplans | Was damit geschah |
 |---|---|
@@ -12,7 +12,7 @@ Interne Notiz. Dieser Text gehört nicht auf die Website (siehe [Massstab, Ton](
 | 16 | bewusst weggelassen |
 | 13 | Wiederholungen und zweite Teile |
 
-Abdeckung der Bibel: vor den Ergänzungen 27 Prozent der Verse und 51 Bücher, mit allen 636 Abschnitten 38 Prozent und alle 66 Bücher.
+Abdeckung der Bibel: vor den Ergänzungen 27 Prozent der Verse und 51 Bücher, mit allen 640 Abschnitten 38 Prozent und alle 66 Bücher, mit «Mehr dazu» 44 Prozent.
 
 ## Was die Rollenprüfung geändert hat
 

@@ -203,7 +203,7 @@ def bauen():
 <li><b>Bei Bibelstellen:</b> Das Fenster und der Text darin kommen von unserer Bibel-App <a href="https://levelbible.pages.dev/">Level Bible</a>. Darum fragt dein Browser schon beim Öffnen einer Seite auch dort an. Level Bible liegt ebenfalls bei Cloudflare, setzt dafür keine Cookies und zählt nichts.</li>
 <li><b>Bei Links:</b> Eine andere Website öffnet sich erst, wenn du auf einen Link dorthin tippst. Level Bible, bibleserver.com und andere verlinkte Seiten haben eigene Regeln.</li>
 <li><b>Wenn du uns schreibst:</b> Wir brauchen deine Angaben nur, um dir zu antworten.</li>
-<li><b>Wenn wir dich zum Mitlesen eingeladen haben:</b> Wir speichern deine Rückmeldung, die Seite, zu der sie gehört, die Zeit und deinen Code. Deinen Namen speichern wir nicht dazu. Dein Browser merkt sich den Code. Die Datenbank liegt bei Cloudflare in der EU. Du kannst jede Rückmeldung selbst löschen.</li></ul>
+<li><b>Wenn wir dich zum Mitlesen eingeladen haben:</b> Wir speichern deine Rückmeldung, die Seite und den Satz, zu denen sie gehört, die Zeit, deine Rolle und eine Nummer. Deinen Namen speichern wir nicht dazu, von deinem Code nur eine Prüfsumme. Den Code selbst merkt sich dein Browser. Die Datenbank liegt bei Cloudflare in der EU. Du kannst jede Rückmeldung selbst löschen.</li></ul>
 <p>Möchtest du wissen, was wir über dich gespeichert haben, oder soll es gelöscht werden? Schreib an <a href="mailto:{POST}">{POST}</a>.</p></div>'''), 'impressum', kopf=titel('', 'Impressum und Datenschutz'))
     # Die Website spricht mit Achtung von der Arbeit, auf der sie aufbaut: Was nicht übernommen ist, steht nur in docs/
     for f in [Z / 'index.html', *(Z / x / 'index.html' for x in ('ueber', 'entdecken', 'leseplan', 'lesepfade', 'raten', 'welt'))]:

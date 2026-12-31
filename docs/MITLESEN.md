@@ -49,7 +49,7 @@ Alles Offene steht danach in `privat/rueckmeldungen.json`, mit Datei, Eintrag un
 python3 werkzeug/rueckmeldungen.py antwort 12 uebernommen "Danke, der Satz heisst jetzt anders."
 ```
 
-Möglich sind `uebernommen`, `teilweise` und `nicht`. Auf jede Rückmeldung folgt eine kurze, freundliche Antwort, bei `nicht` mit dem Grund. Geantwortet wird erst, wenn die Änderung online ist.
+Möglich sind `uebernommen`, `teilweise` und `nicht`. Auf jede Rückmeldung folgt eine kurze, freundliche Antwort, bei `nicht` mit dem Grund. Geantwortet wird erst, wenn die Änderung online ist und der Herausgeber die Antworten gesehen hat, alle auf einmal.
 
 ## Was gespeichert wird
 
@@ -76,6 +76,12 @@ npx --yes wrangler@4 dev --port 8793
 ```
 
 Mit `--lokal` am Schluss gelten alle Befehle oben für diese Testdatenbank.
+
+**Ändert sich die Datenbank,** kommt eine neue Datei nach `server/schema/`, fortlaufend nummeriert; bestehende bleiben, wie sie sind. Zuerst lokal ausprobieren, dann vor dem Aufschalten auf die echte Datenbank anwenden:
+
+```bash
+npx --yes wrangler@4 d1 migrations apply clslife-mitlesen --remote
+```
 
 ## Aufbau
 

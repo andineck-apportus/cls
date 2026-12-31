@@ -9,6 +9,7 @@
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]
   },
+  // Ohne database_id: Wrangler findet die Datenbank über den Namen, und die Kennung gehört nicht in ein öffentliches Repository
   "d1_databases": [
     { "binding": "DB", "database_name": "clslife-mitlesen", "migrations_dir": "server/schema" }
   ],

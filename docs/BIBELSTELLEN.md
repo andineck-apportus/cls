@@ -57,7 +57,7 @@ Ein Link sieht so aus:
 
 ## Neue Bücher und neue Fassungen
 
-Das Fenster zeigt sie von selbst. Zwei Dinge ändern sich erst mit dem nächsten Bauen: der Text unter «Hier lesen» und die Links, die ohne Fenster noch zur Lutherbibel führen. Den neusten Stand holen, dann wie immer bauen und prüfen:
+Das Fenster zeigt sie von selbst. Zwei Dinge ändern sich erst mit dem nächsten Bauen: der Text unter «Hier lesen» und die Links, die ohne Fenster noch zur Lutherbibel führen. Unter «Über uns» stehen zudem Beispiele für Bücher, die noch fehlen («etwa den Psalmen»). Ist eines davon übersetzt, den Satz in `werkzeug/website.py` anpassen. Den neusten Stand holen, dann wie immer bauen und prüfen:
 
 ```bash
 python3 -B werkzeug/levelbible.py

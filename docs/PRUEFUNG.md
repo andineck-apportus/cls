@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.8, 29.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.9, 31.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung), 1.9 mit den Regeln 67 und 68 und leiseren Hinweisen). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -23,18 +23,18 @@ Die Rolle der Mutter steht für alle, die mit einem Kind lesen: Eltern, Grosselt
 
 Theologie, Pädagogik und Mutter schützen: Sie sagen, was stört. **Kind und Erzählerin machen Lust:** Sie sagen, was fehlt. Beide stützen sich auf die Analyse [Was Kinder brauchen](KINDER.md). Sie haben kein Veto, aber ein Text ist erst fertig, wenn sie gefragt worden sind. Was sie vorschlagen, muss im Bibeltext stehen oder als Wissen über die Zeit gesichert sein, und es geht danach nochmals durch Theologie und Mutter.
 
-## Regeln für alle Rollen
+## Grundregeln für alle Rollen
 
-1. **Niemand prüft den eigenen Text.** Wer geschrieben oder geändert hat, prüft diese Stelle nicht.
-2. **Zuerst allein.** Jede Rolle liest für sich, ohne die Befunde der anderen zu kennen. Erst danach werden sie zusammengelegt.
-3. **Dreimal lesen.** Zuerst am Stück, so wie eine Familie liest. Dann mit dem Bibeltext daneben. Dann mit den Prüffragen.
-4. **Wirkung vor Absicht.** Es zählt, was beim Kind ankommt, nicht, wie es gemeint war.
-5. **Das jüngste und empfindlichste Kind zählt.** Ein Text für 6 bis 7 Jahre muss für ein zartes sechsjähriges Kind gehen.
-6. **Jeder Befund hat vier Teile:** Stelle, Regel, Grund, Vorschlag. «Gefällt mir nicht» genügt nicht. Die Mutter darf sich auf ihr Gefühl berufen, sagt aber, bei welchem Wort es kippt.
-7. **Vier Stufen:** *gut*, *kann* (besser möglich), *soll* (stört oder verwirrt), *muss* (falsch oder schädlich). Eine Mitte zum Ausweichen gibt es nicht. Was *muss* ist, kommt so nicht auf die Website.
-8. **Der mildeste Eingriff, der hilft.** In dieser Reihenfolge: Hinweis für Erwachsene, anders sagen, Abschnitt enger fassen, in ein höheres Alter verschieben, weglassen. Der Bibeltext wird nie geschönt.
-9. **Aus dem Einzelfall wird eine Regel.** Kommt ein Befund mehrmals vor, wird er hier als Regel ergänzt und auf alle Inhalte angewendet.
-10. **Eine Rolle ist keine Person.** Solange keine Theologin, kein Pädagoge und keine Mutter den Text gelesen hat, heisst es «in der Rolle geprüft», nicht «fachlich geprüft».
+- **G1 Niemand prüft den eigenen Text.** Wer geschrieben oder geändert hat, prüft diese Stelle nicht.
+- **G2 Zuerst allein.** Jede Rolle liest für sich, ohne die Befunde der anderen zu kennen. Erst danach werden sie zusammengelegt.
+- **G3 Dreimal lesen.** Zuerst am Stück, so wie eine Familie liest. Dann mit dem Bibeltext daneben. Dann mit den Prüffragen.
+- **G4 Wirkung vor Absicht.** Es zählt, was beim Kind ankommt, nicht, wie es gemeint war.
+- **G5 Das jüngste und empfindlichste Kind zählt.** Ein Text für 6 bis 7 Jahre muss für ein zartes sechsjähriges Kind gehen.
+- **G6 Jeder Befund hat vier Teile:** Stelle, Regel, Grund, Vorschlag. «Gefällt mir nicht» genügt nicht. Die Mutter darf sich auf ihr Gefühl berufen, sagt aber, bei welchem Wort es kippt.
+- **G7 Vier Stufen:** *gut*, *kann* (besser möglich), *soll* (stört oder verwirrt), *muss* (falsch oder schädlich). Eine Mitte zum Ausweichen gibt es nicht. Was *muss* ist, kommt so nicht auf die Website.
+- **G8 Der mildeste Eingriff, der hilft.** In dieser Reihenfolge: Hinweis für Erwachsene, anders sagen, Abschnitt enger fassen, in ein höheres Alter verschieben, weglassen. Der Bibeltext wird nie geschönt.
+- **G9 Aus dem Einzelfall wird eine Regel.** Kommt ein Befund mehrmals vor, wird er hier als Regel ergänzt und auf alle Inhalte angewendet.
+- **G10 Eine Rolle ist keine Person.** Solange keine Theologin, kein Pädagoge und keine Mutter den Text gelesen hat, heisst es «in der Rolle geprüft», nicht «fachlich geprüft».
 
 Widersprechen sich zwei Rollen, gilt die letzte Spalte der Tabelle. Bis 9 Jahre hat die Mutter ein Veto: Der Text geht zurück, bis er für sie stimmt.
 
@@ -138,7 +138,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 1. **Der ganze Leseabschnitt zählt, nicht nur unser Text.** Was in den Versen schwer ist und im Eintrag fehlt, trifft das Kind allein. Es wird im Hinweis genannt, oder der Abschnitt wird enger gefasst.
 2. **Gott als Handelnden nennen.** Wo der Text sagt, dass Gott rettet, sendet, straft oder tötet, steht nicht bloss «es geschieht». Bis 9 Jahre darf Schweres vom Inhalt in den Hinweis wandern, dort aber mit Klarnamen. Ab 10 Jahren steht es im Inhalt.
 3. **Hartes nicht abschwächen, nichts verhüllen.** «Geblendet» heisst «blind gemacht».
-4. **Auslassungen offenlegen.** Springt eine Auswahl über schwere Verse oder hört sie kurz davor auf, sagt es der Hinweis oder «Damals».
+4. **Auslassungen offenlegen.** Springt eine Auswahl über schwere Verse oder hört sie kurz davor auf, sagt es der Hinweis oder «Damals». Ausnahme: Zu Themen, über die die Website schweigt ([Massstab](MASSSTAB.md#was-nicht-hineinkommt)), steht auch kein Hinweis auf die Auslassung (Entscheid 114).
 5. **Jeder Verweis wird nachgelesen.** Er darf ein Kind nicht allein in ein schlimmes Kapitel schicken.
 6. **Jesus als Jude,** in jeder Altersstufe mindestens einmal. Steht im Abschnitt «die Juden» als Gegner oder «ihr habt ihn getötet», braucht es einen Satz dazu. Zustimmung wird ebenso genannt. Tora heisst Weisung.
 
@@ -156,13 +156,13 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 13. **Einladung statt Hausaufgabe.** «Erzähl, zeichne oder schreib» zur Wahl. Tabellen und Listen sind die Ausnahme.
 14. **Schwierige Wörter im selben Satz erklären.** Fremdwörter aus dem Urtext nur, wenn sie etwas zeigen.
 15. **«Heute» beginnt bei Pausenplatz, Geschwistern und Klasse,** nicht bei Steuern und Verträgen. Handy und Internet kommen nicht nur als Gefahr vor.
-16. **Länge als Richtwert:** bis 5 Jahre etwa 15 Verse, bis 9 Jahre etwa 30, bis 12 Jahre etwa 40. Ist ein Abschnitt länger, nennt der Hinweis einen Kern für heute Abend.
+16. **Länge als Richtwert:** bis 5 Jahre etwa 15 Verse, bis 9 Jahre etwa 30, bis 12 Jahre etwa 40. Ist ein Abschnitt länger, nennt der Hinweis einen Kern für heute (Regel 52).
 17. **Impulse,** die erst Jugendlichen etwas sagen, tragen «ab 12 Jahren» (`ab`).
 18. **Lesarten in einfacher Sprache.** Die Namen der Quellen stehen unter dem Text. Bei Texten an Israel kommt auch eine jüdische Stimme vor. Die Quellen werden nicht verkürzt: Keine Kirche bekommt eine Meinung zugeschrieben, die ihre Quelle nicht vertritt.
 
 **Aus dem Gegenlesen**
 
-19. **Hinweise sparsam.** Kündigt ein Hinweis nur die Länge an oder nichts, was erschreckt, fällt er weg; der Kern für heute Abend steht dann in der Anregung. Steht vor jedem Text eine Warnung, liest sie niemand mehr.
+19. **Hinweise sparsam.** Kündigt ein Hinweis nur die Länge an oder nichts, was erschreckt, fällt er weg; der Kern für heute steht dann in der Anregung. Steht vor jedem Text eine Warnung, liest sie niemand mehr.
 20. **Der Hinweis passt zur Anregung.** Empfiehlt er, bei einem Vers aufzuhören, darf die Anregung nichts aus den Versen danach verlangen. Der empfohlene Teil enthält den schweren Vers nicht.
 21. **Der Hinweis erklärt nicht mehr, als dasteht.** Auch ein Trost braucht einen Vers. «Es wird alles gut» verspricht der Text meistens nicht.
 
@@ -201,7 +201,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 52. **Ein Kern für heute.** Ist ein Abschnitt länger als 33 Verse (45 mit 9 Jahren), nennt er unter 10 Jahren einen Kern von höchstens 30 Versen, der für sich allein trägt. Die Antwort auf die Rate-Frage steht im Kern.
 53. **Verse zum Mitnehmen kommen aus der ganzen Bibel.** Auch zu Abschnitten aus dem Alten Testament steht ein Vers aus dem Alten Testament, wo einer passt. Er sagt allein dasselbe wie in seinem Zusammenhang.
 54. **Gewalttexte in fünf Schritten:** was in welchem Vers geschieht, wer es nach dem Text befiehlt oder tut (auch wenn es Gott ist), dass es schwer zu verstehen ist, welche Verse am Abend genügen, und ob der Abschnitt vor schweren Versen aufhört.
-55. **Auslassungen sagen wir.** Lässt eine Reihe Verse weg, die ihre Aussage verändern, steht das im Hinweis, auch wenn die Verse unbequem sind.
+55. **Auslassungen sagen wir.** Lässt eine Reihe Verse weg, die ihre Aussage verändern, steht das im Hinweis, auch wenn die Verse unbequem sind. Die Ausnahme von Regel 4 gilt auch hier.
 56. **Der Text galt schon vorher.** Greift das Neue Testament einen alten Text auf, sagen wir zuerst, was er dort bedeutet. Jesus ist Jude, seine Gegner im Streit sind einzelne, und viele stehen auf seiner Seite.
 57. **«Heute» gilt auch für jüdische Menschen.** Feste, Gebete und die Tora stehen in der Gegenwart. Was wir über das Feiern sagen, hat eine Quelle.
 58. **Kein Wort ohne Erklärung.** Fachwörter wie Pharisäer, Unzucht, Serafim oder Areopag sind dort erklärt, wo sie zuerst vorkommen.
@@ -325,14 +325,14 @@ Schritt 6 steht noch aus. Wer mitliest, bekommt einen persönlichen Link und sch
 
 Gelesen am 27.12.2026:
 
-- Kanton Bern, [Hinweise für Evaluationen](https://www.faechernet.bkd.be.ch/content/dam/faechernet_bkd/dokumente-bilder/de/startseite/uebergeordnete-themen/lehrmittelverzeichnis/evaluation-von-lehrmittel.pdf) (2023): zwei Fachpersonen, keine Mitarbeit am geprüften Lehrmittel (Regel 1, Ablauf 6)
+- Kanton Bern, [Hinweise für Evaluationen](https://www.faechernet.bkd.be.ch/content/dam/faechernet_bkd/dokumente-bilder/de/startseite/uebergeordnete-themen/lehrmittelverzeichnis/evaluation-von-lehrmittel.pdf) (2023): zwei Fachpersonen, keine Mitarbeit am geprüften Lehrmittel (G1, Ablauf 6)
 - Kanton Thurgau, [Begutachtungsablauf von Lehrmitteln](https://av.tg.ch/public/upload/assets/171367/2024-08_Begutachtungsprozess_AG_Lehrmittel.pdf?fp=1) (2024): Prüfung und Entscheid sind getrennt (Ablauf 5)
-- Totter und Häbig, PH Zürich, [Optimierung levanto-Kriterienset](https://zenodo.org/records/4476379) (2020): vier Stufen ohne Mitte, Kriterien wie Korrektheit, Lebensweltbezug, Vorwissen (Regel 7, P1 bis P3)
+- Totter und Häbig, PH Zürich, [Optimierung levanto-Kriterienset](https://zenodo.org/records/4476379) (2020): vier Stufen ohne Mitte, Kriterien wie Korrektheit, Lebensweltbezug, Vorwissen (G7, P1 bis P3)
 - Gesprächskreis «Juden und Christen» beim ZdK, [Kinderbibeln im Licht des jüdisch-christlichen Dialogs](https://www.theologie.uni-wuerzburg.de/fileadmin/01010100/Kinderbibelflyer_als_Heft.pdf): T3 bis T6
 - Lena Sonnenburg, RPI Loccum, [Empfehlenswerte Kinderbibeln](https://www.rpi-loccum.de/material/pelikan/pel4_22/4_22_Sonnenburg) (2022): T1, T2, T8, T9
 - Kirchlicher Bezirk Thun, [Kinderbibeln](https://www.kirchlicher-bezirk-thun.ch/angebote/ehe-partnerschaft-und-familie/kinderbibeln): nicht moralisieren, nicht Angst machen (T9, M2)
-- FeG Kinder, [Toolbox «Geschichten, die prägen»](https://kinder.feg.de/wp-content/uploads/TOOLBOX-Geschichten-die-praegen.pdf): «wann und wie» statt «darf man», offen zugeben, was man nicht versteht (Regel 8, Hinweis)
-- FSK, [Alterseinstufungen](https://www.medienschutz.schule-des-hoerens-und-sehens.de/fileadmin/user_upload/medienschutz/docs_pdfs/II._woher_kommt_die_sicherheit_was_gut_ist/vorlagen_pdf/Vorlage_Die_Alterseinstufungen_der_FSK.pdf): Wirkung, jüngste und gefährdete Kinder, Alterstabelle (Regeln 4 und 5)
+- FeG Kinder, [Toolbox «Geschichten, die prägen»](https://kinder.feg.de/wp-content/uploads/TOOLBOX-Geschichten-die-praegen.pdf): «wann und wie» statt «darf man», offen zugeben, was man nicht versteht (G8, Hinweis)
+- FSK, [Alterseinstufungen](https://www.medienschutz.schule-des-hoerens-und-sehens.de/fileadmin/user_upload/medienschutz/docs_pdfs/II._woher_kommt_die_sicherheit_was_gut_ist/vorlagen_pdf/Vorlage_Die_Alterseinstufungen_der_FSK.pdf): Wirkung, jüngste und gefährdete Kinder, Alterstabelle (G4 und G5)
 - FLIMMO, [Was Kindern Angst macht](https://www.flimmo.de/redtext/101244/was-kindern-angst-macht---und-was-sie-dann-brauchen) und [Das überfordert die Jüngsten](https://flimmo.de/redtext/101243/kleine-kinder-und-medien-das-ueberfordert-die-juengsten): Trennung, Trost, Alterstabelle (M2, M3)
 
 Nur in Auszügen oder Zusammenfassungen gelesen: Frieder Harz, [Kriterien für Kinderbibeln](https://www.frieder-harz.de/pages/rel.paedagogische-beitraege/theologisch-religionspaedagogische-stichworte/bibel/kriterien-fuer-kinderbibeln.php) (P2, P6, M3), das Tübinger Modell der [Elementarisierung](https://handbuch-ru.pti-ekmd.de/elementarisieren/) (P1 bis P5) und der [Koblenzer Konsent zur Religionsdidaktik](https://www.ekd.de/ekd_de/ds_doc/Text_Koblenzer_Konsent_zur_evangelischen_und_katholischen_Religionsdidaktik_2025.pdf) (T7, P6).
