@@ -170,3 +170,15 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 122 | Die Hilfe steht nicht mehr im Hinweis, sondern als kleine, überall gleiche Zeile am Schluss, und nur, wo es im Text um Übergriffe, Schläge, Zwang oder Todeswunsch geht, dazu bei den Lesepfaden über Angst und Tod. | Wer unbeschwert liest, soll nicht ins Grübeln kommen. Wer Hilfe braucht, findet sie trotzdem. |
 | 123 | Unter «Wie wir prüfen» heisst es «Dabei hilft uns auch künstliche Intelligenz (KI)». Dass Fachpersonen noch nicht mitgelesen haben, steht dort und im Fuss nicht mehr. Behauptet wird es auch nicht. | Entscheid des Herausgebers. |
 | 124 | Unter den Bibeltexten steht nur noch «Unsere eigene Übersetzung, nah am Urtext». Dass sie noch keine Fachperson geprüft hat, steht dort nicht mehr. Behauptet wird es auch nicht. | Entscheid des Herausgebers. |
+
+## 2026-12-31: Bibelstellen und Tageszeit
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 125 | Kein Text setzt mehr eine Tageszeit voraus. «Heute Abend» wird «Für heute», «beim nächsten Essen» oder «Lest ihr am Abend, …». | Wer am Morgen liest, fühlt sich sonst nicht gemeint. |
+| 126 | Jede Bibelstelle ist ein Link, auch «Vers 9» und «Kapitel 3». Wo das Buch unklar war, steht es jetzt dabei. | Bisher gab es an manchen Orten einen Link, an anderen nicht. |
+| 127 | Der Text öffnet sich in einem Fenster auf der Seite. Das ersetzt den Sprung zu Level Bible und zur Lutherbibel. | Wer liest, bleibt in der Geschichte. |
+| 128 | Im Fenster steht nur der Bibeltext. Urtext und Hintergrund stehen hinter einem leisen Link zu Level Bible, für alle Alter gleich. | Kinder brauchen den Vers. Erwachsene finden mehr, ohne dass wir Level Bible nachbauen. |
+| 129 | Alles, was Level Bible übersetzt hat, liegt auf unserer Seite, 44 Bücher. Das ersetzt den Ausschnitt für den Leseplan. | Jede Stelle lässt sich öffnen, ohne dass beim Lesen eine fremde Seite aufgerufen wird. |
+| 130 | Fehlt ein Buch in unserer Übersetzung, sagt das Fenster das und bietet die Lutherbibel an. | Moderne Bibeln dürfen wir nicht abdrucken. So geht trotzdem nie ungefragt eine andere Seite auf. |
+| 131 | Gottes Name wird in jedem Vers einzeln in den richtigen Fall gesetzt («des HERRN», «dem HERRN»). | Eine Regel allein trifft den Fall nicht zuverlässig. |

@@ -24,14 +24,14 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 | Die 66 Bücher | worum es geht, für wen, wo anfangen, Hinweis vor Schwerem und ein Rätsel | [Ansicht](ansicht/buecher.md) | [JSON](inhalte/buecher.json) |
 | Fragen von Kindern | 8 Fragen, die beim Lesen aufkommen, je mit kurzer Antwort | | [JSON](inhalte/kinderfragen.json) |
 | Mitlesen | 8 Rollen: was sie lesen und wonach wir fragen | | [JSON](inhalte/mitlesen.json) |
-| Bibeltext | 2301 Verse aus unserer eigenen Übersetzung in Level Bible, nur was der Leseplan braucht | | [JSON](inhalte/bibeltext.json) |
+| Bibeltext | 19 906 Verse aus 44 Büchern: alles, was in Level Bible schon übersetzt ist | | [JSON](inhalte/bibeltext.json) |
 
 ## Was geprüft ist und was nicht
 
 - **Geprüft:** Jede Stellenangabe existiert. Die Antworten unter «Entdecken» sind einzeln mit den Versen verglichen, die übrigen Texte gegengelesen. Die Texte im Leseplan sind am Bibeltext geschrieben und danach unabhängig gegengelesen. Entdecken, Leseplan und Lesepfade sind zusätzlich in den Rollen Theologie, Pädagogik und Mutter gelesen und überarbeitet, der Leseplan und die kurzen Lesepfade danach auch in den Rollen Kind und Erzählerin. Karten, Zeit, Bücher, Feste, Personen und das Alte Testament im Neuen hat eine weitere Instanz Eintrag für Eintrag mit den Versen verglichen ([PRUEFUNG.md](docs/PRUEFUNG.md)). Am 29.12.2026 folgte eine Prüfung aller Inhalte in den Rollen Theologie, Geschichte, jüdische Sicht, Pädagogik, Familie, Jugend und Gast. Alle Rollen hat eine KI übernommen, keine Personen. Aussagen über hebräische und griechische Wörter sind grösstenteils am Urtext nachgesehen.
 - **Nicht geprüft:** Keine theologische, pädagogische oder historische Fachperson hat die Inhalte durchgesehen, keine jüdische Person die Texte zu den Festen, und keine Familie hat sie ausprobiert.
 - **Ohne Einzelbeleg:** Angaben unter «Damals» im Leseplan stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen. Belegt sind bisher rund achtzig Angaben ([QUELLEN.md](QUELLEN.md)), darunter das meiste zu «Heute» bei den jüdischen Festen. Auch einige Hinweise bei den Personen im Neuen Testament, etwa wer mit wem verwandt war, sind Grundwissen ohne Einzelbeleg.
-- **Bibeltext auf der Seite:** Unsere Übersetzung ist eine Arbeitsfassung. Auf der Website steht dabei, dass sie noch keine Fachperson geprüft hat.
+- **Bibeltext auf der Seite:** Unsere Übersetzung ist eine Arbeitsfassung. Eine Fachperson hat sie noch nicht geprüft.
 - **Offen:** «Wer ist wer?» enthält nicht alle Personen der Bibel, sondern jene, die im Leseplan vorkommen, ein Amt hatten oder eine eigene Geschichte haben. Die Koordinaten sind übernommen und nur grob geprüft.
 
 ## Ändern
@@ -58,7 +58,11 @@ python3 werkzeug/website.py
 python3 -m http.server 8791 --bind 127.0.0.1 --directory dist
 ```
 
-Danach ist der Entwurf unter `http://localhost:8791` zu sehen.
+Danach ist der Entwurf unter `http://localhost:8791` zu sehen. Vor dem Aufschalten prüfen, ob jeder Verweis stimmt und jede Bibelstelle ein Link mit Text ist:
+
+```bash
+python3 -B werkzeug/links.py
+```
 
 Vorschau aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx wrangler@4 login`; Einstellungen in `wrangler.jsonc`):
 
@@ -73,10 +77,10 @@ Seit den Rückmeldungen gehört ein kleiner Server dazu (`server/`). Der einfach
 - **Fragen:** Die Startseite zieht zufällig aus dem ganzen Fundus (`dist/fragen.json`, beim Bauen erzeugt), 1262 Fragen und 329 Rätsel, bei denen man eine Geschichte an drei Zeichen erkennt. Beim ersten Besuch kommt eine Frage zum Auswählen. Das Gerät merkt sich, was schon dran war. `raten/` macht daraus die Rätselrunde für den Familientisch.
 - **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen in zwei Tönen, kräftig für die Lesetexte, heller für «Mehr dazu», gefüllt nach dem Anteil der Verse. Umschaltbar nach Alter, nur Lesetexte und «Das haben wir schon gelesen» (die eigenen Häkchen, nur auf diesem Gerät gespeichert). Mit «Mehr dazu» sind es alle 66 Bücher, 746 Kapitel (63 Prozent) und 44 Prozent der Verse, mit den Lesetexten allein ebenfalls alle Bücher, 598 Kapitel (50 Prozent) und 38 Prozent der Verse. Startseite und Leseplan zeigen dasselbe Feld. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
 - **Lesepfade** (`lesepfade/`): jeder Pfad eine Linie mit Stationen, dazu Vergleich, «Verschieden verstanden» mit Quellen und Verweise zum Leseplan. Gebaut in `werkzeug/lesepfade.py`.
-- **Leseplan** (`leseplan/`): Suche über alle Abschnitte und Lesepfade (`dist/leseplan.json`, erst beim Suchen geladen), bis 9 Jahre «Für heute Abend» mit drei Abschnitten ohne Hinweis (`heute_abend` in `inhalte/leseplan.json`). Wo unsere Übersetzung vorliegt, steht der Bibeltext auf der Seite. Neu geholt wird er mit `python3 werkzeug/bibeltext.py <Ordner von bible-app>`.
+- **Leseplan** (`leseplan/`): Suche über alle Abschnitte und Lesepfade (`dist/leseplan.json`, erst beim Suchen geladen), bis 9 Jahre «Für heute» mit drei Abschnitten ohne Hinweis (`fuer_heute` in `inhalte/leseplan.json`). Wo unsere Übersetzung vorliegt, steht der Bibeltext auf der Seite. Neu geholt wird er mit `python3 werkzeug/bibeltext.py <Ordner von bible-app>`.
 - **Welt** (`welt/`): vier Fragen, die beim Lesen auftauchen. Wann? Die Bibel in elf Schritten. Wo? Karten, auf denen man mit «Losgehen» von Station zu Station geht. Wer? 443 Menschen mit Suche und Ratespiel. Welches Buch? Alle 66 mit vier Einstiegen. Dazu der Jahreskreis der Feste und das Bogenbild zum Alten Testament im Neuen. Jeder Abschnitt im Leseplan führt dorthin und zurück; die Verknüpfungen rechnet `werkzeug/kompass.py` beim Bauen aus den Bibelstellen und Namen. Gebaut in `werkzeug/sammlungen.py`, `werkzeug/kompass.py` und `werkzeug/karte.py`, die Umrisse der Küsten, Flüsse und Seen liegen in `werkzeug/karte-grund.json`.
 - **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
-- **Bibelstellen** öffnen sich in Level Bible, wenn das Buch dort übersetzt ist (Liste `LEVEL` im Bauwerkzeug), sonst in der Lutherbibel auf bibleserver.com.
+- **Bibelstellen** sind überall Links und öffnen den Text in einem Fenster auf der Seite. Zu den 22 Büchern, die in Level Bible noch fehlen, führt das Fenster zur Lutherbibel. Regeln und Aufbau: [BIBELSTELLEN.md](docs/BIBELSTELLEN.md).
 - **Über uns** (`ueber/`) und **Impressum und Datenschutz** (`impressum/`): stehen in `werkzeug/website.py`, die Mailadresse einmal in `POST`.
 - **Vor dem Aufschalten nötig:** Mails an die Kontaktadresse kommen an, die Sperre für Suchmaschinen (`noindex`) ist entfernt, der Satz zum Entwurf im Fuss ist angepasst.
 

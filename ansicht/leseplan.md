@@ -4,7 +4,7 @@ In Reihen durch die Bibel, von 0 bis 15 Jahren. Jeder Eintrag ist ein zusammenh�
 
 _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
-**Für heute Abend** (kurz und ohne Hinweis): Alter 0: Die Nacht, der Mond und die Sterne, Die Vögel, Alles war sehr gut; Alter 1: Samuel hört seinen Namen, Jesus bei Zachäus, Jesus gibt vielen Menschen zu essen; Alter 2: Jesus und die Kinder, Himmel und Nacht, Der gute Hirte; Alter 3: Fünf Brote und zwei Fische, Jakobs Traum, Hinlegen und schlafen; Alter 4: Die Menschen, Gottes Bild, Esel, Störche und Löwen, Esau und der Topf mit Linsen; Alter 5: Zachäus, Maria und Marta, Er zählt die Sterne; Alter 6: Die verlorene Münze, Fünf Gerstenbrote, Der Traum in Bet-El; Alter 7: Wasser aus Betlehem, Die erste Gemeinde teilt, Petrus auf dem Wasser; Alter 8: Der Gelähmte und das Dach, Jesus mit zwölf Jahren, Sonne, Hagel und Riesentiere; Alter 9: Der Turm von Babel, Jesus redet über das Sorgen, Ein Nest beim Altar
+**Für heute** (kurz und ohne Hinweis): Alter 0: Die Nacht, der Mond und die Sterne, Die Vögel, Alles war sehr gut; Alter 1: Samuel hört seinen Namen, Jesus bei Zachäus, Jesus gibt vielen Menschen zu essen; Alter 2: Jesus und die Kinder, Himmel und Nacht, Der gute Hirte; Alter 3: Fünf Brote und zwei Fische, Jakobs Traum, Hinlegen und schlafen; Alter 4: Die Menschen, Gottes Bild, Esel, Störche und Löwen, Esau und der Topf mit Linsen; Alter 5: Zachäus, Maria und Marta, Er zählt die Sterne; Alter 6: Die verlorene Münze, Fünf Gerstenbrote, Der Traum in Bet-El; Alter 7: Wasser aus Betlehem, Die erste Gemeinde teilt, Petrus auf dem Wasser; Alter 8: Der Gelähmte und das Dach, Jesus mit zwölf Jahren, Sonne, Hagel und Riesentiere; Alter 9: Der Turm von Babel, Jesus redet über das Sorgen, Ein Nest beim Altar
 
 ## Alter 0 (bis 2 Jahre)
 
@@ -817,7 +817,7 @@ Gott erklärt Noah genau, wie die Arche werden soll: aus Holz, mit Kammern, drei
 
 Noah, seine Familie und die Tiere gehen in die Arche, und Gott schliesst zu. Es regnet vierzig Tage und Nächte. Das Wasser hebt die Arche hoch.
 
-> **Vor dem Vorlesen:** In Vers 4 sagt Gott, dass er alles Leben auf der Erde auslöschen will. Nach Vers 18 erzählt der Text, wie alle ausserhalb der Arche sterben. Fragt das Kind nach ihnen, dürft ihr sagen: Das ist traurig, und ich verstehe es nicht ganz. Erzählt am selben Abend noch von der Taube (1Mo 8,8–12).
+> **Vor dem Vorlesen:** In Vers 4 sagt Gott, dass er alles Leben auf der Erde auslöschen will. Nach Vers 18 erzählt der Text, wie alle ausserhalb der Arche sterben. Fragt das Kind nach ihnen, dürft ihr sagen: Das ist traurig, und ich verstehe es nicht ganz. Erzählt gleich auch noch von der Taube (1Mo 8,8–12).
 
 - **Damals:** Auch von unten kommt Wasser: Die Quellen der Tiefe brechen auf (1Mo 7,11). In Israel stellte man sich vor, dass die Erde über einem grossen Meer liegt (Ps 24,2).
 - **Heute:** Regen trommelt aufs Dach, auf den Schirm, ans Fenster. Drinnen ist es trocken, und man hört ihn trotzdem.
@@ -1301,7 +1301,7 @@ Potifar arbeitet für den Pharao, den König von Ägypten. Er kauft Josef. Gott 
 
 Die Brüder kaufen Korn und erkennen Josef nicht. Er redet hart mit ihnen. Als er Benjamin sieht, weint er. Dann sagt er, wer er ist: Ihr habt mich verkauft, aber Gott hat mich vorausgeschickt, um Leben zu retten. Er küsst alle.
 
-> **Vor dem Vorlesen:** Das sind über vierzig Verse. Im ersten Teil sperrt er die Brüder drei Tage ein und lässt Simeon fesseln (1Mo 42,17.24). Erzählt davon nur, wenn am selben Abend auch das Wiedersehen kommt.
+> **Vor dem Vorlesen:** Das sind über vierzig Verse. Im ersten Teil sperrt er die Brüder drei Tage ein und lässt Simeon fesseln (1Mo 42,17.24). Erzählt davon nur, wenn am selben Tag auch das Wiedersehen kommt.
 
 - **Damals:** Benjamin ist der jüngste Bruder. Er und Josef sind die einzigen Söhne von Rahel (1Mo 35,24). Darum nennt der Text Benjamin den Sohn von Josefs Mutter (1Mo 43,29).
 - **Heute:** Jemanden nach langer Zeit wiederzuerkennen, ist aufregend. Im Fotoalbum staunen Kinder oft, wie die Grossen früher ausgesehen haben.
@@ -1651,7 +1651,7 @@ Esau kommt müde vom Feld. Jakob hat Linsen gekocht. Er gibt sie ihm erst, als E
 
 Der blinde Isaak möchte Esau segnen. Rebekka kocht, und Jakob bringt das Essen und tut, als wäre er Esau. Isaak tastet, riecht, wundert sich über die Stimme und segnet ihn.
 
-> **Vor dem Vorlesen:** Isaak redet davon, dass er alt ist und sterben wird (1Mo 27,2–4). Er lebt danach aber noch viele Jahre (1Mo 35,27–29). Eine Mutter hilft hier beim Betrügen, und der Text sagt nicht, was er davon hält. Darüber dürft ihr verschieden denken. Für einen Abend genügen die Verse 14 bis 27.
+> **Vor dem Vorlesen:** Isaak redet davon, dass er alt ist und sterben wird (1Mo 27,2–4). Er lebt danach aber noch viele Jahre (1Mo 35,27–29). Eine Mutter hilft hier beim Betrügen, und der Text sagt nicht, was er davon hält. Darüber dürft ihr verschieden denken. Für einmal genügen die Verse 14 bis 27.
 
 - **Damals:** Esau war stark behaart, Jakob hatte glatte Haut (1Mo 27,11). Darum legt Rebekka ihm Fell von Ziegenböckchen um Hände und Hals (1Mo 27,16).
 - **Heute:** Verkleiden macht Spass, wenn alle davon wissen. Weiss es jemand nicht, wird er getäuscht, und das fühlt sich anders an.
@@ -1749,7 +1749,7 @@ Isaaks Leute graben nach Wasser. Zweimal streiten andere Hirten mit ihnen darum.
 
 Jakob soll in seine Heimat zurück, sagt Gott. Unterwegs begegnen ihm Engel. Dann hört er, dass Esau mit vierhundert Männern kommt. Jakob hat grosse Angst. Er betet und erinnert Gott an sein Versprechen.
 
-> **Vor dem Vorlesen:** Der Abschnitt hört mitten in der Angst auf: Jakob fürchtet, dass Esau ihn, die Mütter und die Kinder erschlägt (1Mo 32,12). Lasst das nicht bis morgen stehen. Erzählt noch am selben Abend, dass Esau ihn beim Wiedersehen umarmt und küsst (1Mo 33,4).
+> **Vor dem Vorlesen:** Der Abschnitt hört mitten in der Angst auf: Jakob fürchtet, dass Esau ihn, die Mütter und die Kinder erschlägt (1Mo 32,12). Lasst das nicht bis morgen stehen. Erzählt noch am selben Tag, dass Esau ihn beim Wiedersehen umarmt und küsst (1Mo 33,4).
 
 - **Damals:** Vor zwanzig Jahren war Jakob geflohen, weil Esau ihn töten wollte (1Mo 27,41–43). Damals ging er nur mit seinem Stab über den Jordan, sagt er im Gebet (1Mo 32,11).
 - **Heute:** Angst hat man auch, wenn man gross ist. Manche reden darüber, manche werden still, manche beten.
@@ -2250,7 +2250,7 @@ Lk 23,32–43 · `L-1KI2-11`
 
 Jesus wird gekreuzigt, neben ihm zwei Verbrecher. Einer lästert. Der andere bittet: «Jesus, denk an mich.» Jesus antwortet, noch heute werde er mit ihm im Paradies sein.
 
-> **Vor dem Vorlesen:** Lest das zuerst für euch und malt beim Erzählen nichts aus. Fragt euer Kind nach dem Warum: Einige Mächtige wollten Jesus loswerden, und der römische Statthalter Pilatus hat ihn verurteilt (Lk 22,2; 23,24). Bleibt am selben Abend nicht beim Kreuz stehen: Am dritten Tag lebt Jesus. Davon erzählt der nächste Abschnitt (Joh 20,11–18).
+> **Vor dem Vorlesen:** Lest das zuerst für euch und malt beim Erzählen nichts aus. Fragt euer Kind nach dem Warum: Einige Mächtige wollten Jesus loswerden, und der römische Statthalter Pilatus hat ihn verurteilt (Lk 22,2; 23,24). Bleibt nicht beim Kreuz stehen: Am dritten Tag lebt Jesus. Davon erzählt der nächste Abschnitt (Joh 20,11–18).
 
 - **Damals:** Das Wort Paradies bedeutet Garten. Die griechische Bibel nennt so den Garten Eden (1Mo 2,8). Im Judentum der Zeit konnte das Wort auch den Ort meinen, an dem die Gerechten nach dem Tod sind.
 - **Heute:** Kreuze stehen auf Kirchen, Gräbern und Berggipfeln. Viele Kinder fragen irgendwann, warum. Dahinter steckt die Geschichte vom Tod Jesu, die man in kleinen Stücken erzählen kann.
@@ -2735,7 +2735,7 @@ Est 2,19–23; Est 3,1–15; Est 4,1–14 · `L-2KI1-09`
 
 Mordechai deckt einen Mordplan gegen den König auf. Vor dem mächtigen Haman verbeugt er sich nicht. Haman will deshalb alle Juden im Reich töten lassen. Mordechai bittet Ester, beim König für ihr Volk zu reden.
 
-> **Vor dem Vorlesen:** Der Brief in Est 3,13 befiehlt, alle Juden zu töten, auch die Kinder. Ihr könnt den Vers mit einem Satz zusammenfassen. Verratet schon heute Abend, wie es ausgeht: Hamans Plan misslingt, Ester und Mordechai bleiben am Leben.
+> **Vor dem Vorlesen:** Der Brief in Est 3,13 befiehlt, alle Juden zu töten, auch die Kinder. Ihr könnt den Vers mit einem Satz zusammenfassen. Verratet gleich, wie es ausgeht: Hamans Plan misslingt, Ester und Mordechai bleiben am Leben.
 
 - **Damals:** Haman liess das Los werfen, um den Tag zu bestimmen. Das Los heisst «Pur». Davon hat das jüdische Purimfest seinen Namen (Est 9,24–26). An Purim wird diese Geschichte bis heute vorgelesen.
 - **Heute:** Haman ärgert sich über einen einzigen Menschen und will einem ganzen Volk schaden. Hass gegen jüdische Menschen gab es oft, und es gibt ihn noch. An Purim feiern jüdische Familien, dass Hamans Plan nicht gelungen ist.
@@ -2743,7 +2743,7 @@ Mordechai deckt einen Mordplan gegen den König auf. Vor dem mächtigen Haman ve
 - **Zeichen:** tuer, wuerfel, brief
 - **Rate-Frage:** Königin Ester ist im Palast, ihr Cousin Mordechai steht draussen vor dem Tor. Wie reden sie trotzdem miteinander? _Ein Diener läuft hin und her. Er heisst Hatach._ (Est 4,5–10)
 - **Zum Mitnehmen:** Wer weiss, ob du nicht gerade für eine Zeit wie diese Königin geworden bist? (Mordechai lässt es Königin Ester ausrichten, Est 4,14)
-- **Mehr dazu:** Dan 6,11–24: Daniel betet trotz Verbot und muss zu den Löwen. Gott bewahrt ihn. Hört nach Vers 24 auf.
+- **Mehr dazu:** Dan 6,11–24: Daniel betet trotz Verbot und muss zu den Löwen. Gott bewahrt ihn. Hört nach Dan 6,24 auf.
 - **Mehr dazu:** Spr 31,8–9: Eine Mutter sagt ihrem Sohn, dem König: Mach den Mund auf für alle, die nicht reden können.
 
 #### Ester geht zum König
@@ -4146,7 +4146,7 @@ Vierzig Tage ist Jesus in der Wüste und widersteht dem Teufel. In Nazaret liest
 
 - **Damals:** Am Sabbat ging Jesus wie gewohnt in die Synagoge (Lk 4,16). Zum Vorlesen stand man dort auf, zum Erklären setzte man sich (Lk 4,20–21). Gelesen wurde aus langen Buchrollen, die man mit beiden Händen aufrollte und wieder zurollte.
 - **Heute:** Wer erwachsen an den Ort der Kindheit zurückkommt, hört oft: Ist das nicht das Kind von …? So ähnlich redeten auch die Leute in Nazaret. In Synagogen liest man die Tora bis heute aus solchen Rollen.
-- **Mach was draus:** Lesen im Stehen, erklären im Sitzen: Das gilt heute den ganzen Abend. Wer etwas vorliest, und sei es die Müeslipackung, steht auf. Wer etwas erklärt, sitzt sofort auf den Boden. Wer es vergisst, macht eine Runde um den Tisch.
+- **Mach was draus:** Lesen im Stehen, erklären im Sitzen: Das gilt einen ganzen Tag lang. Wer etwas vorliest, und sei es die Müeslipackung, steht auf. Wer etwas erklärt, sitzt sofort auf den Boden. Wer es vergisst, macht eine Runde um den Tisch.
 - **Zeichen:** stein, buch, wut
 - **Rate-Frage:** In der Synagoge von Nazaret liest Jesus im Stehen vor. Und zum Erklären: Klettert er hoch, geht er herum oder setzt er sich? _Er setzt sich. Alle Augen sind auf ihn gerichtet._ (Lk 4,20)
 - **Zum Mitnehmen:** Der HERR hat mich gesalbt, um Armen gute Botschaft zu bringen. (aus dem Buch Jesaja, Jesus liest es vor, Jes 61,1)
@@ -4428,7 +4428,7 @@ Gott sagt dem Volk die zehn Worte. Die Leute fürchten sich vor Donner und Rauch
 
 Weil Mose nicht zurückkommt, macht Aaron ein goldenes Kalb, und das Volk feiert davor. Gott will alle vernichten. Mose bittet für die Leute, und Gott lässt davon ab. Im Lager lässt Mose danach rund dreitausend Menschen töten.
 
-> **Vor dem Vorlesen:** In 2Mo 32,26–29 beruft sich Mose auf Gott und schickt Leviten durchs Lager, die Brüder, Freunde und Nachbarn töten. Am Abend könnt ihr nach 2Mo 32,24 aufhören. Vorher hatte Gott auf Moses Bitte hin das ganze Volk verschont (2Mo 32,14). Ihr müsst nicht erklären können, wie das zusammenpasst.
+> **Vor dem Vorlesen:** In 2Mo 32,26–29 beruft sich Mose auf Gott und schickt Leviten durchs Lager, die Brüder, Freunde und Nachbarn töten. Lest ihr am Abend, könnt ihr nach 2Mo 32,24 aufhören. Vorher hatte Gott auf Moses Bitte hin das ganze Volk verschont (2Mo 32,14). Ihr müsst nicht erklären können, wie das zusammenpasst.
 
 - **Damals:** Kurz vorher hatte das Volk versprochen, alles zu tun, was Gott sagt (2Mo 24,3). Dazu gehörte, kein Gottesbild zu machen (2Mo 20,4). Die Tafeln, die Mose zerschlägt, waren von Gott beschrieben (2Mo 32,16).
 - **Heute:** Aaron sagt, er habe das Gold ins Feuer geworfen, und dieses Kalb sei herausgekommen (2Mo 32,24). Solche Ausreden klingen vertraut: Es ist einfach passiert. Warum hat Aaron wohl überhaupt mitgemacht?
@@ -5126,7 +5126,7 @@ Isaak lebt als Fremder bei Abimelech, gibt Rebekka aus Angst als Schwester aus u
 
 Mit hundertzwanzig Jahren übergibt Mose vor dem ganzen Volk die Leitung an Josua. Nach Moses Tod sagt Gott zu Josua, er solle mutig sein und sich an die Weisung halten.
 
-> **Vor dem Vorlesen:** Mose stirbt, und das Volk weint dreissig Tage um ihn (5Mo 34,5–8). Ist bei euch jemand gestorben, lasst euch dort Zeit. Für einen Abend genügen 5Mo 34,1–12 und Jos 1,1–9: Gott verspricht Josua, bei ihm zu sein.
+> **Vor dem Vorlesen:** Mose stirbt, und das Volk weint dreissig Tage um ihn (5Mo 34,5–8). Ist bei euch jemand gestorben, lasst euch dort Zeit. Für einmal genügen 5Mo 34,1–12 und Jos 1,1–9: Gott verspricht Josua, bei ihm zu sein.
 
 - **Damals:** Josua war schon lange Moses Diener (2Mo 24,13). Als einer der zwölf Kundschafter hatte er das Land vierzig Jahre früher selbst gesehen (4Mo 14,6–7).
 - **Heute:** Wenn jemand eine Klasse, ein Team oder einen Hof übernimmt, schauen alle, wie es weitergeht. Der Vorgänger bleibt oft noch lange der Massstab, so wie Mose in 5Mo 34,10.
@@ -5178,7 +5178,7 @@ Jos 5,13–15; Jos 6,1–27 · `L-1MI2-04`
 
 Sechs Tage zieht Israel je einmal um die Stadt, am siebten Tag siebenmal. Nach Hörnerschall und lautem Rufen fällt die Mauer. Die Israeliten töten die Bewohner, nur Rahab und ihre Familie bleiben am Leben.
 
-> **Vor dem Vorlesen:** In Jos 6,21 töten die Israeliten alle in der Stadt, auch Kinder und alte Menschen. Nach 5Mo 20,16–17 hat Gott das so geboten. Am Abend könnt ihr von Jos 6,20 zu 6,25 springen, dort lebt Rahab mit ihrer Familie. Wie Gott das wollen kann, wissen auch Erwachsene nicht. Das dürft ihr sagen.
+> **Vor dem Vorlesen:** In Jos 6,21 töten die Israeliten alle in der Stadt, auch Kinder und alte Menschen. Nach 5Mo 20,16–17 hat Gott das so geboten. Lest ihr am Abend, könnt ihr von Jos 6,20 zu 6,25 springen, dort lebt Rahab mit ihrer Familie. Wie Gott das wollen kann, wissen auch Erwachsene nicht. Das dürft ihr sagen.
 
 - **Damals:** Die Stadt galt als dem Herrn geweiht. Das hiess: Niemand durfte etwas für sich behalten, und niemand sollte am Leben bleiben ausser Rahabs Familie (Jos 6,17–19). Geblasen wurden Widderhörner (Jos 6,4). Sie dienten als Signal im Krieg und bei Festen.
 - **Heute:** Dass Männer, Frauen und Kinder getötet werden, erschreckt viele beim Lesen. Juden und Christen ringen seit langem damit, wie man solche Texte verstehen kann. Eine einfache Antwort gibt es nicht.
@@ -5390,7 +5390,7 @@ Motten zerfressen Schätze, und Diebe stehlen sie, sagt Jesus. Dann lenkt er den
 
 - **Damals:** Gute Stoffe waren teuer, und man bewahrte sie lange auf. Motten konnten einen ganzen Vorrat zerstören. Salomo, den Jesus erwähnt, war für seinen Reichtum bekannt (1Kön 10,14–23). Mammon ist ein aramäisches Wort für Geld und Besitz.
 - **Heute:** Sorgen kennen Kinder genauso wie Erwachsene: eine Prüfung, ein Streit, eine Krankheit, zu wenig Geld. Manche verschwinden über Nacht, andere bleiben und werden leichter, wenn jemand davon weiss.
-- **Mach was draus:** Flüstert eine Sorge, die erst morgen dran ist, in eine leere Schachtel. Deckel zu und hinaus damit vor die Zimmertür. Heute Abend hat sie hier drin nichts verloren. Oder erzählt sie einander unter der Decke, das hilft manchmal noch besser.
+- **Mach was draus:** Flüstert eine Sorge, die erst morgen dran ist, in eine leere Schachtel. Deckel zu und hinaus damit vor die Zimmertür. Heute hat sie hier drin nichts verloren. Oder erzählt sie einander unter der Decke, das hilft manchmal noch besser.
 - **Zeichen:** vogel, blume, kleid
 - **Rate-Frage:** Welches Tier macht Schätze kaputt, sagt Jesus in der Bergpredigt: die Maus, die Motte oder die Schnecke? _Die Motte. Und Diebe können die Schätze auch noch stehlen._ (Mt 6,19)
 - **Zum Mitnehmen:** Sorgt euch nicht um den morgigen Tag; denn der morgige Tag wird für sich selbst sorgen. (Jesus in der Bergpredigt, Mt 6,34)
@@ -5474,7 +5474,7 @@ Paulus vergleicht die Gemeinde mit einem Körper. Der Fuss ist keine Hand, und d
 
 Elis Söhne nehmen sich vom Opferfleisch, was sie wollen. In der Nacht ruft Gott Samuel, der dreimal zu Eli läuft. Beim vierten Mal antwortet er Gott und erfährt, dass Elis Familie bestraft wird.
 
-> **Vor dem Vorlesen:** Elis Söhne schlafen mit den Frauen am Heiligtum, und Gott will sie sterben lassen (1Sam 2,22–25). In der Nacht hört Samuel, dass Gott Elis Familie bestrafen wird (1Sam 3,11–14). Er muss es nicht für sich behalten: Eli fragt nach und hört zu. Am Abend könnt ihr nach 1Sam 3,10 aufhören.
+> **Vor dem Vorlesen:** Elis Söhne schlafen mit den Frauen am Heiligtum, und Gott will sie sterben lassen (1Sam 2,22–25). In der Nacht hört Samuel, dass Gott Elis Familie bestrafen wird (1Sam 3,11–14). Er muss es nicht für sich behalten: Eli fragt nach und hört zu. Lest ihr am Abend, könnt ihr nach 1Sam 3,10 aufhören.
 
 - **Damals:** Von bestimmten Opfern gehörte ein Teil den Priestern (3Mo 7,31–34). Das Fett wurde zuerst für Gott verbrannt. Der Diener von Elis Söhnen verlangte das Fleisch schon vorher und drohte mit Gewalt (1Sam 2,15–16).
 - **Heute:** Eine schlechte Nachricht weiterzusagen fällt schwer, erst recht, wenn sie jemanden betrifft, mit dem man zusammenlebt. Samuel wartet bis zum Morgen und redet erst, als Eli ihn fragt.
@@ -5612,7 +5612,7 @@ Frauen singen, Saul habe tausend erschlagen, David aber zehntausend. Von da an s
 
 In Nob gibt der Priester Ahimelech David Brot und Goliats Schwert. Aus Angst stellt sich David in Gat verrückt. In der Höhle Adullam sammeln sich vierhundert Männer um ihn. Saul lässt die Priester und die Menschen von Nob töten.
 
-> **Vor dem Vorlesen:** Hört am Abend nach 1Sam 22,5 auf. Danach lässt Saul fünfundachtzig Priester und ganz Nob töten, auch Kinder und Säuglinge (1Sam 22,18–19). Lest das vorher allein. Sauls eigene Leute weigern sich (1Sam 22,17), und einer der Verfolgten findet Schutz bei David (1Sam 22,20–23).
+> **Vor dem Vorlesen:** Lest ihr am Abend, hört nach 1Sam 22,5 auf. Danach lässt Saul fünfundachtzig Priester und ganz Nob töten, auch Kinder und Säuglinge (1Sam 22,18–19). Lest das vorher allein. Sauls eigene Leute weigern sich (1Sam 22,17), und einer der Verfolgten findet Schutz bei David (1Sam 22,20–23).
 
 - **Damals:** Ahimelech hatte nur geweihtes Brot. Es lag im Heiligtum vor Gott und war für die Priester bestimmt (3Mo 24,5–9). Jesus erinnert später daran, dass David davon ass (Mt 12,3–4). In die Höhle kamen Leute mit Not und Schulden (1Sam 22,2).
 - **Heute:** Wer Verfolgten hilft, kann selber in Gefahr geraten. Das ist in manchen Ländern noch immer so. Und es gibt Menschen, die einen Befehl zum Töten verweigern wie Sauls Leibwache (1Sam 22,17).
@@ -6350,7 +6350,7 @@ Der Heilige Geist sendet Barnabas und Saulus, die Gemeinde in Antiochia lässt s
 
 - **Damals:** Viele Juden im Römischen Reich trugen zwei Namen. Von dieser Geschichte an nennt die Apostelgeschichte Saulus meist bei seinem römischen Namen Paulus (Apg 13,9). Zypern war die Heimat des Barnabas (Apg 4,36).
 - **Heute:** Zwei Namen zu haben ist nichts Ungewöhnliches: einen im Pass und einen bei Freunden, oder in jeder Sprache einen anderen. Je nach Ort passt der eine oder der andere besser.
-- **Mach was draus:** Saulus heisst auch Paulus. Such dir für heute Abend ebenfalls einen zweiten Namen aus, einen, der nach Reise klingt. Wer dich beim alten nennt, räumt ab. Oder nur für dich: Üb vor dem Spiegel, wie du dich damit vorstellst.
+- **Mach was draus:** Saulus heisst auch Paulus. Such dir für einen Tag ebenfalls einen zweiten Namen aus, einen, der nach Reise klingt. Wer dich beim alten nennt, räumt ab. Oder nur für dich: Üb vor dem Spiegel, wie du dich damit vorstellst.
 - **Zeichen:** schiff, auge, hand
 - **Rate-Frage:** Aus Saulus wurde Paulus, sagt man. Wer hat ihn laut Apostelgeschichte umbenannt: Gott, Barnabas oder niemand? _Niemand. Dort steht nur: Saulus, der auch Paulus heisst._ (Apg 13,9)
 - **Zum Mitnehmen:** Ich schäme mich nicht für das Evangelium. Es ist Gottes Kraft, die jeden rettet, der glaubt. (Paulus an die Gemeinde in Rom, Röm 1,16)
@@ -7079,7 +7079,7 @@ Die Weisheit tritt als Frau auf und ruft laut in den Strassen und an den Stadtto
 
 - **Damals:** Am Stadttor traf man sich, handelte und hielt Gericht (Rut 4,1–2). Chochma, das hebräische Wort für Weisheit, ist weiblich; in den Sprüchen redet sie wie eine Person.
 - **Heute:** An Haltestellen, auf Plakaten und Bildschirmen wollen ständig Stimmen gehört werden. Ein guter Rat ist darunter oft nicht der lauteste. Dass die Weisheit am Ende über das Unglück lacht (Spr 1,26), klingt hart. Das darf einen stören.
-- **Mach was draus:** Heute Abend wird bei euch nicht geredet, sondern ausgerufen wie auf dem Marktplatz: «Hört, ihr Leute, wer reicht mir die Butter?» Oder nur für dich: Zähl auf dem Schulweg, wie viele Stimmen, Plakate und Nachrichten etwas von dir wollen. Tipp die Zahl vorher.
+- **Mach was draus:** Beim nächsten Essen wird bei euch nicht geredet, sondern ausgerufen wie auf dem Marktplatz: «Hört, ihr Leute, wer reicht mir die Butter?» Oder nur für dich: Zähl auf dem Schulweg, wie viele Stimmen, Plakate und Nachrichten etwas von dir wollen. Tipp die Zahl vorher.
 - **Zeichen:** rufen, tuer, ohr
 - **Rate-Frage:** Im Buch der Sprüche tritt die Weisheit als Frau auf. Wo ruft sie: im Tempel, auf der Strasse oder in der Schule? _Auf der Strasse, mitten im Lärm, und bei den Stadttoren._ (Spr 1,20–21)
 - **Zum Mitnehmen:** Draussen ruft die Weisheit laut, auf den Plätzen lässt sie ihre Stimme hören. (aus dem Buch der Sprüche, Spr 1,20)
@@ -7471,7 +7471,7 @@ Bis Mitternacht redet Paulus in Troas. Der junge Eutychus schläft im Fenster ei
 
 - **Damals:** Eutychus heisst auf Griechisch etwa «Glückspilz». Fenster waren meist offene Löcher ohne Glas. Man traf sich am ersten Tag der Woche (Apg 20,7). Einen freien Sonntag gab es noch nicht, viele hatten wohl schon gearbeitet. Mit «den Juden» in Apg 20,3 sind einzelne Gegner gemeint, Paulus war selbst Jude.
 - **Heute:** Bei einer langen Rede einzunicken kennen viele aus Schule, Kirche oder Sitzung. Der Text macht Eutychus keinen Vorwurf. Er sagt nur, dass der Schlaf ihn überwältigte.
-- **Mach was draus:** Erzähl heute Abend im Dunkeln die langweiligste Geschichte, die dir einfällt, zum Beispiel wie du die Zähne putzt, Zahn für Zahn. Wer zuerst einschläft, hat gewonnen. Oder nur für dich: Nimm sie auf und hör sie dir im Bett an.
+- **Mach was draus:** Erzähl im Dunkeln die langweiligste Geschichte, die dir einfällt, zum Beispiel wie du die Zähne putzt, Zahn für Zahn. Wer zuerst einschläft, hat gewonnen. Oder nur für dich: Nimm sie auf und hör sie dir im Bett an.
 - **Zeichen:** oellampe, fenster, brot
 - **Rate-Frage:** Eutychus schläft in Troas bei einer langen Rede ein und stürzt aus dem Fenster. Alles geht gut aus. Was macht Paulus danach? _Er geht wieder hinauf, isst und redet weiter, bis es hell wird._ (Apg 20,9–11)
 - **Zum Mitnehmen:** Sie blieben treu bei der Lehre der Apostel und bei der Gemeinschaft, beim Brotbrechen und bei den Gebeten. (über die ersten Christen in Jerusalem, Apg 2,42)
@@ -7867,7 +7867,7 @@ Nebukadnezzar führt König Jojachin und viele andere nach Babel. Als König Zid
 - **Zum Mitnehmen:** Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu. (aus den Klageliedern über das zerstörte Jerusalem, Klgl 3,22–23)
 - **Mehr dazu:** 2Kön 25,27–30: Nach siebenunddreissig Jahren darf König Jojachin aus dem Gefängnis und isst am Tisch des Königs von Babel.
 - **Mehr dazu:** Jer 29,4–14: Gott lässt den Verschleppten schreiben: Baut Häuser, pflanzt Gärten und betet für die Stadt, in der ihr lebt.
-- **Mehr dazu:** Ps 137,1–6: In Babel hängen die Harfen an den Bäumen. Nach Vers 6 wird das Lied grausam, hör dort auf.
+- **Mehr dazu:** Ps 137,1–6: In Babel hängen die Harfen an den Bäumen. Nach Ps 137,6 wird das Lied grausam, hör dort auf.
 - **Mehr dazu:** Esra 3,10–13: Viel später liegt das Fundament für einen neuen Tempel. Jubeln und Weinen sind nicht auseinanderzuhalten.
 
 ### Briefe: Galater, Epheser, Philipper
@@ -9105,7 +9105,7 @@ Ohne Liebe nützen weder die Sprache der Engel noch Wissen noch grosse Opfer etw
 
 - **Damals:** Geschrieben ist das nicht für eine Hochzeit, sondern für eine zerstrittene Gemeinde (1Kor 1,11). Spiegel waren aus poliertem Metall und gaben ein weniger klares Bild als unsere. Darauf spielt 1Kor 13,12 an.
 - **Heute:** Bei Trauungen wird der Text oft vorgelesen. Vom Verliebtsein handelt er nicht: Auf Griechisch stehen in 1Kor 13,4–7 lauter Verben, also Dinge, die man tut oder bleiben lässt.
-- **Mach was draus:** Schlag mit einem Löffel kräftig auf einen Topfdeckel: So klingt für Paulus das schönste Reden ohne Liebe. Dann such dir aus Vers 4 bis 6 die Zeile aus, die dir am meisten gegen den Strich geht, und probier sie bis heute Abend heimlich aus.
+- **Mach was draus:** Schlag mit einem Löffel kräftig auf einen Topfdeckel: So klingt für Paulus das schönste Reden ohne Liebe. Dann such dir aus Vers 4 bis 6 die Zeile aus, die dir am meisten gegen den Strich geht, und probier sie einen Tag lang heimlich aus.
 - **Zeichen:** berg, kind, herz
 - **Rate-Frage:** Jemand spricht alle Sprachen, sogar die der Engel, aber ohne Liebe. Wie klingt das für Paulus: wie Gesang, wie Wind oder wie Blech? _Wie Blech, ein dröhnender Gong oder ein schepperndes Becken._ (1Kor 13,1)
 - **Zum Mitnehmen:** Die Liebe hat Geduld, sie ist freundlich, sie ist nicht eifersüchtig, sie gibt nicht an, sie bläst sich nicht auf. (Paulus an die Gemeinde in Korinth, 1Kor 13,4)
@@ -9636,7 +9636,7 @@ In einem Brief an alle Völker erzählt Nebukadnezzar seinen Traum: Ein riesiger
 
 - **Damals:** Nebukadnezzar liess Babylon prächtig ausbauen; viele erhaltene Ziegel tragen seinen Namen. Dazu passt sein Satz: «Ist das nicht das grosse Babel, das ich gebaut habe?» (Dan 4,27).
 - **Heute:** Auf Stadien, Hochhäusern und in Profilen stehen Namen, die gross wirken sollen. In diesem Brief steht unter dem Namen des Königs auch sein tiefer Fall, das ist ungewöhnlich.
-- **Mach was draus:** Für Nebukadnezzar beginnt alles neu mit einem Blick zum Himmel. Leg dich heute Abend ans Fenster oder ins Gras und schau zehn Minuten lang hinauf. Ohne Handy, ohne Plan. Wolken sind auch gut.
+- **Mach was draus:** Für Nebukadnezzar beginnt alles neu mit einem Blick zum Himmel. Leg dich ans Fenster oder ins Gras und schau zehn Minuten lang hinauf. Ohne Handy, ohne Plan. Wolken sind auch gut.
 - **Zeichen:** traum, baum, tropfen
 - **Rate-Frage:** König Nebukadnezzar lebt eine Zeit lang draussen wie ein Tier. Womit werden seine Haare verglichen: mit Stroh, mit Adlerfedern oder mit Schafwolle? _Mit Adlerfedern. Seine Nägel werden wie Vogelkrallen, und er isst Gras._ (Dan 4,30)
 - **Zum Mitnehmen:** Ich, Nebukadnezzar, hob meine Augen zum Himmel, und mein Verstand kehrte zu mir zurück. (der König von Babylon im Brief an alle Völker, Dan 4,31)
@@ -10298,13 +10298,13 @@ Daniel liest bei Jeremia von siebzig Jahren und bekennt Gott die Schuld des Volk
 
 - **Damals:** Der Perser Kyrus eroberte Babylon 539 v. Chr. Auf einem Tonzylinder rühmt er sich, Götterbilder und Menschen an ihre Orte zurückgebracht zu haben. Juda nennt er dort nicht, doch Esra 1 passt dazu.
 - **Heute:** Wird etwas Zerstörtes neu gebaut, freuen sich die einen, und andere vermissen, was vorher da war. In Esra 3,13 kann man Jubel und Weinen aus der Ferne nicht unterscheiden.
-- **Mach was draus:** Nimm mit dem Handy zuerst ein Lachen auf, dann ein gespieltes Heulen. Spiel beides leise hinter einer geschlossenen Tür ab und lass raten, oder hör selbst aus dem Nebenzimmer zu. In Esr 3,13 konnte niemand mehr den Jubel vom Weinen unterscheiden.
+- **Mach was draus:** Nimm mit dem Handy zuerst ein Lachen auf, dann ein gespieltes Heulen. Spiel beides leise hinter einer geschlossenen Tür ab und lass raten, oder hör selbst aus dem Nebenzimmer zu. In Esra 3,13 konnte niemand mehr den Jubel vom Weinen unterscheiden.
 - **Zeichen:** buch, musik, traene
 - **Rate-Frage:** Der Perserkönig Kyrus lässt die Verbannten nach Jerusalem heimkehren. Was gibt er ihnen mit: Waffen, Pferde oder Geschirr? _Geschirr. 5400 Gefässe aus Gold und Silber, die einst aus dem Tempel geraubt wurden._ (Esra 1,7–11)
 - **Zum Mitnehmen:** Wir legen dir unsere Bitten vor, nicht weil wir gerecht wären, sondern weil dein Erbarmen gross ist. (Daniel im Gebet zu Gott, Dan 9,18)
 - **Mehr dazu:** Jer 29,4–14: Gott lässt den Verschleppten schreiben: Baut Häuser, pflanzt Gärten. Nach siebzig Jahren hole ich euch heim.
 - **Mehr dazu:** Ps 126,1–6: Als Gott die Gefangenen heimbringt, ist es wie im Traum, und der Mund ist voller Lachen.
-- **Mehr dazu:** Ps 137,1–6: In Babylon hängen die Verschleppten ihre Harfen in die Bäume. Nach Vers 6 wird das Lied brutal.
+- **Mehr dazu:** Ps 137,1–6: In Babylon hängen die Verschleppten ihre Harfen in die Bäume. Nach Ps 137,6 wird das Lied brutal.
 - **Mehr dazu:** Hag 2,1–9: Gott lässt fragen, wer den alten Tempel noch kannte. Der neue wirkt mickrig, doch Gott verspricht Grosses.
 
 #### Haggai, Sacharja und der Tempelbau

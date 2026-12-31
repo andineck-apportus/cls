@@ -78,7 +78,7 @@ Noten, Likes, Grösse, Geld: Dauernd misst jemand. Auch in der Bibel wird gezäh
 7. **Kann eine Mutter ihr Kind vergessen?** (Jes 49,13–16): Die Stadt Zion klagt: Gott hat mich vergessen. Gott antwortet: Vergisst eine Mutter ihr Kind? Und selbst wenn, ich vergesse dich nicht. Die Stadt Zion meint, Gott habe sie vergessen. Wohin hat er sie gezeichnet? _In seine Handflächen. Ihre Mauern hat er immer vor Augen._
 
 - **Was meinst du?** Wäre es schön, wenn dich jemand ganz genau kennt, bis auf jedes Haar? Einerseits: Ja: Dann ist man nicht vergessen, nicht einmal als fünfter Spatz (Lk 12,6–7). Andererseits: Nein: Hiob will, dass Gott endlich einmal wegschaut (Hiob 7,19).
-- **Mach was draus:** Schau heute Nacht so lange in den Himmel, bis du zehn Sterne gefunden hast. Oder schick jemandem, der oft übersehen wird, eine Nachricht: eine einzige Sache, die du an dieser Person richtig gut findest.
+- **Mach was draus:** Schau in einer klaren Nacht so lange in den Himmel, bis du zehn Sterne gefunden hast. Oder schick jemandem, der oft übersehen wird, eine Nachricht: eine einzige Sache, die du an dieser Person richtig gut findest.
 - **Zum Mitnehmen:** Fürchtet euch nicht! Ihr seid mehr wert als viele Spatzen. (Jesus zu seinen Jüngern, Lk 12,7)
 
 ## Zählt, was ich habe?
@@ -472,7 +472,7 @@ Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vo
 
 Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hier bekommen ihn Leute, denen ihn kaum jemand gönnt. Einen macht das so wütend, dass er mit Gott streitet.
 
-> **Gut zu wissen:** Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut.
+> **Gut zu wissen:** Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Jona 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut.
 
 1. **Ein Reicher auf dem Baum** (Lk 19,1–10): Zachäus hat viel Geld und keinen guten Ruf. Er klettert auf einen Baum, um Jesus zu sehen. Und ausgerechnet zu ihm will Jesus heute nach Hause. Der reiche Zöllner Zachäus will anders werden. Was verspricht er denen, die er betrogen hat? _Er gibt ihnen viermal so viel zurück._
 2. **Drei Tage im Dunkeln** (Apg 9,1–19): Saul will die Leute von Jesus verhaften. Dann stürzt er: Jesus redet ihn an. Drei Tage sieht er nichts. Ausgerechnet Hananias, der Schlimmes von ihm weiss, soll hingehen. Saul hat die Freunde von Jesus verfolgt. Einer von ihnen besucht ihn trotzdem. Wie spricht er ihn an? _«Bruder Saul.» Dabei legt er ihm die Hände auf._

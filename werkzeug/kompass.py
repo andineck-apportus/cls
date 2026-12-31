@@ -2,7 +2,7 @@
 Dazu die Seiten welt/zeit/ und welt/buecher/. Aufgerufen von werkzeug/sammlungen.py und werkzeug/plan.py"""
 import json, re
 from html import escape as h
-import plan as PL
+import plan as PL, stellen as ST
 EVANGELISTEN = {'Matthäus', 'Markus', 'Lukas', 'Johannes'}   # im Leseplan sind mit dem Namen meist die Bücher gemeint
 RUFNAME = {'Simon Petrus': 'Petrus', 'Pontius Pilatus': 'Pilatus', 'Porzius Festus': 'Festus', 'Klaudius Lysias': 'Lysias'}   # so heissen sie im Leseplan
 AUCH = {'Abraham': ['Abraham', 'Abram'], 'Sara': ['Sara', 'Sarai'], 'Paulus': ['Paulus', 'Saulus'], 'Simon Petrus': ['Petrus', 'Kephas']}   # dieselbe Person unter zwei Namen
@@ -55,7 +55,7 @@ class Kompass:
             n = re.sub(r'\s*\(.*?\)', '', re.sub(r'^(Der|Die|Das) ', '', p['name'])); worte = re.findall(r'[A-ZÄÖÜ][\w-]+', n)[:9 if ' und ' in n and 'Frau' not in n else 1]; worte = [RUFNAME[p['name']]] if p['name'] in RUFNAME else worte; noetig = min(2, len(worte)); worte = AUCH.get(p['name'], worte)
             for x in worte: namen.setdefault((zeit(p), x), []).append(p['id'])
             p['plan'] = []; p['haupt'] = worte[0]; m = re.compile(r'\b(' + '|'.join(map(re.escape, worte)) + r')s?\b')
-            P.append((p, [s.verse(x) for x in p['stellen']], (lambda t, m=m, n=noetig: len(set(m.findall(t))) >= n)))   # eine Gruppe ist gemeint, wenn mindestens zwei ihrer Namen vorkommen
+            P.append((p, [s.verse(x) for x in p['stellen']], (lambda t, m=m, n=noetig, W=worte: any(w in t for w in W) and len(set(m.findall(t))) >= n)))   # eine Gruppe ist gemeint, wenn mindestens zwei ihrer Namen vorkommen
         S = [(w, i, x, s.verse(x['stelle'])) for w in s.wege for i, x in enumerate(w['stationen'], 1)]
         for *_, x, _ in S: x['plan'] = []
         for al, a in A:
@@ -150,11 +150,11 @@ class Kompass:
                 b = s.B[k]; al, a = s.ab[b['anfangen']]; zs = [z for z in dict.fromkeys(schritt(k, c) for c in range(1, s.KAP[k] + 1)) if z]
                 zeit = ', '.join(f'<a href="../zeit/#{z}">{h(s.SZ[z]["titel"])}</a>' for z in zs[:2])
                 z3 = ''.join(f'<svg><use href="{r}zeichensatz.svg#{x}"/></svg>' for x in b['zeichen'])
-                o += f'<li id="{b["slug"]}"><details><summary><span class="z3" aria-hidden="true">{z3}</span><h3>{h(s.name(k))}</h3><span class="wann">{h(b["art"])} · {s.KAP[k]} Kapitel</span></summary><div><p class="sz">{W.ht(b["kern"])}</p>' + (f'<p class="fw">{W.ht(b["fuer_wen"])}</p>' if b.get('fuer_wen') else '') + \
+                o += f'{ST.ort([k])}<li id="{b["slug"]}"><details><summary><span class="z3" aria-hidden="true">{z3}</span><h3>{h(s.name(k))}</h3><span class="wann">{h(b["art"])} · {s.KAP[k]} Kapitel</span></summary><div><p class="sz">{W.ht(b["kern"])}</p>' + (f'<p class="fw">{W.ht(b["fuer_wen"])}</p>' if b.get('fuer_wen') else '') + \
                      f'<p class="los"><a href="{r}{a["adr"]}">{h(a["titel"])}</a><small>Hier anfangen: {h(b["warum"])}</small></p>' + (f'<p class="im">Wann? {zeit}</p>' if zeit else '') + (f'<p class="fein">{W.ht(b["hinweis"])}</p>' if b.get('hinweis') else '') + '</div></details></li>'
-            o += '</ul></section>'
+            o += '</ul></section>' + ST.ort([])
         los = ''.join(f'<li class="t{i % 4 + 1}"><b>{t}</b>' + ''.join(f'<a href="{r}{s.ab[s.B[k]["anfangen"]][1]["adr"]}"><b>{h(s.name(k))}</b><small>{x}</small></a>' for k, x in L) + '</li>' for i, (t, L) in enumerate(TUEREN))
         W.seite('welt/buecher/', 'Die 66 Bücher der Bibel · CLS', W.band(f'<h2>Wo fange ich an?</h2><ul class="wofange">{los}</ul><p class="fein">Die Links führen in den Leseplan. Manche Seiten sind für Familien geschrieben, die Geschichten sind für alle. Oder nimm den Lesepfad <a href="{r}lesepfade/wo-fange-ich-an/">Wo fange ich an?</a> mit fünf kurzen Texten.</p>', 'minze') + W.band('<div class="zwei"><div><h2>Zwei Teile</h2><p>Das Alte Testament erzählt von Gott und dem Volk Israel. Es ist auch die Bibel der Juden; sie nennen sie Tanach. Das Neue Testament erzählt von Jesus und den ersten Christen.</p></div><div><h2>So findest du eine Stelle</h2><p>1Mo 6,14 heisst: 1. Buch Mose, Kapitel 6, Vers 14. Die Kapitel und Verse kamen erst viel später dazu, damit man etwas schnell wiederfindet.</p></div></div>') + W.band(f'<nav class="sprungb" aria-label="Zu den Buchgruppen">' + ''.join(f'<a href="#{g[0]}">{h(g[1])}</a>' for g in s.GR) + f'</nav>{o}<p class="fein">Hier steht die Reihenfolge der meisten evangelischen Bibeln. In der Lutherbibel kommen der Hebräerbrief und der Jakobusbrief erst nach den Briefen von Johannes. Jüdische Bibeln ordnen die ersten 39 Bücher anders. Katholische und orthodoxe Bibeln enthalten einige Bücher mehr, zum Beispiel Tobit und die Makkabäer. In manchen evangelischen Bibeln stehen sie in einem eigenen Teil.</p>') + (W.band(W.quiz('B-', 'Welches Buch bin ich?', 'Rätsel zu allen 66 Büchern.', q), 'zart') if q else ''),
                 'welt', 'Alle Bücher der Bibel kurz vorgestellt, mit einem Vorschlag zum Anfangen', W.titel(W.ort('Welches Buch ist das?'), '66 Bücher in einem', 'Lieder, Briefe, Abenteuer, Gesetze: Die Bibel ist eine ganze Bibliothek. Niemand muss vorne anfangen.'))
     def fragen(s):
-        return [{'i': f'B-{k}', 'f': b['raetsel'] + ' Welches Buch bin ich?', 'a': s.name(k), 's': '; '.join(x['text'] for x in b['raetselstellen'][:2]), 't': 'Welches Buch bin ich?', 'u': f'welt/buecher/#{b["slug"]}', 'g': 'm' if b['stufe'] == 'leicht' else 'g'} for k, b in s.B.items()]
+        return [{'i': f'B-{k}', 'f': b['raetsel'] + ' Welches Buch bin ich?', 'a': s.name(k), 's': '; '.join(x['text'] for x in b['raetselstellen'][:2]), 't': 'Die 66 Bücher der Bibel', 'u': f'welt/buecher/#{b["slug"]}', 'g': 'm' if b['stufe'] == 'leicht' else 'g'} for k, b in s.B.items()]

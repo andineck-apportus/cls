@@ -451,7 +451,7 @@ Keine Geburt, gleich mittendrin: Jesus zieht umher, heilt und wird missverstande
 
 - **Für wen:** Erklärt jüdische Bräuche, wohl für Leute, die sie nicht kennen.
 - **Hier anfangen:** Der Sturm auf dem See (Alter 5): Wellen schlagen ins Boot, und Jesus schläft. Dann steht er auf.
-- **Hinweis:** Im Text steht kein Verfasser, die Überlieferung nennt Markus. Die Verse 16,9 bis 20 fehlen in sehr alten Handschriften.
+- **Hinweis:** Im Text steht kein Verfasser, die Überlieferung nennt Markus. Die Verse 16,9–20 fehlen in sehr alten Handschriften.
 - **Rätsel (mittel):** Wir sind vier Geschwister, ich bin das kürzeste und habe es eilig: Über vierzigmal steht in meinem Urtext «sofort». (Mk 1,18–20)
 
 ## Lukas

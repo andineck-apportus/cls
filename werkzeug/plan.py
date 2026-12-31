@@ -1,6 +1,7 @@
 """Der Leseplan: je Alter eine Seite mit Bildkarten, je Abschnitt eine eigene Seite, dazu die Rätselrunde. Aufgerufen von werkzeug/website.py"""
 import json, pathlib
 from html import escape as h
+import stellen as ST
 W = pathlib.Path(__file__).resolve().parent.parent
 ZEICHEN = json.loads((W / 'werkzeug/zeichen.json').read_text(encoding='utf-8'))
 def satz():
@@ -29,7 +30,7 @@ def bauen(R, G, ALTER, stufen, o):
         for i, r in enumerate(RA):
             t += f'<section class="reihe t{i % 4 + 1}" id="{r["id"]}"><div class="rk"><h2>{h(r["titel"])}</h2><p class="zahl">{len(r["abschnitte"])} Abschnitt{"e" if len(r["abschnitte"]) > 1 else ""}</p></div><ul class="karten">{"".join(karte(x) for x in r["abschnitte"])}</ul></section>'
         abend = {x['id']: x for r in RA for x in r['abschnitte']}; abend = [abend[i] for i in o['abend'].get(str(a), [])]
-        if abend: t = f'<section class="abend"><h2>Für heute Abend</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{(1, 2, 4)[a % 3]}">{"".join(tuer(x, "../../", o["abendzeile"](x)) for x in abend)}</ul></section>' + t
+        if abend: t = f'<section class="abend"><h2>Für heute</h2><p class="vor">Kurz und ohne Vorbereitung.</p><ul class="karten t{(1, 2, 4)[a % 3]}">{"".join(tuer(x, "../../", o["abendzeile"](x)) for x in abend)}</ul></section>' + t
         haken = 'Hakt ab, was ihr gelesen habt. <a href="../abdeckung/?sicht=gelesen">Hier seht ihr, was zusammenkommt</a>. Es bleibt auf diesem Gerät.' if a < 10 else 'Hak ab, was du gelesen hast. <a href="../abdeckung/?sicht=gelesen">Hier siehst du, was zusammenkommt</a>. Es bleibt auf diesem Gerät.'
         seite(f'leseplan/{a}/', f'Leseplan, Alter {a} · CLS', band(f'<div class="vorspann"><p class="vor">{ton(a)} {haken}</p><button class="kn tanne nurjs" id="zufall" type="button" hidden>Überrasch {"uns" if a < 10 else "mich"}</button></div>{t}') + (band(SPIELEN + KINDERFRAGEN, 'zart') if a < 10 else ''), 'leseplan', f'Bibelabschnitte für Alter {a}',
               titel('<a class="ort" href="../">Leseplan</a>', f'Alter {a}', '', f'<div class="alter">{stufen("../", a)}</div>', 'mit'))
@@ -44,12 +45,10 @@ def geht_weiter(S):
     return len(S) > 1 and len({p[0] for p in P}) == 1 and P[0][0] in ERZAEHLT and P == sorted(P) and all(b[1] - a[1] <= 1 for a, b in zip(P[1::2], P[2::2]))
 def stoff(x, S, o, voll_=True):
     """Was man liest: Aufklapper mit unserem Text, sonst Knöpfe nach draussen. Hervorgehoben ist die Stelle mit der Antwort auf die Rate-Frage"""
-    voll, link, verse = o['voll'], o['link'], o['verse']; ort = lambda s: 'in Level Bible' if 'Level' in link(s)[1] else 'in der Lutherbibel auf bibleserver.com'
+    voll, link, verse = o['voll'], o['link'], o['verse']; ort = lambda s: 'in Level Bible' if 'levelbible' in o['aussen'](s) else 'in der Lutherbibel auf bibleserver.com'
     haupt = next((s for s in S if 'fragestelle' in x and verse(x['fragestelle']) <= verse(s)), S[0]) if voll_ else None
     hier, rest = o['hier']({**x, 'stellen': S}, haupt)
-    if rest: hier += '<div class="knopfreihe">' + ''.join(f'<a class="kn {"voll" if s is haupt else "tanne"}" href="{h(link(s)[0])}">{h(voll(s))} öffnen&nbsp;<span aria-hidden="true">↗︎</span></a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.{" Dort kannst du auch eine leichtere Übersetzung oder eine andere Sprache wählen." if voll_ and any("Level" not in link(s)[1] for s in rest) else ""}</p>'
-    aussen = [s for s in S if s not in rest]
-    if aussen: A = [f'<a href="{h(link(s)[0])}">{h(voll(s))}</a>' for s in aussen]; hier += f'<p class="wohin">Oder öffne {", ".join(A[:-1])}{" oder " if A[1:] else ""}{A[-1]} {ort(aussen[0])}.</p>'
+    if rest: hier += '<div class="knopfreihe">' + ''.join(f'<a class="kn {"voll" if s is haupt else "tanne"}" href="{h(o["aussen"](s))}">{h(voll(s))} öffnen&nbsp;<span aria-hidden="true">↗︎</span></a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.{" Dort kannst du auch eine leichtere Übersetzung oder eine andere Sprache wählen." if voll_ and any("levelbible" not in o["aussen"](s) for s in rest) else ""}</p>'
     mehrere = 'Beide erzählen davon. Eine Stelle genügt.' if x.get('parallel') and len(S) == 2 else 'Mehrere erzählen davon. Eine Stelle genügt.' if x.get('parallel') else 'Die Geschichte geht in der nächsten Stelle weiter.' if geht_weiter(S) else ''
     return (f'<p class="wohin">{mehrere}</p>' if mehrere and len(S) > 1 else '') + hier
 def vers(mv, voll): return f'<section class="vers" id="vers"><h2>Zum Mitnehmen</h2><blockquote>{h(mv["text"])}</blockquote><cite>{h(mv["wer"][0].upper() + mv["wer"][1:])}<br><b>{h(voll(mv["stelle"]))}</b></cite><div class="knopfreihe nurjs" hidden><button class="kn" type="button" id="weg">Wörter verstecken</button><button class="kn leise" type="button" id="her" hidden>Alle zeigen</button></div></section>'
@@ -74,7 +73,7 @@ def abschnitt(x, a, vor, nach, o):
     im = ''.join(f'<li><a href="../../../entdecken/{e["slug"]}/">{h(e["titel"])}</a>Impuls zum Entdecken</li>' for e in x['impulse'][:3]) + ''.join(f'<li><a href="../../../lesepfade/{q["slug"]}/#s{i}">{h(q["titel"])}</a>Lesepfad</li>' for q, i in x['pfade'][:3]) + ''.join(f'<li><a href="../../../{u}">{h(t)}</a>{n}</li>' for t, u, n in x.get('welt', [])[:4])
     if mehr or im: f += fach('Mehr dazu', f'<ul>{mehr}{im}</ul>', 'weitere')
     w = '<nav class="weiter" aria-label="Weitere Abschnitte">' + (f'<a href="../{vor["slug"]}/"><small>Davor</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Danach</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
-    seite(x['adr'], f'{x["titel"]} · CLS', band(f'<div class="blatt"><div class="links">{links}</div><div class="rechts">{rechts}<div class="faecher">{f}</div></div></div>{o["streifen"](x, "../../../")}<label class="gelesen"><input type="checkbox" value="{x["id"]}">{"Haben wir gelesen" if ihr else "Habe ich gelesen"}</label>{w}{reden(x, "../../../")}'), 'leseplan', f'{x["titel"]}: {voll(x["stellen"][0])}, Leseplan für Alter {a}', kopf)
+    seite(x['adr'], f'{x["titel"]} · CLS', band(f'{ST.ort(x["stellen"])}<div class="blatt"><div class="links">{links}</div><div class="rechts">{rechts}<div class="faecher">{f}</div></div></div>{o["streifen"](x, "../../../")}<label class="gelesen"><input type="checkbox" value="{x["id"]}">{"Haben wir gelesen" if ihr else "Habe ich gelesen"}</label>{w}{reden(x, "../../../")}'), 'leseplan', f'{x["titel"]}: {voll(x["stellen"][0])}, Leseplan für Alter {a}', kopf)
 def raten(FR, X, o):
     """Rätselrunde: fünf zufällige Rätsel für den Familientisch. Ohne Skript stehen fünf feste da."""
     seite, titel, voll = o['seite'], o['titel'], o['voll']

@@ -178,6 +178,12 @@ for p in D['personen-at']['personen']:
     if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
 for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
     for m in re.findall(r'\bKorans?\b|[Hh]omosexu\w*|[Gg]leichgeschlechtlich\w*|\b[Ss]chwule?\w?\b|\b[Ll]esb(?:e|en|isch\w*)\b|unter Frauen und unter Männern|[Ss]exuelle\w* Orientierung|\b[Qq]ueer\w*|LGBT\w*|lilli\.ch|damals als Unrecht|über Sexualität', json.dumps(d, ensure_ascii=False)): f(paket, f'«{m}»: Dazu äussert sich die Website nicht (docs/MASSSTAB.md)')
+# Niemand weiss, wann jemand liest: docs/PRUEFUNG.md, Regel 67
+def tageszeit(o, wo):
+    if isinstance(o, dict): [tageszeit(x, o.get('id', wo)) for x in o.values()]
+    elif isinstance(o, list): [tageszeit(x, wo) for x in o]
+    elif isinstance(o, str) and (m := re.search(r'\b[Hh]eute (?:Abend|Nacht|Morgen|früh|Nachmittag)\b', o)): f(wo, f'«{m[0]}»: Es ist nicht für alle dieselbe Tageszeit')
+for paket, d in D.items(): tageszeit(d, paket)
 # Hinweise leise: Hilfe steht nur als kleine Zeile am Schluss (Feld `hilfe`), nie als Anrede im Hinweis: docs/PRUEFUNG.md, «Der Hinweis»
 LAUT = re.compile(r'(?<!Ps )(?<!Psalm )\b14[237]\b(?!,)|de[mr] du vertraust|de[mr] es vertraut|nie deine Schuld|Kennst du (?:solche|das)|(?:Tut|Tust|Bedrängt|Schlägt) dir? |Hol(?:e| dir)? Hilfe|hol(?:e| dir)? Hilfe')
 def leise(o, wo, alter=None):
@@ -220,10 +226,10 @@ for p in D['aemter']['personen'] + D['aemter']['herrscher'] + D['personen-at']['
         w = p['wer_bin_ich']; vorname = re.search(r'[A-ZÄÖÜ][\w-]+', re.sub(r'^(Der|Die|Das) ', '', p['name']))[0]
         if set(w) != {'text', 'stelle', 'stufe'} or w['stufe'] not in ('leicht', 'mittel', 'knifflig') or len(w['text'].split()) > 24 or vorname in w['text']: f(p['id'], f"Wer bin ich: {w['text'][:60]}")
         if not verse(w['stelle']): f(p['id'], 'Wer bin ich ohne Stelle')
-for alter, A in D['leseplan']['heute_abend'].items():   # «Für heute Abend»: drei je Alter, alle ohne Hinweis
+for alter, A in D['leseplan']['fuer_heute'].items():   # «Für heute»: drei je Alter, alle ohne Hinweis
     da = {a['id']: a for r in D['leseplan']['reihen'] if r['alter'] == int(alter) for a in r['abschnitte']}
-    if len(set(A)) != 3 or any(a not in da or 'hinweis' in da[a] for a in A): f('heute_abend', f'Alter {alter}: {A}')
-if set(D['leseplan']['heute_abend']) != {str(r['alter']) for r in D['leseplan']['reihen'] if r['alter'] < 10}: f('heute_abend', 'fehlt für ein Alter unter 10')
+    if len(set(A)) != 3 or any(a not in da or 'hinweis' in da[a] for a in A): f('fuer_heute', f'Alter {alter}: {A}')
+if set(D['leseplan']['fuer_heute']) != {str(r['alter']) for r in D['leseplan']['reihen'] if r['alter'] < 10}: f('fuer_heute', 'fehlt für ein Alter unter 10')
 # Bibeltext auf der Seite: Anführungszeichen gehen in jedem Ausschnitt auf, keines steht doppelt
 BIBEL = BT.lade()
 for k, t in BIBEL.items():

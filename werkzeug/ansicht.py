@@ -18,7 +18,7 @@ def entdecken():
     return o
 def leseplan():
     d = lade('leseplan'); o = kopf(d); a = None; T = {x['id']: x['titel'] for r in d['reihen'] for x in r['abschnitte']}
-    o += ['**Für heute Abend** (kurz und ohne Hinweis): ' + '; '.join(f'Alter {k}: ' + ', '.join(T[i] for i in v) for k, v in d['heute_abend'].items()), '']
+    o += ['**Für heute** (kurz und ohne Hinweis): ' + '; '.join(f'Alter {k}: ' + ', '.join(T[i] for i in v) for k, v in d['fuer_heute'].items()), '']
     for r in d['reihen']:
         if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
         o += [f"### {r['titel']}", '']

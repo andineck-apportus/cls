@@ -20,7 +20,7 @@ if(F){
   const zieh=L=>{
     let neu=L.filter(q=>!war.includes(q.i));if(!neu.length){war=war.slice(-Math.min(20,L.length>>1));neu=L.filter(q=>!war.includes(q.i));}
     const q=neu[Math.floor(Math.random()*neu.length)];war.push(q.i);try{localStorage.setItem('cls-fragen',JSON.stringify(war));}catch{}return q;};
-  const setze=q=>{$('#frage').textContent=q.f||'Welche Geschichte ist das?';male3($('#drei'),q.z,'');$('#loesung').textContent=q.a+(q.z?'.':'');$('#mehr').href=q.u;$('#mehr').textContent=q.z?q.s:q.s+' · '+q.t;zu(true);};
+  const setze=q=>{$('#frage').textContent=q.f||'Welche Geschichte ist das?';male3($('#drei'),q.z,'');$('#loesung').textContent=q.a+(q.z?'.':'');$('#ort').replaceChildren(clsStellen(q.b));$('#mehr').href=q.u;$('#mehr').textContent=q.z?'Zur Geschichte':q.t;zu(true);};
   const da=()=>F.classList.add('da');
   $$('.nurjs').forEach(e=>e.hidden=false);zu(true);zeig.onclick=()=>zu(!a.hidden);
   fetch('fragen.json').then(r=>r.json()).then(A=>{const L=A,leicht=L.filter(q=>q.f&&q.g!=='g'&&/[,:].* oder /.test(q.f));const dran=()=>war.length<6&&leicht.length>9?leicht:L;setze(zieh(dran()));$('#naechste').onclick=()=>setze(zieh(dran()));}).catch(()=>$('#naechste').hidden=true).finally(da);
@@ -107,7 +107,7 @@ for(const Q of $$('.quiz')){
   const V=Q.dataset.q.split(','),wurzel=new URL('../../',location.href);
   fetch(new URL('fragen.json',wurzel)).then(r=>r.json()).then(A=>{
     const L=A.filter(q=>V.some(v=>q.i.startsWith(v)));let R=[];const d=$('details',Q),n=$('button',Q);
-    n.onclick=()=>{if(!R.length)R=[...L].sort(()=>Math.random()-.5);const q=R.pop();d.open=false;$('.gross',Q).textContent=q.f;$('p b',d).textContent=q.a;const a=$('a',d);a.textContent=q.s;a.href=new URL(q.u,wurzel);};
+    n.onclick=()=>{if(!R.length)R=[...L].sort(()=>Math.random()-.5);const q=R.pop();d.open=false;$('.gross',Q).textContent=q.f;$('p b',d).textContent=q.a;$('.ort',d).replaceChildren(clsStellen(q.b));const a=$('.mehr',d);a.textContent=q.t==='Wer ist wer?'?'Mehr dazu':q.t;a.href=new URL(q.u,wurzel);};
     n.onclick();n.hidden=false;}).catch(()=>{});
 }
 // Wer von einem Rätsel oder Link kommt, sieht den Eintrag offen
@@ -139,7 +139,7 @@ if(M){
 // Rätsel: Fragen und Geschichten, die man an drei Zeichen erkennt
 const SVG='http://www.w3.org/2000/svg',male3=(e,Z,r)=>{e.textContent='';for(const z of Z||[]){const s=document.createElementNS(SVG,'svg'),u=document.createElementNS(SVG,'use');s.setAttribute('aria-hidden','true');u.setAttribute('href',`${r}zeichensatz.svg#${z}`);s.append(u);e.append(s);}};
 const misch=L=>{for(let i=L.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[L[i],L[j]]=[L[j],L[i]];}return L;};
-const loese=(e,q,r)=>{const a=document.createElement('a');a.href=r+q.u;a.textContent=q.z?q.s:`${q.s} · ${q.t}`;e.textContent=q.a+(q.z?'.':'');e.append(a);};
+const loese=(e,q,r)=>{const a=document.createElement('a');a.href=r+q.u;a.textContent=q.z?'Zur Geschichte':q.t;const o=document.createElement('span');o.className='wo';o.append(clsStellen(q.b),' · ',a);e.textContent=q.a+(q.z?'.':'');e.append(o);};
 const RU=$('#runde');
 if(RU)fetch('../fragen.json').then(r=>r.json()).then(A=>{
   const P=$('.spiel',RU),auf=$('#auf'),wtr=$('#weiter'),L=$('.loes',P),K=$$('.wahl button',RU);let R=[],n=0,wer='';

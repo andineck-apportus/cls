@@ -213,6 +213,8 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 64. **So sicher wie der Beleg.** «Wohl», «meist» oder «ist umstritten» steht dort, wo Fachleute es so sagen, sonst nicht. Zu Angaben von ausserhalb der Bibel steht die Herkunft in [QUELLEN.md](../QUELLEN.md).
 65. **Kinder fragen zuerst.** Auf Fragen, die Kinder beim Lesen stellen («Ist das wirklich passiert?», «Warum macht Gott das?»), gibt es eine kurze ehrliche Antwort und eine Stelle zum Lesen.
 66. **Eine Rückmeldung ist ein Vorschlag.** Was Mitlesende schreiben, wird nachgeschlagen und an diesen Regeln gemessen, dann umgesetzt oder mit Grund abgelehnt ([MITLESEN.md](MITLESEN.md)).
+67. **Niemand weiss, wann jemand liest.** Kein Text sagt «heute Abend» oder «heute Morgen». «Am Abend» steht nur, wo es um den Abend geht («Geht an einem klaren Abend vor die Tür»), oder mit einem Wenn («Lest ihr am Abend, …»). `pruefen.py` meldet Verstösse.
+68. **Jede Bibelstelle lässt sich antippen.** Sie öffnet den Text auf der Seite ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Aus dem Satz geht hervor, welches Buch gemeint ist.
 
 ## Ergebnis der ersten Prüfung
 

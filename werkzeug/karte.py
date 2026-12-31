@@ -51,15 +51,21 @@ def namen(P, r, g=14.5, linien=(), fest=()):
             for w in range(0, 360, 20):
                 c, s = math.cos(math.radians(w)), math.sin(math.radians(w)); yield x + d * c, y + d * s + g * .3, 'start' if c > .3 else 'end' if c < -.3 else 'middle', d
     wahl = [None] * len(P); reihe = sorted(range(len(P)), key=lambda i: sum(math.dist(P[i][:2], q[:2]) < 60 for q in P), reverse=True)
+    def platz(i):   # was sich in den vier Durchgängen nicht ändert, einmal rechnen
+        x, y, t = P[i]
+        for tx, ty, a, d in plaetze(x, y):
+            k = kasten(tx, ty, t, a); aus = max(0, 4 - k[0]) + max(0, k[2] - B + 4) + max(0, 4 - k[1]) + max(0, k[3] - r.h + 4)
+            yield tx, ty, a, d, k, aus, sum(quer(k, f) for f in fest), sum(quer(k, p) for p in punkte), sum(k[0] < px < k[2] and k[1] < py < k[3] for px, py in proben)
+    orte = [list(platz(i)) for i in range(len(P))]
     for lauf in range(4):
         for i in reihe:
-            x, y, t = P[i]; best = None
-            for tx, ty, a, d in plaetze(x, y):
-                k = kasten(tx, ty, t, a); aus = max(0, 4 - k[0]) + max(0, k[2] - B + 4) + max(0, 4 - k[1]) + max(0, k[3] - r.h + 4)
-                andere = sum(quer(k, w[4]) for j, w in enumerate(wahl) if w and j != i) + sum(quer(k, f) for f in fest)
+            x, y, t = P[i]; best = None; belegt = [w[4] for j, w in enumerate(wahl) if w and j != i]
+            for tx, ty, a, d, k, aus, auf_fest, auf_punkt, auf_linie in orte[i]:
+                if best and aus * 60 + d * .9 > best[0] + 1: continue
+                andere = sum(quer(k, w) for w in belegt) + auf_fest
                 # Striche sollen sich nicht kreuzen und nicht durch fremde Namen laufen
-                strich = sum(k2[0] < x + (tx - x) * s < k2[2] and k2[1] < y + (ty - y) * s < k2[3] for j, w in enumerate(wahl) if w and j != i for k2 in (w[4],) for s in (.3, .6, .9)) if d > 9 else 0
-                kosten = aus * 60 + andere * 9 + sum(quer(k, p) for p in punkte) * 3 + sum(k[0] < px < k[2] and k[1] < py < k[3] for px, py in proben) * 3 + d * .9 + strich * 40 + (0 if a == 'start' else 1.5)
+                strich = sum(k2[0] < x + (tx - x) * s < k2[2] and k2[1] < y + (ty - y) * s < k2[3] for k2 in belegt for s in (.3, .6, .9)) if d > 9 else 0
+                kosten = aus * 60 + andere * 9 + auf_punkt * 3 + auf_linie * 3 + d * .9 + strich * 40 + (0 if a == 'start' else 1.5)
                 if best is None or kosten < best[0]: best = (kosten, tx, ty, a, k, d)
             wahl[i] = best[1:4] + (best[5], best[4])
     return wahl

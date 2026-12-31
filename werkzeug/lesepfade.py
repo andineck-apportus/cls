@@ -1,6 +1,6 @@
 """Die Lesepfade: Übersicht, Liste für die Startseite und je Pfad eine Seite mit Stationen, Vergleich und Lesarten."""
 from html import escape as h
-import plan as PL
+import plan as PL, stellen as ST
 zahl = lambda n: {2: 'Zwei', 3: 'Drei', 4: 'Vier', 5: 'Fünf', 6: 'Sechs', 7: 'Sieben', 8: 'Acht', 9: 'Neun', 10: 'Zehn'}.get(n, str(n))
 satz = lambda t: t[:-1] if t.endswith('.') else t   # Überschriften ohne Schlusspunkt
 def kurz(S):
@@ -17,12 +17,12 @@ def kurz_bauen(K, W):
     '''Kurze Lesepfade: eine Frage, fünf bis sieben Stationen mit je einem Satz und einem Rätsel, eine Streitfrage, ein Vers'''
     seite, band, voll, link, ht = (W[k] for k in ('seite', 'band', 'voll', 'link', 'ht'))
     for n, k in enumerate(K):
-        st = ''.join(f'''<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="sz">{ht(s["satz"])}</p><p class="st"><a href="{h(link(s["stelle"])[0])}">{h(voll(s["stelle"]))} <small>{link(s["stelle"])[1]}</small></a></p><details class="rate"><summary>{h(s["frage"])}<span class="zeig"></span></summary><p>{h(s["antwort"])} <small>{h(s["fragestelle"]["text"])}</small></p></details></li>''' for i, s in enumerate(k['stationen'], 1))
+        st = ''.join(f'''{ST.ort([s["stelle"]])}<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="sz">{ht(s["satz"])}</p><p class="st"><a href="{h(link(s["stelle"])[0])}">{h(voll(s["stelle"]))} <small>{link(s["stelle"])[1]}</small></a></p><details class="rate"><summary>{h(s["frage"])}<span class="zeig"></span></summary><p>{h(s["antwort"])} <small>{h(s["fragestelle"]["text"])}</small></p></details></li>''' for i, s in enumerate(k['stationen'], 1))
         gut = PL.notiz(ht(k['hinweis'])) if k.get('hinweis') else ''
         t = k['streit']; nach = K[(n + 1) % len(K)]
         kopf = f'<div class="szene"><div class="innen">{PL.bild(k["zeichen"], "../../")}<div><a class="ort" href="../">Lesepfade · ab {k["ab"]} Jahren</a><h1 class="gross">{h(k["titel"])}</h1><p class="einf">{ht(k["einleitung"])}</p></div></div></div>'
         seite(f'lesepfade/{k["slug"]}/', f'{k["titel"]} · CLS', band(f'<div class="kurzpfad">{gut}<ol class="stationen">{st}</ol></div>') +
-              band(f'<div class="streit"><h2>Was meinst du?</h2><p class="gross">{h(t["frage"])}</p><div class="seiten"><p><b>Einerseits</b>{ht(t["a"])}</p><p><b>Andererseits</b>{ht(t["b"])}</p></div></div>', 'zart') +
+              band(f'{ST.ort([])}<div class="streit"><h2>Was meinst du?</h2><p class="gross">{h(t["frage"])}</p><div class="seiten"><p><b>Einerseits</b>{ht(t["a"])}</p><p><b>Andererseits</b>{ht(t["b"])}</p></div></div>', 'zart') +
               band(f'<div class="blatt">{PL.vers(k["merkvers"], voll)}<section class="tun"><h2>Mach was draus</h2><p>{ht(k["anregung"])}</p></section></div><nav class="weiter" aria-label="Weitere Lesepfade"><a href="../"><small>Zurück</small>Alle Lesepfade</a><a class="r" href="../{nach["slug"]}/"><small>Nächste Frage</small>{h(nach["titel"])}</a></nav>{PL.reden(k, "../../")}'), 'lesepfade', k['kurz'], kopf)
 def bauen(D, W, K=()):
     seite, band, titel, voll, link, ht, TEIL = (W[k] for k in ('seite', 'band', 'titel', 'voll', 'link', 'ht', 'TEIL')); Q = {q['id']: q for q in D['quellen']}; P = D['pfade']
@@ -43,14 +43,14 @@ def bauen(D, W, K=()):
             zitat = f'<blockquote>«{h(s["zitat"]["text"])}»<cite>{h(voll(s["zitat"]["stelle"]))}</cite></blockquote>' if 'zitat' in s else ''
             plan = ''.join(f'<a href="../../{x["adr"]}">Leseplan, Alter {a}: {h(x["titel"])}</a>' for a, x in s['plan'][:3])
             stellen = ''.join(f'<a href="{h(link(x)[0])}">{h(voll(x))} <small>{link(x)[1]}</small></a>' for x in s['stellen'])
-            st += f'<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="st">{stellen}</p>{zitat}{teile(s["teile"])}{f"<p class=im>{plan}</p>" if plan else ""}</li>'
+            st += f'{ST.ort(s["stellen"])}<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="st">{stellen}</p>{zitat}{teile(s["teile"])}{f"<p class=im>{plan}</p>" if plan else ""}</li>'
         gut = f'<p class="gut">{ht(p["hinweis"])}</p>' if 'hinweis' in p else ''
         if 'fuer_kleine_kinder' in p: gut += '<p class="gut"><a href="#vorlesen">Zum Vorlesen für die Kleinen</a></p>'
         o = f'<div class="pfad kurzpfad"><p class="einl">{ht(p["einleitung"])}</p>{gut}<ol class="stationen">{st}</ol></div>'
-        mehr = ''
+        mehr = ST.ort([])
         if 'vergleich' in p:
             v = p['vergleich']; k = v['kopf']
-            mehr += band(f'<h2>{h(v["titel"])}</h2><table class="vergleich"><thead><tr>' + ''.join(f'<th scope="col">{h(x)}</th>' for x in k) + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row">{h(z[0])}</th>' + ''.join(f'<td data-k="{h(k[i])}">{ht(x)}</td>' for i, x in enumerate(z[1:], 1)) + '</tr>' for z in v['zeilen']) + '</tbody></table>', 'zart')
+            mehr += band(f'<h2>{h(v["titel"])}</h2><table class="vergleich"><thead><tr>' + ''.join(f'<th scope="col">{h(x)}</th>' for x in k) + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row">{h(z[0])}</th>' + ''.join(f'{ST.ort([ST.ziel(b, y) for *_, b, y in ST.finde(k[i])])}<td data-k="{h(k[i])}">{ht(x)}</td>' for i, x in enumerate(z[1:], 1)) + '</tr>' for z in v['zeilen']) + '</tbody></table>', 'zart')
         if 'fuer_kleine_kinder' in p:
             v = p['fuer_kleine_kinder']; mehr += band(f'<div class="klein" id="vorlesen"><h2>Zum Vorlesen für die Kleinen</h2><p class="lese">{h(v["text"])}</p><p class="lese"><b>{h(v["frage"])}</b></p><p>{ht(v["hinweis"])}</p></div>', 'minze')
         les = ''.join(f'<li><h3>{h(x["titel"])}</h3><p>{ht(x["text"])}</p><p class="q">Quelle{"n" if len(x["quellen"]) > 1 else ""}: ' + '; '.join(f'<a href="{h(Q[q]["link"])}">{h(Q[q]["angabe"])}</a>' if Q[q].get('link') else h(Q[q]['angabe']) for q in x['quellen']) + '</p></li>' for x in p['lesarten'])
