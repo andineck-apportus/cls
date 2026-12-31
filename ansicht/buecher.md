@@ -265,7 +265,7 @@ Der junge Jeremia soll reden und will nicht. Rund vierzig Jahre warnt er Jerusal
 - **Für wen:** Gott spricht zu Jeremia, Jeremia zu Juda und vielen Völkern.
 - **Hier anfangen:** Jeremia wird berufen (Alter 10): Er findet sich viel zu jung. Gott sieht das anders.
 - **Hinweis:** Das Buch springt in der Zeit hin und her. Schwer sind die Berichte von Belagerung und Untergang, Kapitel 39 und 52.
-- **Rätsel (knifflig):** Kein Buch hat im Urtext mehr Wörter als ich. Mein Prophet versteckt einen neuen Gürtel und holt ihn später verdorben wieder heraus. (Jer 13,1–7)
+- **Rätsel (knifflig):** Kein Buch hat im Urtext mehr Wörter als ich. Mein Prophet versteckt einen neuen Schurz und holt ihn später verdorben wieder heraus. (Jer 13,1–7)
 
 ## Klagelieder
 

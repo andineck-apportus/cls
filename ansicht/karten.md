@@ -495,8 +495,8 @@ Heimat und Wirkungsorte. Tischbe, Abel-Mehola, Rama, Moreschet und Anatot sind n
 | Jerusalem | Jesaja | Jes 1,1 | Er berät und warnt mehrere Könige. | 31.777, 35.234 (wahrscheinlich) |
 | Jerusalem | Hulda | 2Kön 22,14–20 | Im Tempel ist ein altes Buch gefunden worden. Der König lässt Hulda fragen, und sie sagt, was Gott dazu meint. | 31.777, 35.234 (wahrscheinlich) |
 | Anatot | Jeremia | Jer 1,1 | Er kommt aus einer Familie von Priestern, nur etwa vier Kilometer von Jerusalem weg. | 31.808, 35.258 (unsicher) |
-| Kirjat-Jearim | Urija | Jer 26,20–23 | Er redet wie Jeremia und flieht nach Ägypten. König Jojakim lässt ihn zurückholen und töten. | 31.809, 35.104 (wahrscheinlich) |
-| Tachpanhes | Jeremia | Jer 43,8–10 | In Ägypten versteckt er in Gottes Auftrag grosse Steine vor dem Haus des Pharao. | 30.861, 32.171 (wahrscheinlich) |
+| Kirjat-Jearim | Urija | Jer 26,20–23 | Er redet wie Jeremia und flieht nach Ägypten. König Jojakim lässt ihn holen und tötet ihn. | 31.809, 35.104 (wahrscheinlich) |
+| Tachpanhes | Jeremia | Jer 43,8–10 | In Ägypten soll er in Gottes Auftrag grosse Steine vor dem Haus des Pharao verstecken. | 30.861, 32.171 (wahrscheinlich) |
 | Kebar | Hesekiel | Hes 1,1–3 | Am Fluss Kebar in Babylonien sieht er den Himmel offen und wird zum Propheten. | 32.127, 45.231 (wahrscheinlich) |
 | Babylon | Daniel | Dan 1,1–6 | Als junger Mann wird er hierher verschleppt und lebt am Königshof. | 32.543, 44.422 (wahrscheinlich) |
 | Jerusalem | Haggai und Sacharja | Esra 5,1–2 | Sie machen Mut, den Tempel wieder aufzubauen, und helfen dabei. | 31.777, 35.234 (wahrscheinlich) |

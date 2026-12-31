@@ -139,7 +139,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3)._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
 | Amos | Prophet | Er ist Hirte und erntet Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
 | Amazja von Bet-El | Priester (Bet-El) | Er will Amos wegschicken. | Am 7,10–17 |
-| Hosea | Prophet | Gott sagt zu ihm: Liebe eine Frau, die dir untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen. | Hos 1,1–9; Hos 3,1; Hos 11,1–4 |
+| Hosea | Prophet | Gott sagt zu ihm: Liebe eine Frau, die untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen. | Hos 1,1–9; Hos 3,1; Hos 11,1–4 |
 | Usija (Asarja) | König (Juda) | Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme, gräbt Brunnen und liebt den Ackerbau. Im Tempel tut er, was nur Priester dürfen, und Gott macht ihn krank. | 2Kön 15,1–7; 2Chr 26,1–23; Jes 6,1 |
 | Secharja, Berater Usijas | Berater | Er unterweist Usija. | 2Chr 26,5 |
 | Asarja, Priester unter Usija | Hohepriester | Er stellt sich Usija im Tempel entgegen. | 2Chr 26,16–20 |
@@ -171,9 +171,9 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Zefanja | Prophet | Er spricht zur Zeit Joschijas. | Zef 1,1–18; Zef 2,1–3 |
 | Joahas (Schallum) | König (Juda) | Nach drei Monaten nach Ägypten gebracht. | 2Kön 23,30–34; 2Chr 36,1–4; Jer 22,11–12 |
 | Jojakim (Eljakim) | König (Juda) | Er verbrennt die Buchrolle Jeremias. | 2Kön 23,34–24,6; 2Chr 36,5–8; Jer 36,1–32 |
-| Urija, Sohn Schemajas | Prophet | Jojakim lässt ihn töten. | Jer 26,20–23 |
+| Urija, Sohn Schemajas | Prophet | Jojakim tötet ihn. | Jer 26,20–23 |
 | Habakuk | Prophet | Er fragt Gott: Wie lange? _Das Buch nennt keinen König. Die Zeit ist erschlossen._ | Hab 1,2–11; Hab 2,1–4 |
-| Jeremia | Prophet | Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine tiefe Grube, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund. | Jer 1,1–10; Jer 25,1–11; Jer 29,1–14; Jer 31,31–34; Jer 38,1–13 |
+| Jeremia | Prophet | Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine Zisterne, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund. | Jer 1,1–10; Jer 25,1–11; Jer 29,1–14; Jer 31,31–34; Jer 38,1–13 |
 | Paschhur | Priester | Er schlägt Jeremia und schliesst ihn über Nacht in den Block. | Jer 20,1–6 |
 | Jojachin | König (Juda) | Er wird nach Babylon gebracht und später begnadigt. | 2Kön 24,8–17; 2Kön 25,27–30; Jer 22,24–30 |
 | Zidkija (Mattanja) | König (Juda) | Der letzte König Judas. _In 2Kön 25,7 und Jer 39,6–7 werden seine Söhne getötet, und er wird blind gemacht._ | 2Kön 24,17–25,7; Jer 37,1–39,7 |
@@ -188,7 +188,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 |---|---|---|---|
 | Gedalja | Statthalter | Babylon setzt ihn über die Zurückgebliebenen. | 2Kön 25,22–26; Jer 40,5–41,3 |
 | Obadja | Prophet | Er klagt Edom an. _Das Buch nennt kein Datum. Die Zeit ist erschlossen._ | Obd 1–4; Obd 10–15 |
-| Hesekiel | Prophet, Priester | Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: ein Tal voller Knochen, die wieder lebendig werden, und Wasser, das aus dem Tempel fliesst. | Hes 1,1–3; Hes 3,16–21; Hes 37,1–14; Hes 47,1–12 |
+| Hesekiel | Prophet, Priester | Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: eine Ebene voll Knochen, die lebendig werden, und Wasser, das aus dem Tempel fliesst. | Hes 1,1–3; Hes 3,16–21; Hes 37,1–14; Hes 47,1–12 |
 | Daniel | am Hof in Babylon | Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn. _In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern._ | Dan 1,1–7; Dan 2,19–28; Dan 2,46–49; Dan 5,13–29; Dan 6,1–29 |
 
 ## Rückkehr
@@ -253,7 +253,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Sanherib | Assyrien | Juda allein | Er bedroht Jerusalem und spottet über Gott. Gott rettet die Stadt, und er zieht ab. | 2Kön 18,13–19,37; Jes 36,1–37,38 |  |
 | Tirhaka | Kusch | Juda allein |  | 2Kön 19,9 |  |
 | Asarhaddon | Assyrien | Juda allein |  | 2Kön 19,37; Esra 4,2 |  |
-| Merodach-Baladan | Babylon | Juda allein | Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze. | 2Kön 20,12–13; Jes 39,1–2 |  |
+| Merodach-Baladan | Babylon | Juda allein | Hiskija war krank. Er schickt ihm einen Brief und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze. | 2Kön 20,12–13; Jes 39,1–2 |  |
 | Necho | Ägypten | Juda allein | Im Kampf gegen ihn wird König Joschija tödlich verwundet. Später setzt er Jojakim als König ein. | 2Kön 23,29–35; 2Chr 35,20–24; Jer 46,2 |  |
 | Hofra | Ägypten | Juda allein |  | Jer 44,30 |  |
 | Nebukadnezzar | Babylon | Juda allein | Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babylon. | 2Kön 24,1–25,22; Jer 39,1–7; Dan 1,1–4,34 |  |
@@ -302,7 +302,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | P-115 | Im Tempel ist ein Buch aufgetaucht, und der König ist erschrocken. Fünf Männer kommen zu mir, damit ich Gott frage. | Hulda | 2Kön 22,12–15 |
 | P-121 | Ich sage zu Gott: Ich bin doch noch zu jung! Er berührt meinen Mund und legt seine Worte hinein. | Jeremia | Jer 1,6–9 |
 | P-128 | Ein Prophet steckt im Schlamm einer Zisterne. Ich lasse ihm alte Lumpen hinunter, die kommen unter die Arme und unter die Seile. | Ebed-Melech | Jer 38,6–13 |
-| P-131 | Vor mir liegt ein Tal voll trockener Knochen. Ich rede, wie Gott es mir sagt, und da beginnt es zu rasseln. | Hesekiel | Hes 37,1–7 |
+| P-131 | Die Ebene um mich ist voll trockener Knochen. Ich rede, wie Gott es mir sagt, und da beginnt es zu dröhnen. | Hesekiel | Hes 37,1–7 |
 | P-132 | Eine Nacht lang sitze ich bei den Löwen, und keiner tut mir etwas. Gott hat ihnen durch einen Engel das Maul verschlossen. | Daniel | Dan 6,17–23 |
 | P-137 | Ich schaue auf und sehe eine Buchrolle durch die Luft fliegen. Sie ist zwanzig Ellen lang. | Sacharja | Sach 5,1–2 |
 | P-138 | Niemand darf ungerufen zum König. Ich ziehe mein königliches Kleid an und gehe trotzdem, denn mein Volk ist in Gefahr. | Ester | Est 4,11–5,2 |

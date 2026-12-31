@@ -28,7 +28,7 @@ Der Pfad folgt der Bibel von vorn nach hinten. Zuerst hört Israel, dass Gott es
 Jer 31,1–3 · `LP-J13-T4-L11-2`
 
 - **Beobachten:** Vers 2 nennt Israel ein Volk, das dem Schwert entkommen ist und in der Wüste Gnade gefunden hat. Das kann an die Zeit nach dem Auszug aus Ägypten erinnern oder an die Heimkehr aus dem Exil. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
-- **Beobachten:** Der Schluss von Vers 3 lässt sich verschieden übersetzen: Gott hat Israel aus Güte zu sich gezogen, oder er hat ihm seine Güte bewahrt. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
+- **Beobachten:** Der Schluss von Vers 3 lässt sich verschieden übersetzen: Gott hat Israel aus Treue zu sich gezogen, oder er hat ihm die Treue bewahrt. [1](https://biblia.com/bible/gs-netbible/Jer%2031.3)
 - **Weiterdenken:** Wie klingt Vers 3 wohl für Menschen, die dem Schwert entkommen sind?
 
 ### 3. Die Sonne geht über Bösen und Guten auf.

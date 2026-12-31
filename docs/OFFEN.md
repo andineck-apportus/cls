@@ -25,7 +25,7 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 
 ## An den Inhalten
 
-- **Verse zum Mitnehmen angleichen, sobald die ganze Bibel übersetzt ist.** Ab 6 Jahren sollen sie im Wortlaut von Level Bible stehen, gekürzt, aber nicht umformuliert (Entscheid 141, Regeln 26, 30 und 34 in [PRUEFUNG.md](PRUEFUNG.md)). Am 31.12.2026 stehen 340 von 481 vergleichbaren Versen nicht wörtlich so im Bibeltext, dazu 45 Zitate im Leseplan (Regel 69). 26 Verse liegen in Büchern, die noch fehlen. `python3 -B werkzeug/merkverse.py` zählt beides, mit einem Buch (`GEN`) zeigt es die Fassungen nebeneinander. Wird ein Vers so zu schwer oder zu lang, einen anderen aus demselben Abschnitt nehmen.
+- **Verse zum Mitnehmen angleichen, sobald die ganze Bibel übersetzt ist.** Ab 6 Jahren sollen sie im Wortlaut von Level Bible stehen, gekürzt, aber nicht umformuliert (Entscheid 141, Regeln 26, 30 und 34 in [PRUEFUNG.md](PRUEFUNG.md)). Am 31.12.2026 stehen 348 von 489 vergleichbaren Versen nicht wörtlich so im Bibeltext, dazu 45 Zitate im Leseplan (Regel 69). 18 Verse liegen in Büchern, die noch fehlen. `python3 -B werkzeug/merkverse.py` zählt beides, mit einem Buch (`GEN`) zeigt es die Fassungen nebeneinander. Wird ein Vers so zu schwer oder zu lang, einen anderen aus demselben Abschnitt nehmen.
 - **Kurze Lesepfade mit dem Leseplan verbinden.** Zu 17 der 29 führt kein Abschnitt, und keiner der 29 führt in den Leseplan zurück. Beides verlangt der [Massstab](MASSSTAB.md): Neues steht nicht für sich allein.
 - **Ein Vers doppelt:** Rut 1,16 ist in zwei kurzen Lesepfaden der Vers zum Mitnehmen (`K-anfang` und `K-familie`), gegen Entscheid 21. Einen ersetzen und die Prüfung in `werkzeug/pruefen.py` ergänzen.
 - **Mitlesende einladen.** Alles ist bereit ([MITLESEN.md](MITLESEN.md), [PRUEFAUFTRAEGE.md](PRUEFAUFTRAEGE.md)). Bis jetzt ist keine Rückmeldung eingegangen. Zurzeit stehen keine Personen zur Verfügung.
@@ -35,5 +35,5 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 
 ## In Level Bible
 
-- **Noch nicht übersetzt:** 10 Bücher, Jeremia, Klagelieder und Amos bis Maleachi ohne Obadja und Jona (Stand 31.12.2026). Voraussichtlich ist die Bibel in den ersten Januartagen 2027 vollständig. Dann neu bauen und aufschalten ([BIBELSTELLEN.md](BIBELSTELLEN.md#neue-bücher-und-neue-fassungen)) und die Verse zum Mitnehmen angleichen.
+- **Noch nicht übersetzt:** 9 Bücher, Klagelieder und Amos bis Maleachi ohne Obadja und Jona (Stand 31.12.2026). Voraussichtlich ist die Bibel in den ersten Januartagen 2027 vollständig. Dann neu bauen und aufschalten ([BIBELSTELLEN.md](BIBELSTELLEN.md#neue-bücher-und-neue-fassungen)) und die Verse zum Mitnehmen angleichen.
 - **«Jah» in den Psalmen:** In der Fassung mit «der HERR» bleibt «Jah» stehen, die kurze Form von JHWH, zum Beispiel in Ps 150,6. Unter «Hier lesen» erklären wir es, ebenso «Sela» (`WORTE` in `werkzeug/bibeltext.py`). Im Fenster fehlt die Erklärung. Das gehört in Level Bible gelöst, dann kann sie hier weg.

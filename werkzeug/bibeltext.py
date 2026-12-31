@@ -31,22 +31,29 @@ def rede(L):
     M = list(L); M[0] = ''.join(AUF[i] for i in sorted(vorn)) + M[0]; M[-1] += ''.join(ZU[i] for i in reversed(range(offen)))
     return (L, True) if len(set(vorn)) < len(vorn) or DOPPELT.search(' '.join(M)) else (M, False)
 WORTE = (   # Wörter, die fast niemand kennt, mit einem Satz unter dem Text. Bücher angeben, wo das Wort noch etwas anderes heissen kann (Sela ist auch ein Ort)
-    ({'PSA', 'HAB'}, r'\bSela\.', 'Was «Sela» heisst, weiss heute niemand sicher. Vielleicht war es ein Zeichen für die Musik.'),
+    ({'PSA', 'HAB'}, r'\bSela\b', 'Was «Sela» heisst, weiss heute niemand sicher. Vielleicht war es ein Zeichen für die Musik.'),
     (None, r'\bJah\b', '«Jah» ist die kurze Form von Gottes Namen. Die lange ist JHWH, dafür steht hier «der HERR». «Jah» steckt auch in «Halleluja», das heisst: Lobt Jah!'),
     (None, r'\bFrevler', '«Frevler» sind Menschen, die Unrecht tun.'),
-    (None, r'\bHeerscharen\b', '«Heerscharen» sind grosse Heere. Bei «HERR der Heerscharen» denken viele an die Engel oder an die Sterne.'),
+    ({'EXO', 'NUM'}, r'\bHeerscharen\b', '«Heerscharen» sind hier die Israeliten, geordnet wie ein Heer.'),
+    (None, r'\bder Heerscharen\b', '«Heerscharen» sind grosse Heere. Bei «HERR der Heerscharen» denken viele an die Engel oder an die Sterne.'),
     (None, r'\bZion\b', '«Zion» ist ein Hügel in Jerusalem. Oft ist die ganze Stadt gemeint.'),
-    ({'HOS', 'ISA'}, r'\bEfraim\b', '«Efraim» steht hier für Israel, das Reich im Norden.'),
-    ({'HOS'}, r'\bLo-(Ruhama|Ammi)\b', '«Lo-Ruhama» heisst «Kein Erbarmen», «Lo-Ammi» heisst «Nicht mein Volk». Ohne «Lo» heisst es «Erbarmen» und «Mein Volk».'),
+    ({'HOS', 'ISA', 'JER'}, r'(?<!Gebirge )\bEfraim\b', '«Efraim» ist hier meist Israel, das Reich im Norden.'),
+    ({'HOS'}, r'\b(Lo-)?(Ruhama|Ammi)\b', '«Lo-Ruhama» heisst «Kein Erbarmen», «Lo-Ammi» heisst «Nicht mein Volk». Ohne «Lo» heisst es «Erbarmen» und «Mein Volk».'),
     ({'ISA'}, r'\bReis\b', '«Reis» ist hier kein Korn, sondern ein junger Zweig.'),
     ({'ISA'}, r'\bKopfbund\b', 'Ein «Kopfbund» ist ein Tuch, das man um den Kopf wickelt.'),
-    ({'EZK'}, r'\bMenschenkind\b', '«Menschenkind» nennt Gott hier den Propheten Hesekiel.'),
+    ({'EZK'}, r'\bMenschenkind\b', '«Menschenkind» heisst hier der Prophet Hesekiel.'),
     ({'DAN'}, r'\bBeltschazzar\b', '«Beltschazzar» heisst Daniel in Babylon. König Belschazzar ist jemand anders.'),
-    ({'DAN'}, r'\bSatrapen\b', '«Satrapen» waren hohe Beamte. Jeder verwaltete ein Gebiet.'),
+    ({'DAN', 'EST', 'EZR'}, r'\bSatrapen\b', '«Satrapen» waren hohe Beamte. Jeder verwaltete ein Gebiet.'),
     ({'DAN'}, r'\bChaldäer', '«Chaldäer» war der Name eines Volks in Babylon. Im Buch Daniel heissen auch Gelehrte so.'),
+    ({'JER', 'EZK', 'ISA', '2KI', '2CH'}, r'\bChaldäer', 'Die «Chaldäer» waren ein Volk in Babylon.'),
+    ({'JER', 'EZK'}, r'\bNebukadrezzar', '«Nebukadrezzar» ist König Nebukadnezzar. Die Bibel schreibt seinen Namen auf zwei Arten.'),
+    ({'JER'}, r'\bJechonja', 'König «Jechonja» heisst an anderen Stellen Jojachin.'),
+    ({'JER'}, r'\bWachthof\b', 'Der «Wachthof» war ein Hof beim Königshaus. Dort bewachte man Gefangene.'),
+    ({'JER'}, r'\bLöserecht\b', '«Löserecht» heisst: Verwandte durften ein Feld zuerst kaufen, damit es in der Familie blieb.'),
+    ({'JER'}, r'\bSchilo\b', 'In «Schilo» stand früher Gottes Heiligtum. Später wurde es zerstört.'),
     ({'DAN'}, r'\bHochbetagt', '«Hochbetagt» heisst sehr alt.'),
     ({'JOL'}, r'\bNager\b|\bFresser\b', '«Nager» und «Fresser» sind hier Heuschrecken.'),
-    ({'PSA'}, r'Für den Chorleiter|\bMaskil\b', 'Die ersten Worte sind eine Überschrift. Sie sagt zum Beispiel, von wem oder für wen das Lied ist. Nicht alles davon versteht man heute noch.'))
+    ({'PSA'}, r'Für den Chorleiter|\b[Ee]in Maskil\b', 'Die ersten Worte sind eine Überschrift. Sie sagt zum Beispiel, von wem oder für wen das Lied ist. Nicht alles davon versteht man heute noch.'))
 def worte(k, t): return [satz for B, m, satz in WORTE if (not B or k in B) and re.search(m, t)]
 def ganz(T, V): return all('%s.%d.%d' % x in T or x[0] in LB.buecher() and hinweise(*x) for x in V)
 def da(x, T, verse): return [s for s in x['stellen'] if ganz(T, verse(s))]

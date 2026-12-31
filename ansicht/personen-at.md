@@ -142,7 +142,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Das Mädchen bei Naaman | aus Israel verschleppt | Soldaten aus Aram haben sie geraubt, und sie muss Naamans Frau dienen. Trotzdem sagt sie, wer Naaman gesund machen kann: der Prophet in Samaria. Naaman geht hin und wird gesund. _Wie sie heisst und ob sie wieder nach Hause kommt, steht nicht da._ | 2Kön 5,1–5; 2Kön 5,14 |
 | Die vier Männer am Tor von Samaria | aussätzig (schwer hautkrank) und hungrig | Feinde belagern Samaria, und alle hungern. Die vier wagen sich ins Lager: Gott hat die Feinde vertrieben, das Essen ist noch da. Schweigen ist nicht recht, sagen sie und erzählen es allen. | 2Kön 7,1–11 |
 | Joscheba | Königstochter, Frau des Priesters Jojada | Königin Atalja lässt die Königsfamilie töten. Joscheba holt heimlich ihren kleinen Neffen Joasch heraus. Sechs Jahre bleibt er im Tempel versteckt. Dann wird er König. | 2Kön 11,1–4; 2Kön 11,12; 2Chr 22,11–12 |
-| Gomer | Frau des Propheten Hosea | Hosea heiratet sie, weil Gott es sagt. Ihre drei Kinder bekommen von Gott traurige Namen wie «Kein Erbarmen». Damit redet er zu Israel. Später verspricht er neue Namen: «Erbarmen» und «Mein Volk». _Im Buch gilt sie als untreu, so wie Israel, das anderen Göttern nachläuft. Was sie selbst dazu sagt, steht nicht da._ | Hos 1,2–9; Hos 2,1–3; Hos 2,25 |
+| Gomer | Frau des Propheten Hosea | Hosea heiratet sie, weil Gott es sagt. Gott gibt ihren drei Kindern Namen wie Lo-Ruhama, «Kein Erbarmen». Damit redet er zu Israel. Später verspricht er neue Namen: «Erbarmen» und «Mein Volk». _Im Buch gilt sie als untreu, so wie Israel, das anderen Göttern nachläuft. Was sie selbst dazu sagt, steht nicht da._ | Hos 1,2–9; Hos 2,1–3; Hos 2,25 |
 
 ## Juda allein
 
@@ -157,7 +157,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 | Name | Wer | Was die Bibel erzählt | Stellen |
 |---|---|---|---|
-| Schadrach, Meschach und Abed-Nego | Freunde von Daniel | Sie knien nicht vor dem goldenen Bild des Königs. Unser Gott kann uns retten, sagen sie, und wenn nicht, bleiben wir dabei. Der König lässt sie ins Feuer werfen, Gott beschützt sie. _Auf Hebräisch heissen sie Hananja, Mischaël und Asarja._ | Dan 1,6–7; Dan 3,12–28 |
+| Schadrach, Meschach und Abed-Nego | Freunde von Daniel | Sie knien nicht vor dem goldenen Standbild. Kann Gott uns retten, tut er es, sagen sie. Wenn nicht, bleiben wir dabei. Der König lässt sie ins Feuer werfen, Gott beschützt sie. _Auf Hebräisch heissen sie Hananja, Mischaël und Asarja._ | Dan 1,6–7; Dan 3,12–28 |
 
 ## Rückkehr
 

@@ -2042,7 +2042,7 @@
    "name": "Hosea",
    "amt": "Prophet",
    "zeit": "Geteiltes Reich",
-   "text": "Gott sagt zu ihm: Liebe eine Frau, die dir untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen.",
+   "text": "Gott sagt zu ihm: Liebe eine Frau, die untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen.",
    "stellen": [
     {
      "text": "Hos 1,1–9",
@@ -2569,7 +2569,7 @@
    "name": "Urija, Sohn Schemajas",
    "amt": "Prophet",
    "zeit": "Juda allein",
-   "text": "Jojakim lässt ihn töten.",
+   "text": "Jojakim tötet ihn.",
    "stellen": [
     {
      "text": "Jer 26,20–23",
@@ -2600,7 +2600,7 @@
    "name": "Jeremia",
    "amt": "Prophet",
    "zeit": "Juda allein",
-   "text": "Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine tiefe Grube, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund.",
+   "text": "Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine Zisterne, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund.",
    "stellen": [
     {
      "text": "Jer 1,1–10",
@@ -2804,7 +2804,7 @@
    "name": "Hesekiel",
    "amt": "Prophet, Priester",
    "zeit": "Exil",
-   "text": "Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: ein Tal voller Knochen, die wieder lebendig werden, und Wasser, das aus dem Tempel fliesst.",
+   "text": "Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: eine Ebene voll Knochen, die lebendig werden, und Wasser, das aus dem Tempel fliesst.",
    "stellen": [
     {
      "text": "Hes 1,1–3",
@@ -2824,7 +2824,7 @@
     }
    ],
    "wer_bin_ich": {
-    "text": "Vor mir liegt ein Tal voll trockener Knochen. Ich rede, wie Gott es mir sagt, und da beginnt es zu rasseln.",
+    "text": "Die Ebene um mich ist voll trockener Knochen. Ich rede, wie Gott es mir sagt, und da beginnt es zu dröhnen.",
     "stelle": {
      "text": "Hes 37,1–7",
      "usfm": "EZK.37.1-EZK.37.7"
@@ -3825,7 +3825,7 @@
      "usfm": "ISA.39.1-ISA.39.2"
     }
    ],
-   "text": "Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze."
+   "text": "Hiskija war krank. Er schickt ihm einen Brief und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze."
   },
   {
    "id": "H-037",

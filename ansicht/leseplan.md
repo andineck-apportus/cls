@@ -5293,7 +5293,7 @@ Rut, die Fremde aus Moab, sammelt Ähren auf dem Feld von Boas, einem Verwandten
 - **Rate-Frage:** In Betlehem wird ein Geschäft vor Zeugen abgemacht. Was gibt man dem anderen, damit es gilt: die Hand, einen Schuh oder Brot? _Einen Schuh. Den zieht man dafür extra aus._ (Rut 4,7–8)
 - **Zum Mitnehmen:** Wie kostbar ist deine Treue, Gott! Menschen finden Zuflucht im Schatten deiner Flügel. (aus einem Lied von David an Gott, Ps 36,8)
 - **Mehr dazu:** 3Mo 19,9–10: Nicht alles abernten, sagt das Gesetz. Was am Rand steht, ist für Arme und Fremde.
-- **Mehr dazu:** Jer 32,6–15: Jeremia kauft ein Feld, mit Zeugen und Waage, und lässt den Vertrag in einen Tonkrug legen.
+- **Mehr dazu:** Jer 32,6–15: Jeremia kauft ein Feld, mit Zeugen und Waage, und lässt den Vertrag in ein Tongefäss legen.
 - **Mehr dazu:** Lk 2,1–7: Viel später reisen Maria und Josef nach Betlehem. Ihr Kind liegt dort in einer Futterkrippe.
 
 ### Was Jesus lehrt, wie die Gemeinde beginnt
@@ -6506,13 +6506,13 @@ Joschija hört, was im gefundenen Buch steht, und zerreisst seine Kleider. Sein 
 
 Jer 1,1–19 · `L-2MI4-07`
 
-Gott sagt Jeremia, dass er Prophet werden soll. Jeremia antwortet, er sei zu jung zum Reden. Gott verspricht, bei ihm zu sein, und berührt seinen Mund. Dann sieht Jeremia einen Mandelzweig und einen kochenden Topf.
+Gott sagt Jeremia, dass er Prophet werden soll. Jeremia antwortet, er sei zu jung zum Reden. Gott verspricht, bei ihm zu sein, und berührt seinen Mund. Dann sieht Jeremia einen Mandelzweig und einen angeheizten Topf.
 
 - **Damals:** Jeremia lebte zur Zeit des Königs Joschija in Anatot, nahe bei Jerusalem (Jer 1,1–2). Zum Zweig gehört ein hebräisches Wortspiel: Mandelbaum heisst schaked, «ich wache» heisst schoked. In Israel blüht der Mandelbaum als einer der ersten, wenn es noch Winter ist.
 - **Heute:** «Dafür bist du zu jung» hören Kinder oft von anderen. Jeremia sagt es von sich selbst, als er vor vielen Leuten reden soll.
 - **Mach was draus:** Wofür bist du angeblich zu jung? Such dir etwas aus und verhandle: den Ausflug planen, einen Abend lang die Musik bestimmen, für alle kochen. Für alles, was heiss, scharf oder schnell ist, holst du jemand Erwachsenen dazu.
 - **Zeichen:** kind, hand, topf
-- **Rate-Frage:** Jeremia findet sich zu jung zum Reden. Wozu macht Gott ihn: zu einem Löwen, einer eisernen Säule oder einem Adler? _Zu einer eisernen Säule. Ausserdem zu einer festen Stadt und zu Mauern aus Bronze._ (Jer 1,6–18)
+- **Rate-Frage:** Jeremia findet sich zu jung zum Reden. Wozu macht Gott ihn: zu einem Löwen, einer eisernen Säule oder einem Adler? _Zu einer eisernen Säule. Ausserdem zu einer befestigten Stadt und zu Mauern aus Bronze._ (Jer 1,6–18)
 - **Zum Mitnehmen:** Sag nicht: Ich bin zu jung. (Gott zu Jeremia, Jer 1,7)
 - **Mehr dazu:** 2Mo 4,10–17: Auch Mose will nicht. Er könne nicht gut reden, sagt er, Gott solle jemand anderen schicken.
 - **Mehr dazu:** 1Sam 3,1–10: Gott ruft den jungen Samuel, als der schon liegt. Dreimal rennt Samuel zum Falschen.
@@ -7508,7 +7508,7 @@ Mehrmals raten Freunde Paulus davon ab, nach Jerusalem zu gehen. Der Prophet Aga
 - **Zeichen:** boot, seil, herz
 - **Rate-Frage:** Der Prophet Agabus nimmt in Cäsarea den Gürtel des Paulus. Wen fesselt er damit: Paulus, einen Esel oder sich selbst? _Sich selbst, an Füssen und Händen. So werde es Paulus in Jerusalem gehen._ (Apg 21,10–11)
 - **Zum Mitnehmen:** Der Wille des Herrn soll geschehen! (Freunde des Paulus, als er sich nicht umstimmen lässt, Apg 21,14)
-- **Mehr dazu:** Jer 13,1–11: Gott lässt Jeremia einen Gürtel im Felsspalt verstecken, bis er verdorben ist. Die Botschaft dazu ist hart.
+- **Mehr dazu:** Jer 13,1–11: Gott lässt Jeremia einen Schurz im Felsspalt verstecken, bis er verdorben ist. Die Botschaft dazu ist hart.
 - **Mehr dazu:** Joh 11,7–16: Jesus will dorthin, wo man ihn steinigen wollte. Thomas sagt: Dann gehen wir mit und sterben mit ihm.
 - **Mehr dazu:** Röm 15,25–32: Paulus bringt Geld für die Armen nach Jerusalem und bittet: Betet, dass es gut ausgeht.
 - **Mehr dazu:** Apg 8,26–40: Das ist der Philippus mit den vier Töchtern, Jahre früher, neben einem rollenden Reisewagen.
@@ -7658,7 +7658,7 @@ Beim Angriff der Kuschiter ruft Asa zu Gott und gewinnt. Das Volk erneuert den B
 - **Zeichen:** mauer, gebet, schloss
 - **Rate-Frage:** Der Nachbarkönig Bascha baut an einer Festung und lässt sie plötzlich stehen. Was macht König Asa mit den Steinen und Balken? _Er lässt sie wegtragen und baut damit zwei eigene Städte aus._ (2Chr 16,5–6)
 - **Zum Mitnehmen:** Freuen soll sich das Herz derer, die den HERRN suchen! Fragt nach dem HERRN und seiner Kraft, sucht immer sein Angesicht! (aus einem Lied für die Nachkommen Abrahams, Ps 105,3–4)
-- **Mehr dazu:** Jer 37,16–21: Auch Jeremia wird eingesperrt. Dann lässt ihn der König heimlich holen und fragt nach einem Wort von Gott.
+- **Mehr dazu:** Jer 37,16–21: Auch Jeremia wird eingesperrt. Dann lässt ihn der König holen und fragt heimlich nach einem Wort von Gott.
 - **Mehr dazu:** Ps 27,7–14: Jemand sucht Gott und fürchtet, dass er sich versteckt. Trotzdem hält er die Hoffnung fest.
 - **Mehr dazu:** Mt 7,7–11: Sucht, sagt Jesus, und klopft an. Wer gibt seinem Kind schon einen Stein statt Brot?
 - **Mehr dazu:** Apg 17,22–28: In Athen entdeckt Paulus einen Altar für einen unbekannten Gott. Gott ist keinem von uns fern, sagt er.
@@ -8286,7 +8286,7 @@ Gott erinnert sich: Er hat Israel aus Ägypten gerufen, gehen gelehrt und auf de
 - **Zum Mitnehmen:** Wie könnte ich dich aufgeben, Efraim, dich ausliefern, Israel? Mein Herz hat sich in mir umgedreht, mein ganzes Mitgefühl ist entbrannt. (Gott beim Propheten Hosea zu Israel, Hos 11,8)
 - **Mehr dazu:** Jes 49,13–16: Kann eine Frau ihr kleines Kind vergessen? Selbst wenn, sagt Gott zu Zion, ich vergesse dich nicht.
 - **Mehr dazu:** 5Mo 32,10–12: Wie ein Adler über seinen Jungen schwebt Gott in diesem Lied und trägt sein Volk auf Flügeln.
-- **Mehr dazu:** Jer 31,18–20: Efraim klagt und schämt sich. Gott nennt ihn seinen lieben Sohn, und Gottes Innerstes ist aufgewühlt.
+- **Mehr dazu:** Jer 31,18–20: Efraim klagt und schämt sich. Gott denkt immer noch an ihn, und sein Inneres ist unruhig um ihn.
 - **Mehr dazu:** Mt 2,13–15: Bei Nacht flieht Josef mit Maria und dem Kind nach Ägypten. Matthäus sieht darin Hoseas Satz erfüllt.
 
 #### Jesaja wird berufen
@@ -9327,7 +9327,7 @@ Mose spricht von Zerstreuung und Rückkehr. Das Gebot sei nicht im Himmel und ni
 - **Zum Mitnehmen:** Wähle das Leben, damit du lebst, du und deine Nachkommen. (Mose zu Israel, 5Mo 30,19)
 - **Mehr dazu:** Neh 1,1–11: Nehemia lebt in der Fremde und erinnert Gott an ebendieses Versprechen: Ich bringe euch zurück.
 - **Mehr dazu:** Jos 24,14–18: Auch Josua stellt alle vor die Wahl und sagt gleich, wofür er sich selbst entscheidet.
-- **Mehr dazu:** Jer 31,31–34: Gott kündigt Israel und Juda einen neuen Bund an und schreibt ihnen seine Weisung ins Herz.
+- **Mehr dazu:** Jer 31,31–34: Gott kündigt Israel und Juda einen neuen Bund an: Er schreibt ihnen seine Weisung ins Herz.
 - **Mehr dazu:** Röm 10,6–13: Paulus greift Moses Sätze auf. Niemand muss in den Himmel steigen oder in die Tiefe.
 
 ### Jeremia und der Fall Jerusalems
@@ -9403,7 +9403,7 @@ Schon vor der Geburt hat Gott Jeremia zum Propheten bestimmt. Er soll Königreic
 
 Jer 18,1–12; Jer 19,1–15 · `L-2YT1-06`
 
-Ein Töpfer macht aus einem misslungenen Gefäss ein neues. So, sagt Gott, könne er mit Völkern umgehen. Später zerschlägt Jeremia einen fertigen Krug: So will Gott Volk und Stadt zerbrechen.
+Ein Töpfer macht aus einem misslungenen Gefäss ein neues. So, sagt Gott, könne er mit Völkern umgehen. Dann soll Jeremia einen fertigen Krug zerbrechen: So will Gott Volk und Stadt zerbrechen.
 
 > **Gut zu wissen:** Jer 19 ist eines der härtesten Kapitel im Buch. In Jer 19,5 werden Kinder als Opfer verbrannt, und in Jer 19,9 droht Gott mit einer Belagerung, in der Hungernde sogar ihre Kinder essen. Jer 19,7–9 kannst du auslassen. Ein Kapitel vorher sagt Gott auch: Kehrt ein Volk um, lässt er das Unheil nicht kommen (Jer 18,7–8).
 
@@ -9422,7 +9422,7 @@ Ein Töpfer macht aus einem misslungenen Gefäss ein neues. So, sagt Gott, könn
 
 Jer 15,10–21; Jer 38,1–13; Jer 39,15–18 · `L-2YT1-05`
 
-Jeremia klagt vor Gott, dass er überhaupt geboren wurde. Weil er zur Übergabe rät, lassen Beamte ihn in eine schlammige Zisterne hinab. Der Kuschit Ebed-Melech holt ihn heraus. Gott lässt dem Retter sagen, dass er überleben wird.
+Jeremia klagt vor Gott, dass er überhaupt geboren wurde. Weil er zur Übergabe rät, lassen Beamte ihn in eine schlammige Zisterne hinab. Der Kuschiter Ebed-Melech holt ihn heraus. Gott lässt dem Retter sagen, dass er überleben wird.
 
 > **Gut zu wissen:** Jeremia leidet so sehr, dass er seine Geburt beklagt (Jer 15,10). Später soll er in einer Zisterne verhungern (Jer 38,6–9). Beide Male bleibt er nicht allein: Gott steht zu ihm (Jer 15,20), und Ebed-Melech holt Hilfe.
 
@@ -9440,7 +9440,7 @@ Jeremia klagt vor Gott, dass er überhaupt geboren wurde. Weil er zur Übergabe 
 
 Jer 29,4–14; Mt 22,15–22 · `L-2YT3-06`
 
-Jeremia schreibt den Verschleppten in Babylon: Baut Häuser, sucht das Wohl der Stadt, nach siebzig Jahren holt Gott euch zurück. Jesus wird gefragt, ob man dem Kaiser Steuern zahlen darf, und lässt sich eine Münze zeigen.
+Jeremia schreibt den Verschleppten in Babylon: Baut Häuser, sucht den Frieden der Stadt, nach siebzig Jahren holt Gott euch zurück. Jesus wird gefragt, ob man dem Kaiser Steuern zahlen darf, und lässt sich eine Münze zeigen.
 
 - **Damals:** 597 v. Chr. brachte Nebukadnezzar den König und viele Leute nach Babylonien. Zur Zeit Jesu herrschte Rom. Auf seinen Münzen nannte sich Kaiser Tiberius «Sohn des göttlichen Augustus».
 - **Heute:** Viele Menschen leben in einem Land, das sie sich nicht ausgesucht haben oder dessen Sprache sie erst lernen. «Zukunft und Hoffnung» aus diesem Brief (Jer 29,11) steht heute auf vielen Karten. Damals galt der Satz Leuten, die siebzig Jahre warten mussten.
@@ -9468,7 +9468,7 @@ Gott will die Zerstreuten heimholen, auch Blinde, Lahme und Schwangere. Mit Isra
 - **Mehr dazu:** 2Kor 3,1–6: Ihr seid mein Empfehlungsbrief, schreibt Paulus nach Korinth, geschrieben auf Herzen und nicht auf Stein.
 - **Mehr dazu:** Lk 22,14–20: Beim letzten Essen hält Jesus einen Becher in der Hand und spricht vom neuen Bund.
 
-#### Jeremia kauft einen Acker
+#### Jeremia kauft ein Feld
 
 Jer 32,1–15; Jer 32,36–44 · `L-E14B-04` · 2026 ergänzt
 
@@ -9480,7 +9480,7 @@ Während Babylon Jerusalem belagert, kauft der gefangene Jeremia ein Feld von se
 - **Zeichen:** waage, rolle, haeuser
 - **Rate-Frage:** Der Prophet Jeremia hat einen Kaufvertrag, der viele Jahre überstehen soll. Worin lässt er ihn aufbewahren? _In einem Gefäss aus Ton. Baruch soll sich darum kümmern._ (Jer 32,13–14)
 - **Zum Mitnehmen:** In diesem Land werden wieder Häuser und Äcker und Weinberge gekauft. (Gott durch Jeremia, während Babylon Jerusalem belagert, Jer 32,15)
-- **Mehr dazu:** Jer 32,16–27: Kaum ist der Acker bezahlt, fragt Jeremia Gott, was das mitten im Krieg eigentlich soll.
+- **Mehr dazu:** Jer 32,16–27: Kaum ist das Feld bezahlt, sagt Jeremia zu Gott, dass die Stadt doch schon verloren ist.
 - **Mehr dazu:** Mt 13,44–46: Noch jemand kauft unbedingt ein Feld. Darin liegt ein Schatz, den er wieder versteckt hat.
 - **Mehr dazu:** Jes 65,17–25: Gott verspricht Jerusalem einen Neuanfang. Wer ein Haus baut, wird selber darin wohnen.
 
@@ -9490,7 +9490,7 @@ Jer 39,1–14; Jer 40,1–6 · `L-E14B-01` · 2026 ergänzt
 
 Die Babylonier dringen in Jerusalem ein. König Zidkijas Söhne werden getötet, ihn selbst macht man blind. Häuser brennen, viele müssen fort. Jeremia darf wählen und bleibt bei denen, die im Land übrig sind.
 
-> **Gut zu wissen:** In Jer 39,6–7 muss König Zidkija zusehen, wie seine Söhne getötet werden, dann sticht man ihm die Augen aus. Willst du das nicht lesen, geh von Jer 39,5 zu Jer 39,10: Dort bekommen Arme Weinberge und Äcker. Wer selbst Krieg oder Flucht erlebt hat, liest den Abschnitt vielleicht besser mit jemandem zusammen.
+> **Gut zu wissen:** In Jer 39,6–7 muss König Zidkija zusehen, wie seine Söhne getötet werden, dann macht man ihn blind. Willst du das nicht lesen, geh von Jer 39,5 zu Jer 39,10: Dort bekommen Arme Weinberge und Äcker. Wer selbst Krieg oder Flucht erlebt hat, liest den Abschnitt vielleicht besser mit jemandem zusammen.
 
 - **Damals:** Die Belagerung dauerte rund anderthalb Jahre (Jer 39,1–2). Die Stadt fiel 587 oder 586 v. Chr.; in Büchern findest du beide Jahre. Arme Leute bekamen danach Weinberge und Äcker (Jer 39,10).
 - **Heute:** Bilder von zerstörten Städten und von Menschen mit wenig Gepäck kennen viele aus den Nachrichten, manche aus eigener Erfahrung. Die einen müssen gehen, die anderen bleiben zurück, und beides ist schwer.
@@ -9851,7 +9851,7 @@ Samuel warnt die Ältesten vor einem König, der Söhne, Felder und Ernten beans
 - **Zum Mitnehmen:** Was verlangt der HERR anderes von dir, als Recht zu tun, Güte zu lieben und bescheiden mit deinem Gott zu gehen? (Der Prophet Micha, Mi 6,8)
 - **Mehr dazu:** Ri 9,7–15: Die Bäume suchen einen König. Ölbaum, Feigenbaum und Weinstock haben Besseres zu tun, der Dornbusch nicht.
 - **Mehr dazu:** 1Kön 21,1–19: Der König will einen Weinberg, die Königin lässt den Besitzer umbringen. Da schickt Gott den Propheten Elija.
-- **Mehr dazu:** Jer 26,7–19: Jeremia ist angeklagt. Da erinnern sich ein paar Alte an Michas Satz, rund hundert Jahre alt.
+- **Mehr dazu:** Jer 26,7–19: Jeremia ist angeklagt. Da erinnern sich einige Älteste an Michas Satz, rund hundert Jahre alt.
 - **Mehr dazu:** Mi 4,1–5: Ein Kapitel weiter malt Micha das Gegenbild: Aus Schwertern werden Pflugscharen, und niemand hat mehr Angst.
 
 ### Briefe an Leute unter Druck
@@ -10252,7 +10252,7 @@ Assyrien erobert Samaria und verschleppt die Bewohner. Gott hat Israel verstosse
 - **Rate-Frage:** In Samaria werden fremde Völker angesiedelt, und bald laufen dort Löwen herum. Wen schickt der König von Assyrien: Jäger, Soldaten oder einen Priester? _Einen verschleppten Priester. Er soll zeigen, wie man den Gott dieses Landes verehrt._ (2Kön 17,24–28)
 - **Zum Mitnehmen:** Wie könnte ich dich aufgeben, Efraim, dich ausliefern, Israel? Mein Herz hat sich in mir umgedreht, mein ganzes Mitgefühl ist entbrannt. (Gott beim Propheten Hosea zu Israel, Hos 11,8)
 - **Mehr dazu:** Hos 11,1–9: Gott erinnert sich, wie er Israel laufen beibrachte. Er bringt es nicht übers Herz, es aufzugeben.
-- **Mehr dazu:** Jer 31,15–20: Rahel weint um ihre Kinder. Gott verspricht die Heimkehr und nennt Efraim seinen teuren Sohn.
+- **Mehr dazu:** Jer 31,15–20: Rahel weint um ihre Kinder. Gott verspricht die Heimkehr und hat Erbarmen mit Efraim.
 - **Mehr dazu:** 2Chr 30,1–12: Hiskija lädt auch die Übriggebliebenen im Norden zum Passa ein. Viele lachen die Boten aus, einige kommen.
 - **Mehr dazu:** Joh 4,19–26: Auf diesem Berg oder in Jerusalem, wo verehrt man Gott richtig? Eine Samaritanerin spricht Jesus darauf an.
 
@@ -10709,7 +10709,7 @@ Zerbrechliche Tongefässe mit einem Schatz darin: So sieht Paulus sich und seine
 - **Zum Mitnehmen:** Von allen Seiten bedrängt, aber nicht erdrückt; ratlos, aber nicht verzweifelt; verfolgt, aber nicht verlassen; niedergeworfen, aber nicht vernichtet. (Paulus über sich und seine Mitarbeiter, 2Kor 4,8–9)
 - **Mehr dazu:** Ri 7,16–21: Gideons Leute verstecken Fackeln in Tonkrügen. Dann zerschlagen sie alle Krüge gleichzeitig, und das Heer flieht.
 - **Mehr dazu:** Jer 18,1–6: Ein Töpfer formt ein missratenes Gefäss neu. So seid ihr in meiner Hand, sagt Gott zu Israel.
-- **Mehr dazu:** Jer 32,6–15: Mitten in der Belagerung lässt Gott Jeremia einen Acker kaufen. Der Vertrag kommt in einen Tonkrug.
+- **Mehr dazu:** Jer 32,6–15: Mitten in der Belagerung lässt Gott Jeremia ein Feld kaufen. Der Vertrag kommt in ein Tongefäss.
 
 #### Versöhnung
 

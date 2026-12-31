@@ -466,7 +466,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 5Mo 17,18; Jer 36,18–23; 2Tim 4,13; Hiob 19,23–24; Lk 4,17–20; Ps 119,105 · `E-J13-T1-L06`
 
 - **Damals:** Baruch schreibt mit Tinte auf eine Rolle (Jer 36,18). Paulus bittet um seine Pergamente, das sind Blätter aus Tierhaut (2Tim 4,13). Hiob wünscht sich, dass seine Worte mit einem Griffel aus Eisen und mit Blei in Fels gehauen werden (Hiob 19,23–24). Jesus rollt eine Buchrolle auf (Lk 4,17–20).
-- **Entdecken:** Was macht König Jojakim in Jer 36,23 mit der Rolle? _Er lässt sie Stück für Stück abschneiden und verbrennt sie._
+- **Entdecken:** Was macht König Jojakim in Jer 36,23 mit der Rolle? _Er schneidet sie Stück für Stück ab und verbrennt sie._
 - **Weiterdenken zu Ps 119,105:** In Ps 119,105 ist Gottes Wort eine Lampe für den Fuss. Wie weit leuchtet so eine Lampe, und wofür reicht das?
 
 ## Die vergessene Garbe, der wachsende Same
@@ -1034,8 +1034,8 @@ Jer 1,4–19 · `E-J14-T1-L04`
 
 Jer 18,1–12; Jer 19,1–2; Jer 19,10–11 · `E-J14-T1-L06`
 
-- **Entdecken:** Was geschieht laut Jer 18,8, wenn das Volk umkehrt? _Gott lässt vom angekündigten Unheil ab._
-- **Beobachten:** In Jer 18 formt der Töpfer weichen Ton neu. In Jer 19 zerbricht Jeremia einen fertigen Krug.
+- **Entdecken:** Was geschieht laut Jer 18,8, wenn ein Volk umkehrt? _Gott lässt vom angekündigten Unheil ab._
+- **Beobachten:** In Jer 18 formt der Töpfer weichen Ton neu. In Jer 19 soll Jeremia einen Krug zerbrechen.
 - **Weiterdenken:** Beim Töpfer ist der Ton noch weich, beim Krug nicht mehr. Was ändert das an der Botschaft?
 - **Hinweis:** In Jer 19,11 sagt Gott, er werde Volk und Stadt zerbrechen wie den Krug. Ausgelassen sind hier die Verse 19,3–9: Dort geht es um Kinder, die geopfert wurden, und Gott kündigt Schreckliches an. Lies sie nicht allein. In 18,4 wirft der Töpfer den Ton nicht weg, er formt daraus etwas Neues.
 
@@ -1059,7 +1059,7 @@ Jer 36,20–32; 2Chr 34,14–21; Lk 1,1–4 · `E-TH-J10-T4`
 Jer 38,1–13; Jer 39,15–18; Jer 15,10–21; Jer 20,7–9 · `E-J14-T1-L05`
 
 - **Einstieg:** Ein Fremder am Hof holt den Propheten aus dem Schlamm.
-- **Entdecken:** Womit schützt Ebed-Melech Jeremias Arme vor den Seilen? _Alte Lumpen und Kleider, Jer 38,11–12_
+- **Entdecken:** Womit schützt Ebed-Melech Jeremias Arme vor den Seilen? _Alte Lappen und Lumpen, Jer 38,11–12_
 - **Weiterdenken:** Jeremia nennt Gott einen Bach, der trügt (15,18). Was geschieht zwischen den beiden in 15,18–21?
 - **Hinweis:** Jeremia wird in eine Zisterne hinuntergelassen und soll dort sterben (38,4–6). Er kommt wieder heraus (38,13). In 15,10 klagt er, dass er überhaupt geboren ist.
 
