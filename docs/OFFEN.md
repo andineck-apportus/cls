@@ -35,5 +35,5 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 
 ## In Level Bible
 
-- **Ein Vers zu früh:** Ein Link zu mehreren Versen (`#/GEN/1,26`) landet beim ersten Öffnen manchmal einen Vers davor, am 31.12.2026 bei 26 von 72 Stichproben. Links zu einem einzelnen Vers und zu einem Kapitel sind nicht betroffen. Der Fehler liegt in Level Bible und ist dort in der Roadmap vermerkt.
-- **Noch nicht übersetzt:** 19 Bücher, darunter die Psalmen und die meisten Propheten. Dort führt das Fenster zur Lutherbibel. Neue Bücher erscheinen im Fenster von selbst. Für «Hier lesen» neu bauen und aufschalten ([BIBELSTELLEN.md](BIBELSTELLEN.md#neue-bücher-und-neue-fassungen)), danach die Verse zum Mitnehmen aus diesem Buch vergleichen.
+- **Neu übersetzt, hier noch nicht eingebaut:** Psalmen, Sprüche, Prediger und Hohelied (seit dem 31.12.2026). Das Fenster zeigt sie schon. Unter «Hier lesen» fehlen sie noch, und «Über uns» nennt die Psalmen noch als Beispiel für ein fehlendes Buch.
+- **Noch nicht übersetzt:** 15 Bücher, von Jesaja bis Maleachi alle ausser Obadja und Jona. Dort führt das Fenster zur Lutherbibel. Neue Bücher erscheinen im Fenster von selbst. Für «Hier lesen» neu bauen und aufschalten ([BIBELSTELLEN.md](BIBELSTELLEN.md#neue-bücher-und-neue-fassungen)), danach die Verse zum Mitnehmen aus diesem Buch vergleichen.
