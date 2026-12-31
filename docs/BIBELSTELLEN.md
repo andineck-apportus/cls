@@ -9,9 +9,22 @@ Jede Bibelstelle ist ein Link. Wer sie antippt, liest den Text in einem Fenster 
 | **Alle** | die Stelle als Titel und der Text, sonst nichts. Ein einzelner Vers steht ohne Nummer |
 | **Wer mehr lesen will** | «Ganzes Kapitel», die Stelle ist darin hervorgehoben. Lange Stellen kommen in Teilen («Weiterlesen») |
 | **Wer mehr wissen will** | ein leiser Link «Hintergrund und Urtext in Level Bible». Urtext und Erklärungen bauen wir hier nicht nach |
+| **Quelle** | «Level Bible, nah am Urtext übersetzt. Fassung vom 28.12.2026.» |
 | **Buch noch nicht übersetzt** | ein Satz dazu und ein Knopf zur Lutherbibel auf bibleserver.com |
 
 Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und bei einem Ladefehler führt derselbe Link direkt zu Level Bible oder zur Lutherbibel.
+
+## Wohin der Link nach Level Bible führt
+
+| Im Fenster steht | Ansicht in Level Bible | Adresse |
+|---|---|---|
+| ein einzelner Vers | dieser Vers, mit Hintergrund und Urtext | `#/GEN/1/31` |
+| mehrere Verse | Lesen ab dem ersten Vers | `#/GEN/1,26` |
+| das ganze Kapitel | das Kapitel von Anfang an | `#/GEN/1` |
+
+## Wie wir zitieren
+
+Der Text heisst «Level Bible», nicht «unsere Übersetzung», und ohne das Kürzel `LVL-DEU`. Dazu steht das Datum der Fassung. Level Bible datiert jeden Abschnitt einzeln; zeigt das Fenster mehrere, gilt das jüngste Datum. Es meint immer die letzte Fassung bis zu diesem Tag. Weil Level Bible «JHWH» schreibt und wir «der HERR», steht das dabei, wo es vorkommt.
 
 ## Regeln für Texte
 
@@ -37,7 +50,7 @@ Ein Link sieht so aus:
 <a class="bs" href="https://levelbible.pages.dev/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41" data-t="Markus 4,35–41">Mk 4,35–41</a>
 ```
 
-`dist/bibel/MRK.4.json` enthält das Kapitel: `k` der Name des Buchs, `v` die Verse als `[Vers, Text]` (zählt die Lutherbibel anders, folgen deren Kapitel und Vers), `h` Hinweise zu Versen, die in den ältesten Handschriften fehlen.
+`dist/bibel/MRK.4.json` enthält das Kapitel: `k` der Name des Buchs, `f` das Datum der Fassung (`[ab Vers, Datum]`), `v` die Verse als `[Vers, Text]` (zählt die Lutherbibel anders, folgen deren Kapitel und Vers), `h` Hinweise zu Versen, die in den ältesten Handschriften fehlen.
 
 ## Neue Bücher übernehmen
 

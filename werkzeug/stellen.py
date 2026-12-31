@@ -67,9 +67,12 @@ def finde(t):
         while ',' not in m[2] and k not in EIN and (n := UNDKAP.match(t, p)) and ziel(k, n[1] + (f'–{n[2]}' if n[2] else '')): yield n.start(1), n.end(), k, n[1] + (f'–{n[2]}' if n[2] else ''); p = n.end()   # «Psalm 109 und 137»
 # ---- Links
 VORHANDEN = set()   # Bücher, deren Text es auf der Website gibt; setzt website.py aus inhalte/bibeltext.json
+def levelbible(b):
+    """«GEN.1.31» → Ansicht des Verses, «GEN.1.26-GEN.1.31» → Lesen ab Vers 26, ab Vers 1 → das Kapitel. Gleich wie lb() in website/bibelstelle.js"""
+    k, c, v = b.split(' ')[0].split('-')[0].split('.'); return f"https://levelbible.pages.dev/#/{k}/{c}" + (f'/{v}' if not re.search('[ -]', b) else f',{v}' if v != '1' else '')
 def adresse(k, z):
     """Wohin der Link ohne Skript führt: Level Bible, bei Büchern, die dort noch fehlen, die Lutherbibel"""
-    if k in VORHANDEN: b, c, v = ziel(k, z).split(' ')[0].split('-')[0].split('.'); return f"https://levelbible.pages.dev/#/{b}/{c}{',' + v if int(v) > 1 else ''}"
+    if k in VORHANDEN: return levelbible(ziel(k, z))
     return 'https://www.bibleserver.com/LUT/' + urllib.parse.quote(NAME[k].replace('. ', '.') + ('1,' if k in EIN and ',' not in z else '') + z.replace('–', '-'))
 def teile(s):
     """Stelle aus inhalte/ → Buch und Zahlen, wie sie angeschrieben ist («1Kor 11,20–22.33–34» sagt mehr als usfm). Bei «Mk 3,20; Mk 3,31» die erste"""

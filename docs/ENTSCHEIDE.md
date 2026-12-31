@@ -182,3 +182,5 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 129 | Alles, was Level Bible übersetzt hat, liegt auf unserer Seite, 44 Bücher. Das ersetzt den Ausschnitt für den Leseplan. | Jede Stelle lässt sich öffnen, ohne dass beim Lesen eine fremde Seite aufgerufen wird. |
 | 130 | Fehlt ein Buch in unserer Übersetzung, sagt das Fenster das und bietet die Lutherbibel an. | Moderne Bibeln dürfen wir nicht abdrucken. So geht trotzdem nie ungefragt eine andere Seite auf. |
 | 131 | Gottes Name wird in jedem Vers einzeln in den richtigen Fall gesetzt («des HERRN», «dem HERRN»). | Eine Regel allein trifft den Fall nicht zuverlässig. |
+| 132 | Unter dem Bibeltext steht «Level Bible» mit dem Datum der Fassung statt «Unsere eigene Übersetzung». Das Kürzel lassen wir weg. | So zitiert man andere Bibeln auch, und der Text lässt sich wiederfinden. |
+| 133 | Ein einzelner Vers führt in Level Bible zum Vers, mehrere Verse zum Lesen ab dem ersten, das ganze Kapitel zum Kapitel. | Man landet dort, wo man gerade gelesen hat. |

@@ -34,6 +34,6 @@ def setze(k, t, F, davor=''):
     return o + t[p:]
 if __name__ == '__main__':
     import bibeltext as BT
-    T = BT.vorlage(BT.APP); d = json.loads(DATEI.read_text(encoding='utf-8')); k, f = sys.argv[1:3]
+    T, _ = BT.vorlage(BT.APP); d = json.loads(DATEI.read_text(encoding='utf-8')); k, f = sys.argv[1:3]
     assert re.fullmatch('[NGDAV]+', f) and len(f) == len(ORT.findall(T[k])), T[k]
     d['verse'][k] = f'{summe(T[k])} {f}'; DATEI.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8'); print(setze(k, T[k], d['verse']))

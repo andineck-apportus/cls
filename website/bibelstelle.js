@@ -13,9 +13,13 @@ const rede=L=>{let vorn='',offen=[];
     if(ZU[z]){if(z==='‹'&&!offen.length){vorn='«'+vorn;offen=['«'];}else if(offen.at(-1)===z)return L;offen.push(z);}
     else if(PAAR[z]){if(offen.at(-1)===PAAR[z])offen.pop();else if(!offen.length)vorn=PAAR[z]+vorn;else return L;}}
   const M=[...L];M[0]=vorn+M[0];M[M.length-1]+=offen.reverse().map(z=>ZU[z]).join('');return /«\s*«|»\s*»|‹\s*‹|›\s*›/.test(M.join(' '))?L:M;};
+// Ziel in Level Bible: ein einzelner Vers führt zum Vers, eine Stelle zum Lesen ab ihrem Anfang, das ganze Kapitel zum Kapitel (wie levelbible() in werkzeug/stellen.py)
+const lb=(b,ganz)=>{const [k,c,v]=b.split(' ')[0].split('-')[0].split('.');return `https://levelbible.pages.dev/#/${k}/${c}${ganz?'':!/[ -]/.test(b)?'/'+v:v>1?','+v:''}`;};
+// Zitiert wird Level Bible mit dem Datum der Fassung, bei mehreren Abschnitten mit dem jüngsten: Es meint immer die letzte Fassung bis zu diesem Tag
+const fassung=X=>{const d=X.flatMap(([k,K,g])=>(K.f||[]).filter(([von],i,F)=>g||von<=k[3]&&(i+1===F.length||F[i+1][0]>k[2])).map(f=>f[1])).sort().at(-1);return d?` Fassung vom ${d.split('-').reverse().join('.')}.`:'';};
 let blatt,link,dran=0;
 const kopf=t=>el('div',{className:'bs-kopf'},el('h2',{id:'bs-titel',tabIndex:-1,autofocus:true},t),el('button',{type:'button',className:'bs-zu','aria-label':'Schliessen',onclick:()=>blatt.close()},'×'));
-const hinaus=(a,t,k='')=>el('a',{href:a.href,className:k},t+'\u00a0',el('span',{'aria-hidden':'true'},'↗\ufe0e'));
+const hinaus=(u,t,k='')=>el('a',{href:u,className:k},t+'\u00a0',el('span',{'aria-hidden':'true'},'↗\ufe0e'));
 const zeige=(...k)=>{blatt.replaceChildren(...k);if(!blatt.open)blatt.showModal();blatt.scrollTop=0;};
 // Verse als Fliesstext; mehrere Bücher bekommen je eine Zwischenüberschrift, eine Lücke ein Auslassungszeichen
 function verse(T,mehrere){
@@ -33,7 +37,7 @@ function verse(T,mehrere){
 async function oeffne(a){
   link=a;const name=a.dataset.t||a.textContent.trim(),ich=++dran;
   if(!blatt){blatt=el('dialog',{className:'bs-blatt','aria-labelledby':'bs-titel'});blatt.onclick=e=>{if(e.target===blatt)blatt.close();};blatt.onclose=()=>{dran++;};document.body.append(blatt);}
-  if(fremd(a))return zeige(kopf(name),el('p',{},'Dieses Buch ist in unserer Übersetzung noch nicht fertig. Bis dahin kannst du die Stelle in der Lutherbibel lesen.'),el('p',{className:'bs-fuss'},hinaus(a,'Auf bibleserver.com lesen','kn voll')));
+  if(fremd(a))return zeige(kopf(name),el('p',{},'Dieses Buch ist in Level Bible noch nicht übersetzt. Bis dahin kannst du die Stelle in der Lutherbibel lesen.'),el('p',{className:'bs-fuss'},hinaus(a.href,'Auf bibleserver.com lesen','kn voll')));
   const A=ausschnitte(a.dataset.b),mehrere=new Set(A.map(x=>x[0])).size>1;let n=0,ganz=false,T=[];
   const lade=async()=>{const k=A[n++];T.push([k,await hol(k[0]+'.'+k[1]),false]);};
   const zahl=()=>T.reduce((s,[k,K])=>s+K.v.filter(v=>v[0]>=k[2]&&v[0]<=k[3]).length,0);
@@ -43,8 +47,8 @@ async function oeffne(a){
     const X=ganz?[...new Map(T.map(([k,K])=>[k[0]+k[1],[k,K,true]])).values()]:T,text=el('div',{className:'bs-text'},verse(X,mehrere)),fuss=el('p',{className:'bs-fuss'});
     if(n<A.length)fuss.append(el('button',{type:'button',className:'kn voll',onclick:async e=>{e.target.disabled=true;const y=blatt.scrollTop;try{await lade();}catch{n--;}male();blatt.scrollTop=y;}},'Weiterlesen'));
     else if(T.some(([k,K])=>K.v.some(v=>v[0]<k[2]||v[0]>k[3])))fuss.append(el('button',{type:'button',className:'kn leise',onclick:()=>{ganz=!ganz;male();if(ganz)blatt.querySelector('.da')?.scrollIntoView({block:'center'});}},ganz?'Nur diese Stelle':'Ganzes Kapitel'));
-    fuss.append(hinaus(a,'Hintergrund und Urtext in Level Bible'));
-    zeige(kopf(name),text,fuss,el('p',{className:'fein'},'Unsere eigene Übersetzung, nah am Urtext.'+(/HERR/.test(text.textContent)?' Wo «der HERR» steht, nennt der Urtext Gottes Namen.':'')));
+    fuss.append(hinaus(lb(a.dataset.b,ganz),'Hintergrund und Urtext in Level Bible'));
+    zeige(kopf(name),text,fuss,el('p',{className:'fein'},'Level Bible, nah am Urtext übersetzt.'+fassung(X)+(/HERR/.test(text.textContent)?' Für Gottes Namen JHWH schreiben wir hier «der HERR».':'')));
   };
   male();
 }
@@ -54,5 +58,5 @@ document.addEventListener('click',e=>{
   e.preventDefault();oeffne(a);
 });
 // Für Stellen, die erst im Browser dazukommen (Fragen, Rätsel): [[Text, Ziel, Name, Adresse]] aus fragen.json
-window.clsStellen=L=>{const F=document.createDocumentFragment();L.forEach(([t,b,n,u],i)=>{const [k,c,v]=b.split(' ')[0].split('-')[0].split('.');if(i)F.append('; ');F.append(el('a',{className:'bs nb',href:u||`https://levelbible.pages.dev/#/${k}/${c}${v>1?','+v:''}`,'data-b':b,'data-t':n},t));});return F;};
+window.clsStellen=L=>{const F=document.createDocumentFragment();L.forEach(([t,b,n,u],i)=>{if(i)F.append('; ');F.append(el('a',{className:'bs nb',href:u||lb(b),'data-b':b,'data-t':n},t));});return F;};
 }
