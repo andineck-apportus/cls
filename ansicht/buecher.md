@@ -495,7 +495,7 @@ Paulus erklärt, was er glaubt: Gott nimmt jeden an, der Jesus vertraut, ob Jude
 
 - **Für wen:** Paulus schreibt an Christen in Rom, die er noch besuchen will.
 - **Hier anfangen:** Gottesdienst im Alltag (Alter 15): Freundlich sein, sogar zu Feinden: Hier wird es ganz praktisch.
-- **Hinweis:** Kapitel 1 bis 11 sind dicht, und was Kapitel 1 über Sexualität sagt, legen Christen verschieden aus. Über Israel: Gott hat sein Volk nicht verstossen.
+- **Hinweis:** Kapitel 1 bis 11 sind dicht. Über Israel schreibt Paulus: Gott hat sein Volk nicht verstossen.
 - **Rätsel (mittel):** Ich bin der längste Brief der Bibel. Paulus war noch nie in meiner Stadt, grüsst aber über zwanzig Leute dort mit Namen. (Röm 1,13; Röm 16,3–15)
 
 ## 1. Korinther
@@ -506,7 +506,7 @@ In Korinth gibt es Streit: um Anführer, Essen, Gottesdienst und die Auferstehun
 
 - **Für wen:** Paulus und Sosthenes schreiben an die Gemeinde in Korinth.
 - **Hier anfangen:** Das Lied von der Liebe (Alter 13): Berge versetzen können und trotzdem nichts sein? Paulus sagt, was fehlt.
-- **Hinweis:** Einige Sätze über Frauen (Kapitel 11 und 14) und über Sexualität (Kapitel 5 bis 7) werden bis heute verschieden ausgelegt.
+- **Hinweis:** Einige Sätze über Frauen (Kapitel 11 und 14) werden bis heute verschieden ausgelegt.
 - **Rätsel (mittel):** In mir rennt Paulus um die Wette und boxt, aber nicht in die Luft. Später widmet er der Liebe ein ganzes Kapitel. (1Kor 9,24–26; 1Kor 13,1–13)
 
 ## 2. Korinther

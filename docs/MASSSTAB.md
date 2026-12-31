@@ -6,7 +6,7 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 
 - **Was dasteht.** Beobachtungen, Fragen mit Antwort im Text, Zusammenhänge zwischen Stellen.
 - **Offene Fragen.** «Weiterdenken» gibt keine Antwort vor und lenkt nicht auf eine bestimmte hin.
-- **Schwieriges bleibt sichtbar.** Gericht, Gewalt und Wunder werden weder weggelassen noch ausgemalt. Wo nötig, steht ein Hinweis.
+- **Schwieriges bleibt sichtbar.** Gericht, Gewalt und Wunder werden weder weggelassen noch ausgemalt. Wo nötig, steht ein Hinweis, ab 10 Jahren leise unter «Gut zu wissen».
 - **Lesarten neutral.** Wo Kirchen einen Text verschieden verstehen, steht das ohne Wertung da.
 
 ## Was nicht hineinkommt
@@ -18,7 +18,7 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - Vergleiche zwischen Altem und Neuem Testament, die das Neue Testament nicht selbst herstellt
 - erfundene Einzelheiten und Sachwissen ohne Beleg
 - Fachdiskussionen über Entstehung und Ausgrabungen
-- Aussagen zu gleichgeschlechtlicher Sexualität. Die Website äussert sich dazu nicht, in keine Richtung
+- Sexuelle Ausrichtung und gleichgeschlechtliche Sexualität, weder dafür noch dagegen, auch nicht als Andeutung, als Hinweis auf verschiedene Auslegungen oder als Link. Was in der Bibel steht, steht dort. Ob und was es heute bedeutet, überlassen wir den Lesenden
 - der Koran. Wir bleiben beim Bibeltext
 - Angaben, zu welcher Kirche jemand aus dem Verein gehört. Die Inhalte sollen über die Konfessionen hinweg hilfreich sein
 - Wortlaut aus geschützten Bibelübersetzungen und fremde Bilder

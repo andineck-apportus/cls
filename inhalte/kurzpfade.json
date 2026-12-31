@@ -239,7 +239,8 @@
     "text": "Ein dreifacher Faden reisst nicht so schnell.",
     "wer": "aus dem Buch Prediger"
    },
-   "hinweis": "Hiob hat fast alles verloren, und viele lassen ihn allein. In 1Sam 20,33 wirft König Saul den Speer nach seinem eigenen Sohn; Jonatan kommt davon. Stationen darfst du überspringen. Fühlst du dich allein gelassen oder tut dir jemand weh, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "In 1Sam 20,33 wirft König Saul den Speer nach seinem eigenen Sohn. Jonatan kommt davon. Stationen darfst du überspringen.",
+   "hilfe": true
   },
   {
    "id": "K-angst",
@@ -358,7 +359,8 @@
     "text": "Am Tag, an dem ich mich fürchte, vertraue ich auf dich.",
     "wer": "David in einem Lied zu Gott"
    },
-   "hinweis": "Hier geht es um Angst, auch um Jesus in der Nacht vor seinem Tod. Wenn deine Angst nicht weggeht, musst du sie nicht allein tragen: Sag es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Eine Station erzählt von Jesus in der Nacht vor seinem Tod. Stationen darfst du überspringen.",
+   "hilfe": true
   },
   {
    "id": "K-wert",
@@ -492,7 +494,8 @@
     "text": "Fürchtet euch nicht! Ihr seid mehr wert als viele Spatzen.",
     "wer": "Jesus zu seinen Jüngern"
    },
-   "hinweis": "Hiob hat fast alles verloren und will nicht mehr leben. Station vier kannst du überspringen. Am Schluss antwortet ihm Gott, und Hiob lebt weiter (Hiob 38,1; 42,16). Wenn du selbst nicht mehr leben möchtest oder denkst, du seist nichts wert, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Hiob hat fast alles verloren und will nicht mehr leben. Station vier kannst du überspringen. Am Schluss antwortet ihm Gott, und Hiob lebt weiter (Hiob 38,1; 42,16).",
+   "hilfe": true
   },
   {
    "id": "K-geld",
@@ -892,7 +895,8 @@
     "text": "Er lässt seine Sonne aufgehen über Böse und Gute und lässt regnen über Gerechte und Ungerechte.",
     "wer": "Jesus über den Vater im Himmel"
    },
-   "hinweis": "Feinde lieben heisst nicht, Gewalt auszuhalten. David bringt sich in Sicherheit, Isaak zieht weg. In Psalm 55 wünscht jemand seinen Feinden den Tod und sagt es Gott. Wenn dich jemand schlägt, bedroht oder fertigmacht, ist das nicht deine Schuld. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142."
+   "hinweis": "Feinde lieben heisst nicht, Gewalt auszuhalten. David bringt sich in Sicherheit, Isaak zieht weg. In Psalm 55 wünscht jemand seinen Feinden den Tod und sagt es Gott.",
+   "hilfe": true
   },
   {
    "id": "K-wahrheit",
@@ -1145,7 +1149,8 @@
     "text": "Wohin du gehst, dahin gehe ich, und wo du übernachtest, da übernachte ich.",
     "wer": "Rut zu ihrer Schwiegermutter Noomi"
    },
-   "hinweis": "In diesen Familien wird betrogen und getrauert, und ein Bruder will den anderen töten (1Mo 27,41). Streiten oder trennen sich deine Eltern, ist das nicht deine Schuld. Gewalt und Drohungen musst du nie aushalten, auch nicht der Familie zuliebe. Hol Hilfe bei jemandem, dem du vertraust, oder über die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142."
+   "hinweis": "In diesen Familien wird betrogen und getrauert, und ein Bruder will den anderen töten (1Mo 27,41). Gewalt und Drohungen muss niemand aushalten, auch nicht der Familie zuliebe.",
+   "hilfe": true
   },
   {
    "id": "K-sinne",
@@ -1397,7 +1402,7 @@
     "text": "Ich aber vertraue auf deine Treue, mein Herz soll jubeln über deine Hilfe.",
     "wer": "aus einem Lied von David"
    },
-   "hinweis": "Nicht jede Bitte wird hier erfüllt: Paulus behält seinen Stachel, und niemand wirft ihm vor, er habe zu wenig geglaubt. Petrus kommt frei, Jakobus wurde kurz vorher getötet (Apg 12,2). Warum, steht nicht da. Wenn du für jemanden betest, dem es schlecht geht: Red auch mit einem Menschen darüber, dem du vertraust."
+   "hinweis": "Nicht jede Bitte wird hier erfüllt: Paulus behält seinen Stachel, und niemand wirft ihm vor, er habe zu wenig geglaubt. Petrus kommt frei, Jakobus wurde kurz vorher getötet (Apg 12,2). Warum, steht nicht da."
   },
   {
    "id": "K-wo-gott",
@@ -1531,7 +1536,7 @@
     "text": "Wirklich, der HERR ist an diesem Ort, und ich habe es nicht gewusst.",
     "wer": "Jakob, als er aufwacht"
    },
-   "hinweis": "In Psalm 22 fühlt sich jemand von Gott verlassen und wird ausgelacht. Das Bild vom König geht nach Mt 25,40 weiter, mit einem harten Urteil über alle, die nicht geholfen haben. Darum hören wir vorher auf. Kennst du das Gefühl, dass niemand antwortet? Dann erzähl es jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "In Psalm 22 fühlt sich jemand von Gott verlassen und wird ausgelacht. Das Bild vom König geht nach Mt 25,40 weiter, mit einem harten Urteil über alle, die nicht geholfen haben. Darum hören wir vorher auf."
   },
   {
    "id": "K-tod",
@@ -1665,7 +1670,8 @@
     "text": "Er verschlingt den Tod für immer, und Gott, der HERR, wird die Tränen von jedem Gesicht abwischen.",
     "wer": "Jesaja über das Fest für alle Völker"
    },
-   "hinweis": "Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Hat sich jemand, den du gern hattest, das Leben genommen: Du bist nicht schuld daran. Lies nur so viel, wie dir guttut. Möchtest du selber nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut.",
+   "hilfe": true
   },
   {
    "id": "K-gross",
@@ -1917,7 +1923,8 @@
     "text": "Wenn sie fallen, hilft der eine dem anderen auf.",
     "wer": "der Prediger über zwei, die zusammenhalten"
    },
-   "hinweis": "In 4Mo 11,15 bittet Mose Gott, ihn zu töten, weil ihm alles zu schwer ist. Er sagt es laut, und er bekommt Hilfe. Kennst du solche Gedanken, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In 2Mo 17 kommt ein Kampf vor."
+   "hinweis": "In 4Mo 11,15 bittet Mose Gott, ihn zu töten, weil ihm alles zu schwer ist. Er sagt es laut, und er bekommt Hilfe. In 2Mo 17 kommt ein Kampf vor.",
+   "hilfe": true
   },
   {
    "id": "K-ruhe",
@@ -2051,7 +2058,8 @@
     "text": "Der Sabbat wurde für den Menschen geschaffen, und nicht der Mensch für den Sabbat.",
     "wer": "Jesus zu einigen Pharisäern"
    },
-   "hinweis": "Elija hat Propheten des Baal getötet. Jetzt droht ihm Königin Isebel mit dem Tod, und er will nicht mehr leben. Ein Engel bringt ihm Essen und lässt ihn schlafen. Diese Station kannst du überspringen. Hast du selbst solche Gedanken, sag es sofort jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Elija hat Propheten des Baal getötet. Jetzt droht ihm Königin Isebel mit dem Tod, und er will nicht mehr leben. Ein Engel bringt ihm Essen und lässt ihn schlafen. Diese Station kannst du überspringen.",
+   "hilfe": true
   },
   {
    "id": "K-arbeit",
@@ -2185,7 +2193,8 @@
     "text": "Besser eine Hand voll Ruhe als beide Hände voll Mühe und Jagd nach Wind.",
     "wer": "aus dem Buch Prediger"
    },
-   "hinweis": "In 2Mo 5,14 werden Menschen zur Arbeit gezwungen und geschlagen. Später holt Gott Israel dort heraus (2Mo 14,30). Wenn dich jemand schlägt oder zu etwas zwingt, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142."
+   "hinweis": "In 2Mo 5,14 werden Menschen zur Arbeit gezwungen und geschlagen. Später holt Gott Israel dort heraus (2Mo 14,30).",
+   "hilfe": true
   },
   {
    "id": "K-krank",
@@ -2304,7 +2313,7 @@
     "text": "Wenn ich schwach bin, dann bin ich stark.",
     "wer": "Paulus an die Gemeinde in Korinth"
    },
-   "hinweis": "Bist du selber krank oder jemand, den du gern hast: Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen, Therapien und Medikamente dürfen helfen. Wird es dir zu viel, wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen, Therapien und Medikamente dürfen helfen."
   },
   {
    "id": "K-krieg",
@@ -2423,7 +2432,8 @@
     "text": "Kein Volk wird gegen ein anderes das Schwert erheben, und sie werden den Krieg nicht mehr lernen.",
     "wer": "der Prophet Micha"
    },
-   "hinweis": "David droht hier mit Töten, es gibt viele Tote und Gefangene, und Jesus wird verhaftet. Lies nicht alles aufs Mal, und gern zu zweit. Abigajil und Oded halten Schlimmes auf. Wenn du selbst Krieg erlebt hast oder dich Bilder nicht loslassen, red mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "David droht hier mit Töten, es gibt viele Tote und Gefangene, und Jesus wird verhaftet. Lies nicht alles aufs Mal, und gern zu zweit. Abigajil und Oded halten Schlimmes auf.",
+   "hilfe": true
   },
   {
    "id": "K-fragen",
@@ -2824,7 +2834,8 @@
     "text": "Er wird still sein in seiner Liebe. Mit lauter Stimme wird er über dich jubeln.",
     "wer": "der Prophet Zefanja über Gott und Jerusalem"
    },
-   "hinweis": "Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Psalm 137 fehlen die Racheverse am Schluss."
+   "hinweis": "Der böse Geist bei Saul erklärt nicht, warum es jemandem heute schlecht geht. In Apg 16,27 will sich ein Mann das Leben nehmen, Paulus ruft: «Tu dir nichts an!» In Psalm 137 fehlen die Racheverse am Schluss.",
+   "hilfe": true
   },
   {
    "id": "K-koerper",
@@ -2958,7 +2969,7 @@
     "text": "Ich danke dir, denn ich bin erstaunlich und wunderbar gemacht.",
     "wer": "aus einem Lied von David an Gott"
    },
-   "hinweis": "Hiob ist krank und verzweifelt, und Mefi-Boschet redet schlecht von sich. Kennst du das, wegen deines Aussehens, deiner Hautfarbe, wegen des Essens oder weil andere lachen? Oder fasst dich jemand an, obwohl du nicht willst? Das ist nie deine Schuld. Bleib damit nicht allein. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142."
+   "hinweis": "Hiob ist krank und verzweifelt, und Mefi-Boschet redet schlecht von sich. Stationen darfst du überspringen."
   },
   {
    "id": "K-bibel",
@@ -3211,7 +3222,7 @@
     "text": "Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu.",
     "wer": "aus einem Klagelied über Jerusalem"
    },
-   "hinweis": "Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut. Erlebst du Gewalt oder magst nicht mehr leben, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. Bei Gewalt hilft auch die 142."
+   "hinweis": "Saul verfolgt Menschen, und Jerusalem liegt in Trümmern. Bei Jona hören wir vor Vers 4,3 auf, weil er sich dort den Tod wünscht. Neu anfangen heisst nicht, dass du jemandem vertrauen musst, der dir wehtut."
   },
   {
    "id": "K-zweifel",
@@ -3330,7 +3341,7 @@
     "text": "Habt Erbarmen mit denen, die zweifeln.",
     "wer": "Judas, nicht der Verräter, in seinem Brief"
    },
-   "hinweis": "Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. Macht dir jemand deswegen Druck oder Angst, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Das Kind hat Anfälle, die Markus einem Geist zuschreibt. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist."
+   "hinweis": "Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Das Kind hat Anfälle, die Markus einem Geist zuschreibt. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist."
   },
   {
    "id": "K-liebe",
@@ -3342,7 +3353,7 @@
     "blume",
     "sanduhr"
    ],
-   "einleitung": "Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre für seine grosse Liebe. Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht. Eine sagt Nein, und er hört nicht auf sie.",
+   "einleitung": "Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre für seine grosse Liebe. Eine sagt Nein, und er hört nicht auf sie.",
    "stationen": [
     {
      "stelle": {
@@ -3434,7 +3445,8 @@
     "text": "Viel Wasser kann die Liebe nicht löschen.",
     "wer": "aus dem Hohelied, dem Liebeslied der Bibel"
    },
-   "hinweis": "In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld, und du bist es auch nie, wenn dir so etwas geschieht, als Mädchen oder als Junge. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Du musst nicht schweigen. Nein heisst Nein, auch in einer Beziehung. Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143, bei Gewalt auch die 142. Fragen zu Liebe und Sex beantwortet lilli.ch."
+   "hinweis": "In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Aber niemand muss über so etwas schweigen. Nein heisst Nein.",
+   "hilfe": true
   },
   {
    "id": "K-anders",
@@ -3553,7 +3565,7 @@
     "text": "Geh, und handle du ebenso!",
     "wer": "Jesus am Schluss der Geschichte vom Samaritaner"
    },
-   "hinweis": "In 1Mo 21 schickt Abraham seinen Sohn Ismael mit der Mutter in die Wüste. Beide überleben. Die Streitfrage beantworten schon Christen verschieden, Juden und Muslime noch einmal anders. Das Urteil über einzelne Menschen ist Gottes Sache (1Kor 4,5). Lacht dich jemand aus, weil du glaubst, anders glaubst oder nicht glaubst, oder will dich jemand zwingen, rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "In 1Mo 21 schickt Abraham seinen Sohn Ismael mit der Mutter in die Wüste. Beide überleben. Die Streitfrage beantworten schon Christen verschieden, Juden und Muslime noch einmal anders. Das Urteil über einzelne Menschen ist Gottes Sache (1Kor 4,5)."
   },
   {
    "id": "K-erde",
@@ -3672,7 +3684,7 @@
     "text": "Wie viele Dinge hast du gemacht, HERR! Alle hast du mit Weisheit gemacht.",
     "wer": "ein Lied an Gott, Psalm 104"
    },
-   "hinweis": "Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum heute Wälder brennen oder Flüsse über die Ufer treten, und wer darunter leidet, ist nicht schuld. Die Welt retten musst du auch nicht allein. Wird dir die Angst um die Zukunft zu gross, bleib damit nicht allein: Rede mit jemandem, dem du vertraust, oder wähl die Nummer 147 (Schweiz, Tag und Nacht), für Erwachsene die 143."
+   "hinweis": "Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum heute Wälder brennen oder Flüsse über die Ufer treten, und wer darunter leidet, ist nicht schuld. Die Welt retten musst du auch nicht allein."
   }
  ]
 }

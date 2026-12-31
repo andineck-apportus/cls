@@ -99,7 +99,7 @@
      "teile": [
       {
        "art": "hinweis",
-       "text": "In diesen Versen steht nicht, dass du Gewalt aushalten oder verschweigen musst. Wenn du geplagt, bedroht oder geschlagen wirst, darfst du Hilfe holen: bei jemandem, dem du vertraust, oder in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand)."
+       "text": "In diesen Versen steht nicht, dass du Gewalt aushalten oder verschweigen musst."
       },
       {
        "art": "beobachten",
@@ -264,7 +264,8 @@
       "Q-nostra-aetate"
      ]
     }
-   ]
+   ],
+   "hilfe": true
   },
   {
    "id": "LP-J13-T4-L09",
@@ -1252,7 +1253,7 @@
      "teile": [
       {
        "art": "hinweis",
-       "text": "Paulus und Silas werden geschlagen (16,22–23). Gleich nach dem Abschnitt will sich der Wärter töten (16,27). Paulus hält ihn davon ab, und am Schluss deckt der Wärter ihnen den Tisch (16,34). Wenn du selbst manchmal nicht mehr leben willst, rede mit jemandem, dem du vertraust, oder ruf an: in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand)."
+       "text": "Paulus und Silas werden geschlagen (16,22–23). Gleich nach dem Abschnitt will sich der Wärter töten (16,27). Paulus hält ihn davon ab, und am Schluss deckt der Wärter ihnen den Tisch (16,34)."
       },
       {
        "art": "beobachten",
@@ -1322,7 +1323,8 @@
      ]
     }
    ],
-   "hinweis": "Die Stellen zeigen Verschiedenes: Daniel kniet und betet dreimal am Tag, Paulus und Silas singen, der Psalm kennt Stille und Ausschütten. Keine Stelle macht eine Form zur Regel."
+   "hinweis": "Die Stellen zeigen Verschiedenes: Daniel kniet und betet dreimal am Tag, Paulus und Silas singen, der Psalm kennt Stille und Ausschütten. Keine Stelle macht eine Form zur Regel.",
+   "hilfe": true
   }
  ],
  "quellen": [

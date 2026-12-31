@@ -786,7 +786,7 @@
      "usfm": "JDG.16.23-JDG.16.31"
     }
    ],
-   "hinweis": "In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod.",
    "wer_bin_ich": {
     "text": "An meinem Fest gebe ich den Gästen ein Rätsel auf: Vom Starken kam Süsses. Drei Tage lang kommt niemand darauf.",
     "stelle": {
@@ -794,7 +794,8 @@
      "usfm": "JDG.14.12-JDG.14.14"
     },
     "stufe": "leicht"
-   }
+   },
+   "hilfe": true
   },
   {
    "id": "P-033",
@@ -926,7 +927,7 @@
      "usfm": "1SA.31.1-1SA.31.6"
     }
    ],
-   "hinweis": "In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben.",
    "wer_bin_ich": {
     "text": "Ich suche überall die Eselinnen meines Vaters. Statt Eselinnen finde ich einen Propheten, und der giesst mir Öl auf den Kopf.",
     "stelle": {
@@ -934,7 +935,8 @@
      "usfm": "1SA.9.3-1SA.10.1"
     },
     "stufe": "mittel"
-   }
+   },
+   "hilfe": true
   },
   {
    "id": "P-038",
@@ -1594,7 +1596,7 @@
      "usfm": "2KI.2.1-2KI.2.12"
     }
    ],
-   "hinweis": "In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben.",
    "wer_bin_ich": {
     "text": "Siebenmal muss mein Diener zum Meer hinausschauen. Endlich steigt dort eine Wolke auf, klein wie eine Hand.",
     "stelle": {
@@ -1969,7 +1971,7 @@
    "amt": "Prophet",
    "zeit": "Geteiltes Reich",
    "text": "Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend.",
-   "hinweis": "Am Schluss möchte er vor Wut lieber sterben (Jona 4,3). Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "Am Schluss möchte er vor Wut lieber sterben (Jona 4,3).",
    "stellen": [
     {
      "text": "2Kön 14,25",

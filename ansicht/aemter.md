@@ -59,7 +59,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Elon | Richter | Richter aus Sebulon. | Ri 12,11–12 |
 | Abdon | Richter | Richter aus Efraim. | Ri 12,13–15 |
 | Jonatan, Sohn Gerschoms | Priester (Dan) | Ein Levit aus Betlehem. Er dient als Priester vor einem geschnitzten Bild. _Als Grossvater nennen die Handschriften Mose oder Manasse._ | Ri 17,7–13; Ri 18,30 |
-| Simson | Richter | Ein Engel kündigt ihn an. Gottes Geist macht ihn stark. Er verrät Delila sein Geheimnis, die nie geschnittenen Haare, und die Philister nehmen ihn gefangen. Im Gefängnis wachsen die Haare wieder. _In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | Ri 13,2–5; Ri 14,5–6; Ri 16,15–22; Ri 16,23–31 |
+| Simson | Richter | Ein Engel kündigt ihn an. Gottes Geist macht ihn stark. Er verrät Delila sein Geheimnis, die nie geschnittenen Haare, und die Philister nehmen ihn gefangen. Im Gefängnis wachsen die Haare wieder. _In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod._ | Ri 13,2–5; Ri 14,5–6; Ri 16,15–22; Ri 16,23–31 |
 | Eli | Priester, Richter | Bei ihm im Heiligtum von Schilo wächst Samuel auf. Nachts kommt der Junge dreimal gelaufen. Da merkt Eli: Es ist Gott, der ihn ruft. _Seine Söhne missbrauchen ihr Amt. Er redet mit ihnen, hält sie aber nicht auf (1Sam 2,22–25; 3,13). In 1Sam 4,17–18 sterben alle drei._ | 1Sam 1,9; 1Sam 2,11; 1Sam 3,1–18; 1Sam 4,12–18 |
 | Hofni und Pinhas | Priester | Söhne Elis. Sie missbrauchen ihr Amt. | 1Sam 1,3; 1Sam 2,12–17; 1Sam 4,11 |
 
@@ -69,7 +69,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 |---|---|---|---|
 | Samuel | Prophet, Richter | Schon als Kind hört er nachts Gottes Stimme. Er wird Prophet und Richter für ganz Israel. Als das Volk einen König will, salbt er die ersten beiden: Saul und David. _1Sam 1,1 nennt seinen Vater einen Efraimiter, 1Chr 6 führt die Familie unter den Leviten._ | 1Sam 3,1–21; 1Sam 7,6–17; 1Sam 8,4–22; 1Sam 10,1; 1Sam 16,1–13 |
 | Joel und Abija | Richter | Söhne Samuels. Sie lassen sich bestechen und urteilen ungerecht. | 1Sam 8,1–5 |
-| Saul | König (Israel) | Der erste König, einen Kopf grösser als alle. Er hält sich nicht an das, was Gott sagt. Davids Harfe tut ihm gut, und doch wirft er aus Eifersucht den Speer nach ihm. _In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 1Sam 9,1–2; 1Sam 10,17–24; 1Sam 15,10–26; 1Sam 16,23; 1Sam 18,6–11; 1Sam 31,1–6 |
+| Saul | König (Israel) | Der erste König, einen Kopf grösser als alle. Er hält sich nicht an das, was Gott sagt. Davids Harfe tut ihm gut, und doch wirft er aus Eifersucht den Speer nach ihm. _In 1Sam 31,4 nimmt sich Saul in der Schlacht das Leben._ | 1Sam 9,1–2; 1Sam 10,17–24; 1Sam 15,10–26; 1Sam 16,23; 1Sam 18,6–11; 1Sam 31,1–6 |
 | Ahija, Sohn Ahitubs | Priester | Priester bei Saul, aus Elis Familie. | 1Sam 14,3; 1Sam 14,18–19; 1Sam 14,36–37 |
 | Ahimelech | Priester | Er hilft David. Saul lässt ihn töten. | 1Sam 21,2–10; 1Sam 22,9–19 |
 
@@ -116,7 +116,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Simri | König (Israel) | Er regiert sieben Tage. | 1Kön 16,9–16 |
 | Omri | König (Israel) | Er gründet die Hauptstadt Samaria. | 1Kön 16,16–28 |
 | Ahab | König (Israel) | Mit seiner Frau Isebel verehrt er Baal. Er will Nabots Weinberg, und Isebel lässt Nabot dafür töten. Als Elija ihm sagt, was Gott davon hält, bereut er. | 1Kön 16,29–33; 1Kön 18,17–18; 1Kön 21,1–29 |
-| Elija | Prophet | Raben bringen ihm Brot und Fleisch. Auf dem Berg Karmel lässt Gott Feuer fallen. Später mag Elija nicht mehr. Da begegnet ihm Gott, ganz leise. Zuletzt fährt er im Sturm zum Himmel. _In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben. Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 1Kön 17,1–6; 1Kön 18,20–39; 1Kön 19,1–13; 1Kön 21,17–29; 2Kön 2,1–12 |
+| Elija | Prophet | Raben bringen ihm Brot und Fleisch. Auf dem Berg Karmel lässt Gott Feuer fallen. Später mag Elija nicht mehr. Da begegnet ihm Gott, ganz leise. Zuletzt fährt er im Sturm zum Himmel. _In 1Kön 18,40 tötet er die Baalspropheten, in 1Kön 19,4 will er sterben._ | 1Kön 17,1–6; 1Kön 18,20–39; 1Kön 19,1–13; 1Kön 21,17–29; 2Kön 2,1–12 |
 | Elischa | Prophet | Elija wirft ihm seinen Mantel über, und er geht mit. Durch ihn hilft Gott vielen: Eine Witwe hat plötzlich genug Öl, ein totes Kind lebt wieder, der kranke Naaman wird gesund. | 1Kön 19,19–21; 2Kön 2,1–15; 2Kön 4,1–7; 2Kön 4,32–37; 2Kön 5,1–19; 2Kön 6,8–23 |
 | Micha, Sohn Jimlas | Prophet | Er widerspricht 400 Hofpropheten. _Nicht der Micha, nach dem ein Buch heisst._ | 1Kön 22,7–28; 2Chr 18,6–27 |
 | Joschafat | König (Juda) | Er schickt Lehrer durchs Land. | 1Kön 22,41–51; 2Chr 17,1–20,37 |
@@ -136,7 +136,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Joasch, Sohn des Joahas | König (Israel) | Er weint am Bett des sterbenden Elischa. | 2Kön 13,10–25; 2Kön 14,8–16 |
 | Amazja | König (Juda) | Zwei Propheten reden ihm ins Gewissen. | 2Kön 14,1–20; 2Chr 25,1–28 |
 | Jerobeam II. | König (Israel) | Unter ihm geht es den Reichen gut, sagt Amos, den Armen nicht. | 2Kön 14,23–29; Am 5,11–12; Am 6,1–6; Am 7,9–11 |
-| Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3). Kennst du solche Gedanken, sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
+| Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3)._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
 | Amos | Prophet | Er ist Hirte und erntet Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
 | Amazja von Bet-El | Priester (Bet-El) | Er will Amos wegschicken. | Am 7,10–17 |
 | Hosea | Prophet | Gott sagt zu ihm: Liebe eine Frau, die dir untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen. | Hos 1,1–9; Hos 3,1; Hos 11,1–4 |

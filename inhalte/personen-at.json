@@ -636,7 +636,8 @@
      "usfm": "GEN.34.25-GEN.34.31"
     }
    ],
-   "hinweis": "Schuld ist Sichem, nicht sie. Was Dina selbst dazu sagt, erzählt die Bibel nicht. Tut dir jemand Gewalt an, hilft dir die Nummer 147 (Schweiz, Tag und Nacht)."
+   "hinweis": "Schuld ist Sichem, nicht sie. Was Dina selbst dazu sagt, erzählt die Bibel nicht.",
+   "hilfe": true
   },
   {
    "id": "M-023",
@@ -697,7 +698,8 @@
      "usfm": "GEN.39.1-GEN.39.20"
     }
    ],
-   "hinweis": "Sie will, dass Josef mit ihr schläft. Wer so bedrängt wird, ist nicht schuld. Hilfe gibt die Nummer 147 (Schweiz, Tag und Nacht)."
+   "hinweis": "Sie will, dass Josef mit ihr schläft. Wer so bedrängt wird, ist nicht schuld.",
+   "hilfe": true
   },
   {
    "id": "M-026",
@@ -1918,7 +1920,8 @@
      "usfm": "1KI.1.11-1KI.1.31"
     }
    ],
-   "hinweis": "Die Schuld gibt Gott David (2Sam 12,9). Ob sie Nein sagen konnte, steht nicht da. Dass Gott das Kind sterben lässt (12,14–15), ist schwer zu verstehen. Bedrängt dich jemand, hilft die Nummer 147 (Schweiz, Tag und Nacht)."
+   "hinweis": "Die Schuld gibt Gott David (2Sam 12,9). Ob sie Nein sagen konnte, steht nicht da. Dass Gott das Kind sterben lässt (12,14–15), ist schwer zu verstehen.",
+   "hilfe": true
   },
   {
    "id": "M-066",
@@ -1946,7 +1949,8 @@
      "usfm": "2SA.13.1-2SA.13.20"
     }
    ],
-   "hinweis": "Schuld ist allein Amnon. Absalom sagt ihr, sie solle schweigen. Aber niemand muss über so etwas schweigen: Hilfe gibt die Nummer 147 (Schweiz, Tag und Nacht). Zwei andere Frauen heissen auch Tamar: Judas Schwiegertochter und Absaloms Tochter."
+   "hinweis": "Schuld ist allein Amnon. Absalom sagt ihr, sie solle schweigen. Aber niemand muss über so etwas schweigen. Zwei andere Frauen heissen auch Tamar: Judas Schwiegertochter und Absaloms Tochter.",
+   "hilfe": true
   },
   {
    "id": "M-069",
@@ -1976,7 +1980,7 @@
      "usfm": "2SA.17.23"
     }
    ],
-   "hinweis": "Magst du selbst nicht mehr leben? Ruf an, die Nummer 147 (Schweiz, Tag und Nacht) ist für dich da."
+   "hilfe": true
   },
   {
    "id": "M-070",
@@ -2615,7 +2619,7 @@
      "usfm": "JOB.42.10-JOB.42.17"
     }
    ],
-   "hinweis": "Warum er leiden muss, erfährt er nicht. Hiob wünscht sich, er wäre nie geboren. Geht es dir auch so, ruf an: die Nummer 147 (Schweiz, Tag und Nacht).",
+   "hinweis": "Warum er leiden muss, erfährt er nicht. Hiob wünscht sich, er wäre nie geboren.",
    "wer_bin_ich": {
     "text": "Gott antwortet mir aus dem Sturm: Wo warst du, als ich die Erde gegründet habe?",
     "stelle": {

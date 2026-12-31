@@ -192,7 +192,7 @@
     "brunnen"
    ],
    "unsicher": "Pnuel, Mahanajim und Sukkot sind nur ungefähr bestimmt.",
-   "hinweis": "In Sichem tut ein Mann Jakobs Tochter Dina Gewalt an (1Mo 34). Schuld ist er, nicht sie. Tut dir jemand Gewalt an, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Später stirbt Rahel bei einer Geburt. Das Kind lebt.",
+   "hinweis": "In Sichem tut ein Mann Jakobs Tochter Dina Gewalt an (1Mo 34). Schuld ist er, nicht sie. Später stirbt Rahel bei einer Geburt. Das Kind lebt.",
    "frage": "Eine Nacht lang ringt Jakob mit einem Unbekannten. Woran merkt man am Morgen, dass es kein Traum war?",
    "antwort": "Er hinkt. Und er hat einen neuen Namen: Israel.",
    "fragestelle": {
@@ -332,7 +332,8 @@
      },
      "text": "Im Alter zieht er mit der ganzen Familie zu seinem Sohn Josef, den er lange für tot gehalten hat. Josef fällt ihm um den Hals und weint."
     }
-   ]
+   ],
+   "hilfe": true
   },
   {
    "id": "W-josef",
@@ -1103,7 +1104,7 @@
     "brot"
    ],
    "unsicher": "Rama, Nob und Ziklag sind nicht sicher bestimmt. Auch die Höhle von Adullam kennt man nicht genau.",
-   "hinweis": "Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4). Geht es dir schlecht, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4).",
    "frage": "Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört?",
    "antwort": "Dem Riesen Goliat. David hat ihn besiegt. «So eines gibt es nicht noch einmal», sagt er.",
    "fragestelle": {
@@ -1267,7 +1268,8 @@
      },
      "text": "Alle Stämme Israels wollen David jetzt zum König. Er erobert Jerusalem, zieht in die Burg und nennt sie Stadt Davids."
     }
-   ]
+   ],
+   "hilfe": true
   },
   {
    "id": "W-elija",
@@ -1280,7 +1282,7 @@
     "brot"
    ],
    "unsicher": "Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umstritten. Auch der Bach Kerit und Abel-Mehola sind nicht sicher bestimmt.",
-   "hinweis": "Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Ein Engel bringt ihm zu essen.",
    "frage": "Elischa pflügt mit vielen Ochsen. Womit macht Elija ihm im Vorbeigehen klar: Du kommst mit?",
    "antwort": "Er wirft ihm seinen Mantel über.",
    "fragestelle": {
@@ -1525,7 +1527,7 @@
     "haeuser"
    ],
    "unsicher": "Tarschisch sucht man meist im Süden von Spanien. Wo der Fisch Jona an Land bringt, sagt der Text nicht.",
-   "hinweis": "Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.",
+   "hinweis": "Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Gott redet mit ihm.",
    "frage": "«Werft mich ins Meer, dann wird es still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst?",
    "antwort": "Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein.",
    "fragestelle": {

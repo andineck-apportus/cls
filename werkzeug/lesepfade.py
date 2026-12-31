@@ -18,12 +18,12 @@ def kurz_bauen(K, W):
     seite, band, voll, link, ht = (W[k] for k in ('seite', 'band', 'voll', 'link', 'ht'))
     for n, k in enumerate(K):
         st = ''.join(f'''<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="sz">{ht(s["satz"])}</p><p class="st"><a href="{h(link(s["stelle"])[0])}">{h(voll(s["stelle"]))} <small>{link(s["stelle"])[1]}</small></a></p><details class="rate"><summary>{h(s["frage"])}<span class="zeig"></span></summary><p>{h(s["antwort"])} <small>{h(s["fragestelle"]["text"])}</small></p></details></li>''' for i, s in enumerate(k['stationen'], 1))
-        vorher = f'<div class="vorher"><h2>Bevor du liest</h2><p>{ht(k["hinweis"])}</p></div>' if k.get('hinweis') else ''
+        gut = PL.notiz(ht(k['hinweis'])) if k.get('hinweis') else ''
         t = k['streit']; nach = K[(n + 1) % len(K)]
         kopf = f'<div class="szene"><div class="innen">{PL.bild(k["zeichen"], "../../")}<div><a class="ort" href="../">Lesepfade · ab {k["ab"]} Jahren</a><h1 class="gross">{h(k["titel"])}</h1><p class="einf">{ht(k["einleitung"])}</p></div></div></div>'
-        seite(f'lesepfade/{k["slug"]}/', f'{k["titel"]} · CLS', band(f'<div class="kurzpfad">{vorher}<ol class="stationen">{st}</ol></div>') +
+        seite(f'lesepfade/{k["slug"]}/', f'{k["titel"]} · CLS', band(f'<div class="kurzpfad">{gut}<ol class="stationen">{st}</ol></div>') +
               band(f'<div class="streit"><h2>Was meinst du?</h2><p class="gross">{h(t["frage"])}</p><div class="seiten"><p><b>Einerseits</b>{ht(t["a"])}</p><p><b>Andererseits</b>{ht(t["b"])}</p></div></div>', 'zart') +
-              band(f'<div class="blatt">{PL.vers(k["merkvers"], voll)}<section class="tun"><h2>Mach was draus</h2><p>{ht(k["anregung"])}</p></section></div><nav class="weiter" aria-label="Weitere Lesepfade"><a href="../"><small>Zurück</small>Alle Lesepfade</a><a class="r" href="../{nach["slug"]}/"><small>Nächste Frage</small>{h(nach["titel"])}</a></nav>'), 'lesepfade', k['kurz'], kopf)
+              band(f'<div class="blatt">{PL.vers(k["merkvers"], voll)}<section class="tun"><h2>Mach was draus</h2><p>{ht(k["anregung"])}</p></section></div><nav class="weiter" aria-label="Weitere Lesepfade"><a href="../"><small>Zurück</small>Alle Lesepfade</a><a class="r" href="../{nach["slug"]}/"><small>Nächste Frage</small>{h(nach["titel"])}</a></nav>{PL.reden(k, "../../")}'), 'lesepfade', k['kurz'], kopf)
 def bauen(D, W, K=()):
     seite, band, titel, voll, link, ht, TEIL = (W[k] for k in ('seite', 'band', 'titel', 'voll', 'link', 'ht', 'TEIL')); Q = {q['id']: q for q in D['quellen']}; P = D['pfade']
     seite('lesepfade/', 'Lesepfade · CLS', (band(f'<h2 class="g">{len(K)} Fragen, die sich viele stellen</h2><p class="vor">Für Erwachsene und Jugendliche ab 10 Jahren, allein oder zusammen. Wo es schwerer wird, steht ein höheres Alter dabei.</p>{karten(K, "", "../")}') if K else '') + band(f'<h2 class="g">Fünf lange Wege</h2><p class="vor">Zum Dranbleiben: mehr Hintergrund, und am Schluss steht, wie verschieden die Stellen verstanden werden.</p>{liste(D, "")}', 'zart' if K else ''), 'lesepfade', 'Wege durch die Bibel, je zu einer Frage oder einem Thema',
@@ -31,11 +31,11 @@ def bauen(D, W, K=()):
     def teile(T):
         o = ''; nach = {}
         for t in T: nach.setdefault(t['art'], []).append(t)
-        for art in ('hinweis', 'einstieg', 'beobachten', 'damals', 'entdecken', 'weiterdenken'):
+        for art in ('einstieg', 'hinweis', 'beobachten', 'damals', 'entdecken', 'weiterdenken'):
             if art not in nach: continue
             if art == 'entdecken': x = ''.join(f'<details><summary>{h(t["frage"])}<span class="zeig"></span></summary><p class="loesung">{ht(t["antwort"])}</p></details>' for t in nach[art])
             else: x = ''.join(f'<p>{ht(t["text"])}</p>' for t in nach[art])
-            o += f'<div class="faecher">{PL.fach(TEIL[art], x)}</div>' if art == 'damals' else f'<section class="teil {art}"><h3>{TEIL[art]}</h3>{x}</section>'
+            o += PL.fach(TEIL[art], x, 'notiz') if art == 'hinweis' else f'<div class="faecher">{PL.fach(TEIL[art], x)}</div>' if art == 'damals' else f'<section class="teil {art}"><h3>{TEIL[art]}</h3>{x}</section>'
         return o
     for n, p in enumerate(P):
         st = ''
@@ -56,5 +56,5 @@ def bauen(D, W, K=()):
         les = ''.join(f'<li><h3>{h(x["titel"])}</h3><p>{ht(x["text"])}</p><p class="q">Quelle{"n" if len(x["quellen"]) > 1 else ""}: ' + '; '.join(f'<a href="{h(Q[q]["link"])}">{h(Q[q]["angabe"])}</a>' if Q[q].get('link') else h(Q[q]['angabe']) for q in x['quellen']) + '</p></li>' for x in p['lesarten'])
         nach = P[(n + 1) % len(P)]
         mehr += band(f'<h2>Verschieden verstanden</h2><p class="vor">Kirchen und Ausleger lesen diese Stellen nicht gleich. Hier stehen ihre Sichtweisen nebeneinander.</p><ul class="lesarten">{les}</ul>') + \
-            band(f'<div class="schluss"><h2>Zum Schluss</h2><p class="lese">{ht(p["schluss"])}</p></div><nav class="weiter" aria-label="Weitere Lesepfade"><a href="../"><small>Zurück</small>Alle Lesepfade</a><a class="r" href="../{nach["slug"]}/"><small>Nächster Lesepfad</small>{h(nach["titel"])}</a></nav>' + ('<p class="zq">Zitate in «…»: Übersetzung von Level Bible.</p>' if any('zitat' in s for s in p['stationen']) else ''))
+            band(f'<div class="schluss"><h2>Zum Schluss</h2><p class="lese">{ht(p["schluss"])}</p></div><nav class="weiter" aria-label="Weitere Lesepfade"><a href="../"><small>Zurück</small>Alle Lesepfade</a><a class="r" href="../{nach["slug"]}/"><small>Nächster Lesepfad</small>{h(nach["titel"])}</a></nav>' + ('<p class="zq">Zitate in «…»: Übersetzung von Level Bible.</p>' if any('zitat' in s for s in p['stationen']) else '') + PL.reden(p, '../../'))
         seite(f'lesepfade/{p["slug"]}/', f'{p["titel"]} · CLS', band(o) + mehr, 'lesepfade', p['untertitel'], titel('<a class="ort" href="../">Lesepfade</a>', h(p['titel']), h(p['untertitel'])))

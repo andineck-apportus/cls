@@ -79,7 +79,6 @@ Stand 29.12.2026. Am Schluss jeder Zeile steht, wie weit die Quelle gelesen ist:
 | L-E13B-02 | Ob Todesurteile vollstreckt wurden, ist unsicher (Mischna, Makkot 1,10) | [myjewishlearning.com](https://www.myjewishlearning.com/article/makkot-7/) | N |
 | L-E13C-07 | Psalm 22 im jüdischen Gebet | [myjewishlearning.com](https://www.myjewishlearning.com/article/psalm-22-queen-esther-and-us/) | N |
 | L-E13D-05 | Die Gemeinden trafen sich oft in Wohnhäusern (Röm 16,5) | [verbum.com](https://verbum.com/product/52224/the-earliest-christian-meeting-places-almost-exclusively-houses) | A |
-| L-E15A-01 | Lage von Jugendlichen, die nicht heterosexuell sind; Beratung | [zhaw.ch](https://www.zhaw.ch/de/forschung/projekt/73495), [lgbtiq-helpline.ch](https://www.lgbtiq-helpline.ch) | N |
 | L-E15A-02 | Gemeinsame Erklärung zur Rechtfertigung 1999 | [evangelisch.de](https://www.evangelisch.de/inhalte/144762/05-07-2017/historische-oekumene-erklaerung-wittenberg) | N |
 | A-063 | Raschi zu 5Mo 18,15: Propheten wie Mose | [hebrewbible.app](https://hebrewbible.app/en/resources/commentary/Dewarim.18.15) | N |
 | A-138 | Ps 31,6 im Abendgebet (Talmud, Berachot 5a) | [myjewishlearning.com](https://www.myjewishlearning.com/article/bedtime-shema/) | N |

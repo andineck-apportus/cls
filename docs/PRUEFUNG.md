@@ -117,17 +117,17 @@ Der Gast war nie in der Kirche und hat keine Bibel zu Hause. Er ist neugierig, a
 | 4–6 | sind ganz in der Geschichte und bei der Hauptfigur | Bedrohung kurz halten und auflösen. Verlust der Eltern ist schwer, auch mit gutem Ende. Vernünftige Erklärungen nehmen Angst kaum weg, Nähe und ein guter Schluss schon |
 | 7–9 | verkraften Spannung, leiden aber noch mit | Schweres benennen, nicht ausmalen. Erfundenes und Wirkliches unterscheiden Kinder in Grundzügen schon mit etwa drei Jahren. Schwer bleibt es bei Neuem, bei Filmen und bei allem, was Erwachsene als wahr erzählen. «Ist das wirklich passiert?» verdient in jedem Alter eine ehrliche Antwort |
 | 10–12 | denken in Gründen und fragen nach Gerechtigkeit | die harte Frage zulassen, nicht wegerklären |
-| 13–15 | sind auf der Suche nach sich selbst und verletzlich | ernst nehmen, nicht belehren. Bei Todeswunsch, Gewalt oder Sexualität ein Hinweis, mit wem man reden kann |
+| 13–15 | sind auf der Suche nach sich selbst und verletzlich | ernst nehmen, nicht belehren. Bei Todeswunsch oder Gewalt steht am Schluss der Seite eine kleine Zeile, mit wem man reden kann |
 
 ## Der Hinweis
 
-Steht im Leseabschnitt etwas Schweres, bekommt der Eintrag ein eigenes Feld `hinweis`. Die Website zeigt es vor dem Lesen: bis 9 Jahre als «Vor dem Vorlesen» für die Erwachsenen, ab 10 Jahren als «Bevor du liest» für die Jugendlichen selbst, bei Impulsen als «Gut zu wissen».
+Steht im Leseabschnitt etwas Schweres, bekommt der Eintrag ein eigenes Feld `hinweis`. Bis 9 Jahre steht es als «Vor dem Vorlesen» offen da, denn Erwachsene bereiten sich damit vor. Ab 10 Jahren, bei Impulsen, Lesepfaden und Karten steht es zugeklappt unter «Gut zu wissen». Wer unbeschwert liest, soll nicht zuerst eine Warnung sehen und sich fragen, ob mit ihm etwas nicht stimmt.
 
 Ein Hinweis hat drei Teile:
 
 1. **Was kommt,** mit Vers. «Warnt scharf» genügt nicht, «In Vers 25 werden auch Familien getötet» schon.
 2. **Was man tun kann:** auslassen, vorher selbst lesen, miteinander lesen, bei welchem Vers aufhören.
-3. **Woran man sich halten kann:** ein Trost, der im Text selbst steht, wie die Geschichte weitergeht, oder mit wem man reden kann. Auch «Das verstehen wir nicht ganz» ist ein Halt.
+3. **Woran man sich halten kann:** ein Trost, der im Text selbst steht, oder wie die Geschichte weitergeht. Auch «Das verstehen wir nicht ganz» ist ein Halt.
 
 ## Regeln aus der ersten Prüfung
 
@@ -147,7 +147,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 7. **Halt im selben Eintrag.** Bis 6 Jahre endet kein Abschnitt in Angst oder Trennung, wenn der Text selbst einen Trost hat.
 8. **Das Kind denkt an sich.** Wird ein Kind weggegeben, krank oder stirbt es, nimmt der Hinweis die Frage auf: «Kann mir das auch passieren?»
 9. **«Heute» weicht nicht aus und holt keine Gefahr ins Kinderzimmer.** Kein Nebenthema neben einem toten Kind, aber auch keine Überschwemmung vor dem Einschlafen.
-10. **Todeswunsch, Gewalt, Übergriff, Zwang:** ab 8 Jahren immer ein Satz, mit wem man reden kann, ab 10 Jahren mit der Nummer 147, immer in derselben Form: «die Nummer 147 (Schweiz, Tag und Nacht)». Bis 9 Jahre richtet sich der Satz an die Erwachsenen. Wo ein Text Ertragen oder Vergeben verlangt, steht dabei, dass niemand Gewalt aushalten muss.
+10. **Hilfe leise anbieten.** Wird im Text jemand bedrängt, missbraucht oder misshandelt, verlangt er, Schläge oder Zwang zu ertragen, oder will jemand sterben, bekommt der Eintrag ab 10 Jahren das Feld `hilfe`. Dann steht am Schluss der Seite eine kleine, überall gleiche Zeile mit der Nummer 147. Dasselbe gilt für die Lesepfade über Angst und über den Tod. In den Sammlungen (Personen, Ämter, Karten, Altes Testament im Neuen) steht sie nur bei Übergriffen, Schlägen und wo sich jemand das Leben nimmt oder nehmen will. Der Hinweis selbst fragt nicht «Kennst du das?» und nennt keine Nummer. Bis 9 Jahre richtet er sich an die Erwachsenen. Wo ein Text Ertragen oder Vergeben verlangt, steht dabei in einem Satz, dass niemand Gewalt aushalten muss.
 11. **Keine Reihe endet am Kreuz.** Kommt der Tod Jesu vor, kommt in derselben Reihe auch Ostern.
 
 **Wie wir reden**
@@ -208,7 +208,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 59. **Allein geht es auch.** Ab 10 Jahren hat eine Anregung für mehrere auch einen Weg für eine Person («Oder nur für dich: …»). Niemand wird gefragt, warum er allein ist.
 60. **Nicht alle haben dasselbe Zuhause.** Texte setzen weder zwei Eltern noch Geschwister, Garten, Geld, Gesundheit oder einen bestimmten Glauben voraus. Bei Heilungen steht kein Satz, der kranke Kinder fragen lässt, was sie falsch gemacht haben.
 61. **Sicher auch für Zweijährige.** Bis 5 Jahre nichts Verschluckbares, keine Schnur um den Hals, keine Kerze ohne Erwachsene, kein offenes Fenster. Ein Spiel übt nichts ein, was Betrug leichter macht.
-62. **Hilfe ist von jeder Seite einen Tipp entfernt.** Bei Todeswunsch, Übergriff oder Gewalt zu Hause steht die Nummer im Text. Auf der [Hilfe-Seite](https://clslife.andineck.workers.dev/hilfe/) steht, wer wann antwortet. Nummern werden vor jeder grösseren Fassung neu geprüft.
+62. **Hilfe ist von jeder Seite einen Tipp entfernt.** Im Fuss jeder Seite steht der Link, bei schweren Texten dazu die kleine Zeile am Schluss (Regel 10). Auf der [Hilfe-Seite](https://clslife.andineck.workers.dev/hilfe/) steht, wer wann antwortet. Nummern werden vor jeder grösseren Fassung neu geprüft.
 63. **Strittiges fair.** Wo Kirchen oder Religionen verschieden denken, steht jede Sicht so da, dass ihre Leute nicken würden. Unbequeme Verse werden dabei nicht verschwiegen. Wozu sich die Website nicht äussert, steht im [Massstab](MASSSTAB.md).
 64. **So sicher wie der Beleg.** «Wohl», «meist» oder «ist umstritten» steht dort, wo Fachleute es so sagen, sonst nicht. Zu Angaben von ausserhalb der Bibel steht die Herkunft in [QUELLEN.md](../QUELLEN.md).
 65. **Kinder fragen zuerst.** Auf Fragen, die Kinder beim Lesen stellen («Ist das wirklich passiert?», «Warum macht Gott das?»), gibt es eine kurze ehrliche Antwort und eine Stelle zum Lesen.

@@ -159,3 +159,13 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 116 | Die Einleitung zu «Verliebt, und jetzt?» sagt: «Hier sind es Frau und Mann. Dein Herz klopft vielleicht anders oder noch gar nicht.» Das ersetzt Entscheid 112. | Auch wer noch nie verliebt war, soll sich angesprochen fühlen. |
 | 117 | Unter «Über uns» steht bei «Wie wir prüfen», dass künstliche Intelligenz hilft, ohne Hervorhebung. | Ehrlich, aber nicht das Thema der Website. |
 | 118 | Ein Satz dazu, ob der Verein zu einer Kirche gehört, kommt nicht auf die Website. | Die Inhalte sollen biblisch und über die Konfessionen hinweg hilfreich sein. Dafür braucht es den Satz nicht. |
+
+## 2026-12-31: Entscheide des Herausgebers zu Ton und Themen
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 119 | Sexuelle Ausrichtung kommt auf der Website nicht vor, auch nicht angedeutet. In «Verliebt, und jetzt?» fallen zwei Sätze der Einleitung und ein Link weg, bei den Büchern Römer und 1. Korinther der Hinweis auf verschiedene Auslegungen. Das ersetzt Entscheid 116. | Was in der Bibel steht, steht dort. Wie jemand es heute versteht, ist allen selbst überlassen. |
+| 120 | «Unzucht» erklären wir als «altes Wort für verbotenen Sex», ohne «damals». | Das Wort ist erklärt, und wir sagen nichts darüber, was heute gilt. |
+| 121 | Hinweise stehen ab 10 Jahren zugeklappt unter «Gut zu wissen», nicht mehr als Kasten «Bevor du liest». Bis 9 Jahre bleibt «Vor dem Vorlesen» offen. | Der Kasten wirkte wie eine Warnung vor jedem schweren Text. Erwachsene brauchen ihn zum Vorbereiten. |
+| 122 | Die Hilfe steht nicht mehr im Hinweis, sondern als kleine, überall gleiche Zeile am Schluss, und nur, wo es im Text um Übergriffe, Schläge, Zwang oder Todeswunsch geht, dazu bei den Lesepfaden über Angst und Tod. | Wer unbeschwert liest, soll nicht ins Grübeln kommen. Wer Hilfe braucht, findet sie trotzdem. |
+| 123 | Unter «Wie wir prüfen» heisst es «Dabei hilft uns auch künstliche Intelligenz (KI)». Dass Fachpersonen noch nicht mitgelesen haben, steht dort und im Fuss nicht mehr. Behauptet wird es auch nicht. | Entscheid des Herausgebers. |

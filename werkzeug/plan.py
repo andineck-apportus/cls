@@ -54,6 +54,8 @@ def stoff(x, S, o, voll_=True):
     return (f'<p class="wohin">{mehrere}</p>' if mehrere and len(S) > 1 else '') + hier
 def vers(mv, voll): return f'<section class="vers" id="vers"><h2>Zum Mitnehmen</h2><blockquote>{h(mv["text"])}</blockquote><cite>{h(mv["wer"][0].upper() + mv["wer"][1:])}<br><b>{h(voll(mv["stelle"]))}</b></cite><div class="knopfreihe nurjs" hidden><button class="kn" type="button" id="weg">Wörter verstecken</button><button class="kn leise" type="button" id="her" hidden>Alle zeigen</button></div></section>'
 def fach(name, inhalt, k=''): return f'<details class="fach {k}"><summary>{name}</summary><div>{inhalt}</div></details>'
+def notiz(t): return fach('Gut zu wissen', f'<p>{t}</p>', 'notiz')   # zugeklappt: Wer unbeschwert liest, soll nicht zuerst eine Warnung sehen (docs/PRUEFUNG.md, «Der Hinweis»)
+def reden(x, r): return f'<p class="reden">Möchtest du mit jemandem reden? Unter der <a href="tel:147">Nummer 147</a> ist in der Schweiz Tag und Nacht jemand da. <a href="{r}hilfe/">Weitere Nummern</a></p>' if x.get('hilfe') else ''
 def abschnitt(x, a, vor, nach, o):
     seite, band, voll, link, ht = (o[k] for k in ('seite', 'band', 'voll', 'link', 'ht')); ihr = a < 10; r = x['reihe']
     rate = f'<p class="gross">{h(x["frage"])}</p><details class="rate"><summary><span class="kn">Antwort zeigen</span></summary><p>{ht(x["antwort"])} <small>{h(x["fragestelle"]["text"])}</small></p></details>' if 'frage' in x else ''
@@ -61,10 +63,10 @@ def abschnitt(x, a, vor, nach, o):
     kopf = f'<div class="szene"><div class="innen">{bild(x["zeichen"], "../../../") if "zeichen" in x else ""}<div><a class="ort" href="../#{r["id"]}">Alter {a} · {h(r["titel"])}</a><h1>{h(x["titel"])}</h1>{rate}</div></div></div>'
     if 'kern' in x: k = x['kern']; hier = f'<p class="kern"><b>Für heute genügt das.</b> {ht(k.get("satz", ""))}</p>{stoff(x, k["stellen"], o)}<details class="fach ganz"><summary>Die ganze Geschichte</summary><div>{stoff(x, x["stellen"], o, False)}</div></details>'
     else: hier = stoff(x, x['stellen'], o)
-    vorher = f'<div class="vorher"><h2>{"Vor dem Vorlesen" if ihr else "Bevor du liest"}</h2><p>{ht(x["hinweis"])}</p></div>' if 'hinweis' in x else ''
+    vorher = f'<div class="vorher"><h2>Vor dem Vorlesen</h2><p>{ht(x["hinweis"])}</p></div>' if 'hinweis' in x and ihr else ''; gut = notiz(ht(x['hinweis'])) if 'hinweis' in x and not ihr else ''
     kurz = f'<h2 class="kurz">{"Kurz erzählt" if ihr else "Darum geht es"}</h2><p>{ht(x["inhalt"])}</p>'   # bei den Kleinen zuerst: Am Abend genügt das
     klein = f'<section class="lesen">{kurz}<p class="wohin">Für kleine Kinder genügt das. Wer mag, liest danach den Bibeltext.</p></section>' if a < 6 else ''
-    links = f'{vorher}{klein}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2><p class="nurdruck">{" · ".join(h(voll(s)) for s in x["stellen"])}{" (für heute genügt " + " und ".join(h(voll(s)) for s in x["kern"]["stellen"]) + ")" if "kern" in x else ""}</p>{hier}{"" if a < 6 else kurz}</section>'
+    links = f'{vorher}{klein}<section class="lesen"><h2>{"Lest in der Bibel" if ihr else "Lies in der Bibel"}</h2><p class="nurdruck">{" · ".join(h(voll(s)) for s in x["stellen"])}{" (für heute genügt " + " und ".join(h(voll(s)) for s in x["kern"]["stellen"]) + ")" if "kern" in x else ""}</p>{hier}{gut}{"" if a < 6 else kurz}</section>'
     links += f'<section class="tun"><h2>Macht was draus</h2><p>{ht(x["anregung"])}</p></section>' if ihr else f'<section class="tun"><h2>Mach was draus</h2><p>{ht(x["anregung"])}</p></section>'
     mv = x.get('merkvers'); rechts = vers(mv, voll) if mv else ''
     f = fach('Damals', f'<p>{ht(x["damals"])}</p>') + fach('Heute', f'<p>{ht(x["heute"])}</p>')
@@ -72,7 +74,7 @@ def abschnitt(x, a, vor, nach, o):
     im = ''.join(f'<li><a href="../../../entdecken/{e["slug"]}/">{h(e["titel"])}</a>Impuls zum Entdecken</li>' for e in x['impulse'][:3]) + ''.join(f'<li><a href="../../../lesepfade/{q["slug"]}/#s{i}">{h(q["titel"])}</a>Lesepfad</li>' for q, i in x['pfade'][:3]) + ''.join(f'<li><a href="../../../{u}">{h(t)}</a>{n}</li>' for t, u, n in x.get('welt', [])[:4])
     if mehr or im: f += fach('Mehr dazu', f'<ul>{mehr}{im}</ul>', 'weitere')
     w = '<nav class="weiter" aria-label="Weitere Abschnitte">' + (f'<a href="../{vor["slug"]}/"><small>Davor</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Danach</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
-    seite(x['adr'], f'{x["titel"]} · CLS', band(f'<div class="blatt"><div class="links">{links}</div><div class="rechts">{rechts}<div class="faecher">{f}</div></div></div>{o["streifen"](x, "../../../")}<label class="gelesen"><input type="checkbox" value="{x["id"]}">{"Haben wir gelesen" if ihr else "Habe ich gelesen"}</label>{w}'), 'leseplan', f'{x["titel"]}: {voll(x["stellen"][0])}, Leseplan für Alter {a}', kopf)
+    seite(x['adr'], f'{x["titel"]} · CLS', band(f'<div class="blatt"><div class="links">{links}</div><div class="rechts">{rechts}<div class="faecher">{f}</div></div></div>{o["streifen"](x, "../../../")}<label class="gelesen"><input type="checkbox" value="{x["id"]}">{"Haben wir gelesen" if ihr else "Habe ich gelesen"}</label>{w}{reden(x, "../../../")}'), 'leseplan', f'{x["titel"]}: {voll(x["stellen"][0])}, Leseplan für Alter {a}', kopf)
 def raten(FR, X, o):
     """Rätselrunde: fünf zufällige Rätsel für den Familientisch. Ohne Skript stehen fünf feste da."""
     seite, titel, voll = o['seite'], o['titel'], o['voll']

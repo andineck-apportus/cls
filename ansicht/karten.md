@@ -14,7 +14,7 @@ _Abraham und seine Familie_ · `W-abraham`
 
 «Geh», sagt Gott. Abraham geht und weiss nicht, wohin.
 
-> **Bevor du losgehst:** Bei Morija soll Abraham seinen Sohn opfern (1Mo 22,1–14). Gottes Engel hält ihn auf, und Isaak lebt. Fragt ein Kind, ob ihr das auch tun würdet, braucht es ein klares Nein. Schwer zu verstehen bleibt es, auch für Erwachsene.
+> **Gut zu wissen:** Bei Morija soll Abraham seinen Sohn opfern (1Mo 22,1–14). Gottes Engel hält ihn auf, und Isaak lebt. Fragt ein Kind, ob ihr das auch tun würdet, braucht es ein klares Nein. Schwer zu verstehen bleibt es, auch für Erwachsene.
 
 _Unsicher: Wo Ur, Salem und Morija liegen, ist umstritten. Gezeigt ist die verbreitetste Annahme. Dass Morija in Jerusalem liegt, steht in 2Chr 3,1._
 
@@ -40,7 +40,7 @@ _Abraham und seine Familie_ · `W-jakob`
 
 Jakob flieht vor seinem Bruder und kommt erst nach zwanzig Jahren zurück, mit einer grossen Familie.
 
-> **Bevor du losgehst:** In Sichem tut ein Mann Jakobs Tochter Dina Gewalt an (1Mo 34). Schuld ist er, nicht sie. Tut dir jemand Gewalt an, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an. Später stirbt Rahel bei einer Geburt. Das Kind lebt.
+> **Gut zu wissen:** In Sichem tut ein Mann Jakobs Tochter Dina Gewalt an (1Mo 34). Schuld ist er, nicht sie. Später stirbt Rahel bei einer Geburt. Das Kind lebt.
 
 _Unsicher: Pnuel, Mahanajim und Sukkot sind nur ungefähr bestimmt._
 
@@ -82,7 +82,7 @@ _Aus Ägypten in die Freiheit_ · `W-auszug`
 
 Gott führt Israel, die Nachkommen von Jakob, mit Mose aus der Sklaverei. Der Weg ist länger, als alle denken. Wie er endet, zeigt die Karte «Von Kadesch zum Nebo».
 
-> **Bevor du losgehst:** In der Nacht vor dem Aufbruch lässt Gott in Ägypten alle Erstgeborenen sterben (2Mo 12,29–30). Erzählt wird von jener einen Nacht, nicht von heute. Schwer zu verstehen bleibt es, auch für Erwachsene.
+> **Gut zu wissen:** In der Nacht vor dem Aufbruch lässt Gott in Ägypten alle Erstgeborenen sterben (2Mo 12,29–30). Erzählt wird von jener einen Nacht, nicht von heute. Schwer zu verstehen bleibt es, auch für Erwachsene.
 
 _Unsicher: Den genauen Weg kennt niemand. Meer, Mara, Elim und Sinai werden an verschiedenen Orten gesucht. Die gezeigte Route folgt der alten Überlieferung, nach der der Sinai im Süden der Halbinsel liegt._
 
@@ -104,7 +104,7 @@ _Aus Ägypten in die Freiheit_ · `W-wueste`
 
 Die letzte Strecke durch die Wüste. Fast alle, die als Erwachsene aus Ägypten kamen, sterben unterwegs, auch Mirjam, Aaron und Mose.
 
-> **Bevor du losgehst:** Gott schickt Schlangen, und viele sterben (4Mo 21,6). Auch an einer Plage sterben Tausende (4Mo 25,9). Wer die Schlange aus Bronze ansieht, bleibt am Leben.
+> **Gut zu wissen:** Gott schickt Schlangen, und viele sterben (4Mo 21,6). Auch an einer Plage sterben Tausende (4Mo 25,9). Wer die Schlange aus Bronze ansieht, bleibt am Leben.
 
 _Unsicher: Die meisten Lagerplätze kennt man nicht. Auch die Lage des Bergs Hor ist offen._
 
@@ -187,7 +187,7 @@ _Saul, David und Salomo_ · `W-david`
 
 David ist schon zum König gesalbt. Aber noch regiert Saul. Er ist eifersüchtig und will David töten (1Sam 18,6–11).
 
-> **Bevor du losgehst:** Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4). Geht es dir schlecht, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+> **Gut zu wissen:** Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4).
 
 _Unsicher: Rama, Nob und Ziklag sind nicht sicher bestimmt. Auch die Höhle von Adullam kennt man nicht genau._
 
@@ -213,7 +213,7 @@ _Zwei Königreiche_ · `W-elija`
 
 Ein Prophet, der es mit einem König aufnimmt und dann nicht mehr kann.
 
-> **Bevor du losgehst:** Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+> **Gut zu wissen:** Auf dem Karmel tötet Elija die Propheten von Baal (1Kön 18,40). Später möchte er nicht mehr leben (1Kön 19,4). Ein Engel bringt ihm zu essen.
 
 _Unsicher: Der Berg Horeb ist wohl derselbe wie der Sinai. Wo er liegt, ist umstritten. Auch der Bach Kerit und Abel-Mehola sind nicht sicher bestimmt._
 
@@ -254,7 +254,7 @@ _Zwei Königreiche_ · `W-jona`
 
 Gott schickt Jona nach Ninive. Jona geht genau in die andere Richtung.
 
-> **Bevor du losgehst:** Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Geht es dir auch so, rede mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+> **Gut zu wissen:** Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Gott redet mit ihm.
 
 _Unsicher: Tarschisch sucht man meist im Süden von Spanien. Wo der Fisch Jona an Land bringt, sagt der Text nicht._
 
@@ -272,7 +272,7 @@ _Zwei Königreiche_ · `W-nordreich`
 
 Um 722 v. Chr. erobert Assyrien Samaria, die Hauptstadt des Nordreichs Israel. Viele Menschen werden weit weggebracht, fremde werden dafür angesiedelt.
 
-> **Bevor du losgehst:** Aus dieser Gegend kommen die Samaritaner, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab.
+> **Gut zu wissen:** Aus dieser Gegend kommen die Samaritaner, von denen das Neue Testament erzählt. Es gibt sie bis heute. Sie selbst sagen: Wir stammen vom Volk Israel ab.
 
 _Unsicher: Den Weg nennt der Text nicht. Die Lage von Halach ist nur ungefähr bekannt._
 
@@ -291,7 +291,7 @@ _Weggeführt nach Babylon_ · `W-heimkehr`
 
 Babylon zerstört Jerusalem und führt viele Menschen fort. Der Prophet Jeremia schreibt ihnen: Gott bringt euch zurück (Jer 29,10–14). Jahrzehnte später dürfen sie heim.
 
-> **Bevor du losgehst:** Dieser Weg erzählt von Krieg und Vertreibung. In Ribla werden die Söhne des Königs getötet, und er wird blind gemacht (2Kön 25,7). Psalm 137 endet mit einem schlimmen Rachewunsch (Vers 9). Am Schluss bauen Menschen ihre Stadt wieder auf.
+> **Gut zu wissen:** Dieser Weg erzählt von Krieg und Vertreibung. In Ribla werden die Söhne des Königs getötet, und er wird blind gemacht (2Kön 25,7). Psalm 137 endet mit einem schlimmen Rachewunsch (Vers 9). Am Schluss bauen Menschen ihre Stadt wieder auf.
 
 _Unsicher: Welchen Weg sie nahmen, sagt der Text kaum. Üblich war der Bogen dem Euphrat entlang._
 
@@ -313,7 +313,7 @@ _Jesus_ · `W-maria`
 
 Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an dabei.
 
-> **Bevor du losgehst:** Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.
+> **Gut zu wissen:** Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.
 
 _Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander._
 
@@ -336,7 +336,7 @@ _Jesus_ · `W-jesus`
 
 Er erzählt vom Reich Gottes, macht Kranke gesund und isst mit Menschen, über die andere schimpfen. Von Betlehem bis Jerusalem, meist zu Fuss.
 
-> **Bevor du losgehst:** In Jerusalem wird Jesus gekreuzigt und stirbt. Der Weg endet dort nicht: Am dritten Tag ist das Grab leer (Mk 16,1–7).
+> **Gut zu wissen:** In Jerusalem wird Jesus gekreuzigt und stirbt. Der Weg endet dort nicht: Am dritten Tag ist das Grab leer (Mk 16,1–7).
 
 _Unsicher: Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolge hier ist vereinfacht. Kana, Emmaus und die Stelle der Taufe am Jordan sind nicht sicher bestimmt._
 

@@ -57,7 +57,7 @@ Die Woche der meisten Kinder besteht schon aus Abliefern. In der Schweiz fühlen
 | Selbst deuten, bei klarer Haltung des Gegenübers | E [Ultsch][ultsch] | «So verstehen wir das. Andere sehen es so.» |
 | «Stimmt das überhaupt?» | E [Ultsch][ultsch] | Die Frage selbst stellen, die Textart nennen |
 | Bezug zum eigenen Leben | E [Ultsch][ultsch] | Vom Konflikt ausgehen: Freundschaft, Verrat, Ausschluss |
-| Schweres darf schwer sein | G [HBSC][hbsc] | Klage stehen lassen, eine Vertrauensperson und die Nummer 147 nennen |
+| Schweres darf schwer sein | G [HBSC][hbsc] | Klage stehen lassen; wo jemand sterben will, die kleine Zeile mit der Nummer 147 am Schluss |
 | Einfach lesbar, nicht kindlich | G [PISA 2025][pisa]: im Lesen 470 Punkte, 2015 waren es 492 | Kurze Sätze, normales Deutsch, kein Slang |
 
 ## Nicht alle Kinder

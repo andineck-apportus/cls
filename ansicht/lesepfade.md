@@ -37,7 +37,7 @@ Mt 5,43–48 · `LP-J13-T4-L11-3`
 
 > «Liebt eure Feinde und betet für die, die euch verfolgen» (Mt 5,44)
 
-- **Hinweis:** In diesen Versen steht nicht, dass du Gewalt aushalten oder verschweigen musst. Wenn du geplagt, bedroht oder geschlagen wirst, darfst du Hilfe holen: bei jemandem, dem du vertraust, oder in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand).
+- **Hinweis:** In diesen Versen steht nicht, dass du Gewalt aushalten oder verschweigen musst.
 - **Beobachten:** Jesus nennt ein Ziel, Söhne des Vaters im Himmel zu werden, und verweist darauf, wie Gott mit allen umgeht (5,45).
 - **Beobachten:** Am Schluss steht ein hoher Anspruch: vollkommen sein, wie der Vater im Himmel vollkommen ist (5,48).
 - **Damals:** Dass man den Nächsten lieben soll, steht in 3Mo 19,18. Ein Gebot, den Feind zu hassen, gibt es im Alten Testament nicht, und Jesus sagt nicht, von wem der Satz stammt. In 2Mo 23,4–5 heisst es, man solle sogar dem Feind helfen, wenn sein Tier sich verläuft oder unter der Last liegt. Einzelne Psalmen sprechen aber von Hass auf die Feinde Gottes (Ps 139,21–22).
@@ -391,7 +391,7 @@ Apg 16,13–15 · `LP-J13-T4-L02-5`
 
 Apg 16,22–26 · `LP-J13-T4-L02-6`
 
-- **Hinweis:** Paulus und Silas werden geschlagen (16,22–23). Gleich nach dem Abschnitt will sich der Wärter töten (16,27). Paulus hält ihn davon ab, und am Schluss deckt der Wärter ihnen den Tisch (16,34). Wenn du selbst manchmal nicht mehr leben willst, rede mit jemandem, dem du vertraust, oder ruf an: in der Schweiz Tag und Nacht unter der Nummer 147 (für junge Menschen) oder der Nummer 143 (Dargebotene Hand).
+- **Hinweis:** Paulus und Silas werden geschlagen (16,22–23). Gleich nach dem Abschnitt will sich der Wärter töten (16,27). Paulus hält ihn davon ab, und am Schluss deckt der Wärter ihnen den Tisch (16,34).
 - **Beobachten:** Paulus und Silas sind geschlagen worden, ihre Füsse stecken im Block (16,22–24).
 - **Beobachten:** Sie beten und singen Gott Loblieder. Worum sie bitten, steht nicht da.
 - **Beobachten:** Danach bebt die Erde, und die Türen gehen auf (16,26). Gleich darauf will sich der Wärter töten, weil er die Gefangenen für geflohen hält. Paulus ruft ihm zu, er solle sich nichts antun, sie seien alle da (16,27–28).

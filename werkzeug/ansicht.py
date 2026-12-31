@@ -22,7 +22,7 @@ def leseplan():
     for r in d['reihen']:
         if r['alter'] != a: a = r['alter']; o += [f"## Alter {a}" if a else '## Alter 0 (bis 2 Jahre)', '']
         o += [f"### {r['titel']}", '']
-        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Bevor du liest'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Mach was draus:** {x['anregung']}"] + ([f"- **Zeichen:** {', '.join(x['zeichen'])}", f"- **Rate-Frage:** {x['frage']} _{x['antwort']}_ ({x['fragestelle']['text']})", f"- **Zum Mitnehmen:** {x['merkvers']['text']} ({x['merkvers']['wer']}, {x['merkvers']['stelle']['text']})"] + [f"- **Mehr dazu:** {m['stelle']['text']}: {m['satz']}" for m in x['mehr']] if 'frage' in x else []) + ['']
+        for x in r['abschnitte']: o += [f"#### {x['titel']}", '', f"{st(x['stellen'])} · `{x['id']}`{' · 2026 ergänzt' if 'herkunft' in x else ''}", '', x['inhalt'], ''] + ([f"> **{'Vor dem Vorlesen' if r['alter'] < 10 else 'Gut zu wissen'}:** {x['hinweis']}", ''] if 'hinweis' in x else []) + [f"- **Damals:** {x['damals']}", f"- **Heute:** {x['heute']}", f"- **Mach was draus:** {x['anregung']}"] + ([f"- **Zeichen:** {', '.join(x['zeichen'])}", f"- **Rate-Frage:** {x['frage']} _{x['antwort']}_ ({x['fragestelle']['text']})", f"- **Zum Mitnehmen:** {x['merkvers']['text']} ({x['merkvers']['wer']}, {x['merkvers']['stelle']['text']})"] + [f"- **Mehr dazu:** {m['stelle']['text']}: {m['satz']}" for m in x['mehr']] if 'frage' in x else []) + ['']
     return o
 def raetsel(X):
     Z = [(x['id'], x['frage'], x['antwort'], st([x['fragestelle']])) for x in X if 'frage' in x] + [(x['id'], x['wer_bin_ich']['text'], x['name'], st([x['wer_bin_ich']['stelle']])) for x in X if 'wer_bin_ich' in x]
@@ -65,7 +65,7 @@ def karten():
     d = lade('karten'); Z = {z['id']: z['titel'] for z in lade('zeit')['schritte']}; o = kopf(d) + [f"Koordinaten: {d['koordinaten']}", '']
     lage = lambda s: f"{s['breite']}, {s['laenge']} ({s['lage']})" if 'breite' in s else s['lage']
     o += ['## Wege', '']
-    for w in d['wege']: o += [f"### {w['titel']}", '', f"_{Z[w['zeit']]}_ · `{w['id']}`", '', w['worum'], ''] + ([f"> **Bevor du losgehst:** {w['hinweis']}", ''] if w.get('hinweis') else []) + ([f"_Unsicher: {w['unsicher']}_", ''] if w.get('unsicher') else []) + tabelle(['Ort', 'Stelle', 'Was geschieht', 'Lage'], [(s['ort'], s['stelle']['text'], s['text'], lage(s)) for s in w['stationen']])
+    for w in d['wege']: o += [f"### {w['titel']}", '', f"_{Z[w['zeit']]}_ · `{w['id']}`", '', w['worum'], ''] + ([f"> **Gut zu wissen:** {w['hinweis']}", ''] if w.get('hinweis') else []) + ([f"_Unsicher: {w['unsicher']}_", ''] if w.get('unsicher') else []) + tabelle(['Ort', 'Stelle', 'Was geschieht', 'Lage'], [(s['ort'], s['stelle']['text'], s['text'], lage(s)) for s in w['stationen']])
     o += ['## Orte ohne Weg', '']
     for e in d['ortsebenen']: o += [f"### {e['titel']}", '', e['hinweis'], ''] + tabelle(['Ort', 'Wer', 'Stelle', 'Bemerkung', 'Lage'], [(s['ort'], s.get('wer', ''), s['stelle']['text'], s['text'], lage(s)) for s in e['orte']])
     return o + ['## Entfernungen ab Jerusalem (Luftlinie)', ''] + tabelle(['Ort', 'Kilometer', 'Stelle'], [(e['ort'], e['luftlinie_km'], e['stelle']['text']) for e in d['entfernungen_ab_jerusalem']]) + raetsel(d['wege'] + d['ortsebenen'])
@@ -85,7 +85,7 @@ def lesepfade():
 def kurzpfade():
     d = lade('kurzpfade'); o = kopf(d)
     for k in d['pfade']:
-        o += [f"## {k['titel']}", '', f"*{k['kurz']}* · ab {k['ab']} Jahren · `{k['id']}`", '', k['einleitung'], ''] + ([f"> **Bevor du liest:** {k['hinweis']}", ''] if k.get('hinweis') else [])
+        o += [f"## {k['titel']}", '', f"*{k['kurz']}* · ab {k['ab']} Jahren · `{k['id']}`", '', k['einleitung'], ''] + ([f"> **Gut zu wissen:** {k['hinweis']}", ''] if k.get('hinweis') else [])
         for n, s in enumerate(k['stationen'], 1): o += [f"{n}. **{s['titel']}** ({s['stelle']['text']}): {s['satz']} {s['frage']} _{s['antwort']}_"]
         t = k['streit']; o += ['', f"- **Was meinst du?** {t['frage']} Einerseits: {t['a']} Andererseits: {t['b']}", f"- **Mach was draus:** {k['anregung']}", f"- **Zum Mitnehmen:** {k['merkvers']['text']} ({k['merkvers']['wer']}, {k['merkvers']['stelle']['text']})", '']
     return o

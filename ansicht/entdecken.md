@@ -187,7 +187,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg zu 1Mo 16,1–13:** Eine Sklavin läuft weg, weil sie hart behandelt wird, und Gott sieht sie.
 - **Einstieg zu 1Mo 18,23–32:** Abraham handelt mit Gott, von fünfzig bis zehn.
 - **Einstieg zu 1Mo 26,17–22:** Streit um Brunnen, und einer gräbt weiter.
-- **Hinweis:** In 1Mo 16 soll die Sklavin Hagar für Sarai ein Kind bekommen. Dass jemand sie fragt, steht nicht da. Der Engel schickt sie zurück (16,9), eine Regel für andere macht der Text daraus nicht. Tut dir jemand weh, musst du das nicht aushalten: Sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** In 1Mo 16 soll die Sklavin Hagar für Sarai ein Kind bekommen. Dass jemand sie fragt, steht nicht da. Der Engel schickt sie zurück (16,9), eine Regel für andere macht der Text daraus nicht.
 
 ## Ein beschnittenes Herz
 
@@ -312,7 +312,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Beobachten:** In 1Mo 37 kommt Gott nicht vor; erst 39,2 sagt, der HERR sei mit Josef, und da ist er schon Sklave.
 - **Weiterdenken:** Warum erfährst du das erst in Ägypten und nicht schon in der Grube?
 - **Beobachten:** Josef selbst sagt später, Gott habe ihn vorausgesandt (45,5).
-- **Hinweis:** Josefs Brüder wollen ihn umbringen, werfen ihn in die Grube und verkaufen ihn (37,18–28). Das ist schlimm, gerade weil es die eigenen Brüder sind. Josef überlebt, und viele Jahre später küsst er alle seine Brüder und weint dabei (45,15). Wirst du selbst geplagt, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** Josefs Brüder wollen ihn umbringen, werfen ihn in die Grube und verkaufen ihn (37,18–28). Das ist schlimm, gerade weil es die eigenen Brüder sind. Josef überlebt, und viele Jahre später küsst er alle seine Brüder und weint dabei (45,15).
 
 ## Josefs Kleider
 
@@ -324,7 +324,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg zu 1Mo 41,14:** Aus dem Loch, rasiert und umgezogen.
 - **Einstieg zu 1Mo 41,42:** Der Pharao kleidet ihn neu.
 - **Einstieg zu 1Mo 45,22:** Nun verschenkt Josef Kleider.
-- **Hinweis:** In 1Mo 37,31–33 ist das Gewand voll Blut, und der Vater hält Josef für tot. Das Blut ist von einem Ziegenbock. In 39,7–12 will Potifars Frau, dass Josef mit ihr schläft. Er sagt Nein und läuft weg. Das darfst du auch. Bedrängt dich jemand, hilft dir ein Mensch, dem du vertraust, oder die Nummer 147 (Schweiz, Tag und Nacht).
+- **Hinweis:** In 1Mo 37,31–33 ist das Gewand voll Blut, und der Vater hält Josef für tot. Das Blut ist von einem Ziegenbock. In 39,7–12 will Potifars Frau, dass Josef mit ihr schläft. Er sagt Nein und läuft weg. Das darf jeder und jede.
 
 ## Josef und die Träume
 
@@ -674,7 +674,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 - **Beobachten:** Elija will nicht mehr leben. Der Engel hält ihm keine Rede: Er rührt ihn an, und da sind Brot und Wasser, zweimal (1Kön 19,4–7).
 - **Weiterdenken:** Zweimal stellt Gott dieselbe Frage, und zweimal antwortet Elija gleich (19,9–14). Was hat sich dazwischen verändert, was nicht?
-- **Hinweis:** Elija ist so erschöpft, dass er sterben möchte (19,4). Er schläft, bekommt zu essen und zu trinken und am Ende einen Begleiter (19,5–8.19–21). Kennst du solche Gedanken, bleib damit nicht allein: Sprich mit jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** Elija ist so erschöpft, dass er sterben möchte (19,4). Er schläft, bekommt zu essen und zu trinken und am Ende einen Begleiter (19,5–8.19–21).
 
 ## Nabots Weinberg
 
@@ -836,7 +836,7 @@ Est 1,10–22; Est 2,5–20 · `E-J06-T1-L08`
 - **Damals:** So erzählt es das Esterbuch: Am persischen Hof verfügt der König über die Frauen; wer nicht gerufen wird, sieht ihn nicht wieder (2,12–14).
 - **Weiterdenken:** Waschti kommt nicht, und der Text nennt keinen Grund. Was erfährst du in 1,10–12 über ihre Lage?
 - **Einstieg:** Eine Königin sagt Nein, und ein ganzes Reich gerät in Aufregung.
-- **Hinweis:** In Est 2,8–14 werden junge Frauen in den Palast geholt, und jede verbringt eine Nacht beim König. Ob sie das wollen, sagt der Text nicht. Heute ist es verboten, jemanden dazu zu zwingen. Bedrängt dich jemand, erzähl es einem Menschen, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** In Est 2,8–14 werden junge Frauen in den Palast geholt, und jede verbringt eine Nacht beim König. Ob sie das wollen, sagt der Text nicht. Heute ist es verboten, jemanden dazu zu zwingen.
 
 ## Mordechai kniet nicht
 
@@ -876,7 +876,7 @@ Hiob 1,13–22; Hiob 2,7–13; Hiob 3,1–3; Hiob 42,7–17 · `E-J03-T3-L03`
 
 - **Beobachten:** Hiob klagt laut und verflucht den Tag seiner Geburt (Hiob 3,1–3). Am Ende sagt Gott, Hiob habe recht von ihm geredet, die Freunde nicht (42,7).
 - **Weiterdenken:** Sieben Tage sitzen die Freunde schweigend bei ihm (2,13). Was verändert sich, als sie zu reden beginnen?
-- **Hinweis:** Alle zehn Kinder Hiobs sterben an einem Tag (1,18–19), und Hiob wünscht, er wäre nie geboren (3,1–3). Lies das nicht allein. Hiob klagt laut, und Gott weist ihn nicht ab (42,7–9). Denkst du manchmal selbst so, sag es jemandem, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** Alle zehn Kinder Hiobs sterben an einem Tag (1,18–19), und Hiob wünscht, er wäre nie geboren (3,1–3). Lies das lieber zu zweit. Hiob klagt laut, und Gott weist ihn nicht ab (42,7–9).
 
 ## Wolken, Regen, Flüsse
 
@@ -1021,7 +1021,7 @@ Jes 58,3–7; Jona 3,5–8; Esra 8,21–23; Mt 6,16–18; Mt 9,14–15 · `E-J13
 - **Damals:** Wer trauerte oder umkehren wollte, fastete, zog groben Stoff an (Sacktuch) und setzte sich in Asche (Jona 3,5–6). Am Versöhnungstag (Jom Kippur) fasten viele Juden bis heute; dann werden Jes 58 und das Buch Jona gelesen.
 - **Entdecken:** Wer fastet in Ninive ausser den Menschen? _Die Tiere, Jona 3,7_
 - **Weiterdenken zu Jes 58,3–7:** Was nennt Gott in Jes 58,6–7 Fasten? Warum wohl gerade das?
-- **Hinweis:** Die Texte erzählen vom Fasten, sie fordern dich nicht dazu auf. Kinder und Jugendliche brauchen ihr Essen. Wird Essen für dich schwierig, sprich mit jemandem, dem du vertraust.
+- **Hinweis:** Die Texte erzählen vom Fasten, sie fordern dich nicht dazu auf. Kinder und Jugendliche brauchen ihr Essen.
 
 ## Jeremia wird berufen
 
@@ -1061,7 +1061,7 @@ Jer 38,1–13; Jer 39,15–18; Jer 15,10–21; Jer 20,7–9 · `E-J14-T1-L05`
 - **Einstieg:** Ein Fremder am Hof holt den Propheten aus dem Schlamm.
 - **Entdecken:** Womit schützt Ebed-Melech Jeremias Arme vor den Seilen? _Alte Lumpen und Kleider, Jer 38,11–12_
 - **Weiterdenken:** Jeremia nennt Gott einen Bach, der trügt (15,18). Was geschieht zwischen den beiden in 15,18–21?
-- **Hinweis:** Jeremia wird in eine Zisterne hinuntergelassen und soll dort sterben (38,4–6). Er kommt wieder heraus (38,13). In 15,10 klagt er, dass er überhaupt geboren ist. Geht es dir manchmal auch so, sag es jemandem, dem du vertraust, oder wähl die 147 (Schweiz, Tag und Nacht).
+- **Hinweis:** Jeremia wird in eine Zisterne hinuntergelassen und soll dort sterben (38,4–6). Er kommt wieder heraus (38,13). In 15,10 klagt er, dass er überhaupt geboren ist.
 
 ## Orte zum Beten
 
@@ -1336,7 +1336,7 @@ Mk 11,23–25; Mk 14,36; 2Kor 12,7–9; 1Joh 5,14–15 · `E-J13-T4-L03`
 - **Beobachten:** Mk 11,24 verspricht Erhörung. 1Joh 5,14 sagt: wenn wir nach seinem Willen bitten. In Mk 14,36 bittet Jesus, dass der Kelch, also das Leiden, an ihm vorbeigeht, und überlässt es dem Vater. In 2Kor 12,8 bittet Paulus dreimal, dass weggeht, was ihn quält. Bei beiden kommt es anders.
 - **Entdecken:** Dreimal bittet Paulus, von dem befreit zu werden, was ihn quält. Was bekommt er zur Antwort? _Dass die Gnade des Herrn ihm genügt, 2Kor 12,9._
 - **Weiterdenken:** Paulus bekommt etwas anderes, als er wollte (2Kor 12,9). Ist das für dich eine Antwort?
-- **Hinweis:** Mk 11,23–24 klingt so, als müsste man nur fest genug glauben. Hast du um etwas gebetet, und es kam anders, bist du damit nicht allein: Auch Jesus und Paulus haben das erlebt. Du kannst mit jemandem darüber reden, dem du vertraust.
+- **Hinweis:** Mk 11,23–24 klingt so, als müsste man nur fest genug glauben. Hast du um etwas gebetet, und es kam anders, bist du damit nicht allein: Auch Jesus und Paulus haben das erlebt.
 
 ## Wo das Markusevangelium aufhört
 
@@ -1468,7 +1468,7 @@ Lk 22,47–53; Joh 18,10; Mt 18,15–17; Mt 18,21–22 · `E-J06-T3-L09`
 - **Einstieg zu Lk 22,47–53:** Mitten im Tumult heilt einer ein Ohr.
 - **Entdecken:** Wie heisst der verletzte Mann? _Malchus, Joh 18,10_
 - **Weiterdenken zu Mt 18,21–22:** Petrus nennt eine Zahl, Jesus eine viel grössere. Was ändert das an der Frage?
-- **Hinweis:** Der Text verlangt nicht, Unrecht zu verschweigen: Mt 18,15–17 beginnt damit, es anzusprechen und andere beizuziehen. Auch wer vergibt, muss keine Gewalt aushalten. Tut dir jemand weh, musst du nicht allein mit ihm reden. Hol Hilfe bei einem Menschen, dem du vertraust, oder ruf die Nummer 147 (Schweiz, Tag und Nacht) an.
+- **Hinweis:** Der Text verlangt nicht, Unrecht zu verschweigen: Mt 18,15–17 beginnt damit, es anzusprechen und andere beizuziehen. Auch wer vergibt, muss keine Gewalt aushalten.
 
 ## Sie wollen ihn zum König machen
 
@@ -1510,7 +1510,7 @@ Apg 2,37–41; Apg 8,14–17; Apg 8,26–39; Apg 10,44–48; Apg 16,25–34; Apg
 - **Beobachten:** In Apg 8,14–17 kommt der Geist nach der Taufe, in Apg 10,44–48 vorher, in Apg 19,5–6 mit den Händen des Paulus.
 - **Entdecken:** Was tut der Gefängniswärter für Paulus und Silas, bevor er sich taufen lässt? _Er wäscht ihnen die Wunden, 16,33_
 - **Weiterdenken:** Was könnte es bedeuten, dass die Reihenfolge wechselt?
-- **Hinweis:** In Apg 16,27 will sich der Gefängniswärter das Leben nehmen. Paulus ruft laut, er solle sich nichts antun, und am Ende der Nacht sitzt der Mann froh mit allen am Tisch (16,34). Kennst du solche Gedanken, rede mit jemandem, dem du vertraust, oder ruf die 147 an (Schweiz, Tag und Nacht).
+- **Hinweis:** In Apg 16,27 will sich der Gefängniswärter das Leben nehmen. Paulus ruft laut, er solle sich nichts antun, und am Ende der Nacht sitzt der Mann froh mit allen am Tisch (16,34).
 
 ## Barnabas
 

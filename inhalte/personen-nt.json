@@ -1348,7 +1348,8 @@
      "usfm": "MAT.27.3-MAT.27.4"
     }
    ],
-   "hinweis": "In Mt 27,5 nimmt er sich das Leben. Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht)."
+   "hinweis": "In Mt 27,5 nimmt er sich das Leben.",
+   "hilfe": true
   },
   {
    "id": "N-050",
@@ -2509,7 +2510,7 @@
      "usfm": "ACT.16.23-ACT.16.34"
     }
    ],
-   "hinweis": "In Apg 16,27 will er sich das Leben nehmen. Paulus ruft: Tu dir nichts an, wir sind alle hier! Wenn du oder jemand, den du kennst, nicht mehr leben möchte, dann hol Hilfe: bei einem Menschen, dem du vertraust, oder unter der Nummer 147 (Schweiz, Tag und Nacht).",
+   "hinweis": "In Apg 16,27 will er sich das Leben nehmen. Paulus ruft: Tu dir nichts an, wir sind alle hier!",
    "wer_bin_ich": {
     "text": "Mitten in der Nacht decke ich für zwei Gefangene den Tisch, und mein ganzes Haus freut sich.",
     "stelle": {
@@ -2517,7 +2518,8 @@
      "usfm": "ACT.16.33-ACT.16.34"
     },
     "stufe": "mittel"
-   }
+   },
+   "hilfe": true
   },
   {
    "id": "N-099",

@@ -8,7 +8,7 @@ def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
 ZUSATZ = {'hinweis': (8, 60)}   # nur, wo ein Text Vorbereitung braucht: docs/PRUEFUNG.md, «Der Hinweis»
 FORM = ('zeichen', 'frage', 'antwort', 'fragestelle', 'merkvers', 'mehr')   # was neugierig macht und weiterführt: docs/PRUEFUNG.md, Regeln 22 bis 27
-SCHWER = re.compile(r'\b147\b|[Tt]odeswunsch|[Vv]ergewalt')   # nichts davon als Einstieg für Menschen, die neu anfangen
+SCHWER = re.compile(r'[Tt]odeswunsch|[Vv]ergewalt')   # nichts davon als Einstieg für Menschen, die neu anfangen
 RAETSEL = ('frage', 'antwort', 'fragestelle')   # in den vier Sammlungen, wo sich etwas zum Raten anbietet
 REGEL = re.compile(r'zeigt uns|[Ww]ir sollen|[Gg]ott will, dass|[Gg]ott möchte, dass|[Mm]ama und Papa|!')
 FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken': {'id', 'titel', 'stellen', 'teile', 'ab'}, 'kinderfragen': {'id', 'frage', 'antwort', 'lesen'}, 'leseplan': {'id', 'lesepfad', 'alter', 'titel', 'abschnitte', 'stellen', 'herkunft', *KONTEXT, 'hinweis', *FORM, 'raten', 'kern', 'satz', 'parallel'}, 'at-im-nt': {'id', 'gruppe', 'titel', 'art', 'erklaerung', 'hinweis', 'nt', 'at', *RAETSEL},
@@ -17,6 +17,7 @@ FELDER = {'fragen': {'id', 'impuls', 'frage', 'antwort', 'stellen'}, 'entdecken'
           'karten': {'id', 'titel', 'zeit', 'herkunft', 'worum', 'unsicher', 'hinweis', 'stationen', 'orte', 'weg', 'ort', 'breite', 'laenge', 'lage', 'openbible_id', 'stelle', 'wer', 'text', 'luftlinie_km', 'zeichen', *RAETSEL},
           'kurzpfade': {'id', 'titel', 'kurz', 'ab', 'zeichen', 'einleitung', 'stationen', 'streit', 'anregung', 'merkvers', 'hinweis'},
           'lesepfade': {'id', 'titel', 'untertitel', 'einleitung', 'stationen', 'zeichen', 'stellen', 'zitat', 'teile', 'vergleich', 'fuer_kleine_kinder', 'schluss', 'lesarten', 'hinweis', 'angabe', 'link'}}
+for n in ('entdecken', 'leseplan', 'at-im-nt', 'aemter', 'personen-at', 'personen-nt', 'karten', 'kurzpfade', 'lesepfade'): FELDER[n] = FELDER[n] | {'hilfe'}
 TEIL = {'einstieg', 'entdecken', 'beobachten', 'damals', 'weiterdenken', 'hinweis'}
 SCHREIB = {'ß': 'ss schreiben', r'\bElias?\b': 'Elija', r'\bElisas?\b': 'Elischa', r'\bHiskias?\b': 'Hiskija', r'\bJosias?\b': 'Joschija', r'\bBethlehem': 'Betlehem', r'\bNazareth': 'Nazaret', r'\bKapernaum': 'Kafarnaum', r'\bBeth-?[Ee]l\b': 'Bet-El', r'\bNoemi\b': 'Noomi', r'(?<![A-Z])\d-\d': 'Bis-Strich «–»', r'  ': 'doppelter Leerschlag'}
 APPELL = re.compile(r'\b(ich|du|dich|dir|dein\w*|wir|uns|unser\w*|euch|euer|sollst|sollen|musst|müssen|darfst|immer|jeder|alle Menschen)\b', re.I)
@@ -169,7 +170,6 @@ for n, X, eigene in (('at-im-nt', D['at-im-nt']['eintraege'], lambda x: x['at'] 
         if n != 'at-im-nt' and 'zeichen' not in x: f(x['id'], 'ohne Zeichen')
 for p in D['personen-nt']['personen'] + D['personen-at']['personen']:
     if len(p['text'].split()) > 32 or not p['stellen'] or any((s['usfm'][:3] in NT) != (p['id'][0] == 'N') for s in p['stellen']): f(p['id'], 'Text zu lang, ohne Stelle oder Stelle im falschen Testament')
-    if '147' in p.get('hinweis', '') and 'die Nummer 147 (Schweiz, Tag und Nacht)' not in p['hinweis'].replace('der Nummer', 'die Nummer'): f(p['id'], 'Nummer 147 nicht in der festen Form')
 for x in ('personen-nt', 'personen-at'):
     n = [p['name'] for p in D[x]['personen']]
     if len(n) != len(set(n)): f(x, 'Name doppelt')
@@ -177,8 +177,18 @@ n = [re.sub(r' \(.*', '', p['name']) for p in D['aemter']['personen'] + D['aemte
 for p in D['personen-at']['personen']:
     if p['name'] in n: f(p['id'], f"steht schon bei den Ämtern: {p['name']}")
 for paket, d in D.items():   # überall dieselbe Form, damit man sie wiedererkennt
-    for m in re.findall(r'Nummer 147 an \([^)]*\)', json.dumps(d, ensure_ascii=False)): f(paket, f'Nummer 147 nicht in der festen Form: {m}')
-    for m in re.findall(r'\bKorans?\b|[Hh]omosexu\w*|[Gg]leichgeschlechtlich\w*|\b[Ss]chwule?\w?\b|\b[Ll]esb(?:e|en|isch\w*)\b|unter Frauen und unter Männern', json.dumps(d, ensure_ascii=False)): f(paket, f'«{m}»: Dazu äussert sich die Website nicht (docs/MASSSTAB.md)')
+    for m in re.findall(r'\bKorans?\b|[Hh]omosexu\w*|[Gg]leichgeschlechtlich\w*|\b[Ss]chwule?\w?\b|\b[Ll]esb(?:e|en|isch\w*)\b|unter Frauen und unter Männern|[Ss]exuelle\w* Orientierung|\b[Qq]ueer\w*|LGBT\w*|lilli\.ch|damals als Unrecht|über Sexualität', json.dumps(d, ensure_ascii=False)): f(paket, f'«{m}»: Dazu äussert sich die Website nicht (docs/MASSSTAB.md)')
+# Hinweise leise: Hilfe steht nur als kleine Zeile am Schluss (Feld `hilfe`), nie als Anrede im Hinweis: docs/PRUEFUNG.md, «Der Hinweis»
+LAUT = re.compile(r'(?<!Ps )(?<!Psalm )\b14[237]\b(?!,)|de[mr] du vertraust|de[mr] es vertraut|nie deine Schuld|Kennst du (?:solche|das)|(?:Tut|Tust|Bedrängt|Schlägt) dir? |Hol(?:e| dir)? Hilfe|hol(?:e| dir)? Hilfe')
+def leise(o, wo, alter=None):
+    if isinstance(o, list): [leise(x, wo, alter) for x in o]
+    if not isinstance(o, dict): return
+    wo = o.get('id', wo); alter = o.get('alter', alter); t = o.get('hinweis', '') if isinstance(o.get('hinweis', ''), str) else ''
+    if o.get('art') == 'hinweis': t = o['text']
+    if LAUT.search(t): f(wo, f'Hinweis zu laut: «{LAUT.search(t).group()}». Dafür gibt es das Feld hilfe')
+    if 'hilfe' in o and (o['hilfe'] is not True or alter is not None and alter < 10): f(wo, 'hilfe ist nur true, im Leseplan erst ab 10 Jahren')
+    for x in o.values(): leise(x, wo, alter)
+for paket, d in D.items(): leise(d, paket)
 for x in D['kinderfragen']['fragen']:
     if not x['frage'].endswith('?') or len(x['antwort']) != 2 or any(len(t.split()) > 52 for t in x['antwort']): f(x['id'], 'zwei kurze Absätze zu einer Frage')
     if not set(x.get('lesen', [])) <= {a['id'] for r in D['leseplan']['reihen'] for a in r['abschnitte']}: f(x['id'], 'Abschnitt gibt es nicht')
@@ -190,13 +200,12 @@ for x in D['karten']['wege']:
     if x.get('zeit') not in schritte: f(x['id'], 'ohne Schritt auf dem Zeitstrahl')
     for s in x['stationen']:
         if w(s['text']) > 32: f(x['id'], f"Station zu lang: {s['ort']}")
-    if '147' in x.get('hinweis', '') and 'die Nummer 147 (Schweiz, Tag und Nacht)' not in x['hinweis'].replace('der Nummer', 'die Nummer'): f(x['id'], 'Nummer 147 nicht in der festen Form')
 for z in D['zeit']['schritte']:
     zeichen(z['id'], z['zeichen'], 3)
     if w(z['text']) > 45 or w(z['welt']) > 30 or w(z['offen']) > 32 or REGEL.search(re.sub('«[^»]*»|Nie wieder!', '', z['text'])): f(z['id'], 'Text zu lang oder mit Appell')
     if not set(z['einstieg']) <= set(abschnitte): f(z['id'], f"Einstieg gibt es nicht: {z['einstieg']}")
     for e in z['einstieg']:
-        if SCHWER.search(abschnitte[e].get('hinweis', '')): f(z['id'], f'Einstieg {e} ist schwer')
+        if abschnitte[e].get('hilfe') or SCHWER.search(abschnitte[e].get('hinweis', '')): f(z['id'], f'Einstieg {e} ist schwer')
 for x in D['zeit']['zuerst']:
     if x['schritt'] not in schritte or w(x['text']) > 11: f('zuerst', x['text'])
 if [b['buch'] for b in D['buecher']['buecher']] != list(BUCH): f('buecher', 'nicht 66 Bücher in der Reihenfolge der Bibel')
