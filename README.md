@@ -24,7 +24,6 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 | Die 66 Bücher | worum es geht, für wen, wo anfangen, Hinweis vor Schwerem und ein Rätsel | [Ansicht](ansicht/buecher.md) | [JSON](inhalte/buecher.json) |
 | Fragen von Kindern | 8 Fragen, die beim Lesen aufkommen, je mit kurzer Antwort | | [JSON](inhalte/kinderfragen.json) |
 | Mitlesen | 8 Rollen: was sie lesen und wonach wir fragen | | [JSON](inhalte/mitlesen.json) |
-| Bibeltext | 19 906 Verse aus 44 Büchern: alles, was in Level Bible schon übersetzt ist | | [JSON](inhalte/bibeltext.json) |
 
 ## Was geprüft ist und was nicht
 
@@ -36,7 +35,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 ## Ändern
 
-Die Dateien in `inhalte/` sind die Quelle. Die Ansichten werden daraus erzeugt. Alle Werkzeuge brauchen nur Python 3.
+Die Dateien in `inhalte/` sind die Quelle. Die Ansichten werden daraus erzeugt. Alle Werkzeuge brauchen nur Python 3, zum Bauen und Prüfen einmal auch das Netz: Bibeltext und Verszählung kommen aus Level Bible ([BIBELSTELLEN.md](docs/BIBELSTELLEN.md)).
 
 ```bash
 python3 werkzeug/ansicht.py
@@ -77,10 +76,10 @@ Seit den Rückmeldungen gehört ein kleiner Server dazu (`server/`). Der einfach
 - **Fragen:** Die Startseite zieht zufällig aus dem ganzen Fundus (`dist/fragen.json`, beim Bauen erzeugt), 1262 Fragen und 329 Rätsel, bei denen man eine Geschichte an drei Zeichen erkennt. Beim ersten Besuch kommt eine Frage zum Auswählen. Das Gerät merkt sich, was schon dran war. `raten/` macht daraus die Rätselrunde für den Familientisch.
 - **Abdeckung** (`leseplan/abdeckung/`): jedes der 1189 Kapitel ein Kästchen in zwei Tönen, kräftig für die Lesetexte, heller für «Mehr dazu», gefüllt nach dem Anteil der Verse. Umschaltbar nach Alter, nur Lesetexte und «Das haben wir schon gelesen» (die eigenen Häkchen, nur auf diesem Gerät gespeichert). Mit «Mehr dazu» sind es alle 66 Bücher, 746 Kapitel (63 Prozent) und 44 Prozent der Verse, mit den Lesetexten allein ebenfalls alle Bücher, 598 Kapitel (50 Prozent) und 38 Prozent der Verse. Startseite und Leseplan zeigen dasselbe Feld. Gerechnet wird in `werkzeug/abdeckung.py`. Was ganz fehlt, steht in `werkzeug/luecken.json` und wird beim Bauen am Plan geprüft.
 - **Lesepfade** (`lesepfade/`): jeder Pfad eine Linie mit Stationen, dazu Vergleich, «Verschieden verstanden» mit Quellen und Verweise zum Leseplan. Gebaut in `werkzeug/lesepfade.py`.
-- **Leseplan** (`leseplan/`): Suche über alle Abschnitte und Lesepfade (`dist/leseplan.json`, erst beim Suchen geladen), bis 9 Jahre «Für heute» mit drei Abschnitten ohne Hinweis (`fuer_heute` in `inhalte/leseplan.json`). Wo unsere Übersetzung vorliegt, steht der Bibeltext auf der Seite. Neu geholt wird er mit `python3 werkzeug/bibeltext.py <Ordner von bible-app>`.
+- **Leseplan** (`leseplan/`): Suche über alle Abschnitte und Lesepfade (`dist/leseplan.json`, erst beim Suchen geladen), bis 9 Jahre «Für heute» mit drei Abschnitten ohne Hinweis (`fuer_heute` in `inhalte/leseplan.json`). Wo unsere Übersetzung vorliegt, steht der Bibeltext auf der Seite. Er kommt beim Bauen aus Level Bible.
 - **Welt** (`welt/`): vier Fragen, die beim Lesen auftauchen. Wann? Die Bibel in elf Schritten. Wo? Karten, auf denen man mit «Losgehen» von Station zu Station geht. Wer? 443 Menschen mit Suche und Ratespiel. Welches Buch? Alle 66 mit vier Einstiegen. Dazu der Jahreskreis der Feste und das Bogenbild zum Alten Testament im Neuen. Jeder Abschnitt im Leseplan führt dorthin und zurück; die Verknüpfungen rechnet `werkzeug/kompass.py` beim Bauen aus den Bibelstellen und Namen. Gebaut in `werkzeug/sammlungen.py`, `werkzeug/kompass.py` und `werkzeug/karte.py`, die Umrisse der Küsten, Flüsse und Seen liegen in `werkzeug/karte-grund.json`.
 - **Ton:** Das Bauwerkzeug bricht ab, wenn die eigenen Seitentexte abwertend von früherer Arbeit reden (Liste in `werkzeug/website.py`).
-- **Bibelstellen** sind überall Links und öffnen den Text in einem Fenster auf der Seite. Zu den 22 Büchern, die in Level Bible noch fehlen, führt das Fenster zur Lutherbibel. Regeln und Aufbau: [BIBELSTELLEN.md](docs/BIBELSTELLEN.md).
+- **Bibelstellen** sind überall Links und öffnen den Text in einem Fenster auf der Seite. Fenster und Text kommen von Level Bible. Zu Büchern, die dort noch fehlen, führt das Fenster zur Lutherbibel. Regeln und Aufbau: [BIBELSTELLEN.md](docs/BIBELSTELLEN.md).
 - **Über uns** (`ueber/`) und **Impressum und Datenschutz** (`impressum/`): stehen in `werkzeug/website.py`, die Mailadresse einmal in `POST`.
 - **Vor dem Aufschalten nötig:** Mails an die Kontaktadresse kommen an, die Sperre für Suchmaschinen (`noindex`) ist entfernt, der Satz zum Entwurf im Fuss ist angepasst.
 

@@ -237,13 +237,9 @@ for k, t in BIBEL.items():
 for a in abschnitte.values():
     for s in BT.da(a, BIBEL, WEB.verse):
         if BT.rede([BIBEL['%s.%d.%d' % q] for q in sorted(WEB.verse(s), key=lambda q: q[1:]) if '%s.%d.%d' % q in BIBEL])[1]: f(a['id'], f"Anführungszeichen gehen nicht auf: {s['text']}")
-# Ergänzt wird nur, was fehlt: Vorlage mit Lücke, Vorlage korrigiert, Vorlage mit einer längeren Rede darum herum
-for vor, nach in [(('«a', 'b'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»')), (('‹a', 'b›'), ('‹a', 'b›'))]:
-    t = BT.ergaenze({'MAT.24.4': '«x' if vor[0][0] == '‹' else 'x', 'MAT.25.26': vor[0], 'MAT.25.30': vor[1]})
-    if (t['MAT.25.26'], t['MAT.25.30']) != nach: f('bibeltext', f'ergaenze() setzt Zeichen falsch: {vor} wird {t}')
-for vor, nach in [(('a', 'b'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»'))]:
-    t = BT.ergaenze(dict(zip(('JHN.14.1', 'JHN.14.4'), vor)))
-    if tuple(t.values()) != nach: f('bibeltext', f'ergaenze() setzt Zeichen falsch: {vor} wird {t}')
+# Ein Ausschnitt mitten aus einer Rede: ergänzt wird nur am Rand und nur, was fehlt
+for vor, nach in [(('«a', 'b'), ('«a', 'b»')), (('a', 'b»'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»')), (('a ‹b›', 'c'), ('«a ‹b›', 'c»')), (('a›', 'b»'), ('«‹a›', 'b»')), (('a „b“', 'c'), ('«‹a „b“', 'c›»'))]:
+    if tuple(BT.rede(vor)[0]) != nach: f('bibeltext', f'rede() setzt Zeichen falsch: {vor} wird {BT.rede(vor)[0]}')
 for n in ansicht.ANSICHTEN:
     p = W / 'ansicht' / f'{n}.md'
     if not p.exists() or p.read_text(encoding='utf-8') != ansicht.text(n): f(f'ansicht/{n}.md', 'veraltet, python3 werkzeug/ansicht.py ausführen')

@@ -8,3 +8,4 @@ dist/
 .wrangler/
 privat/
 .dev.vars
+.cache/

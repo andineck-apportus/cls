@@ -9,7 +9,9 @@
   --grund:light-dark(#fff,#141414);--zart:light-dark(#e6f9f0,#242424);--ink:light-dark(#0c2a24,#f2f2f2);--ink2:light-dark(#47625b,#b8b8b8);
   --linie:light-dark(#c9e8db,#3a3a3a);--link:light-dark(#b8005c,#ff8cb0);--meer:light-dark(#b9f3da,#303030);--land:light-dark(#fff,#191919);--fluss:light-dark(#8fdcbd,#4a4a4a);
   --lese:Literata,"Iowan Old Style",Palatino,Georgia,serif;--ui:Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --rand:max(20px,5vw)}
+  --rand:max(20px,5vw);
+  /* Farben für das Fenster mit dem Bibeltext, es kommt von Level Bible (docs/BIBELSTELLEN.md) */
+  --lb-ground:var(--grund);--lb-ink:var(--ink);--lb-ink-soft:var(--ink2);--lb-soft:var(--zart);--lb-line:var(--linie);--lb-accent:var(--marke);--lb-on-accent:#fff;--lb-mark:light-dark(#d3f7e6,#3a2a31);--lb-focus:var(--link);--lb-text-font:var(--lese);--lb-ui-font:var(--ui);--lb-radius:22px}
 :root[data-ansicht=hell]{color-scheme:light}:root[data-ansicht=dunkel]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:20px}
@@ -255,16 +257,6 @@ summary h2{display:inline}.weitere h3{font-size:18px}.weitere li{padding:6px 0}.
 .hier{margin-top:12px}.hier summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;width:fit-content;list-style:none}.hier summary small{font:500 16px/1.4 var(--ui);color:var(--ink2)}.lesen h2.kurz:not(:first-child){margin-top:30px}.lesen h2.kurz+p{margin-top:10px}.lesen+.lesen{margin-top:34px}.hier[open] summary .kn{font-size:0}.hier[open] summary .kn::after{content:"Text schliessen";font-size:17px}.bibeltext{margin-top:20px;padding:clamp(20px,2.6vw,34px);border-radius:22px;background:var(--zart)}.bibeltext h3{font:650 17px/1.4 var(--ui);letter-spacing:0}.bibeltext p+h3{margin-top:26px}.lesen .bibeltext p{margin-top:12px;font:20px/1.68 var(--lese);hyphens:manual}.bibeltext sup{margin-right:3px;font:600 12px/1 var(--ui);color:var(--ink2);vertical-align:5px}.lesen .bibeltext p.fein{margin-top:18px;font:15.5px/1.5 var(--ui)}
 /* Bibelstellen: im Text ruhig, feine Punkte statt Farbe. Das Fenster zeigt den Vers, sonst nichts (docs/BIBELSTELLEN.md) */
 a.bs{text-decoration:underline dotted 1.5px;text-decoration-color:color-mix(in srgb,currentColor 60%,transparent);text-underline-offset:.22em}a.bs:hover{text-decoration:underline solid 2px}.notiz a.bs,.vorher a.bs,.wohin a.bs{color:inherit;font-weight:inherit}
-.bs-blatt{width:min(40rem,calc(100vw - 40px));max-width:none;max-height:min(82vh,46rem);max-height:min(82dvh,46rem);margin:auto;padding:0;border:0;border-radius:22px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--linie) transparent;background:var(--grund);color:var(--ink);font:17px/1.55 var(--ui);box-shadow:0 20px 70px #0005}
-.bs-blatt::backdrop{background:light-dark(#06372f8c,#000000b3)}html:has(.bs-blatt[open]){overflow:hidden;scrollbar-gutter:stable}
-.bs-blatt>*{margin-inline:clamp(20px,4vw,34px)}.bs-blatt>:last-child{margin-bottom:clamp(20px,4vw,30px)}
-.bs-kopf{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-inline:0!important;padding:14px 12px 10px clamp(20px,4vw,34px);background:var(--grund)}.bs-kopf h2{font-size:20px;font-weight:700;line-height:1.3;letter-spacing:0;outline:0}
-.bs-zu{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;font:400 30px/1 var(--ui);color:var(--ink2)}.bs-zu:hover{background:var(--zart);color:var(--ink)}
-.bs-text p{font:21px/1.62 var(--lese);text-wrap:pretty}.bs-text p+p{margin-top:.7em}.bs-text h3{margin:22px 0 6px;font:650 17px/1.4 var(--ui);letter-spacing:0}.bs-text h3:first-child{margin-top:0}.bs-text sup{margin-right:3px;font:600 12px/1 var(--ui);color:var(--ink2);vertical-align:5px}
-.bs-text .da{background:light-dark(#d3f7e6,#3a2a31);box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:4px}.bs-blatt p.fein{margin-top:16px;font:15.5px/1.5 var(--ui)}
-.bs-fuss{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px}.bs-fuss .leise{background:var(--zart)}.bs-fuss a:not(.kn){display:inline-flex;align-items:center;min-height:44px;font-size:15.5px;color:var(--ink2);text-underline-offset:4px}.bs-fuss a:not(.kn):hover{color:var(--link)}
-@media(max-width:640px){.bs-blatt{width:100%;max-height:86vh;max-height:86dvh;margin:auto 0 0;border-radius:22px 22px 0 0;padding-bottom:env(safe-area-inset-bottom)}.bs-text p{font-size:20px}}
-@media(prefers-reduced-motion:no-preference){.bs-blatt[open]{animation:bs-auf .18s ease-out}@keyframes bs-auf{from{opacity:0;transform:translateY(14px)}}}
 /* Welt: zurück zur Geschichte, Einstiege */
 .zurueck{position:sticky;bottom:14px;z-index:5;display:flex;justify-content:center;padding:0 var(--rand);margin:0;height:0;align-items:flex-end}.zurueck a{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:12px 22px;border-radius:24px;background:light-dark(#06372f,#b9f3da);color:light-dark(#fff,#06372f);font-weight:650;text-decoration:none;box-shadow:0 0 0 3px var(--grund)}.zurueck a:hover{text-decoration:underline;text-underline-offset:4px}
 .kompass.zu{padding:0 clamp(18px,2.4vw,30px);border:0}.kompass.zu ul{margin:0;padding-bottom:22px}.kompass.zu summary{font-size:18px}

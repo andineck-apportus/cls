@@ -12,7 +12,7 @@ Jede Bibelstelle ist ein Link. Wer sie antippt, liest den Text in einem Fenster 
 | **Quelle** | «Level Bible, nah am Urtext übersetzt. Fassung vom 28.12.2026.» |
 | **Buch noch nicht übersetzt** | ein Satz dazu und ein Knopf zur Lutherbibel auf bibleserver.com |
 
-Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und bei einem Ladefehler führt derselbe Link direkt zu Level Bible oder zur Lutherbibel.
+Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und wenn Level Bible nicht erreichbar ist, führt derselbe Link direkt zu Level Bible oder zur Lutherbibel.
 
 ## Wohin der Link nach Level Bible führt
 
@@ -36,12 +36,15 @@ Der Text heisst «Level Bible», nicht «unsere Übersetzung», und ohne das Kü
 
 ## Wie es gebaut ist
 
+Das Fenster und der Text darin kommen fertig von Level Bible. Dort gibt es dafür ein Skript zum Einbinden und die Texte als Dateien, für alle Websites gleich ([Beispiel und Anleitung](https://levelbible.pages.dev/api/v1/)). Wir halten keine Kopie. Eine neue Fassung oder ein neues Buch ist im Fenster nach höchstens einer Stunde da, ohne dass wir etwas tun.
+
 | Datei | Aufgabe |
 |---|---|
+| `werkzeug/website.py` (`FENSTER`) | bindet das Skript von Level Bible in jede Seite ein, mit «der HERR» für JHWH |
+| `website/skript.js`, `website/stil.css` (`--lb-…`) | unsere Worte und Farben für das Fenster |
+| `werkzeug/levelbible.py` | holt beim Bauen Text und Verszählung und behält sie eine Stunde in `.cache/` (nicht im Git) |
 | `werkzeug/stellen.py` | erkennt Stellen, rechnet Zählungen um, setzt am Schluss in jeder Seite die Links |
-| `werkzeug/bibeltext.py` | holt den Text aus Level Bible (`inhalte/bibeltext.json`) und schreibt je Kapitel eine Datei nach `dist/bibel/` |
-| `werkzeug/gottesname.py` | setzt für JHWH «der HERR» im richtigen Fall. Die Fälle stehen in `gottesname.json`, Vers für Vers entschieden |
-| `website/bibelstelle.js` | das Fenster |
+| `werkzeug/bibeltext.py` | setzt den Text, der im Leseplan auf der Seite selbst steht («Hier lesen») |
 | `werkzeug/links.py` | prüft nach dem Bauen: keine Stelle ohne Link, zu jedem Link der Text, kein toter Verweis |
 
 Ein Link sieht so aus:
@@ -50,14 +53,14 @@ Ein Link sieht so aus:
 <a class="bs" href="https://levelbible.pages.dev/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41" data-t="Markus 4,35–41">Mk 4,35–41</a>
 ```
 
-`dist/bibel/MRK.4.json` enthält das Kapitel: `k` der Name des Buchs, `f` das Datum der Fassung (`[ab Vers, Datum]`), `v` die Verse als `[Vers, Text]` (zählt die Lutherbibel anders, folgen deren Kapitel und Vers), `h` Hinweise zu Versen, die in den ältesten Handschriften fehlen.
+**Eine Ausnahme:** In Mk 16,8 haben spätere Handschriften einen Zusatz. Im Leseplan geht es bei diesem Vers gerade um den offenen Schluss, darum steht der Zusatz bei «Hier lesen» nicht. Im Fenster steht er leiser und mit einem Hinweis.
 
-## Neue Bücher übernehmen
+## Neue Bücher und neue Fassungen
 
-Ist in Level Bible ein weiteres Buch übersetzt:
+Das Fenster zeigt sie von selbst. Zwei Dinge ändern sich erst mit dem nächsten Bauen: der Text unter «Hier lesen» und die Links, die ohne Fenster noch zur Lutherbibel führen. Den neusten Stand holen, dann wie immer bauen und prüfen:
 
 ```bash
-python3 -B werkzeug/bibeltext.py ../../bible-app
+python3 -B werkzeug/levelbible.py
 ```
 
-Kommt Gottes Name in neuen oder geänderten Versen vor, hält das Werkzeug an, zeigt je Vers einen Vorschlag für den Fall und übernimmt ihn erst nach `werkzeug/gottesname.py`. Danach wie immer bauen und prüfen. Die Links wechseln von selbst von der Lutherbibel zum eigenen Text.
+In welchem Fall «der HERR» steht, pflegt Level Bible, Vers für Vers. Fällt ein Fehler auf, wird er dort berichtigt.

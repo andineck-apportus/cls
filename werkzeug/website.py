@@ -1,7 +1,7 @@
 """Baut aus inhalte/*.json und website/ die fertige Website nach dist/. Aufruf: python3 werkzeug/website.py"""
 import json, pathlib, re, shutil, sys, unicodedata
 from html import escape as h
-import abdeckung as AB, bibeltext as BT, lesepfade as LP, mitlesen as ML, plan as PL, sammlungen as SA, stellen as ST
+import abdeckung as AB, bibeltext as BT, lesepfade as LP, levelbible as LB, mitlesen as ML, plan as PL, sammlungen as SA, stellen as ST
 W = pathlib.Path(__file__).resolve().parent.parent; Q = W / 'website'; Z = W / 'dist'
 lade = lambda n: json.loads((W / 'inhalte' / f'{n}.json').read_text(encoding='utf-8'))
 BUCH, CODE, NAME = ST.BUCH, ST.CODE, ST.NAME
@@ -26,7 +26,7 @@ def slug(t):
 buch = lambda s: s['usfm'][:3]
 voll = lambda s: NAME[buch(s)] + ' ' + s['text'].split(' ', 1)[1]
 def link(s):
-    """Adresse für ein href="…" und, was daneben steht. Das Fenster mit dem Text öffnet website/bibelstelle.js"""
+    """Adresse für ein href="…" und, was daneben steht. Das Fenster mit dem Text kommt von Level Bible (FENSTER)"""
     k, _ = ST.teile(s); return f'bibel:{s["text"]}', '' if k in ST.VORHANDEN else 'Lutherbibel'
 def aussen(s): return ST.adresse(*ST.teile(s))   # wo schon dabeisteht, wohin es geht
 def verse(s):
@@ -38,6 +38,7 @@ def verse(s):
 ANSICHT = (Q / 'ansicht.js').read_text(encoding='utf-8').split('\n', 1)[1].strip()  # ohne Kommentarzeile, steht direkt im Seitenkopf
 KNOPF = '<button class="ansicht" type="button" aria-label="Ansicht wechseln"><svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg></button>'
 POST = 'team@clslife.org'
+FENSTER = f'<script defer src="{LB.ADRESSE}bibelstelle.js" data-name="HERR"></script>'   # öffnet jeden Link mit data-b auf der Seite (docs/BIBELSTELLEN.md); unsere Worte und Farben dafür: skript.js, stil.css
 def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
     """kopf = Inhalt im Magenta-Feld unter der Navigation"""
     inhalt, kopf = ST.verlinke(inhalt), ST.verlinke(kopf)   # jede Bibelstelle ein Link
@@ -51,7 +52,7 @@ def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
 {kopf}</div>
 <main id="inhalt"{' class=leer' if not inhalt else ''}>{inhalt}</main>
 <footer class="fuss tief"><div class="innen"><div>{ZEICHEN}<p>Christliche Lebensschulung</p></div><div><p>Entwurf vom Dezember 2026. Die Inhalte sind am Bibeltext geprüft.</p><a href="{r}hilfe/">Hilfe holen: 147, 143, 142</a><a href="{r}ueber/">Über uns</a><a href="mailto:{POST}">{POST}</a><a href="{r}impressum/">Impressum und Datenschutz</a><a href="https://levelbible.pages.dev/">Level Bible</a></div></div></footer>
-<script src="{r}bibelstelle.js"></script><script src="{r}skript.js"></script></body></html>
+{FENSTER}<script src="{r}skript.js"></script></body></html>
 '''
     p = Z / pfad if pfad.endswith('.html') else Z / pfad / 'index.html' if pfad else Z / 'index.html'; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(t, encoding='utf-8')
 def titel(ueber, h1, vor='', mehr='', klasse=''): return f'<div class="titel {klasse}"><div class="innen">{ueber}<h1>{h1}</h1>{f"<p class=vor>{vor}</p>" if vor else ""}{mehr}</div></div>'
@@ -60,8 +61,8 @@ band = lambda x, k='': f'<section class="band {k}"><div class="innen">{x}</div><
 def bauen():
     if Z.exists(): shutil.rmtree(Z)
     Z.mkdir(); shutil.copytree(Q / 'schriften', Z / 'schriften')
-    ST.VORHANDEN.update(BT.kapitel(Z / 'bibel'))
-    for n in ('stil.css', 'skript.js', 'bibelstelle.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
+    ST.VORHANDEN.update(LB.buecher())
+    for n in ('stil.css', 'skript.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
     (Z / 'zeichensatz.svg').write_text(PL.satz(), encoding='utf-8')
     E = lade('entdecken')['eintraege']; R = lade('leseplan')['reihen']; PF = lade('lesepfade'); KP = lade('kurzpfade')['pfade']; ALTER = sorted({r['alter'] for r in R}); PL.adressen(R, slug)
     for k in KP: k['slug'] = slug(k['titel'])
@@ -199,7 +200,8 @@ def bauen():
 <h2 id="datenschutz">Datenschutz</h2><p>Diese Website braucht keine Anmeldung, setzt keine Cookies und zählt keine Besuche.</p>
 <ul><li><b>Auf deinem Gerät:</b> Was ihr im Leseplan abhakt, welche Fragen schon dran waren und ob du hell oder dunkel liest, merkt sich nur dein Browser. Wir sehen es nicht. Es verschwindet, wenn du im Browser die Daten dieser Website löschst.</li>
 <li><b>Beim Aufrufen:</b> Die Website liegt bei Cloudflare, einem Anbieter aus den USA. Damit sie bei dir ankommt, verarbeitet Cloudflare technische Angaben wie deine IP-Adresse, auch ausserhalb der Schweiz.</li>
-<li><b>Bei Bibelstellen und Links:</b> Der Text im Fenster kommt von dieser Website. Erst wenn du dort weitergehst, öffnet sich eine andere. Level Bible, bibleserver.com und andere verlinkte Seiten haben eigene Regeln.</li>
+<li><b>Bei Bibelstellen:</b> Das Fenster und der Text darin kommen von unserer Bibel-App <a href="https://levelbible.pages.dev/">Level Bible</a>. Darum fragt dein Browser auch dort an. Level Bible liegt ebenfalls bei Cloudflare, setzt dafür keine Cookies und zählt nichts.</li>
+<li><b>Bei Links:</b> Eine andere Website öffnet sich erst, wenn du auf einen Link dorthin tippst. Level Bible, bibleserver.com und andere verlinkte Seiten haben eigene Regeln.</li>
 <li><b>Wenn du uns schreibst:</b> Wir brauchen deine Angaben nur, um dir zu antworten.</li>
 <li><b>Wenn wir dich zum Mitlesen eingeladen haben:</b> Wir speichern deine Rückmeldung, die Seite, zu der sie gehört, die Zeit und deinen Code. Deinen Namen speichern wir nicht dazu. Dein Browser merkt sich den Code. Die Datenbank liegt bei Cloudflare in der EU. Du kannst jede Rückmeldung selbst löschen.</li></ul>
 <p>Möchtest du wissen, was wir über dich gespeichert haben, oder soll es gelöscht werden? Schreib an <a href="mailto:{POST}">{POST}</a>.</p></div>'''), 'impressum', kopf=titel('', 'Impressum und Datenschutz'))
