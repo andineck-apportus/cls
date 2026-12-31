@@ -130,7 +130,7 @@ _Erzählung_ · `B-2KI`
 
 Elischa folgt auf Elija und tut Wunder. Zuletzt gehen beide Reiche unter, erst Israel, dann Juda, und Jerusalem wird zerstört.
 
-- **Für wen:** Die Geschichte endet im fernen Babel, mit einem kleinen Lichtblick.
+- **Für wen:** Die Geschichte endet im fernen Babylon, mit einem kleinen Lichtblick.
 - **Hier anfangen:** Das Axteisen und das fremde Heer (Alter 8): Etwas Schweres fällt in den Fluss. Und ein ganzes Heer sieht nichts mehr.
 - **Hinweis:** Schwer: In Kapitel 2 zerreissen Bären Kinder, die Elischa verspotten, in 9 bis 11 wird viel gemordet. Viele Könige heissen ähnlich, da kommt jeder durcheinander.
 - **Rätsel (mittel):** Band zwei von zwei. Ein Prophet fährt im Sturm zum Himmel, und ein General rast so wild, dass man ihn von weitem erkennt. (2Kön 2,11; 2Kön 9,20)
@@ -161,7 +161,7 @@ Die Könige in Jerusalem von Salomo bis zum Untergang der Stadt. Im Mittelpunkt 
 
 _Erzählung_ · `B-EZR`
 
-Perserkönig Kyrus lässt die Verschleppten aus Babel heimkehren. Sie bauen in Jerusalem den Tempel wieder auf, später kommt der Schriftkenner Esra dazu.
+Perserkönig Kyrus lässt die Verschleppten aus Babylon heimkehren. Sie bauen in Jerusalem den Tempel wieder auf, später kommt der Schriftkenner Esra dazu.
 
 - **Für wen:** Esra erzählt einen Teil selbst, in der Ich-Form.
 - **Hier anfangen:** Der Tempelbau beginnt, stockt und geht weiter (Alter 7): Erst ein Altar, dann eine Grundmauer, und dann wird es richtig laut.
@@ -253,7 +253,7 @@ Jesaja warnt Jerusalem vor leerem Gottesdienst und Unrecht. Dann tröstet das Bu
 
 - **Für wen:** Der Prophet Jesaja redet zu Juda und Jerusalem.
 - **Hier anfangen:** Ein Kind, ein Spross, ein Friedensreich (Alter 13): Ein Kind kommt zur Welt, und wilde Tiere werden friedlich.
-- **Hinweis:** Viele Forscher hören ab Kapitel 40 spätere Stimmen, andere nur Jesaja. Wer der leidende Diener in Kapitel 53 ist, deuten Juden und Christen verschieden.
+- **Hinweis:** Viele Forscher hören ab Kapitel 40 spätere Stimmen, andere nur Jesaja. Wer der leidende Knecht in Kapitel 53 ist, deuten Juden und Christen verschieden.
 - **Rätsel (mittel):** Ich habe 66 Kapitel, genau so viele, wie diese Bibel Bücher hat. Ein Baby bekommt bei mir einen Namen aus vier hebräischen Wörtern. (Jes 8,1–3; Jes 66,24)
 
 ## Jeremia
@@ -285,7 +285,7 @@ _Propheten_ · `B-EZK`
 Hesekiel lebt verschleppt in Babylonien. Er sieht Gottes Thron mit Rädern, spielt Botschaften vor und hört: Gott gibt ein neues Herz.
 
 - **Für wen:** Gott spricht zu Hesekiel, Hesekiel zu den Verschleppten aus Juda.
-- **Hier anfangen:** Das Feld voller Knochen (Alter 14): Ein Tal voller Knochen. Und dann fängt es an zu rascheln.
+- **Hier anfangen:** Das Feld voller Knochen (Alter 14): Eine Ebene voller Knochen. Und dann fängt es an zu dröhnen.
 - **Hinweis:** Schwer sind die Gerichtsworte, besonders Kapitel 16 und 23 mit drastischen Bildern von Untreue und Gewalt. Nichts für Kinder.
 - **Rätsel (mittel):** Mein Prophet liegt 390 Tage lang auf der linken Seite, danach vierzig auf der rechten. Nicht aus Faulheit: Es ist ein Auftrag. (Hes 4,4–6)
 
@@ -296,7 +296,7 @@ _Bilder und Visionen_ · `B-DAN`
 Daniel und seine Freunde leben am Hof fremder Könige und bleiben Gott treu. In der zweiten Hälfte sieht Daniel rätselhafte Traumbilder.
 
 - **Für wen:** Erst wird von Daniel erzählt, ab Kapitel 7 erzählt er meist selbst.
-- **Hier anfangen:** Daniel am Hof von Babel (Alter 5): Zehn Tage nur Gemüse und Wasser. Ob das gut geht?
+- **Hier anfangen:** Daniel am Hof von Babylon (Alter 5): Zehn Tage nur Gemüse und Wasser. Ob das gut geht?
 - **Hinweis:** Wann es entstand und was die Tiere ab Kapitel 7 bedeuten, ist umstritten. Katholische und orthodoxe Bibeln haben hier zusätzliche Abschnitte.
 - **Rätsel (leicht):** Sobald bei mir die Musik spielt, sollen sich alle hinwerfen. Drei Männer bleiben stehen und bekommen mächtig Ärger mit dem König. (Dan 3,5–13)
 

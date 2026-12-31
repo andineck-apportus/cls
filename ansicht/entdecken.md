@@ -10,7 +10,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 - **Beobachten:** Das hebräische Wort ruach heisst Wind, Atem und Geist. Darum wird 1Mo 1,2 verschieden übersetzt. Lk 4 und Apg 2 sind griechisch geschrieben; für den Geist steht dort pneuma, das ebenfalls Wind, Atem und Geist heissen kann.
 - **Weiterdenken:** Wind, Atem oder Geist: Welches Wort würdest du an welcher Stelle wählen?
-- **Hinweis:** In Hes 37,1–10 steht der Prophet auf einem Feld voller Totenknochen, und sie werden wieder lebendig. Es ist ein Bild, das Gott ihm zeigt. Gleich danach erklärt Gott es: Die Knochen stehen für sein Volk, das keine Hoffnung mehr hat und neue bekommt (37,11–14). Lies die Stelle lieber am Tag.
+- **Hinweis:** In Hes 37,1–10 steht der Prophet in einer Ebene voller Totenknochen, und sie werden wieder lebendig. Es ist ein Bild, das Gott ihm zeigt. Gleich danach erklärt Gott es: Die Knochen stehen für sein Volk, das keine Hoffnung mehr hat und neue bekommt (37,11–14). Lies die Stelle lieber am Tag.
 
 ## Das Licht vor der Sonne
 
@@ -120,7 +120,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 2,8–17; 1Mo 3,22–24; Jes 65,17–19; Hes 47,1–12; Offb 21,1–8; Offb 22,1–5; Offb 21,27 · `E-J15-T4-L11`
 
 - **Einstieg zu 1Mo 3,22–24:** Der Weg zum Baum ist versperrt.
-- **Einstieg zu Hes 47,1–12:** Ein Rinnsal unter der Schwelle wird zum Fluss.
+- **Einstieg zu Hes 47,1–12:** Ein Rinnsal unter der Schwelle wird zum tiefen Bach.
 - **Entdecken:** Welcher Baum steht in 1Mo 2,9 und wieder in Offb 22,2? _Baum des Lebens_
 - **Hinweis:** Offb 21,8 redet vom Gericht, mit einem See aus Feuer und Schwefel, und 21,27 davon, wer nicht in die Stadt hineinkommt. Das kann Angst machen. Lies diese beiden Verse mit jemandem zusammen oder lass sie aus. Kurz davor steht, dass Gott bei den Menschen wohnt und alle Tränen abwischt (21,3–4).
 
@@ -712,7 +712,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 - **Weiterdenken:** Wofür betet Hiskija in 20,3, und was sagt er nicht?
 - **Hinweis:** Jesaja sagt dem kranken König zuerst, dass er sterben wird (20,1). Dann hört Gott sein Gebet, und Hiskija lebt noch fünfzehn Jahre (20,5–6). Nicht jede Krankheit geht so aus. Denkst du an jemanden, der krank ist, dann rede mit einem Menschen darüber, den du gern hast.
 
-## Gesandte aus Babel
+## Gesandte aus Babylon
 
 2Kön 20,12–19; 2Chr 32,25–26; 2Chr 32,31 · `E-J13-T3-L07`
 
@@ -795,7 +795,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 Esra 4,1–5; Esra 5,1–2; Hag 1,1–15; Sach 4,6–10; Esra 6,14–16 · `E-J15-T3-L07`
 
 - **Einstieg zu Hag 1,1–11:** Schöne Häuser rundherum, und in der Mitte eine Ruine.
-- **Damals:** Der Tempel in Jerusalem ist seit dem Krieg mit Babel zerstört. Heimgekehrte wollen ihn neu bauen und werden daran gehindert (Esra 4,4–5). Haggai redet im zweiten Jahr des Königs Darius (Hag 1,1), das ist 520 v. Chr.
+- **Damals:** Der Tempel in Jerusalem ist seit dem Krieg mit Babylon zerstört. Heimgekehrte wollen ihn neu bauen und werden daran gehindert (Esra 4,4–5). Haggai redet im zweiten Jahr des Königs Darius (Hag 1,1), das ist 520 v. Chr.
 - **Weiterdenken zu Sach 4,10:** Wer verachtet hier den kleinen Anfang, und warum wohl?
 
 ## Nehemia hört von Jerusalem
@@ -980,7 +980,7 @@ Pred 3,1–15 · `E-J15-T4-L03`
 Jes 6,1–13; Jes 1,10–17 · `E-J13-T1-L03`
 
 - **Einstieg:** Er sieht den Thron und erschrickt über seine eigenen Lippen.
-- **Entdecken zu Jes 1,11–17:** Gott mag Opfer und Feste nicht mehr, weil Blut an den Händen der Leute ist (Jes 1,11–15). Was verlangt er stattdessen? _Gutes tun und Unterdrückten, Waisen und Witwen zu ihrem Recht helfen, 1,16–17_
+- **Entdecken zu Jes 1,11–17:** Gott mag Opfer und Feste nicht mehr, weil Blut an den Händen der Leute ist (Jes 1,11–15). Was verlangt er stattdessen? _Gutes tun, Ausbeuter zurechtweisen und Waisen und Witwen zu ihrem Recht helfen, 1,16–17_
 - **Weiterdenken zu Jes 1,11–17:** Stell dir vor, du stehst dabei, als Jesaja das ausrichtet. Was würdest du zurückfragen?
 - **Hinweis:** In 6,9–13 bekommt Jesaja einen harten Auftrag: Er soll reden, und die Leute werden nicht verstehen, bis das Land leer und verwüstet ist. Du kannst bei 6,8 aufhören. Im letzten Satz bleibt ein Baumstumpf übrig, und der Text nennt ihn heiligen Samen (6,13).
 
@@ -997,7 +997,7 @@ Jes 7,1–17; 2Chr 28,16–21; 2Kön 16,7–9; Mt 1,22–23 · `E-J13-T1-L05`
 Jes 40,12–31 · `E-J15-T3-L01`
 
 - **Beobachten:** Jes 40,12–31 stellt Frage um Frage. Erst Vers 27 zeigt, wem sie gelten: Menschen, die sich von Gott übersehen fühlen.
-- **Entdecken:** Womit vergleicht 40,15 die Völker? _Tropfen am Eimer, Staub auf der Waage_
+- **Entdecken:** Womit vergleicht 40,15 die Völker? _Tropfen am Eimer, Stäubchen auf der Waage_
 - **Weiterdenken:** Trösten dich diese Fragen, oder machen sie dich klein?
 
 ## Von wem redet der Prophet?
@@ -1012,7 +1012,7 @@ Jes 42,1–4; Jes 49,3–6; Jes 53,4–5; Jes 61,1–2; Lk 4,17–21; Apg 8,30�
 Jes 55,10–11; Hes 33,30–33 · `E-J13-T1-L07`
 
 - **Weiterdenken zu Jes 55,10–11:** Regen kehrt nicht zurück, ohne dass etwas wächst (Jes 55,10–11). Was sagt das Bild über Gottes Wort, was lässt es offen?
-- **Entdecken zu Hes 33,30–33:** Die Leute hören Hesekiel zu wie einem schönen Lied. Was fehlt? _Sie tun nicht, was er sagt, 33,31–32._
+- **Entdecken zu Hes 33,30–33:** Die Leute hören Hesekiel zu wie einem Liebeslied. Was fehlt? _Sie tun nicht, was er sagt, 33,31–32._
 
 ## Fasten
 
@@ -1086,7 +1086,7 @@ Dan 9,1–19; Jer 25,11–12; Jer 29,10; Esra 1,1–4; Esra 3,10–13 · `E-J15-
 Hos 1,2–9; Hos 2,1–3; Hos 2,21–25; Hos 11,1–9; Hos 14,2–10 · `E-J13-T1-L02` · ab 12 Jahren
 
 - **Einstieg:** Drei Kinder mit schlimmen Namen, und dann ändert sich alles.
-- **Entdecken:** Zwei von Hoseas Kindern heissen «Kein Erbarmen» und «Nicht mein Volk». Welche Namen stehen später in Hos 2,3? _«Erbarmen» und «Mein Volk», ähnlich auch in 2,25_
+- **Entdecken:** Zwei von Hoseas Kindern heissen Lo-Ruhama, «Kein Erbarmen», und Lo-Ammi, «Nicht mein Volk». Welche Namen stehen später in Hos 2,3? _Ruhama, «Erbarmen», und Ammi, «Mein Volk», ähnlich auch in 2,25_
 - **Weiterdenken:** In Hos 11,8–9 spricht Gott von seinem Herzen und sagt, er sei Gott und nicht Mensch. Was hörst du in diesen Sätzen?
 - **Hinweis:** Hos 1,2 redet derb: Hosea soll eine untreue Frau heiraten, und seine Ehe steht als Bild für Israel, das von Gott weggelaufen ist. Dass Kinder so heissen müssen, bleibt hart. Ausgelassen sind Drohungen gegen die Frau im Bild (2,4–15) und ein grausamer Satz über Kinder und Schwangere (14,1). Lies weiter: In Hos 2 werden die Namen umgekehrt.
 

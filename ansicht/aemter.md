@@ -175,7 +175,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Habakuk | Prophet | Er fragt Gott: Wie lange? _Das Buch nennt keinen König. Die Zeit ist erschlossen._ | Hab 1,2–11; Hab 2,1–4 |
 | Jeremia | Prophet | Gott beruft ihn, als er noch jung ist. Er warnt Jerusalem vor Babylon. Man wirft ihn in eine tiefe Grube, ein Hofbeamter rettet ihn. Er sagt auch: Gott schliesst einen neuen Bund. | Jer 1,1–10; Jer 25,1–11; Jer 29,1–14; Jer 31,31–34; Jer 38,1–13 |
 | Paschhur | Priester | Er schlägt Jeremia und schliesst ihn über Nacht in den Block. | Jer 20,1–6 |
-| Jojachin | König (Juda) | Er wird nach Babel gebracht und später begnadigt. | 2Kön 24,8–17; 2Kön 25,27–30; Jer 22,24–30 |
+| Jojachin | König (Juda) | Er wird nach Babylon gebracht und später begnadigt. | 2Kön 24,8–17; 2Kön 25,27–30; Jer 22,24–30 |
 | Zidkija (Mattanja) | König (Juda) | Der letzte König Judas. _In 2Kön 25,7 und Jer 39,6–7 werden seine Söhne getötet, und er wird blind gemacht._ | 2Kön 24,17–25,7; Jer 37,1–39,7 |
 | Hananja | Prophet (widerlegt) | Er verspricht ein schnelles Ende der Not. | Jer 28,1–17 |
 | Zefanja, Sohn Maasejas | Priester | Er überbringt Fragen an Jeremia. | 2Kön 25,18; Jer 21,1; Jer 29,24–29; Jer 37,3 |
@@ -186,10 +186,10 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 | Name | Amt | Wer | Stellen |
 |---|---|---|---|
-| Gedalja | Statthalter | Babel setzt ihn über die Zurückgebliebenen. | 2Kön 25,22–26; Jer 40,5–41,3 |
+| Gedalja | Statthalter | Babylon setzt ihn über die Zurückgebliebenen. | 2Kön 25,22–26; Jer 40,5–41,3 |
 | Obadja | Prophet | Er klagt Edom an. _Das Buch nennt kein Datum. Die Zeit ist erschlossen._ | Obd 1–4; Obd 10–15 |
 | Hesekiel | Prophet, Priester | Mit anderen ist er nach Babylon verschleppt. Dort zeigt ihm Gott Bilder: ein Tal voller Knochen, die wieder lebendig werden, und Wasser, das aus dem Tempel fliesst. | Hes 1,1–3; Hes 3,16–21; Hes 37,1–14; Hes 47,1–12 |
-| Daniel | am Hof in Babel | Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn. _In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern._ | Dan 1,1–7; Dan 2,19–28; Dan 2,46–49; Dan 5,13–29; Dan 6,1–29 |
+| Daniel | am Hof in Babylon | Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn. _In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern._ | Dan 1,1–7; Dan 2,19–28; Dan 2,46–49; Dan 5,13–29; Dan 6,1–29 |
 
 ## Rückkehr
 
@@ -253,14 +253,14 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Sanherib | Assyrien | Juda allein | Er bedroht Jerusalem und spottet über Gott. Gott rettet die Stadt, und er zieht ab. | 2Kön 18,13–19,37; Jes 36,1–37,38 |  |
 | Tirhaka | Kusch | Juda allein |  | 2Kön 19,9 |  |
 | Asarhaddon | Assyrien | Juda allein |  | 2Kön 19,37; Esra 4,2 |  |
-| Merodach-Baladan | Babel | Juda allein | Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze. | 2Kön 20,12–13; Jes 39,1–2 |  |
+| Merodach-Baladan | Babylon | Juda allein | Er schickt dem kranken Hiskija Briefe und ein Geschenk. Hiskija zeigt den Boten alle seine Schätze. | 2Kön 20,12–13; Jes 39,1–2 |  |
 | Necho | Ägypten | Juda allein | Im Kampf gegen ihn wird König Joschija tödlich verwundet. Später setzt er Jojakim als König ein. | 2Kön 23,29–35; 2Chr 35,20–24; Jer 46,2 |  |
 | Hofra | Ägypten | Juda allein |  | Jer 44,30 |  |
-| Nebukadnezzar | Babel | Juda allein | Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babel. | 2Kön 24,1–25,22; Jer 39,1–7; Dan 1,1–4,34 |  |
+| Nebukadnezzar | Babylon | Juda allein | Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babylon. | 2Kön 24,1–25,22; Jer 39,1–7; Dan 1,1–4,34 |  |
 | Baalis | Ammon | Exil |  | Jer 40,14 |  |
-| Ewil-Merodach | Babel | Exil | Er lässt den gefangenen König Jojachin aus dem Gefängnis holen. Von da an isst Jojachin jeden Tag an seinem Tisch. | 2Kön 25,27–30; Jer 52,31–34 |  |
-| Belschazzar | Babel | Exil | Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand. | Dan 5,1–30 | Babylonische Texte kennen ihn als Sohn von König Nabonid. Daniel 5 nennt Nebukadnezzar seinen Vater. Das Wort kann auch einen Vorgänger meinen. |
-| Darius der Meder | Babel | Exil | Er lässt Daniel zu den Löwen werfen und kann die ganze Nacht nicht schlafen. | Dan 6,1–29; Dan 9,1 | Ausserhalb der Bibel ist er unter diesem Namen nicht bekannt. |
+| Ewil-Merodach | Babylon | Exil | Er lässt den gefangenen König Jojachin aus dem Gefängnis holen. Von da an isst Jojachin jeden Tag an seinem Tisch. | 2Kön 25,27–30; Jer 52,31–34 |  |
+| Belschazzar | Babylon | Exil | Beim Festmahl trinkt er aus Bechern des Tempels. Da schreibt eine Hand an die Wand. | Dan 5,1–30 | Babylonische Texte kennen ihn als Sohn von König Nabonid. Daniel 5 nennt Nebukadnezzar seinen Vater. Das Wort kann auch einen Vorgänger meinen. |
+| Darius der Meder | Babylon | Exil | Er lässt Daniel zu den Löwen werfen und kann die ganze Nacht nicht schlafen. | Dan 6,1–29; Dan 9,1 | Ausserhalb der Bibel ist er unter diesem Namen nicht bekannt. |
 | Kyrus | Persien | Rückkehr | Gott bewegt ihn dazu: Die Verschleppten dürfen heimkehren und den Tempel wieder aufbauen. | Esra 1,1–8; 2Chr 36,22–23; Jes 44,28; Jes 45,1–4 | Ein Tonzylinder in London erzählt, dass Kyrus Tempel wieder herstellte und Verschleppte heimkehren liess. Juda und Jerusalem nennt er nicht. |
 | Darius I. | Persien | Rückkehr | Er lässt in alten Schriften nachsehen. Danach darf der Tempelbau in Jerusalem weitergehen. | Esra 4,24; Esra 6,1–15; Hag 1,1 |  |
 | Ahasveros (Xerxes) | Persien | Rückkehr | Er lässt Haman freie Hand gegen die Juden. Dann hört er auf Königin Ester. | Est 1,1–3; Est 3,8–11; Est 7,1–6; Esra 4,6 | Griechische Geschichtsschreiber erzählen viel von Xerxes. Von Königin Ester wissen wir nur aus der Bibel. |

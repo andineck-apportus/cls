@@ -35,6 +35,17 @@ WORTE = (   # Wörter, die fast niemand kennt, mit einem Satz unter dem Text. B�
     (None, r'\bJah\b', '«Jah» ist die kurze Form von Gottes Namen. Die lange ist JHWH, dafür steht hier «der HERR». «Jah» steckt auch in «Halleluja», das heisst: Lobt Jah!'),
     (None, r'\bFrevler', '«Frevler» sind Menschen, die Unrecht tun.'),
     (None, r'\bHeerscharen\b', '«Heerscharen» sind grosse Heere. Bei «HERR der Heerscharen» denken viele an die Engel oder an die Sterne.'),
+    (None, r'\bZion\b', '«Zion» ist ein Hügel in Jerusalem. Oft ist die ganze Stadt gemeint.'),
+    ({'HOS', 'ISA'}, r'\bEfraim\b', '«Efraim» steht hier für Israel, das Reich im Norden.'),
+    ({'HOS'}, r'\bLo-(Ruhama|Ammi)\b', '«Lo-Ruhama» heisst «Kein Erbarmen», «Lo-Ammi» heisst «Nicht mein Volk». Ohne «Lo» heisst es «Erbarmen» und «Mein Volk».'),
+    ({'ISA'}, r'\bReis\b', '«Reis» ist hier kein Korn, sondern ein junger Zweig.'),
+    ({'ISA'}, r'\bKopfbund\b', 'Ein «Kopfbund» ist ein Tuch, das man um den Kopf wickelt.'),
+    ({'EZK'}, r'\bMenschenkind\b', '«Menschenkind» nennt Gott hier den Propheten Hesekiel.'),
+    ({'DAN'}, r'\bBeltschazzar\b', '«Beltschazzar» heisst Daniel in Babylon. König Belschazzar ist jemand anders.'),
+    ({'DAN'}, r'\bSatrapen\b', '«Satrapen» waren hohe Beamte. Jeder verwaltete ein Gebiet.'),
+    ({'DAN'}, r'\bChaldäer', '«Chaldäer» war der Name eines Volks in Babylon. Im Buch Daniel heissen auch Gelehrte so.'),
+    ({'DAN'}, r'\bHochbetagt', '«Hochbetagt» heisst sehr alt.'),
+    ({'JOL'}, r'\bNager\b|\bFresser\b', '«Nager» und «Fresser» sind hier Heuschrecken.'),
     ({'PSA'}, r'Für den Chorleiter|\bMaskil\b', 'Die ersten Worte sind eine Überschrift. Sie sagt zum Beispiel, von wem oder für wen das Lied ist. Nicht alles davon versteht man heute noch.'))
 def worte(k, t): return [satz for B, m, satz in WORTE if (not B or k in B) and re.search(m, t)]
 def ganz(T, V): return all('%s.%d.%d' % x in T or x[0] in LB.buecher() and hinweise(*x) for x in V)

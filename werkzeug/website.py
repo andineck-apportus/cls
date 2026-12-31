@@ -30,10 +30,10 @@ def link(s):
     k, _ = ST.teile(s); return f'bibel:{s["text"]}', '' if k in ST.VORHANDEN else 'Lutherbibel'
 def uebersetzt():
     """Wie viel Level Bible schon übersetzt hat, für «Über uns». Ist die ganze Bibel da, fällt die Lutherbibel als Ersatz von selbst weg"""
-    F = [NAME[k] for k in CODE if k not in ST.VORHANDEN]
+    F = [('die ' if k == 'LAM' else '') + NAME[k] for k in CODE if k not in ST.VORHANDEN]
     if not F: return 'Übersetzt ist die ganze Bibel.'
     N = F if len(F) < 5 else F[:2]; namen = N[0] if len(N) == 1 else ', '.join(N[:-1]) + ' und ' + N[-1]
-    return f'''Übersetzt sind {len(CODE) - len(F)} der {len(CODE)} Bücher{", darunter das ganze Neue Testament" if ST.VORHANDEN >= set(CODE[39:]) else ""}. Noch nicht dabei {"ist" if len(F) == 1 else "sind"} {"zum Beispiel " if len(F) > 4 else ""}{namen}. Dort führt das Fenster zur Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>.'''
+    return f'''Übersetzt sind {len(CODE) - len(F)} der {len(CODE)} Bücher{", darunter das ganze Neue Testament" if ST.VORHANDEN >= set(CODE[39:]) else ""}. Noch nicht dabei {"ist" if len(F) == 1 and namen[:4] != "die " else "sind"} {"zum Beispiel " if len(F) > 4 else ""}{namen}. Dort führt das Fenster zur Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>.'''
 def aussen(s): return ST.adresse(*ST.teile(s))   # wo schon dabeisteht, wohin es geht
 def verse(s):
     a, _, b = s['usfm'].partition('-'); (k, c, v), (_, d, w) = a.split('.'), (b or a).split('.'); c, v, d, w = int(c), int(v), int(d), int(w); o = set()

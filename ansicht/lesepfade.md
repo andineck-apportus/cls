@@ -267,13 +267,13 @@ Am Anfang steht der Baum des Lebens in einem Garten, am Schluss in einer Stadt. 
 
 Jes 65,17–25 · `LP-J15-T4-L11-3`
 
-- **Beobachten:** Gott kündigt einen neuen Himmel und eine neue Erde an (65,17). In Jerusalem hört man kein Weinen und kein Klagen mehr (65,19).
+- **Beobachten:** Gott kündigt einen neuen Himmel und eine neue Erde an (65,17). In Jerusalem hört man kein lautes Weinen und Schreien mehr (65,19).
 - **Beobachten:** Menschen bauen und wohnen, pflanzen und essen davon (65,21–22).
 - **Beobachten:** Gestorben wird hier noch, aber kein Kind mehr nach wenigen Tagen, und wer mit hundert Jahren stirbt, gilt als jung (65,20). Derselbe Vers nennt jemanden verflucht. Wer damit gemeint ist, wird verschieden übersetzt. [2](https://biblia.com/bible/gs-netbible/Isa%2065.20)
 - **Entdecken:** Welche zwei Tiere weiden in Vers 25 zusammen? _Wolf und Lamm._
 - **Weiterdenken:** Ein Haus bauen und selbst darin wohnen, einen Weinberg pflanzen und selbst davon essen: Für wen wäre das heute etwas Neues?
 
-### 4. Ein Rinnsal unter der Schwelle wird zum Fluss.
+### 4. Ein Rinnsal unter der Schwelle wird zum tiefen Bach.
 
 Hes 47,1–12 · `LP-J15-T4-L11-4`
 

@@ -69,4 +69,4 @@ In Fliesstexten gilt die Zählung der Lutherbibel.
 
 ## Schreibweise
 
-Schweizer Schreibung mit «ss». Namen einheitlich: Elija, Elischa, Hiskija, Joschija, Betlehem, Bet-El, Nazaret, Kafarnaum, Noomi, Passa.
+Schweizer Schreibung mit «ss». Namen einheitlich: Elija, Elischa, Hiskija, Joschija, Betlehem, Bet-El, Nazaret, Kafarnaum, Noomi, Passa. «Babylon» heissen Stadt und Reich, «Babel» steht nur beim Turm, wie in Level Bible.

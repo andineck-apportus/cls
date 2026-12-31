@@ -63,6 +63,6 @@ Alles, was Level Bible neu übersetzt oder verbessert, übernehmen wir, immer un
 python3 -B werkzeug/levelbible.py
 ```
 
-Dann wie immer bauen, prüfen, pushen und die Vorschau aktualisieren ([AGENTS.md](../AGENTS.md#arbeiten)). Ein paar der neuen Abschnitte im Browser lesen. Fragen, Antworten, Zitate und Verse zum Mitnehmen sind eigene Texte und kommen nicht von selbst mit. Eine andere Instanz liest die betroffenen Abschnitte gegen den neuen Text (Regel 69 in [PRUEFUNG.md](PRUEFUNG.md)), `python3 -B werkzeug/merkverse.py` zeigt Abweichungen. Wörter, die fast niemand kennt, erklärt `WORTE` in `werkzeug/bibeltext.py` unter dem Text.
+Dann wie immer bauen, prüfen, pushen und die Vorschau aktualisieren ([AGENTS.md](../AGENTS.md#arbeiten)). Ein paar der neuen Abschnitte im Browser lesen. Fragen, Antworten, Zitate und Verse zum Mitnehmen sind eigene Texte und kommen nicht von selbst mit. Eine andere Instanz liest die betroffenen Texte gegen den neuen Bibeltext (Regel 69 in [PRUEFUNG.md](PRUEFUNG.md)). Was dazugehört, stellt `python3 -B werkzeug/gegenlesen.py ISA DAN` mit dem Bibeltext zusammen, `python3 -B werkzeug/merkverse.py` zeigt Abweichungen. Wörter, die fast niemand kennt, erklärt `WORTE` in `werkzeug/bibeltext.py` unter dem Text.
 
 In welchem Fall «der HERR» steht, pflegt Level Bible, Vers für Vers. Fällt ein Fehler auf, wird er dort berichtigt.

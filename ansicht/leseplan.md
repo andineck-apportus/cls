@@ -1065,7 +1065,7 @@ Elija ist müde und schläft unter einem Strauch. Ein Engel bringt ihm Brot und 
 - **Rate-Frage:** Elija schläft müde unter einem Strauch. Ein Engel weckt ihn. Was steht da neben seinem Kopf? _Ein Brot, auf heissen Steinen gebacken, und ein Krug Wasser._ (1Kön 19,5–6)
 - **Zum Mitnehmen:** Der HERR, dein Gott, geht mit dir. (Mose zu ganz Israel, 5Mo 31,6)
 - **Mehr dazu:** 1Kön 19,19–21: Elija muss nicht allein weitergehen. Er wirft Elischa seinen Mantel über, und der kommt mit.
-- **Mehr dazu:** Jes 40,28–31: Gott wird nie müde und gibt den Müden Kraft. Wer auf ihn wartet, fliegt wie ein Adler.
+- **Mehr dazu:** Jes 40,28–31: Gott wird nie müde und gibt den Müden Kraft. Wer auf ihn hofft, fliegt wie ein Adler.
 
 #### Abram zieht los
 
@@ -2020,35 +2020,35 @@ Hanna hat keine Kinder und wird deswegen gekränkt. Weinend bittet sie Gott um e
 - **Mehr dazu:** 1Sam 3,1–10: Nachts ruft eine Stimme. Dreimal kommt Samuel zu Eli, aber der hat gar nicht gerufen.
 - **Mehr dazu:** Lk 1,5–25: Auch Elisabet hat kein Kind und ist schon alt. Da steht plötzlich ein Engel vor ihrem Mann.
 
-#### Daniel am Hof von Babel
+#### Daniel am Hof von Babylon
 
 Dan 1,1–20 · `L-1KI1-08`
 
-Der König von Babel lässt Daniel und drei Freunde aus ihrer Heimat an seinen Hof bringen. Sie wollen sein Essen und seinen Wein nicht. Zehn Tage essen sie Gemüse, trinken Wasser und sehen gesund aus. Gott gibt den vieren Wissen und Verstand.
+Der König von Babylon lässt Daniel und drei Freunde aus ihrer Heimat an seinen Hof bringen. Sie wollen sein Essen und seinen Wein nicht. Zehn Tage essen sie Gemüse, trinken Wasser und sehen gesund aus. Gott gibt den vieren Wissen und Verstand.
 
-- **Damals:** Nebukadnezzar, der König von Babel, hatte Jerusalem belagert und liess junge Männer aus Juda zu sich bringen (Dan 1,1–4). Sie bekamen neue Namen und lernten drei Jahre lang eine fremde Sprache und Schrift (Dan 1,4–7). Das Essen des Königs hätte Daniel nach seinem Glauben unrein gemacht (Dan 1,8).
+- **Damals:** Nebukadnezzar, der König von Babylon, hatte Jerusalem belagert und liess junge Männer aus Juda zu sich bringen (Dan 1,1–4). Sie bekamen neue Namen und lernten drei Jahre lang eine fremde Sprache und Schrift (Dan 1,4–7). Das Essen des Königs hätte Daniel nach seinem Glauben unrein gemacht (Dan 1,8).
 - **Heute:** Manche Kinder ziehen in ein anderes Land und verstehen dort zuerst kein Wort. Vieles schmeckt fremd, und etwas Vertrautes von früher tut dann gut.
 - **Mach was draus:** Heute gibt es ein Königsessen ohne König: Jemand Grosses kocht zwei Sorten Gemüse weich, Wasser gibt es aus den schönsten Gläsern. Augen zu, probieren, raten. Danach zeigen alle ihre Muskeln, so stark wie nach zehn Tagen Gemüse.
 - **Zeichen:** krone, kelch, wasser
 - **Rate-Frage:** Zehn Tage lang isst Daniel nur Gemüse, die anderen essen die feinen Sachen des Königs. Wer sieht nachher besser aus? _Daniel und seine drei Freunde. Sie haben sogar mehr auf den Rippen._ (Dan 1,12–15)
 - **Zum Mitnehmen:** Diesen vier jungen Männern gab Gott Wissen und Verstand. (aus dem Buch Daniel über die vier Freunde, Dan 1,17)
 - **Mehr dazu:** 1Mo 41,37–45: Auch Josef kommt als Fremder an einen Königshof. Der Pharao gibt ihm seinen Ring und eine Goldkette.
-- **Mehr dazu:** Jer 29,4–7: Gott lässt den Verschleppten in Babel einen Brief schreiben. Baut Häuser, pflanzt Gärten, betet für diese Stadt.
+- **Mehr dazu:** Jer 29,4–7: Gott lässt den Verschleppten in Babylon einen Brief schreiben. Baut Häuser, pflanzt Gärten, betet für diese Stadt.
 
 #### Der Traum des Königs
 
 Dan 2,1–6; Dan 2,16–19; Dan 2,26–35 · `L-1KI1-09`
 
-Der König will wissen, was er geträumt hat, und droht seinen Ratgebern mit dem Tod. Daniel und seine Freunde beten. Gott zeigt Daniel den Traum: Ein Stein zerschlägt eine Statue aus Gold, Silber, Bronze, Eisen und Ton und wird zum Berg.
+Der König will wissen, was er geträumt hat, und droht seinen Ratgebern mit dem Tod. Daniel und seine Freunde beten. Gott zeigt Daniel den Traum: Ein Stein zerschlägt ein Standbild aus Gold, Silber, Bronze, Eisen und Ton und wird zum Berg.
 
 > **Vor dem Vorlesen:** In Vers 5 droht der König seinen Ratgebern einen grausamen Tod an. Sagt den Vers mit eigenen Worten, etwa: Der König ist sehr zornig. Es kommt nicht so weit: Daniel bittet für die Ratgeber und kann den Traum erzählen (Dan 2,24).
 
-- **Damals:** Könige hatten Ratgeber, die ihnen Träume deuten sollten. Was dieser Traum heisst, steht gleich nach dem Abschnitt: Die Statue steht für Königreiche, der Stein für ein Reich, das Gott aufrichtet und das nie untergeht (Dan 2,36–45).
+- **Damals:** Könige hatten Ratgeber, die ihnen Träume deuten sollten. Was dieser Traum heisst, steht gleich nach dem Abschnitt: Das Standbild steht für Königreiche, der Stein für ein Reich, das Gott aufrichtet und das nie untergeht (Dan 2,36–45).
 - **Heute:** Die einen Träume sind beim Aufwachen weg, andere bleiben den ganzen Tag im Kopf. Am Frühstückstisch darf man sie erzählen, ohne zu wissen, was sie bedeuten.
 - **Mach was draus:** Baut eine Figur aus Bechern, Schachteln und Löffeln, so hoch es geht. Dann rollt von weit weg ein Ball heran wie der Stein im Traum. Es darf scheppern. Nochmals, und jemand anders rollt.
 - **Zeichen:** traum, stein, berg
 - **Rate-Frage:** König Nebukadnezzar will von seinen Ratgebern wissen, was sein Traum bedeutet. Was verrät er ihnen aber nicht? _Was er geträumt hat. Das sollen sie ihm selbst sagen._ (Dan 2,3–5)
-- **Zum Mitnehmen:** Im Himmel gibt es einen Gott, der Geheimnisse aufdeckt. (Daniel zum König von Babel, Dan 2,28)
+- **Zum Mitnehmen:** Im Himmel gibt es einen Gott, der Geheimnisse aufdeckt. (Daniel zum König von Babylon, Dan 2,28)
 - **Mehr dazu:** Dan 2,20–23: Daniel dankt. Gott weiss, was im Dunkeln ist, sagt er, und bei ihm wohnt das Licht.
 - **Mehr dazu:** 1Mo 41,1–16: Dünne Kühe fressen dicke Kühe. Auch der Pharao träumt Seltsames und lässt dann Josef holen.
 
@@ -2056,16 +2056,16 @@ Der König will wissen, was er geträumt hat, und droht seinen Ratgebern mit dem
 
 Dan 3,1–30 · `L-1KI1-10`
 
-Alle sollen eine goldene Statue anbeten, sobald Musik ertönt. Schadrach, Meschach und Abed-Nego beten nur zu ihrem Gott und tun es nicht. König Nebukadnezzar lässt sie in einen Feuerofen werfen. Im Feuer geht ein Vierter mit ihnen umher. Sie kommen unverletzt heraus.
+Alle sollen ein goldenes Standbild anbeten, sobald Musik ertönt. Schadrach, Meschach und Abed-Nego beten nur zu ihrem Gott und tun es nicht. König Nebukadnezzar lässt sie in einen Feuerofen werfen. Im Feuer geht ein Vierter mit ihnen umher. Sie kommen unverletzt heraus.
 
 > **Vor dem Vorlesen:** In Vers 22 sterben Soldaten an der Hitze des Ofens, und in Vers 29 droht der König noch einmal mit dem Tod. Beide Verse könnt ihr auslassen. Bei den dreien ist nicht einmal ein Haar versengt (Dan 3,27). In katholischen und orthodoxen Bibeln steht nach Vers 23 noch ein langes Gebet, danach zählen sie anders.
 
-- **Damals:** Die Statue war sechzig Ellen hoch (Dan 3,1), ungefähr wie ein Haus mit neun Stockwerken. Die drei sagen zum König: Unser Gott kann uns retten. Und auch wenn er es nicht tut, beten wir deine Statue nicht an (Dan 3,17–18).
+- **Damals:** Das Standbild war sechzig Ellen hoch (Dan 3,1), ungefähr wie ein Haus mit neun Stockwerken. Die drei sagen zum König: Wenn unser Gott uns retten kann, rettet er uns. Und wenn nicht, beten wir dein Standbild nicht an (Dan 3,17–18).
 - **Heute:** Wenn alle das Gleiche tun und eines nicht, fällt das auf, schon im Kindergarten. Kinder fragen dann «Warum machst du nicht mit?», und manchmal gibt es einen guten Grund.
 - **Mach was draus:** Macht Musik mit Topfdeckeln und Kochlöffeln. Sobald sie ertönt, plumpsen alle auf den Boden, nur eine Person bleibt kerzengerade stehen. Die anderen versuchen, sie zum Lachen zu bringen. Dann ist jemand anders dran.
 - **Zeichen:** musik, feuer, menschen
 - **Rate-Frage:** Schadrach, Meschach und Abed-Nego kommen heil aus dem Feuerofen. Wonach riechen sie: nach Rauch, nach Blumen oder nach gar nichts? _Nach gar nichts. Kein Rauch ist zu riechen, kein Haar ist versengt._ (Dan 3,26–27)
-- **Zum Mitnehmen:** Unser Gott kann uns retten. (die drei Freunde zum König, Dan 3,17)
+- **Zum Mitnehmen:** Es gibt keinen anderen Gott, der so retten kann. (König Nebukadnezzar, als die drei gerettet sind, Dan 3,29)
 - **Mehr dazu:** Jes 43,1–4: Fürchte dich nicht, sagt Gott zu Israel, auch nicht im Wasser und im Feuer.
 - **Mehr dazu:** Apg 12,5–11: Petrus schläft angekettet im Gefängnis. Ein Engel stupst ihn an, und das Tor geht von selbst auf.
 
@@ -2073,7 +2073,7 @@ Alle sollen eine goldene Statue anbeten, sobald Musik ertönt. Schadrach, Mescha
 
 Dan 6,2–24 · `L-1KI1-11`
 
-Daniel betet dreimal am Tag zu Gott. Das ist jetzt verboten, und er wird zu den Löwen in die Grube geworfen. Am Morgen kommt der König und ruft. Daniel lebt. Er sagt: Gottes Engel hat den Löwen das Maul zugehalten.
+Daniel betet dreimal am Tag zu Gott. Das ist jetzt verboten, und er wird zu den Löwen in die Grube geworfen. Am Morgen kommt der König und ruft. Daniel lebt. Er sagt: Gottes Engel hat den Löwen das Maul verschlossen.
 
 > **Vor dem Vorlesen:** Lest nicht über Vers 24 hinaus. Gleich danach lässt der König die Ankläger mit ihren Frauen und Kindern zu den Löwen werfen (Dan 6,25). Das ist schwer auszuhalten, auch für Erwachsene. In Vers 24 ist die Geschichte für Daniel gut zu Ende. Wird es zu lang, beginnt bei Vers 11.
 
@@ -2588,7 +2588,7 @@ Im Psalm bestimmt Gott, wie viele Sterne es gibt, und gibt allen einen Namen. Er
 - **Rate-Frage:** In Psalm 147 schreien Tierkinder nach Futter, und Gott gibt es ihnen. Welche: Ferkel, Kätzchen oder kleine Raben? _Kleine Raben. Derselbe Gott gibt auch allen Sternen einen Namen._ (Ps 147,4–9)
 - **Zum Mitnehmen:** Gott zählt die Sterne und ruft alle mit Namen. (aus einem Loblied in den Psalmen, Ps 147,4)
 - **Mehr dazu:** Hiob 38,31–41: Gott fragt Hiob: Kannst du das Siebengestirn zusammenbinden? Und wer gibt dem Raben sein Futter?
-- **Mehr dazu:** Jes 40,25–31: Kein einziger Stern fehlt, wenn Gott sie ruft. Und wer auf ihn wartet, bekommt Flügel wie ein Adler.
+- **Mehr dazu:** Jes 40,25–31: Kein einziger Stern fehlt, wenn Gott sie ruft. Und wer auf ihn hofft, hebt die Flügel wie ein Adler.
 
 ## Alter 6
 
@@ -2930,7 +2930,7 @@ Jakob schickt Esau Geschenke voraus. In der Nacht ringt jemand mit ihm, nennt ih
 - **Zum Mitnehmen:** Ich habe dein Gesicht gesehen, als sähe ich das Gesicht von Gott. (Jakob zu Esau, 1Mo 33,10)
 - **Mehr dazu:** 1Mo 35,27–29: Jakob sieht seinen alten Vater wieder. Als Isaak hochbetagt stirbt, begraben ihn beide Söhne gemeinsam.
 - **Mehr dazu:** Ps 133,1–3: Geschwister, die gut zusammenleben, sind wie feines Öl und wie Tau auf den Bergen, singt dieses Lied.
-- **Mehr dazu:** Jes 43,18–21: Etwas Neues wächst, sagt Gott zu Israel, ein Weg durch die Wüste. Sogar Schakale und Strausse ehren ihn.
+- **Mehr dazu:** Jes 43,18–21: Etwas Neues wächst, sagt Gott zu Israel, ein Weg durch die Wüste. Auch Schakale und Strausse ehren Gott.
 
 ### Was Jesus erzählt und tut
 
@@ -3244,7 +3244,7 @@ Ein hoher Beamter der Königin von Äthiopien fährt nach Hause und liest im Buc
 - **Zeichen:** weg, rolle, wasser
 - **Rate-Frage:** «Verstehst du, was du liest?», fragt Philippus einen Mann im Reisewagen. Was antwortet der? _Wie könnte ich das, wenn mir niemand den Weg zeigt? Und er bittet Philippus einzusteigen._ (Apg 8,30–31)
 - **Zum Mitnehmen:** Öffne mir die Augen, dann sehe ich Wunder in deiner Weisung. (ein Gebet aus dem längsten Psalm, Ps 119,18)
-- **Mehr dazu:** Jes 56,3–8: Im selben Buch Jesaja lädt Gott Fremde ein. Sein Haus soll ein Bethaus für alle Völker sein.
+- **Mehr dazu:** Jes 56,3–8: Im selben Buch Jesaja lädt Gott Fremde ein. Sein Haus soll «Haus des Gebets für alle Völker» heissen.
 - **Mehr dazu:** Apg 16,11–15: Lydia handelt mit Purpurstoff. Am Fluss öffnet der Herr ihr das Herz für das, was Paulus erzählt.
 - **Mehr dazu:** Apg 21,7–9: Viel später kommt Paulus bei Philippus zu Besuch. Der hat vier Töchter, und alle reden prophetisch.
 
@@ -3539,7 +3539,7 @@ Jakob stirbt und wird in Kanaan begraben. Die Brüder fürchten, dass Josef sich
 - **Zeichen:** trauer, traene, herz
 - **Rate-Frage:** «Bin ich etwa an Gottes Stelle?», fragt Josef seine Brüder. Wovor haben sie nach all den Jahren noch Angst? _Dass er sich rächt. Er tröstet sie und redet freundlich mit ihnen._ (1Mo 50,15–21)
 - **Zum Mitnehmen:** Ihr habt Böses gegen mich geplant. Gott hat es zum Guten geplant. (Josef zu seinen Brüdern, 1Mo 50,20)
-- **Mehr dazu:** Jes 55,8–13: Meine Pläne sind nicht eure Pläne, sagt Gott. Am Schluss klatschen die Bäume in die Hände.
+- **Mehr dazu:** Jes 55,8–13: Meine Gedanken sind nicht eure Gedanken, sagt Gott. Am Schluss klatschen die Bäume in die Hände.
 - **Mehr dazu:** Mt 18,21–22: Genügt es, siebenmal zu vergeben, fragt Petrus. Jesus nennt eine viel grössere Zahl.
 
 ### Freunde und Helfer
@@ -4149,7 +4149,7 @@ Vierzig Tage ist Jesus in der Wüste und widersteht dem Teufel. In Nazaret liest
 - **Mach was draus:** Lesen im Stehen, erklären im Sitzen: Das gilt einen ganzen Tag lang. Wer etwas vorliest, und sei es die Müeslipackung, steht auf. Wer etwas erklärt, sitzt sofort auf den Boden. Wer es vergisst, macht eine Runde um den Tisch.
 - **Zeichen:** stein, buch, wut
 - **Rate-Frage:** In der Synagoge von Nazaret liest Jesus im Stehen vor. Und zum Erklären: Klettert er hoch, geht er herum oder setzt er sich? _Er setzt sich. Alle Augen sind auf ihn gerichtet._ (Lk 4,20)
-- **Zum Mitnehmen:** Der HERR hat mich gesalbt, um Armen gute Botschaft zu bringen. (aus dem Buch Jesaja, Jesus liest es vor, Jes 61,1)
+- **Zum Mitnehmen:** Er hat mich gesandt, um den Demütigen gute Botschaft zu bringen. (aus dem Buch Jesaja, Jesus liest daraus vor, Jes 61,1)
 - **Mehr dazu:** Jes 61,1–4: Aus diesen Zeilen liest Jesus vor. Trauernde bekommen Schmuck statt Asche, und Ruinen werden wieder aufgebaut.
 - **Mehr dazu:** 1Kön 17,8–16: Elija trifft eine Witwe mit dem letzten Rest Mehl. In Nazaret erinnert Jesus an sie.
 
@@ -4604,7 +4604,7 @@ Elija ist fort, sein Mantel liegt noch da. Elischa teilt damit das Wasser des Jo
 - **Rate-Frage:** Fünfzig starke Männer suchen drei Tage lang den Propheten Elija. Sie kommen ohne ihn zurück. Was sagt Elischa? _Habe ich euch nicht gesagt, ihr sollt nicht gehen?_ (2Kön 2,17–18)
 - **Zum Mitnehmen:** So spricht der HERR: Ich habe dieses Wasser geheilt. (Elischa an der Quelle von Jericho, 2Kön 2,21)
 - **Mehr dazu:** 2Mo 15,22–27: In Mara ist das Wasser so bitter, dass niemand es trinken kann. Gott zeigt Mose ein Stück Holz.
-- **Mehr dazu:** Hes 47,6–12: Hesekiel sieht einen Fluss, der das salzige Meer gesund macht. Auf einmal stehen dort Fischer mit Netzen.
+- **Mehr dazu:** Hes 47,6–12: Hesekiel sieht einen Bach, der das salzige Meer gesund macht. Dort werden Fischer mit Netzen stehen.
 
 #### Öl für eine Witwe
 
@@ -4809,7 +4809,7 @@ Im Tempel packen aufgebrachte Leute Paulus und wollen ihn töten. Römische Sold
 - **Zum Mitnehmen:** Er selbst ist unser Friede. Er hat die trennende Mauer abgebrochen. (Paulus über Jesus, der Juden und Nichtjuden zusammenbringt, Eph 2,14)
 - **Mehr dazu:** Apg 21,3–6: In Tyrus begleiten alle Paulus bis zum Strand, auch die Kinder. Dort knien sie hin und beten.
 - **Mehr dazu:** Eph 2,13–18: Durch Jesus ist nahe, wer weit weg war, schreibt Paulus an Menschen aus anderen Völkern.
-- **Mehr dazu:** Jes 56,6–8: Gott nennt sein Haus ein Bethaus für alle Völker, auch für die Fremden.
+- **Mehr dazu:** Jes 56,6–8: Gott nennt sein Haus ein Haus des Gebets für alle Völker, auch für die Fremden.
 
 #### Der Neffe des Paulus
 
@@ -4889,7 +4889,7 @@ Der Psalm ruft alle zum Singen auf, mit Leier, Trompeten und Horn. Auch das Meer
 - **Zeichen:** harfe, horn, berg
 - **Rate-Frage:** Das Meer soll brausen, die Berge sollen jubeln. Wer soll in Psalm 98 in die Hände klatschen: Könige, Ströme oder Fische? _Die Ströme. Und zwar ganz ohne Hände._ (Ps 98,7–8)
 - **Zum Mitnehmen:** Die Ströme sollen in die Hände klatschen, miteinander sollen die Berge jubeln. (aus einem Lied für Gott, den König, Ps 98,8)
-- **Mehr dazu:** Jes 55,10–13: Hier klatschen sogar die Bäume in die Hände, und statt Dornen wachsen Zypressen.
+- **Mehr dazu:** Jes 55,10–13: Hier klatschen sogar die Bäume in die Hände, und statt Dornen wächst Wacholder.
 - **Mehr dazu:** 2Chr 5,11–14: Hundertzwanzig Priester blasen die Trompete, und dann füllt eine Wolke den ganzen Tempel.
 - **Mehr dazu:** Lk 19,37–40: Die Jünger sollen still sein, finden einige. Dann schreien die Steine, antwortet Jesus.
 
@@ -5773,7 +5773,7 @@ Matthäus erzählt, wie Jesus sich im Jordan taufen lässt und der Geist wie ein
 - **Zeichen:** wasser, taube, schaf
 - **Rate-Frage:** «Ich habe es nötig, von dir getauft zu werden, und du kommst zu mir?» Wer wehrt sich da? _Johannes der Täufer. Jesus will sich ausgerechnet von ihm taufen lassen._ (Mt 3,13–14)
 - **Zum Mitnehmen:** Dieser ist mein geliebter Sohn, an dem ich Gefallen gefunden habe. (eine Stimme aus dem Himmel über Jesus, Mt 3,17)
-- **Mehr dazu:** Jes 42,1–4: An diesem Diener hat Gott Freude. Nicht einmal ein geknicktes Schilfrohr bricht er ab.
+- **Mehr dazu:** Jes 42,1–4: An diesem Knecht hat Gott Freude. Nicht einmal ein geknicktes Schilfrohr bricht er ab.
 - **Mehr dazu:** Joh 1,35–42: Am nächsten Tag laufen zwei Schüler von Johannes Jesus nach und wollen wissen, wo er wohnt.
 - **Mehr dazu:** 2Kön 5,9–14: Auch Naaman soll in den Jordan, siebenmal. Er schimpft, daheim gebe es bessere Flüsse.
 - **Mehr dazu:** 1Mo 8,6–12: Auch bei Noah fliegt eine Taube über das Wasser, und beim zweiten Mal bringt sie etwas mit.
@@ -6371,7 +6371,7 @@ In der Synagoge erzählt Paulus die Geschichte Israels, von Ägypten über David
 - **Zeichen:** rolle, menschen, spuren
 - **Rate-Frage:** Paulus und Barnabas werden aus Antiochia in Pisidien vertrieben. Was schütteln sie vor dem Weiterziehen ab: Regen, Krümel oder Staub? _Den Staub von ihren Füssen. Dann ziehen sie weiter nach Ikonion._ (Apg 13,50–51)
 - **Zum Mitnehmen:** Die Jünger wurden von Freude und vom Heiligen Geist erfüllt. (aus der Apostelgeschichte, nach der Vertreibung, Apg 13,52)
-- **Mehr dazu:** Jes 49,1–6: Hier steht das Prophetenwort, das Paulus zitiert: ein Pfeil im Köcher, ein Licht für die Völker.
+- **Mehr dazu:** Jes 49,1–6: Hier steht das Prophetenwort, das Paulus zitiert: ein Licht für die Völker.
 - **Mehr dazu:** 5Mo 26,1–11: Wer in Israel seinen Erntekorb bringt, erzählt die Geschichte des Volkes in wenigen Sätzen.
 - **Mehr dazu:** Lk 9,1–6: Kein Stab, keine Tasche, kein Brot. So schickt Jesus die Zwölf los, und auch Staub kommt vor.
 - **Mehr dazu:** Röm 11,1–6: Hat Gott Israel verstossen? Auf keinen Fall, schreibt Paulus, ich bin doch selbst Israelit.
@@ -6427,7 +6427,7 @@ Der Psalm stellt zwei Wege nebeneinander. Wer Tag und Nacht über Gottes Weisung
 - **Rate-Frage:** Zu wem setzt sich der glückliche Mensch in Psalm 1 nicht: zu den Sängern, den Spöttern oder den Bauern? _Zu den Spöttern. Er hat etwas anderes im Kopf, Tag und Nacht._ (Ps 1,1–2)
 - **Zum Mitnehmen:** Er ist wie ein Baum, an Wasserläufe gepflanzt. Zu seiner Zeit trägt er Frucht, und sein Laub welkt nicht. (Psalm 1 über einen Menschen, der Gottes Weisung liebt, Ps 1,3)
 - **Mehr dazu:** Jer 17,7–8: Jeremia kennt diesen Baum auch. Seine Wurzeln reichen bis zum Bach, und Hitze schadet ihm nicht.
-- **Mehr dazu:** Hes 47,6–12: Hesekiel sieht einen Fluss aus dem Tempel kommen. An seinen Ufern tragen die Bäume jeden Monat Früchte.
+- **Mehr dazu:** Hes 47,6–12: Hesekiel sieht einen Bach aus dem Tempel kommen. An seinen Ufern tragen die Bäume jeden Monat Früchte.
 - **Mehr dazu:** Ps 73,12–26: Und wenn es gerade den Falschen gut geht? Jemand wird bitter, bis er merkt, wer ihn hält.
 - **Mehr dazu:** Ps 92,13–16: Palmen und Zedern stehen hier für Menschen, die noch im hohen Alter grün und frisch sind.
 
@@ -6480,7 +6480,7 @@ Jemand fordert die eigene Seele auf, Gott zu loben, und zählt auf, was er tut: 
 - **Zum Mitnehmen:** Der HERR ist barmherzig und gnädig, langsam zum Zorn und voller Güte. (aus einem Lied von David, Ps 103,8)
 - **Mehr dazu:** Jona 4,1–11: Genau diesen Satz wirft Jona Gott vor. Vor Wut will er sterben, und Gott lässt eine Pflanze wachsen.
 - **Mehr dazu:** Mi 7,18–20: Micha misst anders als der Psalm. Gott wirft die Schuld in die Tiefen des Meeres.
-- **Mehr dazu:** Jes 40,28–31: Junge Leute stolpern vor Müdigkeit. Andere bekommen Flügel wie Adler, weil sie auf den HERRN hoffen.
+- **Mehr dazu:** Jes 40,28–31: Junge Leute stolpern vor Müdigkeit. Andere heben die Flügel wie Adler, weil sie auf den HERRN hoffen.
 
 ### Buch, Rolle, Briefe
 
@@ -6697,7 +6697,7 @@ Jesus vergleicht sich mit einem Weinstock, den Vater mit dem Weingärtner und di
 - **Mehr dazu:** 2Mo 33,7–11: Im Zelt redet Gott mit Mose, wie jemand mit seinem Freund redet.
 - **Mehr dazu:** Ps 92,13–16: Gerechte wachsen wie Bäume, singt dieses Lied. Sogar im Alter tragen sie noch Früchte und bleiben saftig grün.
 - **Mehr dazu:** Gal 5,22–23: Paulus zählt auf, was Gottes Geist wachsen lässt. Liebe, Freude und Frieden sind nur der Anfang.
-- **Mehr dazu:** Jes 5,1–7: Ein Lied über einen Weinberg: beste Reben, viel Pflege, saure Trauben. Am Ende klagt Gott über Israel.
+- **Mehr dazu:** Jes 5,1–7: Ein Lied über einen Weinberg: beste Reben, viel Pflege, faule Beeren. Am Ende klagt Gott über Israel.
 
 #### Von der Feindesliebe
 
@@ -6734,7 +6734,7 @@ Johannes der Täufer lässt aus dem Gefängnis fragen, ob Jesus der ist, der kom
 - **Zum Mitnehmen:** Kommt her zu mir, alle, die ihr euch abmüht und beladen seid, und ich werde euch Ruhe geben. (Jesus zu den Menschen, die ihm zuhören, Mt 11,28)
 - **Mehr dazu:** Joh 3,25–30: Alle laufen jetzt zu Jesus, klagen die Schüler von Johannes. Er freut sich wie der Freund des Bräutigams.
 - **Mehr dazu:** Lk 4,16–21: In Nazaret liest Jesus vor: gute Botschaft für Arme, Augenlicht für Blinde. Heute sei das erfüllt, sagt er.
-- **Mehr dazu:** Jes 40,27–31: Sogar junge Leute werden müde und stolpern. Wer auf den HERRN hofft, bekommt Flügel wie Adler.
+- **Mehr dazu:** Jes 40,27–31: Sogar junge Leute werden müde und stolpern. Wer auf den HERRN hofft, hebt die Flügel wie Adler.
 
 #### Die Arbeiter im Weinberg
 
@@ -7347,7 +7347,7 @@ Der Beter wird still vor Gott, obwohl andere ihn stürzen wollen. Sie reden freu
 - **Mehr dazu:** 1Kön 19,9–13: Sturm, Erdbeben, Feuer, und Gott ist nicht darin. Dann hört Elija etwas sehr Leises.
 - **Mehr dazu:** Ps 131,1–3: Das ganze Lied hat nur drei Verse. Jemand ist so ruhig wie ein kleines Kind bei seiner Mutter.
 - **Mehr dazu:** Mk 1,35–38: Es ist noch dunkel, da geht Jesus allein hinaus, um zu beten. Alle suchen ihn.
-- **Mehr dazu:** Jes 40,12–15: Wer kann Berge wiegen und das Meer mit der hohlen Hand messen? So fragt das Jesajabuch.
+- **Mehr dazu:** Jes 40,12–15: Wer kann Berge wiegen und das Wasser mit der hohlen Hand messen? So fragt das Jesajabuch.
 
 #### Schmeckt und seht
 
@@ -7836,7 +7836,7 @@ Usija wird mit sechzehn König, baut Türme, gräbt Zisternen und rüstet das He
 
 2Chr 33,1–20 · `L-E12B-06` · 2026 ergänzt
 
-Manasse stellt sogar im Tempel Altäre für andere Götter auf und lässt seine Söhne «durchs Feuer gehen», wohl als Opfer. Gott lässt ihn von Assyrern gefesselt nach Babel bringen. Dort betet er. Gott führt ihn zurück, und er entfernt die Götterbilder.
+Manasse stellt sogar im Tempel Altäre für andere Götter auf und lässt seine Söhne «durchs Feuer gehen», wohl als Opfer. Gott lässt ihn von Assyrern gefesselt nach Babylon bringen. Dort betet er. Gott führt ihn zurück, und er entfernt die Götterbilder.
 
 > **Gut zu wissen:** «Durchs Feuer gehen» in 2Chr 33,6 ist keine Mutprobe: Wahrscheinlich wurden Kinder als Opfer getötet. Das Gesetz Israels verbietet das (5Mo 18,10), und auch die Chronik nennt böse, was Manasse tut. Willst du den Vers nicht lesen, spring von 2Chr 33,5 zu 2Chr 33,10.
 
@@ -7844,7 +7844,7 @@ Manasse stellt sogar im Tempel Altäre für andere Götter auf und lässt seine 
 - **Heute:** Kann sich jemand, der viel Schlimmes getan hat, wirklich ändern? Diese Frage stellt sich Gerichten, Familien und Betroffenen, und nicht alle antworten gleich.
 - **Mach was draus:** Erzähl heute zweimal von deinem Tag: einmal nur, was schieflief, einmal nur, was gut war. Beides muss stimmen. Ist niemand da, hört auch die Zimmerdecke zu. Auch über Manasse stehen in der Bibel zwei Berichte, die sehr verschieden klingen.
 - **Zeichen:** schloss, gebet, mauer
-- **Rate-Frage:** König Manasse hat in Jerusalem viel Schlimmes getan. Jetzt ist er in Ketten in Babel und bittet Gott um Hilfe. Was macht Gott? _Er hört auf ihn und bringt ihn nach Jerusalem zurück, wieder als König._ (2Chr 33,11–13)
+- **Rate-Frage:** König Manasse hat in Jerusalem viel Schlimmes getan. Jetzt ist er in Ketten in Babylon und bittet Gott um Hilfe. Was macht Gott? _Er hört auf ihn und bringt ihn nach Jerusalem zurück, wieder als König._ (2Chr 33,11–13)
 - **Zum Mitnehmen:** Du bist gut, Herr, und bereit zu vergeben. Reich ist deine Güte für alle, die nach dir rufen. (David in einem Gebet zu Gott, Ps 86,5)
 - **Mehr dazu:** Jona 3,1–10: Der König von Ninive steigt vom Thron und setzt sich in die Asche. Sogar die Kühe fasten.
 - **Mehr dazu:** Apg 9,10–20: Jesus schickt Hananias ausgerechnet zu dem Mann, der Christen verhaftet. Hananias wendet zuerst einiges ein.
@@ -7855,19 +7855,19 @@ Manasse stellt sogar im Tempel Altäre für andere Götter auf und lässt seine 
 
 2Kön 24,8–20; 2Kön 25,1–21 · `L-E12B-07` · 2026 ergänzt
 
-Nebukadnezzar führt König Jojachin und viele andere nach Babel. Als König Zidkija sich auflehnt, wird Jerusalem belagert. Die Stadt hungert, dann wird sie mit dem Tempel zerstört. Zidkijas Söhne werden getötet, ihn macht man blind. Einige Arme bleiben als Bauern zurück.
+Nebukadnezzar führt König Jojachin und viele andere nach Babylon. Als König Zidkija sich auflehnt, wird Jerusalem belagert. Die Stadt hungert, dann wird sie mit dem Tempel zerstört. Zidkijas Söhne werden getötet, ihn macht man blind. Einige Arme bleiben als Bauern zurück.
 
-> **Gut zu wissen:** In 2Kön 25,7 muss Zidkija zusehen, wie seine Söhne getötet werden, dann sticht man ihm die Augen aus. Hast du selbst Krieg erlebt, lass diesen Abschnitt ruhig weg. Das Buch endet freundlicher: König Jojachin kommt in Babel aus dem Gefängnis (2Kön 25,27–30).
+> **Gut zu wissen:** In 2Kön 25,7 muss Zidkija zusehen, wie seine Söhne getötet werden, dann sticht man ihm die Augen aus. Hast du selbst Krieg erlebt, lass diesen Abschnitt ruhig weg. Das Buch endet freundlicher: König Jojachin kommt in Babylon aus dem Gefängnis (2Kön 25,27–30).
 
-- **Damals:** Die erste Wegführung geschah um 597 v. Chr., die Zerstörung um 587. Der Erzähler sieht darin Gottes Zorn über Jerusalem und Juda (2Kön 24,20). In Babel fand man Tontafeln, auf denen steht, wie viel Öl König Jojachin und seine Söhne bekamen.
+- **Damals:** Die erste Wegführung geschah um 597 v. Chr., die Zerstörung um 587. Der Erzähler sieht darin Gottes Zorn über Jerusalem und Juda (2Kön 24,20). In Babylon fand man Tontafeln, auf denen steht, wie viel Öl König Jojachin und seine Söhne bekamen.
 - **Heute:** Bilder von belagerten und zerstörten Städten kommen weiterhin in den Nachrichten vor. Auch das andere gibt es: Menschen, die in der Fremde ihre Sprache, ihre Lieder und ihren Glauben weitergeben.
 - **Mach was draus:** Mach die Augen zu und beschreib einen Ort, den du gern hast, bis in die kleinste Ecke: Farben, Geruch, was knarrt. Erzähl es jemandem oder sprich es für dich auf. So genau erinnert sich der Erzähler an zwei Säulen.
 - **Zeichen:** mauer, frucht, traube
 - **Rate-Frage:** Beim Tempel in Jerusalem stehen zwei riesige Säulen aus Bronze. Welche Früchte schmücken sie rundherum: Feigen, Oliven oder Granatäpfel? _Granatäpfel. Der Erzähler beschreibt sie noch genau, als die Säulen schon zerschlagen sind._ (2Kön 25,13.17)
 - **Zum Mitnehmen:** Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu. (aus den Klageliedern über das zerstörte Jerusalem, Klgl 3,22–23)
-- **Mehr dazu:** 2Kön 25,27–30: Nach siebenunddreissig Jahren darf König Jojachin aus dem Gefängnis und isst am Tisch des Königs von Babel.
+- **Mehr dazu:** 2Kön 25,27–30: Nach siebenunddreissig Jahren darf König Jojachin aus dem Gefängnis und isst am Tisch des Königs von Babylon.
 - **Mehr dazu:** Jer 29,4–14: Gott lässt den Verschleppten schreiben: Baut Häuser, pflanzt Gärten und betet für die Stadt, in der ihr lebt.
-- **Mehr dazu:** Ps 137,1–6: In Babel hängen die Harfen an den Bäumen. Nach Ps 137,6 wird das Lied grausam, hör dort auf.
+- **Mehr dazu:** Ps 137,1–6: In Babylon hängen die Harfen an den Bäumen. Nach Ps 137,6 wird das Lied grausam, hör dort auf.
 - **Mehr dazu:** Esra 3,10–13: Viel später liegt das Fundament für einen neuen Tempel. Jubeln und Weinen sind nicht auseinanderzuhalten.
 
 ### Briefe: Galater, Epheser, Philipper
@@ -7903,7 +7903,7 @@ Abraham glaubte Gott und bekam ein Versprechen, lange bevor es das Gesetz gab. D
 - **Mehr dazu:** 1Mo 15,1–6: Abraham soll die Sterne zählen, wenn er kann. So viele Nachkommen verspricht ihm Gott, und er glaubt es.
 - **Mehr dazu:** Ps 19,8–11: In diesem Lied schmeckt Gottes Weisung süsser als Honig und ist mehr wert als viel Gold.
 - **Mehr dazu:** 4Mo 27,1–7: Fünf Schwestern fordern vor Mose und allen Leuten ihr Erbe. Gott gibt ihnen recht.
-- **Mehr dazu:** Joel 3,1–2: Gott will seinen Geist über alle ausgiessen, über Söhne, Töchter und Alte, auch über Sklavinnen und Sklaven.
+- **Mehr dazu:** Joel 3,1–2: Gott will seinen Geist über alle ausgiessen, über Söhne, Töchter und Alte, auch über Knechte und Mägde.
 
 #### Galater: Freiheit und Frucht des Geistes
 
@@ -7954,7 +7954,7 @@ Aus Gnade seid ihr gerettet, durch den Glauben, nicht durch Werke, und geschaffe
 - **Rate-Frage:** Im Brief nach Ephesus reisst Christus etwas nieder, das zwei Gruppen getrennt hat. Was: einen Vorhang, eine Wand oder ein Stadttor? _Eine Wand. Auf den beiden Seiten standen Juden und Nichtjuden._ (Eph 2,11–14)
 - **Zum Mitnehmen:** Ihr seid nicht mehr Fremde und Gäste. Ihr seid Mitbürger der Heiligen und gehört zu Gottes Haus. (Paulus an Christen, die keine Juden sind, Eph 2,19)
 - **Mehr dazu:** Rut 2,8–13: Rut ist fremd auf dem Feld von Boas. Sie fragt ihn, warum er trotzdem so freundlich ist.
-- **Mehr dazu:** Jes 56,3–8: Fremde fürchten, Gott schliesse sie aus. Er antwortet, sein Haus solle ein Bethaus für alle Völker sein.
+- **Mehr dazu:** Jes 56,3–8: Fremde fürchten, Gott schliesse sie aus. Er antwortet, sein Haus solle Haus des Gebets für alle Völker heissen.
 - **Mehr dazu:** Apg 21,27–36: In Jerusalem geht das Gerücht um, Paulus habe einen Griechen in den Tempel mitgenommen. Fast wird er erschlagen.
 
 #### Epheser: Ein Gebet und die Einheit
@@ -8196,7 +8196,7 @@ Jemand ruft aus der Tiefe zum Herrn und hofft auf Vergebung. Er wartet mehr als 
 - **Zum Mitnehmen:** Ich warte auf den HERRN, alles in mir wartet, ich hoffe auf sein Wort. (aus einem Lied für den Weg nach Jerusalem, Ps 130,5)
 - **Mehr dazu:** Jona 2,2–10: Auch Jona ruft aus der Tiefe zu Gott, im Fischbauch. Vorher hing ihm Schilf um den Kopf.
 - **Mehr dazu:** Ps 121,1–8: Gott als Wächter, der nie einschläft. Er hütet dein Fortgehen und dein Heimkommen.
-- **Mehr dazu:** Jes 21,11–12: Wächter, was ist von der Nacht noch übrig, ruft jemand. Die Antwort ist ein Rätsel.
+- **Mehr dazu:** Jes 21,11–12: Wächter, wie weit ist die Nacht, ruft jemand. Die Antwort ist ein Rätsel.
 
 #### Wenn Geschwister beieinander wohnen
 
@@ -8258,9 +8258,9 @@ Amos sieht einen Korb mit Sommerobst, und Gott sagt: Das Ende ist da. Händler b
 
 Hos 1,1–9; Hos 2,1–3; Hos 2,21–25 · `L-1YT1-02`
 
-Hosea soll eine untreue Frau heiraten, weil das Land Gott untreu ist. Er heiratet Gomer. Die Kinder heissen Jesreel, «Kein Erbarmen» und «Nicht mein Volk». Später kehrt Gott die Namen um und verspricht Treue.
+Hosea soll eine untreue Frau heiraten, weil das Land Gott untreu ist. Er heiratet Gomer. Die Kinder heissen Jesreel, Lo-Ruhama («Kein Erbarmen») und Lo-Ammi («Nicht mein Volk»). Später kehrt Gott die Namen um und verspricht Treue.
 
-> **Gut zu wissen:** In Hos 1,2 steht in manchen Bibeln für Hoseas Frau ein Schimpfwort. Gemeint ist Untreue. Ausgelassen ist Hos 2,4–20: Dort droht Gott dem Volk wie ein Mann, der seine Frau blossstellt und einsperrt. Ein Vorbild für eine Ehe ist das nicht.
+> **Gut zu wissen:** In Hos 1,2 stehen harte Wörter wie «Frau der Hurerei». Gemeint ist Untreue. Ausgelassen ist Hos 2,4–20: Dort droht Gott dem Volk wie ein Mann, der seine Frau blossstellt und einsperrt. Ein Vorbild für eine Ehe ist das nicht.
 
 - **Damals:** Hosea trat im 8. Jahrhundert v. Chr. im Nordreich Israel auf, wo viele auch Baal verehrten. In Jesreel hatte Jehu die Familie des Königs Ahab töten lassen (2Kön 10,11).
 - **Heute:** Solche Kindernamen würde heute kaum ein Amt eintragen. Was die Namen und die Ehe für Gomer und die Kinder bedeuteten, sagt der Text nicht. Viele Lesende stört das.
@@ -8293,9 +8293,9 @@ Gott erinnert sich: Er hat Israel aus Ägypten gerufen, gehen gelehrt und auf de
 
 Jes 1,1–20; Jes 6,1–13 · `L-1YT1-03`
 
-Jesaja klagt an: Gott hat genug von Opfern, solange Waisen und Witwen kein Recht bekommen. Dann sieht er den Herrn auf dem Thron und sagt: «Da bin ich, schick mich.» Der Auftrag ist hart: Das Volk wird hören und nicht verstehen.
+Jesaja klagt an: Gott hat genug von Opfern, solange Waisen und Witwen kein Recht bekommen. Dann sieht er den Herrn auf dem Thron und sagt: «Hier bin ich, sende mich.» Der Auftrag ist hart: Das Volk wird hören und nicht verstehen.
 
-> **Gut zu wissen:** Nach dem Satz «schick mich» wird es schwer: Gott lässt Jesaja reden, damit das Volk hört und nicht versteht, bis die Städte leer sind (Jes 6,9–12). Warum, das hat schon viele beschäftigt. Du kannst nach Jes 6,8 aufhören. Ganz am Schluss bleibt von den gefällten Bäumen ein Stumpf, und der heisst «heiliger Same» (Jes 6,13).
+> **Gut zu wissen:** Nach dem Satz «sende mich» wird es schwer: Gott lässt Jesaja reden, damit das Volk hört und nicht versteht, bis die Städte leer sind (Jes 6,9–12). Warum, das hat schon viele beschäftigt. Du kannst nach Jes 6,8 aufhören. Ganz am Schluss bleibt von den gefällten Bäumen ein Stumpf, und der heisst «heiliger Same» (Jes 6,13).
 
 - **Damals:** Die Vision fällt ins Todesjahr des Königs Usija, um 740 v. Chr. Damals wurde Assyrien wieder zur Grossmacht und bedrohte die kleinen Länder am Mittelmeer.
 - **Heute:** Feierliche Gottesdienste und Unrecht im Alltag gibt es weiterhin nebeneinander. Das dreifache «Heilig» aus Jes 6,3 wird in Synagogen und in vielen Kirchen noch immer gesungen oder gesprochen.
@@ -8331,7 +8331,7 @@ König Ahas opfert sogar eigene Söhne im Feuer. Aram und Nordisrael greifen ihn
 
 Jes 9,1–6; Jes 11,1–10 · `L-E13C-01` · 2026 ergänzt
 
-Ein Volk im Dunkeln sieht ein grosses Licht: Ein Kind ist geboren, das Friedensfürst heisst. Aus Isais Baumstumpf soll ein Spross wachsen, der Armen Recht schafft. Dann wohnen Wolf und Lamm beieinander.
+Ein Volk im Dunkeln sieht ein grosses Licht: Ein Kind ist geboren, das Fürst des Friedens heisst. Aus Isais Baumstumpf soll ein Spross wachsen, der Armen Recht schafft. Dann wohnen Wolf und Lamm beieinander.
 
 - **Damals:** Assyrien hatte den Norden Israels erobert, auch Galiläa (2Kön 15,29). Isai war der Vater Davids (Rut 4,22). Mit dem Spross ist also ein König aus Davids Familie gemeint.
 - **Heute:** Christen hören diese Texte oft an Weihnachten; Mt 4,15–16 bezieht das Licht auf Jesus. In der jüdischen Auslegung wird das Kind oft als König Hiskija verstanden, der Spross als der erwartete Messias.
@@ -8348,13 +8348,13 @@ Ein Volk im Dunkeln sieht ein grosses Licht: Ein Kind ist geboren, das Friedensf
 
 Jes 25,6–9; Jes 35,1–10 · `L-E13C-02` · 2026 ergänzt
 
-Gott will auf dem Berg ein Festmahl für alle Völker geben, den Tod vernichten und Tränen abwischen. Die Wüste soll blühen, Blinde sollen sehen, Lahme springen und Befreite singend nach Zion kommen.
+Gott will auf dem Berg ein Festmahl für alle Völker geben, den Tod vernichten und Tränen abwischen. Die Wüste soll blühen, Blinde sollen sehen, Lahme springen und Erlöste jubelnd nach Zion kommen.
 
 - **Damals:** Juda stand unter dem Druck grosser Reiche, und Kriege vertrieben viele aus dem Land. Das Bild der blühenden Wüste kannten die Leute: Nach Winterregen wird karger Boden im Süden für kurze Zeit bunt.
 - **Heute:** An Gräbern wird oft der Satz von den abgewischten Tränen gelesen, den die Offenbarung aus Jesaja aufnimmt (Offb 21,4). Beide Texte reden von etwas, das noch aussteht.
 - **Mach was draus:** Such ein Gericht aus einem Land, in dem du noch nie warst, und koch es irgendwann diese Woche, allein oder mit anderen. Dazu das gute Geschirr und Musik von dort. Wenn am Tisch noch Platz ist: Wer würde sich über eine Einladung freuen?
 - **Zeichen:** essen, traene, blume
-- **Rate-Frage:** Beim Propheten Jesaja führt ein Weg durch die Wüste nach Zion. Was trifft man dort nicht: Wasser, Löwen oder singende Leute? _Löwen. Wasser gibt es genug, und die Heimkehrenden singen._ (Jes 35,6–10)
+- **Rate-Frage:** Beim Propheten Jesaja führt ein Weg durch die Wüste nach Zion. Was trifft man dort nicht: Wasser, Löwen oder jubelnde Leute? _Löwen. Wasser gibt es genug, und die Heimkehrenden jubeln._ (Jes 35,6–10)
 - **Zum Mitnehmen:** Gott, der HERR, wird die Tränen von jedem Gesicht abwischen. (aus dem Buch des Propheten Jesaja, Jes 25,8)
 - **Mehr dazu:** Offb 21,1–5: Kein Tod, kein Geschrei, kein Schmerz mehr: Johannes sieht eine neue Stadt, und Gott zieht zu den Menschen.
 - **Mehr dazu:** 1Kor 15,51–57: Paulus nimmt Jesajas Satz auf und fragt den Tod fast frech, wo denn sein Sieg geblieben sei.
@@ -8386,11 +8386,11 @@ Jes 58,1–12 · `L-E13C-03` · 2026 ergänzt
 
 Das Volk fastet und fragt, warum Gott es nicht beachtet. Die Antwort: Ihr streitet und treibt eure Arbeiter an. Das Fasten, das Gott meint, heisst Fesseln lösen, Brot teilen und Obdachlose aufnehmen.
 
-- **Damals:** Beim Fasten ass man nichts, trug Sacktuch und streute Asche (Jes 58,5). Nach der Zerstörung Jerusalems gab es feste Fasttage, die an das Unglück erinnerten (Sach 7,5).
+- **Damals:** Beim Fasten ass man nichts und breitete grobes Sacktuch und Asche unter sich aus (Jes 58,5). Nach der Zerstörung Jerusalems gab es feste Fasttage, die an das Unglück erinnerten (Sach 7,5).
 - **Heute:** Gefastet wird in vielen Religionen: am Jom Kippur, im Ramadan, vor Ostern. In der Synagoge wird Jes 58 gerade am Jom Kippur vorgelesen, dem wichtigsten Fasttag.
 - **Mach was draus:** Pack an einem Tag dieser Woche ein doppeltes Znüni ein, ohne zu wissen, für wen das zweite ist. Irgendwann merkst du es. Und wenn nicht, hast du am Nachmittag selber noch etwas Gutes.
 - **Zeichen:** horn, teilen, morgen
-- **Rate-Frage:** «Warum fasten wir, und du siehst es nicht?», fragen die Leute Gott bei Jesaja. Was tun sie am selben Tag? _Sie streiten, treiben ihre Arbeiter an und schlagen mit der Faust zu._ (Jes 58,3–4)
+- **Rate-Frage:** «Warum haben wir gefastet, und du hast es nicht gesehen?», fragen die Leute Gott bei Jesaja. Was tun sie am selben Tag? _Sie streiten, treiben ihre Arbeiter an und schlagen mit der Faust zu._ (Jes 58,3–4)
 - **Zum Mitnehmen:** Ist nicht das ein Fasten, wie ich es wähle: Fesseln des Unrechts öffnen, Stricke des Jochs lösen, Unterdrückte freilassen? (Gott beim Propheten Jesaja zu seinem Volk, Jes 58,6)
 - **Mehr dazu:** Sach 8,16–19: Aus vier Fasttagen werden fröhliche Feste, verspricht Gott dem Volk. Liebt Wahrheit und Frieden, sagt er dazu.
 - **Mehr dazu:** Mt 6,16–18: Mach beim Fasten kein düsteres Gesicht, sagt Jesus. Wasch dich und nimm Öl für den Kopf.
@@ -8449,7 +8449,7 @@ Hiskija lässt Quellen zuschütten und Mauern ausbessern und macht dem Volk Mut.
 - **Zum Mitnehmen:** Mit ihm ist ein Arm aus Fleisch, mit uns aber ist der HERR, unser Gott. (Hiskija über den König von Assyrien, 2Chr 32,8)
 - **Mehr dazu:** Ps 46,2–12: Berge wanken, Völker toben, und durch die Stadt Gottes fliesst ein Strom, der Freude macht.
 - **Mehr dazu:** Jes 22,8–11: Jesaja sieht ganz ähnliche Bauarbeiten kritisch. Ihr habt Wasser gesammelt, sagt er, aber nicht auf Gott geschaut.
-- **Mehr dazu:** Jes 37,21–29: Ein Spottlied auf Sanherib: Er prahlt mit seinen Siegen, und Gott führt ihn am Nasenring heim.
+- **Mehr dazu:** Jes 37,21–29: Ein Spottlied auf Sanherib: Er prahlt mit seinen Siegen, und Gott will ihn am Haken heimführen.
 - **Mehr dazu:** Röm 8,35–39: Not, Hunger, Gefahr, Engel, Mächte: Nichts davon trennt uns von Gottes Liebe, da ist Paulus sicher.
 
 #### Hiskija legt den Brief vor Gott
@@ -8485,25 +8485,25 @@ Jesaja kündigt dem kranken Hiskija den Tod an. Hiskija betet und weint. Jesaja 
 - **Zeichen:** traene, frucht, sonne
 - **Rate-Frage:** König Hiskija bekommt ein Zeichen und darf wählen: Soll der Schatten zehn Stufen vorwärts oder zurück? Was nimmt er? _Zurück. Vorwärts sei ja leicht, findet er._ (2Kön 20,8–11)
 - **Zum Mitnehmen:** Ich habe dein Gebet gehört, ich habe deine Tränen gesehen. (Gott durch Jesaja zum kranken König Hiskija, 2Kön 20,5)
-- **Mehr dazu:** Jes 38,9–20: Hiskijas eigenes Lied über die Krankheit. Er piepst wie eine Schwalbe, gurrt wie eine Taube und dankt.
+- **Mehr dazu:** Jes 38,9–20: Hiskijas eigenes Lied über die Krankheit. Er zirpt wie eine Schwalbe, gurrt wie eine Taube und dankt.
 - **Mehr dazu:** Ps 6,2–11: Jemand weint jede Nacht das Bett nass und ist am Schluss sicher, dass Gott ihn hört.
 - **Mehr dazu:** 2Kor 12,7–10: Dreimal bittet Paulus, dass eine Plage aufhört. Sie bleibt, und er bekommt eine andere Antwort.
 
-#### Gesandte aus Babel
+#### Gesandte aus Babylon
 
 2Kön 20,12–19; 2Chr 32,24–33 · `L-1YT3-07`
 
-Hiskija zeigt Gesandten aus Babel alle seine Schätze. Jesaja sagt voraus, dass alles einmal nach Babel gebracht wird, auch einige Nachkommen des Königs. Die Chronik schreibt von Hiskijas Hochmut und davon, dass er sich danach demütigte.
+Hiskija zeigt Gesandten aus Babylon alle seine Schätze. Jesaja sagt voraus, dass alles einmal nach Babylon gebracht wird, auch einige Nachkommen des Königs. Die Chronik schreibt von Hiskijas Hochmut und davon, dass er sich danach demütigte.
 
-- **Damals:** Babel war damals schwächer als Assyrien und suchte vermutlich Verbündete gegen dieses Reich. Rund hundert Jahre später nahm Nebukadnezzar tatsächlich die Schätze aus Jerusalem mit (2Kön 24,13).
+- **Damals:** Babylon war damals schwächer als Assyrien und suchte vermutlich Verbündete gegen dieses Reich. Rund hundert Jahre später nahm Nebukadnezzar tatsächlich die Schätze aus Jerusalem mit (2Kön 24,13).
 - **Heute:** Wer Besuch bekommt, zeigt gern, worauf er stolz ist: eine Sammlung, das neue Velo, Fotos aus den Ferien. Ob Freude, Gastfreundschaft oder Angeberei dahintersteckt, sieht man von aussen nicht immer.
 - **Mach was draus:** Gib jemandem eine Führung durch dein Zimmer wie durch ein Museum, mit gedämpfter Stimme und grossen Worten: Hier sehen Sie eine Socke aus der frühen Sommerzeit. Allein drehst du sie als Video. Das peinlichste Stück bekommt den Ehrenplatz.
 - **Zeichen:** geschenk, frage, edelstein
-- **Rate-Frage:** König Hiskija zeigt Gästen aus Babel seine Schätze. Was lagert dort neben Silber und Gold: Bücher, Teppiche oder Gewürze? _Gewürze. Dazu feines Öl, und sogar die Waffenkammer zeigt er ihnen._ (2Kön 20,13)
+- **Rate-Frage:** König Hiskija zeigt Gästen aus Babylon seine Schätze. Was lagert dort neben Silber und Gold: Bücher, Teppiche oder Gewürze? _Gewürze. Dazu feines Öl, und sogar die Waffenkammer zeigt er ihnen._ (2Kön 20,13)
 - **Zum Mitnehmen:** Was haben sie in deinem Haus gesehen? (Jesaja zu König Hiskija, 2Kön 20,15)
 - **Mehr dazu:** 1Kön 10,1–10: Auch Salomo bekommt Besuch von weit her. Die Königin von Saba sieht alles, und ihr stockt der Atem.
-- **Mehr dazu:** Dan 1,3–17: Vier Jugendliche aus Juda landen am Königshof in Babel. Vom feinen Essen des Königs wollen sie nichts.
-- **Mehr dazu:** 2Kön 25,27–30: Ein Nachkomme Hiskijas ist seit siebenunddreissig Jahren in Babel gefangen. Dann holt ihn der König an seinen Tisch.
+- **Mehr dazu:** Dan 1,3–17: Vier Jugendliche aus Juda landen am Königshof in Babylon. Vom feinen Essen des Königs wollen sie nichts.
+- **Mehr dazu:** 2Kön 25,27–30: Ein Nachkomme Hiskijas ist seit siebenunddreissig Jahren in Babylon gefangen. Dann holt ihn der König an seinen Tisch.
 - **Mehr dazu:** Spr 27,1–2: Loben soll dich ein anderer, nicht dein eigener Mund. Und was morgen kommt, weisst du nicht.
 
 #### Micha
@@ -8546,13 +8546,13 @@ Micha sieht Völker, die ihre Schwerter zu Pflugscharen umschmieden, und einen H
 
 Joel 1,1–12; Joel 2,12–27; Joel 3,1–5 · `L-1YT3-09`
 
-Heuschrecken haben alles kahl gefressen. Joel ruft zum Fasten auf: Zerreisst eure Herzen, nicht eure Kleider. Gott verspricht neue Ernten und danach seinen Geist für Junge, Alte, Knechte und Mägde.
+Heuschrecken haben alles kahl gefressen. Joel ruft zum Fasten auf: Zerreisst euer Herz, nicht eure Kleider. Gott verspricht neue Ernten und danach seinen Geist für Junge, Alte, Knechte und Mägde.
 
 - **Damals:** Ein Heuschreckenschwarm kann Felder in kurzer Zeit kahl fressen; danach drohte Hunger. Wann Joel lebte, sagt das Buch nicht. Es erwähnt Priester und Tempel, aber keinen König.
 - **Heute:** Grosse Heuschreckenschwärme gibt es noch immer, um 2020 zum Beispiel in Ostafrika. Die Worte über den Geist zitiert Petrus an Pfingsten in Jerusalem (Apg 2,16–21).
 - **Mach was draus:** Alte Leute träumen, junge haben Visionen, heisst es bei Joel. Frag jemanden über siebzig, wovon er oder sie mit dreizehn geträumt hat. Ein Anruf genügt. Allein geht es auch: Nimm ein altes Foto und überleg, was die Person darauf wohl vorhatte.
 - **Zeichen:** heuschrecke, herz, traum
-- **Rate-Frage:** «Fürchtet euch nicht», heisst es bei Joel nach der Heuschreckenplage. Wem gilt das: den Soldaten, den Tieren oder den Priestern? _Den Tieren auf dem Feld. Auch das Land selbst wird getröstet._ (Joel 2,21–22)
+- **Rate-Frage:** «Fürchtet euch nicht», heisst es bei Joel nach der Heuschreckenplage. Wem gilt das: den Soldaten, den Tieren oder den Priestern? _Den Tieren auf dem Feld. Auch die Erde selbst wird getröstet._ (Joel 2,21–22)
 - **Zum Mitnehmen:** Wer immer den Namen des HERRN anruft, wird gerettet. (Der Prophet Joel, Joel 3,5)
 - **Mehr dazu:** Apg 2,14–21: Die sind nicht betrunken, sagt Petrus an Pfingsten, es ist erst neun Uhr morgens. Dann zitiert er Joel.
 - **Mehr dazu:** Jona 3,10–4,2: Gnädig, barmherzig, reich an Treue: Genau das wirft Jona Gott vor, als Gott Ninive verschont.
@@ -8591,7 +8591,7 @@ Zwei Bilder vom Wachsen: Reben tragen nur, wenn sie am Weinstock bleiben. Samen 
 - **Rate-Frage:** Dornen ersticken die junge Saat, erzählt Jesus. Was meint er wohl mit den Dornen? _Für Sorgen, Reichtum und die Freuden des Lebens. So erklärt es Jesus seinen Jüngern._ (Lk 8,14)
 - **Zum Mitnehmen:** Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viel Frucht. (Jesus zu seinen Jüngern, Joh 15,5)
 - **Mehr dazu:** Mk 4,26–29: Einer sät, schläft und steht wieder auf, und das Korn wächst. Wie, weiss er selbst nicht.
-- **Mehr dazu:** Jes 5,1–7: Ein Lied über einen Weinberg, der nur saure Trauben bringt. Mittendrin wird daraus eine Anklage.
+- **Mehr dazu:** Jes 5,1–7: Ein Lied über einen Weinberg, der nur faule Beeren bringt. Mittendrin wird daraus eine Anklage.
 - **Mehr dazu:** 1Kor 3,5–9: Ich habe gepflanzt, Apollos hat gegossen, sagt Paulus. Wachsen lassen hat es Gott.
 - **Mehr dazu:** Ps 92,13–16: Dieses Lied vergleicht Gerechte mit Palmen und Zedern, die noch im Alter frisch sind und Frucht tragen.
 
@@ -9006,7 +9006,7 @@ Jemand fragt Gott, warum er ihn verlassen hat. Er wird verspottet und beschreibt
 - **Rate-Frage:** Mein Herz ist wie Wachs, klagt jemand in Psalm 22. Was geschieht damit? _Es schmilzt tief in seinem Innern._ (Ps 22,15)
 - **Zum Mitnehmen:** HERR, bleib nicht fern! Meine Stärke, komm mir schnell zu Hilfe! (aus einem Lied von David an Gott, Ps 22,20)
 - **Mehr dazu:** Ps 23,1–6: Gleich der nächste Psalm klingt ganz anders, mit grünen Wiesen, ruhigem Wasser und einem gedeckten Tisch.
-- **Mehr dazu:** Jes 49,13–16: Gott hat mich vergessen, sagt Zion. Nein, antwortet er, du bist in meine Hände eingezeichnet.
+- **Mehr dazu:** Jes 49,13–16: Gott hat mich vergessen, sagt Zion. Nein, antwortet er, du bist in meine Hände eingeritzt.
 - **Mehr dazu:** Mk 15,33–39: Jesus stirbt am Kreuz. Kurz davor ruft er laut den Anfang von diesem Psalm.
 
 #### Warum geht es ihnen so gut?
@@ -9126,7 +9126,7 @@ Einige in Korinth bestreiten, dass Tote auferstehen. Paulus hält dagegen: Chris
 - **Rate-Frage:** Paulus zählt auf, wem sich der auferstandene Jesus gezeigt hat. Wen nennt er als Letzten? _Sich selbst. Dabei hat er früher die Gemeinde Gottes verfolgt._ (1Kor 15,5–9)
 - **Zum Mitnehmen:** Der Sieg hat den Tod verschluckt. Wo ist dein Sieg, Tod? Wo ist dein Stachel, Tod? (Paulus über den Tag, an dem die Toten auferstehen, 1Kor 15,54–55)
 - **Mehr dazu:** 1Kor 15,35–44: Wie soll das gehen, fragt jemand. Paulus antwortet mit einem Samenkorn in der Erde.
-- **Mehr dazu:** Jes 25,6–9: Daher kommt der Satz vom verschluckten Tod. Gott deckt allen Völkern den Tisch und wischt die Tränen ab.
+- **Mehr dazu:** Jes 25,6–9: Daher kommt der Satz vom verschlungenen Tod. Gott deckt allen Völkern den Tisch und wischt die Tränen ab.
 - **Mehr dazu:** Joh 20,24–29: Thomas will selber sehen und anfassen, bevor er glaubt. Acht Tage später steht Jesus da.
 - **Mehr dazu:** Apg 17,22–34: In Athen spotten einige, als Paulus von der Auferstehung redet. Andere wollen mehr hören.
 
@@ -9434,21 +9434,21 @@ Jeremia klagt vor Gott, dass er überhaupt geboren wurde. Weil er zur Übergabe 
 - **Zum Mitnehmen:** Kamen Worte von dir, so habe ich sie verschlungen. Sie wurden mir zur Freude. (Jeremia zu Gott, Jer 15,16)
 - **Mehr dazu:** Ps 40,2–6: Noch jemand steckt tief im Schlamm. Gott zieht ihn heraus und stellt ihn auf Fels.
 - **Mehr dazu:** Spr 31,1–9: Eine Mutter rät ihrem Sohn, dem König: Mach den Mund auf für die, die stumm sind.
-- **Mehr dazu:** Jes 49,1–6: Für nichts habe ich mich abgemüht, sagt Gottes Knecht und bekommt eine noch grössere Aufgabe.
+- **Mehr dazu:** Jes 49,1–6: Vergeblich habe ich mich abgemüht, sagt Gottes Knecht und bekommt eine noch grössere Aufgabe.
 
-#### Jeremias Brief nach Babel, die Frage nach der Steuer
+#### Jeremias Brief nach Babylon, die Frage nach der Steuer
 
 Jer 29,4–14; Mt 22,15–22 · `L-2YT3-06`
 
-Jeremia schreibt den Verschleppten in Babel: Baut Häuser, sucht das Wohl der Stadt, nach siebzig Jahren holt Gott euch zurück. Jesus wird gefragt, ob man dem Kaiser Steuern zahlen darf, und lässt sich eine Münze zeigen.
+Jeremia schreibt den Verschleppten in Babylon: Baut Häuser, sucht das Wohl der Stadt, nach siebzig Jahren holt Gott euch zurück. Jesus wird gefragt, ob man dem Kaiser Steuern zahlen darf, und lässt sich eine Münze zeigen.
 
 - **Damals:** 597 v. Chr. brachte Nebukadnezzar den König und viele Leute nach Babylonien. Zur Zeit Jesu herrschte Rom. Auf seinen Münzen nannte sich Kaiser Tiberius «Sohn des göttlichen Augustus».
 - **Heute:** Viele Menschen leben in einem Land, das sie sich nicht ausgesucht haben oder dessen Sprache sie erst lernen. «Zukunft und Hoffnung» aus diesem Brief (Jer 29,11) steht heute auf vielen Karten. Damals galt der Satz Leuten, die siebzig Jahre warten mussten.
 - **Mach was draus:** Pflanzt Gärten, schreibt Jeremia. Stell das Wurzelende einer Frühlingszwiebel in ein Glas Wasser, es wächst in jeder Küche nach. Oder setz etwas Grünes an den Ort, der dir am wenigsten gefällt, und schau, was es daraus macht.
 - **Zeichen:** brief, haeuser, muenzen
-- **Rate-Frage:** Viele Leute sind aus Jerusalem nach Babel verschleppt worden. Was rät ihnen Jeremia in einem Brief: fliehen, streiken oder Gärten pflanzen? _Gärten pflanzen, Häuser bauen, heiraten. Es dauert nämlich siebzig Jahre._ (Jer 29,5–10)
-- **Zum Mitnehmen:** Sucht das Wohl der Stadt, in die ich euch verschleppt habe, und betet für sie zum HERRN. (Gott durch Jeremia an die Verschleppten in Babel, Jer 29,7)
-- **Mehr dazu:** Ps 137,1–6: In Babel hängen die Verschleppten ihre Harfen an die Bäume. Vorsingen auf Befehl wollen sie nicht.
+- **Rate-Frage:** Viele Leute sind aus Jerusalem nach Babylon verschleppt worden. Was rät ihnen Jeremia in einem Brief: fliehen, streiken oder Gärten pflanzen? _Gärten pflanzen, Häuser bauen, heiraten. Es dauert nämlich siebzig Jahre._ (Jer 29,5–10)
+- **Zum Mitnehmen:** Sucht das Wohl der Stadt, in die ich euch verschleppt habe, und betet für sie zum HERRN. (Gott durch Jeremia an die Verschleppten in Babylon, Jer 29,7)
+- **Mehr dazu:** Ps 137,1–6: In Babylon hängen die Verschleppten ihre Harfen an die Bäume. Vorsingen auf Befehl wollen sie nicht.
 - **Mehr dazu:** Esra 1,1–11: Viele Jahre später bewegt Gott den Perserkönig Kyrus dazu, die Leute samt Tempelgeräten heimkehren zu lassen.
 - **Mehr dazu:** Mt 17,24–27: Noch eine Steuerfrage, und diesmal steckt das Geld im Maul eines Fisches.
 
@@ -9499,7 +9499,7 @@ Die Babylonier dringen in Jerusalem ein. König Zidkijas Söhne werden getötet,
 - **Rate-Frage:** Als Jerusalem fällt, verlieren viele alles. Was bekommen ausgerechnet die Ärmsten? _Weinberge und Äcker. Ein babylonischer Befehlshaber gibt sie ihnen._ (Jer 39,10)
 - **Zum Mitnehmen:** HERR, bring uns zurück zu dir, dann kommen wir zurück. Mach unsere Tage neu, wie sie früher waren! (ein Gebet aus den Klageliedern, Klgl 5,21)
 - **Mehr dazu:** Jer 40,7–12: Geflüchtete kommen aus den Nachbarländern zurück und ernten sehr viel Wein und Obst.
-- **Mehr dazu:** 2Kön 25,27–30: Jahrzehnte später kommt in Babel ein König von Juda aus dem Gefängnis und isst fortan am Königstisch.
+- **Mehr dazu:** 2Kön 25,27–30: Jahrzehnte später kommt in Babylon ein König von Juda aus dem Gefängnis und isst fortan am Königstisch.
 - **Mehr dazu:** Ps 126,1–6: Als Gott sie heimbrachte, war es wie Träumen, singen sie, und der Mund war voll Lachen.
 
 #### Klagelieder: Die Stadt sitzt einsam
@@ -9522,7 +9522,7 @@ Jerusalem sitzt da wie eine Witwe und weint, niemand tröstet sie. Dann klagt ei
 
 ### Im Exil und danach
 
-#### An den Flüssen von Babel
+#### An den Flüssen von Babylon
 
 Ps 137,1–9 · `L-E14B-03` · 2026 ergänzt
 
@@ -9544,18 +9544,18 @@ Verschleppte sitzen in Babylon und weinen um Zion. Ihre Bewacher verlangen fröh
 
 Hes 1,1–28; Hes 2,1–10; Hes 3,1–21 · `L-2YT3-08`
 
-Am Fluss Kebar sieht Hesekiel im Sturm vier geflügelte Wesen, Räder voller Augen und über einem Thron die Herrlichkeit Gottes. Er isst eine Schriftrolle, süss wie Honig. Gott schickt ihn, die Verschleppten wie ein Wächter zu warnen.
+Am Fluss Kebar sieht Hesekiel im Sturm vier geflügelte Wesen, Räder voller Augen und auf einem Thron die Herrlichkeit Gottes. Er isst eine Buchrolle, süss wie Honig. Gott schickt ihn, die Verschleppten wie ein Wächter zu warnen.
 
 > **Gut zu wissen:** Gott macht Hesekiel mitverantwortlich, wenn er jemanden nicht warnt und der stirbt (Hes 3,18–20). Das ist sein Auftrag als Wächter, nicht deiner.
 
 - **Damals:** Hesekiel war Priester, doch der Tempel war weit weg: Er lebte unter den Verschleppten in Babylonien. Die Vision fällt ins fünfte Jahr der Verbannung, um 593 v. Chr. (Hes 1,1–3).
-- **Heute:** «Es sah aus wie», «etwas wie»: Hesekiel sucht ständig nach Vergleichen. So reden Menschen noch immer, wenn sie einen Traum oder etwas Überwältigendes erzählen wollen.
+- **Heute:** «Es sah aus wie», «anzusehen wie»: Hesekiel sucht ständig nach Vergleichen. So reden Menschen noch immer, wenn sie einen Traum oder etwas Überwältigendes erzählen wollen.
 - **Mach was draus:** Nimm einen Löffel Honig, mach die Augen zu und lass dir Hes 1,4–28 vorlesen, von jemandem oder von deiner eigenen Aufnahme. Danach kritzelst du in einer Minute hin, was noch da ist. Räder voller Augen dürfen krumm sein.
 - **Zeichen:** gewitter, auge, rolle
-- **Rate-Frage:** Hesekiel soll eine ganze Schriftrolle aufessen. Wie schmeckt sie: nach Asche, nach Honig oder nach gar nichts? _Süss wie Honig. Dabei stehen lauter Klagen und Seufzer darauf._ (Hes 2,10–3,3)
+- **Rate-Frage:** Hesekiel soll eine ganze Buchrolle aufessen. Wie schmeckt sie: nach Asche, nach Honig oder nach gar nichts? _Süss wie Honig. Dabei stehen lauter Klagen und Seufzer darauf._ (Hes 2,10–3,3)
 - **Zum Mitnehmen:** Wie der Bogen, der am Regentag in den Wolken steht, so war der Glanz ringsum. (Hesekiel über die Herrlichkeit Gottes, Hes 1,28)
 - **Mehr dazu:** Offb 10,8–11: Auch Johannes muss ein kleines Buch essen. Im Mund ist es süss, im Bauch wird es bitter.
-- **Mehr dazu:** Jes 6,1–8: Jesaja sieht Gott auf einem hohen Thron und erschrickt. Am Schluss sagt er: Hier bin ich, schick mich.
+- **Mehr dazu:** Jes 6,1–8: Jesaja sieht Gott auf einem hohen Thron und erschrickt. Am Schluss sagt er: Hier bin ich, sende mich.
 - **Mehr dazu:** Offb 4,1–8: Wieder ein Thron mit Regenbogen und vier Wesen voller Augen. Diesmal schaut Johannes durch eine offene Tür.
 - **Mehr dazu:** Ps 119,97–105: Noch jemand schmeckt Gottes Worte, süsser als Honig, und braucht sie beim Gehen als Lampe.
 
@@ -9566,10 +9566,10 @@ Hes 34,1–24; Joh 10,10–16 · `L-2YT3-09`
 Hesekiel klagt Hirten an, die nur für sich selbst sorgen. Gott will seine Schafe selbst suchen und ihnen David als Hirten geben. Im Johannesevangelium nennt sich Jesus den guten Hirten, der sein Leben für die Schafe gibt.
 
 - **Damals:** «Hirte» war im alten Orient ein Titel für Könige. Hesekiel meint also Israels Regierende. Jerusalem war gefallen (Hes 33,21), und das Volk lebte zerstreut in fremden Ländern. König David war seit Jahrhunderten tot; gedacht ist wohl an einen Nachkommen.
-- **Heute:** Bei Regierungen, Firmen und auch Kirchen lautet die Frage oft: Für wen sorgt die Leitung? Hes 34,18 nimmt aber auch die starken Schafe in den Blick, die den anderen das Wasser trüben.
+- **Heute:** Bei Regierungen, Firmen und auch Kirchen lautet die Frage oft: Für wen sorgt die Leitung? Hes 34,18 nimmt aber auch die starken Schafe in den Blick, die den anderen das Wasser aufwühlen.
 - **Mach was draus:** Schafe hören auf eine Stimme. Nimm von fünf Leuten, die du magst, dasselbe Wort auf und lass daheim raten, wer da redet. Oder nur für dich: Such die älteste Sprachnachricht auf deinem Handy und hör sie nochmals an.
 - **Zeichen:** schaf, berg, wolke
-- **Rate-Frage:** Bei Hesekiel ärgert sich Gott auch über die starken Schafe. Was machen sie mit dem Wasser, wenn sie getrunken haben? _Sie trüben es mit den Füssen, und die anderen müssen es so trinken._ (Hes 34,18–19)
+- **Rate-Frage:** Bei Hesekiel ärgert sich Gott auch über die starken Schafe. Was machen sie mit dem Wasser, wenn sie getrunken haben? _Sie wühlen es mit den Füssen auf, und die anderen müssen es so trinken._ (Hes 34,18–19)
 - **Zum Mitnehmen:** Meine Schafe hören auf meine Stimme, und ich kenne sie, und sie folgen mir. (Jesus im Tempel von Jerusalem, Joh 10,27)
 - **Mehr dazu:** Ps 23,1–6: Dasselbe Bild vom Schaf aus: grünes Gras, ruhiges Wasser, und im finstern Tal ist der HERR dabei.
 - **Mehr dazu:** Lk 15,3–7: Neunundneunzig Schafe sind da, eines fehlt. Der Hirte sucht es und ruft danach Freunde und Nachbarn zusammen.
@@ -9580,7 +9580,7 @@ Hesekiel klagt Hirten an, die nur für sich selbst sorgen. Gott will seine Schaf
 
 Hes 36,22–38 · `L-E14B-06` · 2026 ergänzt
 
-Gott will Israel sammeln, reinigen und ihm statt des Herzens aus Stein ein lebendiges geben. Er tue es nicht ihretwegen, sagt er, sondern wegen seines Namens. Zerstörte Städte sollen wieder voll werden.
+Gott will Israel sammeln, reinigen und ihm statt des Herzens aus Stein eines aus Fleisch geben. Er tue es nicht ihretwegen, sagt er, sondern wegen seines Namens. Zerstörte Städte sollen wieder voll werden.
 
 - **Damals:** Israel lebte unter fremden Völkern, und dort hiess es, das Volk des Herrn habe sein Land verlassen müssen (Hes 36,20). Das Herz galt als Ort des Denkens und Wollens, nicht nur der Gefühle.
 - **Heute:** «Ein Herz aus Stein» sagen wir noch, wenn jemand ungerührt bleibt. Können Menschen sich selbst ändern, oder brauchen sie Hilfe von aussen? Darüber denken viele nach, mit und ohne Glauben.
@@ -9596,26 +9596,26 @@ Gott will Israel sammeln, reinigen und ihm statt des Herzens aus Stein ein leben
 
 Hes 37,1–14 · `L-2YT3-10`
 
-Hesekiel steht in einem Tal voll trockener Knochen. Als er redet, fügen sie sich zusammen, bekommen Sehnen, Haut und Atem. Die Knochen, erklärt Gott, sind Israel, das seine Hoffnung verloren hat.
+Hesekiel steht in einer Ebene voll vertrockneter Knochen. Als er redet, fügen sie sich zusammen, bekommen Sehnen, Haut und Atem. Die Knochen, erklärt Gott, sind Israel, das seine Hoffnung verloren hat.
 
 - **Damals:** Jerusalem war zerstört, und die Verschleppten sagten: «Unsere Knochen sind vertrocknet» (Hes 37,11). Das hebräische Wort ruach heisst Atem, Wind und Geist; der Text spielt mit allen drei Bedeutungen.
 - **Heute:** Hier geht es um ein Volk, das wieder leben und heimkehren soll. Juden und Christen lasen darin später auch die Hoffnung auf eine Auferstehung der Toten. Das Spiritual «Dem Bones» handelt von den Knochen, die sich verbinden.
-- **Mach was draus:** Mach die Szene hörbar: Klappern, Rascheln, Stille, Wind. Stifte, Papier und dein Atem reichen als Instrumente. Nimm die Geräusche auf und lies den Text dazu. Wo wird es am stillsten?
+- **Mach was draus:** Mach die Szene hörbar: Dröhnen, Rascheln, Stille, Wind. Stifte, Papier und dein Atem reichen als Instrumente. Nimm die Geräusche auf und lies den Text dazu. Wo wird es am stillsten?
 - **Zeichen:** knochen, wind, menschen
-- **Rate-Frage:** Gott zeigt Hesekiel ein Tal voll trockener Knochen und fragt: Können sie leben? Was antwortet der Prophet? _Herr, das weisst du. Also kein Ja und kein Nein._ (Hes 37,1–3)
+- **Rate-Frage:** Gott zeigt Hesekiel eine Ebene voll vertrockneter Knochen und fragt: Werden sie lebendig? Was antwortet der Prophet? _Gott, HERR, du weisst es. Also kein Ja und kein Nein._ (Hes 37,1–3)
 - **Zum Mitnehmen:** Ihr werdet erkennen, dass ich der HERR bin, wenn ich eure Gräber öffne und euch aus euren Gräbern heraufhole, mein Volk. (Gott zu Israel, das keine Hoffnung mehr hat, Hes 37,13)
 - **Mehr dazu:** 1Mo 2,4–7: Auch der erste Mensch ist zuerst nur Erde, bis Gott ihm den Atem in die Nase bläst.
 - **Mehr dazu:** Ps 104,24–30: Gott schickt seinen Atem, und neues Leben entsteht. Sogar der Leviatan spielt hier im Meer.
 - **Mehr dazu:** Joh 20,19–22: Am Osterabend sitzen die Jünger hinter verschlossenen Türen. Jesus kommt herein und haucht sie an.
 - **Mehr dazu:** Apg 2,1–13: Ein Brausen wie ein Sturm füllt das Haus, und plötzlich hört jeder seine eigene Sprache.
 
-#### Hesekiel: Ein Fluss aus dem Tempel
+#### Hesekiel: Ein Bach aus dem Tempel
 
 Hes 47,1–12 · `L-E14B-07` · 2026 ergänzt
 
-Unter der Schwelle des Tempels quillt Wasser hervor. Es reicht bis zum Knöchel, zum Knie, zur Hüfte, dann ist es ein Fluss. Salzwasser wird gesund, Fische leben, und an den Ufern wachsen Bäume.
+Unter der Schwelle des Tempels quillt Wasser hervor. Es reicht bis zum Knöchel, zum Knie, zur Hüfte, dann ist der Bach zu tief. Salzwasser wird gesund, Fische leben, und an den Ufern wachsen Bäume.
 
-- **Damals:** Als Hesekiel das sah, lag Jerusalem schon vierzehn Jahre in Trümmern (Hes 40,1). Der Fluss läuft durch die Wüste zum Toten Meer, das so salzig ist, dass kein Fisch darin lebt.
+- **Damals:** Als Hesekiel das sah, lag Jerusalem schon vierzehn Jahre in Trümmern (Hes 40,1). Der Bach läuft durch die Wüste zum Toten Meer, das so salzig ist, dass kein Fisch darin lebt.
 - **Heute:** Das Tote Meer schrumpft seit Jahrzehnten, weil zu wenig Wasser zufliesst. Hesekiels Bild taucht am Ende der Bibel wieder auf: ein Strom und Bäume, deren Blätter heilen (Offb 22,1–2).
 - **Mach was draus:** Such am Wochenende einen flachen Bach und stell dich barfuss hinein, nur bis zum Knöchel. So fing es bei Hesekiel an. Zu kalt? Dann lass dir ein warmes Fussbad ein, mit Salz wie im Toten Meer, und hör dazu Musik.
 - **Zeichen:** tempel, wasser, fisch
@@ -9634,13 +9634,13 @@ In einem Brief an alle Völker erzählt Nebukadnezzar seinen Traum: Ein riesiger
 
 > **Gut zu wissen:** König Nebukadnezzar verliert den Verstand und lebt wie ein Tier (Dan 4,30–31). In dieser Geschichte ist das Gottes Urteil über seinen Stolz. Eine psychische Krankheit ist heute deswegen keine Strafe, und niemand ist schuld daran.
 
-- **Damals:** Nebukadnezzar liess Babylon prächtig ausbauen; viele erhaltene Ziegel tragen seinen Namen. Dazu passt sein Satz: «Ist das nicht das grosse Babel, das ich gebaut habe?» (Dan 4,27).
+- **Damals:** Nebukadnezzar liess Babylon prächtig ausbauen; viele erhaltene Ziegel tragen seinen Namen. Dazu passt sein Satz: «Ist das nicht das grosse Babylon, das ich … gebaut habe?» (Dan 4,27).
 - **Heute:** Auf Stadien, Hochhäusern und in Profilen stehen Namen, die gross wirken sollen. In diesem Brief steht unter dem Namen des Königs auch sein tiefer Fall, das ist ungewöhnlich.
 - **Mach was draus:** Für Nebukadnezzar beginnt alles neu mit einem Blick zum Himmel. Leg dich ans Fenster oder ins Gras und schau zehn Minuten lang hinauf. Ohne Handy, ohne Plan. Wolken sind auch gut.
 - **Zeichen:** traum, baum, tropfen
 - **Rate-Frage:** König Nebukadnezzar lebt eine Zeit lang draussen wie ein Tier. Womit werden seine Haare verglichen: mit Stroh, mit Adlerfedern oder mit Schafwolle? _Mit Adlerfedern. Seine Nägel werden wie Vogelkrallen, und er isst Gras._ (Dan 4,30)
 - **Zum Mitnehmen:** Ich, Nebukadnezzar, hob meine Augen zum Himmel, und mein Verstand kehrte zu mir zurück. (der König von Babylon im Brief an alle Völker, Dan 4,31)
-- **Mehr dazu:** Dan 2,31–45: Nebukadnezzars erster Traum: eine riesige Statue mit goldenem Kopf und Füssen aus Eisen und Ton.
+- **Mehr dazu:** Dan 2,31–45: Nebukadnezzars erster Traum: ein riesiges Standbild mit goldenem Kopf und Füssen aus Eisen und Ton.
 - **Mehr dazu:** Mk 4,30–32: Auch hier nisten Vögel im Schatten. Jesus fängt aber mit dem kleinsten Samenkorn an.
 - **Mehr dazu:** Jer 9,22–23: Womit darf man angeben? Nicht mit Klugheit, Kraft oder Geld, lässt Gott durch Jeremia sagen.
 - **Mehr dazu:** Spr 16,18–19: Hochmut kommt vor dem Fall. Das Sprichwort geht auf diese Stelle zurück.
@@ -9649,7 +9649,7 @@ In einem Brief an alle Völker erzählt Nebukadnezzar seinen Traum: Ein riesiger
 
 Dan 5,1–30 · `L-E14B-08` · 2026 ergänzt
 
-König Belschazzar trinkt mit seinen Gästen aus Bechern des Jerusalemer Tempels. Eine Hand, von Gott geschickt, schreibt an die Wand. Daniel deutet die Wörter: gezählt, gewogen, geteilt. In derselben Nacht wird der König getötet.
+König Belschazzar trinkt mit seinen Gästen aus Bechern des Jerusalemer Tempels. Eine Hand, von Gott geschickt, schreibt an die Wand. Daniel deutet die Wörter: gezählt, gewogen, zerteilt. In derselben Nacht wird der König getötet.
 
 - **Damals:** Mene, Tekel und Peres klingen auch wie Gewichte: Mine, Schekel und wohl halbe Mine. In Peres hört man zudem den Namen der Perser (Dan 5,28). Sie nahmen Babylon 539 v. Chr. ein.
 - **Heute:** Ein «Menetekel» nennt man bis heute ein Zeichen, das Unheil ankündigt. Daniel will die Geschenke des Königs nicht und sagt ihm, was er gewusst und nicht beachtet hat (Dan 5,17–22).
@@ -9665,16 +9665,16 @@ König Belschazzar trinkt mit seinen Gästen aus Bechern des Jerusalemer Tempels
 
 Jes 40,1–11; Jes 43,1–7 · `L-E14B-09` · 2026 ergänzt
 
-Gott lässt Jerusalem trösten: Die Schuld ist bezahlt. Eine Stimme ruft, in der Wüste solle ein Weg gebahnt werden. Israel hört: «Hab keine Angst, ich habe dich beim Namen gerufen.»
+Gott lässt Jerusalem trösten: Die Schuld ist bezahlt. Eine Stimme ruft, in der Wüste solle ein Weg gebahnt werden. Israel hört: «Fürchte dich nicht … Ich habe dich bei deinem Namen gerufen.»
 
 - **Damals:** Babylon hatte Jerusalem 587 oder 586 v. Chr. zerstört und viele Menschen verschleppt. Zwischen ihnen und der Heimat lag die Wüste, durch die nun ein ebener Weg führen soll (Jes 40,3–4).
 - **Heute:** Alle vier Evangelien beziehen die Stimme auf Johannes den Täufer, zum Beispiel Mk 1,3. Jes 43,1 wird gern als Taufspruch gewählt; im Text gilt der Satz dem ganzen Volk Israel.
-- **Mach was draus:** «Ich habe dich beim Namen gerufen», hört Israel. Wie kam eigentlich dein Name zu dir? Frag die Leute, die ihn ausgesucht haben, was sonst noch zur Wahl stand. Oder finde heraus, was er bedeutet und ob dir das passt.
+- **Mach was draus:** «Ich habe dich bei deinem Namen gerufen», hört Israel. Wie kam eigentlich dein Name zu dir? Frag die Leute, die ihn ausgesucht haben, was sonst noch zur Wahl stand. Oder finde heraus, was er bedeutet und ob dir das passt.
 - **Zeichen:** weg, blume, feuer
-- **Rate-Frage:** Gott kommt mit starkem Arm, ruft eine Stimme bei Jesaja. Was trägt er darin: ein Schwert, eine Krone oder Lämmer? _Lämmer. Er hält sie im Bausch seines Gewands._ (Jes 40,10–11)
+- **Rate-Frage:** Gott kommt mit starkem Arm, ruft eine Stimme bei Jesaja. Was trägt er darin: ein Schwert, eine Krone oder Lämmer? _Lämmer. Er trägt sie an seiner Brust._ (Jes 40,10–11)
 - **Zum Mitnehmen:** Hab keine Angst, ich habe dich freigekauft. Ich habe dich beim Namen gerufen, mir gehörst du. (Gott zu seinem Volk Israel, Jes 43,1)
 - **Mehr dazu:** Jes 40,25–31: Auch junge Leute werden müde, steht hier. Wer auf den HERRN hofft, läuft und wird nicht matt.
-- **Mehr dazu:** Jes 52,7–10: Ein Bote kommt über die Berge, die Wächter jubeln, und sogar die Trümmer sollen singen.
+- **Mehr dazu:** Jes 52,7–10: Ein Bote kommt über die Berge, die Späher jubeln, und sogar die Trümmer sollen mitjubeln.
 - **Mehr dazu:** Hos 11,1–9: Gott hat Israel laufen gelehrt. Er ist zornig und bringt es trotzdem nicht übers Herz, es aufzugeben.
 - **Mehr dazu:** Mk 1,1–11: Bei Markus gehört die Stimme in der Wüste einem Mann in Kamelhaar, der Heuschrecken isst.
 
@@ -9682,15 +9682,15 @@ Gott lässt Jerusalem trösten: Die Schuld ist bezahlt. Eine Stimme ruft, in der
 
 Jes 42,1–9; Jes 49,1–13 · `L-E14B-12` · 2026 ergänzt
 
-Gott stellt seinen Knecht vor: Er schreit nicht und zerbricht das geknickte Rohr nicht. Später spricht der Knecht selbst. Er glaubt, vergeblich gearbeitet zu haben, und soll Licht für die Völker werden.
+Gott stellt seinen Knecht vor: Er schreit nicht und zerbricht das geknickte Rohr nicht. Später spricht der Knecht selbst. Er glaubt, vergeblich gearbeitet zu haben, und soll Licht für die Nationen werden.
 
 - **Damals:** In diesen Kapiteln geht es um Menschen im Exil in Babylon (Jes 48,20). In Jes 49,3 heisst der Knecht Israel, kurz danach hat er einen Auftrag an Israel (Jes 49,5–6).
 - **Heute:** Im Judentum versteht man unter dem Knecht meist das Volk Israel. Matthäus bezieht die Sätze auf Jesus (Mt 12,17–21), Paulus und Barnabas beziehen einen auf ihren eigenen Auftrag (Apg 13,47).
 - **Mach was draus:** Der Knecht schreit nicht, und doch warten die Inseln auf seine Weisung. Flüstere heute eine Stunde lang alles, auch am Telefon. Mal sehen, wer automatisch zurückflüstert. Oder nur für dich: Dreh deine Musik so leise, dass du sie gerade noch hörst, drei Lieder lang.
 - **Zeichen:** oellampe, hand, weg
-- **Rate-Frage:** Gottes Knecht sagt im Buch Jesaja: «Umsonst habe ich mich abgemüht.» Was bekommt er von Gott: Ferien, einen Nachfolger oder einen noch grösseren Auftrag? _Einen noch grösseren Auftrag: Er soll Licht für die Völker sein._ (Jes 49,4–6)
+- **Rate-Frage:** Gottes Knecht sagt im Buch Jesaja: «Vergeblich habe ich mich abgemüht.» Was bekommt er von Gott: Ferien, einen Nachfolger oder einen noch grösseren Auftrag? _Einen noch grösseren Auftrag: Er soll Licht für die Nationen sein._ (Jes 49,4–6)
 - **Zum Mitnehmen:** Ein geknicktes Rohr zerbricht er nicht, und einen glimmenden Docht löscht er nicht aus. (Gott über seinen Knecht, Jes 42,3)
-- **Mehr dazu:** Jes 49,14–16: Zion meint, Gott habe es vergessen. Er antwortet: In meine Hände habe ich dich eingezeichnet.
+- **Mehr dazu:** Jes 49,14–16: Zion meint, Gott habe es vergessen. Er antwortet: In die Handflächen habe ich dich eingeritzt.
 - **Mehr dazu:** Mt 12,15–21: Jesus heilt viele und will kein Aufsehen. Matthäus findet ihn in genau diesen Sätzen wieder.
 - **Mehr dazu:** 1Kön 19,9–13: Sturm, Erdbeben, Feuer, und in keinem ist Gott. Dann hört Elija etwas ganz Leises.
 - **Mehr dazu:** Sach 9,9–10: Ein König kommt auf einem Esel, und Gott schafft Streitwagen und Kriegsbogen ab.
@@ -9716,13 +9716,13 @@ Wie auf dem Markt wird gerufen: Kommt, kauft Wein und Milch ohne Geld. Wer umkeh
 
 Jes 61,1–11; Lk 4,16–21 · `L-E14B-13` · 2026 ergänzt
 
-Eine Stimme sagt, der Geist des Herrn habe sie gesandt: zu Armen, Gefangenen und Trauernden. In Nazaret liest Jesus den Anfang davon vor und sagt, heute habe sich dieses Wort erfüllt.
+Eine Stimme sagt, der Herr habe sie gesandt: zu Demütigen, Gefangenen und Trauernden. In Nazaret liest Jesus den Anfang davon vor und sagt, heute habe sich dieses Wort erfüllt.
 
 - **Damals:** Ein Jahr der Freilassung kennt schon das dritte Buch Mose: Im Jubeljahr kamen Verschuldete frei (3Mo 25,10). In der Synagoge las man im Stehen und legte im Sitzen aus (Lk 4,16.20).
 - **Heute:** Gefangene, Trauernde, zerstörte Städte: Was Jes 61,1–4 aufzählt, steht auch jetzt in den Nachrichten. Bei der Frage, wer heute die Armen sind, kommen schnell konkrete Menschen in den Blick.
-- **Mach was draus:** Ein Festkleid statt Mutlosigkeit, heisst es in Jes 61,3. Zieh heute etwas an, das du sonst für besondere Tage aufsparst, ganz ohne Anlass. Behalte es den Abend lang an, auch beim Abwaschen, und dreh gute Musik auf.
+- **Mach was draus:** In Jes 61,3 gibt es ein «Gewand des Lobes». Zieh heute etwas an, das du sonst für besondere Tage aufsparst, ganz ohne Anlass. Behalte es den Abend lang an, auch beim Abwaschen, und dreh gute Musik auf.
 - **Zeichen:** herz, kleid, rolle
-- **Rate-Frage:** Im Buch Jesaja bekommen Trauernde einen festlichen Kopfschmuck. Was war vorher auf ihrem Kopf? _Asche. Auch ein Festkleid gibt es, statt Mutlosigkeit._ (Jes 61,3)
+- **Rate-Frage:** Im Buch Jesaja bekommen Trauernde einen Kopfbund, ein festliches Tuch um den Kopf. Was war vorher auf ihrem Kopf? _Asche. Dazu gibt es ein «Gewand des Lobes»._ (Jes 61,3)
 - **Zum Mitnehmen:** Der Geist des Herrn ist auf mir, weil er mich gesalbt hat, um Armen die gute Botschaft zu bringen. (Jesus liest in Nazaret aus Jesaja vor, Lk 4,18)
 - **Mehr dazu:** Lk 4,22–30: Erst staunt Nazaret, dann will man Jesus den Berg hinabstürzen. Er geht mitten durch die Menge davon.
 - **Mehr dazu:** Jes 58,6–12: Welches Fasten gefällt Gott? Fesseln lösen, Brot teilen, Obdachlose ins Haus holen.
@@ -9994,7 +9994,7 @@ Menschen haben den Stein verworfen, Gott hat ihn erwählt: So spricht Petrus von
 - **Rate-Frage:** Was sollen die Gemeinden immer bereithalten, schreibt Petrus: Reisegepäck, Vorräte oder eine Antwort? _Eine Antwort, wenn jemand nach ihrer Hoffnung fragt. Und zwar freundlich und mit Respekt._ (1Petr 3,15–16)
 - **Zum Mitnehmen:** Ihr selbst werdet wie lebendige Steine aufgebaut zu einem geistlichen Haus. (Petrus an Christen in der Fremde, 1Petr 2,5)
 - **Mehr dazu:** Eph 2,17–22: Keine Fremden mehr: Auch hier wird aus Menschen ein Haus, in dem Gott wohnt.
-- **Mehr dazu:** Hos 2,20–25: Gott verspricht Israel Frieden sogar mit den Tieren und nennt «Nicht mein Volk» wieder sein Volk.
+- **Mehr dazu:** Hos 2,20–25: Gott verspricht Israel Frieden sogar mit den Tieren und nennt Lo-Ammi, «Nicht mein Volk», wieder sein Volk.
 - **Mehr dazu:** Phlm 8–20: Paulus schreibt Philemon über dessen Sklaven Onesimus: Nimm ihn auf wie mich selbst, als geliebten Bruder.
 - **Mehr dazu:** 5Mo 23,16–17: Ein Gesetz in Israel sagt, dass man einen geflohenen Sklaven nicht ausliefert. Er darf wohnen, wo er will.
 
@@ -10230,7 +10230,7 @@ Getauft werden dreitausend in Jerusalem, Leute in Samarien, ein Beamter aus Äth
 - **Zeichen:** rolle, wasser, essen
 - **Rate-Frage:** Ein Beamter aus Äthiopien liest im Reisewagen den Propheten Jesaja. Wie merkt Philippus das von draussen? _Er rennt zum Wagen und hört ihn laut lesen._ (Apg 8,28–30)
 - **Zum Mitnehmen:** Schau, da ist Wasser! Was hindert mich, getauft zu werden? (ein Beamter aus Äthiopien zu Philippus, Apg 8,36)
-- **Mehr dazu:** Jes 56,3–8: Gott verspricht Fremden und Eunuchen, also kastrierten Männern, einen Platz in seinem Haus, einem Bethaus für alle Völker.
+- **Mehr dazu:** Jes 56,3–8: Gott verspricht Fremden und Eunuchen, also kastrierten Männern, einen Platz in seinem Haus, einem Haus des Gebets für alle Völker.
 - **Mehr dazu:** Mt 3,13–17: Johannes findet, eigentlich müsste Jesus ihn taufen. Jesus besteht darauf, und der Himmel geht auf.
 - **Mehr dazu:** Apg 18,24–28: Apollos kennt nur die Taufe des Johannes. Priszilla und Aquila nehmen ihn beiseite und erklären ihm mehr.
 - **Mehr dazu:** 1Kor 1,10–17: Wen hat Paulus in Korinth eigentlich getauft? Er zählt auf und ist sich nicht mehr ganz sicher.
@@ -10260,9 +10260,9 @@ Assyrien erobert Samaria und verschleppt die Bewohner. Gott hat Israel verstosse
 
 Jes 40,12–31 · `L-3YT3-01`
 
-Wer hat das Meer mit der hohlen Hand gemessen? Mit wem wollt ihr Gott vergleichen? Völker sind wie ein Tropfen am Eimer. Wer auf den Herrn hofft, sagt der Text, bekommt neue Kraft.
+Wer hat das Wasser mit der hohlen Hand gemessen? Mit wem wollt ihr Gott vergleichen? Völker sind wie ein Tropfen am Eimer. Wer auf den Herrn hofft, sagt der Text, bekommt neue Kraft.
 
-- **Damals:** Babylon hatte gesiegt, und seine Götter standen als prächtige Statuen in den Tempeln. Die Verschleppten sagten: «Mein Weg ist dem Herrn verborgen» (Jes 40,27). Darauf antwortet der Abschnitt.
+- **Damals:** Babylon hatte gesiegt, und seine Götter standen als prächtige Statuen in den Tempeln. Die Verschleppten sagten: «Mein Weg ist vor dem HERRN verborgen» (Jes 40,27). Darauf antwortet der Abschnitt.
 - **Heute:** Erschöpft sind nicht nur Alte, das hält schon Jes 40,30 fest. Und der Satz über die Völker auf der Waage klingt anders, je nachdem, ob man in einem mächtigen oder einem kleinen Land lebt.
 - **Mach was draus:** Geh an einem klaren Abend hinaus oder ans Fenster und schau zehn Minuten lang nach oben, ohne Licht und ohne Handy. Mit jeder Minute siehst du mehr schwache Sterne. Gott ruft laut Jes 40,26 alle mit Namen. Einem darfst du selbst einen geben.
 - **Zeichen:** waage, sterne, vogel
@@ -10277,18 +10277,18 @@ Wer hat das Meer mit der hohlen Hand gemessen? Mit wem wollt ihr Gott vergleiche
 
 Dan 7,1–28 · `L-E15C-03` · 2026 ergänzt
 
-Vier Ungeheuer steigen aus dem Meer. Ein Hochbetagter hält Gericht, und einer, der wie ein Mensch aussieht, kommt mit den Wolken und erhält ewige Herrschaft. Daniel erfährt: Die Tiere sind Reiche.
+Vier Ungeheuer steigen aus dem Meer. Ein Hochbetagter hält Gericht, und einer wie ein Menschensohn kommt mit den Wolken und erhält ewige Herrschaft. Daniel erfährt: Die Tiere sind Könige und Reiche.
 
 - **Damals:** Im Text träumt Daniel in Babylon, als Verschleppter unter fremden Königen. Welche vier Reiche gemeint sind, ist umstritten: Viele denken beim vierten an Rom, andere an das Reich der Griechen.
 - **Heute:** Jesus nimmt das Bild vom Menschensohn auf den Wolken für sich auf (Mk 14,62). Weil in Dan 7,27 ein ganzes Volk die Herrschaft bekommt, sehen andere in der Gestalt ein Bild für dieses Volk.
 - **Mach was draus:** Zeichnet zu dritt ein Ungeheuer auf ein gefaltetes Blatt, Kopf, Bauch und Beine, ohne die Teile der anderen zu sehen. Dann aufklappen. Allein geht es auch: Zerschneide Tierbilder aus alten Heften und setz sie neu zusammen.
 - **Zeichen:** traum, loewe, wolke
-- **Rate-Frage:** Einem Ungeheuer in Daniels Traum wächst ein zusätzliches Horn, ganz klein. Was ist daran so seltsam? _Es hat Augen wie ein Mensch und einen Mund, der grosse Reden schwingt._ (Dan 7,8)
+- **Rate-Frage:** Einem Ungeheuer in Daniels Traum wächst ein zusätzliches Horn, ganz klein. Was ist daran so seltsam? _Es hat Augen wie ein Mensch und ein Maul, das grosse Worte redet._ (Dan 7,8)
 - **Zum Mitnehmen:** Er weiss, was im Dunkeln ist, und bei ihm wohnt das Licht. (Daniel, als er Gott lobt, Dan 2,22)
 - **Mehr dazu:** Dan 2,31–45: Nebukadnezzar träumt von einer Riesenstatue, oben Gold, unten Ton. Ein Stein bringt sie zu Fall.
 - **Mehr dazu:** Mk 14,55–62: Im Verhör fragt man Jesus, wer er ist. Seine Antwort klingt nach Daniels Traum von den Wolken.
 - **Mehr dazu:** Dan 6,17–24: Daniel verbringt eine Nacht bei Löwen. Gott schickt einen Engel, und der König kann nicht schlafen.
-- **Mehr dazu:** Dan 10,10–19: Nach einer Vision hat Daniel keine Kraft mehr. Da berührt ihn jemand und sagt: Hab keine Angst.
+- **Mehr dazu:** Dan 10,10–19: Nach einer Vision hat Daniel keine Kraft mehr. Da berührt ihn jemand und sagt: Fürchte dich nicht.
 
 #### Daniel betet, das Volk kehrt zurück
 
@@ -10345,7 +10345,7 @@ Gott will wieder in Jerusalem wohnen: Alte sitzen auf den Plätzen, Kinder spiel
 
 Esra 7,6–10; Neh 2,1–20; Neh 8,1–12 · `L-3YT3-08`
 
-Der Schriftgelehrte Esra zieht von Babel nach Jerusalem, um Gottes Weisung zu lehren. Nehemia bekommt vom Perserkönig die Erlaubnis, die Stadt aufzubauen. Als Esra öffentlich vorliest, weint das Volk und feiert dann.
+Der Schriftgelehrte Esra zieht von Babylon nach Jerusalem, um Gottes Weisung zu lehren. Nehemia bekommt vom Perserkönig die Erlaubnis, die Stadt aufzubauen. Als Esra öffentlich vorliest, weint das Volk und feiert dann.
 
 - **Damals:** Juda gehörte zum Perserreich. Für Reise, Briefe und Bauholz brauchte es den König Artaxerxes. Beim Vorlesen erklärten Leviten den Text (Neh 8,7–8). Vielleicht übersetzten sie auch, denn im Alltag verbreitete sich das Aramäische.
 - **Heute:** Nach Kriegen entstehen neben Häusern und Brücken auch Schulen, Archive und Gesetze neu. Hier teilen sich das zwei Menschen: Der eine baut Mauern, der andere liest vor.
@@ -10394,7 +10394,7 @@ Eine Frau hört ihren Geliebten über die Hügel kommen. Er ruft sie hinaus in d
 - **Mehr dazu:** Hld 3,1–4: Nachts läuft sie durch die Stadt, fragt die Wächter, findet ihn und lässt ihn nicht mehr los.
 - **Mehr dazu:** 1Mo 29,9–20: Jakob arbeitet sieben Jahre für Rahel. Sie kommen ihm vor wie ein paar Tage.
 - **Mehr dazu:** 1Kor 13,4–7: Paulus beschreibt die Liebe fast nur mit dem, was sie tut und was sie lässt.
-- **Mehr dazu:** Hos 2,16–22: Gott wirbt um Israel wie ein Verliebter. Er lockt es in die Wüste und redet ihm zu Herzen.
+- **Mehr dazu:** Hos 2,16–22: Gott wirbt um Israel wie ein Verliebter. Er lockt es in die Wüste und redet ihm freundlich zu.
 
 #### Jung sein, alt werden
 
@@ -10601,7 +10601,7 @@ Wer zu Christus Jesus gehört, wird nicht mehr verurteilt, schreibt Paulus. Gott
 - **Zum Mitnehmen:** Der Geist selbst bezeugt zusammen mit unserem Geist, dass wir Kinder Gottes sind. (Paulus an die Gemeinde in Rom, Röm 8,16)
 - **Mehr dazu:** Gal 5,22–25: Paulus nennt neun Dinge, die wie Früchte wachsen, wo Gottes Geist wirkt. Freude kommt gleich an zweiter Stelle.
 - **Mehr dazu:** Mk 14,32–42: Auch Jesus ruft Abba, in der Nacht vor seinem Tod. Er hat Angst, und seine Freunde schlafen.
-- **Mehr dazu:** Hes 37,1–14: Ein Tal voller trockener Knochen, das ist Israel ohne Hoffnung. Da schickt Gott seinen Atem hinein.
+- **Mehr dazu:** Hes 37,1–14: Eine Ebene voller vertrockneter Knochen, das ist Israel ohne Hoffnung. Da schickt Gott seinen Atem hinein.
 - **Mehr dazu:** 2Kor 3,1–6: Paulus braucht kein Empfehlungsschreiben. Unser Brief seid ihr, sagt er, mit Gottes Geist geschrieben statt mit Tinte.
 
 #### Nichts kann trennen
@@ -10637,7 +10637,7 @@ Um sein Volk Israel ist Paulus voller Schmerz. Hat Gott es verstossen? Nein, sch
 - **Zum Mitnehmen:** Gott bereut seine Gaben nicht, und er nimmt seinen Ruf nicht zurück. (Paulus über das Volk Israel, Röm 11,29)
 - **Mehr dazu:** 1Kön 19,9–18: Elija meint, er sei der Letzte. Gott weiss von siebentausend anderen, kündigt aber auch blutige Kämpfe an.
 - **Mehr dazu:** Jer 31,35–37: Solange Sonne, Mond und Sterne ihre Ordnung haben, bleibt Israel sein Volk, verspricht Gott.
-- **Mehr dazu:** Hos 14,5–9: Gott will für Israel sein wie Tau. Dann blüht es und wird prächtig wie ein Ölbaum.
+- **Mehr dazu:** Hos 14,5–9: Gott will für Israel sein wie Tau. Dann blüht es und wird prächtig wie ein Olivenbaum.
 - **Mehr dazu:** Jes 49,13–18: Gott hat mich vergessen, klagt Zion. Und Gott fragt zurück, ob eine Mutter ihr Kind vergessen kann.
 
 #### Gottesdienst im Alltag
@@ -10870,7 +10870,7 @@ Johannes sieht einen Thron im Himmel, umgeben von vier Wesen und vierundzwanzig 
 - **Zeichen:** regenbogen, buch, schaf
 - **Rate-Frage:** Johannes sieht in einer Vision ein versiegeltes Buch, und niemand kann es öffnen. Was macht er da? _Er weint heftig, bis ihn einer der Ältesten tröstet._ (Offb 5,3–5)
 - **Zum Mitnehmen:** Dem, der auf dem Thron sitzt, und dem Lamm gehören Lobpreis, Ehre, Herrlichkeit und Macht in alle Ewigkeit! (alle Geschöpfe in der Vision von Johannes, Offb 5,13)
-- **Mehr dazu:** Jes 6,1–8: Auch Jesaja sieht einen Thron. Die Türschwellen beben, und am Schluss sagt er: Schick mich.
+- **Mehr dazu:** Jes 6,1–8: Auch Jesaja sieht einen Thron. Die Türschwellen beben, und am Schluss sagt er: Sende mich.
 - **Mehr dazu:** Hes 1,4–21: Vier Wesen mit je vier Gesichtern, dazu Räder voller Augen. Hesekiel ringt um Worte.
 - **Mehr dazu:** Joh 1,35–39: Johannes der Täufer nennt Jesus das Lamm Gottes. Zwei gehen Jesus nach und bleiben einen Tag.
 - **Mehr dazu:** Jes 29,11–12: Einer kann das Buch nicht lesen, weil es versiegelt ist. Der andere kann überhaupt nicht lesen.
@@ -10887,7 +10887,7 @@ Johannes hört eine Zahl: 144 000 aus den Stämmen Israels werden mit einem Sieg
 - **Zeichen:** wind, palme, brunnen
 - **Rate-Frage:** «Wer sind diese Leute in den weissen Kleidern?» Johannes wird das im Himmel gefragt. Was antwortet er? _«Mein Herr, das weisst du.» Da erklärt es der Älteste selbst._ (Offb 7,13–14)
 - **Zum Mitnehmen:** Das Lamm mitten auf dem Thron wird ihr Hirt sein und sie zu den Quellen führen, zum Wasser des Lebens. (ein Ältester über die Menschen in Weiss, Offb 7,17)
-- **Mehr dazu:** Jes 49,8–13: Gott führt sein Volk nach Hause, an Wasserquellen vorbei, und die Berge sollen jubeln.
+- **Mehr dazu:** Jes 49,8–13: Gott führt sein Volk nach Hause und zu Wasserquellen, und die Berge sollen jubeln.
 - **Mehr dazu:** Ps 23,1–6: Hier ist Gott der Hirt. Er führt ans Wasser, durchs dunkle Tal und an einen gedeckten Tisch.
 - **Mehr dazu:** 3Mo 23,39–43: Israel feiert sieben Tage mit Palmzweigen und wohnt in Hütten, wie nach dem Auszug aus Ägypten.
 - **Mehr dazu:** Apg 2,5–13: Menschen aus vielen Ländern hören plötzlich ihre eigene Sprache. Einige spotten, die Redner seien betrunken.
@@ -10943,4 +10943,4 @@ Am Anfang steht der Baum des Lebens im Garten, und Gott versperrt den Weg dorthi
 - **Mehr dazu:** Hebr 11,8–10: Abraham lebt in Zelten und wartet auf eine Stadt, die Gott selbst entworfen hat.
 - **Mehr dazu:** Jes 25,6–9: Gott deckt allen Völkern den Tisch mit bestem Wein und wischt die Tränen von jedem Gesicht.
 - **Mehr dazu:** Joh 20,11–18: Maria weint am Grab und hält Jesus für den Gärtner, bis er ihren Namen sagt.
-- **Mehr dazu:** Jes 11,1–9: Ein kleines Kind führt Kalb und Löwe miteinander, und niemand tut jemandem etwas.
+- **Mehr dazu:** Jes 11,1–9: Ein kleiner Junge führt Kalb und Löwe miteinander, und niemand tut jemandem etwas.

@@ -2650,7 +2650,7 @@
    "name": "Jojachin",
    "amt": "König (Juda)",
    "zeit": "Juda allein",
-   "text": "Er wird nach Babel gebracht und später begnadigt.",
+   "text": "Er wird nach Babylon gebracht und später begnadigt.",
    "stellen": [
     {
      "text": "2Kön 24,8–17",
@@ -2769,7 +2769,7 @@
    "name": "Gedalja",
    "amt": "Statthalter",
    "zeit": "Exil",
-   "text": "Babel setzt ihn über die Zurückgebliebenen.",
+   "text": "Babylon setzt ihn über die Zurückgebliebenen.",
    "stellen": [
     {
      "text": "2Kön 25,22–26",
@@ -2835,7 +2835,7 @@
   {
    "id": "P-132",
    "name": "Daniel",
-   "amt": "am Hof in Babel",
+   "amt": "am Hof in Babylon",
    "zeit": "Exil",
    "text": "Als junger Mann muss er nach Babylon an den Hof. Gott zeigt ihm, was Träume bedeuten. Er betet weiter, obwohl es verboten ist, und muss zu den Löwen. Gott beschützt ihn.",
    "hinweis": "In Dan 6,25 lässt der König die Ankläger zu den Löwen werfen, mit ihren Frauen und Kindern.",
@@ -3813,7 +3813,7 @@
   {
    "id": "H-036",
    "name": "Merodach-Baladan",
-   "volk": "Babel",
+   "volk": "Babylon",
    "zeit": "Juda allein",
    "stellen": [
     {
@@ -3863,7 +3863,7 @@
   {
    "id": "H-039",
    "name": "Nebukadnezzar",
-   "volk": "Babel",
+   "volk": "Babylon",
    "zeit": "Juda allein",
    "stellen": [
     {
@@ -3879,7 +3879,7 @@
      "usfm": "DAN.1.1-DAN.4.37"
     }
    ],
-   "text": "Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babel."
+   "text": "Er erobert Jerusalem. Der Tempel wird verbrannt, und viele Menschen müssen nach Babylon."
   },
   {
    "id": "H-040",
@@ -3896,7 +3896,7 @@
   {
    "id": "H-041",
    "name": "Ewil-Merodach",
-   "volk": "Babel",
+   "volk": "Babylon",
    "zeit": "Exil",
    "stellen": [
     {
@@ -3913,7 +3913,7 @@
   {
    "id": "H-042",
    "name": "Belschazzar",
-   "volk": "Babel",
+   "volk": "Babylon",
    "zeit": "Exil",
    "stellen": [
     {
@@ -3935,7 +3935,7 @@
   {
    "id": "H-043",
    "name": "Darius der Meder",
-   "volk": "Babel",
+   "volk": "Babylon",
    "zeit": "Exil",
    "stellen": [
     {

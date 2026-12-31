@@ -72,7 +72,7 @@ Der Tempel ist zerstört. Viele Menschen aus Juda müssen in Babylon leben, weit
 
 - **Und sonst in der Welt:** Tontafeln aus Babylon verzeichnen Öl für den gefangenen König Jojachin und seine Söhne.
 - **Was offen ist:** Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon 597 v. Chr. führte Babylon König Jojachin und Tausende weg. Wann das Buch Daniel geschrieben wurde, ist umstritten.
-- **Hier einsteigen:** Daniel am Hof von Babel (Alter 5, `L-1KI1-08`), Daniel in der Löwengrube (Alter 5, `L-1KI1-11`), Das Feld voller Knochen (Alter 14, `L-2YT3-10`)
+- **Hier einsteigen:** Daniel am Hof von Babylon (Alter 5, `L-1KI1-08`), Daniel in der Löwengrube (Alter 5, `L-1KI1-11`), Das Feld voller Knochen (Alter 14, `L-2YT3-10`)
 
 ## 8. Zurück nach Hause
 
