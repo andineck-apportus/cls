@@ -6,7 +6,7 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 **Neu hier?** [AGENTS.md](AGENTS.md) sagt auf einer Seite, was feststeht und wie wir arbeiten. [OFFEN.md](docs/OFFEN.md) sagt, was noch zu tun ist, auch für den Wechsel auf clslife.org.
 
-**Stand 1.1.2027:** Alle Inhalte sind in sieben Fachrollen geprüft und überarbeitet, danach nochmals auf Zeitgeist und Politik und aus fünf kirchlichen Sichten gelesen, alles von einer KI, nicht von Personen. Von der Website gibt es einen Entwurf mit Startseite, Leseplan, Lesepfaden, Entdecken, Raten, Abdeckung der Bibel und dem Bereich «Welt» (Zeit, Karten, Personen, Bücher, Feste, Altes Testament im Neuen), dazu einer Seite über [Level Bible](https://levelbible.pages.dev) und [Zakkai](https://zakkai.andineck.workers.dev) (`werkzeug/projekte.py`). Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht. Menschen können jetzt direkt auf der Seite mitlesen und Rückmeldungen geben, ohne Konto und ohne Mail: [MITLESEN.md](docs/MITLESEN.md) sagt, wie es geht, die [Prüfaufträge](docs/PRUEFAUFTRAEGE.md) sagen, worauf es ankommt. Was entschieden wurde und warum, steht in [ENTSCHEIDE.md](docs/ENTSCHEIDE.md), was Kinder je Alter brauchen, in [KINDER.md](docs/KINDER.md).
+**Stand 1.1.2027:** Alle Inhalte sind in sieben Fachrollen geprüft und überarbeitet, danach nochmals auf Zeitgeist und Politik und aus fünf kirchlichen Sichten gelesen, alles von einer KI, nicht von Personen. Von der Website gibt es einen Entwurf mit Startseite, Leseplan, Lesepfaden, Entdecken, Raten, Abdeckung der Bibel und dem Bereich «Welt» (Zeit, Karten, Personen, Bücher, Feste, Altes Testament im Neuen), dazu einer Seite über [Level Bible](https://levelbible.app) und [Zakkai](https://zakkai.app) (`werkzeug/projekte.py`). Er steht seit dem 1.1.2027 auf https://clslife.org, gesperrt für Suchmaschinen. Menschen können jetzt direkt auf der Seite mitlesen und Rückmeldungen geben, ohne Konto und ohne Mail: [MITLESEN.md](docs/MITLESEN.md) sagt, wie es geht, die [Prüfaufträge](docs/PRUEFAUFTRAEGE.md) sagen, worauf es ankommt. Was entschieden wurde und warum, steht in [ENTSCHEIDE.md](docs/ENTSCHEIDE.md), was Kinder je Alter brauchen, in [KINDER.md](docs/KINDER.md).
 
 ## Inhalte
 
@@ -65,13 +65,7 @@ Danach ist der Entwurf unter `http://localhost:8791` zu sehen. Vor dem Aufschalt
 python3 -B werkzeug/links.py
 ```
 
-Jeder Push nach `main` wird von GitHub geprüft, gebaut und ins Cloudflare-Konto CLS ausgeliefert, nach demselben Muster wie Level Bible und Zakkai ([deploy.yml](.github/workflows/deploy.yml)): https://clslife.cls-622.workers.dev, gesperrt für Suchmaschinen.
-
-Bis `clslife.org` umgestellt ist, die bisherige Vorschau von Hand aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx wrangler@4 login`; Einstellungen in `wrangler.jsonc`):
-
-```bash
-npx --yes wrangler@4 deploy
-```
+Jeder Push nach `main` wird von GitHub geprüft, gebaut und ins Cloudflare-Konto CLS ausgeliefert, nach demselben Muster wie Level Bible und Zakkai ([deploy.yml](.github/workflows/deploy.yml)): https://clslife.org, gesperrt für Suchmaschinen.
 
 Seit den Rückmeldungen gehört ein kleiner Server dazu (`server/`). Der einfache Python-Server oben zeigt darum alle Seiten, aber keine Rückmeldungen. Wie man auch diese lokal ausprobiert, steht in [MITLESEN.md](docs/MITLESEN.md).
 

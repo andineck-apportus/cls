@@ -2,7 +2,7 @@
 Was hier steht, ist in den beiden Projekten belegt: Level Bible in LIZENZEN.md und docs/SCHNITTSTELLE.md, Zakkai in README.md und docs/VISION.md. Ändert sich dort etwas, hier nachführen"""
 from html import escape as h
 import levelbible as LB, plan as PL
-LEVEL, ZAKKAI, CC0 = 'https://levelbible.pages.dev/', 'https://zakkai.andineck.workers.dev/', 'https://creativecommons.org/publicdomain/zero/1.0/deed.de'
+LEVEL, ZAKKAI, CC0 = 'https://levelbible.app/', 'https://zakkai.app/', 'https://creativecommons.org/publicdomain/zero/1.0/deed.de'
 DOKU = 'https://github.com/andineck-apportus/bible-app/blob/main/'
 VERS = ('LUK', 19, 5)   # «Zachäus, komm schnell herunter!» Derselbe Vers zeigt beide Sprachen und führt zu Zakkai
 def vers(sprache):

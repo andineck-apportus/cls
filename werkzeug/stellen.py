@@ -58,7 +58,7 @@ def finde(t):
 # ---- Links
 def levelbible(b):
     """«GEN.1.31» → Ansicht des Verses, «GEN.1.26-GEN.1.31» → Lesen ab Vers 26, ab Vers 1 → das Kapitel. Gleich verlinkt das Fenster von Level Bible"""
-    k, c, v = b.split(' ')[0].split('-')[0].split('.'); return f"https://levelbible.pages.dev/#/{k}/{c}" + (f'/{v}' if not re.search('[ -]', b) else f',{v}' if v != '1' else '')
+    k, c, v = b.split(' ')[0].split('-')[0].split('.'); return f"https://levelbible.app/#/{k}/{c}" + (f'/{v}' if not re.search('[ -]', b) else f',{v}' if v != '1' else '')
 def adresse(k, z):
     """Wohin der Link ohne Skript führt: immer zu Level Bible"""
     return levelbible(ziel(k, z))

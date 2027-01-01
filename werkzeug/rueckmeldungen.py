@@ -10,17 +10,20 @@ Mit --lokal gilt alles für die Datenbank von «wrangler dev» auf diesem Comput
 import datetime, html, json, os, pathlib, re, secrets, subprocess, sys, tempfile
 import mitlesen as ML
 W = pathlib.Path(__file__).resolve().parent.parent; P = W / 'privat'; DB = 'clslife-mitlesen'
-ADRESSE = 'https://clslife.andineck.workers.dev/'
+ADRESSE = 'https://clslife.org/'
 ZEICHEN = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'   # ohne I, L, O, 0 und 1, die man leicht verwechselt
 STAND = ('uebernommen', 'teilweise', 'nicht')
 q = lambda t: "'" + str(t).replace("'", "''") + "'"
+def konto():
+    """Kennung des Cloudflare-Kontos CLS aus privat/cloudflare-konto.txt: Sie gehört nicht ins öffentliche Repository, und wrangler fragt sonst bei mehreren Konten nach"""
+    f = P / 'cloudflare-konto.txt'; return {'CLOUDFLARE_ACCOUNT_ID': f.read_text(encoding='utf-8').strip()} if f.exists() else {}
 def sql(befehl, lokal):
     """Führt SQL über wrangler aus, mit der Anmeldung dieses Computers. Die Datei vermeidet Probleme mit Anführungszeichen in der Shell."""
     with tempfile.NamedTemporaryFile('w', suffix='.sql', delete=False, encoding='utf-8') as f: f.write(befehl)
     try:
         lesen = befehl.lstrip().upper().startswith('SELECT')   # nur --command gibt bei der entfernten Datenbank Zeilen zurück
         r = subprocess.run(['npx', '--yes', 'wrangler@4', 'd1', 'execute', DB, '--local' if lokal else '--remote', '--json', '--yes', *(['--command', befehl] if lesen else ['--file', f.name])],
-                           cwd=W, capture_output=True, text=True, env={**os.environ, 'WRANGLER_SEND_METRICS': 'false', 'WRANGLER_HIDE_BANNER': 'true'})
+                           cwd=W, capture_output=True, text=True, env={**os.environ, **konto(), 'WRANGLER_SEND_METRICS': 'false', 'WRANGLER_HIDE_BANNER': 'true'})
     finally: os.unlink(f.name)
     if r.returncode: sys.exit('Die Datenbank hat nicht geantwortet:\n' + (r.stderr or r.stdout)[-1500:])
     t = r.stdout; return json.loads(t[t.index('['):])[0].get('results', [])

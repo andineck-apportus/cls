@@ -3,6 +3,9 @@
   "name": "clslife",
   "compatibility_date": "2026-12-17",
   "main": "server/index.js",
+  "routes": [{ "pattern": "clslife.org", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "dist",
     "binding": "ASSETS",

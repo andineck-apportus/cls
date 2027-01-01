@@ -2,7 +2,7 @@
 
 Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Grundregel G10). Alle sieben Aufträge hat am 29.12.2026 eine KI in der jeweiligen Rolle ausgeführt ([Ergebnis](PRUEFUNG.md#ergebnis-der-sechsten-prüfung)). Eine echte Person ersetzt das nicht. Findet sich jemand, geht es ohne Mail: Die Person bekommt einen persönlichen Link, sieht dort die Kurzfassung ihres Auftrags und schreibt ihre Rückmeldung direkt auf der Seite ([MITLESEN.md](MITLESEN.md)).
 
-**Vorschau:** https://clslife.andineck.workers.dev
+**Website:** https://clslife.org
 
 ## Für alle
 
@@ -16,7 +16,7 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Gru
 
 **Wer:** zwei Personen aus verschiedenen Kirchen, die nicht mitgearbeitet haben. Am besten kennt eine das Alte und eine das Neue Testament besonders gut.
 
-**Bitte lesen:** [Die Bibel in elf Schritten](https://clslife.andineck.workers.dev/welt/zeit/), [die 66 Bücher](https://clslife.andineck.workers.dev/welt/buecher/), die Karte [Israel kommt ins Land](https://clslife.andineck.workers.dev/welt/karten/israel-kommt-ins-land/), im [Leseplan](https://clslife.andineck.workers.dev/leseplan/) eine Reihe für Kleine und eine für Jugendliche nach Wahl, dazu «Verschieden verstanden» am Schluss eines [Lesepfads](https://clslife.andineck.workers.dev/lesepfade/).
+**Bitte lesen:** [Die Bibel in elf Schritten](https://clslife.org/welt/zeit/), [die 66 Bücher](https://clslife.org/welt/buecher/), die Karte [Israel kommt ins Land](https://clslife.org/welt/karten/israel-kommt-ins-land/), im [Leseplan](https://clslife.org/leseplan/) eine Reihe für Kleine und eine für Jugendliche nach Wahl, dazu «Verschieden verstanden» am Schluss eines [Lesepfads](https://clslife.org/lesepfade/).
 
 1. Steht das so im Text? Wo geben wir eine Deutung als Tatsache aus?
 2. Fehlt etwas, das die Aussage verändert? Verschweigen wir Schweres?
@@ -28,7 +28,7 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Gru
 
 **Wer:** eine jüdische Person, die mit den Festen und der Tora lebt.
 
-**Bitte lesen:** [die Feste](https://clslife.andineck.workers.dev/welt/feste/), [Alte Worte, neu gehört](https://clslife.andineck.workers.dev/welt/alt-im-neuen/), in den [elf Schritten](https://clslife.andineck.workers.dev/welt/zeit/) die Schritte 2 bis 9.
+**Bitte lesen:** [die Feste](https://clslife.org/welt/feste/), [Alte Worte, neu gehört](https://clslife.org/welt/alt-im-neuen/), in den [elf Schritten](https://clslife.org/welt/zeit/) die Schritte 2 bis 9.
 
 1. Stimmt, was bei «Heute» über das Feiern steht? Wo würdest du es anders sagen?
 2. Kommt das Judentum als lebendig vor oder nur als Vorgeschichte?
@@ -39,7 +39,7 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Gru
 
 **Wer:** jemand mit Fachwissen über den alten Orient oder das Römische Reich.
 
-**Bitte lesen:** in den [elf Schritten](https://clslife.andineck.workers.dev/welt/zeit/) die Jahreszahlen, «Und sonst in der Welt» und «Was offen ist», drei [Karten](https://clslife.andineck.workers.dev/welt/karten/) nach Wahl, im Leseplan ein paar Einträge «Damals». Welche Quellen wir benutzt haben, steht in [QUELLEN.md](../QUELLEN.md).
+**Bitte lesen:** in den [elf Schritten](https://clslife.org/welt/zeit/) die Jahreszahlen, «Und sonst in der Welt» und «Was offen ist», drei [Karten](https://clslife.org/welt/karten/) nach Wahl, im Leseplan ein paar Einträge «Damals». Welche Quellen wir benutzt haben, steht in [QUELLEN.md](../QUELLEN.md).
 
 1. Was gilt heute als überholt?
 2. Wo klingen wir sicherer, als man sein kann? Wo zu vorsichtig?
@@ -49,7 +49,7 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Gru
 
 **Wer:** jemand, der mit Kindern oder Jugendlichen biblische Geschichten erzählt, in der Schule, in der Kirche oder an der Hochschule.
 
-**Bitte lesen:** im [Leseplan](https://clslife.andineck.workers.dev/leseplan/) je eine Reihe für 5, 8 und 13 Jahre, dazu [Raten](https://clslife.andineck.workers.dev/raten/) und unsere [Analyse, was Kinder brauchen](KINDER.md).
+**Bitte lesen:** im [Leseplan](https://clslife.org/leseplan/) je eine Reihe für 5, 8 und 13 Jahre, dazu [Raten](https://clslife.org/raten/) und unsere [Analyse, was Kinder brauchen](KINDER.md).
 
 1. Passt es zum Alter? Was ist zu früh, was zu brav?
 2. Sind die Fragen echte Fragen? Bleiben Kinder frei, anders zu denken?
@@ -61,7 +61,7 @@ Bis jetzt haben Rollen geprüft, keine Personen ([PRUEFUNG.md](PRUEFUNG.md), Gru
 
 **Wer:** Eltern, Grosseltern, Patinnen und Paten mit Kindern zwischen 0 und 12 Jahren. Vorwissen braucht es keines.
 
-**Bitte ausprobieren:** An drei Abenden je einen Abschnitt für das Alter deines Kindes aus dem [Leseplan](https://clslife.andineck.workers.dev/leseplan/), und einmal am Tisch [Raten](https://clslife.andineck.workers.dev/raten/).
+**Bitte ausprobieren:** An drei Abenden je einen Abschnitt für das Alter deines Kindes aus dem [Leseplan](https://clslife.org/leseplan/), und einmal am Tisch [Raten](https://clslife.org/raten/).
 
 1. Hat es Spass gemacht? Woran hast du es gemerkt?
 2. Wann war dein Kind weg, bei welchem Satz? Wann ganz dabei?
@@ -75,7 +75,7 @@ Schreib bitte nichts auf, woran man dein Kind erkennt. Das Alter genügt.
 
 **Wer:** 13 bis 16 Jahre, gern auch mit wenig Lust auf Bibel.
 
-**Bitte ausprobieren:** einen der kurzen [Lesepfade](https://clslife.andineck.workers.dev/lesepfade/), der dich etwas angeht, und einen Abschnitt für dein Alter.
+**Bitte ausprobieren:** einen der kurzen [Lesepfade](https://clslife.org/lesepfade/), der dich etwas angeht, und einen Abschnitt für dein Alter.
 
 1. Wo hättest du weggeklickt?
 2. Was klingt nach Erwachsenen, die jung klingen wollen?
@@ -86,7 +86,7 @@ Schreib bitte nichts auf, woran man dein Kind erkennt. Das Alter genügt.
 
 **Wer:** neugierig genügt. Du musst nichts glauben und nichts wissen.
 
-**Bitte ausprobieren:** Öffne die [Startseite](https://clslife.andineck.workers.dev) und geh dorthin, wohin es dich zieht. Nach fünf Minuten hörst du auf.
+**Bitte ausprobieren:** Öffne die [Startseite](https://clslife.org) und geh dorthin, wohin es dich zieht. Nach fünf Minuten hörst du auf.
 
 1. Erzähl in zwei Sätzen, worum es auf dieser Website geht.
 2. Wo bist du gelandet, und wo wusstest du nicht weiter?

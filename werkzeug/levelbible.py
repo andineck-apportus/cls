@@ -1,8 +1,8 @@
-"""Holt Bibeltext und Verszählung aus Level Bible, über die Textschnittstelle für andere Programme (Anleitung: https://levelbible.pages.dev/api/v1/).
+"""Holt Bibeltext und Verszählung aus Level Bible, über die Textschnittstelle für andere Programme (Anleitung: https://levelbible.app/api/v1/).
 Was geholt ist, liegt eine Stunde in .cache/ (nicht im Git), damit Bauen und Prüfen denselben Stand sehen. Ohne Netz gilt der letzte Stand.
 Neu holen: python3 werkzeug/levelbible.py"""
 import concurrent.futures, functools, json, pathlib, sys, time, urllib.request
-ADRESSE = 'https://levelbible.pages.dev/api/v1/'; LAGER = pathlib.Path(__file__).resolve().parent.parent / '.cache/levelbible'
+ADRESSE = 'https://levelbible.app/api/v1/'; LAGER = pathlib.Path(__file__).resolve().parent.parent / '.cache/levelbible'
 def _netz(pfad):
     with urllib.request.urlopen(urllib.request.Request(ADRESSE + pfad, headers={'User-Agent': 'bibeltext/1'}), timeout=30) as r: b = r.read()
     json.loads(b); p = LAGER / pfad; p.parent.mkdir(parents=True, exist_ok=True); neu = p.with_suffix('.neu'); neu.write_bytes(b); neu.replace(p)
