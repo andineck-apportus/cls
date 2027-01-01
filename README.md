@@ -65,7 +65,9 @@ Danach ist der Entwurf unter `http://localhost:8791` zu sehen. Vor dem Aufschalt
 python3 -B werkzeug/links.py
 ```
 
-Vorschau aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx wrangler@4 login`; Einstellungen in `wrangler.jsonc`):
+Jeder Push nach `main` wird von GitHub geprüft, gebaut und ins Cloudflare-Konto CLS ausgeliefert, nach demselben Muster wie Level Bible und Zakkai ([deploy.yml](.github/workflows/deploy.yml)): https://clslife.cls-622.workers.dev, gesperrt für Suchmaschinen.
+
+Bis `clslife.org` umgestellt ist, die bisherige Vorschau von Hand aktualisieren (nach dem Bauen, mit Anmeldung bei Cloudflare über `npx wrangler@4 login`; Einstellungen in `wrangler.jsonc`):
 
 ```bash
 npx --yes wrangler@4 deploy

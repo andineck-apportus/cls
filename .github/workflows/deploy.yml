@@ -1,0 +1,53 @@
+# Prüft und baut bei jedem Pull Request und jedem Push. Was auf main kommt, geht zusätzlich als Worker ins Cloudflare-Konto CLS.
+# Level Bible und Zakkai werden nach demselben Muster ausgeliefert: GitHub Actions baut, «wrangler deploy» lädt hoch, wrangler.jsonc sagt was.
+# Geheimnisse im Repository (Settings → Secrets and variables → Actions), nie in Dateien oder Ausgaben, beides ist hier öffentlich:
+#   CLS_CLOUDFLARE_API_TOKEN    Token «GitHub Deploy» des Kontos CLS
+#   CLS_CLOUDFLARE_ACCOUNT_ID   Kennung dieses Kontos
+name: pruefen-bauen-ausliefern
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }} # eine begonnene Auslieferung läuft zu Ende
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7 # ältere Versionen können dieses Repository nicht lesen, es ist im Format SHA-256
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - name: Ansicht, Prüfung, Bau und Linkprüfung
+        run: |
+          python3 -B werkzeug/ansicht.py
+          python3 -B werkzeug/pruefen.py
+          python3 -B werkzeug/website.py
+          python3 -B werkzeug/links.py
+      - name: Datenbank für Rückmeldungen anlegen und nachführen
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLS_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLS_CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          # Angelegt wird sie nur beim ersten Mal; die Daten bleiben in der EU (docs/MITLESEN.md)
+          npx --yes wrangler@4 d1 info clslife-mitlesen > /dev/null 2>&1 || npx --yes wrangler@4 d1 create clslife-mitlesen --jurisdiction eu > /dev/null
+          npx --yes wrangler@4 d1 migrations apply clslife-mitlesen --remote
+      - name: Ausliefern
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLS_CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLS_CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@4 deploy

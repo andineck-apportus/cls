@@ -4,7 +4,7 @@ Stand 1.1.2027. Wer etwas erledigt, streicht es hier und hält den Entscheid in 
 
 ## Vor dem Wechsel auf clslife.org
 
-Der Wechsel geschieht erst auf Auftrag des Herausgebers. Stand der Domains: `clslife.org` ist registriert und empfängt Mails, die Adresse im Browser zeigt aber noch nicht auf diese Website. Unter `cls4all.ch` läuft die bisherige Website.
+Der Wechsel geschieht erst auf Auftrag des Herausgebers. **Vorbereitet am 1.1.2027:** Die Website wird im Cloudflare-Konto CLS ausgeliefert, und die DNS-Zone `clslife.org` liegt dort bereit, mit allen Einträgen für Mails (Schritt 3). Umgestellt sind die Nameserver noch nicht. Beim Wechsel auch die Einladungen aus der bisherigen Datenbank übernehmen. Stand der Domains: `clslife.org` ist registriert und empfängt Mails, die Adresse im Browser zeigt aber noch nicht auf diese Website. Unter `cls4all.ch` läuft die bisherige Website.
 
 1. **Auf echten Geräten testen:** Smartphone, Safari, Firefox, Bildschirmleser. Bisher nur in Chromium am Computer geprüft, auch in schmaler Ansicht.
 2. **Rückmelden testen:** Knopf und Antippen eines Satzes zusammen mit dem Fenster für Bibelstellen. Das ist im Browser noch nicht ausprobiert.

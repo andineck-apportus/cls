@@ -47,7 +47,7 @@ python3 -B werkzeug/ansicht.py && python3 -B werkzeug/pruefen.py && python3 -B w
 ```
 
 7. Das Ergebnis im Browser ansehen, hell und dunkel, schmal (390 px) und breit. Bei Änderungen an JavaScript zuerst `node --check`.
-8. Committen, nach `main` pushen, Vorschau aktualisieren und ein paar geänderte Seiten mit `dist/` vergleichen:
+8. Committen und nach `main` pushen. GitHub prüft, baut und liefert ins Cloudflare-Konto CLS aus ([deploy.yml](.github/workflows/deploy.yml)): https://clslife.cls-622.workers.dev. Bis `clslife.org` umgestellt ist, dazu die bisherige Vorschau von Hand aktualisieren, denn ihre Adresse haben die Mitlesenden. Danach ein paar geänderte Seiten mit `dist/` vergleichen:
 
 ```bash
 npx --yes wrangler@4 deploy
@@ -63,7 +63,7 @@ npx --yes wrangler@4 deploy
 - Nur Python 3.9 oder neuer, keine Pakete. Der Bau dauert rund 15 Sekunden und ergibt über 900 Seiten.
 - Beim Bauen und Prüfen holt `werkzeug/levelbible.py` den Bibeltext aus dem Netz und behält ihn eine Stunde. Meldet es «nicht erreichbar», gilt der letzte geholte Stand.
 - Bricht `website.py` bei einer Bibelstelle ab, fehlt im Satz das Buch. Es dazuschreiben.
-- Cloudflare: Worker `clslife`, Datenbank `clslife-mitlesen`. Im selben Konto liegen andere Projekte, die nicht hierher gehören.
+- Cloudflare: Worker `clslife`, Datenbank `clslife-mitlesen`. Beides gibt es zweimal: im Konto CLS (ausgeliefert von GitHub, künftig `clslife.org`) und bis zur Umstellung im bisherigen Konto des Herausgebers (Vorschau). Die Rückmeldungen der Mitlesenden liegen bis dahin im bisherigen Konto. In beiden Konten liegen andere Projekte, die nicht hierher gehören.
 - Schweizer Rechtschreibung, «ss» statt «ß», Anführungszeichen «…».
 
 ## Dieses Repository ist öffentlich
