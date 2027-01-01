@@ -45,7 +45,7 @@ def seite(pfad, titel, inhalt, aktiv='', beschreibung='', kopf=''):
     t = f'''<!doctype html>
 <html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(titel)}</title>
 <meta name="description" content="{h(beschreibung or 'Geschichten der Bibel zum Lesen, Raten und Weiterdenken, für jedes Alter und ohne Vorwissen.')}"><meta name="robots" content="noindex"><meta name="theme-color" content="#cd0067"><script>{ANSICHT}</script>
-<link rel="icon" href="{r}zeichen.svg" type="image/svg+xml"><link rel="stylesheet" href="{r}stil.css"></head><body>
+<link rel="icon" href="{r}zeichen.svg" type="image/svg+xml"><link rel="manifest" href="{r}app.webmanifest"><link rel="apple-touch-icon" href="{r}apple-touch-icon.png"><link rel="stylesheet" href="{r}stil.css"></head><body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
 <div class="feld"><header class="kopf"><div class="innen"><a class="marke" href="{r or './'}" aria-label="CLS, zur Startseite">{ZEICHEN}<span>Christliche<br>Lebensschulung</span></a><nav aria-label="Hauptmenü">{nav}</nav>{KNOPF}</div></header>
 {kopf}</div>
@@ -61,7 +61,7 @@ def bauen():
     if Z.exists(): shutil.rmtree(Z)
     Z.mkdir(); shutil.copytree(Q / 'schriften', Z / 'schriften')
     F = [k for k in CODE if k not in LB.buecher()]; assert not F, f'In Level Bible fehlen Bücher: {F}'
-    for n in ('stil.css', 'skript.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
+    for n in ('stil.css', 'skript.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg', 'app.webmanifest', 'apple-touch-icon.png', 'zeichen-192.png', 'zeichen-512.png', 'zeichen-maske-512.png'): shutil.copy(Q / n, Z / n)
     (Z / 'zeichensatz.svg').write_text(PL.satz(), encoding='utf-8')
     E = lade('entdecken')['eintraege']; R = lade('leseplan')['reihen']; PF = lade('lesepfade'); KP = lade('kurzpfade')['pfade']; ALTER = sorted({r['alter'] for r in R}); PL.adressen(R, slug)
     for k in KP: k['slug'] = slug(k['titel'])

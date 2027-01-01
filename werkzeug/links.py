@@ -49,5 +49,6 @@ def main():
     fehler += [f'fragen.json {q["u"]}: führt nicht an die richtige Stelle in Level Bible: {b[3]}' for q in F for b in q.get('b', []) if b[3] != ST.levelbible(b[1])]
     fehler += [f'{p.relative_to(D)}: Verweis auf bibleserver.com, der Bibeltext ist immer der von Level Bible' for p in sorted(D.rglob('*')) if p.is_file() and b'bibleserver.com' in p.read_bytes().lower()]
     fehler += [f'fragen.json {q["u"]}: ohne Stelle' for q in F if not q.get('b')] + [f'{b}: kein Text für {x}' for b in sorted(B) for x in text_da(b)]
+    fehler += [f'app.webmanifest: Logo fehlt: {i["src"]}' for i in json.loads((D / 'app.webmanifest').read_text(encoding='utf-8'))['icons'] if not (D / i['src']).exists()]
     print('\n'.join(fehler[:60])); print(f'{len(P)} Seiten, {n} Verweise, {len(B)} verschiedene Bibelstellen, {sum(len(x[2]) for x in S.values())} Links darauf, {len(fehler)} Fehler'); sys.exit(bool(fehler))
 if __name__ == '__main__': main()

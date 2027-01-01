@@ -1,0 +1,16 @@
+{
+  "name": "Christliche Lebensschulung CLS",
+  "short_name": "CLS",
+  "description": "Geschichten der Bibel zum Lesen, Raten und Weiterdenken, für jedes Alter und ohne Vorwissen.",
+  "lang": "de-CH",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#cd0067",
+  "icons": [
+    { "src": "zeichen-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "zeichen-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "zeichen-maske-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
