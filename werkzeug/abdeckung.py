@@ -33,7 +33,7 @@ def zahlen(G, ids=False):
     return f'<ul class="zahlen"{" aria-live=polite" if ids else ""}>' + ''.join(f'<li style="--a:{a:.3f}"><b{f" id=z-{k}p" if ids else ""}>{p}</b><span{f" id=z-{k}" if ids else ""}>{t}</span></li>' for k, p, a, t in Z) + '</ul>'
 def kasten_text(G, r):
     '''Überschrift und Satz neben dem Feld, auf der Startseite und im Leseplan gleich'''
-    assert G['buecher'] == len(BUCH), 'Die Überschrift sagt, dass kein Buch fehlt'
+    assert G['buecher'] == len(BUCH), 'Die Überschrift sagt: aus jedem Buch etwas'
     return f'<div><h2>Aus jedem Buch etwas</h2>{zahlen(G)}<p>So viel kommt im Leseplan vor, von 0 bis 15 Jahren. Gezählt sind die 66 Bücher, die evangelische, katholische und orthodoxe Bibeln gemeinsam haben.</p><p>Jedes Kästchen ist ein Kapitel, gefüllt so weit, wie es vorkommt.</p><p class="knopfzeile"><a class="kn tanne" href="{r}abdeckung/">Alter und Bücher ansehen</a></p></div>'
 def regler(R):
     s = ''; bis = max(r['alter'] for r in R); bei = lambda a: len(menge(X := [x for r in R if r['alter'] <= a for x in r['abschnitte']]) | weiter(X)); voll = bei(bis)
@@ -56,7 +56,7 @@ def seite(R, G, NAME, GRUPPEN, band, buch):
     luecken = ''.join(f'<div><h3>{h(l["titel"])}</h3><p>{h(l["text"])}</p></div>' for l in LUECKEN)
     ganz = [k for k in K if summe(k) == sum(BUCH[k]['verse'])]; T = lambda S: (sum(k in S for k, _ in G['je']), sum(len(BUCH[k]['verse']) for k in S)); (a, av), (n, nv) = T(K[:39]), T(K[39:])
     dicht = f'<h2>Ganz dabei</h2><p class="vor">{len(ganz)} Bücher kommen Vers für Vers vor: {", ".join(NAME[k] for k in ganz[:-1])} und {NAME[ganz[-1]]}. Vom Neuen Testament sind {n} von {nv} Kapiteln dabei, vom Alten {a} von {av}.</p>'
-    return band(f'''{zahlen(G, True)}
+    return band(f'''{zahlen(G, True)}<p class="fein" style="margin-bottom:22px">Gezählt sind die 66 Bücher, die evangelische, katholische und orthodoxe Bibeln gemeinsam haben.</p>
 <div class="sicht nurjs" role="group" aria-label="Was gezählt wird" hidden><button type="button" data-s="mehr" aria-pressed="true">Mit «Mehr dazu»</button><button type="button" data-s="plan" aria-pressed="false">Nur die Lesetexte</button><button type="button" data-s="gelesen" aria-pressed="false">Das haben wir schon gelesen</button></div>
 <p class="vor nurjs" id="z-s" aria-live="polite" hidden></p>
 {LEGENDE}

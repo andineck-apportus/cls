@@ -726,5 +726,5 @@ Johannes sieht in Bildern, wie das Böse tobt und Christus, das Lamm, siegt. Am 
 
 - **Für wen:** Johannes schreibt von der Insel Patmos an sieben Gemeinden.
 - **Hier anfangen:** Eine Menge, die niemand zählen kann (Alter 15): So viele Menschen, dass niemand sie zählen kann. Woher kommen sie alle?
-- **Hinweis:** Kapitel 6 bis 20 machen Angst: Plagen kommen, Menschen sterben. Halt gibt Kapitel 21. Wie man die Bilder deutet und welcher Johannes schreibt, ist umstritten.
+- **Hinweis:** Kapitel 6 bis 20 machen Angst: Plagen kommen, Menschen sterben. Halt gibt Kapitel 21. Wie man die Bilder deutet, ist umstritten.
 - **Rätsel (leicht):** In mir donnert, posaunt und brüllt es fast ohne Pause. Nur einmal ist es im Himmel eine halbe Stunde lang still. (Offb 8,1; Offb 8,5–7; Offb 10,3)

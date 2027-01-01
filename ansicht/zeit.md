@@ -110,7 +110,7 @@ _etwa 30 bis 100 n. Chr._ · `gemeinden`
 An Pfingsten erfüllt Gottes Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Viele lassen sich taufen, beten, brechen zusammen Brot: Gemeinden entstehen. Bald kommen andere Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
 
 - **Und sonst in der Welt:** Im Jahr 70 zerstörten römische Truppen Jerusalem und den Tempel. Das Judentum lebt weiter, in Synagogen und Familien, bis heute.
-- **Was offen ist:** Wann und von wem einzelne Briefe geschrieben wurden, ist zum Teil umstritten.
+- **Was offen ist:** Wann einzelne Briefe geschrieben wurden, weiss man nicht genau.
 - **Hier einsteigen:** Pfingsten (Alter 11, `L-1PT3-07`), Philippus und der Reisende aus Äthiopien (Alter 6, `L-2KI4-07`), Der Schiffbruch (Alter 8, `L-2PR3-10`)
 
 ## Was war zuerst?

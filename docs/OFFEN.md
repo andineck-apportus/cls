@@ -26,8 +26,8 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 ## An den Inhalten
 
 - **Zwei kurze Lesepfade ohne Weg vom Leseplan her:** Zu `K-anfang` und `K-ruhe` führt kein Abschnitt (Feld `lesepfad`), weil keiner gut passt. Die übrigen 28 sind in beide Richtungen verbunden.
-- **Ein Einstieg für Gruppen.** Der Verein will auch Leiterinnen und Leitern Material geben. Heute muss sich eine Gruppe selbst zusammensuchen, was sie braucht. Empfehlung: eine einzige Seite «Mit einer Gruppe», die zu jedem Abschnitt im Leseplan denselben einfachen Ablauf vorschlägt (raten, lesen, etwas daraus machen, Vers mitnehmen), mit zehn erprobten Abschnitten zum Anfangen und einer Druckansicht. Keine fertigen Gruppenstunden (Entscheid 78). Zuerst die Positionierung klären, siehe unten.
-- **Themen für Ältere.** Der Leseplan hört bei 15 auf. Für Eltern, Alleinstehende und ältere Menschen gibt es nur die Lesepfade. Empfehlung: zwei oder drei kurze Lesepfade aus ihrer Sicht, etwa zum Loslassen, zum Alleinsein und zum Älterwerden, im gleichen Aufbau.
+- **Ein Einstieg für Gruppen.** CLS soll auch Gruppen und Gemeinden Material geben. Heute muss sich eine Gruppe selbst zusammensuchen, was sie braucht. Empfehlung: eine einzige Seite «Mit einer Gruppe», die zu jedem Abschnitt im Leseplan denselben einfachen Ablauf vorschlägt (raten, lesen, etwas daraus machen, Vers mitnehmen), mit zehn ausgewählten Abschnitten zum Anfangen und einer Druckansicht. Keine fertigen Gruppenstunden (Entscheid 78). Zuerst die Positionierung klären, siehe unten.
+- **Themen für Erwachsene.** Der Leseplan hört bei 15 auf, danach gibt es nur die Lesepfade. Empfehlung: zwei oder drei kurze Lesepfade aus der Sicht von Erwachsenen, etwa zum Loslassen, zum Alleinsein und zum Älterwerden, im gleichen Aufbau.
 - **Anregungen bei 14 und 15 Jahren abwechseln.** «Schreib auf», «frag jemanden» und «ohne Handy» kommen dort oft vor, bei 10 bis 12 das Kissen und die Sprachnachricht. Empfehlung: bei der nächsten Überarbeitung je Reihe höchstens einmal (Regel 76).
 - **«Entdecken» ist die textlastigste Seite.** Viele Fragen unter «Weiterdenken» sind abstrakt. Empfehlung: nicht neu schreiben, sondern die schwächsten dreissig Texte streichen oder in den Leseplan holen.
 - **«Heute» bei 8 Jahren** endet oft mit «Warum wohl …?». Das klingt nach Schulstunde. Empfehlung: in der nächsten Runde die Hälfte davon als Beobachtung stehen lassen.
@@ -53,6 +53,7 @@ Offene Fragen an den Herausgeber:
 3. Der Leseplan ab 10 Jahren spricht Jugendliche selbst an. Ist CLS dann für Jugendliche allein oder für Gruppen von Jugendlichen gedacht?
 4. Was bekommt eine Gemeinde, das eine Familie nicht braucht: einen Ablauf für Gruppen, Druckvorlagen, einen Jahresplan nach dem Kirchenjahr?
 5. Zeigen Level Bible und Zakkai umgekehrt auf CLS, und wo?
+6. Zakkai lässt sich heute allein oder zusammen spielen, und so steht es auf der Website. Bleibt das, wenn Zakkai das persönliche Angebot ist?
 
 ## In Level Bible
 

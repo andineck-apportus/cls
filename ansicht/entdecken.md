@@ -356,7 +356,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg:** Einer ist auf der Flucht und setzt sich an einen Brunnen, da kommen sieben Schwestern mit ihren Schafen.
 - **Entdecken:** Wofür halten die Schwestern Mose? _Für einen Ägypter, 2Mo 2,19_
 - **Weiterdenken:** Mose ist selbst fremd und verfolgt, als er eingreift (2Mo 2,15–17). Was könnte ihn dazu bewegen?
-- **Hinweis:** Bevor Mose flieht, erschlägt er einen Ägypter, der einen Hebräer schlägt, und vergräbt ihn im Sand (2,12). Darum will der Pharao ihn töten (2,15). Ob Mose richtig gehandelt hat, sagt der Text nicht. Für diesen Impuls genügen die Verse 2,15–22.
+- **Hinweis:** Bevor Mose flieht, erschlägt er einen Ägypter, der einen Hebräer schlägt, und vergräbt ihn im Sand (2,12). Darum will der Pharao ihn töten (2,15). Ob Mose richtig gehandelt hat, sagt der Text nicht. Hier genügen die Verse 2,15–22.
 
 ## Mose hat Einwände
 
@@ -390,7 +390,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Einstieg:** Unten wird gekämpft, und oben werden einem Mann die Arme schwer.
 - **Beobachten:** Mose nimmt den Gottesstab mit auf den Hügel (17,9). Was die erhobenen Hände bedeuten, erklärt der Text nicht.
 - **Entdecken:** Worauf sitzt Mose, als ihm die Arme schwer werden? _Auf einem Stein, 17,12_
-- **Hinweis:** Unten wird gekämpft, und es sterben Menschen (17,13). Danach kündigt Gott an, dass niemand mehr an Amalek denken soll, das Volk der Angreifer (17,14–16). Das ist hart, und auch Erwachsene fragen, wie das gemeint ist. Für diesen Impuls genügen die Verse 17,8–12.
+- **Hinweis:** Unten wird gekämpft, und es sterben Menschen (17,13). Danach kündigt Gott an, dass niemand mehr an Amalek denken soll, das Volk der Angreifer (17,14–16). Das ist hart, und auch Erwachsene fragen, wie das gemeint ist. Hier genügen die Verse 17,8–12.
 
 ## Aufatmen am siebten Tag
 
@@ -592,7 +592,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 - **Einstieg zu 1Sam 25,18–33:** Sie kommt mit Broten und hält vierhundert Männer auf.
 - **Einstieg zu 1Sam 28,20–25:** Sie hat Angst vor ihm und kocht ihm trotzdem etwas.
 - **Einstieg zu 2Sam 9,1–13:** Er rechnet mit dem Schlimmsten und bekommt einen Platz am Tisch.
-- **Hinweis:** Vor 1Sam 28,20 lässt Saul in der Nacht einen Toten rufen, und der sagt ihm, dass er morgen sterben wird (28,7–19). Das ist unheimlich, und für diesen Impuls brauchst du es nicht. In 1Sam 25 will David aus Wut alle Männer eines Hofes töten (25,22). Am Ende dankt er Abigajil, dass sie ihn abgehalten hat (25,32–33).
+- **Hinweis:** Vor 1Sam 28,20 lässt Saul in der Nacht einen Toten rufen, und der sagt ihm, dass er morgen sterben wird (28,7–19). Das ist unheimlich, und hier brauchst du es nicht. In 1Sam 25 will David aus Wut alle Männer eines Hofes töten (25,22). Am Ende dankt er Abigajil, dass sie ihn abgehalten hat (25,32–33).
 
 ## Ein hörendes Herz
 
@@ -1105,7 +1105,7 @@ Am 7,10–15; Am 5,10–15; Am 5,21–24 · `E-J13-T1-L01`
 - **Einstieg zu Am 7,10–15:** Ein Viehhirt redet, und der Priester schickt ihn ausser Landes.
 - **Weiterdenken:** Amazja schickt Amos weg. Der antwortet, er sei Rinderhirt, und Gott habe ihn hinter der Herde weggeholt (Am 7,12–15). Was würde dir durch den Kopf gehen, wenn du danebenstündest?
 - **Beobachten:** Feste und Lieder will Gott nicht, wenn die Armen im Tor, also vor Gericht, abgewiesen werden (5,12.21–23). Das Recht soll heranströmen wie Wasser (5,24).
-- **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und für diesen Impuls brauchst du es nicht. In 5,14 sagt Amos auch: Sucht Gutes, damit ihr lebt.
+- **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und hier brauchst du es nicht. In 5,14 sagt Amos auch: Sucht Gutes, damit ihr lebt.
 
 ## Jona flieht
 
