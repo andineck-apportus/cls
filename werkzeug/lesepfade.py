@@ -17,7 +17,7 @@ def kurz_bauen(K, W):
     '''Kurze Lesepfade: eine Frage, fünf bis sieben Stationen mit je einem Satz und einem Rätsel, eine Streitfrage, ein Vers'''
     seite, band, voll, link, ht = (W[k] for k in ('seite', 'band', 'voll', 'link', 'ht'))
     for n, k in enumerate(K):
-        st = ''.join(f'''{ST.ort([s["stelle"]])}<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="sz">{ht(s["satz"])}</p><p class="st"><a href="{h(link(s["stelle"])[0])}">{h(voll(s["stelle"]))} <small>{link(s["stelle"])[1]}</small></a></p><details class="rate"><summary>{h(s["frage"])}<span class="zeig"></span></summary><p>{h(s["antwort"])} <small>{h(s["fragestelle"]["text"])}</small></p></details></li>''' for i, s in enumerate(k['stationen'], 1))
+        st = ''.join(f'''{ST.ort([s["stelle"]])}<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="sz">{ht(s["satz"])}</p><p class="st"><a href="{h(link(s["stelle"]))}">{h(voll(s["stelle"]))}</a></p><details class="rate"><summary>{h(s["frage"])}<span class="zeig"></span></summary><p>{h(s["antwort"])} <small>{h(s["fragestelle"]["text"])}</small></p></details></li>''' for i, s in enumerate(k['stationen'], 1))
         gut = PL.notiz(ht(k['hinweis'])) if k.get('hinweis') else ''
         t = k['streit']; nach = K[(n + 1) % len(K)]
         kopf = f'<div class="szene"><div class="innen">{PL.bild(k["zeichen"], "../../")}<div><a class="ort" href="../">Lesepfade · ab {k["ab"]} Jahren</a><h1 class="gross">{h(k["titel"])}</h1><p class="einf">{ht(k["einleitung"])}</p></div></div></div>'
@@ -42,7 +42,7 @@ def bauen(D, W, K=()):
         for i, s in enumerate(p['stationen'], 1):
             zitat = f'<blockquote>«{h(s["zitat"]["text"])}»<cite>{h(voll(s["zitat"]["stelle"]))}</cite></blockquote>' if 'zitat' in s else ''
             plan = ''.join(f'<a href="../../{x["adr"]}">Leseplan, Alter {a}: {h(x["titel"])}</a>' for a, x in s['plan'][:3])
-            stellen = ''.join(f'<a href="{h(link(x)[0])}">{h(voll(x))} <small>{link(x)[1]}</small></a>' for x in s['stellen'])
+            stellen = ''.join(f'<a href="{h(link(x))}">{h(voll(x))}</a>' for x in s['stellen'])
             st += f'{ST.ort(s["stellen"])}<li id="s{i}"><span class="punkt" aria-hidden="true"><svg><use href="../../zeichensatz.svg#{s["zeichen"]}"/></svg></span><h2>{h(satz(s["titel"]))}</h2><p class="st">{stellen}</p>{zitat}{teile(s["teile"])}{f"<p class=im>{plan}</p>" if plan else ""}</li>'
         gut = f'<p class="gut">{ht(p["hinweis"])}</p>' if 'hinweis' in p else ''
         if 'fuer_kleine_kinder' in p: gut += '<p class="gut"><a href="#vorlesen">Zum Vorlesen für die Kleinen</a></p>'

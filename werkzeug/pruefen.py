@@ -236,7 +236,7 @@ for a, s, t in MV.fremd(): f(a, f'Vers zum Mitnehmen, {s}: nicht in Level Bible:
 for k, t in BIBEL.items():
     if BT.DOPPELT.search(t): f(k, f'Anführungszeichen doppelt: {t[:80]}')
 for a in abschnitte.values():
-    for s in BT.da(a, BIBEL, WEB.verse):
+    for s in a['stellen']:
         if BT.rede([BIBEL['%s.%d.%d' % q] for q in sorted(WEB.verse(s), key=lambda q: q[1:]) if '%s.%d.%d' % q in BIBEL])[1]: f(a['id'], f"Anführungszeichen gehen nicht auf: {s['text']}")
 # Ein Ausschnitt mitten aus einer Rede: ergänzt wird nur am Rand und nur, was fehlt
 for vor, nach in [(('«a', 'b'), ('«a', 'b»')), (('a', 'b»'), ('«a', 'b»')), (('«a', 'b»'), ('«a', 'b»')), (('a ‹b›', 'c'), ('«a ‹b›', 'c»')), (('a›', 'b»'), ('«‹a›', 'b»')), (('a „b“', 'c'), ('«‹a „b“', 'c›»'))]:

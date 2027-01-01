@@ -2,7 +2,7 @@
 {
 const WURZEL=new URL('./',document.currentScript.src).href,$=(s,w=document)=>w.querySelector(s),$$=(s,w=document)=>[...w.querySelectorAll(s)];
 // Bibelstellen: Das Fenster und der Text darin kommen von Level Bible (docs/BIBELSTELLEN.md). Hier stehen nur unsere Worte dafür. Lädt es nicht, bleiben es gewöhnliche Links
-document.addEventListener('DOMContentLoaded',()=>window.LevelBible?.set({texts:{link:'Hintergrund und Urtext in Level Bible',lord:'Für Gottes Namen JHWH schreiben wir hier «der HERR».',missing:'Dieses Buch ist in Level Bible noch nicht übersetzt. Bis dahin kannst du die Stelle in der Lutherbibel lesen.',elsewhere:'Auf bibleserver.com lesen'}}));
+document.addEventListener('DOMContentLoaded',()=>window.LevelBible?.set({texts:{link:'Hintergrund und Urtext in Level Bible',lord:'Für Gottes Namen JHWH schreiben wir hier «der HERR».',missing:'Diese Stelle gibt es in Level Bible nicht.'}}));
 // Stellen, die erst im Browser dazukommen (Fragen, Rätsel): [[Text, Ziel, Name, Adresse]] aus fragen.json, gleich wie marke() in werkzeug/stellen.py
 const stellen=L=>L.flatMap(([t,b,n,u],i)=>{const a=document.createElement('a');a.className='bs nb';a.href=u;a.dataset.b=b;a.dataset.t=n;a.textContent=t;return i?['; ',a]:[a];});
 // Hell oder dunkel: Ohne Wahl gilt die Einstellung des Geräts (setzt website/ansicht.js im Seitenkopf)

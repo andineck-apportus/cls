@@ -1,6 +1,6 @@
 """Bibelstellen: erkennen, umrechnen, anschreiben. Eine Stelle ist überall ein Link und öffnet den Text (docs/BIBELSTELLEN.md).
 Programme zählen wie Level Bible (King-James-Zählung, `usfm`), Menschen lesen die Zählung der Lutherbibel. luther() und usfm() rechnen um."""
-import functools, json, pathlib, re, urllib.parse
+import functools, json, pathlib, re
 from html import escape as h
 import levelbible as LB
 W = pathlib.Path(__file__).resolve().parent.parent
@@ -56,14 +56,12 @@ def finde(t):
         while ',' in m[2] and (n := FOLGE.match(t, p)): yield n.start(2), n.end(2), k, n[2]; p = n.end()
         while ',' not in m[2] and k not in EIN and (n := UNDKAP.match(t, p)) and ziel(k, n[1] + (f'–{n[2]}' if n[2] else '')): yield n.start(1), n.end(), k, n[1] + (f'–{n[2]}' if n[2] else ''); p = n.end()   # «Psalm 109 und 137»
 # ---- Links
-VORHANDEN = set()   # Bücher, deren Text es auf der Website gibt; setzt website.py
 def levelbible(b):
     """«GEN.1.31» → Ansicht des Verses, «GEN.1.26-GEN.1.31» → Lesen ab Vers 26, ab Vers 1 → das Kapitel. Gleich verlinkt das Fenster von Level Bible"""
     k, c, v = b.split(' ')[0].split('-')[0].split('.'); return f"https://levelbible.pages.dev/#/{k}/{c}" + (f'/{v}' if not re.search('[ -]', b) else f',{v}' if v != '1' else '')
 def adresse(k, z):
-    """Wohin der Link ohne Skript führt: Level Bible, bei Büchern, die dort noch fehlen, die Lutherbibel"""
-    if k in VORHANDEN: return levelbible(ziel(k, z))
-    return 'https://www.bibleserver.com/LUT/' + urllib.parse.quote(NAME[k].replace('. ', '.') + ('1,' if k in EIN and ',' not in z else '') + z.replace('–', '-'))
+    """Wohin der Link ohne Skript führt: immer zu Level Bible"""
+    return levelbible(ziel(k, z))
 def teile(s):
     """Stelle aus inhalte/ → Buch und Zahlen, wie sie angeschrieben ist («1Kor 11,20–22.33–34» sagt mehr als usfm). Bei «Mk 3,20; Mk 3,31» die erste"""
     k, z = next((k, z) for *_, k, z in finde(s['text'])); b = ziel(k, z)
@@ -133,4 +131,4 @@ def verlinke(t):
         elif not zu and not leer and (name in RAUS or 'class="bibeltext"' in rest): raus, tief = name, 1
         if name in BLOCK and not raus: letzt = None
         o.append(m[0])
-    o.append(text(t[p:])); o = [re.sub(r'href="bibel:([^"]+)"', lambda m: marke(*(f[2:] for f in finde(m[1]))), ''.join(o))]; return re.sub(r' ?<small></small>', '', ''.join(o))
+    o.append(text(t[p:])); o = [re.sub(r'href="bibel:([^"]+)"', lambda m: marke(*(f[2:] for f in finde(m[1]))), ''.join(o))]; return ''.join(o)

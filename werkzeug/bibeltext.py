@@ -18,6 +18,7 @@ AUF = '«‹„'; ZU = '»›“'; DOPPELT = re.compile(r'«\s*«|»\s*»|‹\s*
 def rede(L):
     '''Ein Ausschnitt beginnt oder endet oft mitten in einer Rede: fehlende Anführungszeichen am Rand ergänzen, nie eines doppelt (gleich wie im Fenster).
     Geht es nicht auf, bleibt der Text unverändert und der zweite Wert ist True (meldet pruefen.py)'''
+    if not L: return L, False
     vorn = []; offen = 0   # Tiefen: 0 «…», 1 ‹…›, 2 „…“
     for z in ''.join(L):
         if z in AUF:
@@ -71,13 +72,13 @@ WORTE = (   # Wörter, die fast niemand kennt, mit einem Satz unter dem Text. B�
     ({'MAL'}, r'\bBann\b', '«Bann» heisst hier: völlige Vernichtung.'),
     ({'PSA'}, r'Für den Chorleiter|\b[Ee]in Maskil\b', 'Die ersten Worte sind eine Überschrift. Sie sagt zum Beispiel, von wem oder für wen das Lied ist. Nicht alles davon versteht man heute noch.'))
 def worte(k, t): return [satz for B, m, satz in WORTE if (not B or k in B) and re.search(m, t)]
-def ganz(T, V): return all('%s.%d.%d' % x in T or x[0] in LB.buecher() and hinweise(*x) for x in V)
-def da(x, T, verse): return [s for s in x['stellen'] if ganz(T, verse(s))]
 def hier(x, T, verse, voll, haupt=None):
-    """Je Stelle, die ganz übersetzt ist, ein Aufklapper mit Länge; dazu die Stellen, die es nur ausserhalb gibt"""
-    D = da(x, T, verse); o = ''
-    for i, s in enumerate(D):
+    """Je Stelle ein Aufklapper mit Länge. Steht ein Vers nicht im Text, sagt das der Hinweis von Level Bible darunter"""
+    o = ''
+    for s in x['stellen']:
         t = ''; kap = None; fein = []; V = sorted(verse(s), key=lambda q: q[1:]); da_ = [q for q in V if '%s.%d.%d' % q in T]
+        ohne = [q for q in V if q not in da_ and not hinweise(*q)]; assert not ohne, f'Level Bible hat keinen Text und keinen Hinweis zu {ohne}'
+        if not da_: o += f'<p class="wohin">{h(voll(s))}: {h(" ".join(dict.fromkeys(z["text"] for q in V for z in hinweise(*q))))}</p>'; continue
         text = dict(zip(da_, rede([T['%s.%d.%d' % q] for q in da_])[0])); minuten = max(1, round(sum(len(z.split()) for z in text.values()) / 130))   # vorgelesen
         for q in V:
             c2, n = ST.luther(*q); fein += [z['text'] for z in hinweise(*q) if z['text'] not in fein]
@@ -88,4 +89,4 @@ def hier(x, T, verse, voll, haupt=None):
         laenge = f'{len(da_)} Vers{"e" if len(da_) > 1 else ""}, etwa {minuten} Minute{"n" if minuten > 1 else ""}'
         o += f'<details class="hier"><summary><span class="kn {"voll" if s is haupt else "tanne"}">{"Hier lesen" if len(x["stellen"]) == 1 else h(voll(s))}</span> <small>{laenge}</small></summary><div class="bibeltext"><h3>{h(voll(s))}</h3>{t}</p>' + ''.join(f'<p class="fein">{h(z)}</p>' for z in fein) + \
              f'<p class="fein">{quelle(da_, "HERR" in t)} <a href="{h(ST.adresse(*ST.teile(s)))}">Hintergrund und Urtext in Level Bible&nbsp;<span aria-hidden="true">↗︎</span></a></p></div></details>'
-    return o, [s for s in x['stellen'] if s not in D]
+    return o

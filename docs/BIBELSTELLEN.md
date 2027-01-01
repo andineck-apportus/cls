@@ -10,9 +10,9 @@ Jede Bibelstelle ist ein Link. Wer sie antippt, liest den Text in einem Fenster 
 | **Wer mehr lesen will** | «Ganzes Kapitel», die Stelle ist darin hervorgehoben. Lange Stellen kommen in Teilen («Weiterlesen») |
 | **Wer mehr wissen will** | ein leiser Link «Hintergrund und Urtext in Level Bible». Urtext und Erklärungen bauen wir hier nicht nach |
 | **Quelle** | «Level Bible, nah am Urtext übersetzt. Fassung vom 28.12.2026.» |
-| **Vers fehlt** | Seit dem 1.1.2027 sind alle 66 Bücher übersetzt. Nur wo ein Vers in Level Bible fehlt, stehen ein Satz dazu und ein Knopf zur Lutherbibel auf bibleserver.com |
+| **Vers fehlt** | 16 Verse, die man aus anderen Bibeln kennt, stehen in Level Bible nicht, weil sie im Grundtext fehlen ([Liste und Regel](https://github.com/andineck-apportus/bible-app/blob/main/docs/VERSBESTAND.md)). Dort steht ein kurzer Satz, zum Beispiel bei Apg 8,37: «Vers 37 steht hier nicht: Er fehlt in den ältesten erhaltenen Handschriften.» Den Satz liefert Level Bible, im Fenster und unter «Hier lesen» |
 
-Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und wenn Level Bible nicht erreichbar ist, führt derselbe Link direkt zu Level Bible oder zur Lutherbibel.
+Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und wenn Level Bible nicht erreichbar ist, führt derselbe Link direkt zur Stelle in Level Bible. Auf eine andere Bibel verweisen wir nirgends (Entscheid 150).
 
 ## Wohin der Link nach Level Bible führt
 
@@ -45,7 +45,7 @@ Das Fenster und der Text darin kommen fertig von Level Bible. Dort gibt es dafü
 | `werkzeug/levelbible.py` | holt beim Bauen Text und Verszählung und behält sie eine Stunde in `.cache/` (nicht im Git) |
 | `werkzeug/stellen.py` | erkennt Stellen, rechnet Zählungen um, setzt am Schluss in jeder Seite die Links |
 | `werkzeug/bibeltext.py` | setzt den Text, der im Leseplan auf der Seite selbst steht («Hier lesen») |
-| `werkzeug/links.py` | prüft nach dem Bauen: keine Stelle ohne Link, zu jedem Link der Text, kein toter Verweis |
+| `werkzeug/links.py` | prüft nach dem Bauen: keine Stelle ohne Link, jeder Link an der richtigen Stelle in Level Bible, zu jedem Link der Text oder der Hinweis, kein toter Verweis, nirgends bibleserver.com |
 
 Ein Link sieht so aus:
 
