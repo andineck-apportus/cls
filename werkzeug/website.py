@@ -26,15 +26,8 @@ def slug(t):
 buch = lambda s: s['usfm'][:3]
 voll = lambda s: NAME[buch(s)] + ' ' + s['text'].split(' ', 1)[1]
 def link(s):
-    """Adresse für ein href="…" und, was daneben steht. Das Fenster mit dem Text kommt von Level Bible (FENSTER)"""
-    k, _ = ST.teile(s); return f'bibel:{s["text"]}', '' if k in ST.VORHANDEN else 'Lutherbibel'
-def uebersetzt():
-    """Wie viel Level Bible schon übersetzt hat, für «Über uns». Ist die ganze Bibel da, fällt die Lutherbibel als Ersatz von selbst weg"""
-    F = [('die ' if k == 'LAM' else '') + NAME[k] for k in CODE if k not in ST.VORHANDEN]
-    if not F: return 'Übersetzt ist die ganze Bibel.'
-    N = F if len(F) < 5 else F[:2]; namen = N[0] if len(N) == 1 else ', '.join(N[:-1]) + ' und ' + N[-1]
-    return f'''Übersetzt sind {len(CODE) - len(F)} der {len(CODE)} Bücher{", darunter das ganze Neue Testament" if ST.VORHANDEN >= set(CODE[39:]) else ""}. Noch nicht dabei {"ist" if len(F) == 1 and namen[:4] != "die " else "sind"} {"zum Beispiel " if len(F) > 4 else ""}{namen}. Dort führt das Fenster zur Lutherbibel auf <a href="https://www.bibleserver.com/">bibleserver.com</a>.'''
-def aussen(s): return ST.adresse(*ST.teile(s))   # wo schon dabeisteht, wohin es geht
+    """Adresse für ein href="…"; ST.verlinke() macht daraus den Link. Das Fenster mit dem Text kommt von Level Bible (FENSTER)"""
+    ST.teile(s); return f'bibel:{s["text"]}'
 def verse(s):
     a, _, b = s['usfm'].partition('-'); (k, c, v), (_, d, w) = a.split('.'), (b or a).split('.'); c, v, d, w = int(c), int(v), int(d), int(w); o = set()
     while (c, v) <= (d, w):
@@ -67,7 +60,7 @@ band = lambda x, k='': f'<section class="band {k}"><div class="innen">{x}</div><
 def bauen():
     if Z.exists(): shutil.rmtree(Z)
     Z.mkdir(); shutil.copytree(Q / 'schriften', Z / 'schriften')
-    ST.VORHANDEN.update(LB.buecher())
+    F = [k for k in CODE if k not in LB.buecher()]; assert not F, f'In Level Bible fehlen Bücher: {F}'
     for n in ('stil.css', 'skript.js', 'mitlesen.css', 'mitlesen.js', 'zeichen.svg'): shutil.copy(Q / n, Z / n)
     (Z / 'zeichensatz.svg').write_text(PL.satz(), encoding='utf-8')
     E = lade('entdecken')['eintraege']; R = lade('leseplan')['reihen']; PF = lade('lesepfade'); KP = lade('kurzpfade')['pfade']; ALTER = sorted({r['alter'] for r in R}); PL.adressen(R, slug)
@@ -137,7 +130,7 @@ def bauen():
             if t['art'] == 'hinweis': return PL.notiz(ht(t['text']))
             return f'<section class="teil {t["art"]}">{k}<p>{h(t["text"])}</p></section>'
         teile = sorted(e['teile'], key=lambda t: {'einstieg': 0, 'hinweis': 1, 'weiterdenken': 3}.get(t['art'], 2))
-        lies = '<aside class="seit"><div class="lies"><h2>Zuerst lesen</h2><ul>' + ''.join('<li><a href="{}">{}<small>{}</small></a></li>'.format(h(link(s)[0]), h(voll(s)), link(s)[1]) for s in e['stellen']) + '</ul></div>'
+        lies = '<aside class="seit"><div class="lies"><h2>Zuerst lesen</h2><ul>' + ''.join(f'<li><a href="{h(link(s))}">{h(voll(s))}</a></li>' for s in e['stellen']) + '</ul></div>'
         if e['plan']: lies += '<div class="lies plan"><h2>Im Leseplan</h2><ul>' + ''.join(f'<li><a href="../../leseplan/{r["alter"]}/#{r["id"]}">{h(r["titel"])}<small>Alter {r["alter"]}</small></a></li>' for r in e['plan'][:4]) + '</ul></div>'
         vor, nach = E[i - 1] if i else None, E[i + 1] if i + 1 < len(E) else None
         weiter = '<nav class="weiter" aria-label="Weitere Impulse">' + (f'<a href="../{vor["slug"]}/"><small>Vorheriger Impuls</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Nächster Impuls</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'
@@ -150,8 +143,8 @@ def bauen():
     seite('leseplan/', 'Leseplan · CLS', band(f'<div id="plansuche" hidden><input type="search" placeholder="Suchen: Name, Ort, Thema" aria-label="Leseplan durchsuchen"><p class="stand" aria-live="polite"></p><ul class="treffer"></ul></div><div id="alle">{ueb}</div>') + band(f'''<div class="bibel">{AB.kasten_text(G, '')}{AB.feld(G)}</div>''', 'minze'), 'leseplan',
           kopf=titel('', 'Leseplan', f'{zahl} Bibelabschnitte in {len(R)} Reihen, jeder mit einem Rätsel, einem Vers zum Mitnehmen und einer Idee, was man daraus machen kann. Das Alter ist ein Vorschlag.', f'<div class="alter">{stufen("")}</div>', 'mit'))
     # Leseplan: jedes Alter und jeder Abschnitt, Rätselrunde
-    WZ = dict(seite=seite, band=band, titel=titel, voll=voll, link=link, aussen=aussen, ht=ht, TEIL=TEIL, streifen=WT.KO.streifen)
-    PL.bauen(R, G, ALTER, stufen, {**WZ, 'verse': verse, 'kurzpfad': {k['id']: k for k in KP}, 'abend': lade('leseplan')['fuer_heute'], 'hier': lambda x, s, T=BT.lade(): BT.hier(x, T, verse, voll, s), 'abendzeile': lambda x, T=BT.lade(): f'{len(set().union(*map(verse, x.get("kern", x)["stellen"])))} Verse · ' + ('Text auf der Seite' if BT.da(x, T, verse) else 'in der Lutherbibel')}); PL.raten(fr, R, WZ)
+    WZ = dict(seite=seite, band=band, titel=titel, voll=voll, link=link, ht=ht, TEIL=TEIL, streifen=WT.KO.streifen)
+    PL.bauen(R, G, ALTER, stufen, {**WZ, 'verse': verse, 'kurzpfad': {k['id']: k for k in KP}, 'abend': lade('leseplan')['fuer_heute'], 'hier': lambda x, s, T=BT.lade(): BT.hier(x, T, verse, voll, s), 'abendzeile': lambda x, T=BT.lade(): f'{len(set().union(*map(verse, x.get("kern", x)["stellen"])))} Verse · Text auf der Seite'}); PL.raten(fr, R, WZ)
     # Suche über alle Abschnitte und Lesepfade: Titel, Unterzeile, Adresse, Namen mit Kapiteln («Psalmen 23»), Inhalt
     def kapitel(s):
         t = s['text'].split(' ', 1)[1]; n = NAME[buch(s)]; return [n, *(f'{n} {k}' for k in dict.fromkeys(re.findall(r'(\d+),', t) if ',' in t else re.findall(r'\d+', t) if len(BUCH[buch(s)]['verse']) > 1 else ['1']))]
@@ -194,7 +187,7 @@ def bauen():
         band('''<div class="text"><h2>Mehr über diese Website</h2><div class="faecher">''' +
             fach('Der Leseplan', '''<p>Der <a href="../leseplan/">Leseplan</a> begleitet Kinder und Jugendliche von 0 bis 15 Jahren durch die Bibel. Jedes Alter hat seine Auswahl. Manche Geschichte kommt später wieder, dann mit neuen Fragen. Zusammen kommen alle 66 Bücher vor, wie die <a href="../leseplan/abdeckung/">Abdeckung der Bibel</a> zeigt.</p>''') +
             fach('Wie wir prüfen', '''<p>Jeder Text wird mit dem Bibeltext verglichen. Danach stellen wir uns Fragen aus verschiedenen Blickwinkeln: Steht das so im Text? Stimmt die Geschichte dahinter? Kann ein Kind in diesem Alter etwas damit anfangen? Macht es Freude, oder macht es Angst? Reden wir mit Achtung über das Judentum? Findet sich zurecht, wer die Bibel nicht kennt? Dabei hilft uns auch künstliche Intelligenz (KI).</p><p>Angaben unter «Damals» stützen sich auf die genannte Bibelstelle oder auf allgemeines Grundwissen; einzelne Quellen sind erst zum Teil nachgeprüft.</p>''') +
-            fach('Der Bibeltext', f'''<p>Tippe auf eine Bibelstelle, dann siehst du den Text gleich hier. Er stammt aus der kostenlosen Bibel-App <a href="https://levelbible.pages.dev/">Level Bible</a>, die nah am hebräischen und griechischen Urtext übersetzt ist. Unter dem Text steht, von wann die Fassung ist. Für Gottes Namen JHWH schreiben wir «der HERR».</p><p>{uebersetzt()} Gezählt wird überall wie in der Lutherbibel.</p><p>Hintergrund und Urtext zu einer Stelle zeigt Level Bible. Der Link steht unter dem Text.</p>''') +
+            fach('Der Bibeltext', f'''<p>Tippe auf eine Bibelstelle, dann siehst du den Text gleich hier. Er stammt aus der kostenlosen Bibel-App <a href="https://levelbible.pages.dev/">Level Bible</a>, die nah am hebräischen und griechischen Urtext übersetzt ist. Unter dem Text steht, von wann die Fassung ist. Für Gottes Namen JHWH schreiben wir «der HERR».</p><p>Übersetzt ist die ganze Bibel. Gezählt wird überall wie in der Lutherbibel.</p><p>Hintergrund und Urtext zu einer Stelle zeigt Level Bible. Der Link steht unter dem Text.</p>''') +
             fach('Karten, Zeiten und Zeichen', '''<p>Der Bereich <a href="../welt/">Welt</a> hilft, wenn beim Lesen eine Frage auftaucht. Die Karten haben wir selbst gezeichnet. Bei Jahreszahlen steht dabei, was offen ist. Koordinaten: <a href="https://www.openbible.info/geo/">OpenBible.info</a> (CC BY 4.0). Küsten, Flüsse und Seen: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (gemeinfrei).</p><p>Die meisten Zeichen stammen aus dem freien Symbolsatz <a href="https://lucide.dev/">Lucide</a> (ISC-Lizenz). Was dort fehlt, vom Schaf bis zur Arche, haben wir selbst gezeichnet. Die Schriften heissen <a href="https://github.com/googlefonts/literata">Literata</a> und <a href="https://github.com/erikdkennedy/figtree">Figtree</a> (SIL Open Font License).</p>''') + '</div></div>'), 'ueber',
         kopf=titel('', 'Über uns', 'Wir möchten, dass Kinder, Jugendliche und Erwachsene die Bibel entdecken können, mit Freude und in ihrem Tempo.'))
     # Impressum und Datenschutz: kurz, und nur was für diese Website stimmt. Kommt etwas dazu (Formular, Statistik, Spenden), hier nachführen
@@ -207,7 +200,7 @@ def bauen():
 <ul><li><b>Auf deinem Gerät:</b> Was ihr im Leseplan abhakt, welche Fragen schon dran waren und ob du hell oder dunkel liest, merkt sich nur dein Browser. Wir sehen es nicht. Es verschwindet, wenn du im Browser die Daten dieser Website löschst.</li>
 <li><b>Beim Aufrufen:</b> Die Website liegt bei Cloudflare, einem Anbieter aus den USA. Damit sie bei dir ankommt, verarbeitet Cloudflare technische Angaben wie deine IP-Adresse, auch ausserhalb der Schweiz.</li>
 <li><b>Bei Bibelstellen:</b> Das Fenster und der Text darin kommen von unserer Bibel-App <a href="https://levelbible.pages.dev/">Level Bible</a>. Darum fragt dein Browser schon beim Öffnen einer Seite auch dort an. Level Bible liegt ebenfalls bei Cloudflare, setzt dafür keine Cookies und zählt nichts.</li>
-<li><b>Bei Links:</b> Eine andere Website öffnet sich erst, wenn du auf einen Link dorthin tippst. Level Bible{", bibleserver.com" if len(ST.VORHANDEN) < len(CODE) else ""} und andere verlinkte Seiten haben eigene Regeln.</li>
+<li><b>Bei Links:</b> Eine andere Website öffnet sich erst, wenn du auf einen Link dorthin tippst. Level Bible und andere verlinkte Seiten haben eigene Regeln.</li>
 <li><b>Wenn du uns schreibst:</b> Wir brauchen deine Angaben nur, um dir zu antworten.</li>
 <li><b>Wenn wir dich zum Mitlesen eingeladen haben:</b> Wir speichern deine Rückmeldung, die Seite und den Satz, zu denen sie gehört, die Zeit, deine Rolle und eine Nummer. Deinen Namen speichern wir nicht dazu, von deinem Code nur eine Prüfsumme. Den Code selbst merkt sich dein Browser. Die Datenbank liegt bei Cloudflare in der EU. Du kannst jede Rückmeldung selbst löschen.</li></ul>
 <p>Möchtest du wissen, was wir über dich gespeichert haben, oder soll es gelöscht werden? Schreib an <a href="mailto:{POST}">{POST}</a>.</p></div>'''), 'impressum', kopf=titel('', 'Impressum und Datenschutz'))

@@ -221,3 +221,13 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 147 | Die letzten neun Bücher übernommen, 54 eigene Stellen dazu berichtigt und 14 Wörter neu erklärt, etwa «Wermut», «Efa» oder «Löser». | Regel 69, Ablauf wie bei Nr. 144. Bei Micha 6,8 heisst es «Treue», nicht «Güte», und Habakuk 3,17 sagt «auch wenn», nicht «es ist so». |
 | 148 | Alle Verse zum Mitnehmen ab 6 Jahren folgen Level Bible, 362 sind neu gekürzt (führt Nr. 141 aus). Dieselben Wörter dürfen anders stehen, wenn sonst kein ganzer Satz bleibt. Jedes fremde Wort ist ein Fehler in `pruefen.py`. | Vers und Fenster sagen jetzt dasselbe. Die Prüfung hält es so, auch wenn Level Bible einen Vers verbessert. Eine andere KI-Instanz hat die neuen Verse gegengelesen, 15 sind danach berichtigt (Regel 30 ergänzt). |
 | 149 | Auch Zitate in Titeln, Hinweisen, Rätseln und Karten folgen Level Bible (erweitert Regel 69). Hiob 19,25 heisst «Mein Löser lebt», der bekannte Satz mit «Erlöser» steht unter «Heute». | Wer ein Zitat antippt, liest sonst andere Worte. Den bekannten Satz soll man trotzdem wiederfinden. |
+
+## 2027-01-01: Jede Bibelstelle führt zu Level Bible
+
+**Auftrag:** Alle Verweise auf bibleserver.com durch Level Bible ersetzen. Der Ausweg über die Lutherbibel war nur für Bücher gedacht, die noch fehlten.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 150 | Jede Bibelstelle führt zu Level Bible, auch ohne JavaScript und wenn das Fenster nicht lädt. Der Ausweg zur Lutherbibel ist entfernt. Das löst Nr. 130 ab, ebenso in Nr. 140 den Hinweis auf die Lutherbibel und den Satz zum Stand der Übersetzung. Der Rest von Nr. 140 gilt weiter. | Seit dem 1.1.2027 hat Level Bible alle 66 Bücher. Fehlt beim Bauen doch eines, bricht `website.py` ab. |
+| 151 | Steht ein Vers nicht in Level Bible, zeigt die Seite den Hinweis, den Level Bible dazu liefert, und keinen Link auf eine andere Bibel. Das betrifft 16 Verse. | Der Hinweis sagt, warum der Vers fehlt. Ein Link auf eine andere Bibel würde das nicht erklären. |
+| 152 | `links.py` meldet jeden Verweis auf bibleserver.com in `dist/` und jede Bibelstelle, die nicht an die richtige Stelle in Level Bible führt. Die Quelle zu Daniel 3 in `QUELLEN.md` bleibt, sie kommt nicht auf die Website. | So kommt der Ausweg nicht unbemerkt zurück. Den Abschnitt zu Daniel 3 hat Level Bible nicht. |

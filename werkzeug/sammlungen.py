@@ -27,7 +27,7 @@ class Welt:
         for w in D['karten']['wege'] + D['karten']['ortsebenen']: w['slug'] = slug(w['titel'])
         for f in D['feste']['eintraege']: f['slug'] = slug(f['name'])
         s.KO = KO.Kompass(D, NAME, CODE, KAP, GRUPPEN, slug, s.leute(), s.verse)
-    def st(s, S, kurz=False): return ' '.join(f'<span class="nb"><a href="{h(s.link(x)[0])}">{h(x["text"] if kurz else s.voll(x))}</a>{"," if i < len(S) - 1 else ""}</span>' for i, x in enumerate(S))
+    def st(s, S, kurz=False): return ' '.join(f'<span class="nb"><a href="{h(s.link(x))}">{h(x["text"] if kurz else s.voll(x))}</a>{"," if i < len(S) - 1 else ""}</span>' for i, x in enumerate(S))
     def leute(s):
         """Alle Personen; Herrscher und weitere Menschen stehen dort, wo die Erzählung sie zum ersten Mal nennt"""
         if not hasattr(s, 'alle'):

@@ -44,11 +44,10 @@ def geht_weiter(S):
     P = [tuple(int(z) if z.isdigit() else z for z in e.split('.')) for s in S for e in (s['usfm'].split('-') * 2)[:2]]
     return len(S) > 1 and len({p[0] for p in P}) == 1 and P[0][0] in ERZAEHLT and P == sorted(P) and all(b[1] - a[1] <= 1 for a, b in zip(P[1::2], P[2::2]))
 def stoff(x, S, o, voll_=True):
-    """Was man liest: Aufklapper mit unserem Text, sonst Knöpfe nach draussen. Hervorgehoben ist die Stelle mit der Antwort auf die Rate-Frage"""
-    voll, link, verse = o['voll'], o['link'], o['verse']; ort = lambda s: 'in Level Bible' if 'levelbible' in o['aussen'](s) else 'in der Lutherbibel auf bibleserver.com'
+    """Was man liest: je Stelle ein Aufklapper mit unserem Text. Hervorgehoben ist die Stelle mit der Antwort auf die Rate-Frage"""
+    verse = o['verse']
     haupt = next((s for s in S if 'fragestelle' in x and verse(x['fragestelle']) <= verse(s)), S[0]) if voll_ else None
-    hier, rest = o['hier']({**x, 'stellen': S}, haupt)
-    if rest: hier += '<div class="knopfreihe">' + ''.join(f'<a class="kn {"voll" if s is haupt else "tanne"}" href="{h(o["aussen"](s))}">{h(voll(s))} öffnen&nbsp;<span aria-hidden="true">↗︎</span></a>' for s in rest) + f'</div><p class="wohin">{"Der Text öffnet" if len(rest) == 1 else "Die Texte öffnen"} sich {" und ".join(dict.fromkeys(map(ort, rest)))}.{" Dort kannst du auch eine leichtere Übersetzung oder eine andere Sprache wählen." if voll_ and any("levelbible" not in o["aussen"](s) for s in rest) else ""}</p>'
+    hier = o['hier']({**x, 'stellen': S}, haupt)
     mehrere = 'Beide erzählen davon. Eine Stelle genügt.' if x.get('parallel') and len(S) == 2 else 'Mehrere erzählen davon. Eine Stelle genügt.' if x.get('parallel') else 'Die Geschichte geht in der nächsten Stelle weiter.' if geht_weiter(S) else ''
     return (f'<p class="wohin">{mehrere}</p>' if mehrere and len(S) > 1 else '') + hier
 def vers(mv, voll): return f'<section class="vers" id="vers"><h2>Zum Mitnehmen</h2><blockquote>{h(mv["text"])}</blockquote><cite>{h(mv["wer"][0].upper() + mv["wer"][1:])}<br><b>{h(voll(mv["stelle"]))}</b></cite><div class="knopfreihe nurjs" hidden><button class="kn" type="button" id="weg">Wörter verstecken</button><button class="kn leise" type="button" id="her" hidden>Alle zeigen</button></div></section>'
@@ -69,7 +68,7 @@ def abschnitt(x, a, vor, nach, o):
     links += f'<section class="tun"><h2>Macht was draus</h2><p>{ht(x["anregung"])}</p></section>' if ihr else f'<section class="tun"><h2>Mach was draus</h2><p>{ht(x["anregung"])}</p></section>'
     mv = x.get('merkvers'); rechts = vers(mv, voll) if mv else ''
     f = fach('Damals', f'<p>{ht(x["damals"])}</p>') + fach('Heute', f'<p>{ht(x["heute"])}</p>')
-    mehr = ''.join(f'<li><a href="{h(link(m["stelle"])[0])}">{h(voll(m["stelle"]))}</a>{ht(m["satz"])}</li>' for m in x.get('mehr', []))
+    mehr = ''.join(f'<li><a href="{h(link(m["stelle"]))}">{h(voll(m["stelle"]))}</a>{ht(m["satz"])}</li>' for m in x.get('mehr', []))
     im = ''.join(f'<li><a href="../../../entdecken/{e["slug"]}/">{h(e["titel"])}</a>Impuls zum Entdecken</li>' for e in x['impulse'][:3]) + ''.join(f'<li><a href="../../../lesepfade/{q["slug"]}/#s{i}">{h(q["titel"])}</a>Lesepfad</li>' for q, i in x['pfade'][:3]) + ''.join(f'<li><a href="../../../{u}">{h(t)}</a>{n}</li>' for t, u, n in x.get('welt', [])[:4])
     if mehr or im: f += fach('Mehr dazu', f'<ul>{mehr}{im}</ul>', 'weitere')
     w = '<nav class="weiter" aria-label="Weitere Abschnitte">' + (f'<a href="../{vor["slug"]}/"><small>Davor</small>{h(vor["titel"])}</a>' if vor else '') + (f'<a class="r" href="../{nach["slug"]}/"><small>Danach</small>{h(nach["titel"])}</a>' if nach else '') + '</nav>'

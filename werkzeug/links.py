@@ -1,9 +1,9 @@
-"""Prüft die gebaute Website (dist/): Jeder Verweis führt irgendwohin, jede Bibelstelle ist ein Link, und zu jedem Link gibt es den Text.
+"""Prüft die gebaute Website (dist/): Jeder Verweis führt irgendwohin, jede Bibelstelle ist ein Link zu Level Bible, und zu jedem Link gibt es den Text.
 Aufruf nach website.py: python3 -B werkzeug/links.py"""
 import collections, json, pathlib, re, sys
 from html.parser import HTMLParser
 from multiprocessing import Pool
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import bibeltext as BT, levelbible as LB, stellen as ST
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); import bibeltext as BT, stellen as ST
 D = ST.W / 'dist'; LEER = set('area base br circle col hr img input link meta path source use wbr'.split())
 # Hier ist eine Stelle mit Absicht kein eigener Link (docs/BIBELSTELLEN.md): Karte oder Knopf als Ganzes, Rätselfrage, Titel, der Bibeltext selbst
 AUSSER = ST.RAUS; NUMMER = re.compile(r'(?<![\w,.–])\d+,\d+(?:–\d+)?(?![\w%])|\b(?:Verse?n?|Kapiteln?) \d+')
@@ -13,7 +13,7 @@ class Seite(HTMLParser):
     def merke(s, t, a):
         if a.get('id'): s.ids.add(a['id'])
         s.ziele += [a[k] for k in ('href', 'src') if a.get(k)]
-        if t == 'a' and a.get('data-b'): s.stellen.append(a['data-b']); s.falsch += [a['href']] if 'levelbible' in a['href'] and a['href'] != ST.levelbible(a['data-b']) else []
+        if t == 'a' and a.get('data-b'): s.stellen.append(a['data-b']); s.falsch += [a['href']] if a['href'] != ST.levelbible(a['data-b']) else []
         if t == 'meta' and a.get('name') == 'robots': s.noindex = 'noindex' in a['content']
     def handle_starttag(s, t, a):
         a = dict(a); s.merke(t, a)
@@ -28,7 +28,6 @@ def text_da(b):
     """Fehlende Verse zu «GEN.4.3-GEN.5.2 GEN.6.1» in Level Bible; fehlt ein Vers in den ältesten Handschriften, steht dort stattdessen ein Hinweis"""
     for t in b.split():
         a, _, z = t.partition('-'); (k, c, v), (_, d, w) = a.split('.'), (z or a).split('.')
-        if k not in LB.buecher(): continue
         for e in range(int(c), int(d) + 1):
             von, bis = int(v) if e == int(c) else 1, int(w) if e == int(d) else ST.BUCH[k]['verse'][e - 1]
             yield from (f'{k}.{e}.{n}' for n in range(von, bis + 1) if f'{k}.{e}.{n}' not in BT.lade() and not BT.hinweise(k, e, n))
@@ -37,7 +36,7 @@ def main():
     with Pool(4) as q: S = {x[0]: x[1:] for x in q.map(lies, P, 40)}
     n = 0; B = set()
     for p, (ids, ziele, stellen, frei, falsch, noindex) in S.items():
-        B.update(stellen); fehler += [f'{p}: Bibelstelle ohne Link: {x}' for x in frei] + [f'{p}: falsche Ansicht in Level Bible: {x}' for x in falsch]
+        B.update(stellen); fehler += [f'{p}: Bibelstelle ohne Link: {x}' for x in frei] + [f'{p}: Bibelstelle führt nicht an die richtige Stelle in Level Bible: {x}' for x in falsch]
         if not noindex: fehler.append(f'{p}: ohne noindex')
         for a in ziele:
             if re.match(r'(https?|mailto|data|tel):', a): continue
@@ -47,6 +46,8 @@ def main():
             if not z.exists(): fehler.append(f'{p}: führt ins Leere: {a}')
             elif f and r in S and f not in S[r][0]: fehler.append(f'{p}: Anker fehlt: {a}')
     F = json.loads((D / 'fragen.json').read_text(encoding='utf-8')); B.update(b[1] for q in F for b in q.get('b', []))
+    fehler += [f'fragen.json {q["u"]}: führt nicht an die richtige Stelle in Level Bible: {b[3]}' for q in F for b in q.get('b', []) if b[3] != ST.levelbible(b[1])]
+    fehler += [f'{p.relative_to(D)}: Verweis auf bibleserver.com, der Bibeltext ist immer der von Level Bible' for p in sorted(D.rglob('*')) if p.is_file() and b'bibleserver.com' in p.read_bytes().lower()]
     fehler += [f'fragen.json {q["u"]}: ohne Stelle' for q in F if not q.get('b')] + [f'{b}: kein Text für {x}' for b in sorted(B) for x in text_da(b)]
     print('\n'.join(fehler[:60])); print(f'{len(P)} Seiten, {n} Verweise, {len(B)} verschiedene Bibelstellen, {sum(len(x[2]) for x in S.values())} Links darauf, {len(fehler)} Fehler'); sys.exit(bool(fehler))
 if __name__ == '__main__': main()
