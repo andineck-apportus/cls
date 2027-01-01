@@ -1,6 +1,6 @@
 # Was offen ist
 
-Stand 31.12.2026. Wer etwas erledigt, streicht es hier und hält den Entscheid in [ENTSCHEIDE.md](ENTSCHEIDE.md) fest.
+Stand 1.1.2027. Wer etwas erledigt, streicht es hier und hält den Entscheid in [ENTSCHEIDE.md](ENTSCHEIDE.md) fest.
 
 ## Vor dem Wechsel auf clslife.org
 
@@ -17,7 +17,7 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
    Den Namen des DKIM-Eintrags zeigt der Mailanbieter. Nach dem Umzug eine Mail hin und zurück schicken.
 4. **Domain verbinden:** `clslife.org` und `www.clslife.org` als eigene Domain des Workers `clslife`, `www` leitet weiter. Den heutigen Platzhalter für `www` (CNAME) zuerst löschen, sonst nimmt Cloudflare die Adresse nicht an.
 5. **Sperre aufheben:** `noindex` steht in `werkzeug/website.py` im Seitenkopf. `werkzeug/links.py` verlangt es heute auf jeder Seite; diese Prüfung im selben Schritt umkehren.
-6. **Fuss anpassen:** «Entwurf vom Dezember 2026» in `werkzeug/website.py`.
+6. **Fuss anpassen:** «Entwurf vom Januar 2027» in `werkzeug/website.py`. Was dort künftig steht, entscheidet der Herausgeber.
 7. **Vorschau-Adresse schliessen:** Ohne `noindex` wäre auch `clslife.andineck.workers.dev` für Suchmaschinen offen. Sie in `wrangler.jsonc` mit `"workers_dev": false` abschalten, sobald niemand mehr einen alten Link braucht.
 8. **Adresse nachführen:** `ADRESSE` in `werkzeug/rueckmeldungen.py`, dazu die Links in `docs/PRUEFUNG.md`, `docs/PRUEFAUFTRAEGE.md` und `AGENTS.md`. Der Code einer Einladung ist im Browser je Adresse gespeichert: Wer schon mitliest, braucht seinen Link mit der neuen Adresse.
 9. **Impressum und Datenschutz** nochmals lesen: Stimmt jeder Satz noch?
@@ -25,12 +25,35 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 
 ## An den Inhalten
 
-- **Kurze Lesepfade mit dem Leseplan verbinden.** Zu 17 der 29 führt kein Abschnitt, und keiner der 29 führt in den Leseplan zurück. Beides verlangt der [Massstab](MASSSTAB.md): Neues steht nicht für sich allein.
+- **Zwei kurze Lesepfade ohne Weg vom Leseplan her:** Zu `K-anfang` und `K-ruhe` führt kein Abschnitt (Feld `lesepfad`), weil keiner gut passt. Die übrigen 28 sind in beide Richtungen verbunden.
+- **Ein Einstieg für Gruppen.** Der Verein will auch Leiterinnen und Leitern Material geben. Heute muss sich eine Gruppe selbst zusammensuchen, was sie braucht. Empfehlung: eine einzige Seite «Mit einer Gruppe», die zu jedem Abschnitt im Leseplan denselben einfachen Ablauf vorschlägt (raten, lesen, etwas daraus machen, Vers mitnehmen), mit zehn erprobten Abschnitten zum Anfangen und einer Druckansicht. Keine fertigen Gruppenstunden (Entscheid 78). Zuerst die Positionierung klären, siehe unten.
+- **Themen für Ältere.** Der Leseplan hört bei 15 auf. Für Eltern, Alleinstehende und ältere Menschen gibt es nur die Lesepfade. Empfehlung: zwei oder drei kurze Lesepfade aus ihrer Sicht, etwa zum Loslassen, zum Alleinsein und zum Älterwerden, im gleichen Aufbau.
+- **Anregungen bei 14 und 15 Jahren abwechseln.** «Schreib auf», «frag jemanden» und «ohne Handy» kommen dort oft vor, bei 10 bis 12 das Kissen und die Sprachnachricht. Empfehlung: bei der nächsten Überarbeitung je Reihe höchstens einmal (Regel 76).
+- **«Entdecken» ist die textlastigste Seite.** Viele Fragen unter «Weiterdenken» sind abstrakt. Empfehlung: nicht neu schreiben, sondern die schwächsten dreissig Texte streichen oder in den Leseplan holen.
+- **«Heute» bei 8 Jahren** endet oft mit «Warum wohl …?». Das klingt nach Schulstunde. Empfehlung: in der nächsten Runde die Hälfte davon als Beobachtung stehen lassen.
 - **Ein Vers doppelt:** Rut 1,16 ist in zwei kurzen Lesepfaden der Vers zum Mitnehmen (`K-anfang` und `K-familie`), gegen Entscheid 21. Einen ersetzen und die Prüfung in `werkzeug/pruefen.py` ergänzen.
 - **Mitlesende einladen.** Alles ist bereit ([MITLESEN.md](MITLESEN.md), [PRUEFAUFTRAEGE.md](PRUEFAUFTRAEGE.md)). Bis jetzt ist keine Rückmeldung eingegangen. Zurzeit stehen keine Personen zur Verfügung.
 - **Belege:** Viele Angaben unter «Damals» haben noch keine einzelne Quelle. Die Koordinaten der Karten sind nur grob geprüft.
-- **Lücken im Leseplan,** harte Texte, die je einen guten Platz brauchen: Entscheid 109.
+- **Lücken im Leseplan,** harte Texte, die je einen guten Platz brauchen: Entscheid 109. Dazu Ps 51, den viele Kirchen in der Fastenzeit beten, falls er noch fehlt.
 - **Später, wenn es gebraucht wird:** Entscheide 78 (Bauten, Gottes Namen, Gruppenstunden, Gleichnisse und Wunder, Themenreihen) und 110 (Filter nach Dauer und Material). Nicht vorgesehen: Entscheid 79.
+
+## Positionierung: CLS, Level Bible und Zakkai
+
+Der Herausgeber will das später schärfen. Es ist noch nichts davon umgesetzt. Seine Richtung:
+
+| | Für wen | Art |
+|---|---|---|
+| **CLS** | Familien, Gruppen und Gemeinden | Material zum gemeinsamen Lesen, Raten und Weiterdenken |
+| **Zakkai** | eine Person für sich | spielerisch, mit Bild und Ton, zum Behalten |
+| **Level Bible** | eine Person für sich | Bibelstudium, ohne viel Spielerisches |
+
+Offene Fragen an den Herausgeber:
+
+1. Sollen alle drei unter dem Namen CLS auftreten, oder bleiben es drei eigene Namen, die aufeinander verweisen?
+2. Die Fragen auf der Startseite und die Rätselrunde sind spielerisch und für eine Person. Bleiben sie bei CLS, oder verweist CLS dafür stärker auf Zakkai?
+3. Der Leseplan ab 10 Jahren spricht Jugendliche selbst an. Ist CLS dann für Jugendliche allein oder für Gruppen von Jugendlichen gedacht?
+4. Was bekommt eine Gemeinde, das eine Familie nicht braucht: einen Ablauf für Gruppen, Druckvorlagen, einen Jahresplan nach dem Kirchenjahr?
+5. Zeigen Level Bible und Zakkai umgekehrt auf CLS, und wo?
 
 ## In Level Bible
 

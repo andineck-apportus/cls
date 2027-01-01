@@ -2,7 +2,7 @@
 
 So werden die Inhalte geprüft, bevor sie auf clslife.org kommen. Der [Massstab](MASSSTAB.md) sagt, was hineinkommt. Diese Seite sagt, wer wie prüft.
 
-Fassung 1.10, 31.12.2026 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung), 1.9 mit den Regeln 67 und 68 und leiseren Hinweisen, 1.10 mit der Regel 69 zum Wortlaut von Level Bible). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
+Fassung 1.11, 1.1.2027 (1.0 vor der ersten Prüfung, 1.1 mit den [Regeln aus der ersten Prüfung](#regeln-aus-der-ersten-prüfung), 1.2 mit den Regeln 19 bis 21 aus dem Gegenlesen und dem [Ergebnis](#ergebnis-der-ersten-prüfung), 1.3 mit den Rollen [Kind](#prüffragen-kind) und [Erzählerin](#prüffragen-erzählerin), 1.4 mit den Regeln 22 bis 34 und dem [Ergebnis der zweiten Prüfung](#ergebnis-der-zweiten-prüfung), 1.5 mit den Regeln 35 bis 38 und dem [Ergebnis der dritten Prüfung](#ergebnis-der-dritten-prüfung), 1.6 mit den Regeln 39 bis 41 und dem [Ergebnis der vierten Prüfung](#ergebnis-der-vierten-prüfung), 1.7 mit den Regeln 42 bis 51, der Rolle [Gast](#prüffragen-gast) und dem [Ergebnis der fünften Prüfung](#ergebnis-der-fünften-prüfung), 1.8 mit den Regeln 52 bis 66 und dem [Ergebnis der sechsten Prüfung](#ergebnis-der-sechsten-prüfung), 1.9 mit den Regeln 67 und 68 und leiseren Hinweisen, 1.10 mit der Regel 69 zum Wortlaut von Level Bible, 1.11 mit den Regeln 70 bis 76 und dem [Ergebnis der siebten Prüfung](#ergebnis-der-siebten-prüfung)). Grundlage sind Kriterien und Abläufe, nach denen Fachleute Kinderbibeln, Lehrmittel und Medien für Kinder beurteilen (siehe [Grundlagen](#grundlagen)).
 
 ## Rollen
 
@@ -216,6 +216,13 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 67. **Niemand weiss, wann jemand liest.** Kein Text sagt «heute Abend» oder «heute Morgen». «Am Abend» steht nur, wo es um den Abend geht («Geht an einem klaren Abend vor die Tür»), oder mit einem Wenn («Lest ihr am Abend, …»). `pruefen.py` meldet Verstösse.
 68. **Jede Bibelstelle lässt sich antippen.** Sie öffnet den Text auf der Seite ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Aus dem Satz geht hervor, welches Buch gemeint ist.
 69. **Dieselben Worte wie im Text daneben.** Zitate und Schlüsselwörter heissen wie in Level Bible, denn der Text steht auf derselben Seite oder öffnet sich im Fenster. Das gilt für Frage, Antwort und Inhalt ebenso wie für Titel, Hinweise und Rätsel. Ist eine andere Fassung bekannt («Ich weiss, dass mein Erlöser lebt»), steht dabei, woher man sie kennt. Nach jeder Übernahme liest eine andere Instanz die Abschnitte mit neuem Text gegen. `werkzeug/merkverse.py` zeigt Zitate, die abweichen.
+70. **«Heute» ist der Alltag, nicht die Nachrichten.** Die Brücke geht über das, was Kinder und Familien selbst erleben: Streit und Versöhnung, der Znacht, ein Umzug, jemand Neues in der Klasse. Staat, Gesetze, Parteien, Klima, Migration, Kriege von heute und Bewegungen kommen nicht vor, in keine Richtung. Probe: Könnte der Satz in einer Zeitung stehen, oder gäbe es am Familientisch darüber Streit zwischen zwei Parteien? Dann geht er nicht. `pruefen.py` meldet eine Liste von Wörtern.
+71. **Streichen heisst nicht umdrehen.** Fällt eine Zeitfrage weg, kommt etwas Zeitloses an ihre Stelle, nie das Gegenteil. Was der Text selbst sagt, auch Unbequemes über Reichtum, Recht und Fremde, wird dabei nicht leiser.
+72. **Die Streitfrage kommt aus dem Text.** In den kurzen Lesepfaden haben beide Seiten eine Bibelstelle hinter sich, die wirklich in diese Richtung zeigt. Eine Debatte von heute mit Bibelversen links und rechts ist keine Streitfrage.
+73. **Jede Kirche muss nicken können.** Bei Taufe, Abendmahl, Heiligem Geist, Maria, Ämtern, Bekehrung, Endzeit, Schöpfung und Israel sagt der Text, was in den Versen geschieht. Kommt eine Lesart dazu, heisst es «manche Kirchen» oder «viele Kirchen», nicht «die Kirchen» oder «Christen glauben». Keine Kirche steht als Normalfall da und keine als Ausnahme. Die orthodoxe Sicht geht leicht vergessen: eigens danach fragen.
+74. **66 Bücher sind die gemeinsamen.** «Die ganze Bibel» oder «kein Buch fehlt» steht nicht allein da. Katholische und orthodoxe Bibeln haben mehr Bücher, und das wird ohne Wertung gesagt.
+75. **Nichts über Verfasserfragen.** Ob ein Brief wirklich von dem stammt, der darin grüsst, ist eine Fachdiskussion (siehe [Massstab](MASSSTAB.md)). Wer schreibt, heisst bei uns so, wie der Brief es sagt.
+76. **Anregungen ohne Masche.** «Tu jemandem etwas Gutes», «frag jemand Älteres», «einen Tag ohne Handy» und Ähnliches kommen in einer Reihe höchstens einmal vor. Besser ist etwas, das nur zu dieser einen Geschichte passt.
 
 ## Ergebnis der ersten Prüfung
 
@@ -310,6 +317,31 @@ Die meisten sind eingebaut, einige zusammengelegt oder mit Grund abgelehnt ([ENT
 Belege zu Geschichte und Archäologie stehen in [QUELLEN.md](../QUELLEN.md). Das Alte Testament lag beim Prüfen meist nur als englische Wort-für-Wort-Übersetzung vor.
 
 Eine KI, die sich in eine Rolle versetzt, ist keine Fachperson, keine Mutter, kein Kind und keine jüdische Stimme. Diese Prüfung ersetzt Schritt 6 im Ablauf nicht.
+
+## Ergebnis der siebten Prüfung
+
+Am 1.1.2027 haben dreizehn KI-Instanzen alle Inhalte nochmals ganz gelesen. Die Frage kam vom Herausgeber: Schwingt irgendwo der Zeitgeist oder eine politische Haltung mit, und können alle Konfessionen die Seite gleich gut brauchen? Acht haben auf Zeitgeist, Politik und Schulton geachtet, fünf haben je eine kirchliche Sicht eingenommen.
+
+| Gelesen wurde | Befunde | *muss* | *soll* | *kann* |
+|---|---|---|---|---|
+| Zeitgeist, Politik und Schulton, alle Inhalte in acht Teilen | 386 | 52 | 166 | 168 |
+| Reformierte Sicht | 23 | 0 | 14 | 9 |
+| Lutherische Sicht | 26 | 0 | 14 | 12 |
+| Katholische Sicht | 29 | 2 | 16 | 11 |
+| Orthodoxe Sicht | 38 | 2 | 19 | 17 |
+| Freikirchliche Sicht | 52 | 1 | 35 | 16 |
+| **Zusammen** | **554** | **57** | **264** | **233** |
+
+Daraus sind rund 400 Änderungen geworden. Was nicht übernommen ist, steht mit Grund in [ENTSCHEIDE.md](ENTSCHEIDE.md), Nr. 163. Deutlich wurde:
+
+- **Der Zeitgeist sass fast nur unter «Heute».** Ab 11 Jahren ging die Brücke oft über Staat, Recht, Klima, Flucht und Kriege, am häufigsten bei 15. «Worum es geht», Fragen und Verse waren fast durchwegs sauber.
+- **Streitfragen in den kurzen Lesepfaden** kamen öfter aus einer Debatte von heute als aus der Bibel. Acht sind ersetzt, der Lesepfad über die Schöpfung ist neu geschrieben.
+- **Der Umfang der Bibel** störte die katholische und die orthodoxe Sicht am meisten: «Kein Buch der Bibel fehlt» stimmt für ihre Bibel nicht.
+- **Verfasserfragen** bei acht Briefen standen in Karten, die nur sagen sollten, worum es geht.
+- **Das Kirchenjahr fehlte.** Wer Advent oder Erstkommunion suchte, fand nichts.
+- **Anregungen wiederholten sich** bei 14 und 15 Jahren.
+
+Die geänderten Texte hat danach eine andere Instanz gegengelesen (G1). Auch hier gilt G10: Keine dieser Sichten ersetzt einen Menschen aus der jeweiligen Kirche.
 
 ## Ablauf
 

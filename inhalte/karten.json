@@ -1830,7 +1830,7 @@
     "kind",
     "krug"
    ],
-   "unsicher": "Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Geschwister oder nahe Verwandte sind, verstehen die Kirchen verschieden.",
+   "unsicher": "Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Kinder von Maria, Söhne Josefs oder Verwandte sind, sehen die Kirchen verschieden.",
    "frage": "Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria sie grüsst?",
    "antwort": "Das Kind in Elisabets Bauch.",
    "fragestelle": {
@@ -2212,7 +2212,7 @@
       "text": "Mt 16,13–19",
       "usfm": "MAT.16.13-MAT.16.19"
      },
-     "text": "Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Du bist Petrus. Auf diesen Felsen baue ich meine Gemeinde. Ich gebe dir die Schlüssel zum Himmelreich."
+     "text": "Er sagt zu Jesus: Du bist der Christus, der Sohn Gottes. Jesus antwortet: Du bist Petrus, und auf diesen Felsen werde ich meine Gemeinde bauen. Ich gebe dir die Schlüssel des Himmelreichs."
     },
     {
      "ort": "Jerusalem",
@@ -3415,7 +3415,7 @@
       "usfm": "2KI.3.25"
      },
      "wer": "Moab",
-     "text": "Alle Städte rundum sind niedergerissen, nur diese steht noch. Da kommen die Schleuderer."
+     "text": "Israel reisst Moabs Städte nieder, nur diese steht noch. Da kommen die Schleuderer."
     },
     {
      "ort": "Sela",
@@ -3467,7 +3467,7 @@
       "usfm": "AMO.1.8"
      },
      "wer": "Philister",
-     "text": "David trauerte einst um Saul und sang: Erzählt es nicht in den Strassen von Aschkelon (2Sam 1,20)."
+     "text": "David trauerte einst um Saul und Jonatan und sang: Ruft es nicht in den Strassen Aschkelons aus (2Sam 1,20)."
     },
     {
      "ort": "Ekron",
@@ -3480,7 +3480,7 @@
       "usfm": "AMO.1.8"
      },
      "wer": "Philister",
-     "text": "König Ahasja fällt durch ein Gitter und wird krank. Er lässt hier den Gott Baal-Sebub fragen, ob er gesund wird (2Kön 1,2)."
+     "text": "König Ahasja fällt durch ein Gitter und wird krank. Er will hier den Gott Baal-Sebub fragen lassen, ob er gesund wird (2Kön 1,2)."
     }
    ],
    "frage": "König Omri kauft einen Berg und baut darauf die Stadt Samaria. Nach wem heisst sie: nach ihm, seinem Pferd oder dem Verkäufer?",

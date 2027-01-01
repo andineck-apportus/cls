@@ -195,6 +195,17 @@ def leise(o, wo, alter=None):
     if 'hilfe' in o and (o['hilfe'] is not True or alter is not None and alter < 10): f(wo, 'hilfe ist nur true, im Leseplan erst ab 10 Jahren')
     for x in o.values(): leise(x, wo, alter)
 for paket, d in D.items(): leise(d, paket)
+# Nichts aus der Tagespolitik, in keine Richtung: docs/MASSSTAB.md, docs/PRUEFUNG.md, Regel 70. Titel von Quellen und die Politik von damals sind ausgenommen
+TAGES = re.compile(r'\b(?:Klima\w*|Gletscher\w*|Umweltschutz\w*|CO2|Parlament\w*|Jugendparlament\w*|Partei(?:en)?|Abstimmung\w*|Wahlkampf\w*|Demokrat\w*|Bundesrat\w*|Geflüchtete\w*|Flüchtling\w*|Migra\w*|Asyl\w*|Demonstration\w*|Streiks?|Aktivis\w*|Gleichstellung\w*|Femini[sn]\w*|Gender\w*|Völkerrecht\w*|Menschenrecht\w*|Vereinten? Nationen|UNO|Korruption\w*|Konzern\w*|Palästinenser\w*|Rassis\w*|Kolonial\w*|Evolution\w*|Abtreibung\w*|Weltpolitik|(?<!assyrischen )Politik\w*|politische\w*|(?:aus|in) den Nachrichten|Schlagzeile\w*|halal)\b')
+def tages(o, wo):
+    if isinstance(o, dict):
+        for k, x in o.items():
+            if k != 'quellen': tages(x, o.get('id', wo))
+    elif isinstance(o, list):
+        for x in o: tages(x, wo)
+    elif isinstance(o, str):
+        for m in TAGES.findall(o): f(wo, f'«{m}» klingt nach Tagespolitik (docs/PRUEFUNG.md, Regel 70): {o[:60]}')
+for paket, d in D.items(): tages(d, paket)
 for x in D['kinderfragen']['fragen']:
     if not x['frage'].endswith('?') or len(x['antwort']) != 2 or any(len(t.split()) > 52 for t in x['antwort']): f(x['id'], 'zwei kurze Absätze zu einer Frage')
     if not set(x.get('lesen', [])) <= {a['id'] for r in D['leseplan']['reihen'] for a in r['abschnitte']}: f(x['id'], 'Abschnitt gibt es nicht')

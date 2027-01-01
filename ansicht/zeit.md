@@ -107,7 +107,7 @@ Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Go
 
 _etwa 30 bis 100 n. Chr._ · `gemeinden`
 
-An Pfingsten erfüllt Gottes Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Viele lassen sich taufen, beten, brechen Brot. So entstehen Gemeinden. Bald kommen andere Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
+An Pfingsten erfüllt Gottes Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Viele lassen sich taufen, beten, brechen zusammen Brot: Gemeinden entstehen. Bald kommen andere Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
 
 - **Und sonst in der Welt:** Im Jahr 70 zerstörten römische Truppen Jerusalem und den Tempel. Das Judentum lebt weiter, in Synagogen und Familien, bis heute.
 - **Was offen ist:** Wann und von wem einzelne Briefe geschrieben wurden, ist zum Teil umstritten.

@@ -785,7 +785,7 @@
    "id": "B-AMO",
    "buch": "AMO",
    "art": "Propheten",
-   "kern": "Gott schickt einen Viehhirten mit harten Worten: Ihr betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.",
+   "kern": "Gott schickt einen Viehhirten mit harten Worten: Ihr Reichen betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.",
    "fuer_wen": "Amos aus Tekoa in Juda redet zum Nordreich Israel.",
    "anfangen": "L-1YT1-01",
    "warum": "Ein Hirte richtet aus, was Gott ihm aufgetragen hat. Der Priester will ihn loswerden.",
@@ -1005,7 +1005,7 @@
    "fuer_wen": "Sacharja macht den Heimkehrern Mut, die den Tempel bauen.",
    "anfangen": "L-E15C-04",
    "warum": "Spielende Kinder statt Streitwagen: So soll Jerusalem einmal aussehen, sagt Gott.",
-   "hinweis": "Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 klingt das Buch anders.",
+   "hinweis": "Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 geht es um Könige, Hirten und Kriege.",
    "raetsel": "Zehn Männer packen bei mir einen Juden am Gewandzipfel: «Wir wollen mit euch gehen!» Und sogar auf Pferdeglöckchen steht «heilig».",
    "raetselstellen": [
     {
@@ -1101,7 +1101,7 @@
    "id": "B-LUK",
    "buch": "LUK",
    "art": "Evangelium",
-   "kern": "Jesus isst mit Leuten, die andere meiden. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.",
+   "kern": "Jesus ist bei Armen, Kranken und Leuten, die andere meiden. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.",
    "fuer_wen": "Geschrieben für einen Mann namens Theophilus, nach gründlicher Nachforschung.",
    "anfangen": "L-2KI3-04",
    "warum": "Ein Sohn nimmt sein Geld und haut ab. Zu Hause wartet jemand.",
@@ -1286,7 +1286,7 @@
    "fuer_wen": "Paulus schreibt als Gefangener an Christen in Ephesus.",
    "anfangen": "L-E12A-04",
    "warum": "Zwei Gruppen, die nichts miteinander zu tun hatten, wohnen plötzlich im selben Haus.",
-   "hinweis": "Kapitel 5 redet über die Ehe: Frauen sollen sich unterordnen, Männer ihre Frauen lieben wie sich selbst. Kirchen verstehen das verschieden. Kapitel 6 redet zu Sklaven.",
+   "hinweis": "Kapitel 5 über die Ehe: Frauen sollen sich unterordnen, Männer ihre Frauen lieben wie sich selbst. Kirchen verstehen das verschieden. Kapitel 6 verlangt von Sklaven Gehorsam.",
    "raetsel": "Bei mir bekommt man eine ganze Rüstung, vom Helm bis zu den Schuhen. Gekämpft wird ausdrücklich nicht gegen Menschen.",
    "raetselstellen": [
     {
@@ -1336,7 +1336,7 @@
    "fuer_wen": "Paulus und Timotheus schreiben an Christen, die Paulus nie gesehen haben.",
    "anfangen": "L-E12A-07",
    "warum": "Wie sieht ein Gott aus, den niemand sehen kann? Paulus hat eine Antwort.",
-   "hinweis": "Kapitel 3 redet zu Familien von damals: Frauen sollen sich unterordnen, Männer ihre Frauen lieben, Väter ihre Kinder nicht reizen. Auch zu Sklaven redet es.",
+   "hinweis": "Kapitel 3 redet zu Familien: Frauen sollen sich unterordnen, Männer ihre Frauen lieben, Väter ihre Kinder nicht reizen, Sklaven gehorchen. Kirchen verstehen das verschieden.",
    "raetsel": "«Fass das nicht an, koste das nicht, berühre das nicht!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben?",
    "raetselstellen": [
     {
@@ -1409,7 +1409,7 @@
    "fuer_wen": "Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.",
    "anfangen": "L-E15B-04",
    "warum": "Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.",
-   "hinweis": "In Kapitel 2 stehen Sätze über Männer und Frauen, die Kirchen verschieden verstehen.",
+   "hinweis": "In Kapitel 2 sollen Frauen in Stille lernen und nicht lehren. Kirchen verstehen das verschieden.",
    "raetsel": "In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn.",
    "raetselstellen": [
     {
@@ -1471,7 +1471,7 @@
    "fuer_wen": "Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.",
    "anfangen": "L-E15B-06",
    "warum": "Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.",
-   "hinweis": "Kapitel 2 hat Rat für Alte und Junge, auch für Sklaven. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
+   "hinweis": "Kapitel 2 hat Rat für Alte und Junge. Ehefrauen und Sklaven sollen sich unterordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
    "raetsel": "In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben?",
    "raetselstellen": [
     {
@@ -1494,7 +1494,7 @@
    "fuer_wen": "Paulus schreibt aus der Haft an Philemon und seine Hausgemeinde.",
    "anfangen": "L-2PT3-06",
    "warum": "Ein kurzer Brief, eine heikle Bitte. Was Philemon tut, bleibt offen.",
-   "hinweis": "Sklaven gab es damals in vielen Häusern. Ob Onesimus freikommt, steht nicht da.",
+   "hinweis": "Sklaverei war damals verbreitet, Paulus verbietet sie hier nicht. Ob Onesimus freikommt, steht nicht da.",
    "raetsel": "Ich bin der kürzeste Brief von Paulus und enthalte ein Wortspiel: Einer heisst «nützlich», war aber eine Weile zu nichts nütze.",
    "raetselstellen": [
     {
@@ -1540,7 +1540,7 @@
    "fuer_wen": "Jakobus schreibt an «die zwölf Stämme», die überall verstreut leben.",
    "anfangen": "L-1PT1-10",
    "warum": "Das hat jeder im Mund, und niemand bekommt es ganz gezähmt.",
-   "hinweis": "Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an den, den Paulus «Bruder des Herrn» nennt (Gal 1,19).",
+   "hinweis": "Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an Jakobus, den «Bruder des Herrn» (Gal 1,19).",
    "raetsel": "Bei mir schaut einer in den Spiegel, geht weg und weiss sofort nicht mehr, wie er aussieht.",
    "raetselstellen": [
     {
@@ -1563,7 +1563,7 @@
    "fuer_wen": "Petrus schreibt an verstreut lebende Christen in der heutigen Türkei.",
    "anfangen": "L-E14A-06",
    "warum": "Hier geht es um etwas, das sogar Engel neugierig macht.",
-   "hinweis": "Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen. Kapitel 3 redet zu Ehefrauen und Ehemännern. Niemand muss Gewalt aushalten.",
+   "hinweis": "Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen. In Kapitel 3 sollen Ehefrauen sich unterordnen, Ehemänner sie ehren. Niemand muss Gewalt aushalten.",
    "raetsel": "Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins.",
    "raetselstellen": [
     {

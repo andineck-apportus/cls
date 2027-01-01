@@ -6,15 +6,15 @@ Aufgenommen ist nur, was geprüft ist, beim Bibeltext bleibt und einen Mehrwert 
 
 **Neu hier?** [AGENTS.md](AGENTS.md) sagt auf einer Seite, was feststeht und wie wir arbeiten. [OFFEN.md](docs/OFFEN.md) sagt, was noch zu tun ist, auch für den Wechsel auf clslife.org.
 
-**Stand 31.12.2026:** Alle Inhalte sind in sieben Fachrollen geprüft und überarbeitet, von einer KI, nicht von Personen. Von der Website gibt es einen Entwurf mit Startseite, Leseplan, Lesepfaden, Entdecken, Raten, Abdeckung der Bibel und dem Bereich «Welt» (Zeit, Karten, Personen, Bücher, Feste, Altes Testament im Neuen). Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht. Menschen können jetzt direkt auf der Seite mitlesen und Rückmeldungen geben, ohne Konto und ohne Mail: [MITLESEN.md](docs/MITLESEN.md) sagt, wie es geht, die [Prüfaufträge](docs/PRUEFAUFTRAEGE.md) sagen, worauf es ankommt. Was entschieden wurde und warum, steht in [ENTSCHEIDE.md](docs/ENTSCHEIDE.md), was Kinder je Alter brauchen, in [KINDER.md](docs/KINDER.md).
+**Stand 1.1.2027:** Alle Inhalte sind in sieben Fachrollen geprüft und überarbeitet, danach nochmals auf Zeitgeist und Politik und aus fünf kirchlichen Sichten gelesen, alles von einer KI, nicht von Personen. Von der Website gibt es einen Entwurf mit Startseite, Leseplan, Lesepfaden, Entdecken, Raten, Abdeckung der Bibel und dem Bereich «Welt» (Zeit, Karten, Personen, Bücher, Feste, Altes Testament im Neuen), dazu einer Seite über [Level Bible](https://levelbible.pages.dev) und [Zakkai](https://zakkai.andineck.workers.dev) (`werkzeug/projekte.py`). Er liegt als Vorschau bei Cloudflare, gesperrt für Suchmaschinen. Unter clslife.org ist er noch nicht. Menschen können jetzt direkt auf der Seite mitlesen und Rückmeldungen geben, ohne Konto und ohne Mail: [MITLESEN.md](docs/MITLESEN.md) sagt, wie es geht, die [Prüfaufträge](docs/PRUEFAUFTRAEGE.md) sagen, worauf es ankommt. Was entschieden wurde und warum, steht in [ENTSCHEIDE.md](docs/ENTSCHEIDE.md), was Kinder je Alter brauchen, in [KINDER.md](docs/KINDER.md).
 
 ## Inhalte
 
 | Paket | Umfang | Lesen | Daten |
 |---|---|---|---|
-| Entdecken | 211 Impulse zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
+| Entdecken | 211 Texte zu Bibelabschnitten: beobachten, fragen, weiterdenken | [Ansicht](ansicht/entdecken.md) | [JSON](inhalte/entdecken.json) |
 | Lesepfade | 5 Wege mit 28 Stationen, dazu Lesarten mit Quellen | [Ansicht](ansicht/lesepfade.md) | [JSON](inhalte/lesepfade.json) |
-| Kurze Lesepfade | 29 Fragen von Jugendlichen und Kindern, je mit mehreren Stationen quer durch die Bibel | [Ansicht](ansicht/kurzpfade.md) | [JSON](inhalte/kurzpfade.json) |
+| Kurze Lesepfade | 30 Fragen von Jugendlichen und Kindern, je mit mehreren Stationen quer durch die Bibel | [Ansicht](ansicht/kurzpfade.md) | [JSON](inhalte/kurzpfade.json) |
 | Leseplan | 640 Abschnitte in 80 Reihen, von 0 bis 15 Jahren. Jeder mit Rate-Frage, drei Zeichen, Vers zum Mitnehmen, Damals, Heute, Anregung und «Mehr dazu» (1877 weiterführende Stellen). 275 haben einen Hinweis vor schweren Texten, 63 lange einen Kern für heute | [Ansicht](ansicht/leseplan.md) | [JSON](inhalte/leseplan.json) |
 | Altes Testament im Neuen | 215 Bezüge, jeder kurz erklärt, 28 mit Rate-Frage | [Ansicht](ansicht/at-im-nt.md) | [JSON](inhalte/at-im-nt.json) |
 | Feste | 15 Feste und besondere Zeiten, jedes mit Rate-Frage, drei Zeichen und «Heute» | [Ansicht](ansicht/feste.md) | [JSON](inhalte/feste.json) |

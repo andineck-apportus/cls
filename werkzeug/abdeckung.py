@@ -34,7 +34,7 @@ def zahlen(G, ids=False):
 def kasten_text(G, r):
     '''Überschrift und Satz neben dem Feld, auf der Startseite und im Leseplan gleich'''
     assert G['buecher'] == len(BUCH), 'Die Überschrift sagt, dass kein Buch fehlt'
-    return f'<div><h2>Kein Buch der Bibel fehlt</h2>{zahlen(G)}<p>So viel von der Bibel kommt im Leseplan vor, von 0 bis 15 Jahren.</p><p>Jedes Kästchen ist ein Kapitel, gefüllt so weit, wie es vorkommt.</p><p class="knopfzeile"><a class="kn tanne" href="{r}abdeckung/">Alter und Bücher ansehen</a></p></div>'
+    return f'<div><h2>Aus jedem Buch etwas</h2>{zahlen(G)}<p>So viel kommt im Leseplan vor, von 0 bis 15 Jahren. Gezählt sind die 66 Bücher, die evangelische, katholische und orthodoxe Bibeln gemeinsam haben.</p><p>Jedes Kästchen ist ein Kapitel, gefüllt so weit, wie es vorkommt.</p><p class="knopfzeile"><a class="kn tanne" href="{r}abdeckung/">Alter und Bücher ansehen</a></p></div>'
 def regler(R):
     s = ''; bis = max(r['alter'] for r in R); bei = lambda a: len(menge(X := [x for r in R if r['alter'] <= a for x in r['abschnitte']]) | weiter(X)); voll = bei(bis)
     for a in range(bis + 1): s += f'<button type="button" data-a="{a}" aria-label="Bis Alter {a}" aria-pressed="{str(a == bis).lower()}" class="an" style="--h:{bei(a) / voll:.3f}">{a}</button>'

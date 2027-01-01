@@ -315,7 +315,7 @@ Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an d
 
 > **Gut zu wissen:** Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.
 
-_Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Geschwister oder nahe Verwandte sind, verstehen die Kirchen verschieden._
+_Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Kinder von Maria, Söhne Josefs oder Verwandte sind, sehen die Kirchen verschieden._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
@@ -370,7 +370,7 @@ _Unsicher: Wo Betsaida lag, ist nicht sicher. Wo Petrus starb, sagt die Bibel ni
 |---|---|---|---|
 | Betsaida | Joh 1,40–44 | Aus dieser Stadt kommen Simon und sein Bruder Andreas. Jesus gibt Simon einen neuen Namen: Petrus, der Fels. | 32.91, 35.631 (unsicher) |
 | Kafarnaum | Mk 1,16–31 | Am See lässt er sein Netz liegen und geht mit Jesus. In seinem Haus hat die Schwiegermutter Fieber. Jesus nimmt ihre Hand, und das Fieber ist weg. | 32.881, 35.575 (wahrscheinlich) |
-| Cäsarea Philippi | Mt 16,13–19 | Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Du bist Petrus. Auf diesen Felsen baue ich meine Gemeinde. Ich gebe dir die Schlüssel zum Himmelreich. | 33.249, 35.694 (wahrscheinlich) |
+| Cäsarea Philippi | Mt 16,13–19 | Er sagt zu Jesus: Du bist der Christus, der Sohn Gottes. Jesus antwortet: Du bist Petrus, und auf diesen Felsen werde ich meine Gemeinde bauen. Ich gebe dir die Schlüssel des Himmelreichs. | 33.249, 35.694 (wahrscheinlich) |
 | Jerusalem | Lk 22,54–62 | Jesus ist verhaftet. Am Feuer im Hof wird Petrus dreimal erkannt, und dreimal streitet er es ab. Der Hahn kräht, und Petrus weint. | 31.777, 35.234 (wahrscheinlich) |
 | See Tiberias | Joh 21,1–17 | Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja, und Jesus sagt: Weide meine Schafe. | 32.819, 35.59 (wahrscheinlich) |
 | Jerusalem | Apg 2,1–41 | An Pfingsten kommt der Heilige Geist, mit einem Brausen wie ein Sturm. Petrus steht auf und redet zu einer grossen Menge. Etwa dreitausend Menschen lassen sich taufen. | 31.777, 35.234 (wahrscheinlich) |
@@ -522,12 +522,12 @@ Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte
 | Damaskus | Aram | 1Kön 15,18 | Hauptstadt. Unsere Flüsse sind besser als alle Gewässer Israels, findet Naaman. Dann badet er doch im Jordan (2Kön 5,12–14). | 33.511, 36.306 (wahrscheinlich) |
 | Sidon | Phönizien | 1Kön 16,31 | Von hier kommt Isebel, die Frau von König Ahab. Ihr Vater ist König der Sidonier. | 33.561, 35.372 (wahrscheinlich) |
 | Rabba | Ammon | Am 1,14 | Hauptstadt der Ammoniter. Hier zeigte man das riesige Bett von König Og, ganz aus Eisen (5Mo 3,11). | 31.955, 35.934 (wahrscheinlich) |
-| Kir-Heres | Moab | 2Kön 3,25 | Alle Städte rundum sind niedergerissen, nur diese steht noch. Da kommen die Schleuderer. | 31.181, 35.701 (wahrscheinlich) |
+| Kir-Heres | Moab | 2Kön 3,25 | Israel reisst Moabs Städte nieder, nur diese steht noch. Da kommen die Schleuderer. | 31.181, 35.701 (wahrscheinlich) |
 | Sela | Edom | 2Kön 14,7 | Der Name heisst «Fels». König Amazja von Juda erobert den Ort. | 30.781, 35.574 (unsicher) |
 | Gaza | Philister | Am 1,6 | Hier riss Simson einst mitten in der Nacht das Stadttor heraus und trug es auf einen Berg (Ri 16,3). | 31.504, 34.464 (wahrscheinlich) |
 | Aschdod | Philister | Am 1,8 | Hier stellte man einst Gottes Lade neben das Götterbild Dagon. Am Morgen lag Dagon auf dem Gesicht (1Sam 5,1–5). | 31.757, 34.658 (wahrscheinlich) |
-| Aschkelon | Philister | Am 1,8 | David trauerte einst um Saul und sang: Erzählt es nicht in den Strassen von Aschkelon (2Sam 1,20). | 31.664, 34.546 (wahrscheinlich) |
-| Ekron | Philister | Am 1,8 | König Ahasja fällt durch ein Gitter und wird krank. Er lässt hier den Gott Baal-Sebub fragen, ob er gesund wird (2Kön 1,2). | 31.777, 34.852 (wahrscheinlich) |
+| Aschkelon | Philister | Am 1,8 | David trauerte einst um Saul und Jonatan und sang: Ruft es nicht in den Strassen Aschkelons aus (2Sam 1,20). | 31.664, 34.546 (wahrscheinlich) |
+| Ekron | Philister | Am 1,8 | König Ahasja fällt durch ein Gitter und wird krank. Er will hier den Gott Baal-Sebub fragen lassen, ob er gesund wird (2Kön 1,2). | 31.777, 34.852 (wahrscheinlich) |
 
 ### Orte aus den späteren Briefen
 

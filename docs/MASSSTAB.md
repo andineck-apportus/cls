@@ -6,8 +6,8 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 
 - **Was dasteht.** Beobachtungen, Fragen mit Antwort im Text, Zusammenhänge zwischen Stellen.
 - **Offene Fragen.** «Weiterdenken» gibt keine Antwort vor und lenkt nicht auf eine bestimmte hin.
-- **Schwieriges bleibt sichtbar.** Gericht, Gewalt und Wunder werden weder weggelassen noch ausgemalt. Wo nötig, steht ein Hinweis, ab 10 Jahren leise unter «Gut zu wissen».
-- **Lesarten neutral.** Wo Kirchen einen Text verschieden verstehen, steht das ohne Wertung da.
+- **Schwieriges bleibt sichtbar.** Gericht und Gewalt werden weder weggelassen noch ausgemalt, Wunder so erzählt, wie sie dastehen. Wo nötig, steht ein Hinweis, ab 10 Jahren leise unter «Gut zu wissen».
+- **Lesarten neutral.** Wo Kirchen einen Text verschieden verstehen, steht das ohne Wertung da. Reformierte, lutherische, katholische, orthodoxe und freikirchliche Familien sollen die Seite gleich gut brauchen können.
 
 ## Was nicht hineinkommt
 
@@ -18,6 +18,7 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - Vergleiche zwischen Altem und Neuem Testament, die das Neue Testament nicht selbst herstellt
 - erfundene Einzelheiten und Sachwissen ohne Beleg
 - Fachdiskussionen über Entstehung und Ausgrabungen
+- **Heutige Streitthemen und Tagespolitik,** in keine Richtung: Parteien, Abstimmungen, Klima, Migration, Kriege von heute, Bewegungen und Debatten. Die Bibel dient nicht als Beleg für eine politische Haltung, auch nicht für die gegenteilige. Was der Text selbst sagt, bleibt in seinen eigenen Worten stehen: Arme schützen, ehrlich wiegen, Fremde aufnehmen, gerecht richten. Die Brücke zu heute geht über den Alltag von Kindern und Familien, nicht über die Nachrichten (Regeln 70 bis 72 in [PRUEFUNG.md](PRUEFUNG.md))
 - Sexuelle Ausrichtung und gleichgeschlechtliche Sexualität, weder dafür noch dagegen, auch nicht als Andeutung, als Hinweis auf verschiedene Auslegungen oder als Link. Was in der Bibel steht, steht dort. Ob und was es heute bedeutet, überlassen wir den Lesenden
 - der Koran. Wir bleiben beim Bibeltext
 - Angaben, zu welcher Kirche jemand aus dem Verein gehört. Die Inhalte sollen über die Konfessionen hinweg hilfreich sein
@@ -28,17 +29,18 @@ Was auf clslife.org kommt, erfüllt drei Bedingungen: Es ist am Bibeltext geprü
 - **Leseplan:** Jeder Eintrag ist ein Bibelabschnitt oder eine kleine Gruppe von Abschnitten. Der Titel sagt, was dort geschieht oder wovon der Text redet. Das Alter ist ein Vorschlag, meist aus dem CLS-Lehrplan. Abschnitte mit `herkunft: ergaenzung` sind 2026 dazugekommen.
   - **Worum es geht** (`inhalt`): nur, was in genau diesen Versen steht.
   - **Damals:** eine Sache aus Zeit, Ort, Brauch oder Zusammenhang, wenn möglich mit Bibelstelle, sonst breit gesichertes Grundwissen.
-  - **Heute:** eine Beobachtung als Brücke, keine Regel, kein Appell, kein Versprechen.
+  - **Heute:** eine Beobachtung aus dem Alltag als Brücke, keine Regel, kein Appell, kein Versprechen, nichts aus den Nachrichten. Der Satz soll auch in zwanzig Jahren noch stimmen.
   - **Anregung:** etwas zum Tun, Schauen oder Besprechen, das aus dem Text kommt und zum Alter passt. Bis 9 Jahre an die Erwachsenen gerichtet, die mitlesen, ab 10 an die Jugendlichen selbst.
   - Kommt eine Geschichte in mehreren Altern vor, hat jeder Eintrag einen eigenen Blickwinkel.
 - **Entdecken:** ohne Altersangabe, geordnet nach der Reihenfolge der Bibel. «Entdecken» braucht immer eine Antwort aus dem Text.
 - **Lesepfade:** ausführliche Fassung einzelner Themen aus «Entdecken». Jede Lesart unter «Verschieden verstanden» hat mindestens eine Quelle, die nachgelesen ist. Streitfragen werden dargestellt, nicht entschieden.
-- **Kurze Lesepfade:** eine Frage, wie Jugendliche und Kinder sie stellen, und fünf bis sieben ganze Abschnitte aus verschiedenen Büchern, keine einzelnen Belegverse. Dazu eine kurze Einleitung, eine Streitfrage mit zwei Seiten, eine Anregung und ein Vers zum Mitnehmen, der in keinem anderen kurzen Lesepfad vorkommt. Ab 10 Jahren. Ein Abschnitt im Leseplan führt mit dem Feld `lesepfad` (Kennung wie `K-freunde`) dorthin. Bevor ein neuer entsteht, schauen, ob ein bestehender das Thema schon hat.
+- **Kurze Lesepfade:** eine Frage, wie Jugendliche und Kinder sie stellen, und fünf bis sieben ganze Abschnitte aus verschiedenen Büchern, keine einzelnen Belegverse. Dazu eine kurze Einleitung, eine Streitfrage mit zwei Seiten, die beide aus dem Bibeltext kommen, eine Anregung und ein Vers zum Mitnehmen, der in keinem anderen kurzen Lesepfad vorkommt. Ab 10 Jahren. Ein Abschnitt im Leseplan führt mit dem Feld `lesepfad` (Kennung wie `K-freunde`) dorthin. Zurück in den Leseplan führt jede Station, zu der es ab 10 Jahren einen passenden Abschnitt gibt; das rechnet `website.py` aus. Bevor ein neuer entsteht, schauen, ob ein bestehender das Thema schon hat.
 - **Altes Testament im Neuen:** nur Zitate, Anspielungen und ausdrücklich genannte Personen oder Ereignisse. Die Erklärung sagt, was die Schreibenden des Neuen Testaments mit dem Text tun.
 - **Karten:** Jeder Ort hat eine Bibelstelle. Unsichere Lagen sind bezeichnet.
 - **Personen:** Ein bis vier Sätze, höchstens 32 Wörter, nur was in den genannten Versen steht. Auch Menschen ohne Namen gehören dazu. Wissen von ausserhalb der Bibel und offene Fragen stehen im Hinweis, nicht im Text. Ein Eintrag sagt, was jemand tut, nicht, was wir von ihm halten sollen.
 - **Zeit:** Die elf Schritte erzählen, was die Bibel erzählt, in ihrer Reihenfolge. Jahreszahlen stehen nur, wo sie breit vertreten sind, sonst heisst es «unbekannt» oder «weiss man nicht genau». Was offen ist, steht bei jedem Schritt.
-- **Bücher:** Eine Karte sagt, worum es geht und wo man anfangen kann. Wer ein Buch geschrieben hat, steht nur da, wenn das Buch es selbst sagt.
+- **Bücher:** Eine Karte sagt, worum es geht und wo man anfangen kann. Wer ein Buch geschrieben hat, steht nur da, wenn das Buch es selbst sagt. Ob Fachleute das anders sehen, steht nicht da. Die 66 Bücher sind jene, die den Kirchen gemeinsam sind; dass katholische und orthodoxe Bibeln mehr haben, steht dabei.
+- **Feste:** die Feste der Bibel. Christliche Festtage sind später entstanden; zu ihnen steht nur der Weg zur Geschichte im Leseplan.
 
 Was in den Bereich «Welt» kommt, beantwortet eine Frage, die beim Lesen auftaucht: Wann, wo, wer, welches Buch. Es ist mit dem Leseplan in beide Richtungen verbunden. Eine Sammlung, die niemand beim Lesen braucht, nehmen wir nicht auf, auch wenn sie stimmt.
 

@@ -326,7 +326,7 @@ Heuschrecken haben alles kahl gefressen. Joel ruft zum Fasten auf, und Gott vers
 
 _Propheten_ · `B-AMO`
 
-Gott schickt einen Viehhirten mit harten Worten: Ihr betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.
+Gott schickt einen Viehhirten mit harten Worten: Ihr Reichen betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.
 
 - **Für wen:** Amos aus Tekoa in Juda redet zum Nordreich Israel.
 - **Hier anfangen:** Amos (Alter 13): Ein Hirte richtet aus, was Gott ihm aufgetragen hat. Der Priester will ihn loswerden.
@@ -418,7 +418,7 @@ Sacharja sieht nachts seltsame Bilder von Pferden, Hörnern und einem Leuchter. 
 
 - **Für wen:** Sacharja macht den Heimkehrern Mut, die den Tempel bauen.
 - **Hier anfangen:** Ein König auf einem Esel (Alter 15): Spielende Kinder statt Streitwagen: So soll Jerusalem einmal aussehen, sagt Gott.
-- **Hinweis:** Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 klingt das Buch anders.
+- **Hinweis:** Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 geht es um Könige, Hirten und Kriege.
 - **Rätsel (knifflig):** Zehn Männer packen bei mir einen Juden am Gewandzipfel: «Wir wollen mit euch gehen!» Und sogar auf Pferdeglöckchen steht «heilig». (Sach 8,23; Sach 14,20)
 
 ## Maleachi
@@ -458,7 +458,7 @@ Keine Geburt, gleich mittendrin: Jesus zieht umher, heilt und wird missverstande
 
 _Evangelium_ · `B-LUK`
 
-Jesus isst mit Leuten, die andere meiden. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.
+Jesus ist bei Armen, Kranken und Leuten, die andere meiden. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.
 
 - **Für wen:** Geschrieben für einen Mann namens Theophilus, nach gründlicher Nachforschung.
 - **Hier anfangen:** Der Vater und der jüngere Sohn (Alter 6): Ein Sohn nimmt sein Geld und haut ab. Zu Hause wartet jemand.
@@ -539,7 +539,7 @@ Fremde werden Familie: Juden und Menschen aus anderen Völkern gehören durch Je
 
 - **Für wen:** Paulus schreibt als Gefangener an Christen in Ephesus.
 - **Hier anfangen:** Epheser: Aus Fremden werden Hausgenossen (Alter 12): Zwei Gruppen, die nichts miteinander zu tun hatten, wohnen plötzlich im selben Haus.
-- **Hinweis:** Kapitel 5 redet über die Ehe: Frauen sollen sich unterordnen, Männer ihre Frauen lieben wie sich selbst. Kirchen verstehen das verschieden. Kapitel 6 redet zu Sklaven.
+- **Hinweis:** Kapitel 5 über die Ehe: Frauen sollen sich unterordnen, Männer ihre Frauen lieben wie sich selbst. Kirchen verstehen das verschieden. Kapitel 6 verlangt von Sklaven Gehorsam.
 - **Rätsel (mittel):** Bei mir bekommt man eine ganze Rüstung, vom Helm bis zu den Schuhen. Gekämpft wird ausdrücklich nicht gegen Menschen. (Eph 6,12–17)
 
 ## Philipper
@@ -561,7 +561,7 @@ In Jesus hält alles zusammen, heisst es am Anfang. Darum soll euch niemand wege
 
 - **Für wen:** Paulus und Timotheus schreiben an Christen, die Paulus nie gesehen haben.
 - **Hier anfangen:** Kolosser: Bild des unsichtbaren Gottes (Alter 12): Wie sieht ein Gott aus, den niemand sehen kann? Paulus hat eine Antwort.
-- **Hinweis:** Kapitel 3 redet zu Familien von damals: Frauen sollen sich unterordnen, Männer ihre Frauen lieben, Väter ihre Kinder nicht reizen. Auch zu Sklaven redet es.
+- **Hinweis:** Kapitel 3 redet zu Familien: Frauen sollen sich unterordnen, Männer ihre Frauen lieben, Väter ihre Kinder nicht reizen, Sklaven gehorchen. Kirchen verstehen das verschieden.
 - **Rätsel (knifflig):** «Fass das nicht an, koste das nicht, berühre das nicht!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben? (Kol 2,20–21)
 
 ## 1. Thessalonicher
@@ -594,7 +594,7 @@ Timotheus soll in Ephesus eine Gemeinde leiten. Er bekommt Rat: wer Verantwortun
 
 - **Für wen:** Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.
 - **Hier anfangen:** Zu jung zum Leiten? (Alter 15): Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.
-- **Hinweis:** In Kapitel 2 stehen Sätze über Männer und Frauen, die Kirchen verschieden verstehen.
+- **Hinweis:** In Kapitel 2 sollen Frauen in Stille lernen und nicht lehren. Kirchen verstehen das verschieden.
 - **Rätsel (knifflig):** In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn. (1Tim 1,2; 1Tim 4,12; 1Tim 5,23)
 
 ## 2. Timotheus
@@ -616,7 +616,7 @@ Titus soll auf Kreta Ordnung in die jungen Gemeinden bringen: verlässliche Leut
 
 - **Für wen:** Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.
 - **Hier anfangen:** Wer soll auf Kreta leiten? (Alter 15): Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.
-- **Hinweis:** Kapitel 2 hat Rat für Alte und Junge, auch für Sklaven. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.
+- **Hinweis:** Kapitel 2 hat Rat für Alte und Junge. Ehefrauen und Sklaven sollen sich unterordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.
 - **Rätsel (mittel):** In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben? (Tit 1,12)
 
 ## Philemon
@@ -627,7 +627,7 @@ Onesimus gehört Philemon als Sklave und ist weg. Nun schickt Paulus ihn zurück
 
 - **Für wen:** Paulus schreibt aus der Haft an Philemon und seine Hausgemeinde.
 - **Hier anfangen:** Paulus an Philemon (Alter 12): Ein kurzer Brief, eine heikle Bitte. Was Philemon tut, bleibt offen.
-- **Hinweis:** Sklaven gab es damals in vielen Häusern. Ob Onesimus freikommt, steht nicht da.
+- **Hinweis:** Sklaverei war damals verbreitet, Paulus verbietet sie hier nicht. Ob Onesimus freikommt, steht nicht da.
 - **Rätsel (knifflig):** Ich bin der kürzeste Brief von Paulus und enthalte ein Wortspiel: Einer heisst «nützlich», war aber eine Weile zu nichts nütze. (Phlm 10–11)
 
 ## Hebräer
@@ -649,7 +649,7 @@ Glaube ohne Taten ist tot, sagt Jakobus. Er redet über Reiche und Arme, über d
 
 - **Für wen:** Jakobus schreibt an «die zwölf Stämme», die überall verstreut leben.
 - **Hier anfangen:** Was Jakobus über die Zunge schreibt (Alter 11): Das hat jeder im Mund, und niemand bekommt es ganz gezähmt.
-- **Hinweis:** Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an den, den Paulus «Bruder des Herrn» nennt (Gal 1,19).
+- **Hinweis:** Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an Jakobus, den «Bruder des Herrn» (Gal 1,19).
 - **Rätsel (knifflig):** Bei mir schaut einer in den Spiegel, geht weg und weiss sofort nicht mehr, wie er aussieht. (Jak 1,23–24)
 
 ## 1. Petrus
@@ -660,7 +660,7 @@ Trost für Christen, die verspottet werden und sich fremd fühlen: Ihr seid Gott
 
 - **Für wen:** Petrus schreibt an verstreut lebende Christen in der heutigen Türkei.
 - **Hier anfangen:** Petrus: Hoffnung in der Fremde (Alter 14): Hier geht es um etwas, das sogar Engel neugierig macht.
-- **Hinweis:** Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen. Kapitel 3 redet zu Ehefrauen und Ehemännern. Niemand muss Gewalt aushalten.
+- **Hinweis:** Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen. In Kapitel 3 sollen Ehefrauen sich unterordnen, Ehemänner sie ehren. Niemand muss Gewalt aushalten.
 - **Rätsel (mittel):** Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins. (1Petr 1,1; 1Petr 2,5; Mt 16,18)
 
 ## 2. Petrus
