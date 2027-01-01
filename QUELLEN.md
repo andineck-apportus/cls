@@ -46,7 +46,6 @@ Stand 29.12.2026. Am Schluss jeder Zeile steht, wie weit die Quelle gelesen ist:
 
 | Eintrag | Angabe | Quelle | |
 |---|---|---|---|
-| L-1DC1-10 | Ochse und Esel kennen wir von Bildern, die viel später entstanden sind | [smb.museum-digital.de](https://smb.museum-digital.de/pdf/object/141408.pdf?lang=de) | A |
 | L-1KI1-10 | Langes Gebet nach Dan 3,23 in katholischen und orthodoxen Bibeln | [bibleserver.com](https://www.bibleserver.com/EU/Daniel3) | N |
 | L-1MI1-03 | In Babylonien nahm man für grosse Tempel gebrannte Ziegel und Asphalt, weil es dort kaum Steine gab (1Mo 11,3) | [courses.lumenlearning.com](https://courses.lumenlearning.com/suny-arthistory1/chapter/ziggurat-of-ur/) | A |
 | L-1MI1-09 | Abraham wiegt das Silber ab, denn Münzen gab es noch nicht (1Mo 23,16) | [economics.yale.edu](https://economics.yale.edu/sites/default/files/2024-09/First_Coins_Working_Version_Yale_20240909.pdf) | A |
@@ -94,9 +93,6 @@ Stand 29.12.2026. Am Schluss jeder Zeile steht, wie weit die Quelle gelesen ist:
 | H-042 | Belschazzar ist nach babylonischen Texten Sohn Nabonids | [Wikipedia: Belshazzar](https://en.wikipedia.org/wiki/Belshazzar) | N |
 | H-044 | Kyros-Zylinder im British Museum | [britishmuseum.org](https://www.britishmuseum.org/explore/highlights/highlight_objects/me/c/cyrus_cylinder.aspx), [biblicalarchaeology.org](https://www.biblicalarchaeology.org/daily/ancient-cultures/the-cyrus-cylinder/) | N |
 | H-046 | Xerxes bei griechischen Geschichtsschreibern, Ester nur in der Bibel | [thetorah.com](https://www.thetorah.com/article/if-achashverosh-is-xerxes-is-esther-his-wife-amestris), [Wikipedia: Ahasuerus](https://en.wikipedia.org/wiki/Ahasuerus) | N |
-| LP-J13-T4-L02 | Gebetsrichtung Jerusalem und Mekka (Sure 2,142–150) | [legacy.quran.com](https://legacy.quran.com/2/142-150) | N |
-| LP-J13-T4-L09 | Hoffnung für Menschen ohne christlichen Glauben (Lumen gentium 16, Lausanner Verpflichtung 3) | [vatican.va](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_ge.html), [lausanne.org](https://lausanne.org/statement/lausanne-covenant) | N |
-| LP-J15-T4-L11 | Kirchen und Evolution | [vatican.va](https://www.vatican.va/archive/catechism_ge/p1s2c1p4_ge.htm), [bible-researcher.com](https://bible-researcher.com/chicago2.html) | A |
 | N-009 | Herodes lässt eigene Söhne töten | [nationalgeographic.com](https://www.nationalgeographic.com/history/article/who-was-the-real-king-herod-the-great-bible-christmas-birth-of-jesus) | N |
 | N-011 | Quirinius kommt nach Josephus um 6 n. Chr. nach Syrien | [Wikipedia: Census of Quirinius](https://en.wikipedia.org/wiki/Census_of_Quirinius), [tyndale.cam.ac.uk](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/) | N |
 | N-054 | Pilatus: Amt und Grausamkeit | [worldhistory.org](https://www.worldhistory.org/Pontius_Pilate), [Wikipedia: Pilate stone](https://en.wikipedia.org/wiki/Pilate_stone) | N |
@@ -105,11 +101,76 @@ Stand 29.12.2026. Am Schluss jeder Zeile steht, wie weit die Quelle gelesen ist:
 | exil | Jojachin und Tausende werden 597 v. Chr. weggeführt | [livius.org](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/) | N |
 | jesus | Herodes, danach Statthalter in Judäa; Volkszählung unter Quirinius | [Wikipedia: Census of Quirinius](https://en.wikipedia.org/wiki/Census_of_Quirinius) | N |
 | jesus | Herodes stirbt 4 v. Chr. | [Wikipedia: Herod the Great](https://en.wikipedia.org/wiki/Herod_the_Great) | N |
-| richter | Wie Israel ins Land kam, ist umstritten | [library.biblicalarchaeology.org](https://library.biblicalarchaeology.org/collections/where-did-early-israelites-come/) | N |
 | zwei | Sanherib zieht 701 v. Chr. gegen Jerusalem, von einer Eroberung steht nichts da | [Wikipedia: Sennacherib's Annals](https://en.wikipedia.org/wiki/Sennacherib%27s_Annals), [metmuseum.org](https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/sennacherib-and-jerusalem) | N |
 | zwischen | Alexander, Hasmonäer, Römer | [livius.org](https://www.livius.org/dynasty/hasmonaeans/), [bu.edu](https://www.bu.edu/mzank/Jerusalem/cp/hasmoneans.htm) | N |
 
 **Eigenes Wissen ohne nachgeschlagene Quelle** sind weiterhin die meisten übrigen Angaben unter «Damals», dazu die Stellen bei Josephus zu L-2MI3-10 (Jüdische Altertümer 17,299–314). Wer eine davon belegt oder widerlegt, trägt sie hier ein.
+
+## Belege aus der siebten Prüfung
+
+Stand 1.1.2027, Kennungen und Zeichen wie oben. Hier heisst **N**: Die Seite ist geöffnet, gelesen ist meist nur die Stelle, um die es geht. Mehrere Angaben stützen sich allein auf Wikipedia.
+
+| Eintrag | Angabe | Quelle | |
+|---|---|---|---|
+| L-1DC1-10 | Ochse und Esel auf alten Bildern und Ikonen gehen auf Jes 1,3 zurück | [oca.org](https://www.oca.org/reflections/fr.-lawrence-farley/knowing-the-masters-manger), [orthodoxwiki.org](https://orthodoxwiki.org/Nativity_Icon), [evangelisch.de](https://www.evangelisch.de/inhalte/180093/22-12-2020/weihnachtsgeschichte-nach-lukas-wie-ochs-und-esel-die-krippe-einzogen) | N |
+| L-2DC3-04, E-J02-T3-L04, W-maria | Brüder Jesu: Kinder von Maria, Söhne Josefs aus früherer Ehe oder Verwandte, je nach Kirche | [Wikipedia: Brothers of Jesus](https://en.wikipedia.org/wiki/Brothers_of_Jesus) | N |
+| L-2PS3-10 | Juden, Katholiken, Lutheraner, Orthodoxe und Reformierte zählen die Zehn Gebote verschieden | [evangelisch.de](https://www.evangelisch.de/inhalte/203348/08-06-2022/die-zehn-gebote-wo-kommen-sie-her) | N |
+| L-2KI3-01 | Marias Lied (Magnificat) wird in katholischen, lutherischen, anglikanischen und orthodoxen Gottesdiensten gesungen | [Wikipedia: Magnificat](https://en.wikipedia.org/wiki/Magnificat) | N |
+| L-2KI3-11 | Himmelfahrt heisst in der Schweiz Auffahrt | [suedostschweiz.ch](https://www.suedostschweiz.ch/graubuenden/gesetzlicher-und-christlicher-feiertag-das-ist-an-auffahrt-passiert-834389) | A |
+| L-2KI3-12 | Orthodoxe Kirchen feiern Ostern meist an einem anderen Tag | [zdfheute.de](https://www.zdfheute.de/wissen/ostern-2025-katholisch-evangelisch-orthodox-gemeinsames-osterdatum-100.html) | N |
+| L-E06B-01 | Weihnachten am 6. und 7. Januar: unter anderem russische, serbische und georgische orthodoxe Kirche; viele andere am 25. Dezember | [sonntagsblatt.de](https://sonntagsblatt.de/artikel/glaube/warum-feiern-viele-orthodoxe-erst-im-januar-weihnachten) | N |
+| L-1PR1-04 | Eichhörnchen legen im Herbst Verstecke mit Nüssen an | [nabu.de](https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/das-eichhoernchen-im-portraet), [Pro Natura](https://be.d10p.pronatura.ch/sites/pronatura-be.ch/files/2023-02/eichhoernchenheft_eich_2023.2.10_web.pdf) | A |
+| L-1PR3-10 | Firmung und Handauflegung in Apg 8 (Katechismus 1288 und 1315) | [vatican.va](https://www.vatican.va/archive/catechism_ge/p2s2c1a2_ge.htm) | N |
+| L-1PR4-03 | Schuhe ausziehen in orthodoxen Kirchen aus Äthiopien (2Mo 3,5) | [eotcmk.org](https://eotcmk.org/e/?p=6673) | N |
+| L-1PR4-03 | Schuhe ausziehen in orthodoxen Kirchen aus Eritrea | [Wikipedia: Eritrean Orthodox Tewahedo Church](https://en.wikipedia.org/wiki/Eritrean_Orthodox_Tewahedo_Church) | N |
+| L-2PR1-01 | Das «Gegrüsst seist du, Maria» beginnt mit dem Gruss des Engels (Lk 1,28; Katechismus 2676) | [usccb.org](https://www.usccb.org/sites/default/files/flipbooks/catechism/645/index.html), [vaticannews.va](https://vaticannews.va/de/gebete/gegruesset-seist-du--maria.html) | A |
+| L-1MI1-01 | Das erste Buch der Bibel heisst bei Juden nach seinem ersten Wort: Bereschit | [Wikipedia: Genesis 1:1](https://en.wikipedia.org/wiki/Genesis_1:1), [firmisrael.org](https://firmisrael.org/learn/where-do-i-begin-the-hebrew-meaning-of-bereshit) | A |
+| L-E11A-02 | Gebärdensprache: Hände, Gesicht, Kopf- und Körperhaltung | [uni-goettingen.de](https://uni-goettingen.de/de/189516.html) | N |
+| L-E11A-02 | Auch die Blickrichtung gehört zur Gebärdensprache | [wissen.de](https://wissen.de/artikel/wie-funktioniert-gebaerdensprache) | A |
+| L-E11A-04 | Katholische Kirche: Petrus als Fels, der Papst als sein Nachfolger (Katechismus 881 und 882) | [vatican.va](https://www.vatican.va/archive/catechism_ge/p123a9p4_ge.htm) | N |
+| L-E11C-03 | Ps 32 gehört zu den sieben Busspsalmen, als Gruppe bekannt seit dem 6. Jahrhundert | [encyclopedia.com](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/penitential-psalms), [Wikipedia: Penitential psalm](https://en.wikipedia.org/wiki/Penitential_psalm) | N |
+| L-1PT3-07 | Reden in Zungen in Pfingstkirchen und charismatischen Gemeinden heute; nach der Sprachforschung keine erkennbare Sprache | [Wikipedia: Speaking in tongues](https://en.wikipedia.org/wiki/Speaking_in_tongues) | N |
+| K-geist, E-J15-T2-L09 | Ob es alle Gaben heute noch gibt, sehen Kirchen verschieden | [Wikipedia: Cessationism versus continuationism](https://en.wikipedia.org/wiki/Cessationism_versus_continuationism) | N |
+| L-2MI2-04 | Pilger lesen bei der Ankunft vor Jerusalem Psalm 122 | [sonntagsblatt.de](https://www.sonntagsblatt.de/artikel/menschen/der-jerusalemweg-wandern-auf-den-spuren-jesu) | N |
+| L-E12A-04 | Warntafel am Tempel: eine ganz erhalten (Istanbul), dazu ein Bruchstück (Jerusalem) | [Wikipedia: Temple Warning inscription](https://en.wikipedia.org/wiki/Temple_Warning_inscription) | N |
+| L-E12A-08, L-1MI1-06, L-2PT3-06 | Sklaverei ist verboten (Allgemeine Erklärung der Menschenrechte, Artikel 4) | [wikisource.org](https://de.wikisource.org/wiki/Allgemeine_Erkl%C3%A4rung_der_Menschenrechte) | N |
+| L-E13B-02 | Joh 7,53–8,11 fehlt in den ältesten griechischen Handschriften; die katholische Kirche zählt den Abschnitt zur Bibel | [usccb.org](https://bible.usccb.org/bible/john/8) | N |
+| L-E13C-03 | Orthodoxe Fastenzeiten vor Ostern, Weihnachten, Peter und Paul und Mariä Entschlafung | [oca.org](https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church) | N |
+| L-E13C-03 | Jes 57,14–58,14 wird am Morgen des Jom Kippur gelesen | [myjewishlearning.com](https://www.myjewishlearning.com/article/yom-kippur-haftarah-isaiah-5714-5814/) | N |
+| L-E13C-05 | Waagen für den Verkauf prüfen in der Schweiz die kantonalen Eichämter | [METAS, Flyer Messmittel](https://cdn.zg.ch/dam/jcr:810918b4-c669-4252-81e7-aaf09faaabd0/flyer_messmittel_d.pdf) | N |
+| L-1YT1-03 | «Heilig, heilig, heilig» in der orthodoxen Liturgie | [oca.org](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-divine-liturgy/eucharistic-canon-anaphora) | N |
+| L-1YT1-05 | Jes 7,14: «Jungfrau» in der Einheitsübersetzung, «junge Frau» in der Zürcher Bibel | [bibleserver.com, EU](https://www.bibleserver.com/EU/Jesaja7), [bibleserver.com, ZB](https://www.bibleserver.com/ZB/Jesaja7) | N |
+| L-1YT2-05 | Reben geben die erste Ernte nach etwa drei Jahren oder später | [extension.oregonstate.edu](https://extension.oregonstate.edu/catalog/pub/ec1639?reference=catalog) | A |
+| L-2YT1-02 | Joschijas Buch und das fünfte Buch Mose | [die-bibel.de](https://www.die-bibel.de/ressourcen/bibelkunde/themenkapitel-at/joschijas-reform) | A |
+| L-2YT2-10 | Lk 23,32–49 wird in orthodoxen Kirchen in der Passionsfeier zum Karfreitag gelesen (achtes von zwölf Evangelien) | [archpitt.org](https://archpitt.org/?p=7260) | N |
+| L-2YT2-10 | Katholische Kirchen lesen am Karfreitag die Passion nach Johannes | [uni-muenster.de](https://www.uni-muenster.de/FB2/philosophie/predigten/mu_cc_karfreitag.html) | A |
+| L-E14B-07 | Im Toten Meer kann man treiben und Zeitung lesen, Salzgehalt über 30 Prozent | [travelbook.de](https://www.travelbook.de/natur/naturwunder/so-toedlich-kann-baden-im-toten-meer-sein) | N |
+| L-E14A-09 | Henoch gehört zur Bibel der äthiopischen orthodoxen Kirche | [ethiopianorthodox.org](https://www.ethiopianorthodox.org/english/canonical/books.html) | N |
+| L-E14A-09 | Die eritreische orthodoxe Kirche hat denselben Kanon, mit Henoch | [Wikipedia: Orthodox Tewahedo biblical canon](https://en.wikipedia.org/wiki/Orthodox_Tewahedo_biblical_canon) | N |
+| L-3YT1-03 | Taufe mit Wasser und den Worten aus Mt 28,19, gegenseitig anerkannt in der Schweiz 2014; die Orthodoxen unterschrieben nicht, stehen aber hinter der praktischen Folgerung | [Erklärung von Riva San Vitale](https://www.oekumene-ack.de/fileadmin/user_files/Themen/Taufe/AGCK_Gegenseitige_Anerkennung_der_Taufe.pdf) | N |
+| L-3YT1-05 | Handauflegung bei Firmung (Katechismus 1288) | [vatican.va](https://www.vatican.va/archive/catechism_ge/p2s2c1a2_ge.htm) | N |
+| L-3YT1-05 | Handauflegung bei der Weihe | [vatican.va](https://www.vatican.va/archive/catechism_ge/p2s2c3a6_ge.htm) | A |
+| L-E15A-02, LP-J13-T4-L09 | Methodisten und Anglikaner stimmten der Erklärung von 1999 später zu, 2017 auch die Reformierten | [evangelisch.de](https://www.evangelisch.de/inhalte/144762/05-07-2017/historische-oekumene-erklaerung-wittenberg) | N |
+| L-E15A-02, LP-J13-T4-L09 | Jahre der Zustimmung: Methodisten 2006, Anglikaner 2016, Reformierte 2017 | [oekumene-ack.de](https://www.oekumene-ack.de/fileadmin/user_upload/Texte_und_Publikationen/2019-09-18_20_Jahre_GER_final.pdf) | A |
+| E-TH-J10-T1 | Mk 16,9–20: für die katholische Kirche Teil des Evangeliums (Konzil von Trient) | [usccb.org](https://bible.usccb.org/bible/mark/16) | N |
+| E-TH-J10-T1 | Mk 16,9–20 als Lesung in orthodoxen Gottesdiensten | [oca.org](https://www.oca.org/readings/daily/2023/04/30/4) | A |
+| LP-J13-T4-L02 | Orthodoxe beten nach Osten (Johannes von Damaskus) | [newadvent.org](https://www.newadvent.org/fathers/33044.htm) | N |
+| F-01 | Siebenten-Tags-Adventisten feiern den Gottesdienst am Samstag | [evangelisch.de](https://www.evangelisch.de/inhalte/126159/26-10-2015/freikirche-der-siebenten-tags-adventisten-sta) | N |
+| F-04 | Einheitsübersetzung 2016: «Pascha» in Mk 14, «Pessach» in 2Mo 12 | [bibleserver.com, Mk 14](https://www.bibleserver.com/EU/Markus14), [bibleserver.com, 2Mo 12](https://www.bibleserver.com/EU/2.Mose12) | N |
+| F-04 | Ostern heisst in der orthodoxen Kirche Pascha | [oca.org](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/easter-sunday-the-holy-pascha) | N |
+| F-14, zwischen, B-EST, K-bibel, werkzeug/luecken.json | Weitere Bücher in katholischen Bibeln, noch einige mehr in orthodoxen (1 Esdras, 3 Makkabäer, Ps 151, Gebet des Manasse) | [Wikipedia: Deuterocanonical books](https://en.wikipedia.org/wiki/Deuterocanonical_books) | N |
+| F-14, zwischen, werkzeug/luecken.json | In evangelischen Bibeln stehen diese Bücher in einem eigenen Teil oder fehlen | [die-bibel.de](https://www.die-bibel.de/luther-und-die-apokryphen) | A |
+| F-14, zwischen, werkzeug/luecken.json | Die Makkabäerbücher der äthiopischen und eritreischen Kirche sind andere Bücher mit ähnlichem Namen | [Wikipedia: Orthodox Tewahedo biblical canon](https://en.wikipedia.org/wiki/Orthodox_Tewahedo_biblical_canon) | N |
+| B-JAS | Der Jakobusbrief wird oft Jakobus, dem Bruder des Herrn, zugeschrieben | [bibelkommentare.de](https://www.bibelkommentare.de/get/cmt.783.pdf) | A |
+| B-PHM | Sklaverei war im Römischen Reich verbreitet (etwa jeder fünfte Mensch, in Italien bis zu jeder dritte; andere Schätzungen liegen tiefer) | [worldhistory.org](https://www.worldhistory.org/article/629/slavery-in-the-roman-world/) | A |
+| N-004 | «Gottesgebärerin» in den orthodoxen Kirchen, «Mutter Gottes» in der katholischen | [Wikipedia: Theotokos](https://en.wikipedia.org/wiki/Theotokos) | N |
+| N-006 | Heilige Drei Könige am 6. Januar; Matthäus nennt weder Könige noch eine Zahl | [sonntagsblatt.de](https://www.sonntagsblatt.de/artikel/basiswissen-christentum/glaube/heilige-drei-koenige-oder-epiphanias-was-feiern-christen-am) | N |
+| N-074 | Eunuch: Kämmerer und Hofbeamter, auch kastrierter Mann | [biblehub.com](https://biblehub.com/greek/2135.htm) | N |
+| N-074 | Der Kämmerer in der Überlieferung der äthiopischen orthodoxen Kirche | [Wikipedia: Ethiopian eunuch](https://en.wikipedia.org/wiki/Ethiopian_eunuch) | N |
+| rueckkehr | Jüdische Gemeinden in Babylonien seit dem 6. Jahrhundert v. Chr., Lehrhäuser in Sura und Pumbedita bis ins 11. Jahrhundert | [Wikipedia: History of the Jews in Iraq](https://en.wikipedia.org/wiki/History_of_the_Jews_in_Iraq), [jewishencyclopedia.com](https://www.jewishencyclopedia.com/articles/12439-academies-in-babylonia) | N |
+| Seite «Über uns» | Griechische Psalmenzählung in orthodoxen Bibeln: Ps 10–112 entsprechen hebräisch 11–113, also Ps 22 statt 23 | [oca.org](https://www.oca.org/liturgics/outlines/Septuagint-numbering-psalms), [usccb.org](https://bible.usccb.org/bible/psalms/0) | N |
+
+**Noch ohne Beleg:** dass die meisten Christen am Sonntag feiern (F-01), dass fast alle Kirchen mit Wasser und den Worten aus Mt 28,19 taufen (L-3YT1-03, belegt für sechs Kirchen in der Schweiz), Handauflegung bei Konfirmation und Ordination (L-3YT1-05), «Kirchen des Westens» bei den Busspsalmen (L-E11C-03).
 
 ## Hilfe-Nummern
 

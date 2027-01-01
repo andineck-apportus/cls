@@ -36,7 +36,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Wozu:** Israel erinnert sich an die Nacht, in der Gott das Volk aus Ägypten befreite. Er tötete die Erstgeborenen in Ägypten und ging an den Häusern Israels vorüber. (2Mo 12,12–14; 2Mo 12,25–27; 5Mo 16,1–3)
 - **Im Neuen Testament:** Jesus feiert Passa mit seinen Jüngern und gibt ihnen dabei Brot und den Becher. Johannes erzählt, dass ihm am Kreuz kein Knochen gebrochen wurde. Paulus nennt Christus unser Passalamm. (Mk 14,12–25; Mt 26,17–29; Lk 22,7–20; Joh 19,33–36; 1Kor 5,7)
 - **Heute:** Heute heisst das Fest Pessach. Am Sederabend essen viele Familien Mazza, flaches Brot, und bittere Kräuter, aber kein Passalamm mehr. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten.
-- **Hinweis:** Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14). Im Neuen Testament katholischer Bibeln heisst das Fest Pascha, und auf Griechisch heisst auch Ostern so.
+- **Hinweis:** Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14). Im Neuen Testament der katholischen Einheitsübersetzung heisst das Fest Pascha, und auf Griechisch heisst auch Ostern so.
 
 ## Fest der ungesäuerten Brote
 
@@ -127,7 +127,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Wozu:** Ein fremder König hatte im Tempel einen anderen Gott verehren lassen. Judas der Makkabäer und seine Leute holten den Tempel zurück und weihten ihn neu, um 164 v. Chr.
 - **Im Neuen Testament:** Im Winter ist Jesus zu diesem Fest im Tempel. (Joh 10,22–23)
 - **Heute:** Acht Abende lang zünden viele Familien jeden Abend eine Kerze mehr an. Sie erzählen von einem Krug Öl im Tempel, der für einen Tag reichte und acht Tage brannte. Darum gibt es in Öl Gebackenes. Kinder spielen mit dem Kreisel.
-- **Hinweis:** Erzählt wird vom Fest in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In katholischen und orthodoxen Bibeln gehören diese Bücher zum Alten Testament, in evangelischen stehen sie meist gar nicht oder in einem eigenen Teil. In der hebräischen Bibel kommen sie nicht vor.
+- **Hinweis:** Erzählt wird vom Fest in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In katholischen und den meisten orthodoxen Bibeln gehören diese Bücher zum Alten Testament, in evangelischen stehen sie meist gar nicht oder in einem eigenen Teil. In der hebräischen Bibel kommen sie nicht vor.
 
 
 ## Zum Raten

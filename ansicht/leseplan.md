@@ -6275,7 +6275,7 @@ Alle Stämme machen David zum König. Er erobert Jerusalem, wohnt in der Burg un
 > **Gut zu wissen:** In 2Sam 5,6–8 fallen abschätzige Sätze über Blinde und Lahme, auch von David. Wie sie gemeint sind, ist umstritten. Über solche Sätze darfst du dich ärgern. Später isst Mefi-Boschet, dessen Füsse gelähmt sind, immer an Davids Tisch (2Sam 9,13).
 
 - **Damals:** In Jerusalem wohnten bis dahin die Jebusiter (Jos 15,63). Die Stadt lag an der Grenze zwischen Juda im Süden und den Stämmen im Norden. Vorher hatte David siebeneinhalb Jahre in Hebron regiert (2Sam 5,5).
-- **Heute:** Jerusalem ist für Juden, Christen und Muslime eine heilige Stadt. Menschen aus vielen Ländern reisen dorthin, um zu beten, und manche singen unterwegs alte Pilgerlieder wie Psalm 122.
+- **Heute:** Jerusalem ist für Juden, Christen und Muslime eine heilige Stadt. Menschen aus vielen Ländern reisen dorthin, um zu beten, und manche beten unterwegs alte Pilgerlieder wie Psalm 122.
 - **Mach was draus:** Stell dich bei leichtem Wind unter einen Baum, mach die Augen zu und hör eine Minute lang nach oben. Klingt es nach Meer, nach Schritten, nach Applaus? Nimm es auf und lass andere raten, was das ist.
 - **Zeichen:** krone, burg, baum
 - **Rate-Frage:** David soll erst losziehen, wenn er in den Baumwipfeln etwas hört: Flügel, Donner oder Schritte? _Schritte. Das Zeichen dafür, dass Gott selbst vorausgeht._ (2Sam 5,24)
@@ -6796,7 +6796,7 @@ Apg 2,1–42 · `L-1PT3-07`
 Der Heilige Geist erfüllt die Versammelten, und Leute aus vielen Ländern hören sie in ihrer eigenen Sprache reden. Viele staunen, andere spotten. Petrus beruft sich auf Joel und die Psalmen: Gott hat den gekreuzigten Jesus auferweckt.
 
 - **Damals:** Die Liste in Apg 2,9–11 reicht vom heutigen Iran bis nach Rom. Dort lebten Juden weit verstreut. Auch Petrus war Jude. Seine Worte «den ihr gekreuzigt habt» (Apg 2,36) gelten Menschen damals in Jerusalem, nicht allen Juden. Hingerichtet haben Jesus römische Soldaten. Rund dreitausend Zuhörer lassen sich taufen (Apg 2,41).
-- **Heute:** Juden feiern das Wochenfest bis heute. Es heisst Schawuot und erinnert daran, dass Gott Israel am Sinai die Tora gab. Christen feiern in derselben Jahreszeit Pfingsten. Manche Christen beten auch jetzt in Sprachen, die sie nie gelernt haben, andere sind zurückhaltend.
+- **Heute:** Juden feiern das Wochenfest bis heute. Es heisst Schawuot und erinnert daran, dass Gott Israel am Sinai die Tora gab. Christen feiern in derselben Jahreszeit Pfingsten. Manche Christen beten auch jetzt «in Zungen», in einer fremd klingenden Sprache, andere sind zurückhaltend.
 - **Mach was draus:** Wie viele Sprachen bekommst du für einen einzigen Satz zusammen: «Das Essen ist fertig»? Frag in der Familie, im Haus, in der Klasse, auch per Nachricht. Dann ruf ihn zum nächsten Essen in allen Sprachen, möglichst laut.
 - **Zeichen:** wind, feuer, sprachen
 - **Rate-Frage:** «Sie sind voll von süssem Wein», spotten einige an Pfingsten über die Jünger. Womit widerspricht ihnen Petrus? _Mit der Uhrzeit. Es ist erst die dritte Stunde, etwa neun Uhr morgens._ (Apg 2,13–15)
@@ -7947,7 +7947,7 @@ Eph 2,1–22 · `L-E12A-04` · 2026 ergänzt
 
 Aus Gnade seid ihr gerettet, durch den Glauben, nicht durch Werke, und geschaffen für gute Werke, schreibt Paulus. Christus habe die Wand zwischen Juden und Nichtjuden niedergerissen. Wer fern war, gehöre jetzt mit zu Gottes Haus.
 
-- **Damals:** Im Tempel in Jerusalem trennte eine Schranke den äusseren Vorhof ab. Nichtjuden durften bei Todesstrafe nicht weitergehen; eine Warntafel ist erhalten. Vielleicht spielt Eph 2,14 darauf an. Laut Vers 15 ist das Gesetz ausser Kraft, anderswo nennt Paulus es heilig (Röm 7,12).
+- **Damals:** Im Tempel in Jerusalem trennte eine Schranke den äusseren Vorhof ab. Nichtjuden durften bei Todesstrafe nicht weitergehen; eine Warntafel ist ganz erhalten. Vielleicht spielt Eph 2,14 darauf an. Laut Vers 15 ist das Gesetz ausser Kraft, anderswo nennt Paulus es heilig (Röm 7,12).
 - **Heute:** Wer neu in eine Klasse kommt, steht zuerst am Rand. Irgendwann sagt jemand «wir» und meint einen mit. Der Brief braucht dafür ein Bild: Aus Fremden werden Mitbürger (Eph 2,19).
 - **Mach was draus:** Bau aus Kissen, Schachteln und Stühlen eine Mauer quer durchs Zimmer, so hoch du kannst. Dann reiss sie ein und bau aus denselben Teilen eine Bude, in der noch jemand Platz hat. Das Abendessen schmeckt darin besonders gut.
 - **Zeichen:** menschen, kreuz, haus
@@ -8677,7 +8677,7 @@ Um Jesus auf die Probe zu stellen, bringen Schriftgelehrte und Pharisäer eine F
 
 > **Gut zu wissen:** Eine Frau wird vor allen blossgestellt, und es geht darum, ob man sie steinigt, also mit Steinen tötet (Joh 8,3–5). Jesus verurteilt sie nicht, und kein Stein fliegt.
 
-- **Damals:** In den ältesten Handschriften fehlt diese Erzählung, doch in den Kirchen gehört sie zum Johannesevangelium. Die Tora, Gottes Weisung, nennt bei Ehebruch Mann und Frau (3Mo 20,10). Vom beteiligten Mann ist hier keine Rede. Ob solche Urteile damals überhaupt vollstreckt wurden, ist unsicher (Joh 18,31).
+- **Damals:** In den ältesten Handschriften fehlt diese Erzählung, doch in den meisten Kirchen gehört sie zum Johannesevangelium. Die Tora, Gottes Weisung, nennt bei Ehebruch Mann und Frau (3Mo 20,10). Vom beteiligten Mann ist hier keine Rede. Ob solche Urteile damals überhaupt vollstreckt wurden, ist unsicher (Joh 18,31).
 - **Heute:** Ein Video, ein Screenshot, und schon steht jemand am Pranger, während andere Beteiligte unsichtbar bleiben. Wer mitkommentiert, muss vom eigenen Leben nichts zeigen.
 - **Mach was draus:** Such einen Stein, der gut in der Hand liegt, und trag ihn einen Tag lang in der Jackentasche. Immer wenn du über jemanden herziehen willst, hast du ihn schon zwischen den Fingern. Am Abend legst du ihn draussen irgendwo hin, wo er schön aussieht.
 - **Zeichen:** tempel, finger, stein
@@ -9231,7 +9231,7 @@ Am Ölberg bittet Jesus, dass ihm der Becher erspart bleibt, und überlässt es 
 > **Gut zu wissen:** Jesus hat Todesangst (Lk 22,44), wird verspottet und am Kreuz getötet (Lk 23,33–46). Lukas malt wenig aus, schwer ist es trotzdem. Du kannst nach Lk 22,46 eine Pause machen und den zweiten Teil an einem anderen Tag lesen. Noch am Kreuz verspricht Jesus einem der Mitgekreuzigten das Paradies (Lk 23,43). Und mit Lk 24 geht es weiter.
 
 - **Damals:** Lukas nennt nur den Ölberg; der Name Getsemani steht in Mk 14,32. Mit der Kreuzigung strafte Rom öffentlich und zur Abschreckung. In einigen alten Handschriften fehlen Lk 22,43–44 und die Bitte in Lk 23,34. Das letzte Wort Jesu stammt aus Ps 31,6.
-- **Heute:** Bei Lukas schauen die einen zu, andere spotten, und einer bittet Jesus, an ihn zu denken (Lk 23,35–43). Am Karfreitag wird diese Geschichte bis heute in vielen Kirchen gelesen und gesungen.
+- **Heute:** Bei Lukas schauen die einen zu, andere spotten, und einer bittet Jesus, an ihn zu denken (Lk 23,35–43). Am Karfreitag wird von der Kreuzigung bis heute in vielen Kirchen gelesen und gesungen.
 - **Mach was draus:** Zünde am Abend eine Kerze an und lass fünf Minuten lang nichts anderes laufen. Fällt dir dabei jemand ein, dem es gerade nicht gut geht, dann schick eine kurze Nachricht: Ich denke an dich, falls du reden magst.
 - **Zeichen:** berg, kelch, kreuz
 - **Rate-Frage:** Am Ölberg betet Jesus in grosser Angst, und seine Jünger schlafen ein. Warum, sagt Lukas: aus Langeweile, vor Kummer oder vom Wein? _Vor Kummer. Bei Matthäus und Markus steht nur, ihre Augen seien schwer gewesen._ (Lk 22,44–45)

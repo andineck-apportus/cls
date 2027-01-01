@@ -91,7 +91,7 @@ _etwa 400 bis 5 v. Chr._ · `zwischen`
 In vielen Bibeln springt die Geschichte über rund 400 Jahre. Juden leben in vielen Ländern und übersetzen ihre Schriften ins Griechische. Ein fremder König entweiht den Tempel. Später weihen Juden ihn neu: So entsteht Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie. (Joh 10,22–23; Joh 7,41–42; Lk 3,15; Apg 2,5–11)
 
 - **Und sonst in der Welt:** 332 v. Chr. erobert Alexander der Grosse das Land. Dann regiert rund achtzig Jahre eine jüdische Familie, die Hasmonäer. 63 v. Chr. kommen die Römer. Chanukka feiert man bis heute.
-- **Was offen ist:** Katholische, orthodoxe und manche evangelischen Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
+- **Was offen ist:** Katholische, die meisten orthodoxen und manche evangelischen Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
 
 ## 10. Jesus
 

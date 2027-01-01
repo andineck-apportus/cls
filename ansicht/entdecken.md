@@ -83,6 +83,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 - **Beobachten zu 1Mo 1,27:** Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen.
 - **Weiterdenken:** In 1Kor 11,12 schreibt Paulus: Die Frau kommt vom Mann, und der Mann kommt durch die Frau zur Welt. Warum stellt er wohl beides nebeneinander?
+- **Hinweis:** In den Versen davor nennt Paulus den Mann das Haupt der Frau (1Kor 11,3). Kirchen verstehen das verschieden. Mit «Doch» beginnt dann 1Kor 11,11.
 
 ## Alle warten auf Nahrung
 
