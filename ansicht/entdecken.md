@@ -25,7 +25,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 1,6–10; Spr 8,29; Jer 5,22; Ps 33,7; Hiob 38,8–11 · `E-J00-T1-L07`
 
 - **Beobachten:** Mehrere Texte erzählen, dass das Meer eine Grenze bekommt (Spr 8,29; Jer 5,22; Hiob 38,8–11).
-- **Weiterdenken:** Welches Bild vom Meer steckt in diesen Versen? Vergleiche es mit deinem eigenen.
+- **Weiterdenken:** Bei Hiob hat das Meer Türen und Riegel, und seine Windel ist aus dunklen Wolken (Hiob 38,8–10). Was würdest du den Wellen zurufen, damit sie stehen bleiben?
 
 ## Was Menschen und Tiere essen
 
@@ -60,30 +60,29 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 1Mo 1,24–31; Ps 104,18–22; Ps 50,10–11 · `E-J00-T2-L13`
 
 - **Entdecken zu 1Mo 1,24–31:** Welche Tiere entstehen am selben Tag wie die Menschen? _Die Tiere auf dem Land_
-- **Weiterdenken:** Menschen und Landtiere teilen sich einen Schöpfungstag. Was verbindet sie in diesem Abschnitt, was unterscheidet sie?
+- **Weiterdenken:** Menschen und Landtiere teilen sich einen Schöpfungstag. Stell dir ihren ersten Abend vor: Wer schaut da wen an?
 
 ## Herrschen, bebauen, bewahren
 
 1Mo 1,24–31; 1Mo 2,15; 1Mo 2,19; 1Mo 3,8–9 · `E-J02-T2-L07`
 
 - **Beobachten:** 1Mo 1,28 sagt «herrschen», 1Mo 2,15 «bebauen und bewahren»; beide Kapitel nebeneinander lesen.
-- **Weiterdenken:** Wie gehören diese Wörter für dich zusammen?
+- **Weiterdenken:** Spiel die drei Wörter vor, ohne zu reden: herrschen, bebauen, bewahren. Woran merkt man, welches gerade dran ist?
 
 ## Zwei Kapitel über den Anfang
 
 1Mo 1,24–31; 1Mo 2,1–4; 1Mo 2,7; 1Mo 2,15–24 · `E-J06-T1-L06`
 
-- **Beobachten:** 1Mo 1 und 2 nebeneinander. 1,27 nennt Mann und Frau zusammen als Bild Gottes; Kapitel 2 erzählt, wie der Mensch aus Erde und dann die Frau aus seiner Rippe (auch: Seite) entsteht.
+- **Beobachten:** Kapitel 1 erzählt in einem einzigen Satz, wie Gott die Menschen macht, Mann und Frau (1,27). Kapitel 2 lässt sich Zeit: Erde, Atem, ein Garten, viele Tiere, und erst dann die Frau aus einer Rippe des Menschen (2,7–22).
 - **Weiterdenken:** In 2,18 ist zum ersten Mal etwas nicht gut. Was ändert sich bis 2,23?
 - **Entdecken:** Was gibt Gott den Tieren in 1,30 zu essen? _Grüne Pflanzen_
 
 ## Als Mann und Frau
 
-1Mo 1,27; Gal 3,28; 1Kor 11,11–12; Eph 5,21 · `E-J13-T1-L08` · ab 12 Jahren
+1Mo 1,27; 1Kor 11,11–12 · `E-J13-T1-L08` · ab 12 Jahren
 
-- **Beobachten zu 1Mo 1,27:** Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen. Wie sich Texte wie 1Kor 11,3 und Eph 5,21–33 dazu verhalten, lesen die Kirchen verschieden.
+- **Beobachten zu 1Mo 1,27:** Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen.
 - **Weiterdenken:** In 1Kor 11,12 schreibt Paulus: Die Frau kommt vom Mann, und der Mann kommt durch die Frau zur Welt. Warum stellt er wohl beides nebeneinander?
-- **Hinweis:** Rund um diese Stellen steht auch, dass Frauen sich ihren Männern unterordnen sollen (Eph 5,22–24). Lies die Verse davor und danach mit: Alle sollen sich einander unterordnen (5,21), und die Männer sollen ihre Frauen lieben (5,25). Dass sich jemand schlecht behandeln lassen muss, steht hier nicht.
 
 ## Alle warten auf Nahrung
 
@@ -339,7 +338,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 2Mo 2,1–10; 1Mo 6,14 · `E-J01-T1-L05`
 
 - **Beobachten:** Das hebräische Wort für das Körbchen (teva) steht in der Bibel sonst nur für Noahs Arche; beide werden abgedichtet (1Mo 6,14; 2Mo 2,3).
-- **Weiterdenken:** Welche Szenen aus der Flutgeschichte kommen dir bei 2Mo 2,1–10 in den Sinn, und wo hinkt der Vergleich?
+- **Weiterdenken:** Ein riesiger Kasten und ein ganz kleiner, beide mit Pech dicht gemacht. Was hört, riecht und spürt man wohl drinnen?
 
 ## Wer rettet das Kind Mose?
 
@@ -353,7 +352,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 2Mo 2,11–22 · `E-J03-T2-L06`
 
-- **Einstieg:** Ein Flüchtling setzt sich an einen Brunnen, und sieben Schwestern kommen mit ihren Schafen.
+- **Einstieg:** Einer ist auf der Flucht und setzt sich an einen Brunnen, da kommen sieben Schwestern mit ihren Schafen.
 - **Entdecken:** Wofür halten die Schwestern Mose? _Für einen Ägypter, 2Mo 2,19_
 - **Weiterdenken:** Mose ist selbst fremd und verfolgt, als er eingreift (2Mo 2,15–17). Was könnte ihn dazu bewegen?
 - **Hinweis:** Bevor Mose flieht, erschlägt er einen Ägypter, der einen Hebräer schlägt, und vergräbt ihn im Sand (2,12). Darum will der Pharao ihn töten (2,15). Ob Mose richtig gehandelt hat, sagt der Text nicht. Für diesen Impuls genügen die Verse 2,15–22.
@@ -372,7 +371,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 - **Damals:** Nach Lk 22,15 isst Jesus das Passamahl. Es erinnert an die Befreiung aus Ägypten (2Mo 12,14; 13,8) und wird im Judentum bis heute gefeiert.
 - **Entdecken:** Was teilt Jesus bei Lukas zwischen den beiden Bechern aus? _Das Brot, 22,19 (die Becher: 22,17 und 22,20)_
-- **Beobachten:** Lukas und Paulus schreiben beide: zu meiner Erinnerung (Lk 22,19; 1Kor 11,24–25). Wie Christus im Mahl gegenwärtig ist, verstehen die Kirchen verschieden.
+- **Beobachten:** Bei Lukas und Paulus sagt Jesus beides: «Das ist mein Leib» und «Das tut zur Erinnerung an mich» (Lk 22,19; 1Kor 11,24). Manche Kirchen verstehen das Mahl vor allem als Erinnerung. Andere glauben, dass Christus darin gegenwärtig ist, und erklären das verschieden.
 - **Hinweis:** In 2Mo 12,12 kündigt Gott an, in dieser Nacht alle Erstgeborenen in Ägypten zu töten, also auch die ältesten Söhne. Das ist schwer zu verstehen, frag jemanden danach. Bist du selbst das älteste Kind? Der Text redet von jener Nacht, nicht von dir. An den Häusern mit dem Zeichen geht Gott vorüber (12,13), und Israel kommt frei.
 
 ## Manna
@@ -420,7 +419,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 2Mo 35,30–35; 1Kön 5,20; 1Kön 7,13–14; 1Chr 12,33; 1Chr 15,22 · `E-J13-T2-L08`
 
 - **Damals:** In diesen Versen können Menschen Verschiedenes: Gold, Holz und Stoffe verarbeiten und andere darin unterrichten (Bezalel und Oholiab), Bäume fällen (die Sidonier), Bronze giessen (Hiram), singen (Kenanja), die Zeiten verstehen (die Leute aus Issachar).
-- **Weiterdenken zu 2Mo 35,31–34:** Gottes Geist und Handwerk stehen hier in einem Satz. Was fällt dir daran auf?
+- **Weiterdenken zu 2Mo 35,31–34:** Gottes Geist und Handwerk stehen hier in einem Satz. Was können deine Hände gut? Mach es vor, ohne ein Wort. Wer errät es?
 
 ## Laubhütten
 
@@ -450,7 +449,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 4Mo 27,18–23; 5Mo 34,9; Mk 10,16; Apg 6,1–6; Apg 13,1–3; 1Tim 5,22 · `E-J15-T1-L05`
 
-- **Damals:** Die Hand auflegen ist eine Geste mit mehreren Bedeutungen: einsetzen (Josua, 4Mo 27,18–23), segnen (Kinder, Mk 10,16), beauftragen (Apg 6,6; 13,3), für Kranke beten (Apg 28,8).
+- **Damals:** Die Hand auflegen ist eine Geste mit mehreren Bedeutungen: einsetzen (Josua, 4Mo 27,18–23), segnen (Kinder, Mk 10,16), beauftragen (Apg 6,6; 13,3), für Kranke beten (Apg 28,8). In Apg 8,17 empfangen Menschen dabei den Heiligen Geist.
 - **Beobachten:** In 4Mo 27,18 hat Josua den Geist schon, bevor Mose ihm die Hand auflegt; 5Mo 34,9 verbindet beides anders.
 
 ## Die Liebe Gottes
@@ -655,7 +654,7 @@ Rut 2,12; Rut 3,1–13; Rut 4,9–17 · `E-J03-T1-L08`
 
 1Kön 17,7–16; 1Kön 17,17–24; Lk 4,25–26 · `E-J03-T4-L05`
 
-- **Damals:** Zarpat gehört zu Sidon, ausserhalb Israels. Die Witwe ist Ausländerin, und Elija kommt als Bittsteller.
+- **Damals:** Zarpat gehört zu Sidon, ausserhalb Israels. Hier ist Elija der Fremde, und er bittet eine Witwe um Wasser und Brot (1Kön 17,10–11).
 - **Weiterdenken:** Sie sagt, dass sie und ihr Sohn danach sterben werden (1Kön 17,12). Elija bittet zuerst um Brot für sich und sagt ihr zu, dass Mehl und Öl nicht ausgehen (17,13–14). Was hättest du an ihrer Stelle getan?
 - **Hinweis:** Die Witwe und ihr Sohn haben fast nichts mehr zu essen. Später wird der Sohn so krank, dass kein Atem mehr in ihm ist (17,17). Hör dort nicht auf, sondern lies bis Vers 23: Elija betet, Gott hört ihn, und das Kind lebt wieder.
 
@@ -938,18 +937,18 @@ Ps 139,7–12 · `E-J15-T3-L04`
 - **Entdecken:** Der Beter stellt sich vor, er wäre am äussersten Ende des Meeres (139,9). Was ist auch dort bei ihm? _Gottes Hand, die ihn führt und hält, 139,10._
 - **Weiterdenken:** Wohin der Beter auch geht, Gott ist schon da. Klingt das für dich tröstlich, unheimlich oder beides?
 
-## Staunen über den Anfang des Lebens
+## Gewoben wie ein Stoff
 
 Ps 139,13–16; 1Mo 1,26–28 · `E-J00-T3-L15`
 
 - **Weiterdenken zu Ps 139,13–16:** Hier staunt jemand über den Anfang des eigenen Lebens. Welche Bilder findet der Psalm dafür, und welches spricht dich an oder bleibt dir fremd?
-- **Beobachten:** Der Psalm ist das Gebet eines Einzelnen.
+- **Beobachten:** Der Psalm redet wie von einem Stoff: gewoben im Leib der Mutter, kunstvoll gewirkt in den Tiefen der Erde (139,13.15).
 
 ## Verstand und Einsicht
 
 Spr 3,5; Spr 4,5–8 · `E-J13-T2-L07`
 
-- **Weiterdenken:** Spr 3,5 warnt davor, sich auf den eigenen Verstand zu stützen. Spr 4,5–8 drängt, Einsicht zu erwerben. Wie gehen für dich beide Sätze zusammen?
+- **Weiterdenken:** Stütz dich nicht auf deine eigene Einsicht, heisst es in Spr 3,5. Erwirb Einsicht, drängt Spr 4,5–7 gleich zweimal. Lass zwei Socken darüber streiten. Was sagen sie einander, und wer hat das letzte Wort?
 
 ## Weder Armut noch Reichtum
 
@@ -1021,7 +1020,7 @@ Jes 58,3–7; Jona 3,5–8; Esra 8,21–23; Mt 6,16–18; Mt 9,14–15 · `E-J13
 - **Damals:** Wer trauerte oder umkehren wollte, fastete, zog groben Stoff an (Sacktuch) und setzte sich in Asche (Jona 3,5–6). Am Versöhnungstag (Jom Kippur) fasten viele Juden bis heute; dann werden Jes 58 und das Buch Jona gelesen.
 - **Entdecken:** Wer fastet in Ninive ausser den Menschen? _Die Tiere, Jona 3,7_
 - **Weiterdenken zu Jes 58,3–7:** Was nennt Gott in Jes 58,6–7 Fasten? Warum wohl gerade das?
-- **Hinweis:** Die Texte erzählen vom Fasten, sie fordern dich nicht dazu auf. Kinder und Jugendliche brauchen ihr Essen.
+- **Hinweis:** In manchen Kirchen und Familien wird gefastet, in anderen kaum. Kinder und Jugendliche brauchen dabei genug zu essen. Ums Abnehmen geht es in diesen Texten nirgends.
 
 ## Jeremia wird berufen
 
@@ -1103,8 +1102,8 @@ Joel 2,12–13; Joel 3,1–2; Apg 2,16–18 · `E-J13-T3-L09`
 Am 7,10–15; Am 5,10–15; Am 5,21–24 · `E-J13-T1-L01`
 
 - **Einstieg zu Am 7,10–15:** Ein Viehhirt redet, und der Priester schickt ihn ausser Landes.
-- **Weiterdenken:** Amazja nennt Bet-El ein Heiligtum des Königs und schickt Amos weg (Am 7,12–13). Wer soll deiner Meinung nach bestimmen, was an einem Ort zum Beten gesagt werden darf?
-- **Beobachten:** Am 5,21–24 neben 5,11–12 stellen: Feste und Lieder auf der einen Seite, das Recht der Armen auf der andern.
+- **Weiterdenken:** Amazja schickt Amos weg. Der antwortet, er sei Rinderhirt, und Gott habe ihn hinter der Herde weggeholt (Am 7,12–15). Was könnte den Leuten durch den Kopf gehen, die danebenstehen?
+- **Beobachten:** Feste und Lieder will Gott nicht hören, wenn die Armen im Tor abgewiesen werden (5,12.21–23). Das Recht soll heranströmen wie Wasser (5,24).
 - **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und für diesen Impuls brauchst du es nicht. In 5,14 sagt Amos auch: Sucht Gutes, damit ihr lebt.
 
 ## Jona flieht
@@ -1207,7 +1206,7 @@ Mt 13,54–56; Mk 3,31–35; Lk 8,19–21 · `E-J02-T3-L04`
 
 - **Weiterdenken zu Lk 8,19–21:** Draussen steht Jesu Familie, drinnen sitzen seine Zuhörer. Wen nennt er Mutter und Brüder, und wie klingt das für die draussen?
 - **Entdecken zu Mt 13,55:** Wie heissen Jesu Brüder? _Jakobus, Josef, Simon, Judas_
-- **Beobachten:** Der Text sagt «Brüder»; ob leibliche Brüder oder nahe Verwandte gemeint sind, verstehen die Kirchen verschieden.
+- **Beobachten:** Der Text sagt «Brüder». Ob leibliche Brüder, Söhne von Josef aus einer früheren Ehe oder nahe Verwandte gemeint sind, verstehen die Kirchen verschieden.
 
 ## Fünf Brote und zwei Fische
 
@@ -1342,7 +1341,7 @@ Mk 11,23–25; Mk 14,36; 2Kor 12,7–9; 1Joh 5,14–15 · `E-J13-T4-L03`
 
 Mk 16,1–8 · `E-TH-J10-T1` · ab 12 Jahren
 
-- **Beobachten:** In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren.
+- **Beobachten:** In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren und gehören in den Kirchen zum Evangelium.
 - **Weiterdenken:** Die Frauen laufen vom Grab weg und sagen niemandem etwas (16,8). Was ändert sich, wenn die Geschichte hier aufhört?
 
 ## Krippe und Herberge
@@ -1365,7 +1364,7 @@ Lk 2,8–15 · `E-J01-T2-L20`
 Lk 2,15–20 · `E-J01-T2-L21`
 
 - **Weiterdenken zu Lk 2,17–20:** Die Leute staunen, Maria bewahrt die Worte im Herzen, die Hirten loben Gott. Worin unterscheiden sich diese drei Reaktionen, und welche ist dir am nächsten?
-- **Beobachten:** Maria denkt über das Gehörte nach; dass sie alles versteht, sagt der Text nicht.
+- **Beobachten:** Maria bewahrt die Worte und denkt in ihrem Herzen darüber nach (2,19). Als Jesus zwölf ist, steht es fast gleich noch einmal da (2,51).
 
 ## Was Lukas von Jesu Kindheit erzählt
 
@@ -1417,7 +1416,7 @@ Lk 11,5–13 · `E-J13-T4-L04`
 Lk 12,13–21; Lk 18,18–30; Mt 6,19–24 · `E-J14-T1-L08`
 
 - **Einstieg:** Er plant grössere Scheunen, und dann kommt alles anders.
-- **Weiterdenken:** Was sagt Jesus in diesen Texten über den Besitz, und was über den Menschen, der ihn hat?
+- **Weiterdenken:** Der Bauer redet nur mit sich selbst (Lk 12,17–19). Sprich seine Sätze laut, einmal stolz, einmal müde. Was hörst du beide Male?
 - **Hinweis:** Der Bauer in Lk 12,16–20 soll noch in derselben Nacht sterben. Er kommt in einem Gleichnis vor, das Jesus erzählt. Liest du am Abend, fang lieber mit Mt 6,19–24 an. Und ein paar Verse nach dem Gleichnis sagt Jesus zu seinen Freunden, sie sollen sich nicht fürchten (Lk 12,32).
 
 ## Eine Münze fehlt
@@ -1507,7 +1506,7 @@ Joh 15,1–8; Lk 8,11–15; Gal 5,19–23 · `E-J13-T2-L05`
 
 Apg 2,37–41; Apg 8,14–17; Apg 8,26–39; Apg 10,44–48; Apg 16,25–34; Apg 19,1–7 · `E-J15-T1-L03` · ab 12 Jahren
 
-- **Beobachten:** In Apg 8,14–17 kommt der Geist nach der Taufe, in Apg 10,44–48 vorher, in Apg 19,5–6 mit den Händen des Paulus.
+- **Beobachten:** In Apg 2,38 nennt Petrus Taufe und Geist in einem Satz. In Apg 8,14–17 kommt der Geist nach der Taufe, als Petrus und Johannes die Hände auflegen, in Apg 10,44–48 vorher, in Apg 19,5–6 nach der Taufe, als Paulus die Hände auflegt. Wie Taufe und Geist zusammengehören, verstehen Kirchen verschieden.
 - **Entdecken:** Was tut der Gefängniswärter für Paulus und Silas, bevor er sich taufen lässt? _Er wäscht ihnen die Wunden, 16,33_
 - **Weiterdenken:** Was könnte es bedeuten, dass die Reihenfolge wechselt?
 - **Hinweis:** In Apg 16,27 will sich der Gefängniswärter das Leben nehmen. Paulus ruft laut, er solle sich nichts antun, und am Ende der Nacht sitzt der Mann froh mit allen am Tisch (16,34).
@@ -1532,7 +1531,7 @@ Apg 5,33–42; Lk 1,1–4 · `E-J15-T3-L11`
 
 ## Der Reisende aus Äthiopien
 
-Apg 8,26–40; Jes 53,7–8; Jes 56,3–7 · `E-J06-T4-L07`
+Apg 8,26–40; Jes 53,7–8 · `E-J06-T4-L07`
 
 - **Einstieg:** Einer liest laut im Wagen und fragt: Von wem ist hier die Rede?
 - **Entdecken:** Welches Buch liest der Mann? _Jesaja, 8,28_
@@ -1626,7 +1625,7 @@ Apg 20,22–24; Apg 21,4–14; Apg 21,17–20 · `E-J12-T1-L10`
 
 Apg 21,20–40; Apg 22,1–22 · `E-J12-T1-L11`
 
-- **Beobachten:** Paulus bleibt Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10).
+- **Beobachten:** Paulus zeigt sich hier als Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10).
 - **Entdecken:** In welcher Sprache spricht Paulus den Offizier an, in welcher die Menge? _Griechisch 21,37; Hebräisch 22,2_
 - **Hinweis:** Eine aufgebrachte Menge schlägt Paulus und will ihn töten, bis Soldaten dazwischengehen (21,30–36). Er überlebt und darf reden. Hier streiten Juden mit einem Juden: Paulus nennt die Leute Brüder und Väter (22,1).
 
@@ -1649,7 +1648,7 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 
 1Kor 7,7–28; Apg 18,1–3; Röm 16,3–5 · `E-J13-T1-L10` · ab 12 Jahren
 
-- **Beobachten zu 1Kor 7:** In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25).
+- **Beobachten zu 1Kor 7:** In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25). Dort schreibt er auch, warum man ihm vertrauen darf: Der Herr hat ihm Erbarmen geschenkt.
 - **Entdecken:** Welches Handwerk verbindet Paulus mit Aquila und Priszilla? _Sie sind Zeltmacher, Apg 18,3_
 
 ## Der Kranz und die hartnäckige Witwe
@@ -1664,7 +1663,7 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 
 1Kor 12,4–11; 1Kor 12,14–26; 1Kor 12,28–31; 1Kor 13,1–3; 1Kor 14,18–19 · `E-J15-T2-L09`
 
-- **Beobachten:** In 1Kor 12,29–30 reiht Paulus sieben Fragen, auf die er jedes Mal ein Nein erwartet.
+- **Beobachten:** In 1Kor 12,29–30 reiht Paulus sieben Fragen, auf die er jedes Mal ein Nein erwartet. Unter den Gaben nennt er auch Heilen, prophetische Rede und Zungen (12,9–10). Ob es alle diese Gaben heute noch gibt, sehen Kirchen verschieden.
 - **Entdecken:** Welche zwei Körperteile meinen in 12,15–16, sie gehörten nicht dazu? _Fuss und Ohr_
 - **Weiterdenken:** Fuss und Ohr zweifeln an sich, Auge und Kopf an den anderen. Was erkennst du wieder?
 
@@ -1674,14 +1673,14 @@ Röm 8,1–17; Röm 8,26 · `E-J15-T2-L11`
 
 - **Damals:** Gemeinden in Makedonien und Achaia sammeln Geld für die Armen in Jerusalem (Röm 15,26).
 - **Beobachten:** 2Kor 8,13–15 nennt Ausgleich als Ziel, 9,7 schliesst Zwang aus.
-- **Weiterdenken:** Paulus will Ausgleich, keine Not bei den Gebenden. Was würde das bei euch heissen?
+- **Weiterdenken:** Einen fröhlichen Geber liebt Gott, schreibt Paulus (9,7). Wann hat dir Schenken schon richtig Freude gemacht?
 
 ## Der Aufpasser im Galaterbrief
 
 Gal 3,15–29; Gal 5,6; Röm 7,12; Röm 3,31; 5Mo 30,11–14 · `E-J12-T1-L02` · ab 12 Jahren
 
 - **Damals:** Gal 3,24 nennt das Gesetz einen «Aufpasser» (griechisch paidagōgós). So hiess der Sklave, der Kinder begleitete und beaufsichtigte.
-- **Beobachten:** Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung, nicht als Stufe, die man hinter sich lässt.
+- **Beobachten:** Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung.
 - **Weiterdenken:** Wer hat auf dich aufgepasst, als du kleiner warst, und wann brauchtest du das nicht mehr? Was davon passt zum Aufpasser in Gal 3,24–25, was nicht?
 
 ## Paulus tröstet Trauernde

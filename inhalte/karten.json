@@ -833,7 +833,7 @@
       "text": "Jos 10,36–37",
       "usfm": "JOS.10.36-JOS.10.37"
      },
-     "text": "Israel erobert die Stadt und tötet die Menschen darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13)."
+     "text": "Josua und ganz Israel erobern die Stadt und töten alle darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13)."
     },
     {
      "ort": "Debir",
@@ -857,7 +857,7 @@
       "text": "Jos 11,5–11",
       "usfm": "JOS.11.5-JOS.11.11"
      },
-     "text": "Nach dem Sieg am Wasser von Merom erobert Israel die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt."
+     "text": "Nach dem Sieg am Wasser von Merom erobert Josua die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt."
     },
     {
      "ort": "Schilo",
@@ -1830,7 +1830,7 @@
     "kind",
     "krug"
    ],
-   "unsicher": "Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander.",
+   "unsicher": "Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Geschwister oder nahe Verwandte sind, verstehen die Kirchen verschieden.",
    "frage": "Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria sie grüsst?",
    "antwort": "Das Kind in Elisabets Bauch.",
    "fragestelle": {
@@ -2212,7 +2212,7 @@
       "text": "Mt 16,13–19",
       "usfm": "MAT.16.13-MAT.16.19"
      },
-     "text": "Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Ich gebe dir die Schlüssel zum Himmelreich."
+     "text": "Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Du bist Petrus. Auf diesen Felsen baue ich meine Gemeinde. Ich gebe dir die Schlüssel zum Himmelreich."
     },
     {
      "ort": "Jerusalem",
@@ -2236,7 +2236,7 @@
       "text": "Joh 21,1–17",
       "usfm": "JHN.21.1-JHN.21.17"
      },
-     "text": "Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja."
+     "text": "Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja, und Jesus sagt: Weide meine Schafe."
     },
     {
      "ort": "Jerusalem",
@@ -2260,7 +2260,7 @@
       "text": "Apg 8,14–20",
       "usfm": "ACT.8.14-ACT.8.20"
      },
-     "text": "Er und Johannes beten, und die Getauften empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld."
+     "text": "Er und Johannes beten und legen den Getauften die Hände auf, und sie empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld."
     },
     {
      "ort": "Lydda",
@@ -3376,7 +3376,7 @@
       "usfm": "1KI.15.18"
      },
      "wer": "Aram",
-     "text": "Hauptstadt"
+     "text": "Hauptstadt. Unsere Flüsse sind besser als alle Gewässer Israels, findet Naaman. Dann badet er doch im Jordan (2Kön 5,12–14)."
     },
     {
      "ort": "Sidon",
@@ -3415,7 +3415,7 @@
       "usfm": "2KI.3.25"
      },
      "wer": "Moab",
-     "text": "Wichtige Festung"
+     "text": "Alle Städte rundum sind niedergerissen, nur diese steht noch. Da kommen die Schleuderer."
     },
     {
      "ort": "Sela",
@@ -3441,7 +3441,7 @@
       "usfm": "AMO.1.6"
      },
      "wer": "Philister",
-     "text": "Stadt an der Küste"
+     "text": "Hier riss Simson einst mitten in der Nacht das Stadttor heraus und trug es auf einen Berg (Ri 16,3)."
     },
     {
      "ort": "Aschdod",
@@ -3454,7 +3454,7 @@
       "usfm": "AMO.1.8"
      },
      "wer": "Philister",
-     "text": "Stadt an der Küste"
+     "text": "Hier stellte man einst Gottes Lade neben das Götterbild Dagon. Am Morgen lag Dagon auf dem Gesicht (1Sam 5,1–5)."
     },
     {
      "ort": "Aschkelon",
@@ -3467,7 +3467,7 @@
       "usfm": "AMO.1.8"
      },
      "wer": "Philister",
-     "text": "Stadt an der Küste"
+     "text": "David trauerte einst um Saul und sang: Erzählt es nicht in den Strassen von Aschkelon (2Sam 1,20)."
     },
     {
      "ort": "Ekron",
@@ -3480,7 +3480,7 @@
       "usfm": "AMO.1.8"
      },
      "wer": "Philister",
-     "text": "Stadt im Hügelland"
+     "text": "König Ahasja fällt durch ein Gitter und wird krank. Er lässt hier den Gott Baal-Sebub fragen, ob er gesund wird (2Kön 1,2)."
     }
    ],
    "frage": "König Omri kauft einen Berg und baut darauf die Stadt Samaria. Nach wem heisst sie: nach ihm, seinem Pferd oder dem Verkäufer?",
@@ -3524,7 +3524,7 @@
       "usfm": "TIT.1.5"
      },
      "wer": "Titus",
-     "text": "Titus bleibt hier und sucht in jeder Stadt Leute, die die Gemeinde leiten."
+     "text": "Titus bleibt hier. In jeder Stadt soll er Älteste einsetzen, die die Gemeinde leiten."
     },
     {
      "ort": "Ephesus",

@@ -450,7 +450,7 @@
    "fuer_wen": "Der Schluss erklärt, woher das jüdische Purimfest kommt.",
    "anfangen": "L-2KI1-08",
    "warum": "Eine Königin sagt Nein. Damit fängt alles an.",
-   "hinweis": "In Kapitel 2 lässt der König viele Mädchen in sein Frauenhaus bringen. In Kapitel 9 wehren sich die Juden, und Zehntausende ihrer Feinde sterben.",
+   "hinweis": "In Kapitel 2 holt der König Mädchen ins Frauenhaus. In Kapitel 9 wehren sich die Juden, Zehntausende Feinde sterben. Katholische und orthodoxe Bibeln haben zusätzliche Abschnitte.",
    "raetsel": "In meinem hebräischen Text sucht man das Wort «Gott» vergebens. Gefeiert wird dafür am Anfang, in der Mitte und am Schluss.",
    "raetselstellen": [
     {
@@ -608,7 +608,7 @@
    "fuer_wen": "Der Prophet Jesaja redet zu Juda und Jerusalem.",
    "anfangen": "L-E13C-01",
    "warum": "Ein Kind kommt zur Welt, und wilde Tiere werden friedlich.",
-   "hinweis": "Viele Forscher hören ab Kapitel 40 spätere Stimmen, andere nur Jesaja. Wer der leidende Knecht in Kapitel 53 ist, deuten Juden und Christen verschieden.",
+   "hinweis": "Ab Kapitel 40 klingt das Buch anders, mit viel mehr Trost. Wer der leidende Knecht in Kapitel 53 ist, deuten Juden und Christen verschieden.",
    "raetsel": "Ich habe 66 Kapitel, genau so viele, wie diese Bibel Bücher hat. Ein Baby bekommt bei mir einen Namen aus vier hebräischen Wörtern.",
    "raetselstellen": [
     {
@@ -720,7 +720,7 @@
    "fuer_wen": "Erst wird von Daniel erzählt, ab Kapitel 7 erzählt er meist selbst.",
    "anfangen": "L-1KI1-08",
    "warum": "Zehn Tage nur Gemüse und Wasser. Ob das gut geht?",
-   "hinweis": "Wann es entstand und was die Tiere ab Kapitel 7 bedeuten, ist umstritten. Katholische und orthodoxe Bibeln haben hier zusätzliche Abschnitte.",
+   "hinweis": "Was die Tiere ab Kapitel 7 bedeuten, wird verschieden erklärt. Katholische und orthodoxe Bibeln haben hier zusätzliche Abschnitte.",
    "raetsel": "Sobald bei mir die Musik spielt, sollen sich alle hinwerfen. Drei Männer bleiben stehen und bekommen mächtig Ärger mit dem König.",
    "raetselstellen": [
     {
@@ -785,10 +785,10 @@
    "id": "B-AMO",
    "buch": "AMO",
    "art": "Propheten",
-   "kern": "Ein Viehhirte legt sich mit den Reichen an: Ihr betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.",
+   "kern": "Gott schickt einen Viehhirten mit harten Worten: Ihr betrügt die Armen und feiert fromme Feste. Gott will Recht wie einen Strom.",
    "fuer_wen": "Amos aus Tekoa in Juda redet zum Nordreich Israel.",
    "anfangen": "L-1YT1-01",
-   "warum": "Ein Hirte sagt den Mächtigen die Meinung. Der Priester will ihn loswerden.",
+   "warum": "Ein Hirte richtet aus, was Gott ihm aufgetragen hat. Der Priester will ihn loswerden.",
    "hinweis": "Fast alles sind Drohworte. Erst die letzten Verse reden vom Neuanfang.",
    "raetsel": "In mir flieht einer vor dem Löwen, trifft den Bären, rettet sich nach Hause, und dort beisst ihn eine Schlange.",
    "raetselstellen": [
@@ -1005,7 +1005,7 @@
    "fuer_wen": "Sacharja macht den Heimkehrern Mut, die den Tempel bauen.",
    "anfangen": "L-E15C-04",
    "warum": "Spielende Kinder statt Streitwagen: So soll Jerusalem einmal aussehen, sagt Gott.",
-   "hinweis": "Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 hören viele Forscher eine andere, spätere Stimme.",
+   "hinweis": "Die Nachtbilder sind rätselhaft, ein Engel erklärt vieles. Ab Kapitel 9 klingt das Buch anders.",
    "raetsel": "Zehn Männer packen bei mir einen Juden am Gewandzipfel: «Wir wollen mit euch gehen!» Und sogar auf Pferdeglöckchen steht «heilig».",
    "raetselstellen": [
     {
@@ -1033,7 +1033,7 @@
    "anfangen": "L-3YT3-09",
    "warum": "Das Volk fragt frech zurück, und Gott weicht nicht aus.",
    "hinweis": "Maleachi bedeutet «mein Bote». Ob es ein Name ist, bleibt offen. Im Leseabschnitt geht es auch um Scheidung und Strafe.",
-   "raetsel": "In christlichen Bibeln blättert man nach mir zu Matthäus um. Vorher verspreche ich noch, dass Elija kommt.",
+   "raetsel": "In vielen christlichen Bibeln blättert man nach mir zu Matthäus um. Vorher verspreche ich noch, dass Elija kommt.",
    "raetselstellen": [
     {
      "text": "Mal 3,23",
@@ -1101,7 +1101,7 @@
    "id": "B-LUK",
    "buch": "LUK",
    "art": "Evangelium",
-   "kern": "Jesus bei Armen, Kranken, Frauen und Aussenseitern. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.",
+   "kern": "Jesus isst mit Leuten, die andere meiden. Nur hier erzählt er vom verlorenen Sohn, nur hier kommen Hirten zur Krippe.",
    "fuer_wen": "Geschrieben für einen Mann namens Theophilus, nach gründlicher Nachforschung.",
    "anfangen": "L-2KI3-04",
    "warum": "Ein Sohn nimmt sein Geld und haut ab. Zu Hause wartet jemand.",
@@ -1236,7 +1236,7 @@
    "fuer_wen": "Paulus und Timotheus schreiben noch einmal an die Gemeinde in Korinth.",
    "anfangen": "L-E15B-03",
    "warum": "Schiffbruch, Schläge, Flucht und ein Dorn: Paulus gibt mit seinen Schwächen an.",
-   "hinweis": "Der Ton wechselt stark. Viele Forscher halten es für möglich, dass hier mehrere Briefe zusammengekommen sind.",
+   "hinweis": "Der Ton wechselt stark: einmal herzlich, einmal scharf.",
    "raetsel": "Ich bin der zweite Brief an dieselbe Stadt. In mir steht: Unser Brief seid ihr selbst, geschrieben ganz ohne Tinte.",
    "raetselstellen": [
     {
@@ -1286,7 +1286,7 @@
    "fuer_wen": "Paulus schreibt als Gefangener an Christen in Ephesus.",
    "anfangen": "L-E12A-04",
    "warum": "Zwei Gruppen, die nichts miteinander zu tun hatten, wohnen plötzlich im selben Haus.",
-   "hinweis": "«In Ephesus» fehlt in sehr alten Handschriften. Ob Paulus selbst schrieb, ist umstritten. Kapitel 5 und 6 verlangen von Frauen und Sklaven, sich unterzuordnen.",
+   "hinweis": "Kapitel 5 redet über die Ehe: Frauen sollen sich unterordnen, Männer ihre Frauen lieben wie sich selbst. Kirchen verstehen das verschieden. Kapitel 6 redet zu Sklaven.",
    "raetsel": "Bei mir bekommt man eine ganze Rüstung, vom Helm bis zu den Schuhen. Gekämpft wird ausdrücklich nicht gegen Menschen.",
    "raetselstellen": [
     {
@@ -1336,7 +1336,7 @@
    "fuer_wen": "Paulus und Timotheus schreiben an Christen, die Paulus nie gesehen haben.",
    "anfangen": "L-E12A-07",
    "warum": "Wie sieht ein Gott aus, den niemand sehen kann? Paulus hat eine Antwort.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 3 verlangt von Frauen und Sklaven, sich unterzuordnen, und von Männern Liebe.",
+   "hinweis": "Kapitel 3 redet zu Familien von damals: Frauen sollen sich unterordnen, Männer ihre Frauen lieben, Väter ihre Kinder nicht reizen. Auch zu Sklaven redet es.",
    "raetsel": "«Fass das nicht an, koste das nicht, berühre das nicht!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben?",
    "raetselstellen": [
     {
@@ -1382,7 +1382,7 @@
    "fuer_wen": "Paulus, Silvanus und Timotheus schreiben noch einmal nach Thessalonich.",
    "anfangen": "L-2PT3-11",
    "warum": "Zuerst Trost aus dem ersten Brief, dann ein Gerücht, das Angst macht.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Wer der gesetzlose Mensch in Kapitel 2 ist, weiss niemand sicher.",
+   "hinweis": "Wer der gesetzlose Mensch in Kapitel 2 ist, weiss niemand sicher.",
    "raetsel": "Ich bin ein zweiter Brief und sage: Keine Panik, jener Tag ist noch nicht da! Am Schluss grüsst Paulus eigenhändig, als Echtheitszeichen.",
    "raetselstellen": [
     {
@@ -1409,7 +1409,7 @@
    "fuer_wen": "Paulus schreibt an den jungen Timotheus, den er sein Kind nennt.",
    "anfangen": "L-E15B-04",
    "warum": "Niemand soll über Timotheus den Kopf schütteln, nur weil er jung ist.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verbietet Frauen das Lehren; wie das gemeint ist, darüber streiten Christen bis heute.",
+   "hinweis": "In Kapitel 2 stehen Sätze über Männer und Frauen, die Kirchen verschieden verstehen.",
    "raetsel": "In mir bekommt ein junger Mann einen Gesundheitstipp: Nimm ein bisschen Wein für den Magen! Ich bin der erste von zwei Briefen an ihn.",
    "raetselstellen": [
     {
@@ -1440,7 +1440,7 @@
    "fuer_wen": "Paulus schreibt aus der Haft an Timotheus, sein geliebtes Kind.",
    "anfangen": "L-E15B-05",
    "warum": "Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten.",
+   "hinweis": "Kapitel 3 klingt düster: Es zählt auf, wie lieblos Menschen werden können.",
    "raetsel": "«Beeile dich, vor dem Winter zu kommen!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann.",
    "raetselstellen": [
     {
@@ -1471,7 +1471,7 @@
    "fuer_wen": "Paulus schreibt an Titus, den er auf Kreta zurückgelassen hat.",
    "anfangen": "L-E15B-06",
    "warum": "Wer taugt als Leiter? Paulus macht eine Liste, und Geldgier fällt durch.",
-   "hinweis": "Ob Paulus selbst schrieb, ist umstritten. Kapitel 2 verlangt von jungen Frauen und Sklaven, sich unterzuordnen. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
+   "hinweis": "Kapitel 2 hat Rat für Alte und Junge, auch für Sklaven. Kapitel 1 zitiert Hartes über Kreter und stimmt zu.",
    "raetsel": "In mir steht, was ein Kreter behauptet: Alle Kreter lügen immer. Soll man ihm das jetzt glauben?",
    "raetselstellen": [
     {
@@ -1494,7 +1494,7 @@
    "fuer_wen": "Paulus schreibt aus der Haft an Philemon und seine Hausgemeinde.",
    "anfangen": "L-2PT3-06",
    "warum": "Ein kurzer Brief, eine heikle Bitte. Was Philemon tut, bleibt offen.",
-   "hinweis": "Paulus fordert hier nicht, die Sklaverei abzuschaffen. Ob Onesimus freikommt, steht nicht da.",
+   "hinweis": "Sklaven gab es damals in vielen Häusern. Ob Onesimus freikommt, steht nicht da.",
    "raetsel": "Ich bin der kürzeste Brief von Paulus und enthalte ein Wortspiel: Einer heisst «nützlich», war aber eine Weile zu nichts nütze.",
    "raetselstellen": [
     {
@@ -1540,7 +1540,7 @@
    "fuer_wen": "Jakobus schreibt an «die zwölf Stämme», die überall verstreut leben.",
    "anfangen": "L-1PT1-10",
    "warum": "Das hat jeder im Mund, und niemand bekommt es ganz gezähmt.",
-   "hinweis": "Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an den Bruder von Jesus.",
+   "hinweis": "Welcher Jakobus schreibt, sagt der Brief nicht. Die Überlieferung denkt an den, den Paulus «Bruder des Herrn» nennt (Gal 1,19).",
    "raetsel": "Bei mir schaut einer in den Spiegel, geht weg und weiss sofort nicht mehr, wie er aussieht.",
    "raetselstellen": [
     {
@@ -1563,7 +1563,7 @@
    "fuer_wen": "Petrus schreibt an verstreut lebende Christen in der heutigen Türkei.",
    "anfangen": "L-E14A-06",
    "warum": "Hier geht es um etwas, das sogar Engel neugierig macht.",
-   "hinweis": "Ob Petrus selbst schrieb, ist umstritten. Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen, Kapitel 3 ordnet Frauen unter. Niemand muss Gewalt aushalten.",
+   "hinweis": "Kapitel 2 mutet Sklaven zu, sogar Schläge zu ertragen. Kapitel 3 redet zu Ehefrauen und Ehemännern. Niemand muss Gewalt aushalten.",
    "raetsel": "Mein Absender trägt einen Namen, der «Fels» bedeutet. Seine Leser nennt er ganz ähnlich: lebendige Steine. Ich bin Brief eins.",
    "raetselstellen": [
     {
@@ -1594,7 +1594,7 @@
    "fuer_wen": "Petrus schreibt zum zweiten Mal, an alle, die denselben Glauben haben.",
    "anfangen": "L-E14A-08",
    "warum": "Einer weiss, dass er bald geht. Was ist ihm jetzt noch wichtig?",
-   "hinweis": "Ob Petrus selbst schrieb, ist stark umstritten. Kapitel 2 ist eine harte Strafrede und steht ähnlich im Judasbrief.",
+   "hinweis": "Kapitel 2 ist eine harte Strafrede und steht ähnlich im Judasbrief.",
    "raetsel": "Ich bin Brief zwei. Bei mir ist für Gott ein Tag wie tausend Jahre, und ein Esel aus einer alten Geschichte redet noch einmal.",
    "raetselstellen": [
     {

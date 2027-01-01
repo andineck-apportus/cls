@@ -44,7 +44,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Als Grund nennt der Text die Liebe selbst und ein altes Versprechen. Was fällt dir an dieser Begründung auf?"
+       "text": "Stell dir vor, zwei Mannschaften werden gewählt, und zuerst ruft man das kleinste Kind auf. Was geht ihm durch den Kopf, und was den anderen?"
       }
      ]
     },
@@ -156,7 +156,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Das Gebot steht zwischen Judas und Petrus. Wie liest es sich an dieser Stelle?"
+       "text": "Einer ist gerade hinausgegangen, einer wird bald behaupten, er kenne Jesus nicht. Wie klingt das neue Gebot für die, die noch am Tisch sitzen?"
       },
       {
        "art": "weiterdenken",
@@ -190,7 +190,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Was verändert Vers 8 an der Überlegung in Vers 7?"
+       "text": "Paulus überlegt, für wen jemand sterben würde. Eine Nummer kleiner: Für wen würdest du mitten in der Nacht aufstehen?"
       }
      ]
     },
@@ -226,7 +226,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Vers 10 sagt zuerst, worin die Liebe nicht besteht. Warum wohl?"
+       "text": "In Vers 10 macht Gott den Anfang. Wer macht bei euch nach einem Streit meistens den Anfang?"
       }
      ]
     }
@@ -250,10 +250,11 @@
     },
     {
      "titel": "Wie Jesu Tod rettet",
-     "text": "In 1Joh 4,10 steht das griechische Wort hilasmós, oft mit Sühne oder Versöhnung übersetzt: Sünden stehen zwischen Gott und den Menschen, und Gott selbst räumt aus dem Weg, was trennt. Wie das geschieht, wird verschieden verstanden. Die einen sagen: Jesu Opfer nimmt die Sünden weg und wendet Gottes Zorn ab. Andere sagen: Gottes Zorn muss nicht besänftigt werden. Sühne meint nicht Strafe oder Ausgleich, sondern Vergebung und Versöhnung. Dass Gott aus Liebe handelt, steht im Vers selbst.",
+     "text": "In 1Joh 4,10 steht das griechische Wort hilasmós, oft mit Sühne oder Versöhnung übersetzt: Sünden stehen zwischen Gott und den Menschen, und Gott selbst räumt aus dem Weg, was trennt. Wie das geschieht, wird verschieden verstanden. Die einen sagen: Jesu Opfer nimmt die Sünden weg und wendet Gottes Zorn ab. Andere sagen: Gottes Zorn muss nicht besänftigt werden. Sühne meint nicht Strafe oder Ausgleich, sondern Vergebung und Versöhnung. Orthodoxe Christen betonen, dass Jesus mit seinem Tod den Tod selbst besiegt hat. Dass Gott aus Liebe handelt, steht im Vers selbst.",
      "quellen": [
       "Q-net-1joh4",
-      "Q-ekd-kreuz"
+      "Q-ekd-kreuz",
+      "Q-oca-erloesung"
      ]
     },
     {
@@ -340,7 +341,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Was haben die beiden Bilder gemeinsam, und was zeigt nur eines von ihnen?"
+       "text": "Erfinde ein drittes Bild dazu: etwas Winziges, aus dem etwas Grosses wird. Wer errät, was du meinst?"
       }
      ]
     },
@@ -381,7 +382,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Was ist bei beiden gleich, was anders?"
+       "text": "Der eine stolpert über sein Glück, der andere sucht danach. Wie findest du die besten Sachen: zufällig oder weil du gesucht hast?"
       }
      ]
     },
@@ -489,13 +490,12 @@
     },
     {
      "titel": "Der Feuerofen",
-     "text": "Was meint Jesus mit dem Feuerofen? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass die Strafe nie aufhört. Die katholische Kirche lehrt das bis heute; am schwersten wiegt für sie die ewige Trennung von Gott. Sie sagt auch: Gott bestimmt niemanden dafür, der Mensch wendet sich selbst ab. Unter Evangelikalen denken die meisten ebenfalls an eine Strafe ohne Ende, eine beachtliche Minderheit an ein endgültiges Vergehen. Andere hoffen, dass Gott sich am Ende mit allen versöhnt. Alle berufen sich auf die Bibel. Und wer anders oder nicht glaubt? Die katholische Kirche lehrt, dass gerettet werden kann, wer das Evangelium ohne Schuld nicht kennt, Gott ehrlich sucht und seinem Gewissen folgt. Die Lausanner Verpflichtung, auf die sich viele Evangelikale berufen, sagt: Retten kann nur Christus, und andere Religionen bieten dieses Heil nicht an.",
+     "text": "Was meint Jesus mit dem Feuerofen? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass die Strafe nie aufhört. Die katholische Kirche lehrt das bis heute; am schwersten wiegt für sie die ewige Trennung von Gott. Sie sagt auch: Gott bestimmt niemanden dafür, der Mensch wendet sich selbst ab. Unter Evangelikalen denken die meisten ebenfalls an eine Strafe ohne Ende, eine beachtliche Minderheit an ein endgültiges Vergehen. Eine orthodoxe Kirche schreibt: Gottes Gegenwart ist für die einen Paradies, für die anderen Hölle, je nachdem, ob sie ihn lieben oder hassen. Andere hoffen, dass Gott sich am Ende mit allen versöhnt. Alle berufen sich auf die Bibel.",
      "quellen": [
       "Q-katechismus-1033",
       "Q-ea-hoelle",
       "Q-fragen-hoelle",
-      "Q-katechismus-847",
-      "Q-lausanne"
+      "Q-oca-gericht"
      ]
     },
     {
@@ -523,9 +523,10 @@
     },
     {
      "titel": "Lohn und Gnade",
-     "text": "Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen lange gestritten. 1999 haben Lutheraner und Katholiken gemeinsam erklärt: Gott nimmt Menschen aus Gnade an, nicht weil sie es verdient haben. Verschieden reden sie weiterhin von guten Werken. Katholiken nennen sie verdienstlich und meinen damit, dass ihnen in der Bibel ein Lohn versprochen ist. Lutheraner sprechen nicht von eigenen Verdiensten und nennen das ewige Leben einen unverdienten Lohn. Von diesem Gleichnis handelt die Erklärung nicht.",
+     "text": "Die Arbeiter bekommen Lohn, und der Hausherr nennt sich gütig (Mt 20,15). Wie Lohn und Gnade zusammengehören, darüber haben die Kirchen im Westen lange gestritten. 1999 haben Lutheraner und Katholiken gemeinsam erklärt: Gott nimmt Menschen aus Gnade an, nicht weil sie es verdient haben. Methodisten und Reformierte haben später zugestimmt. Verschieden reden sie weiterhin von guten Werken. Katholiken nennen sie verdienstlich und meinen damit, dass ihnen in der Bibel ein Lohn versprochen ist. Lutheraner nennen sie Früchte, nicht eigene Verdienste, und das ewige Leben einen unverdienten Lohn. Von diesem Gleichnis handelt die Erklärung nicht.",
      "quellen": [
-      "Q-rechtfertigung"
+      "Q-rechtfertigung",
+      "Q-wittenberg-2017"
      ]
     }
    ]
@@ -602,7 +603,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Matthäus erzählt am kürzesten. Was fällt dir auf, wenn du seine Fassung neben die von Markus legst?"
+       "text": "Matthäus erzählt am kürzesten. Geht es noch kürzer: Wie viele Wörter brauchst du für die ganze Szene?"
       }
      ]
     },
@@ -659,7 +660,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Lies Mk 9,36–37 und Mk 10,13–16 nebeneinander. Was kehrt wieder, was ist anders?"
+       "text": "Stell die Szene mit Steinen oder Figuren auf den Tisch. Wo steht das Kind, wo stehen die Jünger? Und was musst du für Mk 10,13–16 verschieben?"
       }
      ]
     }
@@ -710,7 +711,7 @@
     "text": "Menschen bringen Kinder zu Jesus. Er soll sie berühren. Aber seine Freunde schimpfen. Jesus sieht das und wird ärgerlich über seine Freunde. Er sagt zu ihnen: Lasst die Kinder zu mir kommen! Haltet sie nicht auf! Solchen wie ihnen gehört Gottes Reich. Dann nimmt Jesus die Kinder in die Arme. Er legt ihnen die Hände auf und segnet sie.",
     "frage": "Wie nimmt Jesus die Kinder in die Arme? Zeig es."
    },
-   "schluss": "Lies die drei Fassungen hintereinander. Welche Einzelheit möchtest du behalten?",
+   "schluss": "Erzähl jemandem eine der drei Fassungen, ohne zu sagen, welche. Lässt sie sich erraten? Oder nur für dich: Welche Einzelheit ist dir ohne Nachlesen geblieben?",
    "lesarten": [
     {
      "titel": "«Denn solchen gehört das Reich Gottes» (Mk 10,14)",
@@ -843,7 +844,7 @@
       },
       {
        "art": "weiterdenken",
-       "text": "Ein Haus bauen und selbst darin wohnen, einen Weinberg pflanzen und selbst davon essen: Für wen wäre das heute etwas Neues?"
+       "text": "Ein Haus bauen und selbst darin wohnen, einen Weinberg pflanzen und selbst davon essen: Was hast du selber gemacht, das du dann auch geniessen konntest?"
       }
      ]
     },
@@ -1005,11 +1006,11 @@
      ]
     ]
    },
-   "schluss": "Such dir eine Zeile der Tabelle aus und lies ihre Stellen hintereinander. Was ist gleich geblieben, was ist neu?",
+   "schluss": "Zeichne den Garten und die Stadt auf dasselbe Blatt: Wo fliesst das Wasser, wo steht der Baum, wo ist der Eingang? Was brauchst du in beiden Bildern?",
    "lesarten": [
     {
      "titel": "Bild oder Beschreibung",
-     "text": "Die katholische Kirche sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Eine Konferenz von Evangelikalen hat 1982 erklärt, 1Mo 1 bis 11 berichte Tatsachen. Andere evangelische Christen lesen in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Darum reden sie auch über die Evolution verschieden: Die katholische und viele evangelische Kirchen sehen in der Forschung keinen Gegensatz zum Glauben. Die Erklärung von 1982 will nicht, dass naturwissenschaftliche Theorien den biblischen Bericht umstossen. Auch die Stadt in Offb 21 verstehen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk.",
+     "text": "Die katholische Kirche sagt, 1Mo 3 rede in Bildern und halte doch ein wirkliches Geschehen am Anfang fest. Eine Konferenz von Evangelikalen hat 1982 erklärt, 1Mo 1 bis 11 berichte Tatsachen. Andere evangelische Christen lesen in 1Mo 2 und 3, was für jeden Menschen gilt: Er strebt danach, Gott gleich zu werden. Auch die Stadt in Offb 21 verstehen die einen als wirkliche Stadt, die anderen als Bild für Gottes Volk.",
      "quellen": [
       "Q-katechismus-390",
       "Q-chicago",
@@ -1046,11 +1047,12 @@
     },
     {
      "titel": "Der brennende See",
-     "text": "Was geschieht mit denen, die Offb 21,8 aufzählt? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass ihre Strafe nie aufhört. So lehrt es auch die katholische Kirche; am schwersten wiegt für sie die ewige Trennung von Gott, und Gott bestimmt niemanden dafür. Die meisten Evangelikalen sehen es ebenfalls so, eine beachtliche Minderheit denkt an ein Ende für immer. Andere Christen hoffen auf Versöhnung für alle. Auch ob Menschen gemeint sind, die anders oder nicht glauben, beantworten Kirchen verschieden. Der Vers selbst nennt den See den zweiten Tod und erklärt das nicht weiter.",
+     "text": "Was geschieht mit denen, die Offb 21,8 aufzählt? In der Geschichte der Kirche ist die Sicht am weitesten verbreitet, dass ihre Strafe nie aufhört. So lehrt es auch die katholische Kirche; am schwersten wiegt für sie die ewige Trennung von Gott, und Gott bestimmt niemanden dafür. Die meisten Evangelikalen sehen es ebenfalls so, eine beachtliche Minderheit denkt an ein Ende für immer. Eine orthodoxe Kirche schreibt: Gottes Gegenwart ist für die einen Paradies, für die anderen Hölle, je nachdem, ob sie ihn lieben oder hassen. Andere Christen hoffen auf Versöhnung für alle. Auch ob Menschen gemeint sind, die anders oder nicht glauben, beantworten Kirchen verschieden. Der Vers selbst nennt den See den zweiten Tod und erklärt das nicht weiter.",
      "quellen": [
       "Q-katechismus-1033",
       "Q-ea-hoelle",
-      "Q-fragen-hoelle"
+      "Q-fragen-hoelle",
+      "Q-oca-gericht"
      ]
     }
    ],
@@ -1083,7 +1085,7 @@
       },
       {
        "art": "damals",
-       "text": "Wer in diesen dreissig Tagen etwas von einem Gott oder Menschen erbittet ausser vom König, soll in die Löwengrube (6,8). Daniel gehört zu den Weggeführten aus Juda (6,14). Dass Menschen in der Fremde zu ihrem Land, zur Stadt und zum Tempel hin beten, steht schon in 1Kön 8,48. Jüdische Menschen beten bis heute Richtung Jerusalem, muslimische Richtung Mekka, ganz am Anfang ebenfalls Richtung Jerusalem."
+       "text": "Wer in diesen dreissig Tagen etwas von einem Gott oder Menschen erbittet ausser vom König, soll in die Löwengrube (6,8). Daniel gehört zu den Weggeführten aus Juda (6,14). Dass Menschen in der Fremde zu ihrem Land, zur Stadt und zum Tempel hin beten, steht schon in 1Kön 8,48. Jüdische Menschen beten bis heute Richtung Jerusalem, viele orthodoxe Christen Richtung Osten."
       },
       {
        "art": "entdecken",
@@ -1308,18 +1310,19 @@
    "lesarten": [
     {
      "titel": "Besondere Orte",
-     "text": "Die katholische Kirche sagt: Für das gemeinsame Gebet im Gottesdienst ist die Kirche der eigentliche Ort. Wer für sich betet, kann sich auch zu Hause eine Ecke dafür einrichten; ganz egal ist der Ort nicht. Das reformierte Westminster-Bekenntnis sagt: Seit Jesus wird ein Gebet durch keinen Ort und keine Richtung besser. Man kann überall beten, zu Hause, allein und zusammen mit anderen (vgl. Joh 4,21–24).",
+     "text": "Die katholische Kirche sagt: Für das gemeinsame Gebet im Gottesdienst ist die Kirche der eigentliche Ort. Wer für sich betet, kann sich auch zu Hause eine Ecke dafür einrichten; ganz egal ist der Ort nicht. Orthodoxe Christen beten seit alter Zeit nach Osten gewandt. Das Westminster-Bekenntnis, ein reformierter Text aus dem England des 17. Jahrhunderts, sagt: Seit Jesus wird ein Gebet durch keinen Ort und keine Richtung besser. Man kann überall beten, zu Hause, allein und zusammen mit anderen (vgl. Joh 4,21–24).",
      "quellen": [
       "Q-katechismus-2691",
-      "Q-westminster"
+      "Q-westminster",
+      "Q-damaskus"
      ]
     },
     {
      "titel": "Was Beten bewirkt",
-     "text": "Der katholische Katechismus nennt das Beten ein Mitwirken mit Gottes Vorsehung. Die erste Antwort auf die Bitte sei, dass sich das betende Herz verwandelt. Wer mit Jesus verbunden betet, erhalte aber auch, worum er in seinem Namen bittet, vor allem den Heiligen Geist. Dem Philosophen Søren Kierkegaard wird der Satz zugeschrieben, das Gebet solle nicht Gott beeinflussen, sondern den Menschen verändern, der betet. Die Erzählungen selbst versprechen nicht, dass Beten aus jeder Not rettet: Daniel überlebt (Dan 6,23–24), Stephanus betet und stirbt (Apg 7,59–60).",
+     "text": "Der katholische Katechismus nennt das Beten ein Mitwirken mit Gottes Vorsehung. Die erste Antwort auf die Bitte sei, dass sich das betende Herz verwandelt. Wer mit Jesus verbunden betet, erhalte aber auch, worum er in seinem Namen bittet, vor allem den Heiligen Geist. Der Heidelberger Katechismus, ein reformiertes Lehrbuch von 1563, nennt das Gebet die wichtigste Gestalt der Dankbarkeit. Seine Gnade und seinen Heiligen Geist wolle Gott denen geben, die ihn herzlich darum bitten. Jakobus rechnet damit, dass der Herr Kranke aufrichtet, für die gebetet wird (Jak 5,14–16). Die Erzählungen selbst versprechen nicht, dass Beten aus jeder Not rettet: Daniel überlebt (Dan 6,23–24), Stephanus betet und stirbt (Apg 7,59–60).",
      "quellen": [
       "Q-katechismus-2738",
-      "Q-kierkegaard"
+      "Q-heidelberger"
      ]
     }
    ],
@@ -1499,11 +1502,6 @@
    "link": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html"
   },
   {
-   "id": "Q-kierkegaard",
-   "angabe": "Karen Wright Marsh über das Beten bei Søren Kierkegaard, in: America, 2020 (englisch)",
-   "link": "https://www.americamagazine.org/faith/2020/02/28/startling-prayer-life-soren-kierkegaard/"
-  },
-  {
    "id": "Q-kimchi",
    "angabe": "David Kimchi (Radak), Kommentar zu Jes 65,20, bei Sefaria (hebräisch)",
    "link": "https://www.sefaria.org/Radak_on_Isaiah.65.20"
@@ -1534,14 +1532,29 @@
    "link": "https://www.sefaria.org/Rashi_on_Deuteronomy.7.7"
   },
   {
-   "id": "Q-katechismus-847",
-   "angabe": "Katechismus der Katholischen Kirche, Nr. 846–848",
-   "link": "https://www.vatican.va/archive/catechism_ge/p123a9p3_ge.htm"
+   "id": "Q-wittenberg-2017",
+   "angabe": "evangelisch.de, Ökumene-Festakt: Kirchen unterzeichnen «Wittenberger Zeugnis», 5. Juli 2017",
+   "link": "https://www.evangelisch.de/inhalte/144762/05-07-2017/historische-oekumene-erklaerung-wittenberg"
   },
   {
-   "id": "Q-lausanne",
-   "angabe": "Lausanner Verpflichtung, Artikel 3, 1974",
-   "link": "https://lausanne.org/de/lausanner-verpflichtung/lausanner-verpflichtung"
+   "id": "Q-oca-gericht",
+   "angabe": "Orthodoxe Kirche in Amerika, The Orthodox Faith, Band 1, Abschnitt Judgment (englisch)",
+   "link": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment"
+  },
+  {
+   "id": "Q-oca-erloesung",
+   "angabe": "Orthodoxe Kirche in Amerika, The Orthodox Faith, Band 1, Abschnitt Redemption (englisch)",
+   "link": "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/redemption"
+  },
+  {
+   "id": "Q-damaskus",
+   "angabe": "Johannes von Damaskus, Darlegung des orthodoxen Glaubens, Buch 4, Kapitel 12 (englische Übersetzung)",
+   "link": "https://www.newadvent.org/fathers/33044.htm"
+  },
+  {
+   "id": "Q-heidelberger",
+   "angabe": "Heidelberger Katechismus, Frage 116, 1563",
+   "link": "https://www.heidelberger-katechismus.net/8261-0-227-50.html"
   }
  ]
 }

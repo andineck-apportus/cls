@@ -125,7 +125,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Welches Bild vom Meer steckt in diesen Versen? Vergleiche es mit deinem eigenen."
+     "text": "Bei Hiob hat das Meer Türen und Riegel, und seine Windel ist aus dunklen Wolken (Hiob 38,8–10). Was würdest du den Wellen zurufen, damit sie stehen bleiben?"
     }
    ]
   },
@@ -283,7 +283,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Menschen und Landtiere teilen sich einen Schöpfungstag. Was verbindet sie in diesem Abschnitt, was unterscheidet sie?"
+     "text": "Menschen und Landtiere teilen sich einen Schöpfungstag. Stell dir ihren ersten Abend vor: Wer schaut da wen an?"
     }
    ]
   },
@@ -315,7 +315,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Wie gehören diese Wörter für dich zusammen?"
+     "text": "Spiel die drei Wörter vor, ohne zu reden: herrschen, bebauen, bewahren. Woran merkt man, welches gerade dran ist?"
     }
    ]
   },
@@ -343,7 +343,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "1Mo 1 und 2 nebeneinander. 1,27 nennt Mann und Frau zusammen als Bild Gottes; Kapitel 2 erzählt, wie der Mensch aus Erde und dann die Frau aus seiner Rippe (auch: Seite) entsteht."
+     "text": "Kapitel 1 erzählt in einem einzigen Satz, wie Gott die Menschen macht, Mann und Frau (1,27). Kapitel 2 lässt sich Zeit: Erde, Atem, ein Garten, viele Tiere, und erst dann die Frau aus einer Rippe des Menschen (2,7–22)."
     },
     {
      "art": "weiterdenken",
@@ -365,16 +365,8 @@
      "usfm": "GEN.1.27"
     },
     {
-     "text": "Gal 3,28",
-     "usfm": "GAL.3.28"
-    },
-    {
      "text": "1Kor 11,11–12",
      "usfm": "1CO.11.11-1CO.11.12"
-    },
-    {
-     "text": "Eph 5,21",
-     "usfm": "EPH.5.21"
     }
    ],
    "ab": 12,
@@ -382,15 +374,11 @@
     {
      "art": "beobachten",
      "zu": "1Mo 1,27",
-     "text": "Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen. Wie sich Texte wie 1Kor 11,3 und Eph 5,21–33 dazu verhalten, lesen die Kirchen verschieden."
+     "text": "Das Bild Gottes wird vom Menschen gesagt, männlich und weiblich zusammen."
     },
     {
      "art": "weiterdenken",
      "text": "In 1Kor 11,12 schreibt Paulus: Die Frau kommt vom Mann, und der Mann kommt durch die Frau zur Welt. Warum stellt er wohl beides nebeneinander?"
-    },
-    {
-     "art": "hinweis",
-     "text": "Rund um diese Stellen steht auch, dass Frauen sich ihren Männern unterordnen sollen (Eph 5,22–24). Lies die Verse davor und danach mit: Alle sollen sich einander unterordnen (5,21), und die Männer sollen ihre Frauen lieben (5,25). Dass sich jemand schlecht behandeln lassen muss, steht hier nicht."
     }
    ]
   },
@@ -1452,7 +1440,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Welche Szenen aus der Flutgeschichte kommen dir bei 2Mo 2,1–10 in den Sinn, und wo hinkt der Vergleich?"
+     "text": "Ein riesiger Kasten und ein ganz kleiner, beide mit Pech dicht gemacht. Was hört, riecht und spürt man wohl drinnen?"
     }
    ]
   },
@@ -1498,7 +1486,7 @@
    "teile": [
     {
      "art": "einstieg",
-     "text": "Ein Flüchtling setzt sich an einen Brunnen, und sieben Schwestern kommen mit ihren Schafen."
+     "text": "Einer ist auf der Flucht und setzt sich an einen Brunnen, da kommen sieben Schwestern mit ihren Schafen."
     },
     {
      "art": "entdecken",
@@ -1577,7 +1565,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Lukas und Paulus schreiben beide: zu meiner Erinnerung (Lk 22,19; 1Kor 11,24–25). Wie Christus im Mahl gegenwärtig ist, verstehen die Kirchen verschieden."
+     "text": "Bei Lukas und Paulus sagt Jesus beides: «Das ist mein Leib» und «Das tut zur Erinnerung an mich» (Lk 22,19; 1Kor 11,24). Manche Kirchen verstehen das Mahl vor allem als Erinnerung. Andere glauben, dass Christus darin gegenwärtig ist, und erklären das verschieden."
     },
     {
      "art": "hinweis",
@@ -1762,7 +1750,7 @@
     {
      "art": "weiterdenken",
      "zu": "2Mo 35,31–34",
-     "text": "Gottes Geist und Handwerk stehen hier in einem Satz. Was fällt dir daran auf?"
+     "text": "Gottes Geist und Handwerk stehen hier in einem Satz. Was können deine Hände gut? Mach es vor, ohne ein Wort. Wer errät es?"
     }
    ]
   },
@@ -1897,7 +1885,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Die Hand auflegen ist eine Geste mit mehreren Bedeutungen: einsetzen (Josua, 4Mo 27,18–23), segnen (Kinder, Mk 10,16), beauftragen (Apg 6,6; 13,3), für Kranke beten (Apg 28,8)."
+     "text": "Die Hand auflegen ist eine Geste mit mehreren Bedeutungen: einsetzen (Josua, 4Mo 27,18–23), segnen (Kinder, Mk 10,16), beauftragen (Apg 6,6; 13,3), für Kranke beten (Apg 28,8). In Apg 8,17 empfangen Menschen dabei den Heiligen Geist."
     },
     {
      "art": "beobachten",
@@ -2728,7 +2716,7 @@
    "teile": [
     {
      "art": "damals",
-     "text": "Zarpat gehört zu Sidon, ausserhalb Israels. Die Witwe ist Ausländerin, und Elija kommt als Bittsteller."
+     "text": "Zarpat gehört zu Sidon, ausserhalb Israels. Hier ist Elija der Fremde, und er bittet eine Witwe um Wasser und Brot (1Kön 17,10–11)."
     },
     {
      "art": "weiterdenken",
@@ -3850,7 +3838,7 @@
   },
   {
    "id": "E-J00-T3-L15",
-   "titel": "Staunen über den Anfang des Lebens",
+   "titel": "Gewoben wie ein Stoff",
    "stellen": [
     {
      "text": "Ps 139,13–16",
@@ -3869,7 +3857,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Der Psalm ist das Gebet eines Einzelnen."
+     "text": "Der Psalm redet wie von einem Stoff: gewoben im Leib der Mutter, kunstvoll gewirkt in den Tiefen der Erde (139,13.15)."
     }
    ]
   },
@@ -3889,7 +3877,7 @@
    "teile": [
     {
      "art": "weiterdenken",
-     "text": "Spr 3,5 warnt davor, sich auf den eigenen Verstand zu stützen. Spr 4,5–8 drängt, Einsicht zu erwerben. Wie gehen für dich beide Sätze zusammen?"
+     "text": "Stütz dich nicht auf deine eigene Einsicht, heisst es in Spr 3,5. Erwirb Einsicht, drängt Spr 4,5–7 gleich zweimal. Lass zwei Socken darüber streiten. Was sagen sie einander, und wer hat das letzte Wort?"
     }
    ]
   },
@@ -4198,7 +4186,7 @@
     },
     {
      "art": "hinweis",
-     "text": "Die Texte erzählen vom Fasten, sie fordern dich nicht dazu auf. Kinder und Jugendliche brauchen ihr Essen."
+     "text": "In manchen Kirchen und Familien wird gefastet, in anderen kaum. Kinder und Jugendliche brauchen dabei genug zu essen. Ums Abnehmen geht es in diesen Texten nirgends."
     }
    ]
   },
@@ -4555,11 +4543,11 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Amazja nennt Bet-El ein Heiligtum des Königs und schickt Amos weg (Am 7,12–13). Wer soll deiner Meinung nach bestimmen, was an einem Ort zum Beten gesagt werden darf?"
+     "text": "Amazja schickt Amos weg. Der antwortet, er sei Rinderhirt, und Gott habe ihn hinter der Herde weggeholt (Am 7,12–15). Was könnte den Leuten durch den Kopf gehen, die danebenstehen?"
     },
     {
      "art": "beobachten",
-     "text": "Am 5,21–24 neben 5,11–12 stellen: Feste und Lieder auf der einen Seite, das Recht der Armen auf der andern."
+     "text": "Feste und Lieder will Gott nicht hören, wenn die Armen im Tor abgewiesen werden (5,12.21–23). Das Recht soll heranströmen wie Wasser (5,24)."
     },
     {
      "art": "hinweis",
@@ -4996,7 +4984,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Der Text sagt «Brüder»; ob leibliche Brüder oder nahe Verwandte gemeint sind, verstehen die Kirchen verschieden."
+     "text": "Der Text sagt «Brüder». Ob leibliche Brüder, Söhne von Josef aus einer früheren Ehe oder nahe Verwandte gemeint sind, verstehen die Kirchen verschieden."
     }
    ]
   },
@@ -5507,7 +5495,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren."
+     "text": "In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren und gehören in den Kirchen zum Evangelium."
     },
     {
      "art": "weiterdenken",
@@ -5586,7 +5574,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Maria denkt über das Gehörte nach; dass sie alles versteht, sagt der Text nicht."
+     "text": "Maria bewahrt die Worte und denkt in ihrem Herzen darüber nach (2,19). Als Jesus zwölf ist, steht es fast gleich noch einmal da (2,51)."
     }
    ]
   },
@@ -5777,7 +5765,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Was sagt Jesus in diesen Texten über den Besitz, und was über den Menschen, der ihn hat?"
+     "text": "Der Bauer redet nur mit sich selbst (Lk 12,17–19). Sprich seine Sätze laut, einmal stolz, einmal müde. Was hörst du beide Male?"
     },
     {
      "art": "hinweis",
@@ -6150,7 +6138,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "In Apg 8,14–17 kommt der Geist nach der Taufe, in Apg 10,44–48 vorher, in Apg 19,5–6 mit den Händen des Paulus."
+     "text": "In Apg 2,38 nennt Petrus Taufe und Geist in einem Satz. In Apg 8,14–17 kommt der Geist nach der Taufe, als Petrus und Johannes die Hände auflegen, in Apg 10,44–48 vorher, in Apg 19,5–6 nach der Taufe, als Paulus die Hände auflegt. Wie Taufe und Geist zusammengehören, verstehen Kirchen verschieden."
     },
     {
      "art": "entdecken",
@@ -6257,10 +6245,6 @@
     {
      "text": "Jes 53,7–8",
      "usfm": "ISA.53.7-ISA.53.8"
-    },
-    {
-     "text": "Jes 56,3–7",
-     "usfm": "ISA.56.3-ISA.56.7"
     }
    ],
    "teile": [
@@ -6585,7 +6569,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "Paulus bleibt Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10)."
+     "text": "Paulus zeigt sich hier als Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10)."
     },
     {
      "art": "entdecken",
@@ -6690,7 +6674,7 @@
     {
      "art": "beobachten",
      "zu": "1Kor 7",
-     "text": "In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25)."
+     "text": "In 1Kor 7 geht es ums Heiraten, Ledigbleiben und Auseinandergehen. Paulus unterscheidet selbst, was vom Herrn kommt (V. 10), was er sagt (V. 12) und was seine Meinung ist (V. 25). Dort schreibt er auch, warum man ihm vertrauen darf: Der Herr hat ihm Erbarmen geschenkt."
     },
     {
      "art": "entdecken",
@@ -6757,7 +6741,7 @@
    "teile": [
     {
      "art": "beobachten",
-     "text": "In 1Kor 12,29–30 reiht Paulus sieben Fragen, auf die er jedes Mal ein Nein erwartet."
+     "text": "In 1Kor 12,29–30 reiht Paulus sieben Fragen, auf die er jedes Mal ein Nein erwartet. Unter den Gaben nennt er auch Heilen, prophetische Rede und Zungen (12,9–10). Ob es alle diese Gaben heute noch gibt, sehen Kirchen verschieden."
     },
     {
      "art": "entdecken",
@@ -6798,7 +6782,7 @@
     },
     {
      "art": "weiterdenken",
-     "text": "Paulus will Ausgleich, keine Not bei den Gebenden. Was würde das bei euch heissen?"
+     "text": "Einen fröhlichen Geber liebt Gott, schreibt Paulus (9,7). Wann hat dir Schenken schon richtig Freude gemacht?"
     }
    ]
   },
@@ -6835,7 +6819,7 @@
     },
     {
      "art": "beobachten",
-     "text": "Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung, nicht als Stufe, die man hinter sich lässt."
+     "text": "Nach Gal 3,25 stehen die Glaubenden nicht mehr unter ihm. In Röm 7,12 nennt Paulus das Gesetz heilig, und 5Mo 30,11–14 nennt es nahe. Im Judentum gilt es, die Tora, bis heute als Gottes gute Weisung."
     },
     {
      "art": "weiterdenken",

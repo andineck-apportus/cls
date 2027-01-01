@@ -208,7 +208,7 @@ for x in D['karten']['wege']:
         if w(s['text']) > 32: f(x['id'], f"Station zu lang: {s['ort']}")
 for z in D['zeit']['schritte']:
     zeichen(z['id'], z['zeichen'], 3)
-    if w(z['text']) > 45 or w(z['welt']) > 30 or w(z['offen']) > 32 or REGEL.search(re.sub('«[^»]*»|Nie wieder!', '', z['text'])): f(z['id'], 'Text zu lang oder mit Appell')
+    if w(z['text']) > 45 or w(z['welt']) > 30 or w(z['offen']) > 32 or REGEL.search(re.sub('«[^»]*»', '', z['text'])): f(z['id'], 'Text zu lang oder mit Appell')
     if not set(z['einstieg']) <= set(abschnitte): f(z['id'], f"Einstieg gibt es nicht: {z['einstieg']}")
     for e in z['einstieg']:
         if abschnitte[e].get('hilfe') or SCHWER.search(abschnitte[e].get('hinweis', '')): f(z['id'], f'Einstieg {e} ist schwer')

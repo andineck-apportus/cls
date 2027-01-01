@@ -11,7 +11,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Wozu:** Ruhe für alle. 2. Mose erinnert an die Schöpfung, 5. Mose an die Befreiung aus Ägypten. Der Sabbat ist ein Zeichen zwischen Gott und seinem Volk. (2Mo 20,11; 2Mo 31,13–17; 5Mo 5,15; Jes 56,4; Jes 58,13–14)
 - **Im Neuen Testament:** Jesus geht am Sabbat in die Synagoge, wie er es gewohnt ist. Er heilt auch am Sabbat und sagt: Der Sabbat ist für den Menschen da. (Lk 4,16; Mk 2,23–28; Mk 3,1–6; Mt 12,1–14; Lk 6,1–11; Lk 13,10–17; Joh 5,8–9; Joh 7,21–24)
 - **Heute:** Viele jüdische Familien zünden am Freitagabend Kerzen an, sprechen den Segen über Wein und Brot und essen zusammen. Bis Samstagabend ruht die Arbeit.
-- **Hinweis:** In 2Mo 31,14–15 steht für Arbeit am Sabbat sogar die Todesstrafe.
+- **Hinweis:** Die meisten Christen feiern am Sonntag, dem ersten Tag der Woche, an dem Jesu Grab leer war (Mk 16,2–6). Einige halten den Samstag. In 2Mo 31,14–15 steht für Arbeit am Sabbat sogar die Todesstrafe.
 
 ## Sabbatjahr
 
@@ -34,9 +34,9 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Wann:** Am Abend des 14. Tags im ersten Monat (März/April) (2Mo 12,6; 3Mo 23,5; 4Mo 9,2–3; 4Mo 28,16)
 - **Was:** Jede Familie isst ein Lamm mit bitteren Kräutern und Brot ohne Hefe. Kein Knochen wird gebrochen. (2Mo 12,1–13; 2Mo 12,43–49; 4Mo 9,11–12; 5Mo 16,1–7)
 - **Wozu:** Israel erinnert sich an die Nacht, in der Gott das Volk aus Ägypten befreite. Er tötete die Erstgeborenen in Ägypten und ging an den Häusern Israels vorüber. (2Mo 12,12–14; 2Mo 12,25–27; 5Mo 16,1–3)
-- **Im Neuen Testament:** Jesus feiert Passa mit seinen Jüngern. Johannes erzählt, dass ihm am Kreuz kein Knochen gebrochen wurde. Paulus nennt Christus unser Passalamm. (Mk 14,12–25; Mt 26,17–29; Lk 22,7–20; Joh 19,33–36; 1Kor 5,7)
+- **Im Neuen Testament:** Jesus feiert Passa mit seinen Jüngern und gibt ihnen dabei Brot und Kelch. Johannes erzählt, dass ihm am Kreuz kein Knochen gebrochen wurde. Paulus nennt Christus unser Passalamm. (Mk 14,12–25; Mt 26,17–29; Lk 22,7–20; Joh 19,33–36; 1Kor 5,7)
 - **Heute:** Heute heisst das Fest Pessach. Am Sederabend essen viele Familien Mazza, flaches Brot, und bittere Kräuter, aber kein Passalamm mehr. Das jüngste Kind stellt Fragen, und alle erzählen vom Auszug aus Ägypten.
-- **Hinweis:** Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14).
+- **Hinweis:** Nach Markus isst Jesus am Abend vor seinem Tod das Passamahl (Mk 14,12–17). Nach Johannes stirbt er am Rüsttag, dem Tag, an dem man das Fest vorbereitet (Joh 19,14). In katholischen Bibeln heisst das Fest Pascha, und auf Griechisch heisst auch Ostern so.
 
 ## Fest der ungesäuerten Brote
 
@@ -127,7 +127,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 - **Wozu:** Ein fremder König hatte im Tempel einen anderen Gott verehren lassen. Judas der Makkabäer und seine Leute holten den Tempel zurück und weihten ihn neu, um 164 v. Chr.
 - **Im Neuen Testament:** Im Winter ist Jesus zu diesem Fest im Tempel. (Joh 10,22–23)
 - **Heute:** Acht Abende lang zünden viele Familien jeden Abend eine Kerze mehr an. Sie erzählen von einem Krug Öl im Tempel, der für einen Tag reichte und acht Tage brannte. Darum gibt es in Öl Gebackenes. Kinder spielen mit dem Kreisel.
-- **Hinweis:** Das Fest steht nicht im hebräischen Alten Testament. Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In vielen evangelischen Bibeln fehlen diese Bücher oder stehen im Anhang.
+- **Hinweis:** Erzählt wird es in 1. Makkabäer 4,36–59 und 2. Makkabäer 10,1–8. In katholischen und orthodoxen Bibeln gehören diese Bücher zum Alten Testament, in evangelischen stehen sie meist gar nicht oder in einem eigenen Teil. In der hebräischen Bibel kommen sie nicht vor.
 
 
 ## Zum Raten

@@ -55,9 +55,9 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Tola | Richter | Richter aus Issachar. | Ri 10,1–2 |
 | Jaïr | Richter | Richter aus Gilead. | Ri 10,3–5 |
 | Jiftach | Richter | Von den Brüdern vertrieben, später zurückgeholt. _In Ri 11,30–40 trifft ein Versprechen an Gott Jiftachs Tochter. Das ist schwer zu lesen._ | Ri 11,1–12,7 |
-| Ibzan | Richter | Richter aus Betlehem. | Ri 12,8–10 |
+| Ibzan | Richter | Richter aus Betlehem. Er hat dreissig Söhne und dreissig Töchter. | Ri 12,8–10 |
 | Elon | Richter | Richter aus Sebulon. | Ri 12,11–12 |
-| Abdon | Richter | Richter aus Efraim. | Ri 12,13–15 |
+| Abdon | Richter | Richter aus Efraim. Seine vierzig Söhne und dreissig Enkel reiten auf siebzig Eseln. | Ri 12,13–15 |
 | Jonatan, Sohn Gerschoms | Priester (Dan) | Ein Levit aus Betlehem. Er dient als Priester vor einem geschnitzten Bild. _Als Grossvater nennen die Handschriften Mose oder Manasse._ | Ri 17,7–13; Ri 18,30 |
 | Simson | Richter | Ein Engel kündigt ihn an. Gottes Geist macht ihn stark. Er verrät Delila sein Geheimnis, die nie geschnittenen Haare, und die Philister nehmen ihn gefangen. Im Gefängnis wachsen die Haare wieder. _In Ri 16,21 sticht man ihm die Augen aus. In Ri 16,30 will er sterben und reisst viele mit in den Tod._ | Ri 13,2–5; Ri 14,5–6; Ri 16,15–22; Ri 16,23–31 |
 | Eli | Priester, Richter | Bei ihm im Heiligtum von Schilo wächst Samuel auf. Nachts kommt der Junge dreimal gelaufen. Da merkt Eli: Es ist Gott, der ihn ruft. _Seine Söhne missbrauchen ihr Amt. Er redet mit ihnen, hält sie aber nicht auf (1Sam 2,22–25; 3,13). In 1Sam 4,17–18 sterben alle drei._ | 1Sam 1,9; 1Sam 2,11; 1Sam 3,1–18; 1Sam 4,12–18 |
@@ -105,7 +105,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Jerobeam I. | König (Israel) | Er wird König über zehn Stämme im Norden. Damit niemand mehr zum Tempel in Jerusalem geht, stellt er in Bet-El und Dan goldene Kälber auf. | 1Kön 11,26–40; 1Kön 12,20–33; 1Kön 14,20 |
 | Schemaja | Prophet | Er verhindert einen Krieg unter Brüdern. | 1Kön 12,21–24; 2Chr 11,2–4; 2Chr 12,5–15 |
 | Mann Gottes aus Juda | Prophet | Er spricht gegen den Altar in Bet-El. | 1Kön 13,1–32; 2Kön 23,15–18 |
-| Abija (Abijam) | König (Juda) | Sohn Rehabeams. | 1Kön 15,1–8; 2Chr 13,1–23 |
+| Abija (Abijam) | König (Juda) | Sohn Rehabeams. Vor der Schlacht stellt er sich auf einen Berg und redet auf das feindliche Heer ein. | 1Kön 15,1–8; 2Chr 13,1–23 |
 | Asa | König (Juda) | Er entfernt Götterbilder. | 1Kön 15,9–24; 2Chr 14,1–16,14 |
 | Asarja, Sohn Odeds | Prophet | Er macht Asa Mut. | 2Chr 15,1–8 |
 | Hanani | Seher | Er kritisiert Asa und kommt ins Gefängnis. | 2Chr 16,7–10 |
@@ -135,7 +135,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Joahas, Sohn Jehus | König (Israel) | Unter ihm bleibt Israel nur ein kleines Heer. | 2Kön 13,1–9 |
 | Joasch, Sohn des Joahas | König (Israel) | Er weint am Bett des sterbenden Elischa. | 2Kön 13,10–25; 2Kön 14,8–16 |
 | Amazja | König (Juda) | Zwei Propheten reden ihm ins Gewissen. | 2Kön 14,1–20; 2Chr 25,1–28 |
-| Jerobeam II. | König (Israel) | Unter ihm geht es den Reichen gut, sagt Amos, den Armen nicht. | 2Kön 14,23–29; Am 5,11–12; Am 6,1–6; Am 7,9–11 |
+| Jerobeam II. | König (Israel) | Zu seiner Zeit, sagt Amos, liegen Reiche auf Betten aus Elfenbein, und Arme werden vor Gericht abgewiesen. | 2Kön 14,23–29; Am 5,11–12; Am 6,1–6; Am 7,9–11 |
 | Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3)._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
 | Amos | Prophet | Er ist Hirte und ritzt Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
 | Amazja von Bet-El | Priester (Bet-El) | Er will Amos wegschicken. | Am 7,10–17 |
@@ -148,7 +148,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Menahem | König (Israel) | Er zahlt Silber an Assyrien. | 2Kön 15,17–22 |
 | Pekachja | König (Israel) | Sohn Menahems. | 2Kön 15,23–26 |
 | Pekach | König (Israel) | Er zieht mit Aram gegen Jerusalem. | 2Kön 15,27–31; Jes 7,1 |
-| Jotam | König (Juda) | Sohn Usijas. | 2Kön 15,32–38; 2Chr 27,1–9 |
+| Jotam | König (Juda) | Sohn Usijas. Er baut ein Tor am Tempel und in den Wäldern Burgen und Türme. | 2Kön 15,32–38; 2Chr 27,1–9 |
 | Ahas | König (Juda) | Er sucht Hilfe bei Assyrien. | 2Kön 16,1–20; 2Chr 28,1–27; Jes 7,1–17 |
 | Oded | Prophet | Er erreicht, dass Gefangene freikommen. | 2Chr 28,8–15 |
 | Urija | Priester | Er baut für Ahas einen fremden Altar nach. | 2Kön 16,10–16; Jes 8,2 |

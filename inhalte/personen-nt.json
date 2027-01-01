@@ -135,7 +135,7 @@
      "usfm": "ACT.1.14"
     }
    ],
-   "hinweis": "Maria war ein häufiger Name. In dieser Liste heissen sieben Frauen so. Zwei davon sind vielleicht dieselbe.",
+   "hinweis": "Viele Kirchen nennen sie Mutter Gottes, die orthodoxen vor allem Gottesgebärerin. Maria war ein häufiger Name. In dieser Liste heissen sieben Frauen so. Zwei davon sind vielleicht dieselbe.",
    "wer_bin_ich": {
     "text": "Hirten kommen herein und erzählen von Engeln. Ich behalte alles, was sie sagen, in meinem Herzen.",
     "stelle": {
@@ -211,7 +211,7 @@
      "usfm": "MAT.2.1-MAT.2.12"
     }
    ],
-   "hinweis": "Viele nennen sie die Heiligen Drei Könige. Die Bibel sagt aber weder, dass sie Könige sind, noch wie viele es sind.",
+   "hinweis": "Viele feiern sie als die Heiligen Drei Könige, oft am 6. Januar. Matthäus nennt sie Sterndeuter und zählt drei Geschenke auf.",
    "wer_bin_ich": {
     "text": "Wir kommen von weit her. Als der Stern über dem Kind stehen bleibt, ist unsere Freude riesig.",
     "stelle": {
@@ -985,7 +985,7 @@
    "name": "Simon Petrus",
    "amt": "Apostel",
    "zeit": "Die Zwölf",
-   "text": "Ein Fischer. Jesus nennt ihn Petrus, das heisst «Fels». Dreimal sagt er, dass er Jesus nicht kennt. Nach Ostern fragt Jesus dreimal: Hast du mich lieb? An Pfingsten erzählt er von Jesus.",
+   "text": "Ein Fischer. Jesus nennt ihn Petrus, «Fels». Dreimal sagt er, er kenne Jesus nicht. Nach Ostern fragt Jesus dreimal: Hast du mich lieb? Weide meine Schafe! An Pfingsten erzählt er von Jesus.",
    "stellen": [
     {
      "text": "Mk 1,16–18",
@@ -1016,7 +1016,7 @@
      "usfm": "GAL.2.9"
     }
    ],
-   "hinweis": "Paulus nennt ihn meist Kephas. Das ist derselbe Name auf Aramäisch.",
+   "hinweis": "Paulus nennt ihn meist Kephas. Das ist derselbe Name auf Aramäisch. Was Jesu Wort vom Felsen (Mt 16,18) für die Kirche bedeutet, verstehen die Kirchen verschieden.",
    "wer_bin_ich": {
     "text": "Ich steige aus dem Boot und gehe auf dem Wasser! Dann sehe ich den Wind, bekomme Angst und sinke.",
     "stelle": {
@@ -1952,7 +1952,7 @@
      "usfm": "ACT.8.26-ACT.8.39"
     }
    ],
-   "hinweis": "Die Bibel nennt ihn einen Eunuchen. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.",
+   "hinweis": "Die Bibel nennt ihn einen Eunuchen. So hiessen hohe Diener an Königshöfen, oft Männer, die keine Kinder zeugen konnten. Kirchen in Äthiopien und Eritrea erzählen bis heute von ihm.",
    "wer_bin_ich": {
     "text": "Ich sehe Wasser am Weg und lasse den Wagen anhalten. Jetzt will ich getauft werden!",
     "stelle": {
@@ -2128,7 +2128,7 @@
    "name": "Klaudius",
    "amt": "Kaiser in Rom",
    "zeit": "Erste Gemeinden",
-   "text": "Zu seiner Zeit gibt es eine grosse Hungersnot. Er befiehlt, dass alle jüdischen Menschen Rom verlassen müssen. So kommen Priszilla und Aquila nach Korinth.",
+   "text": "Zu seiner Zeit gibt es eine grosse Hungersnot. Er befiehlt, dass alle Juden Rom verlassen müssen. So kommen Priszilla und Aquila nach Korinth.",
    "stellen": [
     {
      "text": "Apg 11,28",
@@ -2503,7 +2503,7 @@
    "name": "Der Gefängniswärter von Philippi",
    "amt": "bewacht Paulus und Silas",
    "zeit": "Mit Paulus",
-   "text": "Ein Erdbeben öffnet alle Türen, aber niemand läuft weg. In derselben Nacht wäscht er den beiden die Wunden und lässt sich taufen.",
+   "text": "Ein Erdbeben öffnet alle Türen, aber niemand läuft weg. Was muss ich tun, um gerettet zu werden?, fragt er. In derselben Nacht wird er mit den Seinen getauft.",
    "stellen": [
     {
      "text": "Apg 16,23–34",
@@ -2552,7 +2552,7 @@
    "name": "Priszilla und Aquila",
    "amt": "Ehepaar, machen Zelte",
    "zeit": "Mit Paulus",
-   "text": "Der Kaiser schickt alle jüdischen Menschen aus Rom weg, auch sie. Bei ihnen trifft sich eine Gemeinde. Apollos erklären sie den Weg Gottes genauer. Für Paulus riskieren sie ihr Leben.",
+   "text": "Der Kaiser schickt alle Juden aus Rom weg, auch sie. Bei ihnen trifft sich eine Gemeinde. Apollos erklären sie den Weg Gottes genauer. Für Paulus riskieren sie ihr Leben.",
    "stellen": [
     {
      "text": "Apg 18,1–3",

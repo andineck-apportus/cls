@@ -8,7 +8,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 _Zeit unbekannt_ · `ur`
 
-Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Doch sie hören nicht auf ihn und müssen den Garten verlassen. Bald herrscht Gewalt. Gott schickt eine Flut und rettet Noah in einem Schiff, der Arche. Er verspricht: Nie wieder! Dafür steht der Regenbogen. (1Mo 1,31; 1Mo 3,23–24; 1Mo 6,11–22; 1Mo 9,11–15)
+Gott erschafft Himmel, Erde und Menschen, und alles ist sehr gut. Doch sie hören nicht auf ihn und müssen den Garten verlassen. Bald herrscht Gewalt. Gott schickt eine Flut und rettet Noah in einem Schiff, der Arche. Nie mehr, verspricht er. Dafür steht der Regenbogen. (1Mo 1,31; 1Mo 3,23–24; 1Mo 6,11–22; 1Mo 9,11–15)
 
 - **Und sonst in der Welt:** Auch im alten Zweistromland, im heutigen Irak, erzählte man von einer grossen Flut und einem rettenden Schiff.
 - **Was offen ist:** Wann das war, sagt die Bibel nicht. Unter Juden wie unter Christen lesen die einen diese Kapitel als Bericht, die anderen als Erzählung in Bildern.
@@ -41,7 +41,7 @@ _wohl vor 1050 v. Chr._ · `richter`
 Josua führt Israel über den Jordan in das Land, das Gott versprochen hat. Gegen die Völker dort führt es Krieg, nach dem Josuabuch auf Gottes Befehl. Später schickt Gott in der Not Menschen wie Debora und Gideon. Rut, Davids Urgrossmutter, sammelt bei Betlehem Ähren. (Jos 1,2–6; Jos 3,10–17; Jos 11,16–20; Ri 2,16–18; Rut 2,1–3; Rut 4,13–17)
 
 - **Und sonst in der Welt:** Um 1200 v. Chr. zerbrachen rund ums östliche Mittelmeer grosse Reiche. An der Küste liessen sich die Philister nieder.
-- **Was offen ist:** Kam Israel auf einmal ins Land oder nach und nach? Oder lebte ein grosser Teil schon vorher dort? In der Forschung ist das umstritten.
+- **Was offen ist:** Kam Israel auf einmal ins Land oder nach und nach? Josua nimmt das ganze Land ein, heisst es in Jos 11,23. Nach Ri 1,27–33 bleiben viele Kanaaniter dort wohnen.
 - **Hier einsteigen:** Durch den Jordan (Alter 9, `L-1MI2-03`), Gideon (Alter 9, `L-1MI2-09`), Rut und Boas (Alter 9, `L-1MI2-11`)
 
 ## 5. Saul, David und Salomo
@@ -71,7 +71,7 @@ _586 bis 538 v. Chr._ · `exil`
 Der Tempel ist zerstört. Viele Menschen aus Juda müssen in Babylon leben, weit weg von zu Hause. Dort hören sie: Gott hat euch nicht vergessen, er bringt euch zurück. Von dieser Zeit erzählen die Bücher Hesekiel und Daniel. (2Kön 25,8–12; Jer 29,10–14; Hes 1,1–3; Dan 1,1–6)
 
 - **Und sonst in der Welt:** Tontafeln aus Babylon verzeichnen Öl für den gefangenen König Jojachin und seine Söhne.
-- **Was offen ist:** Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon 597 v. Chr. führte Babylon König Jojachin und Tausende weg. Wann das Buch Daniel geschrieben wurde, ist umstritten.
+- **Was offen ist:** Für die Zerstörung von Jerusalem nennt man 587 oder 586 v. Chr. Schon 597 v. Chr. führte Babylon König Jojachin und Tausende weg.
 - **Hier einsteigen:** Daniel am Hof von Babylon (Alter 5, `L-1KI1-08`), Daniel in der Löwengrube (Alter 5, `L-1KI1-11`), Das Feld voller Knochen (Alter 14, `L-2YT3-10`)
 
 ## 8. Zurück nach Hause
@@ -80,7 +80,7 @@ _ab 538 v. Chr._ · `rueckkehr`
 
 Gott bewegt König Kyrus von Persien: Die Menschen aus Juda dürfen heimkehren. Immer öfter nennt man sie jetzt Juden. Sie bauen den Tempel wieder auf, später die Mauer. Esra liest allen aus der Tora vor, Gottes Weisung. In Persien rettet Königin Ester ihr Volk. (Esra 1,1–4; Esra 6,14–15; Neh 6,15; Neh 8,1–8; Est 8,3–8)
 
-- **Und sonst in der Welt:** Das Perserreich reichte von Indien bis nach Afrika (Est 1,1). Viele Juden blieben in Babylonien. Dort, im heutigen Irak, lebten jüdische Gemeinden bis ins 20. Jahrhundert.
+- **Und sonst in der Welt:** Das Perserreich reichte von Indien bis nach Afrika (Est 1,1). Viele Juden blieben in Babylonien. Dort, im heutigen Irak, lebten und lehrten jüdische Gemeinden noch viele Jahrhunderte lang.
 - **Was offen ist:** Ob Esra oder Nehemia zuerst nach Jerusalem kam, ist umstritten.
 - **Hier einsteigen:** Der Tempelbau beginnt, stockt und geht weiter (Alter 7, `L-1PR2-10`), Nehemia bittet den König (Alter 7, `L-1PR2-11`), Ester geht zum König (Alter 6, `L-2KI1-10`)
 
@@ -91,7 +91,7 @@ _etwa 400 bis 5 v. Chr._ · `zwischen`
 In vielen Bibeln springt die Geschichte über rund 400 Jahre. Juden leben in vielen Ländern und übersetzen ihre Schriften ins Griechische. Ein fremder König entweiht den Tempel. Später weihen Juden ihn neu: So entsteht Chanukka. Viele hoffen auf den Messias, einen König aus Davids Familie. (Joh 10,22–23; Joh 7,41–42; Lk 3,15; Apg 2,5–11)
 
 - **Und sonst in der Welt:** 332 v. Chr. erobert Alexander der Grosse das Land. Dann regiert rund achtzig Jahre eine jüdische Familie, die Hasmonäer. 63 v. Chr. kommen die Römer. Chanukka feiert man bis heute.
-- **Was offen ist:** Katholische und orthodoxe Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
+- **Was offen ist:** Katholische, orthodoxe und manche evangelischen Bibeln erzählen in den Makkabäerbüchern aus dieser Zeit.
 
 ## 10. Jesus
 
@@ -107,7 +107,7 @@ Jesus, ein jüdisches Kind, kommt in Betlehem zur Welt. Er erzählt vom Reich Go
 
 _etwa 30 bis 100 n. Chr._ · `gemeinden`
 
-An Pfingsten erfüllt Gottes Heiliger Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Gemeinden entstehen, Gruppen, die zusammen essen und beten. Bald kommen Menschen anderer Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
+An Pfingsten erfüllt Gottes Geist die Jünger. Sie sind Juden und erzählen: Jesus ist auferstanden. Viele lassen sich taufen, beten, brechen Brot. So entstehen Gemeinden. Bald kommen andere Völker dazu. Paulus reist und schreibt. Am Ende der Bibel wohnt Gott bei den Menschen, ohne Tränen. (Apg 2,1–4; Apg 2,32–47; Apg 10,44–48; Kol 4,15–16; Offb 21,1–4)
 
 - **Und sonst in der Welt:** Im Jahr 70 zerstörten römische Truppen Jerusalem und den Tempel. Das Judentum lebt weiter, in Synagogen und Familien, bis heute.
 - **Was offen ist:** Wann und von wem einzelne Briefe geschrieben wurden, ist zum Teil umstritten.

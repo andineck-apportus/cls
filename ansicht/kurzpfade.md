@@ -57,7 +57,7 @@ Angst haben hier alle einmal: ein schlauer Bruder, ein König, ein Fischer auf d
 5. **Kurz vor Morgen auf dem See** (Mt 14,22–33): Gegenwind, Wellen, und dann kommt auch noch jemand übers Wasser. Petrus will hin. Zuerst geht es gut, dann schaut er auf den Wind. Jemand geht nachts übers Wasser. «Ich bin es», ruft Jesus. Was will Petrus da sofort? _Auch aufs Wasser. «Komm!», sagt Jesus, und Petrus steigt aus dem Boot._
 6. **Hinter verschlossenen Türen** (Joh 20,19–23): Nach dem Tod von Jesus schliessen sich die Jünger ein, aus Angst vor «den Juden». Dabei sind sie selber Juden. Auf einmal steht er mitten im Raum. Die Jünger haben sich aus Angst eingeschlossen. Was sagt Jesus, als er plötzlich mitten im Raum steht? _«Friede euch!» Er sagt es gleich zweimal._
 
-- **Was meinst du?** Was hilft mehr gegen Angst: ein guter Plan oder loslassen? Einerseits: Ein Plan: Jakob teilt zuerst seine Leute in zwei Lager auf, dann betet er (1Mo 32,8–10). Andererseits: Loslassen: Joschafat hat keinen Plan und schaut auf Gott (2Chr 20,12).
+- **Was meinst du?** Was hilft mehr gegen Angst: ein guter Plan oder Vertrauen? Einerseits: Ein Plan: Jakob teilt zuerst seine Leute in zwei Lager auf, dann betet er (1Mo 32,8–10). Andererseits: Vertrauen: Joschafat hat keinen Plan und schaut auf Gott (2Chr 20,12).
 - **Mach was draus:** Stell dir eine Playlist für Momente mit Herzklopfen zusammen: drei Stücke, die dich ruhig machen, und eins, bei dem du laut mitsingst. Oder frag jemanden, den du mutig findest, wovor diese Person Angst hat.
 - **Zum Mitnehmen:** Am Tag, an dem ich mich fürchte, vertraue ich auf dich. (David in einem Lied zu Gott, Ps 56,4)
 
@@ -95,7 +95,7 @@ Fast überall zählt, wer was hat. Auch in der Bibel geht es ständig darum: um 
 6. **Zwei Bitten, mehr nicht** (Spr 30,7–9): Ein ungewöhnliches Gebet: weder arm sein noch reich. Der Beter kennt sich und sagt offen, was sonst aus ihm werden könnte. In den Sprüchen bittet jemand Gott: Mach mich weder arm noch reich. Was will er stattdessen haben? _Einfach das Brot, das für ihn bestimmt ist._
 7. **Zachäus rechnet laut** (Lk 19,1–10): Zachäus ist Oberzöllner, reich und klein. Er klettert auf einen Baum, um Jesus zu sehen. Dann hat er plötzlich einen Gast, und alle murren. Der reiche Zöllner Zachäus will erpresstes Geld zurückgeben. Wie viel bekommt jeder zurück? _Das Vierfache. Und die Hälfte von allem, was er hat, bekommen die Armen._
 
-- **Was meinst du?** Ist es in Ordnung, sich teure Sachen zu gönnen, wenn andere zu wenig haben? Einerseits: Ja: Der Prediger nennt es ein Geschenk Gottes, wenn jemand seinen Reichtum geniessen kann (Pred 5,18). Andererseits: Nein: Zachäus behält nicht alles für sich. Die Hälfte gibt er den Armen (Lk 19,8).
+- **Was meinst du?** Stell dir vor, du hättest plötzlich viel Geld: geniessen oder weggeben? Einerseits: Geniessen: Der Prediger nennt es ein Geschenk Gottes, wenn jemand sich an dem freuen kann, was er hat (Pred 5,18). Andererseits: Weggeben: Zachäus hat Jesus zu Gast und gibt danach die Hälfte von allem den Armen (Lk 19,6–8).
 - **Mach was draus:** Verbringt einen Abend, der keinen Rappen kostet und trotzdem richtig gut wird. Oder verschenk heute etwas, das dir gehört, an jemanden, der es schon lange bewundert, und sag nicht, warum.
 - **Zum Mitnehmen:** Wenn jemand Überfluss hat, besteht sein Leben nicht aus dem, was er besitzt. (Jesus zu einer grossen Menge, Lk 12,15)
 
@@ -152,7 +152,7 @@ Alle behaupten etwas, und manche sehen dabei sehr sicher aus. Das war schon dama
 5. **Bist du ein König?** (Joh 18,33–38): Jesus, selber Jude, steht gefangen vor dem Römer Pilatus und sagt, er sei da, um für die Wahrheit einzustehen. Pilatus hat darauf eine berühmte Frage. Pilatus fragt Jesus: Was ist Wahrheit? Was macht er gleich danach? _Er geht wieder hinaus. Eine Antwort steht nicht da._
 6. **Jeden Tag nachgeschlagen** (Apg 17,10–12): Paulus und Silas müssen nachts fort und kommen nach Beröa. In der Synagoge hört man ihnen gern zu, aber geglaubt wird nicht einfach alles. In Beröa hören die Leute Paulus gern zu. Was machen sie trotzdem jeden Tag? _Sie schauen in den Schriften nach, ob es stimmt._
 
-- **Was meinst du?** Muss man alles nachprüfen, oder darf man auch einfach vertrauen? Einerseits: Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11). Andererseits: Vertrauen: Auch wer nachprüft, kann danebenliegen. Israels Männer nehmen vom alten Brot und fallen trotzdem darauf herein (Jos 9,14–16).
+- **Was meinst du?** Muss man alles nachprüfen, oder darf man auch einfach vertrauen? Einerseits: Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11). Andererseits: Vertrauen: Abraham zieht los, als Gott ihn ruft, und weiss nicht, wohin er kommt (Hebr 11,8).
 - **Mach was draus:** Spielt zwei Wahrheiten und eine Lüge: Jede Person erzählt drei Dinge über sich, eins davon ist erfunden. Gefälschte Beweise sind erlaubt, wie bei den Leuten mit dem alten Brot. Geht auch per Nachricht.
 - **Zum Mitnehmen:** Prüft alles, behaltet das Gute! (Paulus an die Gemeinde in Thessalonich, 1Thess 5,21)
 
@@ -172,7 +172,7 @@ Familie sucht man sich meistens nicht aus. In der Bibel gibt es Lieblingskinder,
 6. **Drei Frauen auf dem Weg** (Rut 1,1–18): Noomi hat ihren Mann und beide Söhne verloren. Sie schickt ihre Schwiegertöchter heim. Alle weinen. Eine geht, und eine lässt sich nicht wegschicken. Noomi will ihre Schwiegertochter Rut nach Hause schicken. Was antwortet Rut? _Wohin du gehst, dahin gehe ich._
 7. **Vierhundert Mann und ein Bruder** (1Mo 33,1–17): Zwanzig Jahre nach dem Betrug treffen sich die Zwillinge wieder. Esau kommt mit vierhundert Mann, Jakob mit Kindern, Tieren und viel Angst. Jakob will seinem Bruder Esau ganze Herden schenken. Was sagt Esau zuerst dazu? _Ich habe genug, mein Bruder. Behalte, was dir gehört._
 
-- **Was meinst du?** Muss man sich mit der eigenen Familie immer wieder versöhnen? Einerseits: Ja: Nach zwanzig Jahren fällt Esau seinem Bruder um den Hals (1Mo 33,4). Andererseits: Nicht um jeden Preis: Jesus zählt andere zu seiner Familie (Mk 3,33–35). Und Jakob zieht nach der Umarmung woanders hin als Esau (1Mo 33,16–17).
+- **Was meinst du?** Muss man sich mit der eigenen Familie immer wieder versöhnen? Einerseits: Ja: Nach zwanzig Jahren fällt Esau seinem Bruder um den Hals (1Mo 33,4). Andererseits: Nicht um jeden Preis: Nach der Umarmung geht jeder seinen Weg. Jakob zieht woanders hin als Esau (1Mo 33,16–17).
 - **Mach was draus:** Kocht zusammen eine Linsensuppe und lasst euch erzählen, worüber die Älteren sich früher mit ihren Geschwistern gestritten haben. Oder schick jemandem aus der Familie, den du magst, ein altes Foto.
 - **Zum Mitnehmen:** Wohin du gehst, dahin gehe ich, und wo du übernachtest, da übernachte ich. (Rut zu ihrer Schwiegermutter Noomi, Rut 1,16)
 
@@ -203,13 +203,13 @@ Reden, und niemand antwortet: Das kennt man. In der Bibel beten Leute lautlos, w
 > **Gut zu wissen:** Nicht jede Bitte wird hier erfüllt: Paulus behält seinen Stachel, und niemand wirft ihm vor, er habe zu wenig geglaubt. Petrus kommt frei, Jakobus wurde kurz vorher getötet (Apg 12,2). Warum, steht nicht da.
 
 1. **Nur ihre Lippen bewegen sich** (1Sam 1,9–20): Hanna wünscht sich ein Kind und weint im Heiligtum. Der alte Priester Eli sitzt am Türpfosten, schaut ihr auf den Mund und versteht alles falsch. Hanna betet lautlos, nur ihre Lippen bewegen sich. Was denkt der Priester Eli über sie? _Sie sei betrunken. Dabei hat sie weder Wein noch Bier getrunken._
-2. **Kein Publikum** (Mt 6,5–13): Jesus hält nichts vom Beten vor Zuschauern und nichts von vielen Worten. Dann gibt er ein Gebet weiter, das keine Minute dauert. Wohin soll man zum Beten gehen, damit es keine Vorstellung für andere wird? Jesus hat einen Vorschlag. _In die eigene Kammer, und die Tür zu._
+2. **Kein Publikum** (Mt 6,5–13): Jesus hält nichts davon, zu beten, um gesehen zu werden, und nichts vom Plappern. Dann gibt er ein Gebet weiter, das keine Minute dauert: das Unservater. Wohin soll man zum Beten gehen, damit es keine Vorstellung für andere wird? Jesus hat einen Vorschlag. _In die eigene Kammer, und die Tür zu._
 3. **Die Frau, die immer wieder kommt** (Lk 18,1–8): Eine Witwe will ihr Recht, der Richter will seine Ruhe. Also kommt sie wieder. Und wieder. Wenn schon der nachgibt, fragt Jesus, was ist dann mit Gott? Einem Richter sind Gott und die Menschen egal. Warum hilft er der Witwe am Ende trotzdem? _Damit sie ihn mit ihrem ständigen Kommen nicht zermürbt._
 4. **Viermal dieselbe Frage** (Ps 13): Höflich ist dieses Gebet nicht. Einer fragt, drängt und fürchtet das Schlimmste. Am Schluss singt er auf einmal. Was dazwischen geschehen ist, steht nicht da. Psalm 13 beginnt weder mit Bitte noch mit Danke. Welche Frage bekommt Gott gleich viermal zu hören? _Wie lange noch? Wie lange vergisst du mich?_
 5. **Ein Stachel, der bleibt** (2Kor 12,7–10): Paulus leidet an etwas, das er Stachel nennt. Was es ist, verrät er nicht. Dreimal bittet er, es loszuwerden. Die Antwort ist anders als erhofft. Paulus wird seinen «Stachel» nicht los, obwohl er dreimal darum bittet. Wann, schreibt er, ist er trotzdem stark? _Gerade dann, wenn er schwach ist._
 6. **Es klopft mitten in der Nacht** (Apg 12,5–17): Petrus sitzt in Ketten, und viele beten für ihn. Ein Engel holt ihn heraus. Nun klopft er draussen, und drinnen hält man das für unmöglich. Viele beten für den gefangenen Petrus. Da klopft er an die Tür. Was macht Rhode vor lauter Freude? _Sie rennt hinein, um es zu erzählen, und lässt ihn draussen stehen._
 
-- **Was meinst du?** Ist es gut, Gott immer wieder um dasselbe zu bitten? Einerseits: Ja: Die Witwe kommt so oft, bis der Richter nachgibt (Lk 18,5). Andererseits: Einmal reicht: Gott weiss schon vorher, was ihr braucht, sagt Jesus (Mt 6,8).
+- **Was meinst du?** Ist es gut, Gott immer wieder um dasselbe zu bitten? Einerseits: Ja: Die Witwe kommt so oft, bis der Richter nachgibt (Lk 18,5). Und Jesus betet dreimal mit denselben Worten (Mt 26,44). Andererseits: Einmal reicht: Gott weiss schon vorher, was ihr braucht, sagt Jesus (Mt 6,8).
 - **Mach was draus:** Such den stillsten Ort bei dir zu Hause und bleib fünf Minuten dort, ohne Handy. Was hörst du alles? Oder klopf heute unangemeldet bei jemandem, den du magst, und schau, wie lange es dauert, bis die Tür aufgeht.
 - **Zum Mitnehmen:** Ich aber vertraue auf deine Treue; mein Herz soll jubeln über deine Rettung! (aus einem Lied von David, Ps 13,6)
 
@@ -237,7 +237,7 @@ Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen
 
 *Mehrere Stimmen, keine schnelle Antwort* · ab 12 Jahren · `K-tod`
 
-Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit den Schultern, einer beneidet einen Baum, einer sieht ein Fest. Von Gottes Gericht handelt der Pfad «Womit Jesus das Himmelreich vergleicht». Du darfst alles nebeneinander stehen lassen.
+Von uns hat es niemand gesehen. In der Bibel fragt einer, wer das schon weiss, einer beneidet einen Baum, einer sieht ein Fest. Und eine Frau steht vor einem leeren Grab. Von Gottes Gericht handelt der Pfad «Womit Jesus das Himmelreich vergleicht».
 
 > **Gut zu wissen:** Hier geht es um Sterben und Trauer, bei Lukas um die Kreuzigung. Lazarus kommt zurück. Fehlt dir jemand, der nicht zurückkommt, darfst du traurig sein und davon erzählen. Lies nur so viel, wie dir guttut.
 
@@ -249,7 +249,7 @@ Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit d
 6. **Das nackte Korn** (1Kor 15,35–49): Wie sieht ein Körper aus, wenn Tote auferstehen? Paulus nimmt ein Weizenkorn: Was aus der Erde kommt, sieht ganz anders aus als das, was hineinfällt. Paulus schreibt über Sonne, Mond und Sterne. Was ist laut ihm sogar von Stern zu Stern verschieden? _Der Glanz. Keiner leuchtet genau wie der andere._
 7. **Ein Essen für alle Völker** (Jes 25,6–9): Jesaja sieht einen Berg und darauf ein Festessen mit altem Wein, für alle Völker. Gott nimmt die Decke weg, die über ihnen liegt. Und den Tod. Jesaja beschreibt ein Fest für alle Völker. Was macht Gott dort mit den Gesichtern der Gäste? _Er wischt ihnen die Tränen ab._
 
-- **Was meinst du?** Darf man offenlassen, was nach dem Tod kommt, oder braucht es eine Hoffnung? Einerseits: Offenlassen: Der Prediger fragt ehrlich, wer das schon weiss, und rät, sich an dem zu freuen, was heute ist (Pred 3,18–22). Andererseits: Hoffen: Jesaja sieht ein Fest, an dem der Tod verschwindet. Die Leute dort sagen: Auf diesen Gott haben wir gewartet (Jes 25,6–9).
+- **Was meinst du?** Was tröstet mehr: sich am Heute freuen oder an das denken, was kommt? Einerseits: Das Heute: Was nach uns kommt, sieht niemand, sagt der Prediger. Nichts ist besser, als sich an dem zu freuen, was man macht (Pred 3,22). Andererseits: Das, was kommt: Jesaja sieht ein Fest, an dem der Tod verschwindet und Gott alle Tränen abwischt (Jes 25,6–9).
 - **Mach was draus:** Erzählt euch bei etwas Süssem von jemandem, den ihr vermisst: Worüber hat dieser Mensch gelacht, was hat er gekocht, gesungen, geschimpft? Oder geht irgendwann diese Woche hinaus und sucht einen Baumstumpf, der wieder austreibt.
 - **Zum Mitnehmen:** Er verschlingt den Tod für immer. Und Gott der HERR wischt die Tränen ab von jedem Gesicht. (Jesaja über das Fest für alle Völker, Jes 25,8)
 
@@ -321,12 +321,12 @@ Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel 
 1. **Faul seid ihr, sagt der Pharao** (2Mo 5,6–19): Israel muss in Ägypten Ziegel machen und bittet um freie Tage für Gott. Da macht der Pharao alles schwerer, und es gibt Schläge. Der Pharao verlangt von den Israeliten gleich viele Ziegel wie immer. Was müssen sie sich jetzt selber zusammensuchen? _Das Stroh. Bisher hat man es ihnen gebracht._
 2. **Eine Hand voll Ruhe** (Pred 4,4–8): Der Prediger schaut den Leuten beim Arbeiten zu und entdeckt vor allem Neid. Und einen, der ganz allein ist und trotzdem nie aufhört. Im Buch Prediger schuftet einer ohne Ende und hat weder Kind noch Bruder. Welche Frage stellt sich da? _Für wen mühe ich mich ab und gönne mir nichts Gutes?_
 3. **Hinter den Schnittern her** (Rut 2,1–23): Rut ist fremd und arm. Seit dem Morgen sammelt sie auf, was bei der Ernte liegen bleibt. Da kommt Boas, dem das Feld gehört. Rut sammelt auf dem Feld liegen gebliebene Ähren. Was sollen die Arbeiter für sie tun, sagt Boas? _Extra Halme aus den Bündeln ziehen und liegen lassen._
-4. **Die von der elften Stunde** (Mt 20,1–16): Ein Weinbergbesitzer holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger. Alle bekommen gleich viel, auch wer nur eine Stunde im Weinberg war. Was antwortet der Besitzer denen, die sich beschweren? _Ich tue dir kein Unrecht. Oder bist du neidisch, weil ich gütig bin?_
+4. **Die von der elften Stunde** (Mt 20,1–16): Jesus vergleicht das Reich der Himmel mit einem Weinberg: Der Besitzer holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger. Alle bekommen gleich viel, auch wer nur eine Stunde im Weinberg war. Was antwortet der Besitzer denen, die sich beschweren? _Ich tue dir kein Unrecht. Oder bist du neidisch, weil ich gütig bin?_
 5. **Tag und Nacht gearbeitet** (2Thess 3,6–13): In Thessalonich lassen einige die anderen arbeiten. Paulus wird deutlich. Er redet von denen, die nicht wollen, nicht von denen, die nicht können. Paulus schreibt über Leute, die nicht arbeiten wollen. Womit sind sie stattdessen beschäftigt? _Mit Dingen, die sie nichts angehen._
 6. **Der Goldschmied an der Mauer** (Neh 3,1–12): Die Mauer von Jerusalem ist kaputt. Nun bauen alle nebeneinander: Priester, Goldschmiede, Salbenmischer, ein Vater mit seinen Töchtern. Fast alle. Fast alle helfen, die Mauer von Jerusalem zu flicken, sogar Priester und Goldschmiede. Wer ist sich zu fein dafür? _Die Vornehmen aus Tekoa. Die anderen Leute von dort bauen mit._
 7. **Bezalel und die geschickten Hände** (2Mo 35,30–36,7): Für Gottes Zelt braucht es Leute, die schnitzen, weben und Gold verarbeiten. Das Können hat ihnen Gott gegeben. Und jeden Morgen bringt das Volk freiwillig noch mehr. Für Gottes Zelt bringen alle freiwillig Gold, Stoff und Holz. Was lässt Mose am Ende ausrufen? _Niemand soll mehr etwas bringen. Es ist schon mehr als genug._
 
-- **Was meinst du?** Ist es gerecht, wenn alle gleich viel bekommen, egal, wie lange sie gearbeitet haben? Einerseits: Ja: Der Weinbergbesitzer gibt auch den Letzten einen ganzen Tageslohn, weil er gütig ist (Mt 20,14–15). Andererseits: Nein: Die Ersten haben die Hitze des ganzen Tages ausgehalten (Mt 20,12). Und Paulus will nicht, dass einige auf Kosten der anderen leben (2Thess 3,10–12).
+- **Was meinst du?** Soll man alles geben oder rechtzeitig aufhören? Einerseits: Alles geben: Für Gottes Zelt bringen die Leute jeden Morgen noch mehr, bis Mose sie bremst (2Mo 36,3–6). Andererseits: Rechtzeitig aufhören: Besser eine Handvoll Ruhe als beide Hände voll Mühsal, findet der Prediger (Pred 4,6).
 - **Mach was draus:** Frag am Tisch alle, welche Arbeit sie sogar gratis machen würden und welche für kein Geld der Welt. Oder tauscht für einen Tag eure Ämtli und schaut, wer zuerst zurücktauschen will.
 - **Zum Mitnehmen:** Besser eine Handvoll Ruhe als beide Hände voll Mühsal und Jagen nach Wind. (aus dem Buch Prediger, Pred 4,6)
 
@@ -336,20 +336,21 @@ Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel 
 
 Einige werden bei Jesus gesund. Paulus bittet dreimal, und seine Plage bleibt. In keiner dieser Geschichten heisst es, jemand sei krank, weil er zu wenig glaubt. Es geht um beides: Heilung und Aushalten.
 
-> **Gut zu wissen:** Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen, Therapien und Medikamente dürfen helfen.
+> **Gut zu wissen:** Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen und Ärzte, Therapien und Medikamente dürfen helfen. Jakobus schreibt vom Aufrichten, bei Paulus bleibt die Plage. Beides steht da.
 
 1. **Wenn du willst** (Mk 1,40–45): Ein Mann mit Aussatz, einer Hautkrankheit, kniet vor Jesus. Jesus berührt ihn, noch bevor er gesund ist: voll Mitleid, heisst es in vielen Bibeln, in einigen: zornig. Jesus heilt einen Mann mit Aussatz und schärft ihm ein, niemandem etwas zu sagen. Was macht der Mann? _Er erzählt es überall. Jesus kann kaum noch in eine Stadt gehen._
 2. **Wer ist schuld?** (Joh 9,1–12): Ein Mann ist blind geboren. Wer ist schuld, fragen die Jünger, er oder seine Eltern? Weder noch, sagt Jesus. An ihm soll sichtbar werden, was Gott tut. Jesus trifft einen Mann, der noch nie sehen konnte. Was streicht er ihm auf die Augen? _Einen Brei aus Erde und Spucke._
 3. **Drei Freunde auf dem Boden** (Hiob 2,11–13): Hiob ist so krank, dass ihn seine Freunde von weitem nicht erkennen. Sie sind extra gekommen, um ihn zu trösten. Sie weinen laut und setzen sich zu ihm. Drei Freunde wollen Hiob trösten. Schon von weitem sehen sie ihn. Warum weinen sie laut? _Sie erkennen ihn nicht mehr, so krank ist er._
 4. **Weg von der Menge** (Mk 7,31–37): Jesus nimmt einen gehörlosen Mann zur Seite, legt ihm die Finger in die Ohren und berührt seine Zunge. Er schaut zum Himmel, seufzt und sagt ein einziges Wort. Jesus sagt zu einem gehörlosen Mann nur ein Wort in seiner Sprache: «Effata!» Was heisst das? _«Öffne dich!»_
-5. **Dreimal gebeten** (2Kor 12,7–10): Etwas plagt Paulus. Er glaubt, es solle ihn am Abheben hindern, und bittet trotzdem dreimal, dass es weggeht. Es bleibt, aber er bekommt eine Antwort. Paulus hat etwas, das ihn dauernd quält. Wie nennt er es in seinem Brief? _Einen Dorn im Fleisch. Was es genau war, verrät er nicht._
-6. **Der Mann mit dem Heimweh** (Phil 2,25–30): Epaphroditus wurde weit weg von daheim so krank, dass er fast starb. Gott hatte Erbarmen mit ihm. Nun schickt Paulus ihn zurück, damit sich alle wieder freuen. Epaphroditus war bei Paulus schwer krank. Warum ist er nachher voller Unruhe? _Weil seine Leute daheim von der Krankheit gehört haben._
+5. **Besuch von den Ältesten** (Jak 5,13–16): Wer krank ist, soll die Ältesten der Gemeinde rufen, schreibt Jakobus. Sie sollen für ihn beten und ihn salben, und der Herr werde ihn aufrichten. Die Ältesten der Gemeinde sollen für Kranke beten und sie salben, schreibt Jakobus. Womit? _Mit Öl, im Namen des Herrn._
+6. **Dreimal gebeten** (2Kor 12,7–10): Etwas plagt Paulus. Er glaubt, es solle ihn am Abheben hindern, und bittet trotzdem dreimal, dass es weggeht. Es bleibt, aber er bekommt eine Antwort. Paulus hat etwas, das ihn dauernd quält. Wie nennt er es in seinem Brief? _Einen Stachel im Fleisch. Was es genau war, verrät er nicht._
+7. **Der Mann mit dem Heimweh** (Phil 2,25–30): Epaphroditus wurde weit weg von daheim so krank, dass er fast starb. Gott hatte Erbarmen mit ihm. Nun schickt Paulus ihn zurück, damit sich alle wieder freuen. Epaphroditus war bei Paulus schwer krank. Warum ist er nachher voller Unruhe? _Weil seine Leute daheim von der Krankheit gehört haben._
 
 - **Was meinst du?** Was hilft einem kranken Menschen mehr: etwas tun oder einfach da sein? Einerseits: Etwas tun: Jesus rührt einen Brei an, streicht ihn dem Mann auf die Augen und schickt ihn zum Waschen (Joh 9,1–12). Andererseits: Einfach da sein: Hiobs Freunde sitzen eine Woche lang stumm bei ihm auf dem Boden (Hiob 2,11–13). Zur Last fallen sie ihm erst, als sie reden (Hiob 16,2).
 - **Mach was draus:** Wer liegt gerade mit Grippe oder Gips herum? Schick eine Sprachnachricht mit drei Geräuschen zum Erraten, ein Lied oder den dümmsten Witz, den du kennst. Oder frag einfach, ob du vorbeikommen und nichts sagen sollst.
 - **Zum Mitnehmen:** Wenn ich schwach bin, dann bin ich stark. (Paulus an die Gemeinde in Korinth, 2Kor 12,10)
 
-## Warum hört der Krieg nicht auf?
+## Warum gibt es Krieg?
 
 *Schwerter, Pflüge und offene Fragen* · ab 12 Jahren · `K-krieg`
 
@@ -364,7 +365,7 @@ Krieg war zu biblischen Zeiten nie weit weg. Manchmal befiehlt ihn sogar Gott. E
 5. **Steck dein Schwert zurück** (Mt 26,47–56): Jesus wird in der Nacht verhaftet. Einer von seinen Leuten zieht das Schwert und haut einem Knecht das Ohr ab. Da greift Jesus ein. Jemand will Jesus bei der Verhaftung mit dem Schwert verteidigen. Wen könnte Jesus rufen, wenn er wollte? _Mehr als zwölf Legionen Engel. Er tut es nicht._
 6. **Jeder unter seinem Feigenbaum** (Mi 4,1–5): Micha sieht etwas, das noch nicht da ist: Völker machen sich auf den Weg, Gott schlichtet ihren Streit, und niemand lernt mehr Krieg führen. Der Prophet Micha sieht eine Zeit ohne Krieg. Aus Schwertern werden Pflüge. Was wird aus den Speeren? _Winzermesser, um die Reben zu schneiden._
 
-- **Was meinst du?** Braucht es manchmal Waffen, um andere zu schützen? Einerseits: Ja: Jerusalem soll überfallen werden. Nehemia stellt Bewaffnete auf und sagt: Kämpft für eure Kinder und eure Häuser (Neh 4,5–8). Andererseits: Nein: Wer zum Schwert greift, wird durch das Schwert umkommen, sagt Jesus (Mt 26,52).
+- **Was meinst du?** Was hält einen Kampf eher auf: klare Worte oder ein Geschenk? Einerseits: Klare Worte: Oded geht einem ganzen Heer entgegen und sagt, was falsch ist. Die Soldaten lassen ihre Gefangenen frei (2Chr 28,9–15). Andererseits: Ein Geschenk: Abigajil kommt mit Brot, Wein und Feigenkuchen. David nimmt es an und verzichtet auf die Rache (1Sam 25,18–35).
 - **Mach was draus:** Abigajil kommt mit Essen statt mit Vorwürfen. Bring diese Woche jemandem, mit dem es gerade harzt, etwas Feines mit. Oder mach aus etwas Kaputtem etwas, das man wieder brauchen kann, wie bei Micha aus Schwertern Pflüge werden.
 - **Zum Mitnehmen:** Nation wird gegen Nation kein Schwert erheben, und sie werden den Krieg nicht mehr lernen. (der Prophet Micha, Mi 4,3)
 
@@ -386,21 +387,21 @@ Von Jesus erwarten viele Antworten. Er stellt aber dauernd Fragen: freundliche, 
 - **Mach was draus:** Redet zehn Minuten lang nur in Fragen. Wer eine Aussage macht, ist draussen. Oder frag heute jemanden, den du gut kennst, wie Jesus in Jericho: Was soll ich für dich tun? Ob du es machst, entscheidest du selber.
 - **Zum Mitnehmen:** Was willst du, dass ich dir tue? (Jesus zum blinden Bartimäus, Mk 10,51)
 
-## Was ist der Heilige Geist?
+## Wer oder was ist der Heilige Geist?
 
 *Wind, Atem, Feuer und ein Seufzen* · ab 12 Jahren · `K-geist`
 
-Auf Hebräisch und Griechisch heisst das Wort für Geist auch Wind und Atem. Man sieht ihn nicht, aber etwas bewegt sich. Kirchen verstehen ihn bis heute verschieden. Hier liest du, was dasteht, und machst dir selber ein Bild.
+Auf Hebräisch und Griechisch heisst das Wort für Geist auch Wind und Atem. Man sieht ihn nicht, aber etwas bewegt sich. Wie er wirkt, verstehen Kirchen verschieden. Hier liest du, was dasteht, und machst dir selber ein Bild.
 
-> **Gut zu wissen:** Bei Hesekiel liegen Knochen von Erschlagenen in einem Tal. Es ist eine Vision, ein Bild für das Volk Israel, das keine Hoffnung mehr hat, und es endet mit Leben. Ist dir das zu unheimlich, lass diese Station weg und lies bei Nikodemus weiter.
+> **Gut zu wissen:** Mit Zungen meint Paulus ein Reden in Sprachen, die man nicht gelernt hat. Ob es alle Gaben aus seiner Liste heute noch gibt, sehen Kirchen verschieden.
 
 1. **Ein Rauschen wie Sturm** (Apg 2,1–13): Plötzlich rauscht es im ganzen Haus, auf jedem sitzt etwas wie eine Flamme, und alle sind vom Geist erfüllt. Juden aus vielen Ländern hören ihre eigene Sprache. An Pfingsten reden die Freunde von Jesus auf einmal in vielen Sprachen. Was vermuten einige Spötter? _Dass sie zu viel süssen Wein getrunken haben._
 2. **Bevor es hell wird** (1Mo 1,1–5): Noch gibt es kein Licht, nur Dunkel und tiefes Wasser. Und schon da ist etwas in Bewegung, bevor Gott das erste Wort sagt. Ganz am Anfang ist alles dunkel und voll Wasser. Was bewegt sich schon darüber? _Gottes Geist. Das hebräische Wort kann auch Wind heissen._
 3. **Gold, Holz und Geist** (2Mo 31,1–11): Gott nennt Mose einen Namen: Bezalel. Er und Oholiab sollen das heilige Zelt ausstatten, vom Leuchter bis zu den Kleidern der Priester. Gott ruft Bezalel, einen Handwerker, beim Namen. Womit hat er ihn erfüllt? _Mit seinem Geist, damit er entwerfen und bauen kann._
 4. **Eldad und Medad fehlen** (4Mo 11,24–30): Siebzig Älteste stehen um das Zelt, wie abgemacht. Zwei sind im Lager geblieben. Der Geist kommt trotzdem auf sie, und sie reden wie Propheten. Eldad und Medad reden im Lager wie Propheten. Josua will, dass Mose es verbietet. Was wünscht sich Mose? _Dass alle im Volk Propheten wären und Gottes Geist hätten._
-5. **Eine Ebene voller Knochen** (Hes 37,1–14): Hesekiel steht in einer Vision zwischen trockenen Knochen. Es dröhnt, sie rücken zusammen, Sehnen und Haut wachsen. Nur der Atem fehlt noch. Hesekiel sieht, wie trockene Knochen wieder zusammenrücken. Woher soll der Atem kommen, der sie lebendig macht? _Von den vier Winden, also aus allen Richtungen._
-6. **Besuch in der Nacht** (Joh 3,1–8): Nikodemus ist ein angesehener Mann und kommt im Dunkeln mit seinen Fragen. Jesus redet davon, von oben geboren zu werden. Nikodemus fragt zurück, wie das denn gehen soll. Nikodemus besucht Jesus in der Nacht. Womit vergleicht Jesus Menschen, die aus dem Geist geboren sind? _Mit dem Wind: Man hört ihn und weiss nicht, woher er kommt._
-7. **Wenn die Worte fehlen** (Röm 8,22–27): Paulus gibt zu: Wir wissen nicht, was wir beten sollen. Dann springt der Geist ein, mit Seufzern statt mit Sätzen. Paulus schreibt, die ganze Schöpfung gebe bis heute einen Laut von sich. Welchen? _Sie seufzt, wie bei einer Geburt._
+5. **Besuch in der Nacht** (Joh 3,1–8): Nikodemus ist ein angesehener Mann und kommt im Dunkeln mit seinen Fragen. Jesus redet von einer Geburt von oben, aus Wasser und Geist. Nikodemus fragt zurück, wie das gehen soll. Nikodemus besucht Jesus in der Nacht. Womit vergleicht Jesus Menschen, die aus dem Geist geboren sind? _Mit dem Wind: Man hört ihn und weiss nicht, woher er kommt._
+6. **Wenn die Worte fehlen** (Röm 8,22–27): Paulus gibt zu: Wir wissen nicht, was wir beten sollen. Dann springt der Geist ein, mit Seufzern statt mit Sätzen. Paulus schreibt, die ganze Schöpfung gebe bis heute einen Laut von sich. Welchen? _Sie seufzt, wie bei einer Geburt._
+7. **Nicht alle bekommen dasselbe** (1Kor 12,4–11): Paulus zählt auf, was der Geist gibt: Weisheit, Glauben, Heilen, prophetische Rede, Zungen und mehr. Jeder bekommt etwas, und es soll nützen. Weisheit, Heilen, Zungen: Wer entscheidet nach Paulus, welche Gabe jemand bekommt? _Der Geist. Er teilt jedem zu, wie er will._
 
 - **Was meinst du?** Woran merkt man Gottes Geist eher: wenn es laut und stürmisch wird oder wenn es ganz still ist? Einerseits: Laut: An Pfingsten rauscht es wie ein Sturm, alle reden in fremden Sprachen, und eine Menge läuft zusammen (Apg 2,1–13). Andererseits: Still: Paulus entdeckt ihn dort, wo jemandem die Worte fehlen. Da tritt der Geist für uns ein, ohne einen einzigen Satz (Röm 8,22–27).
 - **Mach was draus:** Macht den Wind hörbar: Blast über Flaschenhälse, Grashalme, Schlüssel oder Papier. Wer schafft einen Sturm, wer nur ein Seufzen? Nehmt alles zusammen auf und schickt es jemandem zum Raten.
@@ -426,7 +427,7 @@ In der Bibel wird getrommelt, getanzt und um Mitternacht gesungen. Es gibt aber 
 - **Mach was draus:** Baut eine Playlist mit sieben Liedern, eines für jede Station: eines zum Tanzen wie David, eines für dunkle Tage, eines für Mitternacht. Dann aufdrehen. Beim letzten Lied geht das Licht aus, und danach sagt eine Minute niemand etwas.
 - **Zum Mitnehmen:** Er freut sich über dich voll Freude, er schweigt in seiner Liebe, er jubelt über dich mit Jubel. (der Prophet Zefanja über Gott und Jerusalem, Zef 3,17)
 
-## Ist mein Körper gut, wie er ist?
+## Muss ich schön sein?
 
 *Gross, klein, angestarrt, bestaunt* · ab 11 Jahren · `K-koerper`
 
@@ -436,13 +437,13 @@ Auch in der Bibel werden Leute angestarrt, falsch eingeschätzt und in Sachen ge
 
 1. **Sieben sind es nicht** (1Sam 16,1–13): Eliab ist gross, und Samuel ist sicher: Der wird König. Gott aber schaut ins Herz. Dann kommt der Jüngste, und der Text schwärmt doch von seinen Augen. Samuel sieht den grossen Eliab und ist sicher: Der wird König. Was sagt Gott zu ihm? _Schau nicht auf sein Aussehen und auf seine Grösse._
 2. **In fremden Kleidern** (1Sam 17,38–40): König Saul zieht David seine eigenen Sachen an: Helm, Panzer, Schwert. David versucht damit ein paar Schritte. Am Ende nimmt er, was er kennt. David soll in der Rüstung von König Saul kämpfen. Was merkt er bei den ersten Schritten? _Dass er darin nicht gehen kann. Er zieht alles wieder aus._
-3. **Schaut mich nicht so an** (Hld 1,5–6): Eine junge Frau wird angestarrt. Sie sagt den anderen ins Gesicht, was sie von sich hält: Schwarz bin ich und schön. Im Hohelied hütet eine junge Frau Weinberge. Wer hat sie dabei so lange angeschaut, bis ihre Haut dunkel war? _Die Sonne. Und die Frau sagt: Ich bin schön._
+3. **Schaut mich nicht so an** (Hld 1,5–6): Eine junge Frau wird angestarrt. Sie sagt den anderen ins Gesicht, was sie von sich hält: Schwarz bin ich und anmutig. Im Hohelied hütet eine junge Frau Weinberge. Wer hat sie dabei so lange angeschaut, bis ihre Haut dunkel war? _Die Sonne. Und die Frau sagt: Ich bin schön._
 4. **Bevor dich jemand sah** (Ps 139,13–16): Jemand staunt über sich selbst und dankt Gott dafür, wie er gemacht ist. Gesehen worden ist er schon, als er noch keine Form hatte. In Psalm 139 dankt jemand Gott für seinen Körper. Welche Handarbeit fällt ihm dazu ein? _Das Weben. Gott hat ihn im Bauch der Mutter gewoben._
 5. **Hiob schimpft und staunt** (Hiob 10,8–12): Hiob ist krank, alles tut ihm weh. Er hält Gott vor: So sorgfältig hast du mich gemacht, mit Haut, Knochen und Sehnen, und jetzt zerstörst du mich? Hiob beschreibt, wie Gott ihn gemacht hat. Mit welchem Essen aus Milch vergleicht er sich? _Mit Käse, der langsam fest wird._
 6. **Umgeworfen und nicht zerbrochen** (2Kor 4,7–10): Paulus ist bedrängt, verfolgt und umgeworfen worden, und doch gibt es ihn noch. Er redet von einem Schatz an einem ziemlich gewöhnlichen Ort. Paulus schreibt von einem Schatz, den Menschen wie er in sich tragen. Worin steckt dieser Schatz? _In Gefässen aus Ton. Damit meint er sich und die anderen._
 7. **Ein Platz am Tisch** (2Sam 9,1–13): Mefi-Boschet nennt sich selbst einen toten Hund. König David war der Freund seines Vaters und holt ihn zu sich. Seine Füsse bleiben gelähmt, und er gehört dazu. Mefi-Boschet ist an beiden Füssen gelähmt und hat Angst vor König David. Was bietet David ihm an? _Immer an seinem Tisch zu essen, wie ein Sohn des Königs._
 
-- **Was meinst du?** Soll man seinen Körper schön finden, oder reicht es, wenn er einfach da sein darf? Einerseits: Schön finden: Die Frau im Hohelied wartet nicht auf Komplimente. Sie sagt selber, dass sie schön ist (Hld 1,5–6). Andererseits: Einfach da sein: Paulus nennt sich ein Gefäss aus Ton. Wichtig ist ihm, was darin steckt (2Kor 4,7–10).
+- **Was meinst du?** Darf man sich selber schön finden, oder soll man auf das Aussehen gar nicht achten? Einerseits: Schön finden: Die Frau im Hohelied wartet nicht auf Komplimente. Sie sagt selber, dass sie schön ist (Hld 1,5–6). Andererseits: Nicht darauf achten: Als Samuel vor dem grossen Eliab steht, sagt Gott: Der Mensch sieht auf das, was vor Augen ist, der HERR sieht auf das Herz (1Sam 16,7).
 - **Mach was draus:** Licht aus, Musik an, ein Lied lang tanzen: Niemand sieht, wie es aussieht. Oder haltet eure Hände nebeneinander und erzählt, was sie heute schon alles gemacht haben. Wer kommt auf die längste Geschichte?
 - **Zum Mitnehmen:** Ich danke dir dafür, dass ich wunderbar gemacht bin. (aus einem Lied von David an Gott, Ps 139,14)
 
@@ -450,19 +451,19 @@ Auch in der Bibel werden Leute angestarrt, falsch eingeschätzt und in Sachen ge
 
 *Gefunden, verbrannt, abgeschrieben, weitergereicht* · ab 11 Jahren · `K-bibel`
 
-Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vorgelesen und weitergereicht, und einer hat ein Stück davon verheizt. Ein paar dieser Szenen stehen in der Bibel selbst.
+Sie ist nicht an einem Tag entstanden. Leute haben geschrieben, gesammelt, vorgelesen und weitergereicht, und einer hat ein Stück davon verheizt. Ein paar dieser Szenen stehen in der Bibel selbst.
 
-> **Gut zu wissen:** Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben.
+> **Gut zu wissen:** Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben. Wie viele Bücher zur Bibel gehören, ist nicht in allen Kirchen gleich: Katholische und orthodoxe Bibeln haben einige mehr.
 
 1. **Ein König mit Messer und Feuer** (Jer 36,20–28; Jer 36,32): Es ist Winter, vor König Jojakim brennt ein Kohlenbecken. Jedes Stück der Rolle, das man ihm vorgelesen hat, schneidet er ab und wirft es hinein. König Jojakim verbrennt die Schriftrolle des Propheten Jeremia. Was ist an der zweiten Rolle anders? _Es steht noch mehr darin als in der ersten._
 2. **Fund auf der Baustelle** (2Kön 22,8–14): Jahre vorher wird der Tempel repariert, und der Priester Hilkija findet das Buch der Weisung. König Joschija, Jojakims Vater, hört es. Seine Leute gehen damit zur Prophetin Hulda. Im Tempel ist das Buch der Weisung aufgetaucht. Was macht König Joschija, als er hört, was darin steht? _Er zerreisst seine Kleider, so sehr trifft es ihn._
 3. **Vorlesen bis zum Mittag** (Neh 8,1–12): Esra steht auf einem Podest aus Holz und liest, andere erklären. Zuerst weinen die Leute. Dann feiern sie, weil sie es verstanden haben. Der Priester Esra öffnet vor dem ganzen Volk das Buch. Was machen die Leute in diesem Moment? _Sie stehen alle auf._
-4. **Worte wie Nägel** (Pred 12,9–12): Der Prediger hat Sprüche geprüft, gesucht und geordnet. Kluge Worte sitzen wie Nägel, heisst es hier. Dann kommt eine Warnung, die viele sofort unterschreiben. Am Schluss des Buches Prediger steht eine Warnung für alle, die viel lernen. Welche? _Bücher gibt es ohne Ende, und vieles Studieren macht müde._
+4. **Woher die Worte kommen** (2Petr 1,16–21): Kein Prophet hat sich seine Worte selbst ausgedacht, schreibt der zweite Petrusbrief. Menschen haben von Gott her geredet, getragen von heiligem Geist. Womit vergleicht der zweite Petrusbrief das Wort der Propheten: mit einer Lampe, einem Schwert oder einem Fluss? _Mit einer Lampe, die an einem dunklen Ort scheint._
 5. **Lukas geht der Sache nach** (Lk 1,1–4): Viele haben schon über Jesus geschrieben. Lukas will noch einmal von vorn anfangen, der Reihe nach, für einen Mann namens Theophilus. Lukas war selber nicht von Anfang an dabei. Von wem stammt, was er über Jesus aufschreibt? _Von Augenzeugen. Und er ist allem genau nachgegangen._
 6. **Bitte weiterreichen** (Kol 4,7–18): Am Ende dieses Briefs grüssen viele, auch der Arzt Lukas. Ein zweiter Brief wird erwähnt, und von dem fehlt bis heute jede sichere Spur. Die Gemeinde in Kolossä bekommt einen Brief. Was soll sie machen, wenn sie ihn gelesen hat? _Ihn auch in Laodizea vorlesen lassen und den Brief von dort lesen._
 7. **Was nicht drinsteht** (Joh 20,30–31; Joh 21,24–25): Am Schluss sagt das Johannesevangelium offen: Das ist nur eine Auswahl. Jesus hat noch viel mehr getan. Und es sagt auch, wozu sie da ist. Im Johannesevangelium steht längst nicht alles über Jesus. Wo hätten die Bücher mit dem Rest keinen Platz? _Nicht einmal in der ganzen Welt, meint der Schreiber._
 
-- **Was meinst du?** Wem verdanken wir die Bibel mehr: den Menschen, die geschrieben haben, oder Gott? Einerseits: Den Menschen: Lukas fragt nach, geht allem auf den Grund und schreibt es der Reihe nach auf (Lk 1,1–4). Andererseits: Gott: Die Rolle ist verbrannt, die Sache scheint erledigt. Da schickt Gott Jeremia noch einmal an die Arbeit (Jer 36,20–28).
+- **Was meinst du?** Wie bleibt ein Text eher lebendig: gut aufgeschrieben oder laut vorgelesen? Einerseits: Aufgeschrieben: Die Rolle ist verbrannt. Jeremia diktiert noch einmal, und Baruch schreibt alles neu auf (Jer 36,32). Andererseits: Vorgelesen: Vom Morgen bis zum Mittag hören in Jerusalem alle zu. Andere erklären, und am Schluss wird gefeiert (Neh 8,3–12).
 - **Mach was draus:** Flüstert einen langen, verrückten Satz im Kreis herum und schaut, was hinten ankommt. Dann dasselbe mit Zetteln zum Abschreiben: Was hält besser, Ohr oder Papier? Oder sucht das älteste Buch im Haus: Wem hat es gehört, und wonach riecht es?
 - **Zum Mitnehmen:** Seid nicht traurig! Denn die Freude am HERRN ist eure Stärke. (Nehemia zum Volk, das beim Vorlesen weint, Neh 8,10)
 
@@ -481,9 +482,28 @@ Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hie
 5. **Dreimal dieselbe Frage** (Joh 21,15–17): Petrus hat dreimal gesagt, er gehöre nicht zu Jesus. Nun sitzen sie nach dem Frühstück am See. Jesus redet nicht davon. Er fragt nur, und zwar dreimal. Petrus hat Jesus im Stich gelassen. Später fragt ihn Jesus dreimal dasselbe. Was will er wissen? _Ob Petrus ihn liebt. Und jedes Mal gibt er ihm eine Aufgabe._
 6. **Und dann fällt ihm etwas ein** (Klgl 3,17–26): Jerusalem ist zerstört, und hier sagt einer: Meine Hoffnung ist weg. Kurz darauf hofft er wieder, weil ihm etwas in den Sinn kommt. Jemand trauert um das zerstörte Jerusalem und hofft trotzdem wieder. Was ist für ihn jeden Morgen neu? _Gottes Erbarmen. Es hört nicht auf._
 
-- **Was meinst du?** Muss man etwas wiedergutmachen, bevor man neu anfangen darf? Einerseits: Ja: Zachäus gibt vierfach zurück. Danach sagt Jesus, dass heute Rettung in dieses Haus gekommen ist (Lk 19,1–10). Andererseits: Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17).
+- **Was meinst du?** Muss man etwas wiedergutmachen, bevor man neu anfangen darf? Einerseits: Ja: Zachäus will vierfach zurückgeben, was er erpresst hat (Lk 19,8). Jesus ist da schon bei ihm zu Gast. Andererseits: Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17).
 - **Mach was draus:** Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Kommt keine Antwort, lass es gut sein.
 - **Zum Mitnehmen:** Die Treue des HERRN ist es, dass wir nicht zugrunde gegangen sind; denn sein Erbarmen ist nicht zu Ende. Neu ist es jeden Morgen. (aus einem Klagelied über Jerusalem, Klgl 3,22–23)
+
+## Wie fängt Glaube an?
+
+*Am Brunnen, im Wagen, mitten in der Nacht* · ab 11 Jahren · `K-glaube`
+
+Einer wird vom Bruder geholt, eine redet mit einem Fremden am Brunnen, einer liest unterwegs und versteht nichts. Hier triffst du sechs Menschen aus dem Neuen Testament. Bei jedem fängt es anders an.
+
+> **Gut zu wissen:** In Apg 16,27 will sich der Gefängniswärter das Leben nehmen. Paulus ruft ihm zu, er solle sich nichts antun, und am Ende der Nacht sitzen alle froh am Tisch. Wie Glaube und Taufe zusammengehören, verstehen Kirchen verschieden.
+
+1. **Der Bruder geht voraus** (Joh 1,35–42): Andreas bleibt einen Tag lang bei Jesus. Danach sucht er zuerst seinen Bruder Simon und bringt ihn mit. Zwei Männer gehen Jesus nach, da dreht er sich um. Was fragt er sie als Erstes? _Was sucht ihr?_
+2. **Mittags am Brunnen** (Joh 4,5–30): Jesus ist müde und bittet eine Frau aus Samarien um Wasser. Daraus wird ein langes Gespräch. Am Schluss lässt sie ihren Krug stehen und geht in die Stadt. Die Frau vom Brunnen erzählt in der Stadt von Jesus. Ist sie sich schon sicher, wer er ist? _Nein, sie fragt: Ist das etwa der Christus?_
+3. **Lesen unterwegs** (Apg 8,26–39): Ein hoher Beamter aus Äthiopien fährt nach Hause und liest im Wagen aus dem Propheten Jesaja. Philippus läuft hin und hört ihm zu. Philippus fragt den Mann im Wagen: Verstehst du auch, was du liest? Was antwortet er? _Wie könnte ich das denn, wenn mich niemand anleitet?_
+4. **Am Fluss vor der Stadt** (Apg 16,13–15): Lydia handelt mit Purpur, einem teuren Farbstoff. Am Sabbat sitzt sie mit anderen Frauen am Fluss und hört Paulus zu. Lydia hört am Fluss zu, wie Paulus redet. Was tut der Herr dabei mit ihr? _Er öffnet ihr das Herz._
+5. **Mitten in der Nacht** (Apg 16,25–34): Ein Erdbeben reisst im Gefängnis alle Türen auf. Der Wärter zittert. Dann fragt er Paulus und Silas, was er tun muss, um gerettet zu werden. Der Gefängniswärter fragt: Was muss ich tun, um gerettet zu werden? Was sagen Paulus und Silas? _Glaube an den Herrn Jesus, dann wirst du gerettet, du und dein Haus._
+6. **Schon lange in der Familie** (2Tim 1,3–5): Timotheus ist mit dem Glauben gross geworden. Paulus denkt an seine Tränen und möchte ihn gern wiedersehen. Der Glaube von Timotheus hat zuerst in zwei Frauen gewohnt, schreibt Paulus. In welchen? _In seiner Grossmutter Loïs und in seiner Mutter Eunike._
+
+- **Was meinst du?** Fängt Glaube auf einmal an, oder wächst er langsam? Einerseits: Auf einmal: Der Gefängniswärter fragt mitten in der Nacht, und in derselben Stunde ist er getauft (Apg 16,30–33). Andererseits: Langsam: Timotheus kennt die heiligen Schriften von klein auf (2Tim 3,15).
+- **Mach was draus:** Eine Person geht langsam und liest dabei laut vor, die andere geht nebenher und fragt dazwischen, wie Philippus neben dem Wagen. Wer kommt zuerst aus dem Takt? Oder nur für dich: Lies laut, während du durchs Zimmer gehst, und stell dir selber die Fragen.
+- **Zum Mitnehmen:** Kommt, und ihr werdet sehen! (Jesus zu zwei Männern, die ihm nachgehen, Joh 1,39)
 
 ## Muss ich das glauben?
 
@@ -491,7 +511,7 @@ Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hie
 
 In der Bibel glauben nicht alle einfach drauflos. Ein Vater schreit seinen Zweifel heraus, ein Prophet lässt aus dem Gefängnis nachfragen, und einer will zweimal einen Beweis. Weggeschickt wird dafür niemand.
 
-> **Gut zu wissen:** Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Das Kind hat Anfälle, die Markus einem Geist zuschreibt. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist.
+> **Gut zu wissen:** Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Markus erzählt, wie Jesus das Kind von einem Geist befreit. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist.
 
 1. **Beides in einem Satz** (Mk 9,14–29): Ein Vater bringt sein krankes Kind, und die Jünger können nicht helfen. Dann steht er vor Jesus, hofft und zweifelt gleichzeitig und sagt es laut. Ein Vater bittet Jesus um Hilfe für seinen Sohn. Was schreit er in einem einzigen Satz? _«Ich glaube; hilf meinem Unglauben!»_
 2. **Eine Frage aus dem Gefängnis** (Lk 7,18–23): Johannes hat Jesus angekündigt. Jetzt sitzt er gefangen (Lk 3,20) und schickt zwei Jünger mit einer ziemlich direkten Frage. Ob er selbst zweifelt, sagt Lukas nicht. Johannes der Täufer lässt Jesus fragen, ob er der Richtige ist. Sagt Jesus Ja oder Nein? _Weder noch. Sie sollen Johannes erzählen, was sie sehen und hören._
@@ -510,7 +530,7 @@ In der Bibel glauben nicht alle einfach drauflos. Ein Vater schreit seinen Zweif
 
 Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet sieben Jahre für seine grosse Liebe. Eine sagt Nein, und er hört nicht auf sie.
 
-> **Gut zu wissen:** In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Aber niemand muss über so etwas schweigen. Nein heisst Nein.
+> **Gut zu wissen:** In 2Sam 13 wird eine junge Frau von ihrem Halbbruder vergewaltigt. Sie ist nicht schuld. Ihr Bruder Absalom will, dass sie schweigt (2Sam 13,20). Aber niemand muss über so etwas schweigen. Ein Nein gilt.
 
 1. **Er kommt über die Hügel gesprungen** (Hld 2,8–17): Eine Frau hört ihren Liebsten, bevor sie ihn sieht. Dann steht er hinter der Mauer, schaut durchs Fenster und findet, draussen sei Frühling. Im Hohelied kommt ein Verliebter über die Hügel gesprungen. Mit welchem Tier vergleicht ihn die Frau? _Mit einer Gazelle oder einem jungen Hirsch._
 2. **Sieben Jahre wie ein paar Tage** (1Mo 29,15–20): Jakob liebt Rahel. Ihrem Vater bietet er dafür Arbeit an, und zwar lange. Was Rahel dazu meint, steht nicht da. Kurz danach betrügt ihn ihr Vater (1Mo 29,25). Jakob arbeitet sieben Jahre, um Rahel zu heiraten. Wie kommt ihm diese Zeit vor? _Wie ein paar Tage, weil er sie liebt._
@@ -528,34 +548,34 @@ Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet s
 
 In deiner Klasse glauben nicht alle dasselbe. In der Bibel ist das auch so: Seeleute beten, jeder zu seinem Gott, ein General muss in den Tempel eines anderen Gottes, und Hilfe kommt von einem, den viele meiden.
 
-> **Gut zu wissen:** In 1Mo 21 schickt Abraham seinen Sohn Ismael mit der Mutter in die Wüste. Beide überleben. Die Streitfrage beantworten schon Christen verschieden, Juden und Muslime noch einmal anders. Das Urteil über einzelne Menschen ist Gottes Sache (1Kor 4,5).
+> **Gut zu wissen:** In 1Mo 21 schickt Abraham seinen Sohn Ismael mit der Mutter in die Wüste. Beide überleben. Was Joh 14,6 für Menschen heisst, die anders glauben, verstehen Kirchen verschieden. Das Urteil über einzelne Menschen ist Gottes Sache (1Kor 4,5).
 
-1. **Gott hört den Jungen** (1Mo 21,9–21): Hagar und ihr Sohn Ismael werden fortgeschickt, und in der Wüste geht ihnen das Wasser aus. Auch Muslime erzählen von Ismael. Für sie ist er ein Prophet. Hagar und Ismael verdursten fast in der Wüste. Wessen Stimme hat Gott gehört? _Die von Ismael. Dann sieht Hagar einen Brunnen._
+1. **Gott hört den Jungen** (1Mo 21,9–21): Hagar und ihr Sohn Ismael werden fortgeschickt, und in der Wüste geht ihnen das Wasser aus. Erben soll Isaak. Doch Gott ist auch mit Ismael (1Mo 21,20). Hagar und Ismael verdursten fast in der Wüste. Wessen Stimme hat Gott gehört? _Die von Ismael. Dann sieht Hagar einen Brunnen._
 2. **Jeder betet zu seinem Gott** (Jona 1,1–16): Im Sturm schreien die Seeleute zu ihren Göttern. Jona, der einzige Prophet an Bord, liegt unten im Schiff und schläft. Am Schluss beten die Seeleute zu Jonas Gott (Jona 1,14.16). Im Sturm weckt der Kapitän den Propheten Jona. Was soll er tun? _Zu seinem Gott rufen. Vielleicht hilft der._
 3. **Zwei Maultiere voll Erde** (2Kön 5,15–19): Naaman, ein General aus Aram, will nur noch dem Gott Israels opfern. Zu Hause muss er aber mit seinem König in einen anderen Tempel. Naaman muss sich mit seinem König vor einem anderen Gott verbeugen und bittet um Vergebung dafür. Was antwortet Elischa? _Geh in Frieden._
 4. **Jedes Volk im Namen seines Gottes** (Mi 4,1–5): Micha sieht eine Zeit, in der viele Völker bei Israels Gott lernen wollen und niemand mehr Krieg lernt. Dann folgt ein Satz über ihre Götter, den man leicht überliest. Micha sieht eine Zeit ohne Krieg. Was machen die Völker aus ihren Schwertern? _Pflugscharen. Damit bricht man den Boden auf._
 5. **Der Weg** (Joh 14,1–7): Es ist der letzte Abend vor dem Tod von Jesus. Thomas sagt, sie wüssten den Weg nicht. Jesus antwortet mit einem Satz, über den Christen bis heute reden. Thomas sagt zu Jesus: Wir kennen den Weg nicht. Wer ist der Weg? _Jesus selbst. Niemand komme zum Vater ausser durch ihn, sagt er._
 6. **Ausgerechnet der** (Lk 10,25–37): Juden und Samaritaner stritten, wo man Gott richtig anbetet (Joh 4,20). Jemand fragt Jesus, wer sein Nächster ist, und bekommt eine Geschichte. Ein Verletzter liegt an der Strasse, ein Samaritaner hilft ihm. Was gibt er am nächsten Tag dem Wirt? _Zwei Denare. Was es mehr kostet, will er später bezahlen._
 
-- **Was meinst du?** Führt nur ein Weg zu Gott? Einerseits: Ja: Jesus sagt, niemand komme zum Vater ausser durch ihn (Joh 14,6). Andererseits: Vielleicht ist Gott weiter, als wir denken: Petrus merkt, dass Gott in jedem Volk annimmt, wer ihn achtet und recht handelt (Apg 10,34–35). Gleich danach erzählt er von Jesus.
+- **Was meinst du?** Jemand glaubt anders als du: lieber darüber reden oder einfach zusammen etwas tun? Einerseits: Reden: Paulus schaut sich in Athen die Altäre an und knüpft dort an. Dann sagt er, was er selber glaubt (Apg 17,22–31). Andererseits: Etwas tun: Der Samaritaner verbindet den Verletzten und bezahlt den Wirt. Von einem Gespräch über Gott steht nichts da (Lk 10,33–35).
 - **Mach was draus:** Frag jemanden mit einer anderen Religion oder ohne Religion nach dem schönsten Fest im Jahr und was es dann zu essen gibt. Vielleicht darfst du einmal dabei sein. Oder nur für dich: Finde heraus, was diesen Monat irgendwo auf der Welt gefeiert wird.
 - **Zum Mitnehmen:** Geh, und handle du ebenso! (Jesus am Schluss der Geschichte vom Samaritaner, Lk 10,37)
 
-## Geht die Welt kaputt?
+## Wer kümmert sich um die Welt?
 
-*Erde, Angst und Hoffnung* · ab 12 Jahren · `K-erde`
+*Ein Garten, wilde Tiere und viel Geduld* · ab 10 Jahren · `K-erde`
 
-Hitze, Überschwemmungen, Tiere, die verschwinden: Das kann Angst machen. In der Bibel trauert das Land, sogar die Fische fehlen, und jemand soll auf einen Garten aufpassen. Vom Klimawandel wusste damals niemand etwas.
+Am Anfang der Bibel steht ein Garten, und jemand soll auf ihn aufpassen. Später fragt Gott nach den Steinböcken, ein Gärtner bittet um ein Jahr Geduld, und bei Jesus wächst das Korn, während einer schläft.
 
-> **Gut zu wissen:** Hosea, Jesaja und die Offenbarung reden davon, dass Gott straft. Sie erklären nicht, warum heute Wälder brennen oder Flüsse über die Ufer treten, und wer darunter leidet, ist nicht schuld. Die Welt retten musst du auch nicht allein.
+> **Gut zu wissen:** Auch ganz am Schluss der Bibel steht ein Baum am Wasser (Offb 22,1–2). Wie aus dem Garten eine Stadt wird, zeigt der Lesepfad «Vom Garten zur Stadt».
 
 1. **Ein Garten mit Auftrag** (1Mo 2,8–15): Bäume, vier Flüsse, ein Land mit Gold: Der Garten Eden wird genau beschrieben. Dann setzt Gott den Menschen hinein, und zwar nicht nur zum Ausruhen. Gott setzt den Menschen in den Garten Eden. Welche zwei Aufgaben bekommt er? _Den Garten bebauen und auf ihn aufpassen._
-2. **Ein Meer voller Gewimmel** (Ps 104,10–30): Ein Lied über alles, was lebt, vom Wildesel bis zum Ungeheuer im Meer. Der Mensch kommt auch vor, aber nur als einer von vielen. In Psalm 104 bekommen alle ihr Revier. Wem gehören die Felsen? _Den Klippdachsen. Die Berge gehören den Steinböcken._
-3. **Das Land trauert** (Hos 4,1–3): Hosea zählt auf, was Menschen einander antun: lügen, stehlen, morden. Und dann leiden auch die, die nichts dafür können. Das Land trauert, sagt der Prophet Hosea. Welche Tiere verschwinden sogar? _Die Fische im Meer. Auch die wilden Tiere und die Vögel leiden._
-4. **Die Erde unter ihren Bewohnern** (Jes 24,4–5): Die Erde verwelkt, heisst es bei Jesaja, weil ihre Bewohner Gottes Gebote brechen. Das klingt nach heute, ist aber weit über zweitausend Jahre alt und erklärt den Klimawandel nicht. Die Erde verwelkt, heisst es bei Jesaja. Was haben ihre Bewohner gebrochen? _Den ewigen Bund mit Gott._
-5. **Die siebte Posaune** (Offb 11,15–18): Im letzten Buch der Bibel wird Gott als König gefeiert, und er hält Gericht. Gemeint sind wohl Mächte wie das grosse Babylon (Offb 19,2), nicht Kinder von heute. In der Offenbarung hält Gott Gericht. Wen will er vernichten? _Die, die die Erde vernichten._
-6. **Die Schöpfung stöhnt und wartet** (Röm 8,18–25): Paulus hört die ganze Welt stöhnen, wie bei einer Geburt. Das tut weh. Aber es heisst auch: Da kommt noch etwas. Paulus schreibt, die ganze Schöpfung warte und hoffe. Wovon soll sie frei werden? _Von der Vergänglichkeit. Sie soll frei werden wie Gottes Kinder._
+2. **Ein Meer voller Gewimmel** (Ps 104,10–30): Ein Lied über alles, was lebt, vom Wildesel bis zum Ungeheuer im Meer. Wenn die Löwen am Morgen schlafen gehen, geht der Mensch hinaus an die Arbeit. In Psalm 104 bekommen alle ihr Revier. Wem gehören die Felsen? _Den Klippdachsen. Die Berge gehören den Steinböcken._
+3. **Kennst du die Steinböcke?** (Hiob 38,39–39,12): Gott stellt Hiob lauter Fragen über wilde Tiere, um die sich kein Mensch kümmert. Wer füttert die jungen Raben? Und wer hat den Wildesel frei laufen lassen? Gott fragt Hiob nach den Tieren. Worüber lacht der Wildesel, der draussen in der Steppe lebt? _Über den Lärm der Stadt. Das Geschrei eines Antreibers hört er nicht._
+4. **Kümmel braucht einen Stock** (Jes 28,23–29): Ein Bauer pflügt nicht ohne Ende, und er behandelt nicht jede Pflanze gleich. Woher weiss er, was jede braucht? Von Gott, heisst es bei Jesaja. Beim Propheten Jesaja rollt über das Getreide ein Wagenrad. Womit holt der Bauer die feinen Körner aus dem Kümmel? _Mit einem Stock. Das Wagenrad lässt er nicht über den Kümmel rollen._
+5. **Noch ein Jahr, bitte** (Lk 13,6–9): Jesus erzählt von einem Feigenbaum, der seit drei Jahren keine Frucht trägt. Der Besitzer will ihn umhauen. Der Gärtner hat einen Vorschlag. Wie es ausgeht, steht nicht da. Ein Feigenbaum trägt drei Jahre lang keine Frucht und soll weg. Was will der Gärtner noch versuchen? _Rundherum umgraben und düngen. Ein Jahr soll der Baum noch bekommen._
+6. **Es wächst, und er schläft** (Mk 4,26–29): Jesus vergleicht Gottes Reich mit einem Feld: Einer sät, geht schlafen und steht wieder auf. Die Saat wächst, und er weiss nicht, wie. Jemand sät und geht schlafen, Nacht für Nacht. Wer bringt laut Jesus die Frucht hervor? _Die Erde, von selbst: zuerst den Halm, dann die Ähre, dann das Korn._
 
-- **Was meinst du?** Ist die Erde unsere Aufgabe, oder macht Gott am Ende alles gut? Einerseits: Unsere Aufgabe: Der Mensch soll den Garten bebauen und auf ihn aufpassen (1Mo 2,15). Andererseits: Gott macht es gut: Die Schöpfung wartet darauf, dass sie befreit wird (Röm 8,19–21).
-- **Mach was draus:** Sucht draussen das zäheste Stück Natur mitten im Beton, eine Pflanze in einer Ritze zum Beispiel, und gebt ihm einen Namen. Oder nur für dich: Setz dich zehn Minuten unter einen Baum und zähl, was sich bewegt.
+- **Was meinst du?** Was braucht ein Garten mehr: Arbeit oder Geduld? Einerseits: Arbeit: Der Gärtner will umgraben und düngen, damit der Feigenbaum doch noch trägt (Lk 13,8–9). Andererseits: Geduld: Einer sät und geht schlafen. Die Erde bringt die Frucht von selbst (Mk 4,26–28).
+- **Mach was draus:** Sucht draussen die zäheste Pflanze, zum Beispiel eine in einer Mauerritze, und gebt ihr einen Namen. Oder nur für dich: Leg eine Bohne auf feuchtes Papier und schau jeden Tag nach, was über Nacht geschehen ist.
 - **Zum Mitnehmen:** Wie zahlreich sind deine Werke, HERR! Sie alle hast du mit Weisheit gemacht. (ein Lied an Gott, Psalm 104, Ps 104,24)

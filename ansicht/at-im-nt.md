@@ -256,9 +256,10 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Wie Schafe zum Schlachten | Zitat | Psalm 44 klagt: Wir werden behandelt wie Schafe, die man schlachtet. Paulus zitiert das und sagt: Nichts kann uns von Gottes Liebe trennen. | Röm 8,35–39 | Ps 44,23 |
 | Leuchten wie Sterne | Anspielung | Daniel hört: Wer andere zum Guten führt, wird leuchten wie die Sterne. Jesus sagt: Die Gerechten werden leuchten wie die Sonne. Paulus schreibt der Gemeinde: Ihr leuchtet wie Lichter in der Welt. | Mt 13,43; Phil 2,15–16 | Dan 12,3 |
 | Die es nie gehört haben | Zitat | Bei Jesaja staunen Völker und Könige über Gottes Knecht, von dem sie noch nie gehört haben. Paulus zitiert das, weil er dorthin reisen will, wo noch niemand von Christus weiss. _Wer der Knecht bei Jesaja ist, wird verschieden gelesen. Die jüdische Auslegung sieht in ihm meist das Volk Israel. Das Neue Testament deutet ihn auf Jesus._ | Röm 15,20–21 | Jes 52,13–15 |
-| Fremde Sprachen | Zitat | Jesaja warnt: Weil das Volk nicht zuhört, wird Gott durch eine fremde Sprache zu ihm reden. Paulus zitiert das, als in Korinth viele in Sprachen reden, die niemand versteht. Er möchte, dass man im Gottesdienst versteht, was gesagt wird. _Bei Jesaja ist die fremde Sprache ein Zeichen des Gerichts._ | 1Kor 14,21–25 | Jes 28,11–12 |
+| Fremde Sprachen | Zitat | Jesaja warnt: Weil das Volk nicht zuhört, wird Gott durch eine fremde Sprache zu ihm reden. Paulus zitiert das, als in Korinth viele in Sprachen reden, die niemand versteht. Er möchte, dass man im Gottesdienst versteht, was gesagt wird. _Bei Jesaja ist die fremde Sprache ein Zeichen des Gerichts. Verbieten will Paulus das Reden in Sprachen nicht (1Kor 14,39)._ | 1Kor 14,21–25 | Jes 28,11–12 |
 | Gerade Wege | Anspielung | Die Sprüche raten: Mach den Weg für deine Füsse eben. Der Hebräerbrief sagt es müden Menschen: Geht auf geraden Wegen, damit gesund wird, was lahm ist. | Hebr 12,12–13 | Spr 4,26; Jes 26,7 |
 | Ein Nachfolger für Judas | Zitat | In zwei Psalmen wünscht ein Beter seinen Feinden: Ihr Platz soll leer bleiben, ein anderer soll ihr Amt bekommen. Petrus zitiert das nach dem Tod von Judas. Darum sucht die Gemeinde einen Nachfolger. | Apg 1,20–21 | Ps 69,26; Ps 109,8 |
+| Säen und ernten | Anspielung | Hosea sagt: Sie säen Wind und ernten Sturm. Paulus schreibt: Was ein Mensch sät, das wird er ernten. Darum sollen wir nicht müde werden, Gutes zu tun. Auch Jakobus redet so: Wer Frieden stiftet, sät etwas Gutes. | Gal 6,7–9; Jak 3,18 | Spr 11,18; Hos 8,7–9; Hos 10,12–13 |
 
 ## Neue Welt
 
@@ -303,12 +304,6 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Nur mit den Lippen | Zitat | Bei Jesaja klagt Gott: Dieses Volk ehrt mich mit den Lippen, aber sein Herz ist weit weg. Jesus zitiert das, als man ihn fragt, warum seine Jünger mit ungewaschenen Händen essen. _Es geht um einen frommen Brauch, nicht um Schmutz. Viele jüdische Familien waschen sich bis heute vor dem Brot die Hände und sprechen einen Segen. Jesaja und Jesus reden zu ihrem eigenen Volk._ | Mt 15,7–9; Mk 7,5–8 | Jes 29,13 |
 | Bileam | im Neuen Testament genannt | König Balak holt Bileam, damit er Israel verflucht. Unterwegs redet seine Eselin mit ihm. Der zweite Petrusbrief erinnert daran und nennt Bileam geldgierig, der Judasbrief auch. In der Offenbarung ist er ein schlechter Ratgeber. | 2Petr 2,15–16; Jud 11; Offb 2,14 | 4Mo 22,4–6; 4Mo 22,21–34; 4Mo 25,1–3 |
 | Der Hund und sein Erbrochenes | Zitat | Ein Hund kehrt zu dem zurück, was er erbrochen hat: So derb reden die Sprüche von jemandem, der seine Dummheit wiederholt. Der zweite Petrusbrief zitiert das für Menschen, die in ihr altes Leben zurückfallen. | 2Petr 2,20–22 | Spr 26,11 |
-
-## Entscheidung
-
-| Stichwort | Art | Worin der Bezug besteht | Neues Testament | Altes Testament |
-|---|---|---|---|---|
-| Säen und ernten | Anspielung | Hosea sagt: Sie säen Wind und ernten Sturm. Paulus schreibt: Was ein Mensch sät, das wird er ernten. Darum sollen wir nicht müde werden, Gutes zu tun. Auch Jakobus redet so: Wer Frieden stiftet, sät etwas Gutes. | Gal 6,7–9; Jak 3,18 | Spr 11,18; Hos 8,7–9; Hos 10,12–13 |
 
 ## Endzeit
 
@@ -373,7 +368,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | A-214 | Ein Bote bringt gute Nachricht. Was findet Jesaja an ihm besonders schön: die Stimme, die Füsse oder den Hut? | Die Füsse. Sie kommen über die Berge gelaufen. | Jes 52,7 |
 | A-233 | Am Schluss hat Hiob mehr Tiere als am Anfang. Wie viele Kamele sind es: 6, 60 oder 6000? | 6000. Dazu kommen 14 000 Schafe. | Hiob 42,12 |
 | A-235 | Elija wartet auf dem Berg Karmel auf Regen. Wo hat er dabei sein Gesicht: im Wind, im Gras oder zwischen den Knien? | Zwischen den Knien. Nach dem Regen muss sein Diener Ausschau halten. | 1Kön 18,42 |
-| A-241 | Bei welcher Arbeit soll man einem Ochsen das Maul nicht zubinden: beim Pflügen, beim Dreschen oder beim Singen? | Beim Dreschen. Paulus findet: Wer arbeitet, soll auch davon leben. | 5Mo 25,4 |
+| A-241 | Bei welcher Arbeit soll man einem Ochsen das Maul nicht zubinden: beim Pflügen, beim Dreschen oder beim Singen? | Beim Dreschen. So kann er zwischendurch von den Körnern fressen. | 5Mo 25,4 |
 | A-266 | Die neue Stadt in der Offenbarung hat zwölf Tore. Woraus ist jedes gemacht: aus einer Eiche, einer Perle oder einem Eisblock? | Aus einer einzigen Perle. | Offb 21,21 |
 | A-269 | Wie oft trägt der Baum des Lebens in der Offenbarung Früchte: einmal im Jahr, jeden Monat oder jeden Tag? | Jeden Monat, also zwölfmal. | Offb 22,2 |
 | A-290 | Eine Sau ist frisch gewaschen. Was macht sie im zweiten Petrusbrief als Nächstes: schlafen, fressen oder sich wieder im Dreck wälzen? | Sie wälzt sich wieder im Dreck. Das ist ein Sprichwort. | 2Petr 2,22 |

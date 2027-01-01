@@ -139,9 +139,9 @@ _Unsicher: Gilgal, Ai, Makkeda und Debir sind nicht sicher bestimmt. Auch die St
 | Gibeon | Jos 9,3–15 | Mit alten Schuhen und trockenem Brot tun die Leute von Gibeon so, als kämen sie von weit her. So bekommen sie Frieden. | 31.847, 35.183 (wahrscheinlich) |
 | Makkeda | Jos 10,16–26 | Fünf Könige verstecken sich in einer Höhle. Josua lässt sie herausholen und töten. | 31.535, 34.967 (unsicher) |
 | Lachisch | Jos 10,31–33 | Am zweiten Tag nimmt Israel die Stadt ein und tötet alle, die darin sind. Auch der König von Geser, der ihr helfen will, wird besiegt. | 31.565, 34.849 (wahrscheinlich) |
-| Hebron | Jos 10,36–37 | Israel erobert die Stadt und tötet die Menschen darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13). | 31.525, 35.102 (wahrscheinlich) |
+| Hebron | Jos 10,36–37 | Josua und ganz Israel erobern die Stadt und töten alle darin. Später bekommt Kaleb sie. Er ist fünfundachtzig und noch voller Kraft (Jos 14,10–13). | 31.525, 35.102 (wahrscheinlich) |
 | Debir | Jos 10,38–39 | Die letzte Stadt auf dem Zug durch den Süden. Auch hier bleibt niemand am Leben. Früher hiess sie Kirjat-Sefer, auf Deutsch «Buchstadt» (Jos 15,15). | 31.432, 35.015 (unsicher) |
-| Hazor | Jos 11,5–11 | Nach dem Sieg am Wasser von Merom erobert Israel die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt. | 33.018, 35.569 (wahrscheinlich) |
+| Hazor | Jos 11,5–11 | Nach dem Sieg am Wasser von Merom erobert Josua die mächtigste Stadt im Norden. Alle Menschen werden getötet, und die Stadt wird verbrannt. | 33.018, 35.569 (wahrscheinlich) |
 | Schilo | Jos 18,1–10 | Das heilige Zelt wird aufgestellt. Sieben Stämme warten noch auf ihr Land, und Josua verteilt es mit dem Los. | 32.056, 35.29 (wahrscheinlich) |
 | Sichem | Jos 24,24–27 | Das Volk verspricht, Gott zu dienen. Josua stellt einen grossen Stein auf, der alles gehört hat. | 32.214, 35.282 (wahrscheinlich) |
 
@@ -315,7 +315,7 @@ Ein Engel, eine Flucht, ein Fest ohne Wein, ein Kreuz: Maria ist von Anfang an d
 
 > **Gut zu wissen:** Herodes lässt in Betlehem alle kleinen Jungen töten (Mt 2,16–18). Da ist Jesus schon in Ägypten. Station 9 führt zum Kreuz.
 
-_Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander._
+_Unsicher: Wo Elisabet wohnt, sagt Lukas nur ungefähr: in einer Stadt im Bergland von Juda. Gezeigt ist der Ort der alten Überlieferung. Lukas und Matthäus erzählen den Anfang verschieden, hier stehen beide nacheinander. Ob die «Brüder» an der letzten Station Geschwister oder nahe Verwandte sind, verstehen die Kirchen verschieden._
 
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
@@ -370,11 +370,11 @@ _Unsicher: Wo Betsaida lag, ist nicht sicher. Wo Petrus starb, sagt die Bibel ni
 |---|---|---|---|
 | Betsaida | Joh 1,40–44 | Aus dieser Stadt kommen Simon und sein Bruder Andreas. Jesus gibt Simon einen neuen Namen: Petrus, der Fels. | 32.91, 35.631 (unsicher) |
 | Kafarnaum | Mk 1,16–31 | Am See lässt er sein Netz liegen und geht mit Jesus. In seinem Haus hat die Schwiegermutter Fieber. Jesus nimmt ihre Hand, und das Fieber ist weg. | 32.881, 35.575 (wahrscheinlich) |
-| Cäsarea Philippi | Mt 16,13–19 | Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Ich gebe dir die Schlüssel zum Himmelreich. | 33.249, 35.694 (wahrscheinlich) |
+| Cäsarea Philippi | Mt 16,13–19 | Er sagt zu Jesus: Du bist der Christus, der Gesalbte, der Sohn Gottes. Jesus antwortet: Du bist Petrus. Auf diesen Felsen baue ich meine Gemeinde. Ich gebe dir die Schlüssel zum Himmelreich. | 33.249, 35.694 (wahrscheinlich) |
 | Jerusalem | Lk 22,54–62 | Jesus ist verhaftet. Am Feuer im Hof wird Petrus dreimal erkannt, und dreimal streitet er es ab. Der Hahn kräht, und Petrus weint. | 31.777, 35.234 (wahrscheinlich) |
-| See Tiberias | Joh 21,1–17 | Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja. | 32.819, 35.59 (wahrscheinlich) |
+| See Tiberias | Joh 21,1–17 | Jesus ist gestorben und auferstanden. Nun macht er am Ufer Frühstück. Dreimal fragt er: Hast du mich lieb? Dreimal sagt Petrus Ja, und Jesus sagt: Weide meine Schafe. | 32.819, 35.59 (wahrscheinlich) |
 | Jerusalem | Apg 2,1–41 | An Pfingsten kommt der Heilige Geist, mit einem Brausen wie ein Sturm. Petrus steht auf und redet zu einer grossen Menge. Etwa dreitausend Menschen lassen sich taufen. | 31.777, 35.234 (wahrscheinlich) |
-| Samarien | Apg 8,14–20 | Er und Johannes beten, und die Getauften empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld. | 32.276, 35.195 (unsicher) |
+| Samarien | Apg 8,14–20 | Er und Johannes beten und legen den Getauften die Hände auf, und sie empfangen den Heiligen Geist. Ein Zauberer will das kaufen. Petrus sagt: Gottes Geschenk gibt es nicht für Geld. | 32.276, 35.195 (unsicher) |
 | Lydda | Apg 9,32–35 | Äneas ist seit acht Jahren gelähmt. Petrus sagt: Jesus Christus heilt dich. Steh auf und mach dein Bett. Und er steht auf. | 31.95, 34.9 (wahrscheinlich) |
 | Jafo | Apg 9,36–43 | Tabita ist gestorben. Weinend zeigen die Witwen Petrus die Kleider, die sie genäht hat. Petrus betet und sagt: Tabita, steh auf. Sie öffnet die Augen. | 32.054, 34.753 (wahrscheinlich) |
 | Jafo | Apg 10,9–16 | Auf dem Dach bekommt Petrus Hunger. Da sieht er ein Tuch voller Tiere vom Himmel kommen. Eine Stimme sagt: Was Gott rein macht, nenne nicht unrein. | 32.054, 34.753 (wahrscheinlich) |
@@ -519,15 +519,15 @@ Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte
 | Beerscheba | Juda | 2Kön 23,8 | Das südliche Ende von Juda, am Rand der Wüste | 31.245, 34.841 (wahrscheinlich) |
 | Lachisch | Juda | 2Kön 18,13–14 | Eine Festung. Sanherib, der König von Assyrien, erobert sie. | 31.565, 34.849 (wahrscheinlich) |
 | Ramot in Gilead | umkämpft | 1Kön 22,3 | Israel und Aram streiten um die Stadt. | 32.5, 36.015 (wahrscheinlich) |
-| Damaskus | Aram | 1Kön 15,18 | Hauptstadt | 33.511, 36.306 (wahrscheinlich) |
+| Damaskus | Aram | 1Kön 15,18 | Hauptstadt. Unsere Flüsse sind besser als alle Gewässer Israels, findet Naaman. Dann badet er doch im Jordan (2Kön 5,12–14). | 33.511, 36.306 (wahrscheinlich) |
 | Sidon | Phönizien | 1Kön 16,31 | Von hier kommt Isebel, die Frau von König Ahab. Ihr Vater ist König der Sidonier. | 33.561, 35.372 (wahrscheinlich) |
 | Rabba | Ammon | Am 1,14 | Hauptstadt der Ammoniter. Hier zeigte man das riesige Bett von König Og, ganz aus Eisen (5Mo 3,11). | 31.955, 35.934 (wahrscheinlich) |
-| Kir-Heres | Moab | 2Kön 3,25 | Wichtige Festung | 31.181, 35.701 (wahrscheinlich) |
+| Kir-Heres | Moab | 2Kön 3,25 | Alle Städte rundum sind niedergerissen, nur diese steht noch. Da kommen die Schleuderer. | 31.181, 35.701 (wahrscheinlich) |
 | Sela | Edom | 2Kön 14,7 | Der Name heisst «Fels». König Amazja von Juda erobert den Ort. | 30.781, 35.574 (unsicher) |
-| Gaza | Philister | Am 1,6 | Stadt an der Küste | 31.504, 34.464 (wahrscheinlich) |
-| Aschdod | Philister | Am 1,8 | Stadt an der Küste | 31.757, 34.658 (wahrscheinlich) |
-| Aschkelon | Philister | Am 1,8 | Stadt an der Küste | 31.664, 34.546 (wahrscheinlich) |
-| Ekron | Philister | Am 1,8 | Stadt im Hügelland | 31.777, 34.852 (wahrscheinlich) |
+| Gaza | Philister | Am 1,6 | Hier riss Simson einst mitten in der Nacht das Stadttor heraus und trug es auf einen Berg (Ri 16,3). | 31.504, 34.464 (wahrscheinlich) |
+| Aschdod | Philister | Am 1,8 | Hier stellte man einst Gottes Lade neben das Götterbild Dagon. Am Morgen lag Dagon auf dem Gesicht (1Sam 5,1–5). | 31.757, 34.658 (wahrscheinlich) |
+| Aschkelon | Philister | Am 1,8 | David trauerte einst um Saul und sang: Erzählt es nicht in den Strassen von Aschkelon (2Sam 1,20). | 31.664, 34.546 (wahrscheinlich) |
+| Ekron | Philister | Am 1,8 | König Ahasja fällt durch ein Gitter und wird krank. Er lässt hier den Gott Baal-Sebub fragen, ob er gesund wird (2Kön 1,2). | 31.777, 34.852 (wahrscheinlich) |
 
 ### Orte aus den späteren Briefen
 
@@ -536,7 +536,7 @@ Kein Weg: Ob Paulus nach seiner Gefangenschaft in Rom nochmals gereist ist, blei
 | Ort | Wer | Stelle | Bemerkung | Lage |
 |---|---|---|---|---|
 | Spanien | Plan | Röm 15,24 | Paulus möchte dorthin. Ob er hinkam, sagt die Bibel nicht. | 40.21, -4.35 (wahrscheinlich) |
-| Kreta | Titus | Tit 1,5 | Titus bleibt hier und sucht in jeder Stadt Leute, die die Gemeinde leiten. | 35.31, 24.893 (wahrscheinlich) |
+| Kreta | Titus | Tit 1,5 | Titus bleibt hier. In jeder Stadt soll er Älteste einsetzen, die die Gemeinde leiten. | 35.31, 24.893 (wahrscheinlich) |
 | Ephesus | Timotheus | 1Tim 1,3 | Timotheus bleibt hier, weil Paulus ihn darum bittet. | 37.939, 27.341 (wahrscheinlich) |
 | Makedonien | Paulus | 1Tim 1,3 | Paulus reist dorthin. | 40.638, 22.946 (wahrscheinlich) |
 | Troas | Karpus | 2Tim 4,13 | Hier liegen noch der Mantel des Paulus und seine Bücher. Timotheus soll sie mitbringen. | 39.752, 26.159 (wahrscheinlich) |
