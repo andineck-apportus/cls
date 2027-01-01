@@ -211,3 +211,13 @@ Entscheide, die beim Ausbau der Website ohne Rückfrage getroffen wurden, mit Be
 | 144 | Jesaja, Hesekiel, Daniel, Hosea und Joel übernommen, 115 eigene Stellen am neuen Wortlaut berichtigt. Weitere Wörter sind unter «Hier lesen» kurz erklärt, etwa «Zion», «Satrapen» oder «Lo-Ruhama» (`WORTE` in `werkzeug/bibeltext.py`). `werkzeug/gegenlesen.py` stellt zusammen, was bei neuen Büchern zu lesen ist. | Regel 69. Der Ablauf wiederholt sich bei jedem Buch. |
 | 145 | Stadt und Reich heissen überall «Babylon», «Babel» steht nur beim Turm (1. Mose 10 und 11). | So hält es Level Bible. Bisher stand beides nebeneinander. |
 | 146 | Jeremia übernommen, 33 eigene Stellen berichtigt. Auch die Sammlungen (Altes Testament im Neuen, Ämter, Personen) sind für die sechs Prophetenbücher gegengelesen, 33 Stellen berichtigt. Wo das Neue Testament anders zitiert, steht beim Propheten dessen Wortlaut. | «Tod, wo sind deine Seuchen?» fragt erst Paulus. Bei Hosea sagt Gott: «Ich werde deine Seuchen sein.» |
+
+## 2027-01-01: Die ganze Bibel aus Level Bible
+
+**Auftrag:** Nr. 140. Level Bible hat jetzt alle 66 Bücher, die letzten neun waren Klagelieder, Amos, Micha, Nahum, Habakuk, Zefanja, Haggai, Sacharja und Maleachi.
+
+| Nr. | Entscheid | Warum |
+|---|---|---|
+| 147 | Die letzten neun Bücher übernommen, 54 eigene Stellen dazu berichtigt und 14 Wörter neu erklärt, etwa «Wermut», «Efa» oder «Löser». | Regel 69, Ablauf wie bei Nr. 144. Bei Micha 6,8 heisst es «Treue», nicht «Güte», und Habakuk 3,17 sagt «auch wenn», nicht «es ist so». |
+| 148 | Alle Verse zum Mitnehmen ab 6 Jahren folgen Level Bible, 362 sind neu gekürzt (führt Nr. 141 aus). Dieselben Wörter dürfen anders stehen, wenn sonst kein ganzer Satz bleibt. Jedes fremde Wort ist ein Fehler in `pruefen.py`. | Vers und Fenster sagen jetzt dasselbe. Die Prüfung hält es so, auch wenn Level Bible einen Vers verbessert. |
+| 149 | Auch Zitate in Titeln, Hinweisen, Rätseln und Karten folgen Level Bible (erweitert Regel 69). Hiob 19,25 heisst «Mein Löser lebt», der bekannte Satz mit «Erlöser» steht unter «Heute». | Wer ein Zitat antippt, liest sonst andere Worte. Den bekannten Satz soll man trotzdem wiederfinden. |

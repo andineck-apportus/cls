@@ -10,7 +10,7 @@ Jede Bibelstelle ist ein Link. Wer sie antippt, liest den Text in einem Fenster 
 | **Wer mehr lesen will** | «Ganzes Kapitel», die Stelle ist darin hervorgehoben. Lange Stellen kommen in Teilen («Weiterlesen») |
 | **Wer mehr wissen will** | ein leiser Link «Hintergrund und Urtext in Level Bible». Urtext und Erklärungen bauen wir hier nicht nach |
 | **Quelle** | «Level Bible, nah am Urtext übersetzt. Fassung vom 28.12.2026.» |
-| **Buch noch nicht übersetzt** | ein Satz dazu und ein Knopf zur Lutherbibel auf bibleserver.com |
+| **Vers fehlt** | Seit dem 1.1.2027 sind alle 66 Bücher übersetzt. Nur wo ein Vers in Level Bible fehlt, stehen ein Satz dazu und ein Knopf zur Lutherbibel auf bibleserver.com |
 
 Ohne JavaScript, mit gedrückter Ctrl- oder Cmd-Taste und wenn Level Bible nicht erreichbar ist, führt derselbe Link direkt zu Level Bible oder zur Lutherbibel.
 
@@ -57,12 +57,12 @@ Ein Link sieht so aus:
 
 ## Neue Bücher und neue Fassungen
 
-Alles, was Level Bible neu übersetzt oder verbessert, übernehmen wir, immer und ohne Rückfrage (Entscheid 140). Das Fenster zeigt es von selbst. Der Text unter «Hier lesen», die Links, die ohne Fenster noch zur Lutherbibel führen, und die Angabe unter «Über uns», wie viele Bücher übersetzt sind, ändern sich mit dem nächsten Bauen. Von Hand ist nichts anzupassen, auch nicht, wenn die ganze Bibel da ist. Den neusten Stand holen:
+Alles, was Level Bible neu übersetzt oder verbessert, übernehmen wir, immer und ohne Rückfrage (Entscheid 140). Das Fenster zeigt es von selbst. Der Text unter «Hier lesen» ändert sich mit dem nächsten Bauen. Neue Bücher kommen keine mehr dazu, seit dem 1.1.2027 ist die Bibel vollständig. Verbesserte Fassungen kommen weiterhin. Den neusten Stand holen:
 
 ```bash
 python3 -B werkzeug/levelbible.py
 ```
 
-Dann wie immer bauen, prüfen, pushen und die Vorschau aktualisieren ([AGENTS.md](../AGENTS.md#arbeiten)). Ein paar der neuen Abschnitte im Browser lesen. Fragen, Antworten, Zitate und Verse zum Mitnehmen sind eigene Texte und kommen nicht von selbst mit. Eine andere Instanz liest die betroffenen Texte gegen den neuen Bibeltext (Regel 69 in [PRUEFUNG.md](PRUEFUNG.md)). Was dazugehört, stellt `python3 -B werkzeug/gegenlesen.py ISA DAN` mit dem Bibeltext zusammen, `python3 -B werkzeug/merkverse.py` zeigt Abweichungen. Wörter, die fast niemand kennt, erklärt `WORTE` in `werkzeug/bibeltext.py` unter dem Text.
+Dann wie immer bauen, prüfen, pushen und die Vorschau aktualisieren ([AGENTS.md](../AGENTS.md#arbeiten)). Ein paar der neuen Abschnitte im Browser lesen. Fragen, Antworten, Zitate und Verse zum Mitnehmen sind eigene Texte und kommen nicht von selbst mit. Eine andere Instanz liest die betroffenen Texte gegen den neuen Bibeltext (Regel 69 in [PRUEFUNG.md](PRUEFUNG.md)). Was dazugehört, stellt `python3 -B werkzeug/gegenlesen.py ISA DAN` mit dem Bibeltext zusammen. `python3 -B werkzeug/merkverse.py` zeigt Zitate, die abweichen. Passt ein Vers zum Mitnehmen nicht mehr zum neuen Wortlaut, meldet das `pruefen.py` als Fehler. Wörter, die fast niemand kennt, erklärt `WORTE` in `werkzeug/bibeltext.py` unter dem Text.
 
 In welchem Fall «der HERR» steht, pflegt Level Bible, Vers für Vers. Fällt ein Fehler auf, wird er dort berichtigt.

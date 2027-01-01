@@ -172,7 +172,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 23. **Keine Schulwörter und keine Schulaufgaben.** Nichts notieren, tabellieren, unterstreichen. Reden, spielen, ausprobieren, still sein. Gern zwei Vorschläge zur Wahl.
 24. **Nichts wird gezählt oder belohnt.** Keine Punkte, Serien, Abzeichen, kein «lernt».
 25. **Eine Frage ist ein Rätsel, kein Test.** Sie macht neugierig, ihre Antwort steht im Text, und danebenliegen ist lustig.
-26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Ab 6 Jahren steht er im Wortlaut von Level Bible, gekürzt, aber nicht umformuliert. Wo das Buch dort noch fehlt, und für Kleinere, ist er eine eigene Übertragung aus dem Urtext.
+26. **Ein Vers zum Mitnehmen** stimmt auch, wenn er allein steht: nicht aus dem Zusammenhang gerissen, keine Drohung, kein Druck, kein Versprechen, das der Text nicht gibt. Ab 6 Jahren steht er im Wortlaut von Level Bible, gekürzt, aber nicht umformuliert. Wo das Kürzen es verlangt, dürfen dieselben Wörter anders stehen, damit ein ganzer Satz bleibt. Nur «Jah» heisst im Vers «der HERR». Wird ein Vers so zu schwer, nehmen wir einen anderen aus demselben Abschnitt. Für Kleinere ist er eine eigene Übertragung aus dem Urtext. `werkzeug/pruefen.py` meldet jedes Wort, das im Bibelvers nicht steht.
 27. **Mehr dazu statt Belegstellen.** Jede weitere Stelle ist ein Sinnabschnitt und sagt in einem Satz, was dort steht.
 28. **Abwechslung in jeder Reihe.** Fragen, die man tippen kann, wechseln mit Zitaten («Wer sagt das?») und W-Fragen, nie dreimal nacheinander dieselbe Form. Dieselbe Art Anregung kommt höchstens zweimal vor, dasselbe Zeichen nur in jedem dritten Abschnitt. Höchstens jede dritte Anregung endet mit einer Frage.
 29. **Zuerst der Schatz im Text.** Ein Ding, ein Geräusch oder ein Satz aus den Versen wird zum Spiel, nicht eine beliebige Bastelidee.
@@ -215,7 +215,7 @@ Am 27.12.2026 haben die drei Rollen alle Texte gelesen. Was mehrmals vorkam, gil
 66. **Eine Rückmeldung ist ein Vorschlag.** Was Mitlesende schreiben, wird nachgeschlagen und an diesen Regeln gemessen, dann umgesetzt oder mit Grund abgelehnt ([MITLESEN.md](MITLESEN.md)).
 67. **Niemand weiss, wann jemand liest.** Kein Text sagt «heute Abend» oder «heute Morgen». «Am Abend» steht nur, wo es um den Abend geht («Geht an einem klaren Abend vor die Tür»), oder mit einem Wenn («Lest ihr am Abend, …»). `pruefen.py` meldet Verstösse.
 68. **Jede Bibelstelle lässt sich antippen.** Sie öffnet den Text auf der Seite ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Aus dem Satz geht hervor, welches Buch gemeint ist.
-69. **Dieselben Worte wie im Text daneben.** Zitate und Schlüsselwörter in Frage, Antwort und Inhalt heissen wie in Level Bible, denn der Text steht auf derselben Seite. Nach jeder Übernahme liest eine andere Instanz die Abschnitte mit neuem Text gegen. `werkzeug/merkverse.py` zeigt Zitate, die abweichen.
+69. **Dieselben Worte wie im Text daneben.** Zitate und Schlüsselwörter heissen wie in Level Bible, denn der Text steht auf derselben Seite oder öffnet sich im Fenster. Das gilt für Frage, Antwort und Inhalt ebenso wie für Titel, Hinweise und Rätsel. Ist eine andere Fassung bekannt («Ich weiss, dass mein Erlöser lebt»), steht dabei, woher man sie kennt. Nach jeder Übernahme liest eine andere Instanz die Abschnitte mit neuem Text gegen. `werkzeug/merkverse.py` zeigt Zitate, die abweichen.
 
 ## Ergebnis der ersten Prüfung
 

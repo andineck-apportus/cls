@@ -177,7 +177,7 @@ Nehemia serviert dem Perserkönig den Wein. Er hört, dass Jerusalems Mauer in T
 - **Für wen:** Nehemia erzählt selbst, was er erlebt hat.
 - **Hier anfangen:** Nehemia bittet den König (Alter 7): Der König fragt: Was willst du? Nehemia hat Angst und antwortet trotzdem.
 - **Hinweis:** Namenslisten darf man überfliegen. In Kapitel 13 geht Nehemia hart gegen Ehen mit ausländischen Frauen vor, sogar mit Schlägen.
-- **Rätsel (mittel):** «Springt ein Fuchs hinauf, reisst er sie ein!», spottet einer über meine Baustelle. Nach 52 Tagen steht die Stadtmauer trotzdem. (Neh 3,35; Neh 6,15)
+- **Rätsel (mittel):** «Wenn ein Fuchs hinaufsteigt, reisst er ihre Mauer aus Steinen ein!», spottet einer über meine Baustelle. Nach 52 Tagen steht die Stadtmauer trotzdem. (Neh 3,35; Neh 6,15)
 
 ## Ester
 
@@ -221,7 +221,7 @@ Kurze Sprüche für den Alltag: über Faule und Fleissige, Reden und Schweigen, 
 - **Für wen:** Ein Vater rät seinem Sohn, eine Mutter ihrem. Vieles trägt Salomos Namen.
 - **Hier anfangen:** Die Ameise (Alter 11): Ein winziges Tier zeigt einem Langschläfer, wie man es macht.
 - **Hinweis:** Einige Sprüche raten, Kinder mit der Rute zu strafen (Kapitel 13 und 23). Schläge schaden. Kein Kind muss sie aushalten, jedes darf Hilfe holen.
-- **Rätsel (leicht):** In mir jammert ein Fauler: «Draussen ist ein Löwe!» Dann dreht er sich im Bett wie eine Tür in der Angel. (Spr 26,13–14)
+- **Rätsel (leicht):** In mir jammert ein Fauler: «Ein Löwe ist auf dem Weg!» Dann dreht er sich im Bett wie eine Tür in der Angel. (Spr 26,13–14)
 
 ## Prediger
 
@@ -231,7 +231,7 @@ Ein Nachdenklicher hat alles probiert: Arbeit, Reichtum, Vergnügen. Alles verwe
 
 - **Für wen:** Ein Lehrer spricht. Das Buch nennt ihn Sohn Davids, König in Jerusalem.
 - **Hier anfangen:** Alles hat seine Zeit (Alter 15): Weinen und lachen, pflanzen und ausreissen: Für alles gibt es eine Zeit.
-- **Hinweis:** Die Überlieferung denkt an Salomo, sein Name steht nicht da. Manches klingt sehr dunkel: «Ich hasste das Leben» (Kapitel 2). Dabei bleibt er nicht stehen.
+- **Hinweis:** Die Überlieferung denkt an Salomo, sein Name steht nicht da. Manches klingt sehr dunkel: «Da hasste ich das Leben» (Kapitel 2). Dabei bleibt er nicht stehen.
 - **Rätsel (mittel):** Im Urtext heisst mein Lieblingswort «Hauch». Und ich finde: Ein lebendiger Hund ist besser dran als ein toter Löwe. (Pred 1,2; Pred 9,4)
 
 ## Hoheslied
@@ -243,7 +243,7 @@ Lieder von zwei Verliebten. Sie suchen einander, vermissen einander und bewunder
 - **Für wen:** Eine Frau und ein Mann reden miteinander, dazwischen die Töchter Jerusalems.
 - **Hier anfangen:** Zwei, die sich lieben (Alter 15): Er springt über die Berge und schaut durchs Gitter ins Fenster.
 - **Hinweis:** Juden und Christen lesen es auch als Lied über Gott und sein Volk. Manche Verse sind zärtlich und körperlich. Ob Salomo es schrieb, ist offen.
-- **Rätsel (mittel):** «Deine Zähne sind wie frisch gewaschene Schafe, deine Haare wie eine Ziegenherde.» Bei mir sind das Komplimente. (Hld 4,1–2)
+- **Rätsel (mittel):** «Deine Zähne sind wie eine Herde geschorener Schafe», «dein Haar ist wie eine Herde Ziegen». Bei mir sind das Komplimente. (Hld 4,1–2)
 
 ## Jesaja
 
@@ -274,7 +274,7 @@ _Lieder und Gebete_ · `B-LAM`
 Jerusalem ist zerstört, und fünf Lieder weinen darum. Mitten im Dunkel steht: Gottes Erbarmen ist jeden Morgen neu.
 
 - **Für wen:** Kein Name steht dabei. Menschen klagen Gott ihr Leid.
-- **Hier anfangen:** Klagelieder: Die Stadt sitzt einsam (Alter 14): Erst ist alles leer und still. Dann, in der Mitte, kommt Hoffnung.
+- **Hier anfangen:** Klagelieder: Die Stadt sitzt allein (Alter 14): Erst ist alles leer und still. Dann, in der Mitte, kommt Hoffnung.
 - **Hinweis:** Die Überlieferung denkt an Jeremia, das Buch nennt niemanden. Sehr schwer sind Kapitel 2 und 4: In der Stadt verhungern Kinder, und Schlimmeres geschieht (Klgl 4,10).
 - **Rätsel (mittel):** Ich bestehe aus fünf traurigen Liedern. Vier haben 22 Verse, so viele, wie das hebräische Alphabet Buchstaben hat. Das mittlere hat dreimal so viele. (Klgl 1,22; Klgl 2,22; Klgl 3,66; Klgl 4,22; Klgl 5,22)
 
@@ -384,7 +384,7 @@ _Propheten_ · `B-HAB`
 Habakuk beschwert sich bei Gott: Warum siehst du dem Unrecht zu? Er wartet auf Antwort und findet am Ende zum Jubeln.
 
 - **Für wen:** Ein Prophet streitet mit Gott, und Gott antwortet ihm.
-- **Hier anfangen:** Habakuk fragt: Wie lange noch? (Alter 14): Einer fragt Gott genau das, was sich viele nicht zu fragen trauen.
+- **Hier anfangen:** Habakuk fragt: Wie lange schon? (Alter 14): Einer fragt Gott genau das, was sich viele nicht zu fragen trauen.
 - **Hinweis:** Wann Habakuk lebte, steht nicht da. Er redet von den Chaldäern, den Herren von Babylon.
 - **Rätsel (knifflig):** Keine Feigen, keine Trauben, kein Schaf im Stall und kein Rind. Trotzdem wird in meinem letzten Kapitel gejubelt. (Hab 3,17–18)
 
@@ -425,7 +425,7 @@ Sacharja sieht nachts seltsame Bilder von Pferden, Hörnern und einem Leuchter. 
 
 _Propheten_ · `B-MAL`
 
-Gott und sein Volk im Streitgespräch. Er sagt: Ich habe euch lieb. Sie fragen zurück: Woran merken wir das?
+Gott und sein Volk im Streitgespräch. Er sagt: Ich habe euch geliebt. Sie fragen zurück: Womit denn?
 
 - **Für wen:** Gott redet durch Maleachi zu Israel.
 - **Hier anfangen:** Ein Streit voller Rückfragen (Alter 15): Das Volk fragt frech zurück, und Gott weicht nicht aus.
@@ -473,7 +473,7 @@ Gottes Wort wird Mensch. Jesus sagt, wer er ist: Brot, Licht, guter Hirte. Nach 
 
 - **Für wen:** «Damit ihr glaubt», steht in Kapitel 20 als Grund fürs Schreiben.
 - **Hier anfangen:** Die Frau am Brunnen (Alter 8): Ein Mann mit Durst, eine Frau mit Krug und ein überraschendes Gespräch.
-- **Hinweis:** Im Text steht nur «der Jünger, den Jesus liebte», die Überlieferung nennt Johannes. «Die Juden» meint hier oft führende Leute in Jerusalem.
+- **Hinweis:** Im Text heisst er nur der Jünger, «den Jesus liebte», die Überlieferung nennt Johannes. «Die Juden» meint hier oft führende Leute in Jerusalem.
 - **Rätsel (leicht):** Nur bei mir zählt jemand nach: 153 grosse Fische im Netz. Und auf einer Hochzeit wird Wasser zu Wein. (Joh 2,9; Joh 21,11)
 
 ## Apostelgeschichte
@@ -529,7 +529,7 @@ Paulus ist aufgebracht. Müssen Nichtjuden zuerst Israels Gesetz übernehmen? Ne
 - **Für wen:** Paulus schreibt an mehrere Gemeinden in Galatien.
 - **Hier anfangen:** Galater: Paulus erzählt aus seinem Leben (Alter 12): Paulus sagt Petrus vor allen Leuten die Meinung. Worüber streiten die zwei?
 - **Hinweis:** Paulus schreibt sehr scharf. Er ist selbst Jude; gestritten wird darum, was für Christen aus anderen Völkern gilt.
-- **Rätsel (knifflig):** Am Schluss nimmt Paulus bei mir selbst die Feder: «Seht, mit wie grossen Buchstaben ich euch schreibe!» (Gal 6,11)
+- **Rätsel (knifflig):** Am Schluss nimmt Paulus bei mir selbst die Feder: «Seht, mit was für grossen Buchstaben ich euch mit eigener Hand schreibe!» (Gal 6,11)
 
 ## Epheser
 
@@ -562,7 +562,7 @@ In Jesus hält alles zusammen, heisst es am Anfang. Darum soll euch niemand wege
 - **Für wen:** Paulus und Timotheus schreiben an Christen, die Paulus nie gesehen haben.
 - **Hier anfangen:** Kolosser: Bild des unsichtbaren Gottes (Alter 12): Wie sieht ein Gott aus, den niemand sehen kann? Paulus hat eine Antwort.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten. Kapitel 3 verlangt von Frauen und Sklaven, sich unterzuordnen, und von Männern Liebe.
-- **Rätsel (knifflig):** «Nicht anfassen! Nicht probieren! Nicht berühren!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben? (Kol 2,20–21)
+- **Rätsel (knifflig):** «Fass das nicht an, koste das nicht, berühre das nicht!» Paulus fragt in mir: Warum lasst ihr euch so etwas vorschreiben? (Kol 2,20–21)
 
 ## 1. Thessalonicher
 
@@ -606,7 +606,7 @@ Es klingt wie ein Abschied: Paulus ist gefangen, fast alle sind weg, sein Lauf i
 - **Für wen:** Paulus schreibt aus der Haft an Timotheus, sein geliebtes Kind.
 - **Hier anfangen:** Letzte Bitten aus dem Gefängnis (Alter 15): Einsam und gefangen verzeiht Paulus denen, die ihn im Stich gelassen haben.
 - **Hinweis:** Ob Paulus selbst schrieb, ist umstritten.
-- **Rätsel (mittel):** «Beeil dich und komm noch vor dem Winter!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann. (2Tim 1,2; 2Tim 1,8; 2Tim 4,21)
+- **Rätsel (mittel):** «Beeile dich, vor dem Winter zu kommen!», drängt in mir ein Gefangener. Ich bin der zweite Brief an denselben jungen Mann. (2Tim 1,2; 2Tim 1,8; 2Tim 4,21)
 
 ## Titus
 

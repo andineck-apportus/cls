@@ -946,7 +946,7 @@
    "gruppe": "Wer Jesus ist",
    "titel": "Der König auf dem Esel",
    "art": "Zitat",
-   "erklaerung": "Sacharja ruft Jerusalem zu: Freu dich, dein König kommt und reitet auf einem Esel! Matthäus und Johannes zitieren das, als Jesus nach Jerusalem reitet.",
+   "erklaerung": "Sacharja ruft Jerusalem zu: Juble, dein König kommt und reitet auf einem Esel! Matthäus und Johannes zitieren das, als Jesus nach Jerusalem reitet.",
    "nt": [
     {
      "text": "Mt 21,4–9",
@@ -2795,7 +2795,7 @@
    "gruppe": "Kreuz und Tod",
    "titel": "Den sie durchbohrt haben",
    "art": "Zitat",
-   "erklaerung": "Bei Sacharja schaut das Volk voll Trauer auf einen, der durchbohrt wurde. Johannes zitiert das, als ein Soldat Jesus in die Seite sticht.",
+   "erklaerung": "Bei Sacharja sagt Gott: Sie blicken auf mich, den sie durchbohrt haben. Johannes zitiert das, als ein Soldat Jesus in die Seite sticht.",
    "nt": [
     {
      "text": "Joh 19,34",
@@ -3145,9 +3145,9 @@
   {
    "id": "A-170",
    "gruppe": "Reich ohne Ende",
-   "titel": "Davids verfallene Hütte",
+   "titel": "Davids zerfallende Hütte",
    "art": "Zitat",
-   "erklaerung": "Bei Amos verspricht Gott, Davids verfallene Hütte wieder aufzurichten. Jakobus zitiert das und sagt: Gott holt sich auch aus den anderen Völkern Menschen.",
+   "erklaerung": "Bei Amos verspricht Gott, Davids zerfallende Hütte wieder aufzurichten. Jakobus zitiert das und sagt: Gott holt sich auch aus den anderen Völkern Menschen.",
    "nt": [
     {
      "text": "Apg 15,14–18",
@@ -3533,7 +3533,7 @@
      "usfm": "PSA.4.4"
     }
    ],
-   "hinweis": "Der Epheserbrief folgt der griechischen Fassung. Im Hebräischen steht: «Bebt und sündigt nicht»."
+   "hinweis": "Der Epheserbrief folgt der griechischen Fassung. Im Hebräischen steht: «Zittert und sündigt nicht»."
   },
   {
    "id": "A-203",
@@ -3670,7 +3670,7 @@
    "gruppe": "Leben der Gemeinde",
    "titel": "Aus Glauben leben",
    "art": "Zitat",
-   "erklaerung": "Habakuk wartet auf Gottes Antwort und hört: Der Gerechte wird durch seinen Glauben leben. Paulus sagt damit: Vor Gott zählt der Glaube. Der Hebräerbrief macht damit Mut, nicht aufzugeben.",
+   "erklaerung": "Habakuk hört von Gott: Der Gerechte wird durch seine Zuverlässigkeit leben. Paulus sagt damit: Vor Gott zählt der Glaube. Der Hebräerbrief macht damit Mut, nicht aufzugeben.",
    "nt": [
     {
      "text": "Röm 1,17",
@@ -3691,7 +3691,7 @@
      "usfm": "HAB.2.4"
     }
    ],
-   "hinweis": "Das hebräische Wort kann auch «Treue» heissen."
+   "hinweis": "Das hebräische Wort kann auch «Glaube» heissen."
   },
   {
    "id": "A-211",
@@ -3711,7 +3711,7 @@
      "usfm": "PRO.11.31"
     }
    ],
-   "hinweis": "Der Petrusbrief folgt der griechischen Fassung: «Der Gerechte wird knapp gerettet.» Im Hebräischen steht: «Dem Gerechten wird auf der Erde vergolten.»"
+   "hinweis": "Der Petrusbrief folgt der griechischen Fassung: Der Gerechte wird «nur mit Mühe gerettet». Im Hebräischen steht: «Dem Gerechten wird auf der Erde vergolten.»"
   },
   {
    "id": "A-212",
@@ -5043,7 +5043,7 @@
    "gruppe": "Mächte",
    "titel": "Der Ankläger",
    "art": "Anspielung",
-   "erklaerung": "Sacharja sieht, wie der Satan den Hohepriester Jeschua anklagt. Das hebräische Wort Satan heisst Ankläger. Gott weist ihn zurück. In der Offenbarung ruft eine Stimme: Der Ankläger ist gestürzt!",
+   "erklaerung": "Sacharja sieht, wie der Satan den Hohepriester Josua anklagt. Das hebräische Wort Satan heisst Ankläger. Gott weist ihn zurecht. In der Offenbarung ruft eine Stimme: Der Ankläger ist gestürzt!",
    "nt": [
     {
      "text": "Offb 12,10–11",
@@ -5056,7 +5056,7 @@
      "usfm": "ZEC.3.1-ZEC.3.4"
     }
    ],
-   "frage": "Sacharja sieht den Hohepriester Jeschua vor einem Engel stehen. Was hat er an: eine Rüstung, schmutzige Kleider oder eine Krone?",
+   "frage": "Sacharja sieht den Hohepriester Josua vor einem Engel stehen. Was hat er an: eine Rüstung, schmutzige Kleider oder eine Krone?",
    "antwort": "Schmutzige Kleider. Gleich darauf bekommt er festliche.",
    "fragestelle": {
     "text": "Sach 3,3–4",

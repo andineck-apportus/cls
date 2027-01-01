@@ -16,7 +16,7 @@
    ],
    "unsicher": "Wo Ur, Salem und Morija liegen, ist umstritten. Gezeigt ist die verbreitetste Annahme. Dass Morija in Jerusalem liegt, steht in 2Chr 3,1.",
    "hinweis": "Bei Morija soll Abraham seinen Sohn opfern (1Mo 22,1–14). Gottes Engel hält ihn auf, und Isaak lebt. Fragt ein Kind, ob ihr das auch tun würdet, braucht es ein klares Nein. Schwer zu verstehen bleibt es, auch für Erwachsene.",
-   "frage": "«Ich bringe euch einen Bissen Brot», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich?",
+   "frage": "«Ich will ein Stück Brot holen», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich?",
    "antwort": "Frische Brote, ein zartes Kalb, Rahm und Milch.",
    "fragestelle": {
     "text": "1Mo 18,5–8",
@@ -45,7 +45,7 @@
       "text": "1Mo 12,1–5",
       "usfm": "GEN.12.1-GEN.12.5"
      },
-     "text": "«Geh in das Land, das ich dir zeigen werde», sagt Gott. Abram ist 75 Jahre alt und geht los."
+     "text": "Geh «in das Land, das ich dir zeigen werde», sagt Gott. Abram ist 75 Jahre alt und geht los."
     },
     {
      "ort": "Sichem",
@@ -1106,7 +1106,7 @@
    "unsicher": "Rama, Nob und Ziklag sind nicht sicher bestimmt. Auch die Höhle von Adullam kennt man nicht genau.",
    "hinweis": "Unterwegs werden viele Menschen getötet, auch von David (1Sam 27,9). Am Ende nimmt sich König Saul in der verlorenen Schlacht das Leben (1Sam 31,4).",
    "frage": "Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört?",
-   "antwort": "Dem Riesen Goliat. David hat ihn besiegt. «So eines gibt es nicht noch einmal», sagt er.",
+   "antwort": "Dem Riesen Goliat. David hat ihn besiegt. «Es gibt keines wie dieses», sagt er.",
    "fragestelle": {
     "text": "1Sam 21,9–10",
     "usfm": "1SA.21.8-1SA.21.9"
@@ -1528,7 +1528,7 @@
    ],
    "unsicher": "Tarschisch sucht man meist im Süden von Spanien. Wo der Fisch Jona an Land bringt, sagt der Text nicht.",
    "hinweis": "Am Schluss ist Jona so wütend, dass er lieber sterben möchte (Jona 4,3). Gott redet mit ihm.",
-   "frage": "«Werft mich ins Meer, dann wird es still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst?",
+   "frage": "«Werft mich ins Meer, dann wird das Meer still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst?",
    "antwort": "Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein.",
    "fragestelle": {
     "text": "Jona 1,12–15",
@@ -2084,7 +2084,7 @@
       "text": "Mk 8,27–30",
       "usfm": "MRK.8.27-MRK.8.30"
      },
-     "text": "«Wer bin ich für euch?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen."
+     "text": "«Wer, sagt ihr, sei ich?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen."
     },
     {
      "ort": "Jericho",
@@ -3324,7 +3324,7 @@
       "usfm": "2KI.23.8"
      },
      "wer": "Juda",
-     "text": "Das nördliche Ende von Juda. «Von Geba bis Beerscheba» heisst: im ganzen Land."
+     "text": "Das nördliche Ende von Juda. Von Geba bis Beerscheba, das heisst: im ganzen Land."
     },
     {
      "ort": "Beerscheba",

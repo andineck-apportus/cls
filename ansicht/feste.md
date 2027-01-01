@@ -75,7 +75,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 
 - **Wann:** Der erste Tag im siebten Monat (September/Oktober) (3Mo 23,24; 4Mo 29,1)
 - **Was:** Ein Ruhetag mit Hörnerschall und Opfern (3Mo 23,24–25; 4Mo 29,1–6)
-- **Wozu:** Der Text nennt keinen Grund, nur «Gedenken mit Hörnerschall». (3Mo 23,24)
+- **Wozu:** Der Text nennt keinen Grund, nur «ein Gedenken mit lautem Hornschall». (3Mo 23,24)
 - **Heute:** An Rosch Haschana, dem jüdischen Neujahr, ertönt in der Synagoge das Schofar, ein Widderhorn. Daheim gibt es Apfelschnitze mit Honig, für ein süsses Jahr.
 - **Hinweis:** Neujahr (Rosch Haschana) heisst der Tag erst später.
 

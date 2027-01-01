@@ -2,7 +2,7 @@
 import json, pathlib, re, sys
 sys.dont_write_bytecode = True
 W = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(W / 'werkzeug'))
-import ansicht, bibeltext as BT, website as WEB
+import ansicht, bibeltext as BT, merkverse as MV, website as WEB
 BUCH = json.loads((W / 'werkzeug/verse.json').read_text(encoding='utf-8')); NT = set(list(BUCH)[39:]); fehler = []; ids = set(); zahl = 0
 def f(wo, was): fehler.append(f'{wo}: {was}')
 KONTEXT = {'inhalt': (8, 42), 'damals': (10, 52), 'heute': (10, 48), 'anregung': (8, 48)}   # Texte je Abschnitt im Leseplan, mit erlaubter Zahl der Wörter
@@ -123,7 +123,7 @@ def raetsel(wo, x, eigene):
 def mitnehmen(wo, m, bis):
     if m['stelle']['usfm'] == 'JHN.3.16': bis = 26  # nur ganz: ohne «ewiges Leben» wäre der Vers unvollständig (docs/ENTSCHEIDE.md, 24)
     if not 2 <= len(m['text'].split()) <= bis: f(wo, f"Vers zum Mitnehmen: {len(m['text'].split())} Wörter, höchstens {bis}")
-    if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'][-1] not in '.!?': f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
+    if 'JHWH' in m['text'] or '…' in m['text'] or m['text'][0] == '«' or m['text'].rstrip('»')[-1:] not in tuple('.!?'): f(wo, f"Vers zum Mitnehmen, Form: {m['text'][:50]}")
     if re.match(r'(Denn|Und|Aber|Darum|Doch|Da) ', m['text']): f(wo, f"Vers zum Mitnehmen beginnt mit einem Bindewort: {m['text'][:40]}")
     if not 2 <= len(m.get('wer', '').split()) <= 9: f(wo, 'Vers zum Mitnehmen: es fehlt, wer das zu wem sagt')
 wortlaut = {}
@@ -232,6 +232,7 @@ for alter, A in D['leseplan']['fuer_heute'].items():   # «Für heute»: drei je
 if set(D['leseplan']['fuer_heute']) != {str(r['alter']) for r in D['leseplan']['reihen'] if r['alter'] < 10}: f('fuer_heute', 'fehlt für ein Alter unter 10')
 # Bibeltext auf der Seite: Anführungszeichen gehen in jedem Ausschnitt auf, keines steht doppelt
 BIBEL = BT.lade()
+for a, s, t in MV.fremd(): f(a, f'Vers zum Mitnehmen, {s}: nicht in Level Bible: {t}')   # Regel 26: gekürzt, nicht umformuliert
 for k, t in BIBEL.items():
     if BT.DOPPELT.search(t): f(k, f'Anführungszeichen doppelt: {t[:80]}')
 for a in abschnitte.values():

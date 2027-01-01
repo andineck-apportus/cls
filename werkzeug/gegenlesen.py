@@ -3,7 +3,6 @@ Aufruf: python3 -B werkzeug/gegenlesen.py ISA DAN > liste.md"""
 import json, pathlib, sys
 import bibeltext as BT, levelbible as LB
 NEU = set(sys.argv[1:]); W = pathlib.Path(__file__).resolve().parent.parent
-if not NEU or NEU - set(LB.buecher()): sys.exit(f'Bücher angeben, die es in Level Bible gibt. Nicht dabei: {" ".join(sorted(NEU - set(LB.buecher()))) or "keine Angabe"}')
 VERSE = {}
 for q, t in BT.lade().items(): b, k, v = q.split('.'); VERSE.setdefault(b, []).append(((int(k), int(v)), t))
 def text(u):
@@ -34,5 +33,6 @@ def lauf(o, name, wo):
         for k, v in o.items():
             if isinstance(v, (dict, list)): yield from lauf(v, name, f'{w}.{k}')
 if __name__ == '__main__':
+    if not NEU or NEU - set(LB.buecher()): sys.exit(f'Bücher angeben, die es in Level Bible gibt. Nicht dabei: {" ".join(sorted(NEU - set(LB.buecher()))) or "keine Angabe"}')
     for name in ('leseplan', 'kurzpfade', 'lesepfade', 'fragen', 'entdecken', 'buecher', 'feste', 'zeit', 'karten', 'at-im-nt', 'personen-at', 'aemter'):
         for a in lauf(json.loads((W / f'inhalte/{name}.json').read_text(encoding='utf-8')), name, name): print(a)

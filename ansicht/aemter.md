@@ -137,7 +137,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Amazja | König (Juda) | Zwei Propheten reden ihm ins Gewissen. | 2Kön 14,1–20; 2Chr 25,1–28 |
 | Jerobeam II. | König (Israel) | Unter ihm geht es den Reichen gut, sagt Amos, den Armen nicht. | 2Kön 14,23–29; Am 5,11–12; Am 6,1–6; Am 7,9–11 |
 | Jona | Prophet | Gott schickt ihn nach Ninive, er flieht per Schiff. Drei Tage sitzt er im Bauch eines grossen Fisches. Dann geht er doch. Ninive ändert sich, und Jona ist wütend. _Am Schluss möchte er vor Wut lieber sterben (Jona 4,3)._ | 2Kön 14,25; Jona 1,1–3; Jona 2,1–11; Jona 3,1–10; Jona 4,1–11 |
-| Amos | Prophet | Er ist Hirte und erntet Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
+| Amos | Prophet | Er ist Hirte und ritzt Maulbeerfeigen. Da schickt ihn Gott in den Norden, nach Israel. Dort ruft er: Das Recht soll strömen wie Wasser! | Am 1,1; Am 5,24; Am 7,10–17 |
 | Amazja von Bet-El | Priester (Bet-El) | Er will Amos wegschicken. | Am 7,10–17 |
 | Hosea | Prophet | Gott sagt zu ihm: Liebe eine Frau, die untreu ist. So liebe ich Israel. Durch ihn sagt Gott auch: Ich habe mein Volk laufen gelehrt und auf den Arm genommen. | Hos 1,1–9; Hos 3,1; Hos 11,1–4 |
 | Usija (Asarja) | König (Juda) | Mit sechzehn wird er König und bleibt es 52 Jahre. Er baut Türme, gräbt Brunnen und liebt den Ackerbau. Im Tempel tut er, was nur Priester dürfen, und Gott macht ihn krank. | 2Kön 15,1–7; 2Chr 26,1–23; Jes 6,1 |
@@ -152,7 +152,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 | Ahas | König (Juda) | Er sucht Hilfe bei Assyrien. | 2Kön 16,1–20; 2Chr 28,1–27; Jes 7,1–17 |
 | Oded | Prophet | Er erreicht, dass Gefangene freikommen. | 2Chr 28,8–15 |
 | Urija | Priester | Er baut für Ahas einen fremden Altar nach. | 2Kön 16,10–16; Jes 8,2 |
-| Micha | Prophet | Er klagt Leute an, die anderen Felder und Häuser wegnehmen. Er sagt: Einmal werden aus Schwertern Pflüge. Und: Gott will, dass ihr gerecht und gütig seid und mit ihm geht. | Mi 1,1; Mi 2,1–2; Mi 4,1–4; Mi 6,8; Jer 26,18–19 |
+| Micha | Prophet | Er klagt Leute an, die anderen Felder und Häuser wegnehmen. Er sagt: Einmal werden aus Schwertern Pflüge. Und: Gott will, dass ihr gerecht und treu seid und mit ihm geht. | Mi 1,1; Mi 2,1–2; Mi 4,1–4; Mi 6,8; Jer 26,18–19 |
 | Jesaja | Prophet | Er sieht Gott auf einem hohen Thron und sagt: Hier bin ich, sende mich! In Jerusalem redet er mit Königen. Als die Assyrer kommen, macht er Hiskija Mut. | Jes 1,1; Jes 6,1–8; Jes 7,1–17; 2Kön 19,1–7; 2Kön 20,1–11 |
 | Hoschea | König (Israel) | Der letzte König Israels. Assyrien erobert Samaria. | 2Kön 17,1–6 |
 
@@ -197,7 +197,7 @@ _Erzeugt aus den Daten in `inhalte/`. Änderungen bitte dort machen._
 |---|---|---|---|
 | Scheschbazzar | Statthalter | Er bringt die Tempelgeräte zurück. | Esra 1,7–11; Esra 5,14–16 |
 | Serubbabel | Statthalter | Er kommt mit vielen aus Babylon zurück und beginnt mit ihnen den neuen Tempel. Als der Grund gelegt ist, jubeln viele. Viele Alte, die den ersten Tempel noch kannten, weinen laut. | Esra 2,1–2; Esra 3,2–13; Esra 5,1–2; Hag 1,12–14; Sach 4,6–10 |
-| Jeschua (Joschua) | Hohepriester | Er baut mit Serubbabel den Tempel. | Esra 3,2; Esra 5,2; Hag 1,1; Sach 3,1–10; Sach 6,11 |
+| Jeschua (Josua) | Hohepriester | Er baut mit Serubbabel den Tempel. | Esra 3,2; Esra 5,2; Hag 1,1; Sach 3,1–10; Sach 6,11 |
 | Haggai | Prophet | Durch ihn fragt Gott: Ihr wohnt in schönen Häusern, und mein Haus liegt in Trümmern? Da stehen alle auf und bauen weiter am Tempel. | Hag 1,1–15; Hag 2,1–9; Esra 5,1–2; Esra 6,14 |
 | Sacharja | Prophet | Er sieht Bilder, zum Beispiel einen goldenen Leuchter mit sieben Lampen. Gott verspricht durch ihn: In Jerusalem sitzen wieder alte Leute auf den Plätzen, und Kinder spielen. | Sach 1,1–6; Sach 4,1–10; Sach 8,1–5; Esra 5,1; Esra 6,14 |
 | Ester | Königin (Persien) | Ihre Eltern sind tot, ihr Cousin Mordechai zieht sie auf. Sie wird Königin. Als Haman alle Juden töten will, wagt sie ihr Leben und bittet den König für sie. Ihr Volk überlebt. _Am jüdischen Fest Purim wird ihre Geschichte bis heute vorgelesen._ | Est 2,5–7; Est 2,16–17; Est 3,5–6; Est 4,13–17; Est 7,1–6; Est 8,3–8; Est 9,20–22 |

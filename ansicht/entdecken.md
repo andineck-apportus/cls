@@ -796,7 +796,7 @@ Esra 4,1–5; Esra 5,1–2; Hag 1,1–15; Sach 4,6–10; Esra 6,14–16 · `E-J1
 
 - **Einstieg zu Hag 1,1–11:** Schöne Häuser rundherum, und in der Mitte eine Ruine.
 - **Damals:** Der Tempel in Jerusalem ist seit dem Krieg mit Babylon zerstört. Heimgekehrte wollen ihn neu bauen und werden daran gehindert (Esra 4,4–5). Haggai redet im zweiten Jahr des Königs Darius (Hag 1,1), das ist 520 v. Chr.
-- **Weiterdenken zu Sach 4,10:** Wer verachtet hier den kleinen Anfang, und warum wohl?
+- **Weiterdenken zu Sach 4,10:** Wer verachtet hier die kleinen Dinge, und warum wohl?
 
 ## Nehemia hört von Jerusalem
 
@@ -1105,7 +1105,7 @@ Am 7,10–15; Am 5,10–15; Am 5,21–24 · `E-J13-T1-L01`
 - **Einstieg zu Am 7,10–15:** Ein Viehhirt redet, und der Priester schickt ihn ausser Landes.
 - **Weiterdenken:** Amazja nennt Bet-El ein Heiligtum des Königs und schickt Amos weg (Am 7,12–13). Wer soll deiner Meinung nach bestimmen, was an einem Ort zum Beten gesagt werden darf?
 - **Beobachten:** Am 5,21–24 neben 5,11–12 stellen: Feste und Lieder auf der einen Seite, das Recht der Armen auf der andern.
-- **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und für diesen Impuls brauchst du es nicht. In 5,14 sagt Amos auch: Sucht das Gute, dann werdet ihr leben.
+- **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und für diesen Impuls brauchst du es nicht. In 5,14 sagt Amos auch: Sucht Gutes, damit ihr lebt.
 
 ## Jona flieht
 
@@ -1136,13 +1136,13 @@ Hab 1,2–6; Hab 1,12–13; Hab 2,1–4; Hab 3,16–19; Ps 73,1–3 · `E-J14-T1
 
 - **Einstieg:** Ein Prophet redet nicht den Leuten ins Gewissen, sondern Gott.
 - **Weiterdenken:** Am Ende will Habakuk sich freuen, auch wenn Feigenbaum und Stall leer bleiben (Hab 3,17–18). Was hat sich seit 1,2 verändert, was nicht?
-- **Beobachten:** Das hebräische Wort in Hab 2,4 (emuna) kann Treue oder Glaube heissen. Paulus nimmt den Satz in Röm 1,17 auf. Im Talmud, einem grossen jüdischen Lehrwerk, fasst derselbe Satz alle Gebote zusammen (Makkot 24a).
+- **Beobachten:** Das hebräische Wort emuna in Hab 2,4 heisst Zuverlässigkeit, Treue oder Glaube. Paulus nimmt den Satz in Röm 1,17 auf. Im Talmud, einem grossen jüdischen Lehrwerk, fasst derselbe Satz alle Gebote zusammen (Makkot 24a).
 
 ## Zefanja
 
 Zef 1,12–18; Zef 2,1–3; Zef 3,9–17 · `E-J14-T1-L01`
 
-- **Einstieg:** Es beginnt mit Finsternis und endet damit, dass Gott singt.
+- **Einstieg:** Es beginnt mit Finsternis und endet damit, dass Gott jubelt.
 - **Damals:** Zefanja redet zur Zeit des Königs Joschija gegen Jerusalem (1,1.12).
 - **Weiterdenken:** Was geschieht zwischen Zef 1,15 und 3,17, dass sich der Ton so ändert?
 - **Hinweis:** Zef 1,14–18 ist sehr hart: Gott kündigt einen Tag an, an dem Blut fliesst und Feuer die Erde verzehrt. Ist dir das zu viel, beginn bei 3,14–17. Dort heisst es, dass Jerusalem sich nicht fürchten muss und dass Gott sich über die Stadt freut.

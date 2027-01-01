@@ -40,7 +40,7 @@ Es gibt Leute, mit denen man lacht, und Leute, die bleiben, wenn es schwierig wi
 
 - **Was meinst du?** Eine Freundin macht einen grossen Fehler. Sagst du es ihr ins Gesicht, oder bleibst du still an ihrer Seite? Einerseits: Sagen: Offene Kritik ist besser als Liebe, die sich versteckt (Spr 27,5). Andererseits: Dableiben: Hiobs Freunde sassen sieben Tage schweigend bei ihm. Schlimm wurde es erst, als sie redeten (Hiob 2,13; 19,22).
 - **Mach was draus:** Schick jemandem, der zu dir gehalten hat, eine Nachricht mit einer Erinnerung, über die ihr beide lachen müsst. Oder erfinde ein Geheimzeichen wie Jonatan und David: zu zweit für diese Woche oder für dich auf Vorrat. Fällt dir gerade niemand ein, geht das vielen so.
-- **Zum Mitnehmen:** Ein dreifacher Faden reisst nicht so schnell. (aus dem Buch Prediger, Pred 4,12)
+- **Zum Mitnehmen:** Der dreifache Faden reisst nicht so schnell. (aus dem Buch Prediger, Pred 4,12)
 
 ## Wohin mit der Angst?
 
@@ -89,7 +89,7 @@ Fast überall zählt, wer was hat. Auch in der Bibel geht es ständig darum: um 
 
 1. **Der Mann mit den zu kleinen Scheunen** (Lk 12,13–21): Zwei Brüder streiten ums Erbe, und Jesus soll entscheiden. Er erzählt lieber von einem Reichen, der für viele Jahre plant. Gott sagt ihm: Es bleibt nur diese Nacht. Ein reicher Mann will grössere Scheunen bauen und dann nur noch geniessen. Mit wem bespricht er das? _Nur mit sich selbst. Er redet sogar seine eigene Seele an._
 2. **Fast nichts im Haus** (2Kön 4,1–7): Eine Witwe hat Schulden, und der Geldgeber will ihre zwei Kinder als Sklaven holen. Der Prophet Elischa fragt sie: Was hast du noch im Haus? Eine arme Witwe hat nur noch einen Krug Öl. Was soll sie bei allen Nachbarn ausleihen? _Leere Gefässe, und zwar nicht zu wenige._
-3. **Reich mit falscher Waage** (Mi 6,9–12): Beim Abwägen wird gemogelt: Das Mass ist zu klein, die Waage stimmt nicht. Gott fragt durch Micha, ob er das einfach durchgehen lassen soll. Der Prophet Micha regt sich über Betrug beim Abwägen auf. Was steckt im Beutel der Betrüger? _Falsche Gewichtssteine. So stimmt die Waage nie._
+3. **Reich mit falscher Waage** (Mi 6,9–12): Beim Abwägen wird gemogelt: Das Mass ist zu klein, die Waage stimmt nicht. Bei Micha steht die Frage: Kann ich rein sein bei so einer Waage? Der Prophet Micha regt sich über Betrug beim Abwägen auf. Was steckt im Beutel der Betrüger? _Falsche Gewichtssteine. So stimmt die Waage nie._
 4. **Viel Geld, viele Mitesser** (Pred 5,9–19): Der Prediger hat Reiche beobachtet: Je mehr sie haben, desto mehr Leute essen mit. Sein Rat überrascht: essen, trinken und Freude haben an dem, was da ist. Der Prediger vergleicht einen Arbeiter mit einem Reichen. Wer von beiden schläft besser? _Der Arbeiter, ob er wenig oder viel isst. Den Reichen hält sein Überfluss wach._
 5. **Der Duft im ganzen Haus** (Joh 12,1–8): Maria, die Schwester von Marta, salbt Jesus die Füsse mit einem Öl, das fast einen Jahreslohn wert ist. Judas rechnet laut vor, was man damit hätte tun können. Judas will das teure Salböl lieber für die Armen verkaufen. Warum glaubt ihm das Johannesevangelium nicht? _Er verwaltet die Kasse und nimmt selber Geld heraus._
 6. **Zwei Bitten, mehr nicht** (Spr 30,7–9): Ein ungewöhnliches Gebet: weder arm sein noch reich. Der Beter kennt sich und sagt offen, was sonst aus ihm werden könnte. In den Sprüchen bittet jemand Gott: Mach mich weder arm noch reich. Was will er stattdessen haben? _Einfach das Brot, das für ihn bestimmt ist._
@@ -115,7 +115,7 @@ Mit zwölf? Mit achtzehn? Oder wenn dich niemand mehr fragt, wohin du gehst? In 
 
 - **Was meinst du?** Soll man jungen Leuten früh viel zutrauen oder ihnen mehr Zeit lassen? Einerseits: Früh zutrauen: Jeremia hält sich für zu jung und bekommt trotzdem eine Aufgabe, vor der auch Ältere zittern würden (Jer 1,4–10). Andererseits: Zeit lassen: Der Prediger sagt, die Jugend sei schnell vorbei. Wer jung ist, soll sich daran freuen (Pred 11,7–10).
 - **Mach was draus:** Frag jemanden über dreissig: Wann hast du gemerkt, dass du erwachsen bist, und wann tust du nur so? Oder tauscht für einen Abend die Rollen: Wer kocht, wer wählt den Film, wer sagt, wann Schluss ist?
-- **Zum Mitnehmen:** Sag nicht: Ich bin zu jung. (Gott zu Jeremia, Jer 1,7)
+- **Zum Mitnehmen:** Sag nicht: «Ich bin jung.» Denn zu allen, zu denen ich dich sende, sollst du gehen. (Gott zu Jeremia, Jer 1,7)
 
 ## Muss ich alle mögen?
 
@@ -154,7 +154,7 @@ Alle behaupten etwas, und manche sehen dabei sehr sicher aus. Das war schon dama
 
 - **Was meinst du?** Muss man alles nachprüfen, oder darf man auch einfach vertrauen? Einerseits: Nachprüfen: In Beröa schlagen sie jeden Tag nach, sogar bei Paulus (Apg 17,11). Andererseits: Vertrauen: Auch wer nachprüft, kann danebenliegen. Israels Männer nehmen vom alten Brot und fallen trotzdem darauf herein (Jos 9,14–16).
 - **Mach was draus:** Spielt zwei Wahrheiten und eine Lüge: Jede Person erzählt drei Dinge über sich, eins davon ist erfunden. Gefälschte Beweise sind erlaubt, wie bei den Leuten mit dem alten Brot. Geht auch per Nachricht.
-- **Zum Mitnehmen:** Prüft alles, das Gute haltet fest. (Paulus an die Gemeinde in Thessalonich, 1Thess 5,21)
+- **Zum Mitnehmen:** Prüft alles, behaltet das Gute! (Paulus an die Gemeinde in Thessalonich, 1Thess 5,21)
 
 ## Warum ist es mit der Familie so kompliziert?
 
@@ -192,7 +192,7 @@ In der Bibel duftet es nach Feld und teurem Öl, ein ganzes Volk hat Heimweh nac
 
 - **Was meinst du?** Kann man den eigenen Sinnen trauen? Einerseits: Nein: Isaak tastet, schmeckt und riecht. Und trotzdem segnet er den Sohn, den er gar nicht gemeint hat (1Mo 27,1–29). Andererseits: Ja: Thomas will sehen und anfassen. Jesus lacht ihn nicht aus und hält ihm die Hände hin (Joh 20,24–29).
 - **Mach was draus:** Augen zu und schnuppern: Jemand hält euch Gewürze, Obst, Kaffee, ein Buch und eine getragene Socke unter die Nase. Wer errät mehr als Isaak? Dazwischen eine Minute ganz still sein: Was hört ihr alles?
-- **Zum Mitnehmen:** Süss ist das Licht, und den Augen tut es gut, die Sonne zu sehen. (aus dem Buch Prediger, Pred 11,7)
+- **Zum Mitnehmen:** Süss ist das Licht, und gut ist es für die Augen, die Sonne zu sehen. (aus dem Buch Prediger, Pred 11,7)
 
 ## Hört mich jemand?
 
@@ -211,7 +211,7 @@ Reden, und niemand antwortet: Das kennt man. In der Bibel beten Leute lautlos, w
 
 - **Was meinst du?** Ist es gut, Gott immer wieder um dasselbe zu bitten? Einerseits: Ja: Die Witwe kommt so oft, bis der Richter nachgibt (Lk 18,5). Andererseits: Einmal reicht: Gott weiss schon vorher, was ihr braucht, sagt Jesus (Mt 6,8).
 - **Mach was draus:** Such den stillsten Ort bei dir zu Hause und bleib fünf Minuten dort, ohne Handy. Was hörst du alles? Oder klopf heute unangemeldet bei jemandem, den du magst, und schau, wie lange es dauert, bis die Tür aufgeht.
-- **Zum Mitnehmen:** Ich aber vertraue auf deine Treue, mein Herz soll jubeln über deine Hilfe. (aus einem Lied von David, Ps 13,6)
+- **Zum Mitnehmen:** Ich aber vertraue auf deine Treue; mein Herz soll jubeln über deine Rettung! (aus einem Lied von David, Ps 13,6)
 
 ## Wo ist Gott?
 
@@ -231,7 +231,7 @@ Im Himmel? In der Kirche? Nirgends? In der Bibel merkt einer erst beim Aufwachen
 
 - **Was meinst du?** Findet man Gott eher an besonderen Orten oder überall gleich? Einerseits: An besonderen Orten: Jakob nennt den Platz, wo er geschlafen hat, Haus Gottes und stellt dort einen Stein auf (1Mo 28,10–22). Andererseits: Überall: Kein Haus reicht für ihn, sagt Salomo, nicht einmal der Himmel. Bei Jeremia füllt er Himmel und Erde (1Kön 8,22–30; Jer 23,23–29).
 - **Mach was draus:** Such diese Woche deinen Ort: Waldrand, Bushaltestelle, die Küche früh am Morgen, das Treppenhaus am Abend. Bleib fünf Minuten da, ohne etwas zu tun. Mach ein Foto und schick es jemandem ohne Erklärung. Was kommt zurück?
-- **Zum Mitnehmen:** Wirklich, der HERR ist an diesem Ort, und ich habe es nicht gewusst. (Jakob, als er aufwacht, 1Mo 28,16)
+- **Zum Mitnehmen:** Wirklich, der HERR ist an diesem Ort, und ich wusste es nicht! (Jakob, als er aufwacht, 1Mo 28,16)
 
 ## Was kommt nach dem Tod?
 
@@ -251,7 +251,7 @@ Von uns hat es niemand gesehen. Die Bibel sagt mehr als eines: Einer zuckt mit d
 
 - **Was meinst du?** Darf man offenlassen, was nach dem Tod kommt, oder braucht es eine Hoffnung? Einerseits: Offenlassen: Der Prediger fragt ehrlich, wer das schon weiss, und rät, sich an dem zu freuen, was heute ist (Pred 3,18–22). Andererseits: Hoffen: Jesaja sieht ein Fest, an dem der Tod verschwindet. Die Leute dort sagen: Auf diesen Gott haben wir gewartet (Jes 25,6–9).
 - **Mach was draus:** Erzählt euch bei etwas Süssem von jemandem, den ihr vermisst: Worüber hat dieser Mensch gelacht, was hat er gekocht, gesungen, geschimpft? Oder geht irgendwann diese Woche hinaus und sucht einen Baumstumpf, der wieder austreibt.
-- **Zum Mitnehmen:** Er verschlingt den Tod für immer, und Gott, der HERR, wird die Tränen von jedem Gesicht abwischen. (Jesaja über das Fest für alle Völker, Jes 25,8)
+- **Zum Mitnehmen:** Er verschlingt den Tod für immer. Und Gott der HERR wischt die Tränen ab von jedem Gesicht. (Jesaja über das Fest für alle Völker, Jes 25,8)
 
 ## Wer ist der Grösste?
 
@@ -288,7 +288,7 @@ An manchen Tagen sind andere Menschen das Beste, an anderen das Anstrengendste. 
 
 - **Was meinst du?** Ist Alleinsein ein Geschenk oder ein Problem? Einerseits: Ein Geschenk: Jesus geht weg, obwohl ihn alle suchen. Er nimmt sich Zeit zum Beten (Mk 1,35–38). Andererseits: Ein Problem: Wer allein hinfällt, dem hilft keiner auf, sagt der Prediger. Und wer allein schläft, friert (Pred 4,7–12).
 - **Mach was draus:** Wer kann die Arme am längsten waagrecht halten? Zuerst allein, dann mit zwei Leuten, die stützen. Und danach ein Gruss wie von Paulus: Schick jemandem eine Nachricht mit Namen und einem Satz, wofür du danke sagst.
-- **Zum Mitnehmen:** Wenn sie fallen, hilft der eine dem anderen auf. (der Prediger über zwei, die zusammenhalten, Pred 4,10)
+- **Zum Mitnehmen:** Wenn sie fallen, hilft der eine seinem Gefährten auf. (der Prediger über zwei, die zusammenhalten, Pred 4,10)
 
 ## Darf ich einfach nichts tun?
 
@@ -328,7 +328,7 @@ Schule, Haushalt, später ein Beruf: Irgendetwas ist immer zu tun. In der Bibel 
 
 - **Was meinst du?** Ist es gerecht, wenn alle gleich viel bekommen, egal, wie lange sie gearbeitet haben? Einerseits: Ja: Der Weinbergbesitzer gibt auch den Letzten einen ganzen Tageslohn, weil er gütig ist (Mt 20,14–15). Andererseits: Nein: Die Ersten haben die Hitze des ganzen Tages ausgehalten (Mt 20,12). Und Paulus will nicht, dass einige auf Kosten der anderen leben (2Thess 3,10–12).
 - **Mach was draus:** Frag am Tisch alle, welche Arbeit sie sogar gratis machen würden und welche für kein Geld der Welt. Oder tauscht für einen Tag eure Ämtli und schaut, wer zuerst zurücktauschen will.
-- **Zum Mitnehmen:** Besser eine Hand voll Ruhe als beide Hände voll Mühe und Jagd nach Wind. (aus dem Buch Prediger, Pred 4,6)
+- **Zum Mitnehmen:** Besser eine Handvoll Ruhe als beide Hände voll Mühsal und Jagen nach Wind. (aus dem Buch Prediger, Pred 4,6)
 
 ## Krank, und jetzt?
 
@@ -366,7 +366,7 @@ Krieg war zu biblischen Zeiten nie weit weg. Manchmal befiehlt ihn sogar Gott. E
 
 - **Was meinst du?** Braucht es manchmal Waffen, um andere zu schützen? Einerseits: Ja: Jerusalem soll überfallen werden. Nehemia stellt Bewaffnete auf und sagt: Kämpft für eure Kinder und eure Häuser (Neh 4,5–8). Andererseits: Nein: Wer zum Schwert greift, wird durch das Schwert umkommen, sagt Jesus (Mt 26,52).
 - **Mach was draus:** Abigajil kommt mit Essen statt mit Vorwürfen. Bring diese Woche jemandem, mit dem es gerade harzt, etwas Feines mit. Oder mach aus etwas Kaputtem etwas, das man wieder brauchen kann, wie bei Micha aus Schwertern Pflüge werden.
-- **Zum Mitnehmen:** Kein Volk wird gegen ein anderes das Schwert erheben, und sie werden den Krieg nicht mehr lernen. (der Prophet Micha, Mi 4,3)
+- **Zum Mitnehmen:** Nation wird gegen Nation kein Schwert erheben, und sie werden den Krieg nicht mehr lernen. (der Prophet Micha, Mi 4,3)
 
 ## Warum fragt Jesus so viel?
 
@@ -418,13 +418,13 @@ In der Bibel wird getrommelt, getanzt und um Mitternacht gesungen. Es gibt aber 
 2. **Zu wild für Michal** (2Sam 6,12–23): David tanzt mit aller Kraft vor der Bundeslade, der heiligen Truhe Israels. Seine Frau Michal schaut aus dem Fenster und verachtet ihn dafür. Zu Hause gibt es Streit. König David bringt die Bundeslade nach Jerusalem und tanzt. Was bekommen am Ende alle mit nach Hause? _Etwas zu essen: Brot und Kuchen, auch einen aus Rosinen._
 3. **Leier gegen das Dunkle** (1Sam 16,14–23): Ein böser Geist quält König Saul, und der Text sagt: Er kommt von Gott. Seine Leute suchen jemanden, der gut Leier spielt. So kommt David an den Hof. Den König Saul quält etwas Dunkles, und David spielt ihm auf der Leier vor. Was geschieht dann? _Saul kann aufatmen, und es geht ihm besser._
 4. **Kein Lied auf Befehl** (Ps 137,1–6): Leute aus Jerusalem sind nach Babylon verschleppt worden und sitzen weinend am Fluss. Die Sieger wollen ein fröhliches Lied hören. Aber wie soll das gehen? Verschleppte aus Jerusalem sitzen an den Flüssen von Babylon. Wo sind ihre Leiern? _Sie haben sie in die Bäume gehängt._
-5. **Weg mit dem Lärm eurer Lieder** (Am 5,21–24): Feste, Opfer, Leierspiel: Gott mag es nicht mehr hören. Durch Amos sagt er, was ihm fehlt. Es soll strömen wie Wasser. Beim Propheten Amos soll etwas strömen wie ein Bach, der nie austrocknet. Was? _Recht und Gerechtigkeit._
+5. **Weg mit dem Lärm deiner Lieder** (Am 5,21–24): Feste, Opfer, Harfenspiel: Gott mag es nicht mehr hören. Durch Amos sagt er, was ihm fehlt. Es soll strömen wie Wasser. Beim Propheten Amos soll etwas strömen wie ein Bach, der nie austrocknet. Was? _Recht und Gerechtigkeit._
 6. **Konzert um Mitternacht** (Apg 16,23–34): Paulus und Silas sind geschlagen und eingesperrt worden, die Füsse stecken im Block. Sie singen. Dann bebt die Erde, und alle Türen springen auf. Paulus und Silas sitzen im Gefängnis und singen um Mitternacht. Wer hört ihnen zu? _Die anderen Gefangenen._
 7. **Still und laut zugleich** (Zef 3,14–17): Zuerst soll die Stadt Jerusalem jubeln. Dann dreht es sich um: Ein anderer ist still vor Liebe und gleich darauf laut vor Freude. Beim Propheten Zefanja freut sich jemand laut jubelnd über die Stadt Jerusalem. Wer? _Gott selber._
 
 - **Was meinst du?** Soll man singen, wenn einem gar nicht danach ist? Einerseits: Ja: Paulus und Silas singen mitten in der Nacht im Gefängnis, und die anderen hören zu (Apg 16,23–34). Andererseits: Nein: Am Fluss in Babylon bleiben die Leiern in den Bäumen. Ein fröhliches Lied bringen sie nicht über die Lippen (Ps 137,1–6).
 - **Mach was draus:** Baut eine Playlist mit sieben Liedern, eines für jede Station: eines zum Tanzen wie David, eines für dunkle Tage, eines für Mitternacht. Dann aufdrehen. Beim letzten Lied geht das Licht aus, und danach sagt eine Minute niemand etwas.
-- **Zum Mitnehmen:** Er wird still sein in seiner Liebe. Mit lauter Stimme wird er über dich jubeln. (der Prophet Zefanja über Gott und Jerusalem, Zef 3,17)
+- **Zum Mitnehmen:** Er freut sich über dich voll Freude, er schweigt in seiner Liebe, er jubelt über dich mit Jubel. (der Prophet Zefanja über Gott und Jerusalem, Zef 3,17)
 
 ## Ist mein Körper gut, wie er ist?
 
@@ -444,7 +444,7 @@ Auch in der Bibel werden Leute angestarrt, falsch eingeschätzt und in Sachen ge
 
 - **Was meinst du?** Soll man seinen Körper schön finden, oder reicht es, wenn er einfach da sein darf? Einerseits: Schön finden: Die Frau im Hohelied wartet nicht auf Komplimente. Sie sagt selber, dass sie schön ist (Hld 1,5–6). Andererseits: Einfach da sein: Paulus nennt sich ein Gefäss aus Ton. Wichtig ist ihm, was darin steckt (2Kor 4,7–10).
 - **Mach was draus:** Licht aus, Musik an, ein Lied lang tanzen: Niemand sieht, wie es aussieht. Oder haltet eure Hände nebeneinander und erzählt, was sie heute schon alles gemacht haben. Wer kommt auf die längste Geschichte?
-- **Zum Mitnehmen:** Ich danke dir, denn ich bin erstaunlich und wunderbar gemacht. (aus einem Lied von David an Gott, Ps 139,14)
+- **Zum Mitnehmen:** Ich danke dir dafür, dass ich wunderbar gemacht bin. (aus einem Lied von David an Gott, Ps 139,14)
 
 ## Wie kam die Bibel zu uns?
 
@@ -464,7 +464,7 @@ Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vo
 
 - **Was meinst du?** Wem verdanken wir die Bibel mehr: den Menschen, die geschrieben haben, oder Gott? Einerseits: Den Menschen: Lukas fragt nach, geht allem auf den Grund und schreibt es der Reihe nach auf (Lk 1,1–4). Andererseits: Gott: Die Rolle ist verbrannt, die Sache scheint erledigt. Da schickt Gott Jeremia noch einmal an die Arbeit (Jer 36,20–28).
 - **Mach was draus:** Flüstert einen langen, verrückten Satz im Kreis herum und schaut, was hinten ankommt. Dann dasselbe mit Zetteln zum Abschreiben: Was hält besser, Ohr oder Papier? Oder sucht das älteste Buch im Haus: Wem hat es gehört, und wonach riecht es?
-- **Zum Mitnehmen:** Die Freude am HERRN ist eure Burg. (zum Volk, das beim Vorlesen weint, Neh 8,10)
+- **Zum Mitnehmen:** Seid nicht traurig! Denn die Freude am HERRN ist eure Stärke. (zum Volk, das beim Vorlesen weint, Neh 8,10)
 
 ## Kann ich neu anfangen?
 
@@ -483,7 +483,7 @@ Etwas ist schiefgegangen, und alle wissen es. Gibt es einen zweiten Versuch? Hie
 
 - **Was meinst du?** Muss man etwas wiedergutmachen, bevor man neu anfangen darf? Einerseits: Ja: Zachäus gibt vierfach zurück. Danach sagt Jesus, dass heute Rettung in dieses Haus gekommen ist (Lk 19,1–10). Andererseits: Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17).
 - **Mach was draus:** Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Kommt keine Antwort, lass es gut sein.
-- **Zum Mitnehmen:** Es ist die Güte des HERRN, dass wir nicht am Ende sind. Sein Erbarmen hört nicht auf, jeden Morgen ist es neu. (aus einem Klagelied über Jerusalem, Klgl 3,22–23)
+- **Zum Mitnehmen:** Die Treue des HERRN ist es, dass wir nicht zugrunde gegangen sind; denn sein Erbarmen ist nicht zu Ende. Neu ist es jeden Morgen. (aus einem Klagelied über Jerusalem, Klgl 3,22–23)
 
 ## Muss ich das glauben?
 
@@ -502,7 +502,7 @@ In der Bibel glauben nicht alle einfach drauflos. Ein Vater schreit seinen Zweif
 
 - **Was meinst du?** Was tun mit Zweifeln: nachprüfen oder aushalten? Einerseits: Nachprüfen: Gideon verlangt ein Zeichen und bekommt es, sogar zweimal (Ri 6,36–40). Andererseits: Aushalten: Ein Vater glaubt und zweifelt gleichzeitig und sagt es laut. Jesus hilft seinem Kind trotzdem (Mk 9,24–27).
 - **Mach was draus:** Frag jemanden, der glaubt, was ihm schwerfällt zu glauben. Und jemanden, der nicht glaubt, wo er sich schon gefragt hat, ob doch etwas dran ist. Oder nur für dich: Sprich deine grösste Frage ins Handy und hör sie in einem Jahr wieder an.
-- **Zum Mitnehmen:** Habt Erbarmen mit denen, die zweifeln. (Judas, nicht der Verräter, in seinem Brief, Jud 22)
+- **Zum Mitnehmen:** Erbarmt euch über die, die zweifeln! (Judas, nicht der Verräter, in seinem Brief, Jud 22)
 
 ## Verliebt, und jetzt?
 
@@ -520,7 +520,7 @@ Die Bibel kennt Herzklopfen. Zwei suchen einander im Frühling, einer arbeitet s
 
 - **Was meinst du?** Verliebt: gleich sagen oder noch warten? Einerseits: Sagen: Im Hohelied ruft er sie nach draussen, denn alles blüht schon (Hld 2,10–13). Andererseits: Warten: Weckt die Liebe nicht, bis sie selber will, heisst es im selben Buch (Hld 8,4).
 - **Mach was draus:** Stellt eine Playlist zusammen: ein Lied für Herzklopfen, eines fürs Warten, eines für ein klares Nein. Welches Lied überrascht die anderen? Oder nur für dich: Hör die Lieder allein und so laut, wie es geht.
-- **Zum Mitnehmen:** Viel Wasser kann die Liebe nicht löschen. (aus dem Hohelied, dem Liebeslied der Bibel, Hld 8,7)
+- **Zum Mitnehmen:** Viel Wasser kann die Liebe nicht löschen, und Ströme schwemmen sie nicht fort. (aus dem Hohelied, dem Liebeslied der Bibel, Hld 8,7)
 
 ## Und die, die anders glauben?
 
@@ -558,4 +558,4 @@ Hitze, Überschwemmungen, Tiere, die verschwinden: Das kann Angst machen. In der
 
 - **Was meinst du?** Ist die Erde unsere Aufgabe, oder macht Gott am Ende alles gut? Einerseits: Unsere Aufgabe: Der Mensch soll den Garten bebauen und auf ihn aufpassen (1Mo 2,15). Andererseits: Gott macht es gut: Die Schöpfung wartet darauf, dass sie befreit wird (Röm 8,19–21).
 - **Mach was draus:** Sucht draussen das zäheste Stück Natur mitten im Beton, eine Pflanze in einer Ritze zum Beispiel, und gebt ihm einen Namen. Oder nur für dich: Setz dich zehn Minuten unter einen Baum und zähl, was sich bewegt.
-- **Zum Mitnehmen:** Wie viele Dinge hast du gemacht, HERR! Alle hast du mit Weisheit gemacht. (ein Lied an Gott, Psalm 104, Ps 104,24)
+- **Zum Mitnehmen:** Wie zahlreich sind deine Werke, HERR! Sie alle hast du mit Weisheit gemacht. (ein Lied an Gott, Psalm 104, Ps 104,24)

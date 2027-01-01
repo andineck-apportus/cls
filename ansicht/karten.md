@@ -21,7 +21,7 @@ _Unsicher: Wo Ur, Salem und Morija liegen, ist umstritten. Gezeigt ist die verbr
 | Ort | Stelle | Was geschieht | Lage |
 |---|---|---|---|
 | Ur | 1Mo 11,31–32 | Terach bricht auf, mit seinem Sohn Abram und dessen Frau Sarai. So heissen Abraham und Sara am Anfang. Der Enkel Lot kommt mit. In Haran bleiben sie. | 30.962, 46.104 (unsicher) |
-| Haran | 1Mo 12,1–5 | «Geh in das Land, das ich dir zeigen werde», sagt Gott. Abram ist 75 Jahre alt und geht los. | 36.864, 39.033 (wahrscheinlich) |
+| Haran | 1Mo 12,1–5 | Geh «in das Land, das ich dir zeigen werde», sagt Gott. Abram ist 75 Jahre alt und geht los. | 36.864, 39.033 (wahrscheinlich) |
 | Sichem | 1Mo 12,6–7 | Hier sagt Gott: Dieses Land gebe ich deinen Nachkommen. Dabei haben Abram und Sarai kein Kind (1Mo 11,30). Abram baut einen Altar. | 32.214, 35.282 (wahrscheinlich) |
 | Ägypten | 1Mo 12,10–20 | Hunger treibt sie hierher. Abram hat Angst und nennt die schöne Sarai seine Schwester. Der Pharao holt sie zu sich. Gott greift ein, und sie kommt frei. | 30.129, 31.308 (wahrscheinlich) |
 | Hebron | 1Mo 13,5–18 | Die Hirten streiten um die Weiden. Abram lässt seinen Neffen Lot zuerst wählen, wo er wohnen will. Er selbst zieht zu den Bäumen von Mamre. | 31.525, 35.102 (wahrscheinlich) |
@@ -350,7 +350,7 @@ _Unsicher: Die vier Evangelien ordnen die Ereignisse verschieden, die Reihenfolg
 | Kafarnaum | Mk 1,16–34 | Am See ruft er Fischer, mit ihm zu gehen: seine ersten Jünger. Am Abend steht die ganze Stadt vor der Tür, und er heilt viele. | 32.881, 35.575 (wahrscheinlich) |
 | Nain | Lk 7,11–17 | Der einzige Sohn einer Witwe ist gestorben. «Weine nicht», sagt Jesus und gibt ihn ihr lebendig zurück. | 32.631, 35.35 (wahrscheinlich) |
 | Tyrus | Mk 7,24–30 | Eine Mutter bittet ihn für ihre Tochter, die ein böser Geist plagt. Er lehnt zuerst ab. Sie antwortet so klug, dass er sagt: Geh, deiner Tochter ist geholfen. | 33.271, 35.196 (wahrscheinlich) |
-| Cäsarea Philippi | Mk 8,27–30 | «Wer bin ich für euch?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen. | 33.249, 35.694 (wahrscheinlich) |
+| Cäsarea Philippi | Mk 8,27–30 | «Wer, sagt ihr, sei ich?», fragt Jesus. Petrus sagt: Du bist der Christus. Das heisst: der Gesalbte, der König, auf den viele in Israel hoffen. | 33.249, 35.694 (wahrscheinlich) |
 | Jericho | Lk 19,1–10 | Der reiche Zöllner Zachäus ist klein und klettert auf einen Baum, um Jesus zu sehen. Jesus schaut hinauf: Heute muss ich zu dir nach Hause. | 31.852, 35.436 (wahrscheinlich) |
 | Betanien | Joh 11,1–44 | Sein Freund Lazarus ist seit vier Tagen tot. Jesus weint. Dann ruft er: Lazarus, komm heraus. Und Lazarus kommt lebendig aus dem Grab. | 31.772, 35.256 (wahrscheinlich) |
 | Jerusalem | Mt 21,1–11 | Jesus reitet auf einem Esel in die Stadt, und viele jubeln. Wenige Tage später isst er mit seinen Jüngern das Passamahl und teilt Brot und Wein (Mk 14,12–26). | 31.777, 35.234 (wahrscheinlich) |
@@ -515,7 +515,7 @@ Nach Salomos Tod um 930 v. Chr. Die Grenzen verschieben sich oft, darum nur Orte
 | Dan | Israel | 1Kön 12,29 | Hier steht das zweite goldene Kalb, ganz im Norden. | 33.249, 35.652 (wahrscheinlich) |
 | Jerusalem | Juda | 1Kön 14,21 | Hauptstadt mit dem Tempel | 31.777, 35.234 (wahrscheinlich) |
 | Rama | Grenze | 1Kön 15,17 | Bascha von Israel will die Strasse nach Jerusalem sperren. | 31.854, 35.232 (wahrscheinlich) |
-| Geba | Juda | 2Kön 23,8 | Das nördliche Ende von Juda. «Von Geba bis Beerscheba» heisst: im ganzen Land. | 31.858, 35.261 (unsicher) |
+| Geba | Juda | 2Kön 23,8 | Das nördliche Ende von Juda. Von Geba bis Beerscheba, das heisst: im ganzen Land. | 31.858, 35.261 (unsicher) |
 | Beerscheba | Juda | 2Kön 23,8 | Das südliche Ende von Juda, am Rand der Wüste | 31.245, 34.841 (wahrscheinlich) |
 | Lachisch | Juda | 2Kön 18,13–14 | Eine Festung. Sanherib, der König von Assyrien, erobert sie. | 31.565, 34.849 (wahrscheinlich) |
 | Ramot in Gilead | umkämpft | 1Kön 22,3 | Israel und Aram streiten um die Stadt. | 32.5, 36.015 (wahrscheinlich) |
@@ -587,7 +587,7 @@ Johannes ist auf der Insel Patmos und schreibt an sieben Gemeinden (Offb 1,9–1
 
 | Kennung | Rätsel | Antwort | Stelle |
 |---|---|---|---|
-| W-abraham | «Ich bringe euch einen Bissen Brot», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich? | Frische Brote, ein zartes Kalb, Rahm und Milch. | 1Mo 18,5–8 |
+| W-abraham | «Ich will ein Stück Brot holen», sagt Abraham zu den drei Gästen vor seinem Zelt. Was bekommen sie wirklich? | Frische Brote, ein zartes Kalb, Rahm und Milch. | 1Mo 18,5–8 |
 | W-jakob | Eine Nacht lang ringt Jakob mit einem Unbekannten. Woran merkt man am Morgen, dass es kein Traum war? | Er hinkt. Und er hat einen neuen Namen: Israel. | 1Mo 32,25–32 |
 | W-josef | Der Pharao lässt Jakob, die Frauen und die kleinen Kinder holen. Womit: mit Schiffen, Wagen oder Kamelen? | Mit Wagen. | 1Mo 46,5 |
 | W-auszug | Drei Tage lang findet Israel in der Wüste kein Wasser. Endlich ist welches da, aber es ist bitter. Was wirft Mose hinein? | Ein Stück Holz. Gott hat es ihm gezeigt, und das Wasser wird süss. | 2Mo 15,22–25 |
@@ -595,10 +595,10 @@ Johannes ist auf der Insel Patmos und schreibt an sieben Gemeinden (Offb 1,9–1
 | W-landnahme | Kaleb ist fünfundachtzig und will noch einen Berg erobern. Wie stark fühlt er sich: wie mit vierzig, wie ein Löwe oder wie zwei Ochsen? | Wie mit vierzig. Damals schickte Mose ihn als Kundschafter los. | Jos 14,7–12 |
 | W-rut | Rut sammelt Ähren auf dem Feld von Boas. Was sagt Boas seinen Leuten, damit sie mehr findet? | Sie sollen Halme aus den Bündeln ziehen und für Rut liegen lassen. | Rut 2,15–16 |
 | W-samuel | Der Prophet Samuel kommt nach Betlehem. Wie empfangen ihn die Ältesten der Stadt: mit Musik, mit Kuchen oder zitternd? | Zitternd. Sie fragen sofort, ob er in Frieden kommt. | 1Sam 16,4 |
-| W-david | Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört? | Dem Riesen Goliat. David hat ihn besiegt. «So eines gibt es nicht noch einmal», sagt er. | 1Sam 21,9–10 |
+| W-david | Im Heiligtum von Nob liegt ein Schwert, in ein Tuch gewickelt. David darf es mitnehmen. Wem hat es früher gehört? | Dem Riesen Goliat. David hat ihn besiegt. «Es gibt keines wie dieses», sagt er. | 1Sam 21,9–10 |
 | W-elija | Elischa pflügt mit vielen Ochsen. Womit macht Elija ihm im Vorbeigehen klar: Du kommst mit? | Er wirft ihm seinen Mantel über. | 1Kön 19,19–21 |
 | W-elischa | Der kranke König von Damaskus schickt Elischa Geschenke. Wie viele Kamele tragen sie: vier, vierzig oder vierhundert? | Vierzig Kamele, voll mit dem Besten aus Damaskus. | 2Kön 8,9 |
-| W-jona | «Werft mich ins Meer, dann wird es still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst? | Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein. | Jona 1,12–15 |
+| W-jona | «Werft mich ins Meer, dann wird das Meer still», sagt Jona mitten im Sturm. Was tun die Seeleute zuerst? | Sie rudern mit aller Kraft. Erst als nichts mehr hilft, werfen sie ihn hinein. | Jona 1,12–15 |
 | W-nordreich | Die neuen Siedler in Samarien ehren jetzt Israels Gott. Was machen sie mit ihren alten Göttern: vergraben, verkaufen oder behalten? | Behalten. Sie dienen einfach beiden. | 2Kön 17,33 |
 | W-heimkehr | Nehemia bringt dem König den Wein, wie immer. Woran merkt der König, dass etwas nicht stimmt? | An seinem Gesicht. So traurig war Nehemia vor ihm noch nie. | Neh 2,1–2 |
 | W-maria | Maria besucht ihre Verwandte Elisabet. Wer hüpft vor Freude, als Maria sie grüsst? | Das Kind in Elisabets Bauch. | Lk 1,39–44 |
