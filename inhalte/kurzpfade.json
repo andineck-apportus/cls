@@ -99,11 +99,11 @@
    "anregung": "Lies einen der fünf Texte jemandem vor, ohne zu sagen, woher er ist. Erst danach verrätst du es. Oder nur für dich: Nimm den einen Satz mit, der hängen geblieben ist.",
    "merkvers": {
     "stelle": {
-     "text": "Rut 1,16",
-     "usfm": "RUT.1.16"
+     "text": "Ps 23,1",
+     "usfm": "PSA.23.1"
     },
-    "text": "Wohin du gehst, dahin gehe ich.",
-    "wer": "Rut zu ihrer Schwiegermutter Noomi"
+    "text": "Der HERR ist mein Hirt; mir fehlt nichts.",
+    "wer": "Ein Psalm von David"
    },
    "hinweis": "In Rut 1 sterben drei Männer, und Noomi sagt, Gott habe es ihr bitter gemacht. Danach geht die Geschichte weiter, und sie geht gut aus. Das Buch Rut hat nur vier kurze Kapitel. Auf der Liste im Buch Prediger stehen auch töten, hassen und Krieg (Pred 3,3.8). Dass man das tun soll, steht nicht da."
   },
@@ -1657,7 +1657,7 @@
     }
    ],
    "streit": {
-    "frage": "Was tröstet mehr: sich am Heute freuen oder an das denken, was kommt?",
+    "frage": "Woran hältst du dich eher: an das Heute oder an das, was kommt?",
     "a": "Das Heute: Was nach uns kommt, sieht niemand, sagt der Prediger. Nichts ist besser, als sich an dem zu freuen, was man macht (Pred 3,22).",
     "b": "Das, was kommt: Jesaja sieht ein Fest, an dem der Tod verschwindet und Gott alle Tränen abwischt (Jes 25,6–9)."
    },
@@ -2125,7 +2125,7 @@
      },
      "zeichen": "muenzen",
      "titel": "Die von der elften Stunde",
-     "satz": "Jesus vergleicht das Reich der Himmel mit einem Weinberg: Der Besitzer holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger.",
+     "satz": "Jesus vergleicht das Reich der Himmel mit einem Weinbergbesitzer: Der holt den ganzen Tag über Leute zur Arbeit, die letzten kurz vor Feierabend. Beim Auszahlen gibt es Ärger.",
      "frage": "Alle bekommen gleich viel, auch wer nur eine Stunde im Weinberg war. Was antwortet der Besitzer denen, die sich beschweren?",
      "antwort": "Ich tue dir kein Unrecht. Oder bist du neidisch, weil ich gütig bin?",
      "fragestelle": {
@@ -2182,7 +2182,7 @@
    "streit": {
     "frage": "Soll man alles geben oder rechtzeitig aufhören?",
     "a": "Alles geben: Für Gottes Zelt bringen die Leute jeden Morgen noch mehr, bis Mose sie bremst (2Mo 36,3–6).",
-    "b": "Rechtzeitig aufhören: Besser eine Handvoll Ruhe als beide Hände voll Mühsal, findet der Prediger (Pred 4,6)."
+    "b": "Rechtzeitig aufhören: Einer schuftet ohne Ende, ganz allein. Für wen mühe ich mich ab, heisst es dort (Pred 4,8)."
    },
    "anregung": "Frag am Tisch alle, welche Arbeit sie sogar gratis machen würden und welche für kein Geld der Welt. Oder tauscht für einen Tag eure Ämtli und schaut, wer zuerst zurücktauschen will.",
    "merkvers": {
@@ -2273,9 +2273,9 @@
       "text": "Jak 5,13–16",
       "usfm": "JAS.5.13-JAS.5.16"
      },
-     "zeichen": "krug",
+     "zeichen": "bett",
      "titel": "Besuch von den Ältesten",
-     "satz": "Wer krank ist, soll die Ältesten der Gemeinde rufen, schreibt Jakobus. Sie sollen für ihn beten und ihn salben, und der Herr werde ihn aufrichten.",
+     "satz": "Wer krank ist, soll die Ältesten, also die Leitung der Gemeinde, rufen, schreibt Jakobus. Sie sollen für ihn beten und ihn salben, und der Herr werde ihn aufrichten.",
      "frage": "Die Ältesten der Gemeinde sollen für Kranke beten und sie salben, schreibt Jakobus. Womit?",
      "antwort": "Mit Öl, im Namen des Herrn.",
      "fragestelle": {
@@ -2328,7 +2328,7 @@
     "text": "Wenn ich schwach bin, dann bin ich stark.",
     "wer": "Paulus an die Gemeinde in Korinth"
    },
-   "hinweis": "Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen und Ärzte, Therapien und Medikamente dürfen helfen. Jakobus schreibt vom Aufrichten, bei Paulus bleibt die Plage. Beides steht da."
+   "hinweis": "Beim blinden Mann sagt Jesus, weder er noch seine Eltern seien schuld. Worüber er in Mk 1,41 zornig ist, steht nicht da. Krank sein, am Körper oder an der Seele, heisst nicht, zu wenig zu glauben. Ärztinnen und Ärzte, Therapien und Medikamente dürfen helfen. Jakobus schreibt «wenn er Sünden begangen hat», nicht «weil». Und bei Paulus bleibt die Plage."
   },
   {
    "id": "K-krieg",
@@ -2436,7 +2436,7 @@
    "streit": {
     "frage": "Was hält einen Kampf eher auf: klare Worte oder ein Geschenk?",
     "a": "Klare Worte: Oded geht einem ganzen Heer entgegen und sagt, was falsch ist. Die Soldaten lassen ihre Gefangenen frei (2Chr 28,9–15).",
-    "b": "Ein Geschenk: Abigajil kommt mit Brot, Wein und Feigenkuchen. David nimmt es an und verzichtet auf die Rache (1Sam 25,18–35)."
+    "b": "Ein Geschenk: Abigajil kommt mit Brot, Wein und Feigenkuchen. David nimmt es an, hört auf sie und verzichtet auf die Rache (1Sam 25,18–35)."
    },
    "anregung": "Abigajil kommt mit Essen statt mit Vorwürfen. Bring diese Woche jemandem, mit dem es gerade harzt, etwas Feines mit. Oder mach aus etwas Kaputtem etwas, das man wieder brauchen kann, wie bei Micha aus Schwertern Pflüge werden.",
    "merkvers": {
@@ -2692,7 +2692,7 @@
      },
      "zeichen": "geschenk",
      "titel": "Nicht alle bekommen dasselbe",
-     "satz": "Paulus zählt auf, was der Geist gibt: Weisheit, Glauben, Heilen, prophetische Rede, Zungen und mehr. Jeder bekommt etwas, und es soll nützen.",
+     "satz": "Paulus zählt Gaben auf: Weisheit, Glauben, Heilen, prophetische Rede, Zungen und mehr. Jeder bekommt etwas, und es soll nützen.",
      "frage": "Weisheit, Heilen, Zungen: Wer entscheidet nach Paulus, welche Gabe jemand bekommt?",
      "antwort": "Der Geist. Er teilt jedem zu, wie er will.",
      "fragestelle": {
@@ -2715,7 +2715,7 @@
     "text": "Der Wind weht, wo er will, und du hörst sein Rauschen, aber du weisst nicht, woher er kommt und wohin er geht.",
     "wer": "Jesus zu Nikodemus"
    },
-   "hinweis": "Mit Zungen meint Paulus ein Reden in Sprachen, die man nicht gelernt hat. Ob es alle Gaben aus seiner Liste heute noch gibt, sehen Kirchen verschieden."
+   "hinweis": "In Zungen reden heisst bei Paulus: Niemand versteht es, ausser jemand legt es aus (1Kor 14,2.27). Ob es alle Gaben aus seiner Liste heute noch gibt, sehen Kirchen verschieden."
   },
   {
    "id": "K-musik",
@@ -2903,7 +2903,7 @@
      "titel": "Schaut mich nicht so an",
      "satz": "Eine junge Frau wird angestarrt. Sie sagt den anderen ins Gesicht, was sie von sich hält: Schwarz bin ich und anmutig.",
      "frage": "Im Hohelied hütet eine junge Frau Weinberge. Wer hat sie dabei so lange angeschaut, bis ihre Haut dunkel war?",
-     "antwort": "Die Sonne. Und die Frau sagt: Ich bin schön.",
+     "antwort": "Die Sonne. Und die Frau sagt: Ich bin anmutig.",
      "fragestelle": {
       "text": "Hld 1,5–6",
       "usfm": "SNG.1.5-SNG.1.6"
@@ -3048,7 +3048,7 @@
       "text": "2Petr 1,16–21",
       "usfm": "2PE.1.16-2PE.1.21"
      },
-     "zeichen": "oellampe",
+     "zeichen": "reden",
      "titel": "Woher die Worte kommen",
      "satz": "Kein Prophet hat sich seine Worte selbst ausgedacht, schreibt der zweite Petrusbrief. Menschen haben von Gott her geredet, getragen von heiligem Geist.",
      "frage": "Womit vergleicht der zweite Petrusbrief das Wort der Propheten: mit einer Lampe, einem Schwert oder einem Fluss?",
@@ -3118,7 +3118,7 @@
     "text": "Seid nicht traurig! Denn die Freude am HERRN ist eure Stärke.",
     "wer": "Nehemia zum Volk, das beim Vorlesen weint"
    },
-   "hinweis": "Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben. Wie viele Bücher zur Bibel gehören, ist nicht in allen Kirchen gleich: Katholische und orthodoxe Bibeln haben einige mehr."
+   "hinweis": "Zwischen Jer 36,28 und 36,32 lassen wir drei Verse aus: Gott kündigt dem König und dem Land dort Schlimmes an. Die verbrannte Rolle wird trotzdem neu geschrieben. Wie viele Bücher zur Bibel gehören, ist nicht in allen Kirchen gleich: Katholische und orthodoxe Bibeln haben einige mehr als evangelische."
   },
   {
    "id": "K-neu",
@@ -3225,7 +3225,7 @@
    ],
    "streit": {
     "frage": "Muss man etwas wiedergutmachen, bevor man neu anfangen darf?",
-    "a": "Ja: Zachäus will vierfach zurückgeben, was er erpresst hat (Lk 19,8). Jesus ist da schon bei ihm zu Gast.",
+    "a": "Ja: Zachäus gibt den Armen die Hälfte und will vierfach zurückgeben, was er erpresst hat (Lk 19,8).",
     "b": "Nein: Jesus verlangt von Petrus keine Entschuldigung. Er fragt nach seiner Liebe und vertraut ihm etwas an (Joh 21,15–17)."
    },
    "anregung": "Fang diese Woche etwas absichtlich noch einmal an: das verbrannte Omelett, das abgebrochene Spiel, den Chat, der seit Monaten schweigt. «Hoi, ich nochmals» genügt als erster Satz. Kommt keine Antwort, lass es gut sein.",
@@ -3249,7 +3249,7 @@
     "weg",
     "schluessel"
    ],
-   "einleitung": "Einer wird vom Bruder geholt, eine redet mit einem Fremden am Brunnen, einer liest unterwegs und versteht nichts. Hier triffst du sechs Menschen aus dem Neuen Testament. Bei jedem fängt es anders an.",
+   "einleitung": "Einer wird vom Bruder geholt, eine redet mit einem Fremden am Brunnen, einer liest unterwegs und kommt allein nicht weiter. Hier triffst du sechs Menschen aus dem Neuen Testament. Bei jedem fängt es anders an.",
    "stationen": [
     {
      "stelle": {
@@ -3303,7 +3303,7 @@
      },
      "zeichen": "ohr",
      "titel": "Am Fluss vor der Stadt",
-     "satz": "Lydia handelt mit Purpur, einem teuren Farbstoff. Am Sabbat sitzt sie mit anderen Frauen am Fluss und hört Paulus zu.",
+     "satz": "Lydia handelt mit Stoffen in teurem Purpur. Am Sabbat sitzt sie mit anderen Frauen am Fluss und hört Paulus zu.",
      "frage": "Lydia hört am Fluss zu, wie Paulus redet. Was tut der Herr dabei mit ihr?",
      "antwort": "Er öffnet ihr das Herz.",
      "fragestelle": {
@@ -3318,7 +3318,7 @@
      },
      "zeichen": "schluessel",
      "titel": "Mitten in der Nacht",
-     "satz": "Ein Erdbeben reisst im Gefängnis alle Türen auf. Der Wärter zittert. Dann fragt er Paulus und Silas, was er tun muss, um gerettet zu werden.",
+     "satz": "Paulus und Silas sitzen geschlagen im Gefängnis. Ein Erdbeben reisst alle Türen auf. Zitternd fragt der Wärter die beiden, was er tun muss, um gerettet zu werden.",
      "frage": "Der Gefängniswärter fragt: Was muss ich tun, um gerettet zu werden? Was sagen Paulus und Silas?",
      "antwort": "Glaube an den Herrn Jesus, dann wirst du gerettet, du und dein Haus.",
      "fragestelle": {
@@ -3476,7 +3476,7 @@
     "text": "Erbarmt euch über die, die zweifeln!",
     "wer": "Judas, nicht der Verräter, in seinem Brief"
    },
-   "hinweis": "Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Markus erzählt, wie Jesus das Kind von einem Geist befreit. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist."
+   "hinweis": "Zum Glauben darf dich niemand zwingen. Du darfst fragen, zweifeln und auch Nein sagen. In Mk 9,19 ist Jesus ungeduldig mit Menschen, die nicht glauben. Dem zweifelnden Vater hilft er trotzdem. Markus erzählt, wie Jesus das Kind mit den Anfällen von einem Geist befreit. Epilepsie sieht ähnlich aus. Sie ist eine Krankheit, die man behandeln kann, und kein böser Geist."
   },
   {
    "id": "K-liebe",
@@ -3602,7 +3602,7 @@
      },
      "zeichen": "brunnen",
      "titel": "Gott hört den Jungen",
-     "satz": "Hagar und ihr Sohn Ismael werden fortgeschickt, und in der Wüste geht ihnen das Wasser aus. Erben soll Isaak. Doch Gott ist auch mit Ismael (1Mo 21,20).",
+     "satz": "Hagar und ihr Sohn Ismael werden fortgeschickt, denn erben soll Isaak. In der Wüste geht ihnen das Wasser aus. Doch Gott ist auch mit Ismael (1Mo 21,20).",
      "frage": "Hagar und Ismael verdursten fast in der Wüste. Wessen Stimme hat Gott gehört?",
      "antwort": "Die von Ismael. Dann sieht Hagar einen Brunnen.",
      "fragestelle": {
@@ -3712,7 +3712,7 @@
     "esel",
     "aehre"
    ],
-   "einleitung": "Am Anfang der Bibel steht ein Garten, und jemand soll auf ihn aufpassen. Später fragt Gott nach den Steinböcken, ein Gärtner bittet um ein Jahr Geduld, und bei Jesus wächst das Korn, während einer schläft.",
+   "einleitung": "Am Anfang der Bibel steht ein Garten, und jemand soll sich um ihn kümmern. Später fragt Gott nach den Steinböcken, ein Gärtner bittet um ein Jahr Geduld, und bei Jesus wächst das Korn, während einer schläft.",
    "stationen": [
     {
      "stelle": {
@@ -3764,8 +3764,8 @@
       "text": "Jes 28,23–29",
       "usfm": "ISA.28.23-ISA.28.29"
      },
-     "zeichen": "stab",
-     "titel": "Kümmel braucht einen Stock",
+     "zeichen": "same",
+     "titel": "Kümmel ist kein Weizen",
      "satz": "Ein Bauer pflügt nicht ohne Ende, und er behandelt nicht jede Pflanze gleich. Woher weiss er, was jede braucht? Von Gott, heisst es bei Jesaja.",
      "frage": "Beim Propheten Jesaja rollt über das Getreide ein Wagenrad. Womit holt der Bauer die feinen Körner aus dem Kümmel?",
      "antwort": "Mit einem Stock. Das Wagenrad lässt er nicht über den Kümmel rollen.",
@@ -3807,7 +3807,7 @@
    ],
    "streit": {
     "frage": "Was braucht ein Garten mehr: Arbeit oder Geduld?",
-    "a": "Arbeit: Der Gärtner will umgraben und düngen, damit der Feigenbaum doch noch trägt (Lk 13,8–9).",
+    "a": "Arbeit: Gott setzt den Menschen in den Garten, damit er ihn bebaut und bewahrt (1Mo 2,15).",
     "b": "Geduld: Einer sät und geht schlafen. Die Erde bringt die Frucht von selbst (Mk 4,26–28)."
    },
    "anregung": "Sucht draussen die zäheste Pflanze, zum Beispiel eine in einer Mauerritze, und gebt ihr einen Namen. Oder nur für dich: Leg eine Bohne auf feuchtes Papier und schau jeden Tag nach, was über Nacht geschehen ist.",

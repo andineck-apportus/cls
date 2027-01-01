@@ -149,6 +149,8 @@ for r in D['leseplan']['reihen']:
             if verse(m['stelle']) <= eigen: f(a['id'], f"Mehr dazu wird schon gelesen: {m['stelle']['text']}")
             if len(m['satz'].split()) > 20 or REGEL.search(m['satz']): f(a['id'], f"Mehr dazu, Satz: {m['satz'][:50]}")
         if SCHULE.search(a['anregung']): f(a['id'], f"Anregung riecht nach Schule: «{SCHULE.search(a['anregung']).group()}»")
+verse_mit = [k['merkvers']['stelle']['text'] for k in D['kurzpfade']['pfade']]
+for v in {v for v in verse_mit if verse_mit.count(v) > 1}: f('kurzpfade', f'{v} steht in zwei Lesepfaden zum Mitnehmen (Entscheid 21)')
 for k in D['kurzpfade']['pfade']:
     zeichen(k['id'], k['zeichen'], 3); mitnehmen(k['id'], k['merkvers'], 24); einheitlich(k['id'], k['merkvers'])
     if not 5 <= len(k['stationen']) <= 7 or len(k['einleitung'].split()) > 42: f(k['id'], 'fünf bis sieben Stationen, Einleitung höchstens 42 Wörter')

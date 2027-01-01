@@ -948,7 +948,7 @@ Ps 139,13–16; 1Mo 1,26–28 · `E-J00-T3-L15`
 
 Spr 3,5; Spr 4,5–8 · `E-J13-T2-L07`
 
-- **Weiterdenken:** Stütz dich nicht auf deine eigene Einsicht, heisst es in Spr 3,5. Erwirb Einsicht, drängt Spr 4,5–7 gleich zweimal. Lass zwei Socken darüber streiten. Was sagen sie einander, und wer hat das letzte Wort?
+- **Weiterdenken:** Vertrau auf den HERRN, nicht auf deine eigene Einsicht, heisst es in Spr 3,5. Erwirb Einsicht, drängt Spr 4,5–7 gleich zweimal. Lass zwei Socken darüber streiten. Was sagen sie einander, und wer hat das letzte Wort?
 
 ## Weder Armut noch Reichtum
 
@@ -1102,8 +1102,8 @@ Joel 2,12–13; Joel 3,1–2; Apg 2,16–18 · `E-J13-T3-L09`
 Am 7,10–15; Am 5,10–15; Am 5,21–24 · `E-J13-T1-L01`
 
 - **Einstieg zu Am 7,10–15:** Ein Viehhirt redet, und der Priester schickt ihn ausser Landes.
-- **Weiterdenken:** Amazja schickt Amos weg. Der antwortet, er sei Rinderhirt, und Gott habe ihn hinter der Herde weggeholt (Am 7,12–15). Was könnte den Leuten durch den Kopf gehen, die danebenstehen?
-- **Beobachten:** Feste und Lieder will Gott nicht hören, wenn die Armen im Tor abgewiesen werden (5,12.21–23). Das Recht soll heranströmen wie Wasser (5,24).
+- **Weiterdenken:** Amazja schickt Amos weg. Der antwortet, er sei Rinderhirt, und Gott habe ihn hinter der Herde weggeholt (Am 7,12–15). Was würde dir durch den Kopf gehen, wenn du danebenstündest?
+- **Beobachten:** Feste und Lieder will Gott nicht, wenn die Armen im Tor, also vor Gericht, abgewiesen werden (5,12.21–23). Das Recht soll heranströmen wie Wasser (5,24).
 - **Hinweis:** Die Auswahl hört bei Am 7,15 auf. Gleich danach kündigt Amos dem Priester an, dass seine Kinder durch das Schwert sterben werden (7,17). Das ist schlimm, und für diesen Impuls brauchst du es nicht. In 5,14 sagt Amos auch: Sucht Gutes, damit ihr lebt.
 
 ## Jona flieht
@@ -1341,7 +1341,7 @@ Mk 11,23–25; Mk 14,36; 2Kor 12,7–9; 1Joh 5,14–15 · `E-J13-T4-L03`
 
 Mk 16,1–8 · `E-TH-J10-T1` · ab 12 Jahren
 
-- **Beobachten:** In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren und gehören in den Kirchen zum Evangelium.
+- **Beobachten:** In den zwei ältesten Handschriften, die den Schluss enthalten (4. Jahrhundert), endet das Markusevangelium bei 16,8. Die Verse 16,9–20 stehen in fast allen späteren und gehören in den meisten Kirchen zum Evangelium.
 - **Weiterdenken:** Die Frauen laufen vom Grab weg und sagen niemandem etwas (16,8). Was ändert sich, wenn die Geschichte hier aufhört?
 
 ## Krippe und Herberge
@@ -1536,7 +1536,7 @@ Apg 8,26–40; Jes 53,7–8 · `E-J06-T4-L07`
 - **Einstieg:** Einer liest laut im Wagen und fragt: Von wem ist hier die Rede?
 - **Entdecken:** Welches Buch liest der Mann? _Jesaja, 8,28_
 - **Weiterdenken:** Er sagt: Wie soll ich es verstehen, wenn mich niemand anleitet? Wobei hilft dir jemand beim Verstehen, wobei nicht?
-- **Beobachten:** Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Jüdische Auslegung versteht den Knecht, von dem der Text redet, meist als Volk Israel. Er ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.
+- **Beobachten:** Philippus beginnt bei diesem Text und erzählt von Jesus (8,35); danach lässt der Mann sich taufen. Jüdische Auslegung versteht den Knecht, von dem der Text redet, meist als Volk Israel. Der Reisende ist Eunuch. So nannte man Männer, die durch einen Eingriff keine Kinder mehr zeugen konnten. In Jes 56,3–5 verspricht Gott gerade ihnen einen Platz in seinem Haus.
 
 ## Saulus vor Damaskus
 
@@ -1625,7 +1625,7 @@ Apg 20,22–24; Apg 21,4–14; Apg 21,17–20 · `E-J12-T1-L10`
 
 Apg 21,20–40; Apg 22,1–22 · `E-J12-T1-L11`
 
-- **Beobachten:** Paulus zeigt sich hier als Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10).
+- **Beobachten:** Paulus redet und handelt hier als Jude: Er reinigt sich und geht in den Tempel (Apg 21,26), nennt sich Jude und Schüler Gamaliels (22,3) und erzählt, wie Jesus ihn vor Damaskus angesprochen hat (22,6–10).
 - **Entdecken:** In welcher Sprache spricht Paulus den Offizier an, in welcher die Menge? _Griechisch 21,37; Hebräisch 22,2_
 - **Hinweis:** Eine aufgebrachte Menge schlägt Paulus und will ihn töten, bis Soldaten dazwischengehen (21,30–36). Er überlebt und darf reden. Hier streiten Juden mit einem Juden: Paulus nennt die Leute Brüder und Väter (22,1).
 

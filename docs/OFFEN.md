@@ -31,10 +31,9 @@ dig +short clslife.org MX; dig +short clslife.org TXT; dig +short _dmarc.clslife
 - **Anregungen bei 14 und 15 Jahren abwechseln.** «Schreib auf», «frag jemanden» und «ohne Handy» kommen dort oft vor, bei 10 bis 12 das Kissen und die Sprachnachricht. Empfehlung: bei der nächsten Überarbeitung je Reihe höchstens einmal (Regel 76).
 - **«Entdecken» ist die textlastigste Seite.** Viele Fragen unter «Weiterdenken» sind abstrakt. Empfehlung: nicht neu schreiben, sondern die schwächsten dreissig Texte streichen oder in den Leseplan holen.
 - **«Heute» bei 8 Jahren** endet oft mit «Warum wohl …?». Das klingt nach Schulstunde. Empfehlung: in der nächsten Runde die Hälfte davon als Beobachtung stehen lassen.
-- **Ein Vers doppelt:** Rut 1,16 ist in zwei kurzen Lesepfaden der Vers zum Mitnehmen (`K-anfang` und `K-familie`), gegen Entscheid 21. Einen ersetzen und die Prüfung in `werkzeug/pruefen.py` ergänzen.
 - **Mitlesende einladen.** Alles ist bereit ([MITLESEN.md](MITLESEN.md), [PRUEFAUFTRAEGE.md](PRUEFAUFTRAEGE.md)). Bis jetzt ist keine Rückmeldung eingegangen. Zurzeit stehen keine Personen zur Verfügung.
 - **Belege:** Viele Angaben unter «Damals» haben noch keine einzelne Quelle. Die Koordinaten der Karten sind nur grob geprüft.
-- **Lücken im Leseplan,** harte Texte, die je einen guten Platz brauchen: Entscheid 109. Dazu Ps 51, den viele Kirchen in der Fastenzeit beten, falls er noch fehlt.
+- **Lücken im Leseplan,** harte Texte, die je einen guten Platz brauchen: Entscheid 109.
 - **Später, wenn es gebraucht wird:** Entscheide 78 (Bauten, Gottes Namen, Gruppenstunden, Gleichnisse und Wunder, Themenreihen) und 110 (Filter nach Dauer und Material). Nicht vorgesehen: Entscheid 79.
 
 ## Positionierung: CLS, Level Bible und Zakkai
