@@ -3379,7 +3379,7 @@ Jakob liebt Josef mehr als die anderen Söhne. Josef träumt, dass sich alle vor
 - **Mach was draus:** Zieht das verrückteste Gewand an, das ihr zusammenbringt: lange Ärmel, viele Farben, drei Schals. Dann gibt es eine Modenschau durch den Gang. Wie Josefs Kleid genau aussah, weiss niemand sicher, also ist alles erlaubt.
 - **Zeichen:** kleid, sterne, brunnen
 - **Rate-Frage:** Josef träumt vom Kornbinden auf dem Feld. Was machen im Traum die Garben seiner Brüder: davonlaufen, tanzen oder sich verneigen? _Sie verneigen sich vor Josefs Garbe. Seine Brüder finden das gar nicht lustig._ (1Mo 37,7–8)
-- **Zum Mitnehmen:** Das Leben des Leibes ist ein gelassenes Herz, Fäulnis der Knochen aber ist die Eifersucht. (ein Spruch von Salomo, Spr 14,30)
+- **Zum Mitnehmen:** Meine Brüder suche ich. (Josef zu einem Mann auf dem Feld, 1Mo 37,16)
 - **Mehr dazu:** 1Mo 25,24–28: Auch bei Jakob daheim gab es Lieblinge. Isaak hatte Esau lieb, Rebekka Jakob.
 - **Mehr dazu:** 1Sam 16,6–13: Sieben Brüder stehen bereit. Gott wählt den achten, den jüngsten, und der ist bei den Schafen.
 - **Mehr dazu:** 1Kor 13,4–7: Paulus zählt auf, was Liebe tut und was sie lässt. Angeben zum Beispiel lässt sie.
@@ -3476,7 +3476,7 @@ Josef lässt seinen Silberbecher in Benjamins Sack verstecken und nachher suchen
 - **Mach was draus:** Alle holen eine Tasche. In einer davon wird heimlich ein Becher versteckt. Eine Person ist Josefs Verwalter und durchsucht sie der Reihe nach, von der ältesten bis zur jüngsten Person. Die anderen machen so verdächtige Gesichter wie möglich.
 - **Zeichen:** kelch, esel, helfen
 - **Rate-Frage:** Benjamin soll als Sklave in Ägypten bleiben. Wer sagt: Nehmt mich an seiner Stelle? _Sein Bruder Juda. Er hat dem Vater versprochen, dass Benjamin heimkommt._ (1Mo 44,32–34)
-- **Zum Mitnehmen:** Lass doch deinen Knecht anstelle des Jungen hierbleiben, und der Junge soll mit seinen Brüdern hinaufziehen! (Juda zu Josef, 1Mo 44,33)
+- **Zum Mitnehmen:** Lass doch deinen Knecht anstelle des Jungen hierbleiben, und der Junge soll mit seinen Brüdern hinaufziehen! (Juda zu Josef; mit «Knecht» meint er sich, 1Mo 44,33)
 - **Mehr dazu:** Phlm 1,10–19: Paulus setzt sich für Onesimus ein: Was er dir schuldet, schreib auf meine Rechnung.
 - **Mehr dazu:** Spr 17,17: Ein Freund hat dich immer lieb, sagt ein Spruch, und ein Bruder ist da, wenn es schwierig wird.
 
@@ -3665,7 +3665,7 @@ Salomo bittet Gott um ein verständiges Herz statt um Reichtum. Später reist di
 - **Mach was draus:** Spielt Königin und König: Eine Person stellt drei Rätsel, die andere versucht sie zu lösen. Danach wird getauscht. Welche Frage würdet ihr jemandem stellen, der sehr weise ist?
 - **Zeichen:** traum, herz, kamel
 - **Rate-Frage:** Die Kamele der Königin von Saba tragen Gold, Edelsteine und Duftstoffe zu König Salomo. Was bringt sie mit, das niemand tragen muss? _Lauter schwierige Fragen. Salomo kann alle beantworten._ (1Kön 10,1–3)
-- **Zum Mitnehmen:** Gib deinem Knecht ein hörendes Herz! (Salomo zu Gott, 1Kön 3,9)
+- **Zum Mitnehmen:** Gib deinem Knecht ein hörendes Herz! (Salomo zu Gott; mit «Knecht» meint er sich, 1Kön 3,9)
 - **Mehr dazu:** 1Kön 5,9–14: Salomo kennt sich mit Bäumen, Vögeln und Fischen aus, und er dichtet über tausend Lieder.
 - **Mehr dazu:** Spr 30,24–28: Vier Tiere sind klein und trotzdem klug. Eines davon wohnt sogar im Königspalast.
 - **Mehr dazu:** Mt 2,9–12: Wieder kommen Reisende von weit her mit Gold und Duftstoffen, diesmal zu einem kleinen Kind.
@@ -4384,7 +4384,7 @@ Das Volk hat Durst und streitet mit Mose. Er schlägt auf Gottes Wort hin an ein
 - **Mach was draus:** Streckt beide Arme in die Luft und lasst sie oben, ein ganzes Lied lang oder zwei. Wer nicht mehr kann, ruft, und jemand stützt, wie Aaron und Hur. Am Schluss legen sich alle flach auf den Boden wie Pfannkuchen.
 - **Zeichen:** stein, tropfen, hand
 - **Rate-Frage:** Israel hat in der Wüste Durst, und nirgends ist Wasser. Womit schlägt Mose an den Felsen, damit welches herauskommt? _Mit seinem Stab. Mit dem hat er schon auf den Nil geschlagen._ (2Mo 17,5–6)
-- **Zum Mitnehmen:** Wenn sie fallen, hilft der eine seinem Gefährten auf. (aus dem Buch Prediger, Pred 4,10)
+- **Zum Mitnehmen:** Wenn sie fallen, hilft der eine seinem Gefährten auf. (der Prediger über zwei, die zusammenhalten, Pred 4,10)
 - **Mehr dazu:** Pred 4,9–12: Zu zweit geht vieles besser. Einer hilft dem anderen auf, und nachts haben beide warm.
 - **Mehr dazu:** Ps 121,1–8: Jemand schaut zu den Bergen und fragt, woher Hilfe kommt. Von Gott, und der schläft nie ein.
 
@@ -5203,7 +5203,7 @@ Die Leute von Gibeon geben sich als Reisende von weit her aus und bekommen einen
 - **Mach was draus:** Verkleidet euch als Reisende von weit her, mit den ältesten Kleidern und einem harten Stück Brot. Klingelt an der eigenen Tür und erzählt, was euch unterwegs alles passiert ist. Die anderen fragen nach, bis jemand lachen muss.
 - **Zeichen:** kleid, handschlag, sonne
 - **Rate-Frage:** Die Leute von Gibeon tun so, als kämen sie von weit her. Was packen sie ein: Souvenirs, altes Brot oder eine Landkarte? _Altes Brot, trocken und voller Krümel. Dazu tragen sie geflickte Schuhe._ (Jos 9,4–6)
-- **Zum Mitnehmen:** Wir haben es ihnen beim HERRN geschworen. Jetzt können wir sie nicht antasten. (die Anführer Israels zum Volk, Jos 9,19)
+- **Zum Mitnehmen:** Wir haben es ihnen beim HERRN geschworen. Jetzt können wir sie nicht antasten. (die Anführer Israels über die Leute von Gibeon, Jos 9,19)
 - **Mehr dazu:** Ps 15,1–5: Wer darf bei Gott wohnen? Zum Beispiel jemand, der sein Versprechen hält, auch wenn es ihm schadet.
 - **Mehr dazu:** 1Kön 3,4–15: In Gibeon erscheint Gott später König Salomo im Traum und lässt ihn etwas wünschen.
 - **Mehr dazu:** Neh 3,7–12: Viele hundert Jahre danach bauen Männer aus Gibeon an Jerusalems Mauer mit, neben Goldschmieden und Salbenmischern.
@@ -5481,7 +5481,7 @@ Elis Söhne nehmen sich vom Opferfleisch, was sie wollen. In der Nacht ruft Gott
 - **Mach was draus:** Licht aus, alle liegen am Boden. Jemand flüstert einen Namen. Wer gerufen wird, läuft zu der Person, die er im Verdacht hat, und sagt: Hier bin ich. War sie es nicht, antwortet sie: Leg dich wieder hin.
 - **Zeichen:** mantel, oellampe, ohr
 - **Rate-Frage:** In der Nacht hat Gott mit Samuel geredet. Was tut Samuel am Morgen: Schläft er aus, öffnet er Türen oder läuft er davon? _Er öffnet die Türen am Haus Gottes. Eli alles zu erzählen, davor fürchtet er sich._ (1Sam 3,15)
-- **Zum Mitnehmen:** Rede, denn dein Knecht hört! (Samuel in der Nacht zu Gott, 1Sam 3,10)
+- **Zum Mitnehmen:** Rede, denn dein Knecht hört! (Samuel nachts zu Gott; mit «Knecht» meint er sich, 1Sam 3,10)
 - **Mehr dazu:** 1Sam 1,9–20: Hanna betet so leise, dass der Priester Eli sie für betrunken hält.
 - **Mehr dazu:** Jer 1,4–10: Gott ruft auch Jeremia. Der findet, er sei zu jung und könne nicht reden.
 
@@ -5601,7 +5601,7 @@ Frauen singen, Saul habe tausend erschlagen, David aber zehntausend. Von da an s
 - **Mach was draus:** Trommelt auf die Tischplatte und besingt einander reihum. Zum Beispiel: Tim hat tausend Brote gestrichen, Oma zehntausend Socken gefaltet. Übertreiben ist Pflicht. Am Schluss müssen aber alle gleich viele Zehntausender haben, sonst geht es wieder los wie bei Saul.
 - **Zeichen:** trommel, harfe, wut
 - **Rate-Frage:** Frauen ziehen König Saul mit Tanz und Trommeln entgegen. Warum verdirbt ihm ihr Lied die Laune? _David kommt darin zehnmal besser weg als er._ (1Sam 18,6–8)
-- **Zum Mitnehmen:** Das Leben des Leibes ist ein gelassenes Herz, Fäulnis der Knochen aber ist die Eifersucht. (ein Spruch aus dem Buch der Sprichwörter, Spr 14,30)
+- **Zum Mitnehmen:** Das Leben des Leibes ist ein gelassenes Herz, Fäulnis der Knochen aber ist die Eifersucht. (ein Spruch von Salomo über die Eifersucht, Spr 14,30)
 - **Mehr dazu:** Lk 15,25–28: Der grosse Bruder hört Musik und Tanz und wird wütend. Der Vater geht zu ihm hinaus.
 - **Mehr dazu:** Mt 20,1–16: Manche arbeiten den ganzen Tag, andere nur eine Stunde. Alle bekommen gleich viel, und das gibt Ärger.
 - **Mehr dazu:** Ps 131,1–3: Ruhig wie ein kleines Kind bei seiner Mutter, so ist David in diesem kurzen Lied.
@@ -7791,7 +7791,7 @@ Israel holt die Lade aufs Schlachtfeld und verliert trotzdem. Eli und seine Söh
 - **Mach was draus:** Zufall oder nicht, das wollen die Philister wissen. Lass eine Stunde lang den Würfel entscheiden: gerade heisst Ja, ungerade heisst Nein. Welche Musik, welches Dessert, links oder rechts? Kein Würfel da? Dann zieh Zettel. Wichtiges entscheidest du selber.
 - **Zeichen:** tempel, maus, weg
 - **Rate-Frage:** Die Philister schicken die heilige Lade auf einem Wagen mit zwei Kühen nach Israel zurück. Was machen die Kühe unterwegs: grasen, rennen oder muhen? _Muhen, den ganzen Weg. Dabei laufen sie schnurgerade, ohne nach rechts oder links abzubiegen._ (1Sam 6,12)
-- **Zum Mitnehmen:** Bis ins Alter bin ich es, und bis zum grauen Haar werde ich die Last tragen. (Gott zu den Nachkommen Jakobs, Jes 46,4)
+- **Zum Mitnehmen:** Bis ins Alter bin ich es, und bis zum grauen Haar werde ich die Last tragen. (Gott zu Israel, das er ein Leben lang trägt, Jes 46,4)
 - **Mehr dazu:** Jes 46,1–4: Müde Tiere schleppen schwere Götterbilder fort. Bei Israels Gott ist es umgekehrt, er trägt sein Volk.
 - **Mehr dazu:** Ps 115,1–8: Götterbilder haben Mund, Ohren und Nase, spottet dieses Lied, und nichts davon funktioniert.
 - **Mehr dazu:** Jer 3,14–18: Eines Tages wird niemand mehr an die Lade denken, sagt Gott, und keiner baut eine neue.
@@ -7899,7 +7899,7 @@ Abraham glaubte Gott und bekam ein Versprechen, lange bevor es das Gesetz gab. D
 - **Mach was draus:** Lass dir zehn Minuten lang einen Aufseher überallhin folgen, der alles streng kommentiert: Haltung, Schuhe, Zähneputzen. Danach ist er entlassen, und ihr tauscht. Allein spielst du beide und ermahnst dich selbst mit tiefer Stimme.
 - **Zeichen:** same, tafeln, kleid
 - **Rate-Frage:** Womit vergleicht Paulus das Gesetz des Mose: mit einem Wachhund, einem Aufseher für Kinder oder einer Brille? _Mit einem Aufseher für Kinder. Irgendwann ist seine Aufgabe vorbei._ (Gal 3,24–25)
-- **Zum Mitnehmen:** Es gibt weder Jude noch Grieche, weder Sklave noch Freier, nicht männlich und weiblich; denn ihr alle seid einer in Christus Jesus. (Paulus an die Gemeinden in Galatien, Gal 3,28)
+- **Zum Mitnehmen:** Weder Jude noch Grieche, weder Sklave noch Freier: Ihr alle seid einer in Christus Jesus. (Paulus an die Gemeinden in Galatien, Gal 3,28)
 - **Mehr dazu:** 1Mo 15,1–6: Abraham soll die Sterne zählen, wenn er kann. So viele Nachkommen verspricht ihm Gott, und er glaubt es.
 - **Mehr dazu:** Ps 19,8–11: In diesem Lied schmeckt Gottes Weisung süsser als Honig und ist mehr wert als viel Gold.
 - **Mehr dazu:** 4Mo 27,1–7: Fünf Schwestern fordern vor Mose und allen Leuten ihr Erbe. Gott gibt ihnen recht.
@@ -8105,7 +8105,7 @@ Zorn, Lügen und böses Reden sollen die Kolosser ablegen, dafür Güte, Geduld 
 - **Mach was draus:** Zieh so viele Kleider übereinander an, bis nichts mehr geht. Kannst du noch sitzen, hüpfen, trinken? Zuoberst kommt ein Gürtel oder ein Schal, der alles zusammenhält. Im Brief ist das die Liebe. Mach ein Foto, bevor du dich wieder herausschälst.
 - **Zeichen:** kleid, musik, reden
 - **Rate-Frage:** Womit sollen die Christen in Kolossä ihre Worte würzen: mit Honig, mit Salz oder mit Pfeffer? _Mit Salz. So finden sie für jeden die passende Antwort._ (Kol 4,6)
-- **Zum Mitnehmen:** Über das alles zieht die Liebe an! Sie ist das Band der Vollkommenheit. (Paulus an die Gemeinde in Kolossä, Kol 3,14)
+- **Zum Mitnehmen:** Zieht die Liebe an! Sie ist das Band der Vollkommenheit. (Paulus an die Gemeinde in Kolossä, Kol 3,14)
 - **Mehr dazu:** 5Mo 5,12–15: Am siebten Tag sollen alle ruhen, auch Sklavinnen und Sklaven. Israel war selbst einmal versklavt, sagt Mose.
 - **Mehr dazu:** Eph 5,21–33: Zuerst sollen sich alle einander unterordnen, dann die Frauen ihren Männern. Von den Männern wird Liebe verlangt.
 - **Mehr dazu:** Jak 3,2–10: Ein kleines Ruder lenkt ein grosses Schiff. Mit der Zunge ist es ähnlich, meint Jakobus, und gefährlich.
@@ -8248,7 +8248,7 @@ Amos sieht einen Korb mit Sommerobst, und Gott sagt: Das Ende ist da. Händler b
 - **Mach was draus:** Mach aus Früchten, die nicht mehr lange halten, einen Smoothie oder einen Fruchtsalat. Geteilt wird so: Eine Person schöpft, die andere wählt zuerst. Niemand schöpft genauer. Oder stell jemandem ein Glas in den Kühlschrank, mit Namen drauf.
 - **Zeichen:** korb, waage, traube
 - **Rate-Frage:** Bei Amos können es Getreidehändler kaum erwarten, bis etwas vorbei ist: die Ernte, der Regen oder der Sabbat? _Der Sabbat. Dann verkaufen sie wieder, mit zu kleinem Mass und falscher Waage._ (Am 8,4–6)
-- **Zum Mitnehmen:** Sie pflanzen Weinberge und trinken ihren Wein, und sie legen Gärten an und essen ihre Früchte. (Gott über sein Volk Israel, Am 9,14)
+- **Zum Mitnehmen:** Sie pflanzen Weinberge und trinken ihren Wein, und sie legen Gärten an und essen ihre Früchte. (Gott über die Zukunft seines Volkes Israel, Am 9,14)
 - **Mehr dazu:** 5Mo 25,13–16: Zwei Gewichtssteine im Beutel, ein schwerer und ein leichter: Genau diesen Trick verbietet das Gesetz.
 - **Mehr dazu:** Jer 24,1–7: Auch Jeremia sieht Früchte in Körben. Die guten Feigen stehen ausgerechnet für die Verschleppten in Babylonien.
 - **Mehr dazu:** Neh 13,15–22: Händler übernachten vor der Stadtmauer, weil Nehemia am Sabbat die Tore schliessen lässt. Er wird ziemlich deutlich.
@@ -8355,7 +8355,7 @@ Gott will auf dem Berg ein Festmahl für alle Völker geben, den Tod vernichten 
 - **Mach was draus:** Such ein Gericht aus einem Land, in dem du noch nie warst, und koch es irgendwann diese Woche, allein oder mit anderen. Dazu das gute Geschirr und Musik von dort. Wenn am Tisch noch Platz ist: Wer würde sich über eine Einladung freuen?
 - **Zeichen:** essen, traene, blume
 - **Rate-Frage:** Beim Propheten Jesaja führt ein Weg durch die Wüste nach Zion. Was trifft man dort nicht: Wasser, Löwen oder jubelnde Leute? _Löwen. Wasser gibt es genug, und die Heimkehrenden jubeln._ (Jes 35,6–10)
-- **Zum Mitnehmen:** Gott der HERR wischt die Tränen ab von jedem Gesicht. (aus dem Buch des Propheten Jesaja, Jes 25,8)
+- **Zum Mitnehmen:** Gott der HERR wischt die Tränen ab von jedem Gesicht. (Jesaja über das Fest für alle Völker, Jes 25,8)
 - **Mehr dazu:** Offb 21,1–5: Kein Tod, kein Geschrei, kein Schmerz mehr: Johannes sieht eine neue Stadt, und Gott zieht zu den Menschen.
 - **Mehr dazu:** 1Kor 15,51–57: Paulus nimmt Jesajas Satz auf und fragt den Tod fast frech, wo denn sein Sieg geblieben sei.
 - **Mehr dazu:** Mt 11,2–6: Bist du es wirklich, lässt Johannes aus dem Gefängnis fragen. Jesus antwortet: Blinde sehen, Lahme gehen.
@@ -9393,7 +9393,7 @@ Schon vor der Geburt hat Gott Jeremia zum Propheten bestimmt. Er soll Königreic
 - **Mach was draus:** Gott antwortet Jeremia mit einem Wortspiel. Schick heute jemandem das schlechteste Wortspiel, das du kennst, oder erfinde eines mit dem, was gerade auf dem Tisch liegt. Gelungen ist es, wenn die anderen stöhnen.
 - **Zeichen:** spross, topf, burg
 - **Rate-Frage:** «Was siehst du?», fragt Gott den jungen Jeremia. Einen Mandelzweig. Was macht Gott daraus: einen Kuchen, ein Wortspiel oder einen Stab? _Ein Wortspiel. Mandelbaum und wachen klingen auf Hebräisch fast gleich: schaked und schoked._ (Jer 1,11–12)
-- **Zum Mitnehmen:** Fürchte dich nicht vor ihnen, denn ich bin mit dir, um dich zu retten. (Gott zu Jeremia, der sich zu jung findet, Jer 1,8)
+- **Zum Mitnehmen:** Fürchte dich nicht, denn ich bin mit dir, um dich zu retten. (Gott zu Jeremia, der sich zu jung findet, Jer 1,8)
 - **Mehr dazu:** 2Mo 4,10–17: Mose will nicht, weil er schlecht redet. Gott wird zornig und gibt ihm Aaron als Sprecher mit.
 - **Mehr dazu:** Jes 6,1–8: Eine glühende Kohle berührt Jesajas Mund. Danach meldet er sich selber für den Auftrag.
 - **Mehr dazu:** 1Tim 4,12–16: Niemand soll auf dich herabschauen, weil du jung bist, schreibt Paulus an Timotheus.
@@ -9797,7 +9797,7 @@ Jesus soll einen Erbstreit schlichten und lehnt ab. Stattdessen erzählt er von 
 - **Mach was draus:** Ein Abendessen lang darf niemand «ich», «mein» oder «mir» sagen. Wer es doch tut, räumt ab. Der Bauer käme keinen Satz weit. Oder öffne die Schublade, die kaum noch zugeht, und verschenk drei gute Dinge an Leute, zu denen sie passen.
 - **Zeichen:** aehre, hammer, mond
 - **Rate-Frage:** Ein reicher Bauer weiss nicht mehr, wohin mit der Ernte. Mit wem bespricht er seinen grossen Plan? _Nur mit sich selbst. Sogar seiner Seele hält er eine kleine Rede._ (Lk 12,17–19)
-- **Zum Mitnehmen:** Seid zufrieden mit dem, was da ist! Denn er selbst hat gesagt: «Niemals werde ich dich loslassen, und niemals werde ich dich verlassen.» (aus dem Brief an die Hebräer, Hebr 13,5)
+- **Zum Mitnehmen:** Seid zufrieden mit dem, was da ist! Denn er selbst hat gesagt: «Niemals werde ich dich loslassen, und niemals werde ich dich verlassen.» (aus dem Hebräerbrief; «er selbst» ist Gott, Hebr 13,5)
 - **Mehr dazu:** Lk 12,22–34: Gleich danach redet Jesus von den Raben. Sie haben keine Scheune, und Gott ernährt sie trotzdem.
 - **Mehr dazu:** Pred 2,4–11: Einer hat alles gebaut, gesammelt und genossen, was man sich wünschen kann. Sein Fazit: Windhauch.
 - **Mehr dazu:** Mk 10,17–27: Jesus gewinnt einen reichen Mann lieb und sagt ihm, was ihm fehlt. Der geht traurig weg.

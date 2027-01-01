@@ -464,7 +464,7 @@ Sie ist nicht fertig vom Himmel gefallen. Leute haben geschrieben, gesammelt, vo
 
 - **Was meinst du?** Wem verdanken wir die Bibel mehr: den Menschen, die geschrieben haben, oder Gott? Einerseits: Den Menschen: Lukas fragt nach, geht allem auf den Grund und schreibt es der Reihe nach auf (Lk 1,1–4). Andererseits: Gott: Die Rolle ist verbrannt, die Sache scheint erledigt. Da schickt Gott Jeremia noch einmal an die Arbeit (Jer 36,20–28).
 - **Mach was draus:** Flüstert einen langen, verrückten Satz im Kreis herum und schaut, was hinten ankommt. Dann dasselbe mit Zetteln zum Abschreiben: Was hält besser, Ohr oder Papier? Oder sucht das älteste Buch im Haus: Wem hat es gehört, und wonach riecht es?
-- **Zum Mitnehmen:** Seid nicht traurig! Denn die Freude am HERRN ist eure Stärke. (zum Volk, das beim Vorlesen weint, Neh 8,10)
+- **Zum Mitnehmen:** Seid nicht traurig! Denn die Freude am HERRN ist eure Stärke. (Nehemia zum Volk, das beim Vorlesen weint, Neh 8,10)
 
 ## Kann ich neu anfangen?
 
